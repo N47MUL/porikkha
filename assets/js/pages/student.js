@@ -6,7 +6,9 @@
   if (!cat) return;
   const S = { step: 1, classId: null, subjectId: null, data: null, units: [], chapters: [], counts: {}, marksEach: {}, diff: 'any', mix: { easy: 40, medium: 40, hard: 20 }, duration: 30, title: '', name: P.store.name(), usePattern: false };
   const STEPS = [P.T('শ্রেণি', 'Class'), P.T('বিষয়', 'Subject'), P.T('অধ্যায়', 'Chapters'), P.T('প্রশ্নের ধরন', 'Types'), P.T('কাস্টমাইজ', 'Customise')];
-  const stepsBar = () => `<div class="steps">${STEPS.map((s, i) => `<span class="${i + 1 === S.step ? 'on' : i + 1 < S.step ? 'done' : ''}">${P.n(i + 1)}. ${s}</span>`).join('')}</div>`;
+  const STEP_IC = ['school', 'book', 'list', 'shapes', 'sliders'];
+  const STEP_C = ['#0EA5E9', '#2563EB', '#4F46E5', '#0891B2', '#0C3A66'];
+  const stepsBar = () => `<div class="steps">${STEPS.map((s, i) => `<span style="--c:${STEP_C[i]}" class="${i + 1 === S.step ? 'on' : i + 1 < S.step ? 'done' : ''}"${i + 1 === S.step ? ' aria-current="step"' : ''}>${P.icon(i + 1 < S.step ? 'check' : STEP_IC[i])}<span class="lbl">${P.n(i + 1)}. ${s}</span></span>`).join('')}</div>`;
   const typeKeys = () => { const set = new Set(); P.filterUnits(S.units, { chapters: S.chapters }).forEach((u) => set.add(u.typeKey)); return Array.from(set); };
   const order = (k) => (k === 'mcq' ? 0 : k === 'cq' ? 1 : k.startsWith('cq:') ? 2 : 3);
 

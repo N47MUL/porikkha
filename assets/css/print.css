@@ -1,0 +1,29 @@
+/* A4 question paper. Used on screen preview AND when printing/saving as PDF. */
+@page{size:A4;margin:16mm 16mm 18mm 16mm}
+.paper{background:#fff;color:#000;font-family:PBnSerif,"Noto Serif Bengali","Nirmala UI",serif;font-size:12pt;line-height:1.55;max-width:210mm;margin:0 auto;padding:16mm;box-shadow:var(--shadow);border:1px solid var(--line)}
+.paper h1{font-size:16pt;text-align:center;margin:0}
+.paper .p-sub{text-align:center;margin:0}
+.paper .p-meta{display:flex;justify-content:space-between;border-top:1.2px solid #000;border-bottom:1.2px solid #000;padding:3px 0;margin:8px 0 10px;font-weight:700}
+.paper .p-ins{font-size:11pt;margin:6px 0}
+.paper h2.p-sec{font-size:12.5pt;margin:14px 0 4px;text-align:center;text-decoration:underline}
+.paper .p-q{margin:7px 0;break-inside:avoid;page-break-inside:avoid}
+.paper .p-q .qrow{display:flex;gap:6px}
+.paper .p-q .qno{min-width:2em}
+.paper .p-q .qtxt{flex:1}
+.paper .p-q .qmk{white-space:nowrap;margin-left:8px}
+.paper .p-opts{display:grid;grid-template-columns:1fr 1fr;gap:1px 14px;margin:2px 0 0 2em}
+.paper .p-opts.one{grid-template-columns:1fr}
+.paper .p-stim{margin:2px 0 4px 2em}
+.paper .p-part{display:flex;gap:6px;margin:2px 0 0 2em}
+.paper .p-part .ptxt{flex:1}
+.paper .p-ans{margin:2px 0 0 2em;font-size:11pt}
+.paper .stim{border:0;background:none;padding:0}
+.paper .q-table td,.paper .q-table th{border:1px solid #000}
+.paper .katex{font-size:1em}
+.paper .nomark{display:none}
+@media print{
+  body{background:#fff}
+  .site-header,.site-footer,.no-print,.demo-banner{display:none!important}
+  main{padding:0}.wrap{max-width:none;padding:0}
+  .paper{box-shadow:none;border:0;padding:0;max-width:none;margin:0}
+}

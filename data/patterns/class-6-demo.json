@@ -1,0 +1,36 @@
+{
+  "patternId": "class-6-demo-v1",
+  "demo": true,
+  "class": 6,
+  "subject": "demo",
+  "title": "[ডেমো] নমুনা প্যাটার্ন (আসল প্যাটার্ন নয়)",
+  "fullMarks": null,
+  "durationMinutes": 20,
+  "source": "ডেমো — আসল প্যাটার্ন আপনার দেওয়া ফাইল থেকে বসবে",
+  "sections": [
+    {
+      "key": "objective",
+      "heading": "[ডেমো] ক-বিভাগ: বহুনির্বাচনি",
+      "questionType": "mcq",
+      "count": 5,
+      "marksEach": 1,
+      "instructions": "[ডেমো] সঠিক উত্তরটি বেছে নাও।"
+    },
+    {
+      "key": "creative",
+      "heading": "[ডেমো] খ-বিভাগ: সৃজনশীল",
+      "questionType": "cq",
+      "count": 2,
+      "attempt": 1,
+      "instructions": "[ডেমো] যেকোনো একটি প্রশ্নের উত্তর দাও।"
+    },
+    {
+      "key": "short",
+      "heading": "[ডেমো] গ-বিভাগ: সংক্ষিপ্ত উত্তর",
+      "questionType": "short",
+      "count": 3,
+      "marksEach": 2,
+      "instructions": "[ডেমো] সংক্ষেপে উত্তর দাও।"
+    }
+  ]
+}

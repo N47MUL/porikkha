@@ -1,0 +1,100 @@
+{
+  "_readme": "এটি একটি খালি টেমপ্লেট। কপি করে নাম বদলান, তারপর প্রশ্ন বসান। এই ফাইলটি ওয়েবসাইট নিজে থেকে পড়ে না।",
+  "chapter": "ch-01",
+  "questions": [
+    {
+      "id": "c9-phy-01-mcq-0001",
+      "class": 9,
+      "subject": "physics",
+      "chapter": "ch-01",
+      "type": "mcq",
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "",
+      "options": {
+        "ক": "",
+        "খ": "",
+        "গ": "",
+        "ঘ": ""
+      },
+      "answer": "",
+      "explanation": "",
+      "source": "",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c9-phy-01-cq-0001",
+      "class": 9,
+      "subject": "physics",
+      "chapter": "ch-01",
+      "type": "cq",
+      "stimulus": {
+        "text": "",
+        "images": []
+      },
+      "parts": [
+        {
+          "id": "c9-phy-01-cq-0001-ka",
+          "label": "ক",
+          "level": "knowledge",
+          "marks": 0,
+          "difficulty": "unrated",
+          "text": "",
+          "modelAnswer": ""
+        },
+        {
+          "id": "c9-phy-01-cq-0001-kha",
+          "label": "খ",
+          "level": "comprehension",
+          "marks": 0,
+          "difficulty": "unrated",
+          "text": "",
+          "modelAnswer": ""
+        },
+        {
+          "id": "c9-phy-01-cq-0001-ga",
+          "label": "গ",
+          "level": "application",
+          "marks": 0,
+          "difficulty": "unrated",
+          "text": "",
+          "modelAnswer": "",
+          "rubric": ""
+        },
+        {
+          "id": "c9-phy-01-cq-0001-gha",
+          "label": "ঘ",
+          "level": "higher",
+          "marks": 0,
+          "difficulty": "unrated",
+          "text": "",
+          "modelAnswer": "",
+          "rubric": ""
+        }
+      ],
+      "source": "",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c9-phy-01-short-0001",
+      "class": 9,
+      "subject": "physics",
+      "chapter": "ch-01",
+      "type": "short",
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 0,
+      "text": "",
+      "modelAnswer": "",
+      "source": "",
+      "review": {
+        "status": "ok"
+      }
+    }
+  ]
+}

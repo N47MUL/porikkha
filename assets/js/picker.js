@@ -1,0 +1,70 @@
+/* Question units, filters, random drawing, shortage warnings */
+(function (P) {
+  P.kindOf = (q) => (q.parts ? 'cq' : q.options ? 'mcq' : 'written');
+  P.uid = (e) => e.q + (e.part ? '#' + e.part : '');
+  P.cqMarks = (q) => q.parts.reduce((s, p) => s + (+p.marks || 0), 0);
+
+  // Resolve an entry {q, part, marks} into everything a screen needs
+  P.resolve = function (e, data) {
+    const q = data.byId[e.q]; if (!q) return null;
+    const kind = P.kindOf(q);
+    const part = e.part ? (q.parts || []).find((p) => p.label === e.part) : null;
+    let marks = e.marks != null ? +e.marks : part ? +part.marks || 0 : kind === 'cq' ? P.cqMarks(q) : +q.marks || 0;
+    return { uid: P.uid(e), e, q, kind, part, marks, difficulty: part ? part.difficulty : P.unitDifficulty(q) };
+  };
+  P.unitDifficulty = function (q) {
+    if (q.parts) { const ds = Array.from(new Set(q.parts.map((p) => p.difficulty || 'unrated'))); return ds.length === 1 ? ds[0] : 'mixed'; }
+    return q.difficulty || 'unrated';
+  };
+
+  // Every selectable unit: normal questions, whole creative questions, and each creative part.
+  P.makeUnits = function (questions) {
+    const out = [];
+    questions.forEach((q) => {
+      const kind = P.kindOf(q);
+      if (kind === 'cq') {
+        out.push({ q, part: null, typeKey: 'cq', kind, marks: P.cqMarks(q), difficulty: P.unitDifficulty(q), chapter: q.chapter });
+        q.parts.forEach((p) => out.push({ q, part: p, typeKey: 'cq:' + p.label, kind: 'cq', marks: +p.marks || 0, difficulty: p.difficulty || 'unrated', chapter: q.chapter }));
+      } else out.push({ q, part: null, typeKey: q.type, kind, marks: +q.marks || 0, difficulty: q.difficulty || 'unrated', chapter: q.chapter });
+    });
+    out.forEach((u) => (u.uid = u.q.id + (u.part ? '#' + u.part.label : '')));
+    return out;
+  };
+  P.unitEntry = (u) => ({ q: u.q.id, part: u.part ? u.part.label : null, marks: null });
+
+  // f: {chapters:[], types:[], difficulties:[], minMarks, maxMarks, source:'', text:''}
+  P.filterUnits = function (units, f) {
+    f = f || {};
+    return units.filter((u) => {
+      if (f.chapters && f.chapters.length && !f.chapters.includes(u.chapter)) return false;
+      if (f.types && f.types.length && !f.types.includes(u.typeKey)) return false;
+      if (f.difficulties && f.difficulties.length && !f.difficulties.includes(u.difficulty)) return false;
+      if (f.minMarks != null && f.minMarks !== '' && u.marks < +f.minMarks) return false;
+      if (f.maxMarks != null && f.maxMarks !== '' && u.marks > +f.maxMarks) return false;
+      if (f.source && !String(u.q.source || '').toLowerCase().includes(f.source.toLowerCase())) return false;
+      if (f.text) { const s = (u.q.text || '') + ' ' + ((u.q.stimulus && u.q.stimulus.text) || '') + ' ' + (u.part ? u.part.text : ''); if (!s.toLowerCase().includes(f.text.toLowerCase())) return false; }
+      return true;
+    });
+  };
+  P.shuffle = function (a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+
+  // Draw n units. mix = null (any) or {easy,medium,hard} percentages. exclude = set of question ids already used.
+  // Returns {picked, shortage}. Never uses the same question twice (a whole CQ and its parts count as the same question).
+  P.draw = function (units, n, mix, exclude) {
+    const used = new Set(exclude || []); const picked = [];
+    const take = (pool, k) => { let c = 0; for (const u of P.shuffle(pool)) { if (c >= k) break; if (used.has(u.q.id)) continue; used.add(u.q.id); picked.push(u); c++; } return c; };
+    if (!mix) { take(units, n); return { picked, shortage: Math.max(0, n - picked.length) }; }
+    const levels = ['easy', 'medium', 'hard'];
+    const tot = levels.reduce((s, l) => s + (+mix[l] || 0), 0) || 1;
+    let want = levels.map((l) => Math.floor((n * (+mix[l] || 0)) / tot));
+    let rest = n - want.reduce((a, b) => a + b, 0);
+    levels.map((l, i) => i).sort((a, b) => (mix[levels[b]] || 0) - (mix[levels[a]] || 0)).forEach((i) => { if (rest > 0 && (mix[levels[i]] || 0) > 0) { want[i]++; rest--; } });
+    levels.forEach((l, i) => take(units.filter((u) => u.difficulty === l), want[i]));
+    // fill any gap from rated questions of other levels (never from unrated)
+    if (picked.length < n) take(units.filter((u) => levels.includes(u.difficulty)), n - picked.length);
+    return { picked, shortage: Math.max(0, n - picked.length) };
+  };
+  P.countBy = (list, key) => list.reduce((m, x) => ((m[x[key]] = (m[x[key]] || 0) + 1), m), {});
+  P.diffLabel = (d) => ({ easy: P.T('সহজ', 'Easy'), medium: P.T('মাঝারি', 'Medium'), hard: P.T('কঠিন', 'Hard'), unrated: P.T('অনির্ধারিত', 'Unrated'), mixed: P.T('মিশ্র', 'Mixed') }[d] || d);
+  P.diffBadge = (d) => `<span class="badge ${d}">${P.diffLabel(d)}</span>`;
+})(window.P);

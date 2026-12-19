@@ -1,0 +1,9 @@
+/* Teacher-only screens */
+.builder{display:grid;gap:16px}
+@media(min-width:960px){.builder{grid-template-columns:1fr 1fr;align-items:start}}
+.filters{display:grid;gap:8px;grid-template-columns:repeat(2,1fr)}
+@media(min-width:720px){.filters{grid-template-columns:repeat(4,1fr)}}
+.bar{display:flex;height:10px;border-radius:99px;overflow:hidden;background:var(--line);margin:6px 0}
+.bar i{display:block;height:100%}
+.bar .e{background:#18794e}.bar .m{background:#d89b00}.bar .h{background:#b42318}.bar .u{background:#9aa3b8}
+.mini{width:70px;display:inline-block;padding:4px 6px}

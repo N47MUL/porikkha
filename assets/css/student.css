@@ -1,0 +1,10 @@
+/* Student-only screens: distraction-free exam layout */
+.exam-top{position:sticky;top:0;z-index:30;background:var(--card);border-bottom:1px solid var(--line)}
+.exam-top .wrap{display:flex;gap:12px;align-items:center;padding-top:8px;padding-bottom:8px}
+.exam-top h1{font-size:1.05rem;margin:0}
+.timer{font-weight:700;font-size:1.3rem;font-variant-numeric:tabular-nums;padding:4px 14px;border-radius:10px;background:var(--accent-soft);color:var(--accent)}
+.timer.low{background:var(--bad-soft);color:var(--bad)}
+.exam-layout{display:grid;gap:16px}
+@media(min-width:900px){.exam-layout{grid-template-columns:1fr 260px}.exam-nav{position:sticky;top:86px;align-self:start}}
+.exam-q{font-size:1.1rem}
+.exam-q .qno{font-weight:700;color:var(--accent)}

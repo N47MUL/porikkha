@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ডেটা পরীক্ষক — পরীক্ষা</title><link rel="stylesheet" href="../assets/css/base.css"></head>
+<body><main><div class="wrap"><div class="card"><h1>ডেটা পরীক্ষক</h1>
+<p class="muted">প্রশ্ন বা প্যাটার্ন ফাইলে ভুল আছে কিনা এই পাতা নিজে থেকে যাচাই করে। ডেটা বদলানোর পর এটি খুলে দেখে নাও।</p><div id="out">যাচাই চলছে…</div></div></div></main>
+<script src="../assets/js/i18n.js"></script><script src="../assets/js/data-loader.js"></script><script src="../assets/js/picker.js"></script>
+<script>
+P.base='../';
+(async()=>{
+  const out=document.getElementById('out'), errors=[], warns=[], info=[]; const E=(m)=>errors.push(m), W=(m)=>warns.push(m);
+  const DIFF=['easy','medium','hard','unrated'], seen={};
+  let cat; try{cat=await P.loadCatalog();}catch(e){out.innerHTML='<div class="notice bad">catalog.json পড়া যায়নি: '+P.esc(e.message)+'</div>';return;}
+  let nq=0,nsub=0,review=0;
+  for(const c of cat.classes){
+    if(![6,7,8,9,10].includes(+c.id)) W('শ্রেণি '+c.id+': ৬–১০ এর বাইরে');
+    for(const s of c.subjects){
+      nsub++; const tag=`[${c.id}/${s.id}] `;
+      if(!s.name) E(tag+'বিষয়ের নাম নেই'); if(!s.chapters||!s.chapters.length) W(tag+'কোনো অধ্যায় নেই');
+      let d; try{d=await P.loadSubject(c.id,s.id);}catch(e){E(tag+e.message);continue;}
+      d.problems.forEach(p=>E(tag+p));
+      const chIds=new Set((s.chapters||[]).map(x=>x.id)); const types=Object.keys(s.questionTypes||{});
+      for(const q of d.questions){
+        nq++; const t=tag+(q.id||'(id নেই)')+': ';
+        if(!q.id) E(t+'id নেই'); else if(seen[q.id]) E(t+'id দুইবার আছে'); else seen[q.id]=1;
+        if(q.class!=null && +q.class!==+c.id) E(t+'class মেলে না'); if(q.subject&&q.subject!==s.id) E(t+'subject মেলে না'); if(!chIds.has(q.chapter)) E(t+'অধ্যায় catalog-এ নেই: '+q.chapter);
+        if(!q.type) E(t+'type নেই'); else if(types.length&&!types.includes(q.type)) W(t+"type '"+q.type+"' বিষয়ের questionTypes তালিকায় নেই");
+        if(q.review&&q.review.status==='needs-review'){review++; W(t+'যাচাই দরকার: '+(q.review.note||''));}
+        const kind=P.kindOf(q);
+        if(kind==='mcq'){ if(!q.text) E(t+'প্রশ্নের লেখা নেই'); const ks=Object.keys(q.options); if(ks.length<2) E(t+'অপশন কম'); if(!q.answer) W(t+'সঠিক উত্তর দেওয়া নেই'); else if(!ks.includes(q.answer)) E(t+"answer '"+q.answer+"' অপশনের মধ্যে নেই"); if(!(+q.marks>0)) W(t+'নম্বর নেই'); if(!DIFF.includes(q.difficulty||'unrated')) E(t+'difficulty ভুল'); }
+        else if(kind==='cq'){ if(!q.stimulus||!q.stimulus.text) W(t+'উদ্দীপক নেই'); if(q.parts.length!==4) W(t+'অংশ ৪টি নয় ('+q.parts.length+')'); const ids=new Set(); q.parts.forEach(p=>{ if(!p.id) E(t+'অংশের id নেই'); else if(seen[p.id]||ids.has(p.id)) E(t+'অংশের id দুইবার: '+p.id); else {ids.add(p.id);seen[p.id]=1;} if(!p.text) E(t+'অংশ '+p.label+': লেখা নেই'); if(!(+p.marks>0)) W(t+'অংশ '+p.label+': নম্বর নেই'); if(!p.modelAnswer) W(t+'অংশ '+p.label+': আদর্শ উত্তর নেই'); if(!DIFF.includes(p.difficulty||'unrated')) E(t+'অংশ '+p.label+': difficulty ভুল'); }); }
+        else { if(!q.text) E(t+'প্রশ্নের লেখা নেই'); if(!q.modelAnswer) W(t+'আদর্শ উত্তর নেই'); if(!(+q.marks>0)) W(t+'নম্বর নেই'); if(!DIFF.includes(q.difficulty||'unrated')) E(t+'difficulty ভুল'); }
+        [q,q.stimulus].concat(q.parts||[]).forEach(o=>o&&(o.images||[]).forEach(im=>{ /* image existence */ fetch('../'+im,{method:'HEAD'}).then(r=>{if(!r.ok) addLate(t+'ছবি পাওয়া যায়নি: '+im);}); }));
+      }
+      if(d.pattern){ const pt=d.pattern; (pt.sections||[]).forEach(sec=>{ if(types.length&&!types.includes(sec.questionType)) W(tag+"প্যাটার্ন: type '"+sec.questionType+"' questionTypes-এ নেই"); const avail=new Set(d.questions.filter(q=>q.type===sec.questionType).map(q=>q.id)).size; if(sec.count&&avail<sec.count) W(tag+`প্যাটার্ন '${sec.heading||sec.key}': ${sec.count}টি দরকার, প্রশ্নব্যাংকে আছে ${avail}টি`); }); if(pt.fullMarks==null) info.push(tag+'প্যাটার্নে fullMarks দেওয়া নেই (ঠিক আছে — প্রশ্ন থেকে যোগ হবে)'); }
+      else W(tag+'প্যাটার্ন ফাইল নেই');
+    }
+  }
+  let late=[]; function addLate(m){ late.push(m); render(); }
+  function render(){
+    const li=a=>a.map(x=>'<li>'+P.esc(x)+'</li>').join('');
+    const all=errors.concat(late);
+    out.innerHTML=`<div class="notice ${all.length?'bad':'good'}"><b>${all.length?all.length+'টি ভুল পাওয়া গেছে':'কোনো ভুল পাওয়া যায়নি ✔'}</b> — ${nsub}টি বিষয়, ${nq}টি প্রশ্ন, ${review}টি "যাচাই দরকার"</div>`+(all.length?'<h3>ভুল (ঠিক করতে হবে)</h3><ul>'+li(all)+'</ul>':'')+(warns.length?'<h3>সতর্কতা</h3><ul>'+li(warns)+'</ul>':'')+(info.length?'<h3>তথ্য</h3><ul>'+li(info)+'</ul>':'');
+  }
+  render(); setTimeout(render,1500);
+})();
+</script></body></html>

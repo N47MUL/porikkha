@@ -74,14 +74,14 @@
   function addUnit(uid) {
     const u = T.units.find((x) => x.uid === uid); if (!u) return; const e = P.unitEntry(u);
     if (T.replacing) { const { si, ei } = T.replacing; e.marks = null; T.paper.sections[si].entries[ei] = e; T.replacing = null; T.f.type = ''; }
-    else { const sec = T.paper.sections[T.active]; if (sec.marksEach && u.kind !== 'cq') e.marks = sec.marksEach; sec.entries.push(e); }
+    else { const sec = T.paper.sections[T.active]; if (sec.marksEach && u.kind !== 'cq' && !P.FIXED_MARK_TYPES.includes(u.q.type)) e.marks = sec.marksEach; sec.entries.push(e); }
     save(); renderBuild();
   }
   function fill(si) {
     const s = T.paper.sections[si]; const used = new Set(P.paperEntries(T.paper).map((e) => e.q)); s.entries.forEach((e) => used.delete(e.q)); s.entries = [];
     const pool = P.filterUnits(T.units, { chapters: T.chapters, types: [s.questionType] });
     const r = P.draw(pool, s.count, T.mix, used);
-    r.picked.forEach((u) => { const e = P.unitEntry(u); if (s.marksEach) e.marks = s.marksEach; s.entries.push(e); });
+    r.picked.forEach((u) => { const e = P.unitEntry(u); if (s.marksEach && !P.FIXED_MARK_TYPES.includes(u.q.type)) e.marks = s.marksEach; s.entries.push(e); });
     if (r.shortage) P.toast(P.T(`প্রশ্নব্যাংকে ${P.n(r.shortage)}টি প্রশ্ন কম পড়ল (কঠিনতা নির্ধারিত প্রশ্ন থেকে)`, `${r.shortage} short in the bank (rated questions only)`));
     save(); renderBuild();
   }

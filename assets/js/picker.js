@@ -1,5 +1,6 @@
 /* Question units, filters, random drawing, shortage warnings */
 (function (P) {
+  P.FIXED_MARK_TYPES = ['mcq', 'gyan', 'onudhabon']; // marks come from the question bank, never overridden
   P.kindOf = (q) => (q.parts ? 'cq' : q.options ? 'mcq' : 'written');
   P.uid = (e) => e.q + (e.part ? '#' + e.part : '');
   P.cqMarks = (q) => q.parts.reduce((s, p) => s + (+p.marks || 0), 0);

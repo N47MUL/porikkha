@@ -10,7 +10,7 @@
   const STEP_C = ['#0EA5E9', '#2563EB', '#4F46E5', '#0891B2', '#0C3A66'];
   const stepsBar = () => `<div class="steps">${STEPS.map((s, i) => `<span style="--c:${STEP_C[i]}" class="${i + 1 === S.step ? 'on' : i + 1 < S.step ? 'done' : ''}"${i + 1 === S.step ? ' aria-current="step"' : ''}>${P.icon(i + 1 < S.step ? 'check' : STEP_IC[i])}<span class="lbl">${P.n(i + 1)}. ${s}</span></span>`).join('')}</div>`;
   const typeKeys = () => { const set = new Set(); P.filterUnits(S.units, { chapters: S.chapters }).forEach((u) => set.add(u.typeKey)); return Array.from(set); };
-  const FIXED = ['mcq', 'gyan', 'onudhabon']; // marks are fixed in the question bank, no marks box
+  const FIXED = P.FIXED_MARK_TYPES; // marks are fixed in the question bank, no marks box
   const order = (k) => (k === 'mcq' ? 0 : k === 'gyan' ? 0.1 : k === 'onudhabon' ? 0.2 : k === 'cq' ? 1 : k.startsWith('cq:') ? 2 : 3);
 
   // difficulty filter for a pool of units

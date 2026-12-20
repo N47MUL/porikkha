@@ -240,6 +240,88 @@
               "file": "data/questions/class-6/bgs/ch-08.json"
             }
           ]
+        },
+        {
+          "id": "science",
+          "name": "বিজ্ঞান",
+          "pattern": "data/patterns/class-6-science.json",
+          "questionTypes": {
+            "mcq": "বহুনির্বাচনি",
+            "onudhabon": "অনুধাবনমূলক",
+            "cq": "সৃজনশীল"
+          },
+          "chapters": [
+            {
+              "id": "ch-01",
+              "name": "বৈজ্ঞানিক প্রক্রিয়া ও পরিমাপ",
+              "file": "data/questions/class-6/science/ch-01.json"
+            },
+            {
+              "id": "ch-02",
+              "name": "জীবজগৎ",
+              "file": "data/questions/class-6/science/ch-02.json"
+            },
+            {
+              "id": "ch-03",
+              "name": "উদ্ভিদ ও প্রাণীর কোষীয় সংগঠন",
+              "file": "data/questions/class-6/science/ch-03.json"
+            },
+            {
+              "id": "ch-04",
+              "name": "উদ্ভিদের বাহ্যিক বৈশিষ্ট্য",
+              "file": "data/questions/class-6/science/ch-04.json"
+            },
+            {
+              "id": "ch-05",
+              "name": "সালোকসংশ্লেষণ",
+              "file": "data/questions/class-6/science/ch-05.json"
+            },
+            {
+              "id": "ch-06",
+              "name": "সংবেদী অঙ্গ",
+              "file": "data/questions/class-6/science/ch-06.json"
+            },
+            {
+              "id": "ch-07",
+              "name": "পদার্থের বৈশিষ্ট্য এবং বাহ্যিক প্রভাব",
+              "file": "data/questions/class-6/science/ch-07.json"
+            },
+            {
+              "id": "ch-08",
+              "name": "মিশ্রণ",
+              "file": "data/questions/class-6/science/ch-08.json"
+            },
+            {
+              "id": "ch-09",
+              "name": "আলোর ঘটনা",
+              "file": "data/questions/class-6/science/ch-09.json"
+            },
+            {
+              "id": "ch-10",
+              "name": "গতি",
+              "file": "data/questions/class-6/science/ch-10.json"
+            },
+            {
+              "id": "ch-11",
+              "name": "বল এবং সরল যন্ত্র",
+              "file": "data/questions/class-6/science/ch-11.json"
+            },
+            {
+              "id": "ch-12",
+              "name": "পৃথিবীর উৎপত্তি ও গঠন",
+              "file": "data/questions/class-6/science/ch-12.json"
+            },
+            {
+              "id": "ch-13",
+              "name": "খাদ্য ও পুষ্টি",
+              "file": "data/questions/class-6/science/ch-13.json"
+            },
+            {
+              "id": "ch-14",
+              "name": "পরিবেশের ভারসাম্য এবং আমাদের জীবন",
+              "file": "data/questions/class-6/science/ch-14.json"
+            }
+          ]
         }
       ]
     },

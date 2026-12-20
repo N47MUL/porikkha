@@ -19,7 +19,7 @@
     const c = T.classId ? P.getClass(cat, T.classId) : null, subs = c ? c.subjects : [];
     let h = `<div class="card"><h2>${P.T('১. পরীক্ষার তথ্য', 'Step 1 — Exam details')}</h2><div class="grid2"><div><label class="f">${P.T('শ্রেণি', 'Class')}</label><select id="cls"><option value="">—</option>${cat.classes.map((x) => `<option value="${x.id}" ${T.classId == x.id ? 'selected' : ''}>${P.esc(x.name)}</option>`).join('')}</select>
       <label class="f">${P.T('বিষয়', 'Subject')}</label><select id="sub"><option value="">—</option>${subs.map((s) => `<option value="${s.id}" ${T.subjectId === s.id ? 'selected' : ''}>${P.esc(s.name)}${s.demo ? ' (DEMO)' : ''}</option>`).join('')}</select>${c && !subs.length ? `<div class="notice warn">${P.T('এই শ্রেণির কোনো বিষয় এখনো যোগ করা হয়নি।', 'No subjects added for this class yet.')}</div>` : ''}</div>`;
-    h += `<div>${T.data ? `<label class="f">${P.T('অধ্যায় (এক বা একাধিক)', 'Chapters (one or more)')}</label><div class="chips">${T.data.subject.chapters.map((ch) => `<label class="chip ${T.chapters.includes(ch.id) ? 'on' : ''}"><input type="checkbox" data-ch="${ch.id}" ${T.chapters.includes(ch.id) ? 'checked' : ''}> ${P.esc(ch.name)}</label>`).join('')}</div><div class="row" style="margin-top:6px"><button class="btn ghost sm" data-allch="1">${P.T('সব', 'All')}</button><button class="btn ghost sm" data-allch="0">${P.T('বাদ দাও', 'None')}</button></div>` : `<p class="muted">${P.T('আগে শ্রেণি ও বিষয় বাছাই করো।', 'Choose class and subject first.')}</p>`}</div></div></div>`;
+    h += `<div>${T.data ? `<label class="f">${P.T('অধ্যায় (এক বা একাধিক)', 'Chapters (one or more)')}</label>${P.chapterPickerHTML(T.data.subject.chapters, (ch) => `<label class="chip ${T.chapters.includes(ch.id) ? 'on' : ''}"><input type="checkbox" data-ch="${ch.id}" ${T.chapters.includes(ch.id) ? 'checked' : ''}> ${P.esc(ch.name)}</label>`)}<div class="row" style="margin-top:6px"><button class="btn ghost sm" data-allch="1">${P.T('সব', 'All')}</button><button class="btn ghost sm" data-allch="0">${P.T('বাদ দাও', 'None')}</button></div>` : `<p class="muted">${P.T('আগে শ্রেণি ও বিষয় বাছাই করো।', 'Choose class and subject first.')}</p>`}</div></div></div>`;
     if (T.data) {
       const pp = T.data.pattern;
       h += `<div class="card"><h2>${P.T('২. প্রশ্নপত্রের কাঠামো', 'Step 2 — Paper structure')}</h2>`;
@@ -89,7 +89,7 @@
 
   root.addEventListener('click', async (e) => {
     const b = e.target.closest('button'); if (!b) return; const d = b.dataset;
-    if (d.allch) { T.chapters = d.allch === '1' ? T.data.subject.chapters.map((c) => c.id) : []; renderSetup(); }
+    if (d.allch) { T.chapters = P.applyAllch(T.chapters, T.data.subject.chapters, d.allch, d.grp || ''); renderSetup(); }
     else if (b.id === 'startBuild') { T.paper = T.usePattern && T.data.pattern ? Object.assign(blankPaper(), P.paperFromPattern(T.data.pattern)) : blankPaper(); T.active = 0; T.stage = 'build'; save(); renderBuild(); window.scrollTo(0, 0); }
     else if (b.id === 'resume') { const dr = P.store.paper(); T.classId = dr.classId; T.subjectId = dr.subjectId; await loadSubject(dr.classId, dr.subjectId); T.chapters = dr.chapters; T.paper = Object.assign(blankPaper(), dr.paper); T.active = dr.active || 0; T.stage = 'build'; renderBuild(); }
     else if (b.id === 'dropdraft') { P.store.clearPaper(); renderSetup(); }

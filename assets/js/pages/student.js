@@ -39,7 +39,7 @@
       h += `<h2>${P.T('২. বিষয় বাছাই করো', 'Step 2 — Choose a subject')}</h2>`;
       h += c.subjects.length ? `<div class="chips">${c.subjects.map((s) => `<button class="chip ${S.subjectId === s.id ? 'on' : ''}" data-subject="${s.id}">${P.esc(s.name)}${s.demo ? ' <span class="badge demo">DEMO</span>' : ''}</button>`).join('')}</div>` : `<div class="notice warn">${P.T('এই শ্রেণির কোনো বিষয় এখনো যোগ করা হয়নি।', 'No subjects have been added for this class yet.')}</div>`;
     } else if (S.step === 3) {
-      h += `<h2>${P.T('৩. অধ্যায় বাছাই করো', 'Step 3 — Choose chapters')}</h2><div class="row" style="margin-bottom:8px"><button class="btn ghost sm" data-allch="1">${P.T('সব অধ্যায়', 'All chapters')}</button><button class="btn ghost sm" data-allch="0">${P.T('সব বাদ দাও', 'Clear')}</button></div><div class="chips">${S.data.subject.chapters.map((ch) => { const n = S.units.filter((u) => u.chapter === ch.id && u.part === null).length; return `<label class="chip ${S.chapters.includes(ch.id) ? 'on' : ''}"><input type="checkbox" data-ch="${ch.id}" ${S.chapters.includes(ch.id) ? 'checked' : ''}> ${P.esc(ch.name)} <span class="muted small">(${P.n(n)})</span></label>`; }).join('')}</div>`;
+      h += `<h2>${P.T('৩. অধ্যায় বাছাই করো', 'Step 3 — Choose chapters')}</h2><div class="row" style="margin-bottom:8px"><button class="btn ghost sm" data-allch="1">${P.T('সব অধ্যায়', 'All chapters')}</button><button class="btn ghost sm" data-allch="0">${P.T('সব বাদ দাও', 'Clear')}</button></div>${P.chapterPickerHTML(S.data.subject.chapters, (ch) => { const n = S.units.filter((u) => u.chapter === ch.id && u.part === null).length; return `<label class="chip ${S.chapters.includes(ch.id) ? 'on' : ''}"><input type="checkbox" data-ch="${ch.id}" ${S.chapters.includes(ch.id) ? 'checked' : ''}> ${P.esc(ch.name)} <span class="muted small">(${P.n(n)})</span></label>`; })}</div>`;
       if (S.data.problems.length) h += `<div class="notice warn">${S.data.problems.map(P.esc).join('<br>')}</div>`;
     } else if (S.step === 4) {
       const keys = typeKeys().sort((a, b) => order(a) - order(b));
@@ -64,7 +64,7 @@
     const b = e.target.closest('button'); if (!b) return;
     if (b.dataset.class) { S.classId = +b.dataset.class || b.dataset.class; S.subjectId = null; S.step = 2; render(); }
     else if (b.dataset.subject) { S.subjectId = b.dataset.subject; root.innerHTML = '<p>…</p>'; try { S.data = await P.loadSubject(S.classId, S.subjectId); } catch (err) { root.innerHTML = `<div class="notice bad">${P.esc(err.message)}</div>`; return; } S.units = P.makeUnits(S.data.questions); S.chapters = S.data.subject.chapters.map((c) => c.id); S.counts = {}; S.marksEach = {}; S.step = 3; if (S.data.subject.demo) P.demoBanner(); render(); }
-    else if (b.dataset.allch) { S.chapters = b.dataset.allch === '1' ? S.data.subject.chapters.map((c) => c.id) : []; render(); }
+    else if (b.dataset.allch) { S.chapters = P.applyAllch(S.chapters, S.data.subject.chapters, b.dataset.allch, b.dataset.grp || ''); render(); }
     else if (b.dataset.pattern) { S.counts = {}; S.marksEach = {}; S.data.pattern.sections.forEach((s) => { S.counts[s.questionType] = (S.counts[s.questionType] || 0) + (s.attempt || s.count || 0); }); if (S.data.pattern.durationMinutes) S.duration = S.data.pattern.durationMinutes; S.usePattern = true; S.title = S.title || S.data.pattern.title || ''; render(); }
     else if (b.dataset.nav) { S.step += +b.dataset.nav; render(); }
     else if (b.id === 'start') start();

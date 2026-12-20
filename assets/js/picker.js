@@ -1,6 +1,24 @@
 /* Question units, filters, random drawing, shortage warnings */
 (function (P) {
   P.FIXED_MARK_TYPES = ['mcq', 'gyan', 'onudhabon', 'short']; // marks come from the question bank, never overridden
+  // ---- chapter selection split by genre (গদ্য / পদ্য / আনন্দপাঠ); one plain list if the subject has no genres
+  const GENRES = { goddo: ['গদ্য', 'Prose'], poddo: ['পদ্য', 'Poetry'], anondopath: ['আনন্দপাঠ', 'Ananda path'] };
+  P.chapterGroups = function (chapters) {
+    if (!chapters.some((c) => GENRES[c.genre])) return [{ key: '', title: null, list: chapters }];
+    const groups = [];
+    Object.keys(GENRES).forEach((k) => { const list = chapters.filter((c) => c.genre === k); if (list.length) groups.push({ key: k, title: P.T(GENRES[k][0], GENRES[k][1]), list }); });
+    const rest = chapters.filter((c) => !GENRES[c.genre]); if (rest.length) groups.push({ key: '_other', title: P.T('অন্যান্য', 'Other'), list: rest });
+    return groups;
+  };
+  P.chapterPickerHTML = function (chapters, chip) {
+    return P.chapterGroups(chapters).map((g) => (g.title === null ? `<div class="chips">${g.list.map(chip).join('')}</div>`
+      : `<div class="chgrp" style="margin:10px 0 14px"><div class="row" style="margin-bottom:6px;align-items:center"><b>${P.esc(g.title)}</b><button class="btn ghost sm" data-allch="1" data-grp="${g.key}">${P.T('সব', 'All')}</button><button class="btn ghost sm" data-allch="0" data-grp="${g.key}">${P.T('বাদ দাও', 'None')}</button></div><div class="chips">${g.list.map(chip).join('')}</div></div>`)).join('');
+  };
+  // all / none, for the whole subject or for one group (grp)
+  P.applyAllch = function (selected, chapters, allch, grp) {
+    const ids = (grp ? P.chapterGroups(chapters).filter((g) => g.key === grp).flatMap((g) => g.list) : chapters).map((c) => c.id);
+    return allch === '1' ? Array.from(new Set(selected.concat(ids))) : selected.filter((id) => !ids.includes(id));
+  };
   P.kindOf = (q) => (q.parts ? 'cq' : q.options ? 'mcq' : 'written');
   P.uid = (e) => e.q + (e.part ? '#' + e.part : '');
   P.cqMarks = (q) => q.parts.reduce((s, p) => s + (+p.marks || 0), 0);

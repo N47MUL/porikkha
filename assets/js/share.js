@@ -28,8 +28,37 @@
     return JSON.parse(unb64(m[1]));
   };
   // ---- teacher paper link
-  P.encodePaperLink = function (o) { return b64(JSON.stringify(o)); };
-  P.decodePaperLink = (s) => JSON.parse(unb64(s));
+  // v2: question ids are stored as [prefix-index, number] (the long common prefix is listed once), parts as 0-3.
+  // Old v1 links (plain JSON) still open.
+  const PARTS = 'কখগঘ';
+  P.encodePaperLink = function (o) {
+    const pre = [], idx = {};
+    const enc = (e) => {
+      const m = /^(.*?)(\d+)$/.exec(e[0]);
+      let r;
+      if (m) { const key = m[1] + '|' + m[2].length; if (!(key in idx)) { idx[key] = pre.length; pre.push([m[1], m[2].length]); } r = [idx[key], parseInt(m[2], 10)]; } else r = [e[0]];
+      const pi = e[1] == null ? null : PARTS.indexOf(e[1]) >= 0 ? PARTS.indexOf(e[1]) : e[1];
+      r.push(pi, e[2] == null ? null : e[2]);
+      while (r.length > 2 && r[r.length - 1] === null) r.pop();
+      return r;
+    };
+    // each entry becomes a short token "pi:num36[:part[:marks]]" (or "~id" for ids with no trailing number), tokens joined by ","
+    const tok = (e) => { const r = enc(e); const f = (x) => (x === null ? '' : String(x)); return typeof r[0] === 'string' ? '~' + [r[0]].concat(r.slice(1).map(f)).join(':') : [r[0].toString(36), r[1].toString(36)].concat(r.slice(2).map(f)).join(':'); };
+    const sec = o.sec.map((s) => ({ h: s.h, e: s.e.map(tok).join(',') }));
+    return b64(JSON.stringify({ v: 2, c: o.c, s: o.s, t: o.t, i: o.i, d: o.d, g: o.g, p: pre, sec }));
+  };
+  P.decodePaperLink = function (str) {
+    const o = JSON.parse(unb64(str));
+    if (o.v !== 2) return o;
+    const untok = (t) => { const a = t.split(':'); if (t[0] === '~') { a[0] = a[0].slice(1); return a.map((x, i) => (i === 0 ? x : x === '' ? null : /^\d+$/.test(x) ? +x : x)); } return [parseInt(a[0], 36), parseInt(a[1], 36)].concat(a.slice(2).map((x) => (x === '' ? null : /^\d+(\.\d+)?$/.test(x) ? +x : x))); };
+    const dec = (e) => {
+      const str = typeof e[0] === 'string';
+      const q = str ? e[0] : o.p[e[0]][0] + String(e[1]).padStart(o.p[e[0]][1], '0');
+      const r = e.slice(str ? 1 : 2), part = r[0] == null ? null : typeof r[0] === 'number' ? PARTS[r[0]] : r[0];
+      return [q, part, r[1] == null ? null : r[1]];
+    };
+    return { v: 1, c: o.c, s: o.s, t: o.t, i: o.i, d: o.d, g: o.g, sec: o.sec.map((s) => ({ h: s.h, e: (s.e ? s.e.split(',') : []).map((t) => dec(untok(t))) })) };
+  };
   // ---- copy / share
   P.copy = async function (text) {
     try { await navigator.clipboard.writeText(text); } catch (e) { const t = document.createElement('textarea'); t.value = text; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); } catch (e2) {} t.remove(); }

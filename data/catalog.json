@@ -187,6 +187,59 @@
               "file": "data/questions/class-6/bangla-1/ch-28.json"
             }
           ]
+        },
+        {
+          "id": "bgs",
+          "name": "বাংলাদেশ ও বিশ্বপরিচয়",
+          "pattern": "data/patterns/class-6-bgs.json",
+          "questionTypes": {
+            "mcq": "বহুনির্বাচনি",
+            "gyan": "জ্ঞানমূলক",
+            "onudhabon": "অনুধাবনমূলক",
+            "cq": "সৃজনশীল"
+          },
+          "chapters": [
+            {
+              "id": "ch-01",
+              "name": "সমাজ বিবর্তনের ইতিহাস",
+              "file": "data/questions/class-6/bgs/ch-01.json"
+            },
+            {
+              "id": "ch-02",
+              "name": "বাংলাদেশের ইতিহাস",
+              "file": "data/questions/class-6/bgs/ch-02.json"
+            },
+            {
+              "id": "ch-03",
+              "name": "বাংলাদেশের সংস্কৃতি ও সমাজ",
+              "file": "data/questions/class-6/bgs/ch-03.json"
+            },
+            {
+              "id": "ch-04",
+              "name": "বাংলাদেশের অর্থনীতি",
+              "file": "data/questions/class-6/bgs/ch-04.json"
+            },
+            {
+              "id": "ch-05",
+              "name": "বাংলাদেশ ও বাংলাদেশের নাগরিক",
+              "file": "data/questions/class-6/bgs/ch-05.json"
+            },
+            {
+              "id": "ch-06",
+              "name": "বাংলাদেশের পরিবেশ",
+              "file": "data/questions/class-6/bgs/ch-06.json"
+            },
+            {
+              "id": "ch-07",
+              "name": "শিশুর বেড়ে ওঠা ও প্রতিবন্ধকতা: সামাজিকীকরণ",
+              "file": "data/questions/class-6/bgs/ch-07.json"
+            },
+            {
+              "id": "ch-08",
+              "name": "বাংলাদেশ ও আঞ্চলিক সহযোগিতা",
+              "file": "data/questions/class-6/bgs/ch-08.json"
+            }
+          ]
         }
       ]
     },

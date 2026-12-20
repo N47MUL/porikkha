@@ -1,0 +1,35 @@
+{
+  "patternId": "class-6-bgs-v1",
+  "class": 6,
+  "subject": "bgs",
+  "title": "ষষ্ঠ শ্রেণি — বাংলাদেশ ও বিশ্বপরিচয়",
+  "fullMarks": 100,
+  "durationMinutes": null,
+  "source": "এনসিটিবি প্রচলিত নম্বর বিভাজন (বহুনির্বাচনি ৩০ + সৃজনশীল ৭০)",
+  "note": "rules ক্ষেত্রটি শুধু নোট; ইঞ্জিন এখনো যাচাই করে না।",
+  "sections": [
+    {
+      "key": "objective",
+      "heading": "ক-বিভাগ: বহুনির্বাচনি",
+      "questionType": "mcq",
+      "count": 30,
+      "marksEach": 1,
+      "instructions": "সঠিক উত্তরটি বেছে নাও।",
+      "rules": [
+        "মোট ৩০টি বহুনির্বাচনি প্রশ্ন, প্রতিটি ১ নম্বর"
+      ]
+    },
+    {
+      "key": "creative",
+      "heading": "খ-বিভাগ: সৃজনশীল প্রশ্ন",
+      "questionType": "cq",
+      "count": 11,
+      "attempt": 7,
+      "marksEach": 10,
+      "instructions": "১১টির মধ্যে যেকোনো ৭টির উত্তর দাও। (ক=১, খ=২, গ=৩, ঘ=৪ নম্বর)",
+      "rules": [
+        "প্রতিটি প্রশ্নের নম্বর বিভাজন: ক=১, খ=২, গ=৩, ঘ=৪, মোট ১০"
+      ]
+    }
+  ]
+}

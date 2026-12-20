@@ -1,31 +1,74 @@
 {
   "version": 1,
-  "note": "এই ফাইলে শ্রেণি → বিষয় → অধ্যায়ের তালিকা থাকে। শুধু ষষ্ঠ শ্রেণির 'ডেমো' বিষয়টি পরীক্ষামূলক; আসল উপাদান যোগ করার সময় এটি মুছে দিন।",
+  "note": "এই ফাইলে শ্রেণি → বিষয় → অধ্যায়ের তালিকা থাকে।",
   "classes": [
     {
       "id": 6,
       "name": "ষষ্ঠ শ্রেণি",
       "subjects": [
         {
-          "id": "demo",
-          "name": "ডেমো বিষয় (শুধু পরীক্ষার জন্য)",
-          "demo": true,
-          "pattern": "data/patterns/class-6-demo.json",
+          "id": "bangla-1",
+          "name": "বাংলা ১ম পত্র",
+          "pattern": "data/patterns/class-6-bangla-1.json",
           "questionTypes": {
-            "mcq": "বহুনির্বাচনি প্রশ্ন",
-            "cq": "সৃজনশীল প্রশ্ন",
-            "short": "সংক্ষিপ্ত উত্তর প্রশ্ন"
+            "mcq": "বহুনির্বাচনি",
+            "cq": "সৃজনশীল",
+            "short": "বর্ণনামূলক"
           },
           "chapters": [
             {
               "id": "ch-01",
-              "name": "[ডেমো] প্রথম অধ্যায়",
-              "file": "data/questions/class-6/demo/ch-01.json"
+              "name": "সততার পুরস্কার",
+              "genre": "goddo",
+              "file": "data/questions/class-6/bangla-1/ch-01.json"
             },
             {
               "id": "ch-02",
-              "name": "[ডেমো] দ্বিতীয় অধ্যায়",
-              "file": "data/questions/class-6/demo/ch-02.json"
+              "name": "মিনু",
+              "genre": "goddo",
+              "file": "data/questions/class-6/bangla-1/ch-02.json"
+            },
+            {
+              "id": "ch-03",
+              "name": "নীল নদ আর পিরামিডের দেশ",
+              "genre": "goddo",
+              "file": "data/questions/class-6/bangla-1/ch-03.json"
+            },
+            {
+              "id": "ch-04",
+              "name": "তোলপাড়",
+              "genre": "goddo",
+              "file": "data/questions/class-6/bangla-1/ch-04.json"
+            },
+            {
+              "id": "ch-05",
+              "name": "আকাশ",
+              "genre": "goddo",
+              "file": "data/questions/class-6/bangla-1/ch-05.json"
+            },
+            {
+              "id": "ch-06",
+              "name": "মাদার তেরেসা",
+              "genre": "goddo",
+              "file": "data/questions/class-6/bangla-1/ch-06.json"
+            },
+            {
+              "id": "ch-07",
+              "name": "আমাদের লোকশিল্প",
+              "genre": "goddo",
+              "file": "data/questions/class-6/bangla-1/ch-07.json"
+            },
+            {
+              "id": "ch-08",
+              "name": "কত কাল ধরে",
+              "genre": "goddo",
+              "file": "data/questions/class-6/bangla-1/ch-08.json"
+            },
+            {
+              "id": "ch-09",
+              "name": "কার্টুন, ব্যঙ্গচিত্র ও পোস্টারের ভাষা",
+              "genre": "goddo",
+              "file": "data/questions/class-6/bangla-1/ch-09.json"
             }
           ]
         }

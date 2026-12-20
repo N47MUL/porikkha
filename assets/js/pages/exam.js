@@ -45,7 +45,7 @@
       else if (r.kind === 'mcq') {
         h += `<div style="margin:10px 0">${P.blockHTML(r.q)}</div>` + P.optionKeys(r.q).map((k) => `<button class="opt ${ans === k ? 'sel' : ''}" data-opt="${P.esc(k)}"><span class="k">(${P.esc(k)})</span><span>${P.math(r.q.options[k])}</span></button>`).join('') + (ans ? `<button class="btn ghost sm" id="clr">${P.T('উত্তর মুছো', 'Clear answer')}</button>` : '');
       } else {
-        if (r.kind === 'cq') { h += `<div class="stim">${P.blockHTML(r.q.stimulus)}</div>`; (r.part ? [r.part] : r.q.parts).forEach((p) => (h += `<div style="margin:8px 0"><b>${P.esc(p.label)}.</b> ${P.blockHTML(p)} <span class="badge">${P.fmt(p.marks)}</span></div>`)); }
+        if (r.kind === 'cq') { h += `<div class="stim">${P.blockHTML(r.q.stimulus)}</div>`; (r.part ? [r.part] : r.q.parts).forEach((p) => (h += `<div style="margin:8px 0;display:flex;gap:6px;align-items:baseline"><b>${P.esc(p.label)}.</b><span>${P.blockHTML(p)}</span></div>`)); }
         else h += `<div style="margin:10px 0">${P.blockHTML(r.q)}</div>`;
         h += `<label class="f">${P.T('তোমার উত্তর (ঐচ্ছিক — খাতায় লিখলে এখানে খালি রাখতে পারো)', 'Your answer (optional — leave empty if you write on paper)')}</label><textarea id="wans">${P.esc(ans || '')}</textarea><div class="muted small">${P.T('লিখিত উত্তর স্বয়ংক্রিয়ভাবে মূল্যায়ন হয় না; জমা দেওয়ার পর আদর্শ উত্তর দেখে নিজে নম্বর দিতে পারবে।', 'Written answers are not marked automatically; after submitting you can compare with the model answer and mark yourself.')}</div>`;
       }

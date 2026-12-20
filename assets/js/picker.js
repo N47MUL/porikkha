@@ -5,10 +5,25 @@
   P.uid = (e) => e.q + (e.part ? '#' + e.part : '');
   P.cqMarks = (q) => q.parts.reduce((s, p) => s + (+p.marks || 0), 0);
 
+  P.mixParts = function (q, m, data) {
+    const parts = q.parts.map((p) => { const o = m[p.label] && m[p.label] !== q.id ? data.byId[m[p.label]] : null; const bp = o && o.parts ? o.parts.find((x) => x.label === p.label) : null; return bp || p; });
+    return Object.assign({}, q, { parts });
+  };
+  // Shuffle ক and খ among the creative questions of the same chapter; গ and ঘ never move. entries: [{q, part, ...}] (whole creative questions only)
+  P.shuffleKaKha = function (entries, data) {
+    const by = {};
+    entries.forEach((e) => { const q = data.byId[e.q]; if (q && q.parts && !e.part) (by[q.chapter] = by[q.chapter] || []).push(e); });
+    const shuf = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+    Object.values(by).forEach((g) => {
+      if (g.length < 2) return;
+      ['ক', 'খ'].forEach((lab) => { const ids = shuf(g.map((e) => e.q)); g.forEach((e, i) => { (e.m = e.m || {})[lab] = ids[i]; }); });
+    });
+  };
   // Resolve an entry {q, part, marks} into everything a screen needs
   P.resolve = function (e, data) {
-    const q = data.byId[e.q]; if (!q) return null;
+    let q = data.byId[e.q]; if (!q) return null;
     const kind = P.kindOf(q);
+    if (e.m && q.parts) q = P.mixParts(q, e.m, data); // ক/খ borrowed from other creative questions (গ/ঘ stay with their own stimulus)
     const part = e.part ? (q.parts || []).find((p) => p.label === e.part) : null;
     let marks = e.marks != null ? +e.marks : part ? +part.marks || 0 : kind === 'cq' ? P.cqMarks(q) : +q.marks || 0;
     return { uid: P.uid(e), e, q, kind, part, marks, difficulty: part ? part.difficulty : P.unitDifficulty(q) };

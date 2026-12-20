@@ -322,6 +322,43 @@
               "file": "data/questions/class-6/science/ch-14.json"
             }
           ]
+        },
+        {
+          "id": "islam",
+          "name": "ইসলাম ও নৈতিক শিক্ষা",
+          "pattern": "data/patterns/class-6-islam.json",
+          "questionTypes": {
+            "mcq": "বহুনির্বাচনি",
+            "onudhabon": "অনুধাবনমূলক",
+            "cq": "সৃজনশীল"
+          },
+          "chapters": [
+            {
+              "id": "ch-01",
+              "name": "আকাইদ",
+              "file": "data/questions/class-6/islam/ch-01.json"
+            },
+            {
+              "id": "ch-02",
+              "name": "ইবাদত",
+              "file": "data/questions/class-6/islam/ch-02.json"
+            },
+            {
+              "id": "ch-03",
+              "name": "কুরআন ও হাদিস শিক্ষা",
+              "file": "data/questions/class-6/islam/ch-03.json"
+            },
+            {
+              "id": "ch-04",
+              "name": "আখলাক",
+              "file": "data/questions/class-6/islam/ch-04.json"
+            },
+            {
+              "id": "ch-05",
+              "name": "আদর্শ জীবনচরিত",
+              "file": "data/questions/class-6/islam/ch-05.json"
+            }
+          ]
         }
       ]
     },

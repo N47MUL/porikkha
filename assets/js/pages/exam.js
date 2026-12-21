@@ -89,16 +89,11 @@
       <div class="timer" id="timer" role="timer" aria-live="off">--:--</div>
       <button class="btn sm" id="submit">${P.T('জমা দাও', 'Submit')}</button>
     </div></div>
-    <main><div class="wrap exam-layout">
+    <main><div class="wrap exam-single">
       <div id="qWrap"></div>
-      <aside class="exam-nav card">
-        <div class="row" style="margin-bottom:6px"><b>${P.T('প্রশ্ন তালিকা', 'Questions')}</b><span class="spacer"></span><span class="small muted" id="navCount"></span></div>
-        <div class="nav-grid" id="nav"></div>
-        <p class="muted small" style="margin:10px 0 0">${P.T('ক্লিক করলেই সেই প্রশ্নে চলে যাবে। উত্তর স্বয়ংক্রিয়ভাবে সেভ হচ্ছে।', 'Click any number to jump. Answers save automatically.')}</p>
-      </aside>
     </div></main>`;
 
-    const qWrap = P.$('#qWrap'), nav = P.$('#nav'), progLbl = P.$('#progLbl'), progFill = P.$('#progFill'), navCount = P.$('#navCount'), modeBtn = P.$('#modeBtn');
+    const qWrap = P.$('#qWrap'), progLbl = P.$('#progLbl'), progFill = P.$('#progFill'), modeBtn = P.$('#modeBtn');
 
     function buildCardHTML(i) {
       const it = S.items[i], r = R[i], uid = P.uid(it.e), ans = S.answers[uid];
@@ -155,12 +150,6 @@
       const pct = R.length ? Math.round((done / R.length) * 100) : 0;
       progLbl.textContent = `${P.n(done)} / ${P.n(R.length)}`;
       progFill.style.width = pct + '%';
-      navCount.textContent = `${P.n(pct)}%`;
-      nav.innerHTML = S.items.map((it, i) => {
-        const has = String(S.answers[P.uid(it.e)] || '').trim().length > 0;
-        const cur = flashMode && i === S.current;
-        return `<button class="${has ? 'ans' : ''} ${cur ? 'cur' : ''}" data-go="${i}" aria-label="${P.T('প্রশ্ন', 'Question')} ${i + 1}">${P.n(i + 1)}</button>`;
-      }).join('');
     }
 
     function render() {
@@ -212,22 +201,6 @@
       if (e.target.classList.contains('wans')) {
         P.setAnswer(S, e.target.dataset.uid, e.target.value);
         updateProgress();
-      }
-    });
-
-    nav.addEventListener('click', (e) => {
-      const b = e.target.closest('[data-go]');
-      if (!b) return;
-      const gi = +b.dataset.go;
-      S.current = gi; P.store.saveSession(S);
-      if (flashMode) {
-        render(); window.scrollTo({ top: 0, behavior: 'smooth' });
-      } else {
-        const el = P.$('#qcard-' + gi);
-        if (el) {
-          el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-          el.classList.remove('q-flash'); void el.offsetWidth; el.classList.add('q-flash');
-        }
       }
     });
 

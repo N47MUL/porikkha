@@ -23,8 +23,7 @@
 }
 .timer.low{background:var(--bad-soft);color:var(--bad);border-color:var(--bad);animation:pulseWarn 1.4s infinite}
 
-.exam-layout{display:grid;gap:18px}
-@media(min-width:900px){.exam-layout{grid-template-columns:1fr 248px}.exam-nav{position:sticky;top:76px;align-self:start}}
+.exam-single{max-width:860px;margin:0 auto}
 
 .all-q-list{display:flex;flex-direction:column;gap:18px}
 

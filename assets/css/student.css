@@ -1,21 +1,82 @@
-/* Student-only screens: clean distraction-free exam layout */
+/* Student-only screens: clean minimal top bar, single-page scrollable exam, Times New Roman question typography */
 .exam-top{
   position:sticky;top:0;z-index:30;
-  background:rgba(255,255,255,.94);
+  background:rgba(255,255,255,.95);
   backdrop-filter:blur(10px);
   -webkit-backdrop-filter:blur(10px);
   border-bottom:2.5px dashed #38bdf8;
 }
-.exam-top .wrap{display:flex;gap:12px;align-items:center;padding-top:10px;padding-bottom:10px}
-.exam-top h1{font-size:1.06rem;margin:0;color:var(--ink)}
+.exam-top .wrap{display:flex;gap:10px;align-items:center;padding-top:9px;padding-bottom:9px;flex-wrap:wrap}
+
+.exam-prog{flex:1;min-width:120px;display:flex;align-items:center;gap:10px}
+.prog-lbl{font-weight:700;font-size:.92rem;color:var(--ink);white-space:nowrap;font-variant-numeric:tabular-nums}
+.prog-track{flex:1;height:11px;border-radius:999px;background:#e2e8f0;border:1.5px solid var(--stroke);overflow:hidden}
+.prog-track i{display:block;height:100%;background:linear-gradient(90deg,#0284c7,#38bdf8,#fde047);border-radius:999px;transition:width .28s var(--ease)}
+
 .timer{
-  font-weight:700;font-size:1.2rem;font-variant-numeric:tabular-nums;
-  padding:6px 16px;border-radius:999px;
-  background:var(--accent-soft);color:var(--accent);
-  border:1px solid color-mix(in srgb,var(--accent) 22%,transparent);
+  font-weight:700;font-size:1.05rem;font-variant-numeric:tabular-nums;
+  padding:6px 14px;border-radius:999px;
+  background:var(--accent-soft);color:var(--accent-dark);
+  border:2px solid var(--stroke);
+  box-shadow:2px 2px 0 var(--stroke);
+  white-space:nowrap;
 }
-.timer.low{background:var(--bad-soft);color:var(--bad);border-color:rgba(220,38,38,.28);animation:pulseWarn 1.4s infinite}
+.timer.low{background:var(--bad-soft);color:var(--bad);border-color:var(--bad);animation:pulseWarn 1.4s infinite}
+
 .exam-layout{display:grid;gap:18px}
-@media(min-width:900px){.exam-layout{grid-template-columns:1fr 276px}.exam-nav{position:sticky;top:88px;align-self:start}}
-.exam-q{font-size:1.08rem;line-height:1.72}
-.exam-q .qno{font-weight:700;color:var(--accent)}
+@media(min-width:900px){.exam-layout{grid-template-columns:1fr 248px}.exam-nav{position:sticky;top:76px;align-self:start}}
+
+.all-q-list{display:flex;flex-direction:column;gap:18px}
+
+/* Classic printed exam feel: Times New Roman with Bengali fallback */
+.exam-q{
+  font-family:"Times New Roman", Times, PBn, "Noto Serif Bengali", Georgia, serif;
+  font-size:1.09rem;
+  line-height:1.7;
+  scroll-margin-top:80px;
+  margin-bottom:0;
+}
+.q-meta-row{
+  font-family:PBn,"Noto Sans Bengali",system-ui,sans-serif;
+  display:flex;align-items:center;gap:8px;flex-wrap:wrap;
+  padding-bottom:10px;margin-bottom:12px;
+  border-bottom:2px dashed #cbd5e1;
+}
+.qno-pill{
+  font-weight:700;font-size:.9rem;color:#fff;
+  background:var(--accent);border:2px solid var(--stroke);
+  border-radius:999px;padding:2px 12px;
+  box-shadow:2px 2px 0 var(--stroke);
+}
+.q-sec-badge{background:#fef9c3;border-color:#eab308;color:#713f12}
+.q-mk-badge{background:#e0f2fe;border-color:#0284c7;color:#075985}
+
+.q-stem-bold{font-weight:700;margin:8px 0 12px;font-size:1.12rem;color:#0f172a}
+.q-passage{
+  background:#fffbeb;border-left:5px solid #0284c7;
+  border-top:1.5px solid #fde68a;border-right:1.5px solid #fde68a;border-bottom:1.5px solid #fde68a;
+  padding:13px 16px;border-radius:0 12px 12px 0;margin:8px 0 14px;
+}
+.q-passage-wrap{margin:6px 0 12px}
+
+.q-head-line{
+  font-weight:700;color:#0f172a;
+  margin:14px 0 6px;padding:6px 10px;
+  background:#f1f5f9;border-left:4px solid var(--accent);border-radius:0 8px 8px 0;
+  font-size:1.06rem;
+}
+.q-sub-line{font-weight:700;color:#1e293b;margin:10px 0 2px}
+.q-opt-line{padding-left:18px;color:#334155;margin:2px 0}
+.q-body-line{margin:3px 0;color:#1e293b}
+.q-gap{height:7px}
+
+.q-cq-part{display:flex;gap:8px;align-items:flex-start;margin:10px 0}
+.q-part-lbl{font-weight:700;color:var(--accent-dark);min-width:1.4em}
+.q-part-txt{flex:1;min-width:0;font-weight:700;color:#0f172a}
+
+.q-ans-lbl{font-family:PBn,"Noto Sans Bengali",system-ui,sans-serif;font-size:.88rem;color:var(--muted);margin-top:14px}
+.wans{font-family:"Times New Roman", Times, PBn, serif;font-size:1.02rem;min-height:92px}
+
+.flash-nav{margin-top:16px}
+.q-flash{animation:flashRing .8s ease}
+@keyframes flashRing{0%{box-shadow:0 0 0 6px rgba(253,224,71,.95),var(--pop-blue)}100%{box-shadow:var(--pop-blue)}}

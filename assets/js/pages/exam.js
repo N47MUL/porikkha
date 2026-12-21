@@ -1,4 +1,5 @@
-/* Exam screen: timer, navigation, auto-save, auto-submit. Also the start screen for a teacher's exam link. */
+/* Exam screen: clean all-in-one-page scrollable layout + optional Flashcard mode,
+   minimal floating top bar (no cluttered topic list), Times New Roman typography, auto-bold questions. */
 (async function () {
   P.shell('student', 'student'); document.body.classList.add('exam-mode');
   const root = P.$('#exam');
@@ -29,52 +30,186 @@
   try { data = await P.loadSubject(S.classId, S.subjectId); } catch (e) { return fail(P.esc(e.message)); }
   run();
 
+  // Format question text cleanly: bold instructions, bold numbered Qs (1..10, (i)..(viii), ক/খ/গ)
+  function fmtQText(raw) {
+    let html = P.math(raw || '');
+    const lines = html.split('<br>');
+    return lines.map((ln) => {
+      const t = ln.trim();
+      if (!t) return '<div class="q-gap"></div>';
+      // Bold main question prompts & numbered English/Bengali sections
+      if (/^(?:Read the (?:following|above|passage)|Choose the correct|\d{1,2}\.\s+[A-Z]|Write a (?:paragraph|dialogue|short)|Answer (?:any|the following)|Rearrange the|Transform the|Use appropriate|Fill in the|Identify the|Make (?:four|five)|Complete the|Summarize the)/i.test(t)) {
+        return `<div class="q-head-line">${t}</div>`;
+      }
+      // Bold roman sub-question stems (i)...(viii)
+      if (/^\((?:i|ii|iii|iv|v|vi|vii|viii)\)\s+/i.test(t)) {
+        return `<div class="q-sub-line">${t}</div>`;
+      }
+      // Clean inline option pairs (a) ... (b) ...
+      if (/^\([a-d]\)\s+/.test(t) && /\([b-d]\)\s+/.test(t)) {
+        return `<div class="q-opt-line">${t}</div>`;
+      }
+      return `<div class="q-body-line">${t}</div>`;
+    }).join('');
+  }
+
+  function renderRichBlock(o) {
+    if (!o) return '';
+    return `<div>${fmtQText(o.text)}</div>${(o.tables || []).map(P.tableHTML).join('')}${P.imgHTML(o.images)}`;
+  }
+
   function run() {
     if (S.demo) P.demoBanner();
-    const R = S.items.map((it) => P.resolve(it.e, data)); // may contain null
-    const total = R.reduce((a, r) => a + (r ? r.marks : 0), 0);
-    root.innerHTML = `<div class="exam-top"><div class="wrap"><div style="flex:1;min-width:0"><h1>${P.esc(S.title)}</h1><div class="muted small">${P.esc(S.className)} · ${P.esc(S.subjectName)}${S.chapters && S.chapters.length ? ' · ' + S.chapters.map(P.esc).join(', ') : ''} · ${P.T('মোট নম্বর', 'Total')} ${P.fmt(total)}</div></div><div class="timer" id="timer" role="timer" aria-live="off">--:--</div><button class="btn" id="submit">${P.T('জমা দাও', 'Submit')}</button></div></div>
-      <main><div class="wrap exam-layout"><div><div class="card exam-q" id="qbox"></div><div class="row"><button class="btn ghost" id="prev">${P.T('← আগের', '← Previous')}</button><span class="spacer"></span><button class="btn" id="next">${P.T('পরের →', 'Next →')}</button></div></div><aside class="exam-nav card"><b>${P.T('প্রশ্ন তালিকা', 'Questions')}</b><div class="nav-grid" id="nav" style="margin-top:8px"></div><p class="muted small" style="margin-top:10px">${P.T('উত্তর স্বয়ংক্রিয়ভাবে এই ব্রাউজারে সংরক্ষিত হচ্ছে।', 'Answers are saved automatically in this browser.')}</p></aside></div></main>`;
-    const qbox = P.$('#qbox'), nav = P.$('#nav');
+    const R = S.items.map((it) => P.resolve(it.e, data));
+    let flashMode = false;
     let finished = false;
 
-    function show() {
-      const i = S.current, it = S.items[i], r = R[i], uid = P.uid(it.e), ans = S.answers[uid];
-      let h = `<div class="row"><span class="qno">${P.T('প্রশ্ন', 'Question')} ${P.n(i + 1)} / ${P.n(R.length)}</span>${it.sec ? `<span class="badge">${P.esc(it.sec)}</span>` : ''}<span class="spacer"></span><span class="badge">${P.T('নম্বর', 'Marks')}: ${r ? P.fmt(r.marks) : '—'}</span></div>`;
-      if (!r) h += `<div class="notice warn">${P.T('এই প্রশ্নটি প্রশ্নব্যাংকে পাওয়া যায়নি।', 'This question is missing from the bank.')}</div>`;
-      else if (r.kind === 'mcq') {
-        h += `<div style="margin:10px 0">${P.blockHTML(r.q)}</div>` + P.optionKeys(r.q).map((k) => `<button class="opt ${ans === k ? 'sel' : ''}" data-opt="${P.esc(k)}"><span class="k">(${P.esc(k)})</span><span>${P.math(r.q.options[k])}</span></button>`).join('') + (ans ? `<button class="btn ghost sm" id="clr">${P.T('উত্তর মুছো', 'Clear answer')}</button>` : '');
+    // Minimal clean floating bar — NO cluttered "অনুশীলন পরীক্ষা" or wall-of-text topics!
+    root.innerHTML = `<div class="exam-top"><div class="wrap">
+      <div class="exam-prog">
+        <span class="prog-lbl" id="progLbl">0 / ${P.n(R.length)}</span>
+        <div class="prog-track"><i id="progFill" style="width:0%"></i></div>
+      </div>
+      <button class="hdr-btn" id="modeBtn" title="${P.T('সব প্রশ্ন বা ফ্ল্যাশকার্ড মোড', 'Toggle all questions / flashcard mode')}">${P.T('🗂️ ফ্ল্যাশকার্ড', '🗂️ Flashcard')}</button>
+      <div class="timer" id="timer" role="timer" aria-live="off">--:--</div>
+      <button class="btn sm" id="submit">${P.T('জমা দাও', 'Submit')}</button>
+    </div></div>
+    <main><div class="wrap exam-layout">
+      <div id="qWrap"></div>
+      <aside class="exam-nav card">
+        <div class="row" style="margin-bottom:6px"><b>${P.T('প্রশ্ন তালিকা', 'Questions')}</b><span class="spacer"></span><span class="small muted" id="navCount"></span></div>
+        <div class="nav-grid" id="nav"></div>
+        <p class="muted small" style="margin:10px 0 0">${P.T('ক্লিক করলেই সেই প্রশ্নে চলে যাবে। উত্তর স্বয়ংক্রিয়ভাবে সেভ হচ্ছে।', 'Click any number to jump. Answers save automatically.')}</p>
+      </aside>
+    </div></main>`;
+
+    const qWrap = P.$('#qWrap'), nav = P.$('#nav'), progLbl = P.$('#progLbl'), progFill = P.$('#progFill'), navCount = P.$('#navCount'), modeBtn = P.$('#modeBtn');
+
+    function buildCardHTML(i) {
+      const it = S.items[i], r = R[i], uid = P.uid(it.e), ans = S.answers[uid];
+      let h = `<article class="card exam-q" id="qcard-${i}" data-qi="${i}">
+        <div class="q-meta-row">
+          <span class="qno-pill">${P.T('প্রশ্ন', 'Q')} ${P.n(i + 1)} / ${P.n(R.length)}</span>
+          ${it.sec ? `<span class="badge q-sec-badge">${P.esc(it.sec)}</span>` : ''}
+          <span class="spacer"></span>
+          <span class="badge q-mk-badge">${P.T('নম্বর', 'Marks')}: ${r ? P.fmt(r.marks) : '—'}</span>
+        </div>`;
+      if (!r) {
+        h += `<div class="notice warn">${P.T('এই প্রশ্নটি প্রশ্নব্যাংকে পাওয়া যায়নি।', 'This question is missing from the bank.')}</div>`;
+      } else if (r.kind === 'mcq') {
+        h += `<div class="q-stem-bold">${P.blockHTML(r.q)}</div>` +
+          P.optionKeys(r.q).map((k) => `<button class="opt ${ans === k ? 'sel' : ''}" data-uid="${P.esc(uid)}" data-opt="${P.esc(k)}"><span class="k">(${P.esc(k)})</span><span>${P.math(r.q.options[k])}</span></button>`).join('') +
+          (ans ? `<button class="btn ghost sm" data-clr="${P.esc(uid)}" style="margin-top:4px">${P.T('উত্তর মুছো', 'Clear')}</button>` : '');
       } else {
-        if (r.kind === 'cq') { h += `<div class="stim">${P.blockHTML(r.q.stimulus)}</div>`; (r.part ? [r.part] : r.q.parts).forEach((p) => (h += `<div style="margin:8px 0;display:flex;gap:6px;align-items:baseline"><b>${P.esc(p.label)}.</b><span>${P.blockHTML(p)}</span></div>`)); }
-        else h += `<div style="margin:10px 0">${P.blockHTML(r.q)}</div>`;
-        h += `<label class="f">${P.T('তোমার উত্তর (ঐচ্ছিক — খাতায় লিখলে এখানে খালি রাখতে পারো)', 'Your answer (optional — leave empty if you write on paper)')}</label><textarea id="wans">${P.esc(ans || '')}</textarea><div class="muted small">${P.T('লিখিত উত্তর স্বয়ংক্রিয়ভাবে মূল্যায়ন হয় না; জমা দেওয়ার পর আদর্শ উত্তর দেখে নিজে নম্বর দিতে পারবে।', 'Written answers are not marked automatically; after submitting you can compare with the model answer and mark yourself.')}</div>`;
+        if (r.kind === 'cq') {
+          h += `<div class="stim q-passage">${renderRichBlock(r.q.stimulus)}</div>`;
+          (r.part ? [r.part] : r.q.parts).forEach((p) => {
+            h += `<div class="q-cq-part"><b class="q-part-lbl">${P.esc(p.label)}.</b><div class="q-part-txt">${renderRichBlock(p)}</div></div>`;
+          });
+        } else {
+          h += `<div class="q-passage-wrap">${renderRichBlock(r.q)}</div>`;
+        }
+        h += `<label class="f q-ans-lbl">${P.T('তোমার উত্তর (ঐচ্ছিক — খাতায় লিখলে খালি রাখো)', 'Your answer (optional)')}</label>
+          <textarea class="wans" data-uid="${P.esc(uid)}" placeholder="${P.T('এখানে উত্তর লিখতে পারো...', 'Type your answer here...')}">${P.esc(ans || '')}</textarea>`;
       }
-      qbox.innerHTML = h;
-      P.$('#prev').disabled = i === 0; P.$('#next').disabled = i === R.length - 1;
-      drawNav();
+      return h + `</article>`;
     }
-    function drawNav() { nav.innerHTML = S.items.map((it, i) => `<button class="${P.uid(it.e) in S.answers ? 'ans' : ''} ${i === S.current ? 'cur' : ''}" data-go="${i}" aria-label="${P.T('প্রশ্ন', 'Question')} ${i + 1}">${P.n(i + 1)}</button>`).join(''); }
-    qbox.addEventListener('click', (e) => {
-      const o = e.target.closest('[data-opt]'); if (o) { P.setAnswer(S, P.uid(S.items[S.current].e), o.dataset.opt); show(); return; }
-      if (e.target.id === 'clr') { P.setAnswer(S, P.uid(S.items[S.current].e), ''); show(); }
+
+    function updateProgress() {
+      const done = S.items.filter((it) => String(S.answers[P.uid(it.e)] || '').trim().length > 0).length;
+      const pct = R.length ? Math.round((done / R.length) * 100) : 0;
+      progLbl.textContent = `${P.n(done)} / ${P.n(R.length)}`;
+      progFill.style.width = pct + '%';
+      navCount.textContent = `${P.n(pct)}%`;
+      nav.innerHTML = S.items.map((it, i) => {
+        const has = String(S.answers[P.uid(it.e)] || '').trim().length > 0;
+        const cur = flashMode && i === S.current;
+        return `<button class="${has ? 'ans' : ''} ${cur ? 'cur' : ''}" data-go="${i}" aria-label="${P.T('প্রশ্ন', 'Question')} ${i + 1}">${P.n(i + 1)}</button>`;
+      }).join('');
+    }
+
+    function render() {
+      if (flashMode) {
+        qWrap.innerHTML = `<div class="flash-wrap">${buildCardHTML(S.current)}
+          <div class="row flash-nav">
+            <button class="btn ghost" id="prev" ${S.current === 0 ? 'disabled' : ''}>${P.T('← আগের', '← Prev')}</button>
+            <span class="spacer"></span>
+            <button class="btn" id="next" ${S.current === R.length - 1 ? 'disabled' : ''}>${P.T('পরের →', 'Next →')}</button>
+          </div></div>`;
+        modeBtn.textContent = P.T('📄 সব প্রশ্ন', '📄 All Qs');
+        P.$('#prev').onclick = () => { if (S.current > 0) { S.current--; P.store.saveSession(S); render(); window.scrollTo({ top: 0, behavior: 'smooth' }); } };
+        P.$('#next').onclick = () => { if (S.current < R.length - 1) { S.current++; P.store.saveSession(S); render(); window.scrollTo({ top: 0, behavior: 'smooth' }); } };
+      } else {
+        qWrap.innerHTML = `<div class="all-q-list">${R.map((_, i) => buildCardHTML(i)).join('')}</div>`;
+        modeBtn.textContent = P.T('🗂️ ফ্ল্যাশকার্ড', '🗂️ Flashcard');
+      }
+      updateProgress();
+    }
+
+    qWrap.addEventListener('click', (e) => {
+      const o = e.target.closest('[data-opt]');
+      if (o) {
+        const uid = o.dataset.uid, val = o.dataset.opt;
+        P.setAnswer(S, uid, val);
+        const card = o.closest('.exam-q');
+        card.querySelectorAll('.opt').forEach((b) => b.classList.toggle('sel', b.dataset.opt === val));
+        if (!card.querySelector('[data-clr]')) {
+          const btn = document.createElement('button');
+          btn.className = 'btn ghost sm'; btn.dataset.clr = uid; btn.style.marginTop = '4px';
+          btn.textContent = P.T('উত্তর মুছো', 'Clear');
+          card.appendChild(btn);
+        }
+        updateProgress();
+        return;
+      }
+      const c = e.target.closest('[data-clr]');
+      if (c) {
+        const uid = c.dataset.clr;
+        P.setAnswer(S, uid, '');
+        const card = c.closest('.exam-q');
+        card.querySelectorAll('.opt').forEach((b) => b.classList.remove('sel'));
+        c.remove();
+        updateProgress();
+      }
     });
-    qbox.addEventListener('input', (e) => { if (e.target.id === 'wans') { P.setAnswer(S, P.uid(S.items[S.current].e), e.target.value); drawNav(); } });
-    nav.addEventListener('click', (e) => { const b = e.target.closest('[data-go]'); if (b) { S.current = +b.dataset.go; P.store.saveSession(S); show(); } });
-    P.$('#prev').onclick = () => { if (S.current > 0) { S.current--; P.store.saveSession(S); show(); window.scrollTo(0, 0); } };
-    P.$('#next').onclick = () => { if (S.current < R.length - 1) { S.current++; P.store.saveSession(S); show(); window.scrollTo(0, 0); } };
+
+    qWrap.addEventListener('input', (e) => {
+      if (e.target.classList.contains('wans')) {
+        P.setAnswer(S, e.target.dataset.uid, e.target.value);
+        updateProgress();
+      }
+    });
+
+    nav.addEventListener('click', (e) => {
+      const b = e.target.closest('[data-go]');
+      if (!b) return;
+      const gi = +b.dataset.go;
+      S.current = gi; P.store.saveSession(S);
+      if (flashMode) {
+        render(); window.scrollTo({ top: 0, behavior: 'smooth' });
+      } else {
+        const el = P.$('#qcard-' + gi);
+        if (el) {
+          el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          el.classList.remove('q-flash'); void el.offsetWidth; el.classList.add('q-flash');
+        }
+      }
+    });
+
+    modeBtn.onclick = () => { flashMode = !flashMode; render(); window.scrollTo({ top: 0, behavior: 'smooth' }); };
 
     function finish(auto) {
       if (finished) return; finished = true; clearInterval(tick);
       const r = P.finishExam(S, data, auto); location.replace('result.html?id=' + encodeURIComponent(r.id) + (auto ? '&auto=1' : ''));
     }
     P.$('#submit').onclick = async () => {
-      const un = S.items.filter((it) => !(P.uid(it.e) in S.answers)).length;
+      const un = S.items.filter((it) => !String(S.answers[P.uid(it.e)] || '').trim()).length;
       const ok = await P.confirm(P.T('পরীক্ষা জমা দেবে?', 'Submit the exam?'), un ? P.T(`${P.n(un)}টি প্রশ্নের উত্তর দেওয়া হয়নি। জমা দিলে আর বদলানো যাবে না।`, `${un} question(s) are unanswered. You cannot change answers after submitting.`) : P.T('জমা দিলে আর উত্তর বদলানো যাবে না।', 'You cannot change answers after submitting.'), P.T('জমা দাও', 'Submit'), P.T('ফিরে যাও', 'Go back'));
       if (ok) finish(false);
     };
     const timer = P.$('#timer');
-    const tickFn = () => { const ms = P.remainingMs(S); timer.textContent = P.clock(ms); timer.classList.toggle('low', ms <= Math.min(300000, S.durationMin * 6000)); if (ms <= 0) finish(true); };
+    const tickFn = () => { const ms = P.remainingMs(S); timer.textContent = '⏱ ' + P.clock(ms); timer.classList.toggle('low', ms <= Math.min(300000, S.durationMin * 60000)); if (ms <= 0) finish(true); };
     const tick = setInterval(tickFn, 500); tickFn();
-    show();
+    render();
   }
 })();

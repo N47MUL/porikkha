@@ -1,33 +1,82 @@
 {
-  "patternId": "class-6-bangla-2-v1",
+  "patternId": "class-6-bangla-2-v3",
   "class": 6,
   "subject": "bangla-2",
   "title": "ষষ্ঠ শ্রেণি — বাংলা ২য় পত্র",
   "fullMarks": 50,
   "durationMinutes": null,
-  "source": "এনসিটিবি প্রচলিত নম্বর বিভাজন (ব্যাকরণ বহুনির্বাচনি + নির্মিতি)",
+  "source": "বহুনির্বাচনি (১৫) + নির্মিতি (অনুচ্ছেদ/অনুধাবন ৫, ভাব-সম্প্রসারণ ৫, সারাংশ/সারমর্ম ৫, চিঠি/আবেদনপত্র ৫, রচনা ১৫)",
   "note": "rules ক্ষেত্রটি শুধু নোট; ইঞ্জিন এখনো যাচাই করে না।",
   "sections": [
     {
       "key": "grammar",
-      "heading": "ক-বিভাগ: ব্যাকরণ (বহুনির্বাচনি)",
+      "heading": "বহুনির্বাচনি",
       "questionType": "mcq",
-      "count": 20,
+      "count": 15,
       "marksEach": 1,
       "instructions": "সঠিক উত্তরটি বেছে নাও।",
       "rules": [
-        "ব্যাকরণ অংশ থেকে ২০টি বহুনির্বাচনি প্রশ্ন"
+        "১৫টি বহুনির্বাচনি প্রশ্ন, প্রতিটি ১ নম্বর"
       ]
     },
     {
-      "key": "nirmiti",
-      "heading": "খ-বিভাগ: নির্মিতি / লিখিত",
-      "questionType": "written",
-      "count": 4,
-      "marksEach": null,
-      "instructions": "প্রদত্ত প্রশ্নগুলোর উত্তর দাও।",
+      "key": "onuchched",
+      "heading": "অনুচ্ছেদ / অনুধাবন",
+      "questionType": "onuchched",
+      "count": 2,
+      "attempt": 1,
+      "marksEach": 5,
+      "instructions": "২টির মধ্যে যেকোনো ১টির উত্তর দাও।",
       "rules": [
-        "সারাংশ/সারমর্ম, ভাব-সম্প্রসারণ, অনুচ্ছেদ, পত্র ও প্রবন্ধ রচনা"
+        "অনুচ্ছেদ বা অনুধাবন থেকে ২টির মধ্যে ১টি লিখবে, নম্বর ৫"
+      ]
+    },
+    {
+      "key": "bhab",
+      "heading": "ভাব-সম্প্রসারণ",
+      "questionType": "bhab",
+      "count": 2,
+      "attempt": 1,
+      "marksEach": 5,
+      "instructions": "২টির মধ্যে যেকোনো ১টির উত্তর দাও।",
+      "rules": [
+        "২টি ভাব-সম্প্রসারণ থেকে যেকোনো ১টি লিখবে, নম্বর ৫"
+      ]
+    },
+    {
+      "key": "sarangsho",
+      "heading": "সারাংশ / সারমর্ম",
+      "questionType": "sarangsho",
+      "count": 2,
+      "attempt": 1,
+      "marksEach": 5,
+      "instructions": "২টির মধ্যে যেকোনো ১টির উত্তর দাও।",
+      "rules": [
+        "২টি সারাংশ/সারমর্ম থেকে যেকোনো ১টি লিখবে, নম্বর ৫"
+      ]
+    },
+    {
+      "key": "potro",
+      "heading": "চিঠি / আবেদনপত্র",
+      "questionType": "potro",
+      "count": 2,
+      "attempt": 1,
+      "marksEach": 5,
+      "instructions": "২টির মধ্যে যেকোনো ১টির উত্তর দাও।",
+      "rules": [
+        "২টি চিঠি/আবেদনপত্র থেকে যেকোনো ১টি লিখবে, নম্বর ৫"
+      ]
+    },
+    {
+      "key": "probondho",
+      "heading": "রচনা / প্রবন্ধ",
+      "questionType": "probondho",
+      "count": 3,
+      "attempt": 1,
+      "marksEach": 15,
+      "instructions": "৩টির মধ্যে যেকোনো ১টির উত্তর দাও।",
+      "rules": [
+        "৩টি রচনা থেকে যেকোনো ১টি লিখবে, নম্বর ১৫"
       ]
     }
   ]

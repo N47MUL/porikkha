@@ -585,8 +585,12 @@
           "name": "বাংলা ২য় পত্র",
           "pattern": "data/patterns/class-6-bangla-2.json",
           "questionTypes": {
-            "mcq": "বহুনির্বাচনি (ব্যাকরণ)",
-            "written": "নির্মিতি / লিখিত"
+            "mcq": "বহুনির্বাচনি",
+            "onuchched": "অনুচ্ছেদ / অনুধাবন",
+            "bhab": "ভাব-সম্প্রসারণ",
+            "sarangsho": "সারাংশ / সারমর্ম",
+            "potro": "চিঠি / আবেদনপত্র",
+            "probondho": "রচনা / প্রবন্ধ"
           },
           "chapters": [
             {

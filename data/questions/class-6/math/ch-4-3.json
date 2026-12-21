@@ -13,466 +13,6 @@
       "difficulty": "unrated",
       "difficultySource": null,
       "marks": 4,
-      "text": "3a + 4b, a + 3b",
-      "modelAnswer": "সদৃশ পদগুলো তাদের স্ব-স্ব চিহ্নসহ নিচে নিচে লিখে পাই,\n3a + 4b\na + 3b\n4a + 7b [যোগ করে]\nনির্ণেয় যোগফল 4a + 7b",
-      "explanation": "",
-      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
-      "review": {
-        "status": "ok"
-      }
-    },
-    {
-      "id": "c6-math-4-3-short-0002",
-      "class": 6,
-      "subject": "math",
-      "chapter": "ch-4-3",
-      "type": "short",
-      "tags": [
-        "math"
-      ],
-      "difficulty": "unrated",
-      "difficultySource": null,
-      "marks": 4,
-      "text": "2a + 3b, 3a + 5b, 5a + 6b",
-      "modelAnswer": "সদৃশ পদগুলো তাদের স্ব-স্ব চিহ্নসহ নিচে নিচে লিখে পাই,\n2a + 3b\n3a + 5b\n5a + 6b\n10a + 14b [যোগ করে]\nনির্ণেয় যোগফল 10a + 14b",
-      "explanation": "",
-      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
-      "review": {
-        "status": "ok"
-      }
-    },
-    {
-      "id": "c6-math-4-3-short-0003",
-      "class": 6,
-      "subject": "math",
-      "chapter": "ch-4-3",
-      "type": "short",
-      "tags": [
-        "math"
-      ],
-      "difficulty": "unrated",
-      "difficultySource": null,
-      "marks": 4,
-      "text": "4a – 3b, – 3a + b, 2a + 3b",
-      "modelAnswer": "সদৃশ পদগুলো তাদের স্ব-স্ব চিহ্নসহ নিচে নিচে লিখে পাই, 4a – 3b\n– 3a + b\n2a + 3b\n3a + b [যোগ করে]\nনির্ণেয় যোগফল 3a + b",
-      "explanation": "",
-      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
-      "review": {
-        "status": "ok"
-      }
-    },
-    {
-      "id": "c6-math-4-3-short-0004",
-      "class": 6,
-      "subject": "math",
-      "chapter": "ch-4-3",
-      "type": "short",
-      "tags": [
-        "math"
-      ],
-      "difficulty": "unrated",
-      "difficultySource": null,
-      "marks": 4,
-      "text": "7x + 5y + 2z, 3x – 6y + 7z, – 9x + 4y + z",
-      "modelAnswer": "সদৃশ পদগুলো তাদের স্ব-স্ব চিহ্নসহ নিচে নিচে লিখে পাই, 7x + 5y + 2z\n3x – 6y + 7z\n– 9x + 4y + z\nx + 3y + 10z [যোগ করে]\nনির্ণেয় যোগফল x + 3y + 10z",
-      "explanation": "",
-      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
-      "review": {
-        "status": "ok"
-      }
-    },
-    {
-      "id": "c6-math-4-3-short-0005",
-      "class": 6,
-      "subject": "math",
-      "chapter": "ch-4-3",
-      "type": "short",
-      "tags": [
-        "math"
-      ],
-      "difficulty": "unrated",
-      "difficultySource": null,
-      "marks": 4,
-      "text": "x2 + xy + z, 3x2 – 2xy + 3z, 2x2 + 7xy – 2z",
-      "modelAnswer": "সদৃশ পদগুলো তাদের স্ব-স্ব চিহ্নসহ নিচে নিচে লিখে পাই,\nx2 + xy + z\n3x2 – 2xy + 3z\n2x2 + 7xy – 2z\n6x2 + 6xy + 2z [যোগ করে]\nনির্ণেয় যোগফল 6x2 + 6xy + 2z",
-      "explanation": "",
-      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
-      "review": {
-        "status": "ok"
-      }
-    },
-    {
-      "id": "c6-math-4-3-short-0006",
-      "class": 6,
-      "subject": "math",
-      "chapter": "ch-4-3",
-      "type": "short",
-      "tags": [
-        "math"
-      ],
-      "difficulty": "unrated",
-      "difficultySource": null,
-      "marks": 4,
-      "text": "4p2 + 7q2 + 4r2, p2 + 3r2, 8q2 –7p2 – r2",
-      "modelAnswer": "সদৃশ পদগুলো তাদের স্ব-স্ব চিহ্নসহ নিচে নিচে লিখে পাই,\n4p2 + 7q2 + 4r2\np2 + 3r2\n–7p2 + 8q2 – r2\n•••••••••\n–2p2 + 15q2 + 6r2 [যোগ করে]\nনির্ণেয় যোগফল –2p2 + 15q2 + 6r2",
-      "explanation": "",
-      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
-      "review": {
-        "status": "ok"
-      }
-    },
-    {
-      "id": "c6-math-4-3-short-0007",
-      "class": 6,
-      "subject": "math",
-      "chapter": "ch-4-3",
-      "type": "short",
-      "tags": [
-        "math"
-      ],
-      "difficulty": "unrated",
-      "difficultySource": null,
-      "marks": 4,
-      "text": "3a + 2b – 6c, – 5b + 4a + 3c, 8b – 6a + 4c",
-      "modelAnswer": "সদৃশ পদগুলো তাদের স্ব-স্ব চিহ্নসহ নিচে নিচে লিখে পাই, 3a + 2b – 6c\n4a – 5b + 3c\n– 6a + 8b + 4c\na + 5b + c [যোগ করে ]\nনির্ণেয় যোগফল a + 5b + c",
-      "explanation": "",
-      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
-      "review": {
-        "status": "ok"
-      }
-    },
-    {
-      "id": "c6-math-4-3-short-0008",
-      "class": 6,
-      "subject": "math",
-      "chapter": "ch-4-3",
-      "type": "short",
-      "tags": [
-        "math"
-      ],
-      "difficulty": "unrated",
-      "difficultySource": null,
-      "marks": 4,
-      "text": "2x3 – 9x2 + 11x + 5, – x3 + 7x2 – 8x – 3, – x3 + 2x2 – 4x + 1",
-      "modelAnswer": "সদৃশ পদগুলো তাদের স্ব-স্ব চিহ্নসহ নিচে নিচে লিখে পাই, 2x3 – 9x2 + 11x + 5\n– x3 + 7x2 – 8x – 3\n– x3 + 2x2 – 4x + 1\n0 + 0 – x + 3 [যোগ করে ]\nনির্ণেয় যোগফল (– x + 3)",
-      "explanation": "",
-      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
-      "review": {
-        "status": "ok"
-      }
-    },
-    {
-      "id": "c6-math-4-3-short-0009",
-      "class": 6,
-      "subject": "math",
-      "chapter": "ch-4-3",
-      "type": "short",
-      "tags": [
-        "math"
-      ],
-      "difficulty": "unrated",
-      "difficultySource": null,
-      "marks": 4,
-      "text": "5ax + 3by – 14cz, – 11by – 7ax – 9cz, 3ax + 6by – 8cz",
-      "modelAnswer": "সদৃশ পদগুলো তাদের স্ব-স্ব চিহ্নসহ নিচে নিচে লিখে পাই, 5ax + 3by – 14cz\n– 7ax – 11by – 9cz\n3ax + 6by – 8cz\nax – 2by – 31cz [যোগ করে ]\nনির্ণেয় যোগফল ax – 2by – 31cz",
-      "explanation": "",
-      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
-      "review": {
-        "status": "ok"
-      }
-    },
-    {
-      "id": "c6-math-4-3-short-0010",
-      "class": 6,
-      "subject": "math",
-      "chapter": "ch-4-3",
-      "type": "short",
-      "tags": [
-        "math"
-      ],
-      "difficulty": "unrated",
-      "difficultySource": null,
-      "marks": 4,
-      "text": "x2 – 5x + 6, x2 + 3x – 2, – x2 + x + 1, –x2 + 6x – 5",
-      "modelAnswer": "সদৃশ পদগুলো তাদের স্ব-স্ব চিহ্নসহ নিচে নিচে লিখে পাই, x2 – 5x + 6\nx2 + 3x – 2\n– x2 + x + 1\n–x2 + 6x – 5\n0 + 5x + 0 [যোগ করে]\nনির্ণেয় যোগফল 5x",
-      "explanation": "",
-      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
-      "review": {
-        "status": "ok"
-      }
-    },
-    {
-      "id": "c6-math-4-3-short-0011",
-      "class": 6,
-      "subject": "math",
-      "chapter": "ch-4-3",
-      "type": "short",
-      "tags": [
-        "math"
-      ],
-      "difficulty": "unrated",
-      "difficultySource": null,
-      "marks": 4,
-      "text": "যদি a2 = x2 + y2 – z2, b2 = y2 + z2 – x2, c2 = x2 + z2 – y2 হয়, তবে দেখাও যে, a2 + b2 + c2 = x2 + y2 + z2.",
-      "modelAnswer": "দেওয়া আছে, a2 = x2 + y2 – z2\nb2 = x2 + y2 + z2\nc2 = x2 – y2 + z2\nবামপক্ষ = a2 + b2 + c2\n= (x2 + y2 – z2) + (–x2 + y2 + z2) + (x2 – y2 + z2) [মান বসিয়ে]\n= x2 + y2 – z2 – x2 + y2 + z2 + x2 – y2 + z2\n= x2 + y2 + z2\n= ডানপক্ষ\n∴ a2 + b2 + c2 = x2 + y2 + z2 [দেখানো হলো]",
-      "explanation": "",
-      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
-      "review": {
-        "status": "ok"
-      }
-    },
-    {
-      "id": "c6-math-4-3-short-0012",
-      "class": 6,
-      "subject": "math",
-      "chapter": "ch-4-3",
-      "type": "short",
-      "tags": [
-        "math"
-      ],
-      "difficulty": "unrated",
-      "difficultySource": null,
-      "marks": 4,
-      "text": "যদি x = 5a + 7b + 9c, y = b – 3a – 4c, z = c – 2b + a হয়, তবে দেখাও যে, x + y + z = 3(a + 2b +2c).",
-      "modelAnswer": "দেওয়া আছে, x = 5a + 7b + 9c\ny = b – 3a – 4c\nz = c – 2b + a\nবামপক্ষ = x + y + z\n= (5a + 7b + 9c) + (b – 3a – 4c) + (c – 2b + b) [মান বসিয়ে]\n= 5a + 7b + 9c + b – 3a – 4c + c – 2b + a\n= (5a – 3a + a) + (7b + b – 2b) + (9c – 4c + c)\n= (6a – 3a) + (8b – 2b) + (10c – 4c)\n= 3a + 6b + 6c\n= 3(a + 2b + 2c)\n= ডানপক্ষ\n∴ x + y + z = 3(a + 2b + 2c) [দেখানো হলো]\nবিয়োগ কর (২৮ — ৩৫) :",
-      "explanation": "",
-      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
-      "review": {
-        "status": "ok"
-      }
-    },
-    {
-      "id": "c6-math-4-3-short-0013",
-      "class": 6,
-      "subject": "math",
-      "chapter": "ch-4-3",
-      "type": "short",
-      "tags": [
-        "math"
-      ],
-      "difficulty": "unrated",
-      "difficultySource": null,
-      "marks": 4,
-      "text": "3a + 2b + c থেকে 5a + 4b – 2c.",
-      "modelAnswer": "3a + 2b + c\n5a + 4b – 2c\n(–) (–) (+)\n– 2a – 2b + 3c\nনির্ণেয় বিয়োগফল – 2a – 2b + 3c",
-      "explanation": "",
-      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
-      "review": {
-        "status": "ok"
-      }
-    },
-    {
-      "id": "c6-math-4-3-short-0014",
-      "class": 6,
-      "subject": "math",
-      "chapter": "ch-4-3",
-      "type": "short",
-      "tags": [
-        "math"
-      ],
-      "difficulty": "unrated",
-      "difficultySource": null,
-      "marks": 4,
-      "text": "3ab + 6bc – 2ca থেকে 2ab – 4bc + 8ca",
-      "modelAnswer": "3ab + 6bc – 2ca\n2ab – 4bc + 8ca\n(–) (+) (–)\nab +10bc – 10ca\nনির্ণেয় বিয়োগফল ab + 10bc – 10ca",
-      "explanation": "",
-      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
-      "review": {
-        "status": "ok"
-      }
-    },
-    {
-      "id": "c6-math-4-3-short-0015",
-      "class": 6,
-      "subject": "math",
-      "chapter": "ch-4-3",
-      "type": "short",
-      "tags": [
-        "math"
-      ],
-      "difficulty": "unrated",
-      "difficultySource": null,
-      "marks": 4,
-      "text": "a2 + b2 + c2 থেকে –a2 + b2 – c2",
-      "modelAnswer": "a2 + b2 + c2\n– a2 + b 2 – c2\n(+) (–) (+)\n2a2 + 0 + 2c2\nনির্ণেয় বিয়োগফল 2a2 + 2c2",
-      "explanation": "",
-      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
-      "review": {
-        "status": "ok"
-      }
-    },
-    {
-      "id": "c6-math-4-3-short-0016",
-      "class": 6,
-      "subject": "math",
-      "chapter": "ch-4-3",
-      "type": "short",
-      "tags": [
-        "math"
-      ],
-      "difficulty": "unrated",
-      "difficultySource": null,
-      "marks": 4,
-      "text": "4ax + 5by + 6cz থেকে 6by + 3ax + 9cz",
-      "modelAnswer": "সদৃশ পদগুলো পর পর সাজিয়ে পাই,\n4ax + 5by + 6cz\n3ax + 6by + 9cz\n(–) (–) (–)\nax – by – 3cz\nনির্ণেয় বিয়োগফল ax – by – 3cz",
-      "explanation": "",
-      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
-      "review": {
-        "status": "ok"
-      }
-    },
-    {
-      "id": "c6-math-4-3-short-0017",
-      "class": 6,
-      "subject": "math",
-      "chapter": "ch-4-3",
-      "type": "short",
-      "tags": [
-        "math"
-      ],
-      "difficulty": "unrated",
-      "difficultySource": null,
-      "marks": 4,
-      "text": "7x2 + 9x + 18 থেকে 5x + 9 + 8x2",
-      "modelAnswer": "সদৃশ পদগুলো পর পর সাজিয়ে পাই,\n7x2 + 9x + 18\n8x2 + 5x + 9\n(–) (–) (–)\n•••••••\n– x2 + 4x + 9\nনির্ণেয় বিয়োগফল (– x2 + 4x + 9)",
-      "explanation": "",
-      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
-      "review": {
-        "status": "ok"
-      }
-    },
-    {
-      "id": "c6-math-4-3-short-0018",
-      "class": 6,
-      "subject": "math",
-      "chapter": "ch-4-3",
-      "type": "short",
-      "tags": [
-        "math"
-      ],
-      "difficulty": "unrated",
-      "difficultySource": null,
-      "marks": 4,
-      "text": "3x3y2 – 5x2y2 + 7xy + 2 থেকে –x3y2 + x2y2 + 5xy + 2",
-      "modelAnswer": "3x3y2 – 5x2y2 + 7xy + 2\n– x3y2 + x2y2 + 5xy + 2\n(+) (–) (–) (–)\n4x3y2 – 6x2y2 + 2xy + 0\nনির্ণেয় বিয়োগফল 4x3y2 – 6x2y2 + 2xy",
-      "explanation": "",
-      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
-      "review": {
-        "status": "ok"
-      }
-    },
-    {
-      "id": "c6-math-4-3-short-0019",
-      "class": 6,
-      "subject": "math",
-      "chapter": "ch-4-3",
-      "type": "short",
-      "tags": [
-        "math"
-      ],
-      "difficulty": "unrated",
-      "difficultySource": null,
-      "marks": 4,
-      "text": "4x2 + 3y2 + z থেকে – 2y2 + 3x2 – z",
-      "modelAnswer": "4x2 + 3y2 + z\n3x2 – 2y2 – z\n(–) (+) (+)\nx2 + 5y2 + 2z\nনির্ণেয় বিয়োগফল x2 + 5y2 + 2z",
-      "explanation": "",
-      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
-      "review": {
-        "status": "ok"
-      }
-    },
-    {
-      "id": "c6-math-4-3-short-0020",
-      "class": 6,
-      "subject": "math",
-      "chapter": "ch-4-3",
-      "type": "short",
-      "tags": [
-        "math"
-      ],
-      "difficulty": "unrated",
-      "difficultySource": null,
-      "marks": 4,
-      "text": "x4 + 2x3 + x2 + 4 থেকে x3 – 2x2 + 2x + 3",
-      "modelAnswer": "x4 + 2x3 + x2 + 4\nx3 – 2x2 + 2x + 3\n(–) (+) (–) (–)\nx4 + x3 + 3x2 – 2x + 1\nনির্ণেয় বিয়োগফল x4 + x3 + 3x2 – 2x + 1",
-      "explanation": "",
-      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
-      "review": {
-        "status": "ok"
-      }
-    },
-    {
-      "id": "c6-math-4-3-short-0021",
-      "class": 6,
-      "subject": "math",
-      "chapter": "ch-4-3",
-      "type": "short",
-      "tags": [
-        "math"
-      ],
-      "difficulty": "unrated",
-      "difficultySource": null,
-      "marks": 4,
-      "text": "যদি a = x2 + z2, b = y2 + z2, c = x2 + y2 হয়, তবে দেখাও যে, a + b – c = 2z2",
-      "modelAnswer": "দেওয়া আছে, a = x2 + z2\nb = y2 + z2\nc = x2 + y2\n∴ বামপক্ষ = a + b – c\n= x2 + z2 + y2 + z2 – (x2 + y2) [মান বসিয়ে]\n= x2 + z2 + y2 + z2 – x2 – y2\n= 2z2 = ডানপক্ষ\n∴ a + b – c = 2z2 [দেখানো হলো]",
-      "explanation": "",
-      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
-      "review": {
-        "status": "ok"
-      }
-    },
-    {
-      "id": "c6-math-4-3-short-0022",
-      "class": 6,
-      "subject": "math",
-      "chapter": "ch-4-3",
-      "type": "short",
-      "tags": [
-        "math"
-      ],
-      "difficulty": "unrated",
-      "difficultySource": null,
-      "marks": 4,
-      "text": "যদি x = a + b, y = b + c, z = c + a হয়, তবে দেখাও যে, x – y + z = 2a.",
-      "modelAnswer": "দেওয়া আছে, x = a + b, y = b + c, z = c + a\nবামপক্ষ = x – y + z\n= a + b – (b + c) + c + a\n= a + b – b – c + c + a\n= 2a = ডানপক্ষ\n∴ x – y + z = 2a [দেখানো হলো]",
-      "explanation": "",
-      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
-      "review": {
-        "status": "ok"
-      }
-    },
-    {
-      "id": "c6-math-4-3-short-0023",
-      "class": 6,
-      "subject": "math",
-      "chapter": "ch-4-3",
-      "type": "short",
-      "tags": [
-        "math"
-      ],
-      "difficulty": "unrated",
-      "difficultySource": null,
-      "marks": 4,
-      "text": "যদি x = a + b + c, y = a – b – c, z = b – c + a হয়, তবে দেখাও যে, x – y + z = a + 3b + c",
-      "modelAnswer": "দেওয়া আছে, x = a + b + c, y = a – b – c, z = b – c + a\nবামপক্ষ = x – y + z\n= a + b + c – (a – b – c) + b – c + a\n= a + b + c – a + b + c + b – c + a\n= a + 3b + c\n= ডানপক্ষ\n∴ x – y + z = a + 3b + c [দেখানো হলো]",
-      "explanation": "",
-      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
-      "review": {
-        "status": "ok"
-      }
-    },
-    {
-      "id": "c6-math-4-3-short-0024",
-      "class": 6,
-      "subject": "math",
-      "chapter": "ch-4-3",
-      "type": "short",
-      "tags": [
-        "math"
-      ],
-      "difficulty": "unrated",
-      "difficultySource": null,
-      "marks": 4,
       "text": "a2, b2, c2 তিনটি বীজগণিতীয় রাশি হলে,\n(ক) b2 এর সাংখ্যিক সহগ কত?\n(খ) a2 এর দ্বিগুণের সাথে c2 এর তিনগুণ যোগ কর।\n(গ) a2 এর তিনগুণ থেকে b2 এর দ্বিগুণ বিয়োগ করে বিয়োগফলের সাথে c2 এর চারগুণ যোগ কর।",
       "modelAnswer": "(ক) b2 = 1 × b2\n∴ b2 এর সাংখ্যিক সহগ 1\n(খ) a2 এর দ্বিগুণ হলো 2a2\nc2 এর তিনগুণ হলো 3c2\nনির্ণেয় যোগফল 2a2 + 3c2\n(গ) a2 এর তিনগুণ হলো 3a2\nb2 এর দ্বিগুণ হলো 2b2\n∴ বিয়োগফল 3a2 – 2b2\nc2 এর চারগুণ হলো 4c2\nবিয়োগফলের সাথে 4c2 যোগ করলে হবে (3a2 – 2b2) + 4c2\nনির্ণেয় যোগফল 3a2 – 2b2 + 4c2",
       "explanation": "",
@@ -482,7 +22,7 @@
       }
     },
     {
-      "id": "c6-math-4-3-short-0025",
+      "id": "c6-math-4-3-short-0002",
       "class": 6,
       "subject": "math",
       "chapter": "ch-4-3",
@@ -502,7 +42,7 @@
       }
     },
     {
-      "id": "c6-math-4-3-short-0026",
+      "id": "c6-math-4-3-short-0003",
       "class": 6,
       "subject": "math",
       "chapter": "ch-4-3",
@@ -514,7 +54,7 @@
       "difficultySource": null,
       "marks": 4,
       "text": "x = (a + b)2, y = a2 + 2ab + b2, এবং z = a2 + b2 – 2ab\n(ক) z পদগুলোর সাংখ্যিক সহগগুলোর যোগফল নির্ণয় কর।\n(খ) y + z এবং y – z নির্ণয় কর।\n(গ) a = 3 এবং b = – 2 হলে প্রমাণ কর যে, x = y",
-      "modelAnswer": "(ক) দেওয়া আছে, z = a2 + b2 – 2ab\nরাশিটিতে a2, b2 ও ab এর সহগ যথাক্রমে 1, 1 ও – 2\n∴ সাংখ্যিক সহগগুলোর যোগফল = 1 + 1 – 2\n= 0 (Ans.)\n(খ) এখানে,\ny = a2 + 2ab + b2\nএবং z = a2 + b2 – 2ab\n∴ y + z = (a2 + 2ab + b2) + (a2 + b2 – 2ab)\n= a2 + 2ab + b2 + a2 + b2 – 2ab\n= 2a2 + 2b2\n= 2(a2 + b2) (Ans.)\nএবং y – z = (a2 + 2ab + b2) – (a2 + b2 – 2ab)\n= a2 + 2ab + b2 – a2 – b2 + 2ab\n= 4ab (Ans.)\n(গ) দেওয়া আছে, a = 3 এবং b = – 2\n∴ x = (a + b)2\n= {3 + (– 2)}2\n= (3 – 2)2\n= 12 = 1\nএবং y = a2 + 2ab + b2 = 32 + 2 × 3 × (– 2) + (– 2)2\n= 9 – 12 + 4\n= 13 – 12\n= 1\n∴ x = y (প্রমাণিত)\nঅতিরিক্ত সৃজনশীল প্রশ্ন ও সমাধানঃ অনুশীলনী ৪.৩ এর আলোকে",
+      "modelAnswer": "(ক) দেওয়া আছে, z = a2 + b2 – 2ab\nরাশিটিতে a2, b2 ও ab এর সহগ যথাক্রমে 1, 1 ও – 2\n∴ সাংখ্যিক সহগগুলোর যোগফল = 1 + 1 – 2\n= 0 (Ans.)\n(খ) এখানে,\ny = a2 + 2ab + b2\nএবং z = a2 + b2 – 2ab\n∴ y + z = (a2 + 2ab + b2) + (a2 + b2 – 2ab)\n= a2 + 2ab + b2 + a2 + b2 – 2ab\n= 2a2 + 2b2\n= 2(a2 + b2) (Ans.)\nএবং y – z = (a2 + 2ab + b2) – (a2 + b2 – 2ab)\n= a2 + 2ab + b2 – a2 – b2 + 2ab\n= 4ab (Ans.)\n(গ) দেওয়া আছে, a = 3 এবং b = – 2\n∴ x = (a + b)2\n= {3 + (– 2)}2\n= (3 – 2)2\n= 12 = 1\nএবং y = a2 + 2ab + b2 = 32 + 2 × 3 × (– 2) + (– 2)2\n= 9 – 12 + 4\n= 13 – 12\n= 1\n∴ x = y (প্রমাণিত)",
       "explanation": "",
       "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
       "review": {
@@ -528,12 +68,17 @@
       "chapter": "ch-4-3",
       "type": "cq",
       "tags": [
-        "math"
+        "math",
+        "srijonshil",
+        "বীজগণিতীয় রাশির বিয়োগ"
       ],
       "difficulty": "unrated",
       "difficultySource": null,
       "marks": 10,
-      "stem": "বীজগণিতীয় রাশির বিয়োগ\n(a + b + c), (a – b – c), (b – c + a) তিনটি বীজগাণিতিক রাশি।",
+      "stimulus": {
+        "text": "(a + b + c), (a – b – c), (b – c + a) তিনটি বীজগাণিতিক রাশি।",
+        "images": []
+      },
       "parts": [
         {
           "id": "c6-math-4-3-cq-0001-ka",
@@ -575,12 +120,17 @@
       "chapter": "ch-4-3",
       "type": "cq",
       "tags": [
-        "math"
+        "math",
+        "srijonshil",
+        "বীজগণিতীয় রাশির যোগ ও বিয়োগ"
       ],
       "difficulty": "unrated",
       "difficultySource": null,
       "marks": 10,
-      "stem": "বীজগণিতীয় রাশির যোগ ও বিয়োগ\n5a + 3b – c2, – 3a + 4b + 4c2 এবং a – 8b + 2c2 তিনটি বীজগাণিতিক রাশি।",
+      "stimulus": {
+        "text": "5a + 3b – c2, – 3a + 4b + 4c2 এবং a – 8b + 2c2 তিনটি বীজগাণিতিক রাশি।",
+        "images": []
+      },
       "parts": [
         {
           "id": "c6-math-4-3-cq-0002-ka",
@@ -622,12 +172,17 @@
       "chapter": "ch-4-3",
       "type": "cq",
       "tags": [
-        "math"
+        "math",
+        "srijonshil",
+        "বীজগণিতীয় রাশির যোগ ও বিয়োগ"
       ],
       "difficulty": "unrated",
       "difficultySource": null,
       "marks": 10,
-      "stem": "বীজগণিতীয় রাশির যোগ ও বিয়োগ\nপ্রদত্ত রাশি তিনটি লক্ষ কর-\n(i) 5a + 3b – c2 (ii) – 3a + 4b + 4c2 (iii) a – 8b + 2c2",
+      "stimulus": {
+        "text": "প্রদত্ত রাশি তিনটি লক্ষ কর-\n(i) 5a + 3b – c2 (ii) – 3a + 4b + 4c2 (iii) a – 8b + 2c2",
+        "images": []
+      },
       "parts": [
         {
           "id": "c6-math-4-3-cq-0003-ka",
@@ -669,12 +224,17 @@
       "chapter": "ch-4-3",
       "type": "cq",
       "tags": [
-        "math"
+        "math",
+        "srijonshil",
+        "বীজগণিতীয় রাশির যোগ ও বিয়োগ"
       ],
       "difficulty": "unrated",
       "difficultySource": null,
       "marks": 10,
-      "stem": "বীজগণিতীয় রাশির যোগ ও বিয়োগ\na = 5x + 7y + 9z, b = y – 3x – 4z, c = z – 2y + x",
+      "stimulus": {
+        "text": "a = 5x + 7y + 9z, b = y – 3x – 4z, c = z – 2y + x",
+        "images": []
+      },
       "parts": [
         {
           "id": "c6-math-4-3-cq-0004-ka",
@@ -716,12 +276,17 @@
       "chapter": "ch-4-3",
       "type": "cq",
       "tags": [
-        "math"
+        "math",
+        "srijonshil",
+        "বীজগণিতীয় রাশির যোগ ও বিয়োগ"
       ],
       "difficulty": "unrated",
       "difficultySource": null,
       "marks": 10,
-      "stem": "বীজগণিতীয় রাশির যোগ ও বিয়োগ\nx = a + b – c, y = b + c – a এবং z = c + a – b\n[সরকারি করোনেশন মাধ্যমিক বালিকা বিদ্যালয়, খুলনা]",
+      "stimulus": {
+        "text": "x = a + b – c, y = b + c – a এবং z = c + a – b\n[সরকারি করোনেশন মাধ্যমিক বালিকা বিদ্যালয়, খুলনা]",
+        "images": []
+      },
       "parts": [
         {
           "id": "c6-math-4-3-cq-0005-ka",
@@ -763,12 +328,17 @@
       "chapter": "ch-4-3",
       "type": "cq",
       "tags": [
-        "math"
+        "math",
+        "srijonshil",
+        "বীজগণিতীয় রাশির যোগ ও বিয়োগ"
       ],
       "difficulty": "unrated",
       "difficultySource": null,
       "marks": 10,
-      "stem": "বীজগণিতীয় রাশির যোগ ও বিয়োগ\nনিচের বীজগণিতীয় রাশিগুলো লক্ষ কর:\ni. 4x2 – 5xy + 6y2\nii. – 4xy + 9y2 – 6x2\niii. 6y2 + xy + 3x2 [যশোর জিলা স্কুল]",
+      "stimulus": {
+        "text": "নিচের বীজগণিতীয় রাশিগুলো লক্ষ কর:\ni. 4x2 – 5xy + 6y2\nii. – 4xy + 9y2 – 6x2\niii. 6y2 + xy + 3x2 [যশোর জিলা স্কুল]",
+        "images": []
+      },
       "parts": [
         {
           "id": "c6-math-4-3-cq-0006-ka",
@@ -810,12 +380,17 @@
       "chapter": "ch-4-3",
       "type": "cq",
       "tags": [
-        "math"
+        "math",
+        "srijonshil",
+        "বীজগণিতীয় রাশির যোগ"
       ],
       "difficulty": "unrated",
       "difficultySource": null,
       "marks": 10,
-      "stem": "বীজগণিতীয় রাশির যোগ\n5x2+ y (x + 3y), x2 – 8xy, y2 – x2 + 10xy তিনটি বীজগণিতীয় রাশি।",
+      "stimulus": {
+        "text": "5x2+ y (x + 3y), x2 – 8xy, y2 – x2 + 10xy তিনটি বীজগণিতীয় রাশি।",
+        "images": []
+      },
       "parts": [
         {
           "id": "c6-math-4-3-cq-0007-ka",
@@ -857,12 +432,17 @@
       "chapter": "ch-4-3",
       "type": "cq",
       "tags": [
-        "math"
+        "math",
+        "srijonshil",
+        "বীজগণিতীয় রাশির যোগ ও বিয়োগ"
       ],
       "difficulty": "unrated",
       "difficultySource": null,
       "marks": 10,
-      "stem": "বীজগণিতীয় রাশির যোগ ও বিয়োগ\n3a + 2b – 6c, 4a – 5b + 3c, – 6a + 8b + 4c তিনটি বীজগণিতীয় রাশি।",
+      "stimulus": {
+        "text": "3a + 2b – 6c, 4a – 5b + 3c, – 6a + 8b + 4c তিনটি বীজগণিতীয় রাশি।",
+        "images": []
+      },
       "parts": [
         {
           "id": "c6-math-4-3-cq-0008-ka",
@@ -889,7 +469,7 @@
           "marks": 4,
           "difficulty": "unrated",
           "text": "‘খ’ এর প্রাপ্ত ফলাফল থেকে (– 7a + 10b – 5c) বিয়োগ কর।",
-          "modelAnswer": "‘খ’ এর প্রাপ্ত ফলাফল = a + 5b + c\na + 5b + c\n– 7a + 10b – 5c\n(+) (–) (+)\n8a – 5b + 6c\n∴ বিয়োগফল : 8a – 5b + 6c (Ans.)\nঅতিরিক্ত সৃজনশীল প্রশ্ন ও উত্তরসংকেত অনুশীলনী ৪.৩ এর আলোকে"
+          "modelAnswer": "‘খ’ এর প্রাপ্ত ফলাফল = a + 5b + c\na + 5b + c\n– 7a + 10b – 5c\n(+) (–) (+)\n8a – 5b + 6c\n∴ বিয়োগফল : 8a – 5b + 6c (Ans.)"
         }
       ],
       "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
@@ -904,12 +484,17 @@
       "chapter": "ch-4-3",
       "type": "cq",
       "tags": [
-        "math"
+        "math",
+        "srijonshil",
+        "বীজগণিতীয় রাশির যোগ ও বিয়োগ"
       ],
       "difficulty": "unrated",
       "difficultySource": null,
       "marks": 10,
-      "stem": "বীজগণিতীয় রাশির যোগ ও বিয়োগ\nযদি x = 5a + 7b + 9c, y = b – 3a – 4c, z = c – 2b + a হয় তবে।",
+      "stimulus": {
+        "text": "যদি x = 5a + 7b + 9c, y = b – 3a – 4c, z = c – 2b + a হয় তবে।",
+        "images": []
+      },
       "parts": [
         {
           "id": "c6-math-4-3-cq-0009-ka",
@@ -918,7 +503,7 @@
           "marks": 2,
           "difficulty": "unrated",
           "text": "(x + y) নির্ণয় কর।",
-          "modelAnswer": ""
+          "modelAnswer": "2a + 8b + 5c"
         },
         {
           "id": "c6-math-4-3-cq-0009-kha",
@@ -927,7 +512,7 @@
           "marks": 4,
           "difficulty": "unrated",
           "text": "(y – z) নির্ণয় কর।",
-          "modelAnswer": ""
+          "modelAnswer": "3b – 4a – 5c।"
         },
         {
           "id": "c6-math-4-3-cq-0009-ga",
@@ -951,12 +536,17 @@
       "chapter": "ch-4-3",
       "type": "cq",
       "tags": [
-        "math"
+        "math",
+        "srijonshil",
+        "বীজগণিতীয় রাশির যোগ ও বিয়োগ"
       ],
       "difficulty": "unrated",
       "difficultySource": null,
       "marks": 10,
-      "stem": "বীজগণিতীয় রাশির যোগ ও বিয়োগ\n4x2 – 3y + 7z, 8x2 + 5y – 3z, y + 27 তিনটি বীজগাণিতিক রাশি।",
+      "stimulus": {
+        "text": "4x2 – 3y + 7z, 8x2 + 5y – 3z, y + 27 তিনটি বীজগাণিতিক রাশি।",
+        "images": []
+      },
       "parts": [
         {
           "id": "c6-math-4-3-cq-0010-ka",
@@ -965,7 +555,7 @@
           "marks": 2,
           "difficulty": "unrated",
           "text": "২য় রাশি থেকে ১ম রাশির বিয়োগফল নির্ণয় কর।",
-          "modelAnswer": ""
+          "modelAnswer": "বিয়োগফল 4x2 + 8y – 10z"
         },
         {
           "id": "c6-math-4-3-cq-0010-kha",
@@ -974,7 +564,7 @@
           "marks": 4,
           "difficulty": "unrated",
           "text": "x = 2, y = 3, z = – 1 হলে ১ম রাশির মান নির্ণয় কর।",
-          "modelAnswer": ""
+          "modelAnswer": "১ম রাশির মান 0"
         },
         {
           "id": "c6-math-4-3-cq-0010-ga",
@@ -983,7 +573,7 @@
           "marks": 4,
           "difficulty": "unrated",
           "text": "রাশি তিনটির যেগাফল নির্ণয় কর এবং x = 2, y = 3, z = – 1 হলে যোগফলের মান নির্ণয় কর।",
-          "modelAnswer": ""
+          "modelAnswer": "রাশি তিনটির যোগফল 51।"
         }
       ],
       "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
@@ -998,12 +588,17 @@
       "chapter": "ch-4-3",
       "type": "cq",
       "tags": [
-        "math"
+        "math",
+        "srijonshil",
+        "বীজগণিতীয় রাশির যোগ ও বিয়োগ"
       ],
       "difficulty": "unrated",
       "difficultySource": null,
       "marks": 10,
-      "stem": "বীজগণিতীয় রাশির যোগ ও বিয়োগ\nযদি x = a + b + c, y = a – b – c, z = b – c + a হয় তবে–",
+      "stimulus": {
+        "text": "যদি x = a + b + c, y = a – b – c, z = b – c + a হয় তবে–",
+        "images": []
+      },
       "parts": [
         {
           "id": "c6-math-4-3-cq-0011-ka",
@@ -1033,6 +628,1194 @@
           "modelAnswer": ""
         }
       ],
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-4-3-mcq-0001",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-4-3",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "এক বা একাধিক রাশির অন্তর্ভুক্ত যেসব পদের একমাত্র পার্থক্য রয়েছে সাংখ্যিক সহগে তাদের কী বলে?",
+      "options": {
+        "ক": "সদৃশ পদ",
+        "খ": "একপদী",
+        "গ": "বহুপদী",
+        "ঘ": "অসদৃশ পদ"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-4-3-mcq-0002",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-4-3",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "2a2x, 2x2y কোন ধরনের পদ?",
+      "options": {
+        "ক": "সদৃশ",
+        "খ": "বিসদৃশ",
+        "গ": "ভগ্নাংশ",
+        "ঘ": "চারপদী"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-4-3-mcq-0003",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-4-3",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "medium",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "6x2y2z এর সদৃশ পদ নিচের কোনটি?",
+      "options": {
+        "ক": "–y2zx3",
+        "খ": "5xy2z3",
+        "গ": "2y2zx2",
+        "ঘ": "–2x2y2z2"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-4-3-mcq-0004",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-4-3",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "medium",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "3z2y এর বিসদৃশ পদ কোনটি?",
+      "options": {
+        "ক": "5yz2",
+        "খ": "6z2y",
+        "গ": "3y3z2",
+        "ঘ": "z2y"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-4-3-mcq-0005",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-4-3",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "নিচের তথ্যগুলো লক্ষ কর :\ni. 6ab2x, 8ab2x দুইটি বীজগণিতীয় রাশি\nii. 7ay ও 7ax বিসদৃশ পদ\niii. 7ax3 ও 5a2x4 সদৃশ পদ\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-4-3-mcq-0006",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-4-3",
+      "type": "mcq",
+      "subtype": "shared-stimulus",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "3x2ab, 6yx2z, 2xyzc.\n3x2ab এর সদৃশ পদ নিচের কোনটি?",
+      "options": {
+        "ক": "2xab",
+        "খ": "5ax2b",
+        "গ": "5x2a2b",
+        "ঘ": "5xab2"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-4-3-mcq-0007",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-4-3",
+      "type": "mcq",
+      "subtype": "shared-stimulus",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "3x2ab, 6yx2z, 2xyzc.\nদ্বিতীয় রাশির বিসদৃশ পদ কোনটি?",
+      "options": {
+        "ক": "5xyz",
+        "খ": "2yx2z",
+        "গ": "5x2yz",
+        "ঘ": "7yzx2"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-4-3-mcq-0008",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-4-3",
+      "type": "mcq",
+      "subtype": "shared-stimulus",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "3x2ab, 6yx2z, 2xyzc.\n2xyzc এর সদৃশ পদ নিচের কোনটি?",
+      "options": {
+        "ক": "2x2yz",
+        "খ": "2xyz2",
+        "গ": "2cxy2z",
+        "ঘ": "2czxy"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-4-3-mcq-0009",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-4-3",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "hard",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "2x + 5y, 6y + 4x, 9x + 2y এর যোগফল নিচের কোনটি?",
+      "options": {
+        "ক": "15x + 13y",
+        "খ": "13x + 15y",
+        "গ": "13x + 12y",
+        "ঘ": "15x + 12y"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-4-3-mcq-0010",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-4-3",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "medium",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "2a + 7b + 10c এবং – a – 6b + 10c এর যোগফল কত?",
+      "options": {
+        "ক": "a + b + 20c",
+        "খ": "3a + b",
+        "গ": "a + b",
+        "ঘ": "a + b + c"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-4-3-mcq-0011",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-4-3",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "medium",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "x – y, y – z এবং z + x এর যোগফল নিচের কোনটি?",
+      "options": {
+        "ক": "x + y + z",
+        "খ": "2x",
+        "গ": "2y",
+        "ঘ": "0"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-4-3-mcq-0012",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-4-3",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "medium",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "2a + 3b, 5a + 6b এর যোগফল নিচের কোনটি?",
+      "options": {
+        "ক": "7a + 9b",
+        "খ": "9a + 9b",
+        "গ": "16a + 9b",
+        "ঘ": "9a + 15b"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-4-3-mcq-0013",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-4-3",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "medium",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "x2 + y2 + z2 ও –y2 + z2 – x2 এর যোগফল নিচের কোনটি?",
+      "options": {
+        "ক": "2x2",
+        "খ": "2y2",
+        "গ": "2z2",
+        "ঘ": "0"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-4-3-mcq-0014",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-4-3",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "x + y এবং x – y রাশিদ্বয়ের যোগফল নিচের কোনটি?",
+      "options": {
+        "ক": "x",
+        "খ": "y",
+        "গ": "2x",
+        "ঘ": "2y"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-4-3-mcq-0015",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-4-3",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "medium",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "নিচের তথ্যগুলো লক্ষ কর :\ni. 4a – 2b ও 2a + b এর যোগফল 6a – b\nii. x – y ও y + z এর যোগফল x + y + z\niii. 2a + 4b ও 3a + 2b এর যোগফল 5a + 6b\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-4-3-mcq-0016",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-4-3",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "medium",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "নিচের তথ্যগুলো লক্ষ কর :\ni. 3a + 4b এবং 2a – 3b এর যোগফল 5a + b\nii. a2 – ab + b2 এবং a2 – b2 এর যোগফল 2a2 – ab\niii. b2 – a2 এবং a2 + b2 এর যোগফল 2b2\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-4-3-mcq-0017",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-4-3",
+      "type": "mcq",
+      "subtype": "shared-stimulus",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "x2 + y2 + z2, x2 – y2 + z2, –x2 + y2 – z2 তিনটি বীজগণিতীয় রাশি।\nরাশি তিনটির যোগফল নিচের কোনটি?",
+      "options": {
+        "ক": "x2 + y2 + 2z2",
+        "খ": "3x2 – 3y2 + z2",
+        "গ": "x2 + y2 + z2",
+        "ঘ": "0"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-4-3-mcq-0018",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-4-3",
+      "type": "mcq",
+      "subtype": "shared-stimulus",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "x2 + y2 + z2, x2 – y2 + z2, –x2 + y2 – z2 তিনটি বীজগণিতীয় রাশি।\nপ্রথম দুইটি রাশির যোগফল থেকে তৃতীয় রাশি বিয়োগ করলে বিয়োগফল নিচের কোনটি?",
+      "options": {
+        "ক": "3x2 + 2y2 – z2",
+        "খ": "3x2 – y2 + 3z2",
+        "গ": "x2 + 2y2 – 2z2",
+        "ঘ": "3x2 + 3y2 + 3z2"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-4-3-mcq-0019",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-4-3",
+      "type": "mcq",
+      "subtype": "shared-stimulus",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "4a + 5b – 3c, 4a – 5b + 3c, – 4a + 5b – 3c তিনটি বীজগণিতীয় রাশি।\nপ্রথম ও দ্বিতীয় রাশির যোগফল কত?",
+      "options": {
+        "ক": "8a + b – c",
+        "খ": "10b – 6c",
+        "গ": "8a + 10b + bc",
+        "ঘ": "8a"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-4-3-mcq-0020",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-4-3",
+      "type": "mcq",
+      "subtype": "shared-stimulus",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "4a + 5b – 3c, 4a – 5b + 3c, – 4a + 5b – 3c তিনটি বীজগণিতীয় রাশি।\nপ্রথম, দ্বিতীয়, তৃতীয় রাশির যোগফল কত?",
+      "options": {
+        "ক": "4a + 5b + 3c",
+        "খ": "4a – 5b + 3c",
+        "গ": "4a + 5b – 3c",
+        "ঘ": "4a – 5b – 3c"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-4-3-mcq-0021",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-4-3",
+      "type": "mcq",
+      "subtype": "shared-stimulus",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "2a2, 13a2, 2b2 তিনটি বীজগণিতীয় রাশি।\nপ্রদত্ত রাশি তিনটির সাংখ্যিক সহগের যোগফল কত?",
+      "options": {
+        "ক": "15",
+        "খ": "17",
+        "গ": "21",
+        "ঘ": "156"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-4-3-mcq-0022",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-4-3",
+      "type": "mcq",
+      "subtype": "shared-stimulus",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "medium",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "2a2, 13a2, 2b2 তিনটি বীজগণিতীয় রাশি।\nপ্রদত্ত প্রথম দুইটি রাশির যোগফল কত?",
+      "options": {
+        "ক": "15a2",
+        "খ": "19a2",
+        "গ": "26a4",
+        "ঘ": "26a2b2"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-4-3-mcq-0023",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-4-3",
+      "type": "mcq",
+      "subtype": "shared-stimulus",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "hard",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "2a2, 13a2, 2b2 তিনটি বীজগণিতীয় রাশি।\nপ্রদত্ত রাশি তিনটির যোগফল নিচের কোনটি?",
+      "options": {
+        "ক": "21a2b2",
+        "খ": "21a4b2",
+        "গ": "15a2 + 2b2",
+        "ঘ": "19a2 + 2b2"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-4-3-mcq-0024",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-4-3",
+      "type": "mcq",
+      "subtype": "shared-stimulus",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "(i) –x2 + y2 + z2 (ii) y2 + x2 – z2\n(i) ও (ii) এর যোগফল নিচের কোনটি?",
+      "options": {
+        "ক": "– 2y2",
+        "খ": "2x2",
+        "গ": "2y2",
+        "ঘ": "–2x2"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-4-3-mcq-0025",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-4-3",
+      "type": "mcq",
+      "subtype": "shared-stimulus",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "(i) –x2 + y2 + z2 (ii) y2 + x2 – z2\n(i) এর সাথে কত যোগ করলে যোগফল (ii) এর সমান হবে?",
+      "options": {
+        "ক": "2x2 – 2z2",
+        "খ": "–2x2 + 2z2",
+        "গ": "2x2 + 2z2",
+        "ঘ": "–2x2 – 2z2"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-4-3-mcq-0026",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-4-3",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "একটি সংখ্যার চারগুণ থেকে এর তিনগুণের বিয়োগফলকে ৫ দ্বারা ভাগ করলে নিম্নের কোনটি সঠিক?",
+      "options": {
+        "ক": "$\\frac{৪\\text{ী} - ৩\\text{ী}}{৫}$",
+        "খ": "4x – 3x + 5",
+        "গ": "4x ÷ 5 – 3x",
+        "ঘ": "4x – 4x = 5"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-4-3-mcq-0027",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-4-3",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "5x2y – 4xy2 – 5x2 থেকে 5x2y – 4xy2 – 4x2 এর বিয়োগফল কত?",
+      "options": {
+        "ক": "x2",
+        "খ": "–x2",
+        "গ": "0",
+        "ঘ": "5x2"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-4-3-mcq-0028",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-4-3",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "4a + 4ab + 5 থেকে a2 – ab + 2 বিয়োগ করলে বিয়োগফল হবে নিচের কোনটি? ]",
+      "options": {
+        "ক": "a2 + 5ab + 4a + 3",
+        "খ": "–a2 + 5ab + 4a + 3",
+        "গ": "a2 + 5ab + 4a + 3",
+        "ঘ": "a2 + 3ab + 4a + 3"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-4-3-mcq-0029",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-4-3",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "hard",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "একটি খাতার দাম x টাকা এবং একটি কলমের দাম y টাকা হলে, ৫টি কলম ও ২টি খাতার দাম একত্রে কত টাকা?",
+      "options": {
+        "ক": "2x + 5y",
+        "খ": "5x + 2y",
+        "গ": "7xy",
+        "ঘ": "7(x + y)"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-4-3-mcq-0030",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-4-3",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "2xy – 3x2 – 5y2 – 3xy + 4x2 + 5y2 = কত?",
+      "options": {
+        "ক": "x2 + xy",
+        "খ": "–x2 + xy",
+        "গ": "x2 – xy",
+        "ঘ": "–x2 – xy"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-4-3-mcq-0031",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-4-3",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "(m2 + n2) – (m2 – n2) এর মান কত?",
+      "options": {
+        "ক": "0",
+        "খ": "2n2",
+        "গ": "–2n2",
+        "ঘ": "2m2"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-4-3-mcq-0032",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-4-3",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "medium",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "6a + 5 থেকে 3a + 2 এর বিয়োগফল কত?",
+      "options": {
+        "ক": "3a + 3",
+        "খ": "9a + 7",
+        "গ": "7",
+        "ঘ": "– 3"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-4-3-mcq-0033",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-4-3",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "medium",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "2x + 3y থেকে x + 2y বিয়োগ করলে বিয়োগফল কত?",
+      "options": {
+        "ক": "x + 2y",
+        "খ": "x + y",
+        "গ": "3y",
+        "ঘ": "y"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-4-3-mcq-0034",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-4-3",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "medium",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "3p2 + 4q2 ও p2 + q2 এর বিয়োগফল নিচের কোনটি?",
+      "options": {
+        "ক": "3p2 + 4q2",
+        "খ": "4p2 – 3q2",
+        "গ": "2p2 + 3q2",
+        "ঘ": "4p2 + 3q2"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-4-3-mcq-0035",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-4-3",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "medium",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "2a2 + 2b2 + 2c2 থেকে a2 + b2 + c2 বিয়োগ করলে বিয়োগফল নিচের কোনটি?",
+      "options": {
+        "ক": "3a2 + 3b2 + 3c2",
+        "খ": "– 3a2 – 3b2 – 3c2",
+        "গ": "2a2 + 2b2 + 2c2",
+        "ঘ": "a2 + b2 + c2"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-4-3-mcq-0036",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-4-3",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "medium",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "3x + 5y + 9z – (3x + 5y + 9z) এর সরলফল নিচের কোনটি?",
+      "options": {
+        "ক": "6x",
+        "খ": "6x + 4z",
+        "গ": "2x + 2y",
+        "ঘ": "0"
+      },
+      "answer": "ঘ",
+      "explanation": "3x + 5y + 9z – (3x + 5y + 9z)\n= 3x + 5y + 9z – 3x – 5y – 9z = 0",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-4-3-mcq-0037",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-4-3",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "3x + 2 থেকে 3x + 5 এর বিয়োগফল কত?",
+      "options": {
+        "ক": "7",
+        "খ": "3",
+        "গ": "–3",
+        "ঘ": "–7"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-4-3-mcq-0038",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-4-3",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "a2 থেকে – 5a2 বিয়োগফল কত?\n]",
+      "options": {
+        "ক": "– 5a2",
+        "খ": "– 4a2",
+        "গ": "– 6a2",
+        "ঘ": "6a2"
+      },
+      "answer": "ঘ",
+      "explanation": "a2 – (–5a2) = a2 + 5a2 = 6a2",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-4-3-mcq-0039",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-4-3",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "medium",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "x = a + b, y = b + c, z = c + a হলে x – y + z এর মান কত?",
+      "options": {
+        "ক": "2a",
+        "খ": "2b",
+        "গ": "2c",
+        "ঘ": "3a"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-4-3-mcq-0040",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-4-3",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "6a + 4b থেকে – 6a + 4b বিয়োগ করলে বিয়োগফল কত হবে?",
+      "options": {
+        "ক": "12a",
+        "খ": "10a",
+        "গ": "8b",
+        "ঘ": "–8b"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-4-3-mcq-0041",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-4-3",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "নিচের তথ্যগুলো লক্ষ কর : [বিদ্যাময়ী সরকারি বালিকা উচ্চ বিদ্যালয়, ময়মনসিংহ]\ni. x এর 5 গুণ সমান 5x\nii. x এর 4 গুণের সাথে 5 গুণ যোগ করলে হয় 4x – 5\niii. x এর 7 গুণের সাথে 3 গুণ যোগ করলে হয় 10x\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "ii ও iii",
+        "গ": "i ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-4-3-mcq-0042",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-4-3",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "medium",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "নিচের তথ্যগুলো লক্ষ কর :\ni. – x + y থেকে – x – y – a বিয়োগ করলে 2y + a হয়\nii. 8x থেকে y + z বিয়োগ করলে বিয়োগফল 8x + y + z\niii. 3p থেকে a + b + c বিয়োগ করলে বিয়োগফল 3p + a – b – c.\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i",
+        "খ": "ii",
+        "গ": "iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-4-3-mcq-0043",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-4-3",
+      "type": "mcq",
+      "subtype": "shared-stimulus",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "4a – 3b, –3a + b, 2a + 3b তিনটি বীজগণিতীয় রাশি।\n]\n১ম রাশি দুইটির বিয়োগফলের সাথে তৃতীয় রাশি যোগ করলে কত হবে?",
+      "options": {
+        "ক": "qa + 2b",
+        "খ": "7a – b",
+        "গ": "9a – b",
+        "ঘ": "–7a + 2b"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-4-3-mcq-0044",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-4-3",
+      "type": "mcq",
+      "subtype": "shared-stimulus",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "4a – 3b, –3a + b, 2a + 3b তিনটি বীজগণিতীয় রাশি।\n]\nযদি a = –2 এবং b = 1 হয় তাহলে তৃতীয় রাশির মান কত হবে?",
+      "options": {
+        "ক": "–3",
+        "খ": "– 1",
+        "গ": "1",
+        "ঘ": "5"
+      },
+      "answer": "খ",
+      "explanation": "2a + 3b = 2(–2) + 3(1) = – 4 + 3 = –1",
       "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৪.৩ — বীজগণিতীয় রাশির যোগ ও বিয়োগ",
       "review": {
         "status": "ok"

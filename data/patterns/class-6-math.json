@@ -1,16 +1,28 @@
 {
-  "patternId": "class-6-math-v1",
+  "patternId": "class-6-math-v2",
   "class": 6,
   "subject": "math",
   "title": "ষষ্ঠ শ্রেণি — গণিত",
-  "fullMarks": 70,
-  "durationMinutes": null,
-  "source": "এনসিটিবি প্রচলিত সৃজনশীল নম্বর বিভাজন (ক=২, খ=৪, গ=৪)",
+  "fullMarks": 100,
+  "durationMinutes": 180,
+  "source": "এনসিটিবি প্রচলিত নম্বর বিভাজন (বহুনির্বাচনি ৩০ + সৃজনশীল ৭০)",
   "note": "rules ক্ষেত্রটি শুধু নোট; ইঞ্জিন এখনো যাচাই করে না।",
   "sections": [
     {
+      "key": "mcq",
+      "heading": "বহুনির্বাচনি প্রশ্ন",
+      "questionType": "mcq",
+      "count": 30,
+      "attempt": 30,
+      "marksEach": 1,
+      "instructions": "সকল প্রশ্নের উত্তর দাও। প্রতিটি প্রশ্নের মান ১।",
+      "rules": [
+        "প্রতিটি বহুনির্বাচনি প্রশ্নের মান ১, মোট ৩০ নম্বর"
+      ]
+    },
+    {
       "key": "creative",
-      "heading": "ক-বিভাগ: সৃজনশীল প্রশ্ন",
+      "heading": "সৃজনশীল প্রশ্ন",
       "questionType": "cq",
       "count": 11,
       "attempt": 7,

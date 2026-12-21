@@ -15,10 +15,132 @@
       "difficulty": "unrated",
       "difficultySource": null,
       "marks": 10,
-      "text": "Answer any 5 (five) of the following questions from the poem.\n\nLet’s Play [Lesson-1]\n—by Kate Greenaway\nSchool is over,\nOh, what fun!\nLessons finished,\nPlay begun.\nWho'll run fastest,\nYou or I?\nWho'll laugh loudest?\nLet us try.\nAvnv, Kx gRv!",
-      "modelAnswer": "",
+      "text": "Answer any 5 (five) of the following questions from poems in English For Today. (2 × 5 = 10)\n\n(1) What does the poem \"Let's Play\" describe?\n(2) Who is the poet of the poem \"Let's Play\"?\n(3) What happens when school is over in the poem \"Let's Play\"?\n(4) What is the mood of the poem \"Let's Play\"?\n(5) What do the children say when lessons are finished in the poem \"Let's Play\"?\n(6) What marks the beginning of playtime in the poem \"Let's Play\"?\n(7) What is the opposite of lessons in the poem \"Let's Play\"?\n(8) What game do the children want to play in the poem \"Let's Play\"?",
+      "pool": [
+        {
+          "q": "What does the poem \"Let's Play\" describe?",
+          "a": "The poem describes the joy and excitement children feel after school is over and they begin to play."
+        },
+        {
+          "q": "Who is the poet of the poem \"Let's Play\"?",
+          "a": "The poet of the poem is Kate Greenaway."
+        },
+        {
+          "q": "What happens when school is over in the poem \"Let's Play\"?",
+          "a": "When school is over, the children get excited and start playing."
+        },
+        {
+          "q": "What is the mood of the poem \"Let's Play\"?",
+          "a": "The mood of the poem is joyful and playful."
+        },
+        {
+          "q": "What do the children say when lessons are finished in the poem \"Let's Play\"?",
+          "a": "They say \"Oh, what fun!\" and begin to play."
+        },
+        {
+          "q": "What marks the beginning of playtime in the poem \"Let's Play\"?",
+          "a": "The end of lessons marks the beginning of playtime."
+        },
+        {
+          "q": "What is the opposite of lessons in the poem \"Let's Play\"?",
+          "a": "The opposite of lessons is play."
+        },
+        {
+          "q": "What game do the children want to play in the poem \"Let's Play\"?",
+          "a": "They want to compete in running and laughing."
+        },
+        {
+          "q": "What question do the children ask about running in the poem \"Let's Play\"?",
+          "a": "They ask, \"Who’ll run fastest, you or I?\""
+        },
+        {
+          "q": "What question do the children ask about laughing in the poem \"Let's Play\"?",
+          "a": "They ask, \"Who’ll laugh loudest?\""
+        },
+        {
+          "q": "What does the poem \"Let's Play\" suggest about competition?",
+          "a": "It suggests that friendly competition can be fun and enjoyable."
+        },
+        {
+          "q": "How do the children express their excitement in the poem \"Let's Play\"?",
+          "a": "They express it by running, laughing, and playing together."
+        },
+        {
+          "q": "What happens when lessons are finished in the poem \"Let's Play\"?",
+          "a": "Playtime begins and children feel happy."
+        },
+        {
+          "q": "How do the children feel when school is over in the poem \"Let's Play\"?",
+          "a": "They feel joyful and free."
+        },
+        {
+          "q": "What is the main theme of the poem \"Let's Play\"?",
+          "a": "The main theme is childhood joy and freedom of play."
+        },
+        {
+          "q": "What does the word 'fastest' refer to in the poem \"Let's Play\"?",
+          "a": "It refers to who can run more quickly."
+        },
+        {
+          "q": "What does the word 'loudest' refer to in the poem \"Let's Play\"?",
+          "a": "It refers to who can laugh the loudest."
+        },
+        {
+          "q": "How many stanzas are there in the poem \"Let's Play\"?",
+          "a": "There are two stanzas in the poem."
+        },
+        {
+          "q": "What is the rhyme scheme of the poem \"Let's Play\"?",
+          "a": "The rhyme scheme is AABB."
+        },
+        {
+          "q": "What are the children comparing in the poem \"Let's Play\"?",
+          "a": "They are comparing who runs faster and who laughs louder."
+        },
+        {
+          "q": "What does the phrase 'let us try' suggest in the poem \"Let's Play\"?",
+          "a": "It suggests an invitation to play and enjoy together."
+        },
+        {
+          "q": "What lesson does the poem \"Let's Play\" teach about childhood?",
+          "a": "It teaches that childhood is a time of joy, fun, and freedom."
+        },
+        {
+          "q": "What does the poem \"Let's Play\" suggest about the end of school?",
+          "a": "It suggests that the end of school brings joy and play."
+        },
+        {
+          "q": "How many questions are asked in the poem \"Let's Play\"?",
+          "a": "Two questions are asked."
+        },
+        {
+          "q": "Why do the children want to run fast in the poem \"Let's Play\"?",
+          "a": "To find out who is the fastest and enjoy the fun."
+        },
+        {
+          "q": "Why do the children want to laugh loud in the poem \"Let's Play\"?",
+          "a": "To see who can laugh louder and enjoy the moment."
+        },
+        {
+          "q": "What does the poem \"Let's Play\" say about learning and play?",
+          "a": "It says that after learning, playing is a source of joy."
+        },
+        {
+          "q": "What type of poem is \"Let's Play\"?",
+          "a": "It is a short and cheerful poem for children."
+        },
+        {
+          "q": "What does the poem \"Let's Play\" celebrate?",
+          "a": "It celebrates the fun and freedom of childhood."
+        },
+        {
+          "q": "What makes the poem \"Let's Play\" cheerful?",
+          "a": "Its playful tone, simple words, and joyful theme make it cheerful."
+        }
+      ],
+      "modelAnswer": "(1) The poem describes the joy and excitement children feel after school is over and they begin to play.\n(2) The poet of the poem is Kate Greenaway.\n(3) When school is over, the children get excited and start playing.\n(4) The mood of the poem is joyful and playful.\n(5) They say \"Oh, what fun!\" and begin to play.\n(6) The end of lessons marks the beginning of playtime.\n(7) The opposite of lessons is play.\n(8) They want to compete in running and laughing.",
       "explanation": "",
-      "source": "Class 6 English 1st Paper — Poem: Let’s Play [Lesson-1]",
+      "source": "Class 6 English 1st Paper — Poem: Let’s Play [●Lesson-1]",
       "review": {
         "status": "ok"
       }
@@ -37,10 +159,132 @@
       "difficulty": "unrated",
       "difficultySource": null,
       "marks": 10,
-      "text": "Answer any 5 (five) of the following questions from the poem.\n\nHolding Hands [Lesson-7]\n— Leonore M Link\nElephants walking\nAlong the trails\nAre holding hands\nBy holding tails\nTrunks and tails\nAre handy things\nWhen elephants walk\nIn Circus rings.\nAnd when they walk\nIt never fails\nThey're holding hands\nBy holding tails.",
-      "modelAnswer": "",
+      "text": "Answer any 5 (five) of the following questions from poems in English For Today. (2 × 5 = 10)\n\n(1) What is the poem \"Holding Hands\" about?\n(2) Who wrote the poem \"Holding Hands\"?\n(3) What animals are mentioned in the poem \"Holding Hands\"?\n(4) Where are the elephants walking in the poem \"Holding Hands\"?\n(5) How do the elephants hold hands in the poem \"Holding Hands\"?\n(6) What body parts are useful for elephants in the poem \"Holding Hands\"?\n(7) Where do elephants walk in a group in the poem \"Holding Hands\"?\n(8) What never fails when elephants walk in the poem \"Holding Hands\"?",
+      "pool": [
+        {
+          "q": "What is the poem \"Holding Hands\" about?",
+          "a": "The poem \"Holding Hands\" is about elephants walking together while holding each other’s tails with their trunks."
+        },
+        {
+          "q": "Who wrote the poem \"Holding Hands\"?",
+          "a": "The poem \"Holding Hands\" was written by Leonore M Link."
+        },
+        {
+          "q": "What animals are mentioned in the poem \"Holding Hands\"?",
+          "a": "The poem \"Holding Hands\" mentions elephants as the main animals."
+        },
+        {
+          "q": "Where are the elephants walking in the poem \"Holding Hands\"?",
+          "a": "In the poem \"Holding Hands\", the elephants are walking along the trails and in circus rings."
+        },
+        {
+          "q": "How do the elephants hold hands in the poem \"Holding Hands\"?",
+          "a": "The elephants hold hands by using their trunks to hold each other’s tails."
+        },
+        {
+          "q": "What body parts are useful for elephants in the poem \"Holding Hands\"?",
+          "a": "The body parts that are useful for elephants in the poem are their trunks and tails."
+        },
+        {
+          "q": "Where do elephants walk in a group in the poem \"Holding Hands\"?",
+          "a": "In the poem \"Holding Hands\", the elephants walk in a group inside the circus rings."
+        },
+        {
+          "q": "What never fails when elephants walk in the poem \"Holding Hands\"?",
+          "a": "In the poem \"Holding Hands\", holding each other’s tails never fails when the elephants walk."
+        },
+        {
+          "q": "What does the poet compare to holding hands in the poem \"Holding Hands\"?",
+          "a": "In the poem, the poet compares holding tails with trunks to holding hands."
+        },
+        {
+          "q": "How does the poem \"Holding Hands\" describe the movement of elephants?",
+          "a": "The poem describes the elephants’ movement as coordinated and connected as they walk in a line holding tails."
+        },
+        {
+          "q": "Why are trunks and tails important in the poem \"Holding Hands\"?",
+          "a": "In the poem \"Holding Hands\", trunks and tails are important because they help the elephants stay connected while walking."
+        },
+        {
+          "q": "What does the poem \"Holding Hands\" suggest about teamwork?",
+          "a": "The poem \"Holding Hands\" suggests that teamwork brings unity and helps in achieving goals together."
+        },
+        {
+          "q": "How do elephants show unity in the poem \"Holding Hands\"?",
+          "a": "The elephants show unity in the poem by walking together in a line and holding each other's tails."
+        },
+        {
+          "q": "Where do elephants perform in the poem \"Holding Hands\"?",
+          "a": "In the poem \"Holding Hands\", elephants perform in circus rings."
+        },
+        {
+          "q": "How many stanzas are in the poem \"Holding Hands\"?",
+          "a": "The poem \"Holding Hands\" has two stanzas."
+        },
+        {
+          "q": "What does the poem \"Holding Hands\" teach about friendship?",
+          "a": "The poem \"Holding Hands\" teaches that friendship means staying close, supporting each other, and walking through life together."
+        },
+        {
+          "q": "What does the poem \"Holding Hands\" say about walking together?",
+          "a": "The poem says that walking together shows connection, unity, and teamwork."
+        },
+        {
+          "q": "What literary device is used in the poem \"Holding Hands\"?",
+          "a": "The poem \"Holding Hands\" uses repetition as a literary device to create rhythm and emphasis."
+        },
+        {
+          "q": "What does the title \"Holding Hands\" symbolize?",
+          "a": "The title \"Holding Hands\" symbolizes friendship, support, and unity among companions."
+        },
+        {
+          "q": "What is the tone of the poem \"Holding Hands\"?",
+          "a": "The tone of the poem \"Holding Hands\" is cheerful, playful, and warm."
+        },
+        {
+          "q": "What are the elephants doing in the poem \"Holding Hands\"?",
+          "a": "In the poem \"Holding Hands\", the elephants are walking in a line while holding each other’s tails with their trunks."
+        },
+        {
+          "q": "Why do elephants hold tails while walking in the poem \"Holding Hands\"?",
+          "a": "The elephants hold tails while walking to stay connected and walk in an organized manner."
+        },
+        {
+          "q": "What is the main theme of the poem \"Holding Hands\"?",
+          "a": "The main theme of the poem \"Holding Hands\" is unity, cooperation, and friendship among companions."
+        },
+        {
+          "q": "Why is the poem \"Holding Hands\" easy to remember?",
+          "a": "The poem \"Holding Hands\" is easy to remember because it uses simple language, rhyme, and repetition."
+        },
+        {
+          "q": "What imagery is used in the poem \"Holding Hands\"?",
+          "a": "The poem uses the imagery of elephants walking in a line while holding tails, which creates a vivid picture of unity."
+        },
+        {
+          "q": "How do elephants help each other in the poem \"Holding Hands\"?",
+          "a": "In the poem \"Holding Hands\", elephants help each other by staying connected while walking."
+        },
+        {
+          "q": "What does the poem \"Holding Hands\" suggest about relationships?",
+          "a": "The poem \"Holding Hands\" suggests that relationships are built on support, unity, and walking together through life."
+        },
+        {
+          "q": "How does the poem \"Holding Hands\" create a sense of rhythm?",
+          "a": "The poem \"Holding Hands\" creates a sense of rhythm through the use of rhyming words and repeated lines."
+        },
+        {
+          "q": "What lesson can be learned from the poem \"Holding Hands\"?",
+          "a": "The poem \"Holding Hands\" teaches that unity and helping each other lead to a happy and successful journey."
+        },
+        {
+          "q": "Why is the poem \"Holding Hands\" a good poem for children?",
+          "a": "The poem \"Holding Hands\" is a good poem for children because it is simple, rhythmic, and teaches important values like unity and friendship."
+        }
+      ],
+      "modelAnswer": "(1) The poem \"Holding Hands\" is about elephants walking together while holding each other’s tails with their trunks.\n(2) The poem \"Holding Hands\" was written by Leonore M Link.\n(3) The poem \"Holding Hands\" mentions elephants as the main animals.\n(4) In the poem \"Holding Hands\", the elephants are walking along the trails and in circus rings.\n(5) The elephants hold hands by using their trunks to hold each other’s tails.\n(6) The body parts that are useful for elephants in the poem are their trunks and tails.\n(7) In the poem \"Holding Hands\", the elephants walk in a group inside the circus rings.\n(8) In the poem \"Holding Hands\", holding each other’s tails never fails when the elephants walk.",
       "explanation": "",
-      "source": "Class 6 English 1st Paper — Poem: Holding Hands [Lesson-7]",
+      "source": "Class 6 English 1st Paper — Poem: Holding Hands [●Lesson-7]",
       "review": {
         "status": "ok"
       }
@@ -59,10 +303,128 @@
       "difficulty": "unrated",
       "difficultySource": null,
       "marks": 10,
-      "text": "Answer any 5 (five) of the following questions from the poem.\n\nBoats Sail on the River [Lesson-16]\n— by Christina Georgina Rossetti\nBoats sail on the rivers,\nAnd ships sail on the seas;\nBut clouds that sail across the sky\nAre prettier far than these.\nThere are bridges on the rivers,\nAs pretty as you please;\nBut the bow that bridges heaven,\nAnd overtops the trees,\nAnd builds a road from earth to sky,\nIs prettier far than these.",
-      "modelAnswer": "",
+      "text": "Answer any 5 (five) of the following questions from poems in English For Today. (2 × 5 = 10)\n\n(1) What is the poem \"Boats Sail on the Rivers\" about?\n(2) Who wrote the poem \"Boats Sail on the Rivers\"?\n(3) What sails on the rivers in the poem \"Boats Sail on the Rivers\"?\n(4) What sails on the seas in the poem \"Boats Sail on the Rivers\"?\n(5) What sails across the sky in the poem \"Boats Sail on the Rivers\"?\n(6) What does the poet say is prettier than boats and ships in the poem \"Boats Sail on the Rivers\"?\n(7) What structures are found on the rivers in the poem \"Boats Sail on the Rivers\"?\n(8) How does the poet describe the bridges on the rivers in the poem \"Boats Sail on the Rivers\"?",
+      "pool": [
+        {
+          "q": "What is the poem \"Boats Sail on the Rivers\" about?",
+          "a": "The poem \"Boats Sail on the Rivers\" is about the beauty of nature, especially clouds and rainbows, compared to human-made objects like boats and bridges."
+        },
+        {
+          "q": "Who wrote the poem \"Boats Sail on the Rivers\"?",
+          "a": "The poem \"Boats Sail on the Rivers\" was written by Christina Georgina Rossetti."
+        },
+        {
+          "q": "What sails on the rivers in the poem \"Boats Sail on the Rivers\"?",
+          "a": "In the poem, boats sail on the rivers."
+        },
+        {
+          "q": "What sails on the seas in the poem \"Boats Sail on the Rivers\"?",
+          "a": "In the poem, ships sail on the seas."
+        },
+        {
+          "q": "What sails across the sky in the poem \"Boats Sail on the Rivers\"?",
+          "a": "In the poem, clouds sail across the sky."
+        },
+        {
+          "q": "What does the poet say is prettier than boats and ships in the poem \"Boats Sail on the Rivers\"?",
+          "a": "The poet says that the clouds sailing across the sky are prettier than boats and ships."
+        },
+        {
+          "q": "What structures are found on the rivers in the poem \"Boats Sail on the Rivers\"?",
+          "a": "In the poem, bridges are found on the rivers."
+        },
+        {
+          "q": "How does the poet describe the bridges on the rivers in the poem \"Boats Sail on the Rivers\"?",
+          "a": "The poet describes the bridges as \"as pretty as you please,\" meaning they are very beautiful."
+        },
+        {
+          "q": "What does the poet say is even prettier than bridges in the poem \"Boats Sail on the Rivers\"?",
+          "a": "The poet says that the rainbow is even prettier than the bridges."
+        },
+        {
+          "q": "What natural phenomenon does the poet call \"the bow that bridges heaven\" in the poem \"Boats Sail on the Rivers\"?",
+          "a": "The poet calls the rainbow \"the bow that bridges heaven\"."
+        },
+        {
+          "q": "What does the poet say about human-made things in the poem \"Boats Sail on the Rivers\"?",
+          "a": "The poet says that human-made things like boats and bridges are pretty, but not as beautiful as nature."
+        },
+        {
+          "q": "What mood does the poem \"Boats Sail on the Rivers\" create?",
+          "a": "The poem creates a peaceful, admiring, and joyful mood."
+        },
+        {
+          "q": "What lesson does the poem \"Boats Sail on the Rivers\" teach?",
+          "a": "The poem teaches that the beauty of nature is beyond comparison with anything made by humans."
+        },
+        {
+          "q": "How does the poem \"Boats Sail on the Rivers\" make the reader feel about nature?",
+          "a": "The poem makes the reader feel wonder, respect, and deep admiration for the beauty of nature."
+        },
+        {
+          "q": "What type of poem is \"Boats Sail on the Rivers\"?",
+          "a": "\"Boats Sail on the Rivers\" is a short, lyrical nature poem."
+        },
+        {
+          "q": "Why is the poem \"Boats Sail on the Rivers\" easy to remember?",
+          "a": "The poem is easy to remember because of its simple language, rhyme, and clear imagery."
+        },
+        {
+          "q": "Why do people admire the rainbow in the poem \"Boats Sail on the Rivers\"?",
+          "a": "People admire the rainbow in the poem because it is colorful, natural, and more beautiful than man-made structures."
+        },
+        {
+          "q": "How does the poet express wonder in the poem \"Boats Sail on the Rivers\"?",
+          "a": "The poet expresses wonder by comparing ordinary things with extraordinary natural beauty like clouds and rainbows."
+        },
+        {
+          "q": "What comparison does the poet make between nature and human creations in the poem \"Boats Sail on the Rivers\"?",
+          "a": "The poet compares boats and bridges made by humans to clouds and rainbows created by nature, showing nature as more beautiful."
+        },
+        {
+          "q": "Why is the poem \"Boats Sail on the Rivers\" a good poem for children?",
+          "a": "The poem is a good poem for children because it is short, easy to understand, and teaches love for nature."
+        },
+        {
+          "q": "What does the rainbow overtop in the poem \"Boats Sail on the Rivers\"?",
+          "a": "In the poem, the rainbow overtops the trees."
+        },
+        {
+          "q": "What does the rainbow build in the poem \"Boats Sail on the Rivers\"?",
+          "a": "In the poem, the rainbow builds a road from earth to sky."
+        },
+        {
+          "q": "What is the poet's opinion on the rainbow in the poem \"Boats Sail on the Rivers\"?",
+          "a": "The poet believes that the rainbow is far more beautiful than bridges on rivers."
+        },
+        {
+          "q": "What is the central theme of the poem \"Boats Sail on the Rivers\"?",
+          "a": "The central theme of the poem is the unmatched beauty of nature compared to human-made objects."
+        },
+        {
+          "q": "What contrast does the poet make in the poem \"Boats Sail on the Rivers\"?",
+          "a": "The poet contrasts man-made things like boats and bridges with natural wonders like clouds and rainbows."
+        },
+        {
+          "q": "What literary device is used in the phrase \"the bow that bridges heaven\" in the poem \"Boats Sail on the Rivers\"? How many stanzas are in the poem \"Boats Sail on the Rivers\"?",
+          "a": "There are two stanzas in the poem \"Boats Sail on the Rivers\"."
+        },
+        {
+          "q": "What does the poet admire most in the poem \"Boats Sail on the Rivers\"?",
+          "a": "The poet admires the natural beauty of clouds and rainbows the most."
+        },
+        {
+          "q": "What imagery is used in the poem \"Boats Sail on the Rivers\"?",
+          "a": "The poem uses vivid imagery of boats, ships, clouds, rivers, bridges, and rainbows."
+        },
+        {
+          "q": "Why does the poet compare bridges to a rainbow in the poem \"Boats Sail on the Rivers\"?",
+          "a": "The poet compares bridges to a rainbow to show that the beauty of nature is greater than anything man can build."
+        }
+      ],
+      "modelAnswer": "(1) The poem \"Boats Sail on the Rivers\" is about the beauty of nature, especially clouds and rainbows, compared to human-made objects like boats and bridges.\n(2) The poem \"Boats Sail on the Rivers\" was written by Christina Georgina Rossetti.\n(3) In the poem, boats sail on the rivers.\n(4) In the poem, ships sail on the seas.\n(5) In the poem, clouds sail across the sky.\n(6) The poet says that the clouds sailing across the sky are prettier than boats and ships.\n(7) In the poem, bridges are found on the rivers.\n(8) The poet describes the bridges as \"as pretty as you please,\" meaning they are very beautiful.",
       "explanation": "",
-      "source": "Class 6 English 1st Paper — Poem: Boats Sail on the River [Lesson-16]",
+      "source": "Class 6 English 1st Paper — Poem: Boats Sail on the River [●Lesson-16]",
       "review": {
         "status": "ok"
       }
@@ -81,10 +443,132 @@
       "difficulty": "unrated",
       "difficultySource": null,
       "marks": 10,
-      "text": "Answer any 5 (five) of the following questions from the poem.\n\nThe Chaos [Lesson-17]\nby Gerard Nolst Trenité\nI take it you already know\nOf tough and bough and cough and dough?\nOthers may stumble, but not you,\nOn hiccough, thorough, slough and through.\nBeware of heard, a dreadful word,\nThat looks like beard but sounds like bird.\nAnd dead: It's said like bed, not bead\nFor goodness' sake, don't call it deed! --\nWatch out for meat and great and threat...\nThey rhyme with suite and straight and debt.\nA moth is not the moth in mother,\nNor both in bother, nor broth in brother.\nAnd here is not a match for there,\nNor dear and fear for bear and pear,\nAnd then there's dose and rose and lose -\nJust look them up -- and goose and choose.\nA dreadful language? Why, sakes alive!\nI'd learned to speak it when I was five.\nAnd yet, to write it, the more I tried,\nI hadn't learned it at fifty-five.",
-      "modelAnswer": "",
+      "text": "Answer any 5 (five) of the following questions from poems in English For Today. (2 × 5 = 10)\n\n(1) Who wrote the poem \"The Chaos\"?\n(2) What is the poem \"The Chaos\" about?\n(3) What does the poet mention in the first two lines of the poem \"The Chaos\"?\n(4) What warning does the poet give in the poem \"The Chaos\"?\n(5) Which word does the poet call dreadful in the poem \"The Chaos\"?\n(6) Why does the poet find the word \"heard\" confusing in the poem \"The Chaos\"?\n(7) How does the poet contrast \"dead\" in the poem \"The Chaos\"?\n(8) What three words are mentioned together in the poem \"The Chaos\" that have different pronunciations?",
+      "pool": [
+        {
+          "q": "Who wrote the poem \"The Chaos\"?",
+          "a": "The poem \"The Chaos\" was written by Gerard Nolst Trenité."
+        },
+        {
+          "q": "What is the poem \"The Chaos\" about?",
+          "a": "The poem \"The Chaos\" is about the confusing and inconsistent spelling and pronunciation of English words."
+        },
+        {
+          "q": "What does the poet mention in the first two lines of the poem \"The Chaos\"?",
+          "a": "In the first two lines, the poet mentions the different pronunciations of the words tough, bough, cough, and dough."
+        },
+        {
+          "q": "What warning does the poet give in the poem \"The Chaos\"?",
+          "a": "The poet warns readers to beware of confusing words like \"heard\" that look like one word but sound like another."
+        },
+        {
+          "q": "Which word does the poet call dreadful in the poem \"The Chaos\"?",
+          "a": "The poet calls the word \"heard\" dreadful."
+        },
+        {
+          "q": "Why does the poet find the word \"heard\" confusing in the poem \"The Chaos\"?",
+          "a": "The poet finds \"heard\" confusing because it looks like \"beard\" but sounds like \"bird\"."
+        },
+        {
+          "q": "How does the poet contrast \"dead\" in the poem \"The Chaos\"?",
+          "a": "The poet explains that ‘dead’ is pronounced like ‘bed’, not like ‘bead’, though it may seem so."
+        },
+        {
+          "q": "What three words are mentioned together in the poem \"The Chaos\" that have different pronunciations?",
+          "a": "The words ‘meat’, ‘great’, and ‘threat’ are mentioned together but have different pronunciations."
+        },
+        {
+          "q": "Which words in the poem \"The Chaos\" rhyme with \"suite\" and \"straight\"?",
+          "a": "In the poem, \"meat\" rhymes with ‘suite’, and ‘great’ rhymes with ‘straight’."
+        },
+        {
+          "q": "What does the poet say about the word \"moth\" in the poem \"The Chaos\"?",
+          "a": "The poet says that \"moth\" is not pronounced like \"mother\", even though it looks similar."
+        },
+        {
+          "q": "Why does the poet mention so many word pairs in the poem \"The Chaos\"?",
+          "a": "The poet mentions many word pairs to show how English spelling and pronunciation often do not follow consistent rules."
+        },
+        {
+          "q": "What is ironic about the poet's statement at the end of the poem \"The Chaos\"?",
+          "a": "The irony is that the poet could speak English fluently from childhood, yet even by age fifty-five, he could not master its spelling."
+        },
+        {
+          "q": "Why does the poet describe English spelling as chaotic in the poem \"The Chaos\"?",
+          "a": "The poet describes it as chaotic because similar-looking words are pronounced differently and similarly pronounced words are spelled differently."
+        },
+        {
+          "q": "How does the poem \"The Chaos\" highlight inconsistencies in English spelling?",
+          "a": "The poem highlights inconsistencies by listing many examples where spelling does not match pronunciation."
+        },
+        {
+          "q": "What poetic device is used throughout the poem \"The Chaos\"?",
+          "a": "The poem uses rhyme and irony as major poetic devices."
+        },
+        {
+          "q": "How does the poem \"The Chaos\" create humor?",
+          "a": "The poem creates humor by playfully pointing out the absurdities and contradictions in English pronunciation."
+        },
+        {
+          "q": "What effect does listing so many words have in the poem \"The Chaos\"?",
+          "a": "Listing so many words emphasizes the overwhelming irregularities of the English language."
+        },
+        {
+          "q": "What lesson does the poet convey in the poem \"The Chaos\"?",
+          "a": "The poet conveys that English, though widely spoken, is a difficult language to master due to its inconsistent rules."
+        },
+        {
+          "q": "How does the poet express frustration in the poem \"The Chaos\"?",
+          "a": "The poet expresses frustration by showing that even after years of effort, the language remains difficult to write correctly."
+        },
+        {
+          "q": "Why might English learners find the poem \"The Chaos\" relatable?",
+          "a": "English learners might find the poem relatable because it reflects the common struggles they face with pronunciation and spelling."
+        },
+        {
+          "q": "What word pair does the poet use to highlight pronunciation differences in \"The Chaos\"?",
+          "a": "The poet uses the word pair ‘there’ and ‘here’ to highlight pronunciation differences."
+        },
+        {
+          "q": "How does the poet compare \"broth\" and \"brother\" in the poem \"The Chaos\"?",
+          "a": "The poet shows that although \"broth\" and \"brother\" look similar, they are pronounced differently."
+        },
+        {
+          "q": "What location-based words are contrasted in the poem \"The Chaos\"?",
+          "a": "The poet contrasts the words ‘here’ and ‘there’ in the poem."
+        },
+        {
+          "q": "Which rhyming pairs does the poet mention in the poem \"The Chaos\"?",
+          "a": "The poet mentions rhyming pairs like ‘dose’ and ‘rose’, ‘goose’ and ‘choose’."
+        },
+        {
+          "q": "What does the poet say about \"dose,\" \"rose,\" and \"lose\" in the poem \"The Chaos\"?",
+          "a": "The poet says that even though these words look similar, their pronunciations are different."
+        },
+        {
+          "q": "Which two animal-related words are mentioned in the poem \"The Chaos\"?",
+          "a": "The animal-related words mentioned are ‘goose’ and ‘choose’ (with \"goose\" being an actual animal)."
+        },
+        {
+          "q": "What does the poet call the English language in the poem \"The Chaos\"?",
+          "a": "The poet calls English a dreadful language because of its confusing spellings and pronunciations."
+        },
+        {
+          "q": "At what age did the poet learn to speak English in the poem \"The Chaos\"?",
+          "a": "The poet learned to speak English when he was five years old."
+        },
+        {
+          "q": "What does the poet say about writing English in the poem \"The Chaos\"?",
+          "a": "The poet says that despite trying, he had not learned to write English properly even at the age of fifty-five."
+        },
+        {
+          "q": "What is the main theme of the poem \"The Chaos\"?",
+          "a": "The main theme of the poem is the irregularity and unpredictability of English spelling and pronunciation."
+        }
+      ],
+      "modelAnswer": "(1) The poem \"The Chaos\" was written by Gerard Nolst Trenité.\n(2) The poem \"The Chaos\" is about the confusing and inconsistent spelling and pronunciation of English words.\n(3) In the first two lines, the poet mentions the different pronunciations of the words tough, bough, cough, and dough.\n(4) The poet warns readers to beware of confusing words like \"heard\" that look like one word but sound like another.\n(5) The poet calls the word \"heard\" dreadful.\n(6) The poet finds \"heard\" confusing because it looks like \"beard\" but sounds like \"bird\".\n(7) The poet explains that ‘dead’ is pronounced like ‘bed’, not like ‘bead’, though it may seem so.\n(8) The words ‘meat’, ‘great’, and ‘threat’ are mentioned together but have different pronunciations.",
       "explanation": "",
-      "source": "Class 6 English 1st Paper — Poem: The Chaos [Lesson-17]",
+      "source": "Class 6 English 1st Paper — Poem: The Chaos [●Lesson-17]",
       "review": {
         "status": "ok"
       }
@@ -103,10 +587,128 @@
       "difficulty": "unrated",
       "difficultySource": null,
       "marks": 10,
-      "text": "Answer any 5 (five) of the following questions from the poem.\n\nBangladesh [Lesson-17]\nMy friend came to me, with sadness in his eyes\nHe told me that he wanted help\nBefore his country dies\nAlthough I couldn't feel the pain, I knew I had to try\nNow, I'm asking all of you\nTo help us save some lives\nBangladesh, Bangladesh\nWhere so many people are dying fast\nAnd it sure looks like a mess\nI've never seen such distress\nNow, won't you lend your hand and understand\nRelieve the people of Bangladesh\nBangladesh, Bangladesh\nSuch a great disaster - I don't understand\nBut it sure looks like a mess\nI've never known such distress\nNow, please don't turn away, I want to hear you say\nRelieve the people of Bangladesh\nRelieve Bangladesh.",
-      "modelAnswer": "",
+      "text": "Answer any 5 (five) of the following questions from poems in English For Today. (2 × 5 = 10)\n\n(1) Why did the friend come to the narrator in the song \"Bangladesh\"?\n(2) What did the friend ask for in the song \"Bangladesh\"?\n(3) Who is the narrator speaking to in the song \"Bangladesh\"?\n(4) Who are the main characters in the song \"Bangladesh\"?\n(5) What emotion does the friend show in the song \"Bangladesh\"?\n(6) How did the narrator respond to the friend's request in the song \"Bangladesh\"?\n(7) What does the narrator ask others to do in the song \"Bangladesh\"?\n(8) Which country is the focus of the song \"Bangladesh\"?",
+      "pool": [
+        {
+          "q": "Why did the friend come to the narrator in the song \"Bangladesh\"?",
+          "a": "The friend came to the narrator to seek help before his country dies."
+        },
+        {
+          "q": "What did the friend ask for in the song \"Bangladesh\"?",
+          "a": "The friend asked the narrator to help save lives in Bangladesh."
+        },
+        {
+          "q": "Who is the narrator speaking to in the song \"Bangladesh\"?",
+          "a": "In the song \"Bangladesh\", the narrator is speaking to the global audience, urging them to help the people of Bangladesh."
+        },
+        {
+          "q": "Who are the main characters in the song \"Bangladesh\"?",
+          "a": "The main characters are the narrator, his friend who seeks help, and the suffering people of Bangladesh."
+        },
+        {
+          "q": "What emotion does the friend show in the song \"Bangladesh\"?",
+          "a": "The friend shows sadness and worry for his country."
+        },
+        {
+          "q": "How did the narrator respond to the friend's request in the song \"Bangladesh\"?",
+          "a": "The narrator responded by trying his best and calling others to join in helping."
+        },
+        {
+          "q": "What does the narrator ask others to do in the song \"Bangladesh\"?",
+          "a": "The narrator asks others to help relieve the suffering of the people of Bangladesh."
+        },
+        {
+          "q": "Which country is the focus of the song \"Bangladesh\"?",
+          "a": "The song focuses on the country of Bangladesh."
+        },
+        {
+          "q": "What situation is described in the song \"Bangladesh\"?",
+          "a": "The song describes a situation of massive human suffering, death, and chaos in Bangladesh."
+        },
+        {
+          "q": "What does the song \"Bangladesh\" suggest about the urgency of help?",
+          "a": "The song suggests that help is urgently needed to save lives and reduce suffering in Bangladesh."
+        },
+        {
+          "q": "Why does the narrator emphasize the suffering in the song \"Bangladesh\"?",
+          "a": "The narrator emphasizes the suffering to awaken compassion and motivate people to take action."
+        },
+        {
+          "q": "What kind of help is being requested in the song \"Bangladesh\"?",
+          "a": "The song requests humanitarian help such as food, medicine, and support for the displaced people."
+        },
+        {
+          "q": "How does the song \"Bangladesh\" reflect global responsibility?",
+          "a": "The song reflects global responsibility by calling on people worldwide to respond to Bangladesh's crisis."
+        },
+        {
+          "q": "What is the emotional tone of the song \"Bangladesh\"?",
+          "a": "The emotional tone of the song is urgent, heartfelt, and compassionate."
+        },
+        {
+          "q": "What kind of disaster is described in the song \"Bangladesh\"?",
+          "a": "The song describes a humanitarian disaster caused by war and mass suffering."
+        },
+        {
+          "q": "How does the song \"Bangladesh\" relate to the history of 1971? Ans. The song relates to the 1971 Liberation War and the refugee crisis that followed in Bangladesh. What is the lasting impact of the song \"Bangladesh\"?",
+          "a": "The song helped raise international awareness and funds, becoming a symbol of musical activism for a humanitarian cause."
+        },
+        {
+          "q": "What universal message is present in the song \"Bangladesh\"?",
+          "a": "The universal message of the song is to care for others in need, regardless of borders or nationality."
+        },
+        {
+          "q": "What does the song \"Bangladesh\" teach about social responsibility?",
+          "a": "The song teaches that everyone has a role to play in helping others and responding to global humanitarian crises."
+        },
+        {
+          "q": "What does the narrator say about the situation in Bangladesh in the song \"Bangladesh\"?",
+          "a": "The narrator says he has never seen such distress and calls it a great disaster."
+        },
+        {
+          "q": "What word does the song \"Bangladesh\" use to describe the situation?",
+          "a": "The song uses the word \"mess\" to describe the chaotic and terrible situation."
+        },
+        {
+          "q": "How does the narrator describe the distress in the song \"Bangladesh\"?",
+          "a": "The narrator describes the distress as something he has never seen before."
+        },
+        {
+          "q": "What does the narrator request from others in the song \"Bangladesh\"?",
+          "a": "The narrator requests others to lend their hands and relieve the suffering of the people of Bangladesh."
+        },
+        {
+          "q": "What does the narrator ask people to understand in the song \"Bangladesh\"?",
+          "a": "The narrator asks people to understand the pain and urgency of the situation in Bangladesh."
+        },
+        {
+          "q": "What is described as a great disaster in the song \"Bangladesh\"?",
+          "a": "The humanitarian crisis in Bangladesh is described as a great disaster."
+        },
+        {
+          "q": "What emotion does the narrator express in the song \"Bangladesh\"?",
+          "a": "The narrator expresses sadness, urgency, and deep concern for the people of Bangladesh."
+        },
+        {
+          "q": "What has the narrator never known before in the song \"Bangladesh\"?",
+          "a": "The narrator says he has never known such distress before."
+        },
+        {
+          "q": "What does the narrator ask listeners not to do in the song \"Bangladesh\"?",
+          "a": "The narrator asks listeners not to turn away from the suffering of the people."
+        },
+        {
+          "q": "What does the narrator want to hear from people in the song \"Bangladesh\"?",
+          "a": "The narrator wants to hear people say they will help relieve the people of Bangladesh."
+        },
+        {
+          "q": "What disaster is implied in the song \"Bangladesh\"?",
+          "a": "The song implies the disaster caused by war, famine, and displacement during the 1971 Liberation War."
+        }
+      ],
+      "modelAnswer": "(1) The friend came to the narrator to seek help before his country dies.\n(2) The friend asked the narrator to help save lives in Bangladesh.\n(3) In the song \"Bangladesh\", the narrator is speaking to the global audience, urging them to help the people of Bangladesh.\n(4) The main characters are the narrator, his friend who seeks help, and the suffering people of Bangladesh.\n(5) The friend shows sadness and worry for his country.\n(6) The narrator responded by trying his best and calling others to join in helping.\n(7) The narrator asks others to help relieve the suffering of the people of Bangladesh.\n(8) The song focuses on the country of Bangladesh.",
       "explanation": "",
-      "source": "Class 6 English 1st Paper — Poem: Bangladesh [Lesson-17]",
+      "source": "Class 6 English 1st Paper — Poem: Bangladesh [●Lesson-17]",
       "review": {
         "status": "ok"
       }
@@ -125,10 +727,44 @@
       "difficulty": "unrated",
       "difficultySource": null,
       "marks": 10,
-      "text": "Answer any 5 (five) of the following questions from the poem.\n\nStop look and listen [Lesson-19]\n\"Stop, Look, and Listen\"\nIs a very good rule to use\nNot just before you cross a street,\nBut when you look for clues.",
-      "modelAnswer": "",
+      "text": "Answer any 5 (five) of the following questions from poems in English For Today. (2 × 5 = 10)\n\n(1) What is the main advice given in the poem \"Stop, Look, and Listen\"?\n(2) What three actions does the poem \"Stop, Look, and Listen\" suggest?\n(3) According to the poem \"Stop, Look, and Listen,\" when should this rule be used?\n(4) Why is \"Stop, Look, and Listen\" considered a very good rule in the poem?\n(5) What does the poem \"Stop, Look, and Listen\" compare crossing the street to?\n(6) How does the poem \"Stop, Look, and Listen\" help people stay safe?\n(7) What message does the poem \"Stop, Look, and Listen\" give about being careful?\n(8) Who can benefit from following the advice in \"Stop, Look, and Listen\"?",
+      "pool": [
+        {
+          "q": "What is the main advice given in the poem \"Stop, Look, and Listen\"?",
+          "a": "The main advice given in the poem is to stop, look, and listen before taking action."
+        },
+        {
+          "q": "What three actions does the poem \"Stop, Look, and Listen\" suggest?",
+          "a": "The poem suggests three actions: stopping, looking, and listening."
+        },
+        {
+          "q": "According to the poem \"Stop, Look, and Listen,\" when should this rule be used?",
+          "a": "According to the poem, this rule should be used not only before crossing a street but also when looking for clues."
+        },
+        {
+          "q": "Why is \"Stop, Look, and Listen\" considered a very good rule in the poem?",
+          "a": "It is considered a very good rule because it helps people make safe and wise decisions."
+        },
+        {
+          "q": "What does the poem \"Stop, Look, and Listen\" compare crossing the street to?",
+          "a": "The poem compares crossing the street to searching for clues or making careful decisions."
+        },
+        {
+          "q": "How does the poem \"Stop, Look, and Listen\" help people stay safe?",
+          "a": "The poem helps people stay safe by encouraging them to be alert and observant before acting."
+        },
+        {
+          "q": "What message does the poem \"Stop, Look, and Listen\" give about being careful?",
+          "a": "The poem gives the message that being careful through stopping, looking, and listening can prevent danger."
+        },
+        {
+          "q": "Who can benefit from following the advice in \"Stop, Look, and Listen\"?",
+          "a": "Everyone, especially children and pedestrians, can benefit from following this advice."
+        }
+      ],
+      "modelAnswer": "(1) The main advice given in the poem is to stop, look, and listen before taking action.\n(2) The poem suggests three actions: stopping, looking, and listening.\n(3) According to the poem, this rule should be used not only before crossing a street but also when looking for clues.\n(4) It is considered a very good rule because it helps people make safe and wise decisions.\n(5) The poem compares crossing the street to searching for clues or making careful decisions.\n(6) The poem helps people stay safe by encouraging them to be alert and observant before acting.\n(7) The poem gives the message that being careful through stopping, looking, and listening can prevent danger.\n(8) Everyone, especially children and pedestrians, can benefit from following this advice.",
       "explanation": "",
-      "source": "Class 6 English 1st Paper — Poem: Stop look and listen [Lesson-19]",
+      "source": "Class 6 English 1st Paper — Poem: Stop look and listen [●Lesson-19]",
       "review": {
         "status": "ok"
       }
@@ -147,10 +783,132 @@
       "difficulty": "unrated",
       "difficultySource": null,
       "marks": 10,
-      "text": "Answer any 5 (five) of the following questions from the poem.\n\nAndré [Lesson-27]\n—by Gwendolyn Brooks\nI had a dream last night. I dreamed\nI had to pick a mother out.\nI had to choose a father too.\nAt first, I wondered what to do,\nThere were so many there, it seemed,\nShort and tall and thin and stout.\nBut just before I sprang awake,\nI knew what parents I would take.\nAnd this surprised and made me glad;\nThey were the ones I always had!",
-      "modelAnswer": "",
+      "text": "Answer any 5 (five) of the following questions from poems in English For Today. (2 × 5 = 10)\n\n(1) What did the speaker dream about in the poem \"André\"?\n(2) What was the speaker required to do in the dream in \"André\"?\n(3) What variety of people did the speaker see in the dream in \"André\"?\n(4) How did the speaker feel before waking up in \"André\"?\n(5) What does the speaker's realization in \"André\" suggest about her relationship with her parents?\n(6) What does the poem \"André\" say about family bonds?\n(7) What does the phrase \"I knew what parents I would take\" in \"André\" mean?\n(8) What does the dream in \"André\" symbolize?",
+      "pool": [
+        {
+          "q": "What did the speaker dream about in the poem \"André\"?",
+          "a": "In the poem \"André\", the speaker dreamed about choosing her own parents."
+        },
+        {
+          "q": "What was the speaker required to do in the dream in \"André\"?",
+          "a": "The speaker was required to pick a mother and a father from a group of people."
+        },
+        {
+          "q": "What variety of people did the speaker see in the dream in \"André\"?",
+          "a": "The speaker saw people who were short, tall, thin, and stout."
+        },
+        {
+          "q": "How did the speaker feel before waking up in \"André\"?",
+          "a": "The speaker felt glad and surprised before waking up."
+        },
+        {
+          "q": "What does the speaker's realization in \"André\" suggest about her relationship with her parents?",
+          "a": "The speaker’s realization suggests deep love and contentment with her own parents."
+        },
+        {
+          "q": "What does the poem \"André\" say about family bonds?",
+          "a": "The poem emphasizes the strength and value of existing family bonds."
+        },
+        {
+          "q": "What does the phrase \"I knew what parents I would take\" in \"André\" mean?",
+          "a": "It means the speaker decided to choose the parents she already had."
+        },
+        {
+          "q": "What does the dream in \"André\" symbolize?",
+          "a": "The dream symbolizes the importance of appreciating one’s own family."
+        },
+        {
+          "q": "Why was the speaker initially confused in \"André\"?",
+          "a": "The speaker was confused because there were too many people to choose from."
+        },
+        {
+          "q": "What literary device is used in the line \"I had to pick a mother out\" in \"André\"?",
+          "a": "The line uses metaphor to present an abstract idea in a literal way."
+        },
+        {
+          "q": "What is the turning point in \"André\"?",
+          "a": "The turning point is when the speaker suddenly realizes she would choose the parents she already has."
+        },
+        {
+          "q": "What does \"André\" suggest about making difficult decisions?",
+          "a": "The poem suggests that even difficult decisions can lead to comforting truths."
+        },
+        {
+          "q": "Why does the speaker's realization in \"André\" surprise her?",
+          "a": "The realization surprises her because she didn’t expect to choose the parents she already had."
+        },
+        {
+          "q": "What does the phrase \"made me glad\" in \"André\" indicate?",
+          "a": "It indicates the speaker’s happiness upon realizing her love for her own parents."
+        },
+        {
+          "q": "Why does \"André\" use simple language?",
+          "a": "The poem uses simple language to reflect the innocent thoughts of a child."
+        },
+        {
+          "q": "What is the emotional shift in \"André\"?",
+          "a": "The poem shifts from confusion to joy as the speaker finds comfort in her choice."
+        },
+        {
+          "q": "How does \"André\" make readers reflect on their own families?",
+          "a": "The poem encourages readers to appreciate and value their own families more deeply."
+        },
+        {
+          "q": "What makes the ending of \"André\" satisfzing?",
+          "a": "The ending is satisfying because it concludes with love, acceptance, and gratitude."
+        },
+        {
+          "q": "Why might the speaker feel surprised by her own decision in \"André\"?",
+          "a": "The speaker might feel surprised because the decision came from the heart, not from logic."
+        },
+        {
+          "q": "What lesson can readers take from \"André\"?",
+          "a": "Readers can learn to cherish their loved ones and be grateful for what they already have."
+        },
+        {
+          "q": "How does the structure of \"André\" contribute to its meaning?",
+          "a": "The structure of \"André\", with its short and simple lines, mirrors a child's voice and supports the theme of innocence and clarity."
+        },
+        {
+          "q": "What does the dream in \"André\" teach the speaker?",
+          "a": "The dream teaches the speaker that she alreadz has the best parents for her."
+        },
+        {
+          "q": "Why does the speaker's realization in \"André\" create a sense of relief?",
+          "a": "The realization brings relief because it reassures her that her love for her own parents is true and strong."
+        },
+        {
+          "q": "What emotions are expressed in \"André\"?",
+          "a": "The poem expresses confusion, surprise, happiness, and love."
+        },
+        {
+          "q": "How does the rhyme scheme in \"André\" affect the poem's tone?",
+          "a": "The rhyme scheme gives the poem a playful and rhythmic tone, suitable for a child's dream."
+        },
+        {
+          "q": "What lesson does \"André\" teach about appreciation?",
+          "a": "The poem teaches us to appreciate what we alreadz have, especially our family."
+        },
+        {
+          "q": "How does \"André\" explore the theme of love?",
+          "a": "The poem explores love through the speaker’s realization that her own parents are irreplaceable."
+        },
+        {
+          "q": "What makes \"André\" relatable to readers?",
+          "a": "It feels relatable because many readers also value and love their families deeply."
+        },
+        {
+          "q": "What is the effect of waking up in \"André\"?",
+          "a": "Waking up brings clarity and joy, as the speaker realizes the value of her real parents."
+        },
+        {
+          "q": "What does the repetition of \"I had to\" in \"André\" emphasize?",
+          "a": "The repetition emphasizes the sense of duty and seriousness the speaker felt in making the choice.6"
+        }
+      ],
+      "modelAnswer": "(1) In the poem \"André\", the speaker dreamed about choosing her own parents.\n(2) The speaker was required to pick a mother and a father from a group of people.\n(3) The speaker saw people who were short, tall, thin, and stout.\n(4) The speaker felt glad and surprised before waking up.\n(5) The speaker’s realization suggests deep love and contentment with her own parents.\n(6) The poem emphasizes the strength and value of existing family bonds.\n(7) It means the speaker decided to choose the parents she already had.\n(8) The dream symbolizes the importance of appreciating one’s own family.",
       "explanation": "",
-      "source": "Class 6 English 1st Paper — Poem: André [Lesson-27]",
+      "source": "Class 6 English 1st Paper — Poem: André [●Lesson-27]",
       "review": {
         "status": "ok"
       }

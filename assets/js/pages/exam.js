@@ -45,17 +45,32 @@
       if (/^\((?:i|ii|iii|iv|v|vi|vii|viii)\)\s+/i.test(t)) {
         return `<div class="q-sub-line">${t}</div>`;
       }
-      // Clean inline option pairs (a) ... (b) ...
-      if (/^\([a-d]\)\s+/.test(t) && /\([b-d]\)\s+/.test(t)) {
+      // Clean inline option pairs ONLY when 2+ options share the same line, e.g. "(a) next to (b) remote"
+      if (/\(a\)\s/.test(t) && /\(b\)\s/.test(t)) {
         return `<div class="q-opt-line">${t}</div>`;
       }
-      return `<div class="q-body-line">${t}</div>`;
+      if (/\(c\)\s/.test(t) && /\(d\)\s/.test(t)) {
+        return `<div class="q-opt-line">${t}</div>`;
+      }
+      // Clean spacing after roman numeral like "(iv)Nijhum" -> "(iv) Nijhum"
+      const spaced = t.replace(/^(\((?:i|ii|iii|iv|v|vi|vii|viii)\))([A-Za-z])/, '$1 $2');
+      return `<div class="q-body-line">${spaced}</div>`;
     }).join('');
   }
 
   function renderRichBlock(o) {
     if (!o) return '';
-    return `<div>${fmtQText(o.text)}</div>${(o.tables || []).map(P.tableHTML).join('')}${P.imgHTML(o.images)}`;
+    const tbls = (o.tables || []).map(P.tableHTML).join('');
+    let body = fmtQText(o.text);
+    // For Unseen Passage (Q5/Q6/Q7): place the info-transfer table RIGHT UNDER Q5 (before Q6), not below Q7!
+    if (tbls && o.type === 'unseen-p') {
+      const m6 = body.match(/<div class="q-head-line">6\.\s/);
+      if (m6) {
+        body = body.slice(0, m6.index) + `<div class="q-inline-tbl">${tbls}</div>` + body.slice(m6.index);
+        return `<div>${body}</div>${P.imgHTML(o.images)}`;
+      }
+    }
+    return `<div>${body}</div>${tbls}${P.imgHTML(o.images)}`;
   }
 
   function run() {
@@ -106,6 +121,26 @@
           (r.part ? [r.part] : r.q.parts).forEach((p) => {
             h += `<div class="q-cq-part"><b class="q-part-lbl">${P.esc(p.label)}.</b><div class="q-part-txt">${renderRichBlock(p)}</div></div>`;
           });
+        } else if (r.q.type === 'poem-qa') {
+          // Randomly draw 8 poem questions from the entire ch-06 pool every exam — NO poem stem!
+          const pool = [];
+          (data.questions || []).filter((x) => x.type === 'poem-qa').forEach((pq) => {
+            if (Array.isArray(pq.pool) && pq.pool.length) {
+              pq.pool.forEach((it) => { if (it.q) pool.push(it.q); });
+            } else {
+              (pq.text || '').split('\n').filter((l) => /^\((?:[a-h]|\d+)\)\s+/i.test(l.trim()))
+                .forEach((l) => pool.push(l.replace(/^\((?:[a-h]|\d+)\)\s+/i, '').trim()));
+            }
+          });
+          if (!S._poemQs || S._poemQs.length < 8) {
+            const sh = pool.slice();
+            for (let k = sh.length - 1; k > 0; k--) { const j = Math.floor(Math.random() * (k + 1)); [sh[k], sh[j]] = [sh[j], sh[k]]; }
+            S._poemQs = sh.slice(0, 8);
+            P.store.saveSession(S);
+          }
+          const poemText = 'Answer any 5 (five) of the following questions from poems in English For Today. (2 × 5 = 10)\n\n' +
+            S._poemQs.map((qt, qi) => `(${String.fromCharCode(97 + qi)}) ${qt}`).join('\n');
+          h += `<div class="q-passage-wrap">${fmtQText(poemText)}</div>`;
         } else {
           h += `<div class="q-passage-wrap">${renderRichBlock(r.q)}</div>`;
         }

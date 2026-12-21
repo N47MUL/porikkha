@@ -1,5 +1,5 @@
 {
-  "patternId": "class-6-english-1-v1",
+  "patternId": "class-6-english-1-v2",
   "class": 6,
   "subject": "english-1",
   "title": "Class 6 — English 1st Paper",
@@ -9,67 +9,31 @@
   "note": "rules ক্ষেত্রটি শুধু নোট; ইঞ্জিন এখনো যাচাই করে না।",
   "sections": [
     {
-      "key": "seen-mcq",
-      "heading": "1. MCQ (Seen Passage 1)",
-      "questionType": "seen-mcq",
+      "key": "seen-p1",
+      "heading": "Seen Passage 1 (Q1: MCQ & Q2: Questions)",
+      "questionType": "seen-p1",
       "count": 1,
       "attempt": 1,
-      "marksEach": 7,
-      "instructions": "Choose the correct answer from the alternatives. (1 × 7 = 7)"
+      "marksEach": 17,
+      "instructions": "Read the passage and answer both Q1 (MCQ: 1×7=7) and Q2 (Questions: 2×5=10)."
     },
     {
-      "key": "seen-qa",
-      "heading": "2. Answering Questions (Seen Passage 1)",
-      "questionType": "seen-qa",
+      "key": "seen-p2",
+      "heading": "Seen Passage 2 (Q3: Gap Filling & Q4: Vocabulary)",
+      "questionType": "seen-p2",
       "count": 1,
       "attempt": 1,
       "marksEach": 10,
-      "instructions": "Answer the following questions from the passage. (2 × 5 = 10)"
+      "instructions": "Read the passage and answer both Q3 (Gap filling: 1×5=5) and Q4 (Synonyms/Antonyms: 1×5=5)."
     },
     {
-      "key": "gap-fill",
-      "heading": "3. Gap Filling (Seen Passage 2)",
-      "questionType": "gap-fill",
+      "key": "unseen-p",
+      "heading": "Unseen Passage (Q5: Info Transfer, Q6: True/False & Q7: Summary)",
+      "questionType": "unseen-p",
       "count": 1,
       "attempt": 1,
-      "marksEach": 5,
-      "instructions": "Fill in each gap with a suitable word based on the passage. (1 × 5 = 5)"
-    },
-    {
-      "key": "vocabulary",
-      "heading": "4. Vocabulary — Synonyms & Antonyms (Seen Passage 2)",
-      "questionType": "vocabulary",
-      "count": 1,
-      "attempt": 1,
-      "marksEach": 5,
-      "instructions": "Write the synonyms or antonyms of the words as directed. (1 × 5 = 5)"
-    },
-    {
-      "key": "info-transfer",
-      "heading": "5. Information Transfer (Unseen Passage)",
-      "questionType": "info-transfer",
-      "count": 1,
-      "attempt": 1,
-      "marksEach": 5,
-      "instructions": "Complete the table with the information given in the passage. (1 × 5 = 5)"
-    },
-    {
-      "key": "true-false",
-      "heading": "6. True / False (Unseen Passage)",
-      "questionType": "true-false",
-      "count": 1,
-      "attempt": 1,
-      "marksEach": 5,
-      "instructions": "Read the statements and write True or False (with correct answer if false). (1 × 5 = 5)"
-    },
-    {
-      "key": "summary",
-      "heading": "7. Writing Summary (Unseen Passage)",
-      "questionType": "summary",
-      "count": 1,
-      "attempt": 1,
-      "marksEach": 10,
-      "instructions": "Summarize the passage in your own words. (10)"
+      "marksEach": 20,
+      "instructions": "Read the unseen passage and answer Q5 (Info Transfer: 5), Q6 (True/False: 5) and Q7 (Summary: 10)."
     },
     {
       "key": "matching",

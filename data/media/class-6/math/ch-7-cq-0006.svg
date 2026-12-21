@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 165" width="280" height="165" style="background:#fff"><style>
+  text{font-family:"Times New Roman",Times,serif;font-size:15px;fill:#132036}
+  .lbl{font-weight:700;font-size:15px}
+  .ang{font-size:13px;fill:#0369a1;font-style:italic}
+  .ln{stroke:#132036;stroke-width:2;fill:none;stroke-linecap:round}
+  .arc{stroke:#0284c7;stroke-width:1.4;fill:none}
+</style>
+<defs>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#132036"/>
+  </marker>
+</defs>
+      <line class="ln" x1="108" y1="126" x2="256" y2="126"/>
+      <line class="ln" x1="34" y1="62" x2="164" y2="126"/>
+      <line class="ln" x1="102" y1="32" x2="108" y2="126"/>
+      <path class="arc" d="M 88 89 A 22 22 0 0 0 106 105"/>
+      <path class="arc" d="M 142 115 A 24 24 0 0 1 138 126"/>
+      <text class="lbl" x="88" y="26">E</text>
+      <text class="lbl" x="20" y="64">D</text>
+      <text class="lbl" x="82" y="105">C</text>
+      <text class="lbl" x="104" y="144">A</text>
+      <text class="lbl" x="164" y="144">B</text>
+      <text class="lbl" x="259" y="131">F</text>
+      <text class="ang" x="58" y="68">50°</text>
+      <text class="ang" x="122" y="121">50°</text>
+    </svg>

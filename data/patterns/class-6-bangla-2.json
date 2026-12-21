@@ -1,0 +1,34 @@
+{
+  "patternId": "class-6-bangla-2-v1",
+  "class": 6,
+  "subject": "bangla-2",
+  "title": "ষষ্ঠ শ্রেণি — বাংলা ২য় পত্র",
+  "fullMarks": 50,
+  "durationMinutes": null,
+  "source": "এনসিটিবি প্রচলিত নম্বর বিভাজন (ব্যাকরণ বহুনির্বাচনি + নির্মিতি)",
+  "note": "rules ক্ষেত্রটি শুধু নোট; ইঞ্জিন এখনো যাচাই করে না।",
+  "sections": [
+    {
+      "key": "grammar",
+      "heading": "ক-বিভাগ: ব্যাকরণ (বহুনির্বাচনি)",
+      "questionType": "mcq",
+      "count": 20,
+      "marksEach": 1,
+      "instructions": "সঠিক উত্তরটি বেছে নাও।",
+      "rules": [
+        "ব্যাকরণ অংশ থেকে ২০টি বহুনির্বাচনি প্রশ্ন"
+      ]
+    },
+    {
+      "key": "nirmiti",
+      "heading": "খ-বিভাগ: নির্মিতি / লিখিত",
+      "questionType": "written",
+      "count": 4,
+      "marksEach": null,
+      "instructions": "প্রদত্ত প্রশ্নগুলোর উত্তর দাও।",
+      "rules": [
+        "সারাংশ/সারমর্ম, ভাব-সম্প্রসারণ, অনুচ্ছেদ, পত্র ও প্রবন্ধ রচনা"
+      ]
+    }
+  ]
+}

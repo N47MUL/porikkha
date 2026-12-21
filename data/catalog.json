@@ -395,6 +395,59 @@
               "file": "data/questions/class-6/ict/ch-05.json"
             }
           ]
+        },
+        {
+          "id": "hindu",
+          "name": "হিন্দুধর্ম ও নৈতিক শিক্ষা",
+          "pattern": "data/patterns/class-6-hindu.json",
+          "questionTypes": {
+            "mcq": "বহুনির্বাচনি",
+            "gyan": "জ্ঞানমূলক",
+            "onudhabon": "অনুধাবনমূলক",
+            "cq": "সৃজনশীল"
+          },
+          "chapters": [
+            {
+              "id": "ch-01",
+              "name": "স্রষ্টা ও সৃষ্টি",
+              "file": "data/questions/class-6/hindu/ch-01.json"
+            },
+            {
+              "id": "ch-02",
+              "name": "ধর্মগ্রন্থ",
+              "file": "data/questions/class-6/hindu/ch-02.json"
+            },
+            {
+              "id": "ch-03",
+              "name": "হিন্দুধর্মের স্বরূপ ও বিশ্বাস",
+              "file": "data/questions/class-6/hindu/ch-03.json"
+            },
+            {
+              "id": "ch-04",
+              "name": "নিত্যকর্ম ও যোগাসন",
+              "file": "data/questions/class-6/hindu/ch-04.json"
+            },
+            {
+              "id": "ch-05",
+              "name": "দেব-দেবী ও পূজা-পার্বণ",
+              "file": "data/questions/class-6/hindu/ch-05.json"
+            },
+            {
+              "id": "ch-06",
+              "name": "ধর্মীয় উপাখ্যানে নৈতিক শিক্ষা",
+              "file": "data/questions/class-6/hindu/ch-06.json"
+            },
+            {
+              "id": "ch-07",
+              "name": "আদর্শ জীবনচরিত",
+              "file": "data/questions/class-6/hindu/ch-07.json"
+            },
+            {
+              "id": "ch-08",
+              "name": "হিন্দুধর্ম ও নৈতিক মূল্যবোধ",
+              "file": "data/questions/class-6/hindu/ch-08.json"
+            }
+          ]
         }
       ]
     },

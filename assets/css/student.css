@@ -1,10 +1,22 @@
-/* Student-only screens: distraction-free exam layout */
-.exam-top{position:sticky;top:0;z-index:30;background:var(--card);border-bottom:1px solid var(--line)}
-.exam-top .wrap{display:flex;gap:12px;align-items:center;padding-top:8px;padding-bottom:8px}
-.exam-top h1{font-size:1.05rem;margin:0}
-.timer{font-weight:700;font-size:1.3rem;font-variant-numeric:tabular-nums;padding:4px 14px;border-radius:10px;background:var(--accent-soft);color:var(--accent)}
-.timer.low{background:var(--bad-soft);color:var(--bad)}
-.exam-layout{display:grid;gap:16px}
-@media(min-width:900px){.exam-layout{grid-template-columns:1fr 260px}.exam-nav{position:sticky;top:86px;align-self:start}}
-.exam-q{font-size:1.1rem}
+/* Student-only screens: clean distraction-free exam layout */
+.exam-top{
+  position:sticky;top:0;z-index:30;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+  box-shadow:0 2px 12px rgba(15,23,42,.05);
+}
+.exam-top .wrap{display:flex;gap:12px;align-items:center;padding-top:10px;padding-bottom:10px}
+.exam-top h1{font-size:1.06rem;margin:0;color:var(--ink)}
+.timer{
+  font-weight:700;font-size:1.2rem;font-variant-numeric:tabular-nums;
+  padding:6px 16px;border-radius:999px;
+  background:var(--accent-soft);color:var(--accent);
+  border:1px solid color-mix(in srgb,var(--accent) 22%,transparent);
+}
+.timer.low{background:var(--bad-soft);color:var(--bad);border-color:rgba(220,38,38,.28);animation:pulseWarn 1.4s infinite}
+.exam-layout{display:grid;gap:18px}
+@media(min-width:900px){.exam-layout{grid-template-columns:1fr 276px}.exam-nav{position:sticky;top:88px;align-self:start}}
+.exam-q{font-size:1.08rem;line-height:1.72}
 .exam-q .qno{font-weight:700;color:var(--accent)}

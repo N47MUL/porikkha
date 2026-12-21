@@ -9,11 +9,16 @@
       "type": "cq",
       "tags": [
         "math",
-        "srijonshil"
+        "srijonshil",
+        "সম্পূরক কোণ"
       ],
       "difficulty": "unrated",
       "difficultySource": null,
       "marks": 10,
+      "stimulus": {
+        "text": "",
+        "images": []
+      },
       "parts": [
         {
           "id": "c6-math-6-comb-cq-0001-ka",
@@ -40,16 +45,13 @@
           "marks": 4,
           "difficulty": "unrated",
           "text": "∠y = 2∠x হলে ∠z এর সম্পূরক কোণের মান কত ডিগ্রী তা নির্ণয় কর।",
-          "modelAnswer": ""
+          "modelAnswer": "150°।"
         }
       ],
       "source": "ষষ্ঠ শ্রেণি গণিত — অধ্যায় ৬ (সমন্বিত) — জ্যামিতির মৌলিক ধারণা",
       "review": {
-        "status": "ok"
-      },
-      "stimulus": {
-        "text": "সম্পূরক কোণ",
-        "images": []
+        "status": "needs-review",
+        "note": "উদ্দীপক ফাঁকা"
       }
     },
     {
@@ -60,11 +62,16 @@
       "type": "cq",
       "tags": [
         "math",
-        "srijonshil"
+        "srijonshil",
+        "সম্পূরক কোণ"
       ],
       "difficulty": "unrated",
       "difficultySource": null,
       "marks": 10,
+      "stimulus": {
+        "text": "OC রশ্মির প্রান্তবিন্দু O তে AB সরল রেখাটি মিলিত হয়েছে।",
+        "images": []
+      },
       "parts": [
         {
           "id": "c6-math-6-comb-cq-0002-ka",
@@ -73,7 +80,7 @@
           "marks": 2,
           "difficulty": "unrated",
           "text": "উপরের তথ্যের ভিত্তিতে চিত্র অঙ্কন কর।",
-          "modelAnswer": ""
+          "modelAnswer": "30°, 60°"
         },
         {
           "id": "c6-math-6-comb-cq-0002-kha",
@@ -97,10 +104,6 @@
       "source": "ষষ্ঠ শ্রেণি গণিত — অধ্যায় ৬ (সমন্বিত) — জ্যামিতির মৌলিক ধারণা",
       "review": {
         "status": "ok"
-      },
-      "stimulus": {
-        "text": "সম্পূরক কোণ\nOC রশ্মির প্রান্তবিন্দু O তে AB সরল রেখাটি মিলিত হয়েছে।",
-        "images": []
       }
     },
     {
@@ -111,11 +114,16 @@
       "type": "cq",
       "tags": [
         "math",
-        "srijonshil"
+        "srijonshil",
+        "সামান্তরিক"
       ],
       "difficulty": "unrated",
       "difficultySource": null,
       "marks": 10,
+      "stimulus": {
+        "text": "একটি সামান্তরিকের একটি বাহুর দৈর্ঘ্য চার সে.মি. এবং পাশের একটি বাহুর দৈর্ঘ্য তিন সে.মি.।",
+        "images": []
+      },
       "parts": [
         {
           "id": "c6-math-6-comb-cq-0003-ka",
@@ -148,10 +156,6 @@
       "source": "ষষ্ঠ শ্রেণি গণিত — অধ্যায় ৬ (সমন্বিত) — জ্যামিতির মৌলিক ধারণা",
       "review": {
         "status": "ok"
-      },
-      "stimulus": {
-        "text": "সামান্তরিক\nএকটি সামান্তরিকের একটি বাহুর দৈর্ঘ্য চার সে.মি. এবং পাশের একটি বাহুর দৈর্ঘ্য তিন সে.মি.।",
-        "images": []
       }
     },
     {
@@ -162,11 +166,16 @@
       "type": "cq",
       "tags": [
         "math",
-        "srijonshil"
+        "srijonshil",
+        "বিপ্রতীপ কোণ, সম্পূরক কোণ"
       ],
       "difficulty": "unrated",
       "difficultySource": null,
       "marks": 10,
+      "stimulus": {
+        "text": "PQ ও MN রেখাদ্বয় পরস্পর O বিন্দুতে ছেদ করেছে।\n]",
+        "images": []
+      },
       "parts": [
         {
           "id": "c6-math-6-comb-cq-0004-ka",
@@ -199,10 +208,6 @@
       "source": "ষষ্ঠ শ্রেণি গণিত — অধ্যায় ৬ (সমন্বিত) — জ্যামিতির মৌলিক ধারণা",
       "review": {
         "status": "ok"
-      },
-      "stimulus": {
-        "text": "বিপ্রতীপ কোণ, সম্পূরক কোণ\nPQ ও MN রেখাদ্বয় পরস্পর O বিন্দুতে ছেদ করেছে।\n]",
-        "images": []
       }
     }
   ]

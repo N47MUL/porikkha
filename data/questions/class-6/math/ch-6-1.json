@@ -2,106 +2,6 @@
   "chapter": "ch-6-1",
   "questions": [
     {
-      "id": "c6-math-6-1-short-0001",
-      "class": 6,
-      "subject": "math",
-      "chapter": "ch-6-1",
-      "type": "short",
-      "tags": [
-        "math"
-      ],
-      "difficulty": "unrated",
-      "difficultySource": null,
-      "marks": 4,
-      "text": "নিচের ছবিটি লক্ষ কর এবং প্রশ্নগুলোর উত্তর দাও।\nক. উপরের তিনটি বিন্দু দিয়ে কয়টি ভিন্ন রেখাংশের নাম করা যায়? নামগুলো উল্লেখ কর।\nখ. উপরের তিনটি বিন্দু দিয়ে কয়টি ভিন্ন রেখার নাম করা যায়? নামগুলো লেখ।\nগ. উপরের তিনটি বিন্দু দিয়ে কয়টি রশ্মির নাম করা যায় ? নামগুলো লেখ।\nঘ. AB, BC, AC রেখাংশগুলোর মধ্যে একটি সম্পর্ক উল্লেখ কর।",
-      "modelAnswer": "ক. উপরের তিনটি বিন্দু দিয়ে ভিন্ন ভিন্ন তিনটি রেখাংশের নাম করা যায়। নিম্নে নামগুলো উল্লেখ করা হলো :\n(i) AB রেখাংশ (ii) BC রেখাংশ (iii) AC রেখাংশ।\nখ. উপরের তিনটি বিন্দু দিয়ে তিনটি রেখার নাম করা যায়।\nরেখাগুলোর নাম হলো : (i) $(\\text{,অই}$ (ii) $(\\text{,ইঈ}$ ও (iii) $(\\text{,অঈ}$ ।\nগ. উপরের তিনটি বিন্দু দিয়ে ছয়টি রশ্মির নাম করা যায়। নিচে রশ্মিগুলোর নাম দেয়া হলো :\n(i) AC রশ্মি (iii) AB রশ্মি (v) BC রশ্মি\n(ii) CA রশ্মি (iv) BA রশ্মি (vi) CB রশ্মি\nঘ. AB, BC, AC রেখাংশগুলোর মধ্যে সম্পর্ক হলো :\nAC = AB + BC",
-      "explanation": "",
-      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
-      "review": {
-        "status": "ok"
-      }
-    },
-    {
-      "id": "c6-math-6-1-short-0002",
-      "class": 6,
-      "subject": "math",
-      "chapter": "ch-6-1",
-      "type": "short",
-      "tags": [
-        "math"
-      ],
-      "difficulty": "unrated",
-      "difficultySource": null,
-      "marks": 4,
-      "text": "নিচের চিত্রটি লক্ষ কর :\nচিত্রের আলোকে নিচের কোনটি সঠিক একান্তর কোণ নির্দেশ করে?\nক. ∠AMP, ∠CNP ● ∠CNP, ∠BMQ\nগ. ∠BMP, ∠BMQ ঘ. ∠BMP, ∠DNQ",
-      "modelAnswer": "",
-      "explanation": "",
-      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
-      "review": {
-        "status": "ok"
-      }
-    },
-    {
-      "id": "c6-math-6-1-short-0003",
-      "class": 6,
-      "subject": "math",
-      "chapter": "ch-6-1",
-      "type": "short",
-      "tags": [
-        "math"
-      ],
-      "difficulty": "unrated",
-      "difficultySource": null,
-      "marks": 4,
-      "text": "পাশের চিত্রে,a = ?\nb = ?\nc = ?\nd = ?",
-      "modelAnswer": "চিত্রে ৩০° কোণ এর বিপ্রতীপ কোণ b ।\n∴ b = ৩০° [কারণ বিপ্রতীপ কোণসমূহ পরস্পর সমান]\nআবার, প্রদত্ত চিত্রে ৩০° কোণ এর বিপ্রতীপ কোণ c\n∴ c = ৩০°\nএখন, a + b + c = এক সরলকোণ = ১৮০°\nবা, a + ৩০° + ৩০° = ১৮০°\nবা, a = ১৮০° — ৩০° — ৩০°\n∴ a = ১২০°\nআবার, a কোণ এর বিপ্রতীপ কোণ d\n∴ d = ১২০°\n∴ a = ১২০°, b = ৩০°, c = ৩০° এবং d = ১২০°",
-      "explanation": "",
-      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
-      "review": {
-        "status": "ok"
-      }
-    },
-    {
-      "id": "c6-math-6-1-short-0004",
-      "class": 6,
-      "subject": "math",
-      "chapter": "ch-6-1",
-      "type": "short",
-      "tags": [
-        "math"
-      ],
-      "difficulty": "unrated",
-      "difficultySource": null,
-      "marks": 4,
-      "text": "প্রমাণ কর যে, বিপ্রতীপ কোণদ্বয়ের সমদ্বিখণ্ডকদ্বয় একই সরলরেখায় অবস্থিত।",
-      "modelAnswer": "মনে করি, AB এবং CD সরলরেখা পরস্পর O বিন্দুতে ছেদ করেছে। তাহলে, ∠AOD এর বিপ্রতীপ ∠BOC। ∠AOD এর সমদ্বিখণ্ডক EO এবং ∠BOC এর সমদ্বিখণ্ডক FO।\nপ্রমাণ করতে হবে যে, EO এবং FO একই সরলরেখায় অবস্থিত অর্থাৎ EF একটি সরলরেখা।\nপ্রমাণ : DO রেখা AB রেখার সাথে O বিন্দুতে মিলিত হয়েছে।\n∴ ∠AOD + ∠BOD = ২ সমকোণ .......... (র)\nআবার, BO রেখা CD রেখার সাথে O বিন্দুতে মিলিত হয়েছে।\n∴ ∠BOD + ∠ BOC = ২ সমকোণ .......... (রর)\nসমীকরণ (i) ও (ii) তুলনা করলে পাই,\n∴ ∠AOD + ∠ BOD = ∠BOD + ∠BOC\n∴ ∠AOD = ∠BOC [উভয়পক্ষ হতে ∠BOD বাদ দিয়ে]\nবা, $\\frac{১}{২}$ ∠AOD = $\\frac{১}{২}$ ∠BOC [উভয়পক্ষে $\\frac{১}{২}$ দ্বারা গুণ করে]\n∴ ∠AOE = ∠BOF\n[ OE ও OF যথাক্রমে ∠AOD ও ∠BOC এর সমদ্বিখণ্ডক]\nসমীকরণ (i) হতে পাই,\nএখন, ∠AOE + ∠EOD + ∠BOD = ২ সমকোণ;\n[ ∠AOD = ∠AOE + ∠EOD]\nবা, ∠BOF + ∠EOD + ∠BOD = ২ সমকোণ; [ ∠AOE = ∠BOF]\nবা, ∠EOD + ∠BOD + ∠BOF = ২ সমকোণ\n∴ ∠EOF = ২ সমকোণ = এক সরল কোণ\n∴ EO এবং FO সরলরেখাদ্বয় একই সরলরেখায় অবস্থিত। অর্থাৎ EF একটি সরলরেখা।\nঅতএব, বিপ্রতীপ কোণদ্বয়ের সমদ্বিখণ্ডকদ্বয় একই সরলরেখায় অবস্থিত। [প্রমাণিত]",
-      "explanation": "",
-      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
-      "review": {
-        "status": "ok"
-      }
-    },
-    {
-      "id": "c6-math-6-1-short-0005",
-      "class": 6,
-      "subject": "math",
-      "chapter": "ch-6-1",
-      "type": "short",
-      "tags": [
-        "math"
-      ],
-      "difficulty": "unrated",
-      "difficultySource": null,
-      "marks": 4,
-      "text": "পাশের চিত্র থেকে প্রমাণ কর যে,\n∠x + ∠y = 90°.",
-      "modelAnswer": "প্রদত্ত চিত্র হতে প্রমাণ করতে হবে যে, ∠x + ∠y = 90°\nপ্রমাণ : প্রদত্ত চিত্র হতে,\n∠x + ∠x + ∠y + ∠y = 180° = 1 সরলকোণ\nবা, 2 ∠x + 2 ∠ y = 180° [ 1 সরলকোণ = 180°]\nবা, 2 (∠ x + ∠y) = 180°\nবা, ∠x + ∠y = $১৮০(,২$\n∴ ∠ x + ∠y = 90° [প্রমাণিত]\nঅতিরিক্ত সৃজনশীল প্রশ্ন ও সমাধানঃ অনুশীলনী ৬.১ এর আলোকে",
-      "explanation": "",
-      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
-      "review": {
-        "status": "ok"
-      }
-    },
-    {
       "id": "c6-math-6-1-cq-0001",
       "class": 6,
       "subject": "math",
@@ -109,11 +9,16 @@
       "type": "cq",
       "tags": [
         "math",
-        "srijonshil"
+        "srijonshil",
+        "সম্পূরক কোণ, বিপ্রতীপ কোণ"
       ],
       "difficulty": "unrated",
       "difficultySource": null,
       "marks": 10,
+      "stimulus": {
+        "text": "AB সরলরেখার O বিন্দুতে OC রশ্মির প্রান্তবিন্দু মিলিত হয়েছে। ফলে ∠AOC ও ∠COB সন্নিহিত কোণ উৎপন্ন হয়েছে।\n]",
+        "images": []
+      },
       "parts": [
         {
           "id": "c6-math-6-1-cq-0001-ka",
@@ -146,10 +51,6 @@
       "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
       "review": {
         "status": "ok"
-      },
-      "stimulus": {
-        "text": "সম্পূরক কোণ, বিপ্রতীপ কোণ\nAB সরলরেখার O বিন্দুতে OC রশ্মির প্রান্তবিন্দু মিলিত হয়েছে। ফলে ∠AOC ও ∠COB সন্নিহিত কোণ উৎপন্ন হয়েছে।\n]",
-        "images": []
       }
     },
     {
@@ -160,11 +61,16 @@
       "type": "cq",
       "tags": [
         "math",
-        "srijonshil"
+        "srijonshil",
+        "সম্পূরক কোণ, লম্ব অঙ্কন"
       ],
       "difficulty": "unrated",
       "difficultySource": null,
       "marks": 10,
+      "stimulus": {
+        "text": "চিত্রে AB || CD.\n[মতিঝিল আইডিয়াল স্কুল এন্ড কলেজ, ঢাকা]",
+        "images": []
+      },
       "parts": [
         {
           "id": "c6-math-6-1-cq-0002-ka",
@@ -197,10 +103,6 @@
       "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
       "review": {
         "status": "ok"
-      },
-      "stimulus": {
-        "text": "সম্পূরক কোণ, লম্ব অঙ্কন\nচিত্রে AB || CD.\n[মতিঝিল আইডিয়াল স্কুল এন্ড কলেজ, ঢাকা]",
-        "images": []
       }
     },
     {
@@ -211,11 +113,16 @@
       "type": "cq",
       "tags": [
         "math",
-        "srijonshil"
+        "srijonshil",
+        "সম্পূরক কোণ, বিপ্রতীপ কোণ, লম্ব অঙ্কন"
       ],
       "difficulty": "unrated",
       "difficultySource": null,
       "marks": 10,
+      "stimulus": {
+        "text": "[তাসলিমা মেমোরিয়াল একাডেমি, বরগুনা]",
+        "images": []
+      },
       "parts": [
         {
           "id": "c6-math-6-1-cq-0003-ka",
@@ -248,10 +155,6 @@
       "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
       "review": {
         "status": "ok"
-      },
-      "stimulus": {
-        "text": "সম্পূরক কোণ, বিপ্রতীপ কোণ, লম্ব অঙ্কন\n[তাসলিমা মেমোরিয়াল একাডেমি, বরগুনা]",
-        "images": []
       }
     },
     {
@@ -262,11 +165,16 @@
       "type": "cq",
       "tags": [
         "math",
-        "srijonshil"
+        "srijonshil",
+        "বর্গ, লম্ব অঙ্কন"
       ],
       "difficulty": "unrated",
       "difficultySource": null,
       "marks": 10,
+      "stimulus": {
+        "text": "অপু এমন একটি বর্গ আঁকল যার প্রতিটি বাহুর দৈর্ঘ্য 5 সে.মি.।",
+        "images": []
+      },
       "parts": [
         {
           "id": "c6-math-6-1-cq-0004-ka",
@@ -275,7 +183,7 @@
           "marks": 2,
           "difficulty": "unrated",
           "text": "বর্গটির ক্ষেত্রফল কত বর্গ সে.মি.?",
-          "modelAnswer": "বর্গের প্রত্যেক বাহুর দৈর্ঘ্য 5 সে.মি.\n∴ বর্গের ক্ষেত্রফল = (5)2 বর্গ সে.মি.\n= 25 বর্গ সে.মি. (Ans.)"
+          "modelAnswer": "বর্গের প্রত্যেক বাহুর দৈর্ঘ্য 5 সে.মি.\n∴ বর্গের ক্ষেত্রফল = $(5)^{2}$ বর্গ সে.মি.\n= 25 বর্গ সে.মি. (Ans.)"
         },
         {
           "id": "c6-math-6-1-cq-0004-kha",
@@ -299,10 +207,6 @@
       "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
       "review": {
         "status": "ok"
-      },
-      "stimulus": {
-        "text": "বর্গ, লম্ব অঙ্কন\nঅপু এমন একটি বর্গ আঁকল যার প্রতিটি বাহুর দৈর্ঘ্য 5 সে.মি.।",
-        "images": []
       }
     },
     {
@@ -313,11 +217,16 @@
       "type": "cq",
       "tags": [
         "math",
-        "srijonshil"
+        "srijonshil",
+        "সম্পূরক কোণ, বিপ্রতীপ কোণ"
       ],
       "difficulty": "unrated",
       "difficultySource": null,
       "marks": 10,
+      "stimulus": {
+        "text": "AB ও CD পরস্পর O বিন্দুতে ছেদ করেছে।\n]",
+        "images": []
+      },
       "parts": [
         {
           "id": "c6-math-6-1-cq-0005-ka",
@@ -350,10 +259,6 @@
       "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
       "review": {
         "status": "ok"
-      },
-      "stimulus": {
-        "text": "সম্পূরক কোণ, বিপ্রতীপ কোণ\nAB ও CD পরস্পর O বিন্দুতে ছেদ করেছে।\n]",
-        "images": []
       }
     },
     {
@@ -364,11 +269,16 @@
       "type": "cq",
       "tags": [
         "math",
-        "srijonshil"
+        "srijonshil",
+        "সম্পূরক কোণ, বিপ্রতীপ কোণ ও এর সমদ্বিখণ্"
       ],
       "difficulty": "unrated",
       "difficultySource": null,
       "marks": 10,
+      "stimulus": {
+        "text": "[কুমিল্লা মডার্ন হাই স্কুল]",
+        "images": []
+      },
       "parts": [
         {
           "id": "c6-math-6-1-cq-0006-ka",
@@ -401,10 +311,6 @@
       "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
       "review": {
         "status": "ok"
-      },
-      "stimulus": {
-        "text": "সম্পূরক কোণ, বিপ্রতীপ কোণ ও এর সমদ্বিখণ্ডক\n[কুমিল্লা মডার্ন হাই স্কুল]",
-        "images": []
       }
     },
     {
@@ -415,11 +321,16 @@
       "type": "cq",
       "tags": [
         "math",
-        "srijonshil"
+        "srijonshil",
+        "সম্পূরক কোণ"
       ],
       "difficulty": "unrated",
       "difficultySource": null,
       "marks": 10,
+      "stimulus": {
+        "text": "OC রশ্মির প্রান্তবিন্দু O তে AB সরলরেখাটি মিলিত হয়েছে।\n[চট্টগ্রাম সরকারি উচ্চ বিদ্যালয়]",
+        "images": []
+      },
       "parts": [
         {
           "id": "c6-math-6-1-cq-0007-ka",
@@ -452,10 +363,6 @@
       "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
       "review": {
         "status": "ok"
-      },
-      "stimulus": {
-        "text": "সম্পূরক কোণ\nOC রশ্মির প্রান্তবিন্দু O তে AB সরলরেখাটি মিলিত হয়েছে।\n[চট্টগ্রাম সরকারি উচ্চ বিদ্যালয়]",
-        "images": []
       }
     },
     {
@@ -466,11 +373,16 @@
       "type": "cq",
       "tags": [
         "math",
-        "srijonshil"
+        "srijonshil",
+        "সম্পূরক কোণ"
       ],
       "difficulty": "unrated",
       "difficultySource": null,
       "marks": 10,
+      "stimulus": {
+        "text": "[রংপুর জিলা স্কুল]",
+        "images": []
+      },
       "parts": [
         {
           "id": "c6-math-6-1-cq-0008-ka",
@@ -503,10 +415,6 @@
       "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
       "review": {
         "status": "ok"
-      },
-      "stimulus": {
-        "text": "সম্পূরক কোণ\n[রংপুর জিলা স্কুল]",
-        "images": []
       }
     },
     {
@@ -517,11 +425,16 @@
       "type": "cq",
       "tags": [
         "math",
-        "srijonshil"
+        "srijonshil",
+        "সম্পূরক কোণ, বিপ্রতীপ কোণ"
       ],
       "difficulty": "unrated",
       "difficultySource": null,
       "marks": 10,
+      "stimulus": {
+        "text": "চিত্রে PR, ST, WZ রেখাত্রয় পরস্পর O বিন্দুতে ছেদ করেছে।",
+        "images": []
+      },
       "parts": [
         {
           "id": "c6-math-6-1-cq-0009-ka",
@@ -554,10 +467,6 @@
       "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
       "review": {
         "status": "ok"
-      },
-      "stimulus": {
-        "text": "সম্পূরক কোণ, বিপ্রতীপ কোণ\nচিত্রে PR, ST, WZ রেখাত্রয় পরস্পর O বিন্দুতে ছেদ করেছে।",
-        "images": []
       }
     },
     {
@@ -568,11 +477,16 @@
       "type": "cq",
       "tags": [
         "math",
-        "srijonshil"
+        "srijonshil",
+        "সম্পূরক কোণ, বিপ্রতীপ কোণ"
       ],
       "difficulty": "unrated",
       "difficultySource": null,
       "marks": 10,
+      "stimulus": {
+        "text": "চিত্রে, AB ও CD রেখাংশ দুইটি পরস্পর O বিন্দুতে ছেদ করে।",
+        "images": []
+      },
       "parts": [
         {
           "id": "c6-math-6-1-cq-0010-ka",
@@ -599,16 +513,12 @@
           "marks": 4,
           "difficulty": "unrated",
           "text": "দেখাও যে, ∠AOC = ∠BOD এবং ∠AOD = ∠BOC.",
-          "modelAnswer": "মনে করি, AB ও CD রেখাদ্বয় পরস্পর O বিন্দুতে ছেদ করেছে। ফলে O বিন্দুতে ∠AOC, ∠COB, ∠BOD, ∠AOD কোণ উৎপন্ন হয়েছে। প্রমাণ করতে হবে যে, ∠AOC = বিপ্রতীপ ∠BOD এবং ∠AOD= বিপ্রতীপ ∠BOC.\nপ্রমাণ : OA রশ্মির O বিন্দুতে CD রেখা মিলিত হয়েছে।\n∴ ∠AOC + ∠AOD = ১ সরল কোণ = ২ সমকোণ\nআবার, OD রশ্মির O বিন্দুতে AB রেখা মিলিত হয়েছে।\n∴ ∠AOD + ∠BOD = ১ সরলকোণ = ২ সমকোণ\nসুতরাং ∠AOC + ∠AOD = ∠AOD + ∠BOD\n∴ ∠AOC = ∠BOD [উভয়পক্ষ থেকে ∠AOD বাদ দিয়ে]\nঅনুরূপভাবে দেখানো যায় যে, ∠AOD = ∠BOC (প্রমাণিত)\nঅতিরিক্ত সৃজনশীল প্রশ্ন ও উত্তরসংকেত অনুশীলনী ৬.১ এর আলোকে"
+          "modelAnswer": "মনে করি, AB ও CD রেখাদ্বয় পরস্পর O বিন্দুতে ছেদ করেছে। ফলে O বিন্দুতে ∠AOC, ∠COB, ∠BOD, ∠AOD কোণ উৎপন্ন হয়েছে। প্রমাণ করতে হবে যে, ∠AOC = বিপ্রতীপ ∠BOD এবং ∠AOD= বিপ্রতীপ ∠BOC.\nপ্রমাণ : OA রশ্মির O বিন্দুতে CD রেখা মিলিত হয়েছে।\n∴ ∠AOC + ∠AOD = ১ সরল কোণ = ২ সমকোণ\nআবার, OD রশ্মির O বিন্দুতে AB রেখা মিলিত হয়েছে।\n∴ ∠AOD + ∠BOD = ১ সরলকোণ = ২ সমকোণ\nসুতরাং ∠AOC + ∠AOD = ∠AOD + ∠BOD\n∴ ∠AOC = ∠BOD [উভয়পক্ষ থেকে ∠AOD বাদ দিয়ে]\nঅনুরূপভাবে দেখানো যায় যে, ∠AOD = ∠BOC (প্রমাণিত)"
         }
       ],
       "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
       "review": {
         "status": "ok"
-      },
-      "stimulus": {
-        "text": "সম্পূরক কোণ, বিপ্রতীপ কোণ\nচিত্রে, AB ও CD রেখাংশ দুইটি পরস্পর O বিন্দুতে ছেদ করে।",
-        "images": []
       }
     },
     {
@@ -619,11 +529,16 @@
       "type": "cq",
       "tags": [
         "math",
-        "srijonshil"
+        "srijonshil",
+        "রেখা, রেখাংশ"
       ],
       "difficulty": "unrated",
       "difficultySource": null,
       "marks": 10,
+      "stimulus": {
+        "text": "তোমার খাতায় P ও R দুইটি বিন্দু নাও।",
+        "images": []
+      },
       "parts": [
         {
           "id": "c6-math-6-1-cq-0011-ka",
@@ -650,16 +565,12 @@
           "marks": 4,
           "difficulty": "unrated",
           "text": "যদি PQ : QR = 1 : 3 এবং PQ = 12 সে. মি হয় তবে QR এর দৈর্ঘ্য নির্ণয় কর।",
-          "modelAnswer": ""
+          "modelAnswer": "36 সে.মি.।"
         }
       ],
       "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
       "review": {
         "status": "ok"
-      },
-      "stimulus": {
-        "text": "রেখা, রেখাংশ\nতোমার খাতায় P ও R দুইটি বিন্দু নাও।",
-        "images": []
       }
     },
     {
@@ -670,11 +581,16 @@
       "type": "cq",
       "tags": [
         "math",
-        "srijonshil"
+        "srijonshil",
+        "সম্পূরক কোণ"
       ],
       "difficulty": "unrated",
       "difficultySource": null,
       "marks": 10,
+      "stimulus": {
+        "text": "",
+        "images": []
+      },
       "parts": [
         {
           "id": "c6-math-6-1-cq-0012-ka",
@@ -683,7 +599,7 @@
           "marks": 2,
           "difficulty": "unrated",
           "text": "∠POR ও ∠QOR কোণ দুইটির একটি অপরটির কী ধরনের কোণ?",
-          "modelAnswer": ""
+          "modelAnswer": "সম্পূরক কোণ"
         },
         {
           "id": "c6-math-6-1-cq-0012-kha",
@@ -701,16 +617,13 @@
           "marks": 4,
           "difficulty": "unrated",
           "text": "∠ POR = (3x – 25)ক্ক এবং ∠QOR = (2x + 5)ক্ক হয় তবে, প্রতিটি কোণের মান নির্ণয় কর।",
-          "modelAnswer": ""
+          "modelAnswer": "95°, 85°।"
         }
       ],
       "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
       "review": {
-        "status": "ok"
-      },
-      "stimulus": {
-        "text": "সম্পূরক কোণ",
-        "images": []
+        "status": "needs-review",
+        "note": "উদ্দীপক ফাঁকা"
       }
     },
     {
@@ -721,11 +634,16 @@
       "type": "cq",
       "tags": [
         "math",
-        "srijonshil"
+        "srijonshil",
+        "বিপ্রতীপ কোণ, সম্পূরক কোণ"
       ],
       "difficulty": "unrated",
       "difficultySource": null,
       "marks": 10,
+      "stimulus": {
+        "text": "চিত্রে O বিন্দু হচ্ছে AB, CD ও EF সরলরেখার ছেদবিন্দু।",
+        "images": []
+      },
       "parts": [
         {
           "id": "c6-math-6-1-cq-0013-ka",
@@ -734,7 +652,7 @@
           "marks": 2,
           "difficulty": "unrated",
           "text": "চিত্রে ∠AOE ও ∠EOC এর বিপ্রতীপ কোণ দেখাও।",
-          "modelAnswer": ""
+          "modelAnswer": "∠BOF, ∠DOF"
         },
         {
           "id": "c6-math-6-1-cq-0013-kha",
@@ -752,16 +670,1956 @@
           "marks": 4,
           "difficulty": "unrated",
           "text": "∠P + ∠Q + ∠R + ∠S = কত?",
-          "modelAnswer": ""
+          "modelAnswer": "300°।"
         }
       ],
       "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
       "review": {
         "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0001",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "Elements গ্রন্থটি কত খণ্ডে লিপিবদ্ধ হয়েছিল?",
+      "options": {
+        "ক": "১০",
+        "খ": "১৩",
+        "গ": "১৫",
+        "ঘ": "১৭"
       },
-      "stimulus": {
-        "text": "বিপ্রতীপ কোণ, সম্পূরক কোণ\nচিত্রে O বিন্দু হচ্ছে AB, CD ও EF সরলরেখার ছেদবিন্দু।",
-        "images": []
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0002",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "ইউক্লিড কোন দেশের পণ্ডিত ছিলেন?",
+      "options": {
+        "ক": "চীন",
+        "খ": "মিসর",
+        "গ": "ইতালি",
+        "ঘ": "গ্রিস"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0003",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "‘জ্যা’ অর্থ কী?",
+      "options": {
+        "ক": "পরিমাপ",
+        "খ": "পরিমাণ",
+        "গ": "ভূমি",
+        "ঘ": "রাশি"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0004",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "‘মিতি’ অর্থ কী?",
+      "options": {
+        "ক": "পরিমাপ",
+        "খ": "পরিমাণ",
+        "গ": "ভূমি",
+        "ঘ": "স্থান"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0005",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "কিসের পরিমাপ সম্পর্কে আলোচনা থেকেই জ্যামিতির উদ্ভব?",
+      "options": {
+        "ক": "পানির",
+        "খ": "ভূমির",
+        "গ": "তেলের",
+        "ঘ": "গাছের"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0006",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "খ্রিষ্টপূর্ব কত অব্দে গ্রিক পণ্ডিত ইউক্লিড Elements পুস্তকটি রচনা করেন?",
+      "options": {
+        "ক": "৩০০",
+        "খ": "৩১০",
+        "গ": "৩৩০",
+        "ঘ": "৪০০"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0007",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "অধ্যাপক ইউক্লিড জ্যামিতিক পরিমাপ তাঁর কোন পুস্তকে লিপিবদ্ধ করেন?",
+      "options": {
+        "ক": "Elements",
+        "খ": "Neucleus",
+        "গ": "Mole",
+        "ঘ": "Atom"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0008",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "ইউক্লিডীয় জ্যামিতির মূল প্রতিপাদ্য বিষয়–\ni. কিছু মৌলিক ধারণা বা স্বতঃসিদ্ধের ওপর নির্ভর করে জ্যামিতিক অঙ্কন।\nii. যুক্তি দ্বারা অঙ্কনের নির্ভুলতা প্রমাণ\niii. সামান্তরিকের ক্ষেত্রফল নির্ণয়\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0009",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "যার দৈর্ঘ্য, প্রস্থ ও বেধ বা উচ্চতা আছে তাকে কী বলে?",
+      "options": {
+        "ক": "রেখা",
+        "খ": "তল",
+        "গ": "বিন্দু",
+        "ঘ": "ঘনবস্তু"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0010",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "নিচের কোনটি ঘনবস্তু?",
+      "options": {
+        "ক": "ইট",
+        "খ": "বৃত্ত",
+        "গ": "রেখা",
+        "ঘ": "বিন্দু"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0011",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "কোনো নির্দিষ্ট আকারের বস্তু যতটুকু জায়গা দখল করে তা হলো–",
+      "options": {
+        "ক": "স্থান",
+        "খ": "তল",
+        "গ": "রেখা",
+        "ঘ": "বিন্দু"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0012",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "যার দৈর্ঘ্য ও প্রস্থ আছে, কিন্তু বেধ নেই তাকে কী বলে?",
+      "options": {
+        "ক": "রেখা",
+        "খ": "বিন্দু",
+        "গ": "ঘনবস্তু",
+        "ঘ": "তল"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0013",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "বস্তুর উপরিভাগ থেকে আমরা কোনটির ধারণা পাই?",
+      "options": {
+        "ক": "বিন্দুর",
+        "খ": "রেখার",
+        "গ": "স্থানের",
+        "ঘ": "তলের"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0014",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "বস্তুর প্রত্যেক পৃষ্ঠই এক একটি–",
+      "options": {
+        "ক": "রেখা",
+        "খ": "বিন্দু",
+        "গ": "তল",
+        "ঘ": "ঘনবস্তু"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0015",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "একটি ইটের কয়টি তল আছে?",
+      "options": {
+        "ক": "তিন",
+        "খ": "চার",
+        "গ": "পাঁচ",
+        "ঘ": "ছয়"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0016",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "পাশের চিত্রে কতটি তল আছে?",
+      "options": {
+        "ক": "৩",
+        "খ": "৪",
+        "গ": "৬",
+        "ঘ": "৮"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা [বগুড়া সরকারি বালিকা উচ্চ বিদ্যালয়]",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0017",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "যার কেবল অবস্থান আছে, কিন্তু দৈর্ঘ্য, প্রস্থ ও বেধ নেই তাকে কী বলে?",
+      "options": {
+        "ক": "রেখা",
+        "খ": "বিন্দু",
+        "গ": "ঘনবস্তু",
+        "ঘ": "তল"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0018",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "একটি ঘনবস্তুর আছে–\ni. দৈর্ঘ্য, প্রস্থ ও বেধ\nii. নির্দিষ্ট আকার\niii. একটি মাত্র প্রান্ত বিন্দু\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা [বগুড়া সরকারি বালিকা উচ্চ বিদ্যালয়]",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0019",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "তলের–\ni. একটি প্রান্তবিন্দু থাকে\nii. দৈর্ঘ্য ও প্রস্থ আছে\niii. বেধ নেই\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0020",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "উপরের চিত্রটি একটি–",
+      "options": {
+        "ক": "ঘনবস্তু",
+        "খ": "আয়ত",
+        "গ": "বর্গ",
+        "ঘ": "রম্বস"
+      },
+      "answer": "ক",
+      "explanation": "উপরের চিত্রটি একটি ইটের যার দৈর্ঘ্য, প্রস্থ ও উচ্চতা আছে। তাই এটি ঘনবস্তু।",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0021",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "উপরের চিত্রটিতে কয়টি তল আছে?",
+      "options": {
+        "ক": "৪",
+        "খ": "৬",
+        "গ": "৮",
+        "ঘ": "১০"
+      },
+      "answer": "খ",
+      "explanation": "উপরের চিত্রটি একটি ইট। ইটের ৬টি পৃষ্ঠই ছয়টি তল নির্দেশ করে।",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0022",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "উপরের চিত্রে কতটি বিন্দু আছে?",
+      "options": {
+        "ক": "৮",
+        "খ": "৯",
+        "গ": "১২",
+        "ঘ": "১৪"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0023",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "রশ্মির প্রান্ত বিন্দু কয়টি থাকে?",
+      "options": {
+        "ক": "একটি",
+        "খ": "দুইটি",
+        "গ": "তিনটি",
+        "ঘ": "বহু"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0024",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "দুইটি নির্দিষ্ট বিন্দু দিয়ে অঙ্কিত সরলরেখার সংখ্যা হবে–",
+      "options": {
+        "ক": "একটি",
+        "খ": "দুইটি",
+        "গ": "তিনটি",
+        "ঘ": "অসংখ্য"
+      },
+      "answer": "ক",
+      "explanation": "দুইটি নির্দিষ্ট বিন্দু দিয়ে একটি ও কেবলমাত্র একটি সরলরেখা আঁকা যায়।",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0025",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "medium",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "পাশের চিত্রটি কী নির্দেশ করে? ●•••→",
+      "options": {
+        "ক": "রেখা",
+        "খ": "রশ্মি",
+        "গ": "রেখাংশ",
+        "ঘ": "বক্ররেখা"
+      },
+      "answer": "খ",
+      "explanation": "চিত্রটির একটি প্রান্তবিন্দু আছে তাই এটি রশ্মি।",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0026",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "রেখার একটি অংশকে কী বলে?",
+      "options": {
+        "ক": "বক্ররেখা",
+        "খ": "সরলরেখা",
+        "গ": "রেখাংশ",
+        "ঘ": "রশ্মি"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0027",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "উপরের চিত্রে AB কে কী বলা হয়?",
+      "options": {
+        "ক": "রেখাংশ",
+        "খ": "রশ্মি",
+        "গ": "সরলরেখা",
+        "ঘ": "বক্ররেখা"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0028",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "medium",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "• → চিত্রটি কী নির্দেশ করে?",
+      "options": {
+        "ক": "সরলরেখা",
+        "খ": "রশ্মি",
+        "গ": "রেখাংশ",
+        "ঘ": "বক্ররেখা"
+      },
+      "answer": "ক",
+      "explanation": "চিত্রটির নির্দিষ্ট প্রান্তবিন্দু বা দৈর্ঘ্য নেই তাই এটি একটি সরল রেখা।",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0029",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "প্রান্ত বিন্দুদ্বয়ের দূরত্বই হচ্ছে একটি রেখাংশের–",
+      "options": {
+        "ক": "দৈর্ঘ্য",
+        "খ": "প্রস্থ",
+        "গ": "উচ্চতা",
+        "ঘ": "ক্ষেত্রফল"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0030",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "রেখাংশের কয়টি প্রান্ত বিন্দু আছে?",
+      "options": {
+        "ক": "একটি",
+        "খ": "দুইটি",
+        "গ": "তিনটি",
+        "ঘ": "কোনো প্রান্তবিন্দু নেই"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0031",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "যেসব বিন্দু একই সরলরেখায় অবস্থান করে তাদের কী বলে?",
+      "options": {
+        "ক": "বিন্দুর দূরত্ব",
+        "খ": "সমরেখ বিন্দু",
+        "গ": "অন্তঃস্থ বিন্দু",
+        "ঘ": "সংযোগ রেখা"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0032",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "প্রান্তবিন্দুদ্বয় ছাড়া রেখাংশের যেকোনো বিন্দুকে ঐ রেখাংশের কী বিন্দু বলে?",
+      "options": {
+        "ক": "সংযোগ বিন্দু",
+        "খ": "সমবিন্দু",
+        "গ": "অন্তঃস্থ বিন্দু",
+        "ঘ": "প্রান্তবিন্দু"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0033",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "medium",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "একই সমতলে দুইটি রেখা কয়টি বিন্দুতে ছেদ করতে পারে?",
+      "options": {
+        "ক": "১",
+        "খ": "২",
+        "গ": "৫",
+        "ঘ": "অসংখ্য"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0034",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "hard",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "PR রেখাংশের অন্তঃস্থ কোনো বিন্দু Q হলে, নিচের কোন সম্পর্কটি সঠিক?",
+      "options": {
+        "ক": "PQ = QR",
+        "খ": "PQ + QR = PR",
+        "গ": "PQ – QR = PR",
+        "ঘ": "PR + QR = PQ"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0035",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "চিত্রে A, B, C, D বিন্দুগুলোকে কী বলে?",
+      "options": {
+        "ক": "সমবিন্দু",
+        "খ": "সমরেখ বিন্দু",
+        "গ": "বহিঃস্থ বিন্দু",
+        "ঘ": "মধ্যবিন্দু"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0036",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "রেখার–\ni. নির্দিষ্ট দৈর্ঘ্য ও প্রস্থ আছে\nii. কোনো প্রান্তবিন্দু নেই\niii. উপরে অবস্থিত বিন্দুগুলো সমরেখ\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0037",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "রেখাংশের–\ni. দৈর্ঘ্যই তার প্রান্তবিন্দুদ্বয়ের দূরত্ব ii. দুইটি প্রান্তবিন্দু আছে\niii. নির্দিষ্ট দৈর্ঘ্য আছে\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা [রাজশাহী কলেজিয়েট স্কুল]",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0038",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "medium",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "রশ্মির–\ni. একটি মাত্র প্রান্তবিন্দু আছে\nii. নির্দিষ্ট দৈর্ঘ্য নেই\niii. নির্দিষ্ট প্রস্থ আছে\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0039",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "AB কী?",
+      "options": {
+        "ক": "সরলরেখা",
+        "খ": "রেখাংশ",
+        "গ": "রশ্মি",
+        "ঘ": "বক্ররেখা"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0040",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "A, B, C বিন্দু তিনটিকে কী বলা হয়?",
+      "options": {
+        "ক": "সমবিন্দু",
+        "খ": "সমরেখ বিন্দ ু",
+        "গ": "পরস্পরছেদী বিন্দু",
+        "ঘ": "বহিঃস্থ বিন্দু"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0041",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "AB রেখাংশের C বিন্দুটি হচ্ছে ঐ রেখাংশের–",
+      "options": {
+        "ক": "সমবিন্দু",
+        "খ": "অন্তঃস্থ বিন্দু",
+        "গ": "বহিঃস্থ বিন্দু",
+        "ঘ": "ছেদবিন্দু"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0042",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "দুইটি রশ্মির একটি প্রান্তবিন্দু থাকলে তাকে কী বলে?",
+      "options": {
+        "ক": "মধ্যবিন্দু",
+        "খ": "শীর্ষবিন্দু",
+        "গ": "প্রান্তবিন্দু",
+        "ঘ": "সমবিন্দু"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0043",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "medium",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "দুইটি কোণের যোগফল $৯০^{0}$হলে কোণ দুইটির একটি অপরটির কী কোণ?",
+      "options": {
+        "ক": "সম্পূরক কোণ",
+        "খ": "সমকোণ",
+        "গ": "পূরক কোণ",
+        "ঘ": "সরলকোণ"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0044",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "যদি দুইটি কোণের যোগফল $১৮০^{0}$ হয়; তবে কোণ দুইটি কী হবে?",
+      "options": {
+        "ক": "সন্নিহিত কোণ",
+        "খ": "পূরক কোণ",
+        "গ": "সম্পূরক কোণ",
+        "ঘ": "বিপ্রতীপ কোণ"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0045",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "medium",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "কোনো কোণের বাহুদ্বয়ের বিপরীত রশ্মিদ্বয় যে কোণ তৈরি করে তা ঐ কোণের–",
+      "options": {
+        "ক": "সম্পূরক",
+        "খ": "বিপ্রতীপ কোণ",
+        "গ": "সমকোণ",
+        "ঘ": "সরলকোণ"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0046",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "দুইটি সরলরেখা পরস্পর ছেদ করলে উৎপন্ন বিপ্রতীপ কোণগুলো পরস্পর কী হবে?",
+      "options": {
+        "ক": "সমান",
+        "খ": "অসমান",
+        "গ": "সমকোণ",
+        "ঘ": "সরলকোণ"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0047",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "চিত্রে ∠BAC এর পরিমাণ কত?",
+      "options": {
+        "ক": "$90^{0}$",
+        "খ": "$180^{0}$",
+        "গ": "$270^{0}$",
+        "ঘ": "$360^{0}$"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0048",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "এক সরলকোণ সমান কত ডিগ্রী?",
+      "options": {
+        "ক": "90°",
+        "খ": "180°",
+        "গ": "270°",
+        "ঘ": "360°"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0049",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "medium",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "নিচের চিত্রে ∠BAC এর সন্নিহিত কোণ কোনটি?",
+      "options": {
+        "ক": "∠CAD",
+        "খ": "∠BAC",
+        "গ": "∠EAD",
+        "ঘ": "∠FAE"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0050",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "$28^{0}$ কোণের সম্পূরক কোণের পরিমাণ কত?",
+      "options": {
+        "ক": "$62^{0}$",
+        "খ": "$118^{0}$",
+        "গ": "$152^{0}$",
+        "ঘ": "$332^{0}$"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0051",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "সম্পূরক কোণের একটির পরিমাণ 100° হলে অন্যটির পরিমাণ কত?",
+      "options": {
+        "ক": "$20^{0}$",
+        "খ": "$40^{0}$",
+        "গ": "$60^{0}$",
+        "ঘ": "$80^{0}$"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0052",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "$50^{0}$ কোণের বিপ্রতীপ কোণ কত?",
+      "options": {
+        "ক": "$130^{0}$",
+        "খ": "$8^{0}$",
+        "গ": "$100^{0}$",
+        "ঘ": "50°"
+      },
+      "answer": "ঘ",
+      "explanation": "বিপ্রতীপ কোণ পরস্পর সমান।",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0053",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "নিচের কোনটি সূক্ষ্মকোণ?",
+      "options": {
+        "ক": "$60^{0}$",
+        "খ": "$90^{0}$",
+        "গ": "$120^{0}$",
+        "ঘ": "$180^{0}$"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0054",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "medium",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "120° কোণ নিচের কোনটি?",
+      "options": {
+        "ক": "সূক্ষ্মকোণ",
+        "খ": "স্থূলকোণ",
+        "গ": "সরলকোণ",
+        "ঘ": "সমকোণ"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0055",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "$32^{0}$ কোণের পূরক কোণ কোনটি?",
+      "options": {
+        "ক": "$116^{0}$",
+        "খ": "$90^{0}$",
+        "গ": "$58^{0}$",
+        "ঘ": "28°"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0056",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "চিত্রে ∠AOC এর সমান নিচের কোনটি?",
+      "options": {
+        "ক": "∠BOC",
+        "খ": "∠AOD",
+        "গ": "∠BOD",
+        "ঘ": "∠COD"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0057",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "একটি কোণের–\ni. বাহু দুইটি সাধারণ বিন্দুতে মিলিত হয় ii. শীর্ষবিন্দু একটি\niii. বাহু দুইটি\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0058",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "সমকোণ–\ni. এর বাহু দুইটি পরস্পরের উপর লম্ব\nii. এর পরিমাপ 90° এর সমান\niii. এর পরিমাপ $180^{0}$ এর সমান\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা [ব্লু বার্ড স্কুল এন্ড কলেজ, সিলেট]",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0059",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "সরলকোণের পরিমাপ-\ni. $360^{0}$ এর সমান\nii. সমকোণের চেয়ে বড়\niii. 180° এর সমান\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0060",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "∠ABC এর সম্পূরক কোণ কোনটি?",
+      "options": {
+        "ক": "∠CAB",
+        "খ": "∠CBF",
+        "গ": "∠ACB",
+        "ঘ": "∠CBA"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0061",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "∠ACB এর মান কত?",
+      "options": {
+        "ক": "40°",
+        "খ": "45°",
+        "গ": "50°",
+        "ঘ": "55°"
+      },
+      "answer": "ঘ",
+      "explanation": "∠DCE = ∠ACB = 55° [বিপ্রতীপ কোণ]",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0062",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "hard",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "∠DCE + ∠CBF = কত?",
+      "options": {
+        "ক": "100°",
+        "খ": "120°",
+        "গ": "130°",
+        "ঘ": "180°"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0063",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "একই সমতলে অবস্থিত দুইটি সরলরেখা একে অপরকে ছেদ না করলে তাদেরকে বলে–",
+      "options": {
+        "ক": "সমান্তরাল সরলরেখা",
+        "খ": "পরস্পর লম্ব",
+        "গ": "ছেদক",
+        "ঘ": "স্পর্শক"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0064",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "AB ও CD পরস্পর সমান্তরাল বুঝাতে সংক্ষেপে নিচের কোনটি দ্বারা লেখা হয়?",
+      "options": {
+        "ক": "AB = CD",
+        "খ": "AB CD",
+        "গ": "AB CD",
+        "ঘ": "AB ॥ CD"
+      },
+      "answer": "ঘ",
+      "explanation": "দুইটি রেখা সমান্তরাল বুঝাতে ‘॥’ চিহ্ন ব্যবহৃত হয়।\n<<BANNER>>",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0065",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "চিত্রানুযায়ী b কোণের পরিমাণ কত?",
+      "options": {
+        "ক": "60°",
+        "খ": "90°",
+        "গ": "120°",
+        "ঘ": "180°"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা [খুলনা জিলা স্কুল]",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0066",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "hard",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "দুইটি সমান্তরাল রেখা–\ni. এদের লম্ব-দূরত্ব সর্বদা সমান\nii. এদের মধ্যবর্তী কোণ 180°\niii. পরস্পরকে ছেদ করে না\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0067",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "hard",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "i. ∠1 এবং ∠5, ∠2 এবং ∠6 পরস্পর অনুরূপ কোণ\nii. ∠3 এবং ∠6, ∠4 এবং ∠5 হলো পরস্পর একান্তর কোণ\niii. ∠1, ∠4, ∠6 অন্তঃস্থ কোণ\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0068",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "নিচের চিত্রের আলোকে ৬৮ ও ৬৯ নং প্রশ্নের উত্তর দাও:\nকোনটি একান্তর কোণ?",
+      "options": {
+        "ক": "∠ARP, ∠CSP",
+        "খ": "∠CSP, ∠BRQ",
+        "গ": "∠BRP, ∠BRQ",
+        "ঘ": "∠BRP, ∠DSQ"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0069",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "∠BRP এর মান 60° হলে, ∠DSQ এর মান কত?",
+      "options": {
+        "ক": "120°",
+        "খ": "180°",
+        "গ": "60°",
+        "ঘ": "100°"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0070",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "∠a = কত?",
+      "options": {
+        "ক": "55°",
+        "খ": "60°",
+        "গ": "75°",
+        "ঘ": "90°"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0071",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "∠b = কত?",
+      "options": {
+        "ক": "90°",
+        "খ": "125°",
+        "গ": "145°",
+        "ঘ": "180°"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-6-1-mcq-0072",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-6-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "medium",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "∠c কে বলা হয় ∠a এর–",
+      "options": {
+        "ক": "অনুরূপ কোণ",
+        "খ": "একান্তর কোণ",
+        "গ": "পূরক কোণ",
+        "ঘ": "বিপ্রতীপ কোণ"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.১ — জ্যামিতির মৌলিক ধারণা",
+      "review": {
+        "status": "ok"
       }
     }
   ]

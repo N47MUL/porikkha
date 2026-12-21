@@ -9,218 +9,19 @@
       "type": "cq",
       "tags": [
         "math",
-        "srijonshil"
+        "srijonshil",
+        "বৃহত্তম ও ক্ষুদ্রতম সংখ্যা"
       ],
       "difficulty": "unrated",
       "difficultySource": null,
       "marks": 10,
+      "stimulus": {
+        "text": "৭, ২, ০, ৬, ৩, ৫ কয়েকটি অঙ্ক।",
+        "images": []
+      },
       "parts": [
         {
           "id": "c6-math-1-1-cq-0001-ka",
-          "label": "ক",
-          "level": "knowledge",
-          "marks": 2,
-          "difficulty": "unrated",
-          "text": "৪ বিলিয়নে কত কোটি?",
-          "modelAnswer": "১ বিলিয়ন = ১০০ কোটি\n∴ ৪ ” = ৪ × ১০০ কোটি\n= ৪০০ কোটি\nউত্তর : ৪০০ কোটি।"
-        },
-        {
-          "id": "c6-math-1-1-cq-0001-kha",
-          "label": "খ",
-          "level": "comprehension",
-          "marks": 4,
-          "difficulty": "unrated",
-          "text": "সংখ্যাটিকে দেশীয় ও আন্তর্জাতিক গণনা পদ্ধতিতে কথায় লেখ।",
-          "modelAnswer": "৪০০,৩০,৮৫,০২৬\nদেশীয় পদ্ধতিতে সংখ্যাটিকে প্রকাশ করলে হয় :\nচারশ কোটি ত্রিশ লক্ষ পঁচাশি হাজার ছাব্বিশ।\nআন্তর্জাতিক গণনা পদ্ধতিতে প্রকাশ করলে হয় :\nচার বিলিয়ন তিন মিলিয়ন পঁচাশি হাজার ছাব্বিশ। (উত্তর)"
-        },
-        {
-          "id": "c6-math-1-1-cq-0001-ga",
-          "label": "গ",
-          "level": "application",
-          "marks": 4,
-          "difficulty": "unrated",
-          "text": "সংখ্যার সার্থক অঙ্কগুলোর স্থানীয় মান লেখ।",
-          "modelAnswer": "৪০০৩০৮৫০২৬\nসংখ্যাটির সার্থক অঙ্কগুলো হলো : ৪, ৩, ৮, ৫, ২, ৬\n৪ এর স্থানীয় মান ৪০০০০০০০০০ বা চারশ কোটি\n৩ ” ” ” ৩০০০০০০ বা ত্রিশ লক্ষ\n৮ ” ” ” ৮০০০০ বা আশি হাজার\n৫ ” ” ” ৫০০০ বা পাঁচ হাজার\n২ ” ” ” ২০ বা বিশ\n৬ ” ” ” ৬ বা ছয়।"
-        }
-      ],
-      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
-      "review": {
-        "status": "ok"
-      },
-      "stimulus": {
-        "text": "দেশীয় ও আন্তর্জাতিক গণনা পদ্ধতি\n৪০০৩০৮৫০২৬ একটি অঙ্কে প্রকাশিত সংখ্যা।",
-        "images": []
-      }
-    },
-    {
-      "id": "c6-math-1-1-cq-0002",
-      "class": 6,
-      "subject": "math",
-      "chapter": "ch-1-1",
-      "type": "cq",
-      "tags": [
-        "math",
-        "srijonshil"
-      ],
-      "difficulty": "unrated",
-      "difficultySource": null,
-      "marks": 10,
-      "parts": [
-        {
-          "id": "c6-math-1-1-cq-0002-ka",
-          "label": "ক",
-          "level": "knowledge",
-          "marks": 2,
-          "difficulty": "unrated",
-          "text": "অঙ্কগুলো একবার মাত্র ব্যবহার করে ৭ অঙ্কের বৃহত্তম সংখ্যা লেখ।",
-          "modelAnswer": "এখানে, ৯ > ৮ > ৭ > ৫ > ৪ > ২ > ০\nনির্ণেয় বৃহত্তম সংখ্যা = ৯৮৭৫৪২০\nউত্তর : ৯৮৭৫৪২০"
-        },
-        {
-          "id": "c6-math-1-1-cq-0002-kha",
-          "label": "খ",
-          "level": "comprehension",
-          "marks": 4,
-          "difficulty": "unrated",
-          "text": "উপর্যুুক্ত অঙ্কগুলো দ্বারা বৃহত্তম ও ক্ষুদ্রতম সংখ্যা লেখ যার প্রথমে ২ এবং শেষে ৮ আছে।",
-          "modelAnswer": "উপর্যুক্ত অঙ্কগুলো দ্বারা গঠিত বৃহত্তম সংখ্যা যার প্রথমে ২ এবং শেষে ৮ আছে তা হলো ২৯৭৫৪০৮ এবং ক্ষুদ্রতম সংখ্যা হলো ২০৪৫৭৯৮।\nউত্তর : ২৯৭৫৪০৮, ২০৪৫৭৯৮"
-        },
-        {
-          "id": "c6-math-1-1-cq-0002-ga",
-          "label": "গ",
-          "level": "application",
-          "marks": 4,
-          "difficulty": "unrated",
-          "text": "খ থেকে প্রাপ্ত বৃহত্তম সংখ্যাটির সার্থক অঙ্কগুলোর স্থানীয় মান নির্ণয় কর।",
-          "modelAnswer": "খ থেকে প্রাপ্ত বৃহত্তম সংখ্যাটি হলো ২৯৭৫৪০৮\nউপর্যুক্ত সংখ্যাটিতে সার্থক অঙ্কগুলোর স্থানীয় মান নিম্নরূপ,\n২ এর স্থানীয় মান ২০০০০০০ বা বিশ লক্ষ\n৯ ” ” ” ৯০০০০০ বা নয় লক্ষ\n৭ ” ” ” ৭০০০০ বা সত্তর হাজার\n৫ ” ” ” ৫০০০ বা পাঁচ হাজার\n৪ ” ” ” ৪০০ বা চারশ\n৮ ” ” ” ৮ বা আট।"
-        }
-      ],
-      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
-      "review": {
-        "status": "ok"
-      },
-      "stimulus": {
-        "text": "বৃহত্তম ও ক্ষুদ্রতম সংখ্যা\n৪, ০, ৫, ২, ৯, ৮, ৭ কয়েকটি অঙ্ক। [সিলেট সরকারি পাইলট উচ্চ বিদ্যালয়]",
-        "images": []
-      }
-    },
-    {
-      "id": "c6-math-1-1-cq-0003",
-      "class": 6,
-      "subject": "math",
-      "chapter": "ch-1-1",
-      "type": "cq",
-      "tags": [
-        "math",
-        "srijonshil"
-      ],
-      "difficulty": "unrated",
-      "difficultySource": null,
-      "marks": 10,
-      "parts": [
-        {
-          "id": "c6-math-1-1-cq-0003-ka",
-          "label": "ক",
-          "level": "knowledge",
-          "marks": 2,
-          "difficulty": "unrated",
-          "text": "প্রথম সংখ্যাটিকে দেশীয় পদ্ধতিতে কথায় লেখ।",
-          "modelAnswer": "সংখ্যাটিকে কথায় প্রকাশ করলে হয়,\nত্রিশ হাজার চারশ চব্বিশ কোটি চার লক্ষ ছত্রিশ হাজার চার।"
-        },
-        {
-          "id": "c6-math-1-1-cq-0003-kha",
-          "label": "খ",
-          "level": "comprehension",
-          "marks": 4,
-          "difficulty": "unrated",
-          "text": "সংখ্যা দুটিকে আন্তর্জাতিক পদ্ধতিতে কথায় লেখ।",
-          "modelAnswer": "বিলিয়নমিলিয়নহাজারশতকদশকএকক১ম সংখ্যাটি৩০৪২৪০৪৩৬০০৪২য় সংখ্যাটি১২৩২২০২৫৭০৬ আন্তর্জাতিক পদ্ধতিতে কোনো সংখ্যা সহজে পড়ার জন্য ডানদিক হতে তিন অঙ্ক পরপর কমা বসাতে হয়।\n∴ ১ম সংখ্যাটিকে কথায় প্রকাশ করলে হয়,\nতিনশ চার বিলিয়ন দুইশ চল্লিশ মিলিয়ন চারশ ছত্রিশ হাজার চার।\n২য় সংখ্যা হলো : বারো বিলিয়ন তিনশ বাইশ মিলিয়ন পঁচিশ হাজার সাতশ ছয়।"
-        },
-        {
-          "id": "c6-math-1-1-cq-0003-ga",
-          "label": "গ",
-          "level": "application",
-          "marks": 4,
-          "difficulty": "unrated",
-          "text": "প্রথম সংখ্যাটির সার্থক অঙ্কগুলো মাত্র একবার করে বৃহত্তম ও ক্ষুদ্রতম সংখ্যাটি লিখে এদের স্থানীয় মান নির্ণয় কর।",
-          "modelAnswer": "১ম সংখ্যাটির সার্থক অঙ্কগুলো হলো ২, ৩, ৪, ৬।\nএদের মাত্র একবার ব্যবহার করে গঠিত বৃহত্তম সংখ্যা ৬৪৩২ এবং ক্ষুদ্রতম সংখ্যা ২৩৪৬।"
-        }
-      ],
-      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
-      "review": {
-        "status": "ok"
-      },
-      "stimulus": {
-        "text": "বৃহত্তম ও ক্ষুদ্রতম সংখ্যা\n৩০৪২৪০৪৩৬০০৪ এবং ১২৩২২০২৫৭০৬ দুইটি সংখ্যা।",
-        "images": []
-      }
-    },
-    {
-      "id": "c6-math-1-1-cq-0004",
-      "class": 6,
-      "subject": "math",
-      "chapter": "ch-1-1",
-      "type": "cq",
-      "tags": [
-        "math",
-        "srijonshil"
-      ],
-      "difficulty": "unrated",
-      "difficultySource": null,
-      "marks": 10,
-      "parts": [
-        {
-          "id": "c6-math-1-1-cq-0004-ka",
-          "label": "ক",
-          "level": "knowledge",
-          "marks": 2,
-          "difficulty": "unrated",
-          "text": "সংখ্যাটিকে অঙ্কে লেখ।",
-          "modelAnswer": "প্রদত্ত সংখ্যাটিকে অঙ্কপাতন করে পাই,\nলক্ষঅযুতহাজারশতকদশকএকক৯৭৭১৮৫ কথায় প্রকাশিত সংখ্যাটি অঙ্ক পাতনের পর সংখ্যাটি পাওয়া যায়।\nসংখ্যাটি ৯,৭৭,১৮৫।\nউত্তর : ৯,৭৭,১৮৫"
-        },
-        {
-          "id": "c6-math-1-1-cq-0004-kha",
-          "label": "খ",
-          "level": "comprehension",
-          "marks": 4,
-          "difficulty": "unrated",
-          "text": "অঙ্কে লেখা সংখ্যাটিকে বিপরীতভাবে সাজালে যে সংখ্যা পাওয়া যায় তা আন্তর্জাতিক পদ্ধতিতে ও দেশীয় পদ্ধতিতে কথায় লেখ।",
-          "modelAnswer": "‘ক’ হতে পাই, সংখ্যাটি ৯,৭৭,১৮৫।\nসংখ্যাটির অঙ্কগুলোকে বিপরীতভাবে সাজালে পাওয়া যায় ৫৮১৭৭৯।\nসংখ্যাটিকে ডানদিক থেকে তিন অঙ্ক পরপর কমা বসিয়ে পাই, ৫৮১, ৭৭৯।\nসুতরাং, আন্তর্জাতিক পদ্ধতিতে কথায় প্রকাশ করলে হয় :\nপাঁচশ একাশি হাজার সাতশ ঊনআশি।\nউত্তর : পাঁচশ একাশি হাজার সাতশ ঊনআশি।\nআবার,\nসংখ্যাটিতে দেশীয় পদ্ধতিতে কমা বসিয়ে পাই, ৫,৮১,৭৭৯\nএখন, লক্ষের ঘরে একটি অঙ্ক ৫, অযুত ও হাজারের ঘরে দুইটি অঙ্ক মিলিয়ে ৮১, শতকের ঘরে ৭, দশকের ঘরে ৭ এবং এককের ঘরে ৯।\nসুতরাং, সংখ্যাটিকে কথায় প্রকাশ করলে হয় :\nপাঁচ লক্ষ একাশি হাজার সাতশ ঊনআশি\nউত্তর : পাঁচ লক্ষ একাশি হাজার সাতশ ঊনআশি।"
-        },
-        {
-          "id": "c6-math-1-1-cq-0004-ga",
-          "label": "গ",
-          "level": "application",
-          "marks": 4,
-          "difficulty": "unrated",
-          "text": "‘খ’ এ প্রাপ্ত সংখ্যাটির সার্থক অঙ্কগুলোর স্থানীয় মান নির্ণয় কর।",
-          "modelAnswer": "‘খ’ এ প্রাপ্ত অঙ্কে লেখা সংখ্যাটি হলো, ৫,৮১,৭৭৯। সংখ্যাটিতে সার্থক অঙ্কগুলোর স্থানীয় মান হলো :\n৯ এর স্থানীয় মান ৯ একক বা ৯ × ১ = ৯ বা নয়\n৭ এর স্থানীয় মান ৭ দশক বা ৭ × ১০ = ৭০ বা সত্তর\n৭ এর স্থানীয় মান ৭ শতক বা ৭ × ১০০ = ৭০০ বা সাতশ\n১ এর স্থানীয় মান ১ হাজার বা ১ × ১০০০ = ১০০০ বা এক হাজার\n৮ এর স্থানীয় মান ৮ অযুত বা ৮ × ১০০০০ = ৮০০০০ বা আশি হাজার\n৫ এর স্থানীয় মান ৫ লক্ষ বা ৫ × ১০০০০০ = ৫০০০০০ বা পাঁচ লক্ষ\n∴ ৫, ৮১, ৭৭৯, সংখ্যাটিতে সার্থক অঙ্কগুলো ৫, ৮, ১, ৭, ৭, ৯ এর স্থানীয় মান যথাক্রমে পাঁচ লক্ষ, আশি হাজার, এক হাজার, সাতশ, সত্তর এবং নয়।\nউত্তর : পাঁচ লক্ষ, আশি হাজার, এক হাজার, সাতশ, সত্তর এবং নয়।\nঅনুশীলনের জন্য সৃজনশীল প্রশ্নব্যাংক (উত্তরসংকেতসহ)\n• অনুশীলনী ১.১ এর আলোকে"
-        }
-      ],
-      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
-      "review": {
-        "status": "ok"
-      },
-      "stimulus": {
-        "text": "আন্তর্জাতিক ও দেশীয় গণনা পদ্ধতি\n‘নয় লক্ষ সাতাত্তর হাজার একশ পঁচাশি’ কথায় লেখা একটি সংখ্যা।",
-        "images": []
-      }
-    },
-    {
-      "id": "c6-math-1-1-cq-0005",
-      "class": 6,
-      "subject": "math",
-      "chapter": "ch-1-1",
-      "type": "cq",
-      "tags": [
-        "math",
-        "srijonshil"
-      ],
-      "difficulty": "unrated",
-      "difficultySource": null,
-      "marks": 10,
-      "parts": [
-        {
-          "id": "c6-math-1-1-cq-0005-ka",
           "label": "ক",
           "level": "knowledge",
           "marks": 2,
@@ -229,7 +30,7 @@
           "modelAnswer": ""
         },
         {
-          "id": "c6-math-1-1-cq-0005-kha",
+          "id": "c6-math-1-1-cq-0001-kha",
           "label": "খ",
           "level": "comprehension",
           "marks": 4,
@@ -238,7 +39,7 @@
           "modelAnswer": ""
         },
         {
-          "id": "c6-math-1-1-cq-0005-ga",
+          "id": "c6-math-1-1-cq-0001-ga",
           "label": "গ",
           "level": "application",
           "marks": 4,
@@ -250,28 +51,29 @@
       "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
       "review": {
         "status": "ok"
-      },
-      "stimulus": {
-        "text": "বৃহত্তম ও ক্ষুদ্রতম সংখ্যা\n৭, ২, ০, ৬, ৩, ৫ কয়েকটি অঙ্ক।",
-        "images": []
       }
     },
     {
-      "id": "c6-math-1-1-cq-0006",
+      "id": "c6-math-1-1-cq-0002",
       "class": 6,
       "subject": "math",
       "chapter": "ch-1-1",
       "type": "cq",
       "tags": [
         "math",
-        "srijonshil"
+        "srijonshil",
+        "বৃহত্তম ও ক্ষুদ্রতম সংখ্যা"
       ],
       "difficulty": "unrated",
       "difficultySource": null,
       "marks": 10,
+      "stimulus": {
+        "text": "অঙ্কগুলো লক্ষ কর : ৭, ৩, ২, ০, ৬, ১।",
+        "images": []
+      },
       "parts": [
         {
-          "id": "c6-math-1-1-cq-0006-ka",
+          "id": "c6-math-1-1-cq-0002-ka",
           "label": "ক",
           "level": "knowledge",
           "marks": 2,
@@ -280,7 +82,7 @@
           "modelAnswer": ""
         },
         {
-          "id": "c6-math-1-1-cq-0006-kha",
+          "id": "c6-math-1-1-cq-0002-kha",
           "label": "খ",
           "level": "comprehension",
           "marks": 4,
@@ -289,7 +91,7 @@
           "modelAnswer": ""
         },
         {
-          "id": "c6-math-1-1-cq-0006-ga",
+          "id": "c6-math-1-1-cq-0002-ga",
           "label": "গ",
           "level": "application",
           "marks": 4,
@@ -301,28 +103,29 @@
       "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
       "review": {
         "status": "ok"
-      },
-      "stimulus": {
-        "text": "বৃহত্তম ও ক্ষুদ্রতম সংখ্যা\nঅঙ্কগুলো লক্ষ কর : ৭, ৩, ২, ০, ৬, ১।",
-        "images": []
       }
     },
     {
-      "id": "c6-math-1-1-cq-0007",
+      "id": "c6-math-1-1-cq-0003",
       "class": 6,
       "subject": "math",
       "chapter": "ch-1-1",
       "type": "cq",
       "tags": [
         "math",
-        "srijonshil"
+        "srijonshil",
+        "বৃহত্তম ও ক্ষুদ্রতম সংখ্যা"
       ],
       "difficulty": "unrated",
       "difficultySource": null,
       "marks": 10,
+      "stimulus": {
+        "text": "৬, ০, ৫, ৩, ২, ৮ অঙ্কগুলো লক্ষ কর।",
+        "images": []
+      },
       "parts": [
         {
-          "id": "c6-math-1-1-cq-0007-ka",
+          "id": "c6-math-1-1-cq-0003-ka",
           "label": "ক",
           "level": "knowledge",
           "marks": 2,
@@ -331,7 +134,7 @@
           "modelAnswer": ""
         },
         {
-          "id": "c6-math-1-1-cq-0007-kha",
+          "id": "c6-math-1-1-cq-0003-kha",
           "label": "খ",
           "level": "comprehension",
           "marks": 4,
@@ -340,7 +143,7 @@
           "modelAnswer": ""
         },
         {
-          "id": "c6-math-1-1-cq-0007-ga",
+          "id": "c6-math-1-1-cq-0003-ga",
           "label": "গ",
           "level": "application",
           "marks": 4,
@@ -352,10 +155,2193 @@
       "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
       "review": {
         "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0001",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "দশভিত্তিক সংখ্যা প্রকাশের রীতিকে কী বলে?",
+      "options": {
+        "ক": "দশমিক",
+        "খ": "বাইনারি",
+        "গ": "মেট্রিক",
+        "ঘ": "শতকীয়"
       },
-      "stimulus": {
-        "text": "বৃহত্তম ও ক্ষুদ্রতম সংখ্যা\n৬, ০, ৫, ৩, ২, ৮ অঙ্কগুলো লক্ষ কর।",
-        "images": []
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0002",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "পাটিগণিতে সংখ্যা প্রকাশের প্রতীক কয়টি?",
+      "options": {
+        "ক": "৫টি",
+        "খ": "৮টি",
+        "গ": "১০টি",
+        "ঘ": "৯টি"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0003",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কোনো সার্থক অঙ্ক আলাদাভাবে লিখলে যে সংখ্যা প্রকাশ করে তাকে অঙ্কের কী বলে?",
+      "options": {
+        "ক": "স্থানীয় মান",
+        "খ": "স্বকীয় মান",
+        "গ": "সংখ্যা পাতন",
+        "ঘ": "বিভাজ্যতা"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0004",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "সংখ্যায় ব্যবহৃত কোনো সার্থক অঙ্ক তার অবস্থানের জন্য যে সংখ্যা প্রকাশ করে তাকে ঐ অঙ্কের কী বলে?",
+      "options": {
+        "ক": "সংখ্যা পাতন",
+        "খ": "স্বকীয় মান",
+        "গ": "স্থানীয় মান",
+        "ঘ": "বিভাজ্যতা"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0005",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "পাটিগণিতে সংখ্যা প্রকাশের প্রতীকগুলোর মধ্যে স্বাভাবিক সংখ্যা কয়টি?",
+      "options": {
+        "ক": "৭টি",
+        "খ": "৮টি",
+        "গ": "৯টি",
+        "ঘ": "১০টি"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0006",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "সার্থক অঙ্ক কয়টি?",
+      "options": {
+        "ক": "৫টি",
+        "খ": "৬টি",
+        "গ": "৮টি",
+        "ঘ": "৯টি"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ [ভি.জে. সরকারি উচ্চ বিদ্যালয়, চুয়াডাঙ্গা]",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0007",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "কোনো সংখ্যা অঙ্ক দ্বারা লেখাকে কী বলে?",
+      "options": {
+        "ক": "সংখ্যাপাতন",
+        "খ": "বিভাজ্যতা",
+        "গ": "অঙ্কপাতন",
+        "ঘ": "স্বকীয় মান"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0008",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "নিচের কোনটি অভাবজ্ঞাপক অঙ্ক?",
+      "options": {
+        "ক": "০",
+        "খ": "১",
+        "গ": "৮",
+        "ঘ": "৯"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0009",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "কোনো অঙ্ক এক এক স্থান করে বামদিকে সরে গেলে তার মান উত্তরোত্তর কতগুণ করে বৃদ্ধি পায়?",
+      "options": {
+        "ক": "দুই গুণ",
+        "খ": "তিন গুণ",
+        "গ": "পাঁচ গুণ",
+        "ঘ": "দশ গুণ"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0010",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "৩৩৩ সংখ্যাটির ডানদিক থেকে দ্বিতীয় স্থানে ৩ এর স্থানীয় মান কত?",
+      "options": {
+        "ক": "৩",
+        "খ": "৩০",
+        "গ": "৩০০",
+        "ঘ": "৩০০০"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0011",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "২৩০০৫ সংখ্যাটিতে ৩ এর স্থানীয় মান নিচের কোনটি?",
+      "options": {
+        "ক": "৩০",
+        "খ": "৩০০",
+        "গ": "৩০০০",
+        "ঘ": "৩০০৫"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0012",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "৪২০৩ সংখ্যাটিতে ২ এর স্থানীয় মান কত?",
+      "options": {
+        "ক": "দুই",
+        "খ": "বিশ",
+        "গ": "দুইশ",
+        "ঘ": "দুই হাজার"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0013",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "২৩৫৪ সংখ্যাটিতে ৩ এর স্থানীয় মান কত?",
+      "options": {
+        "ক": "৩",
+        "খ": "৩০০",
+        "গ": "৩০০০",
+        "ঘ": "৩০০০০"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0014",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "৬৬৬৬ সংখ্যাটিতে সর্ব ডানের অবস্থিত ৬ এর স্থানীয় মান কত?",
+      "options": {
+        "ক": "৬",
+        "খ": "৬০",
+        "গ": "৬০০",
+        "ঘ": "৬০০০"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0015",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "সাত হাজার সাতশত সাতকে সংখ্যায় লিখলে নিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "৭,৭৭৭",
+        "খ": "৭,০৭৭",
+        "গ": "৭,৭০৭",
+        "ঘ": "৭৭,০৭"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0016",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "নিচের তথ্যগুলো লক্ষ কর :\ni. দশ ভিত্তিক অঙ্ক পাতনের বা সংখ্যা প্রকাশের প্রণালিকে দশমিক বা দশগুণোত্তর প্রণালি বলা হয়\nii. পাটিগণিতে সকল অঙ্কের একটি স্বকীয় মান থাকে\niii. শূন্যকে অভাবজ্ঞাপক অঙ্ক বলা হয়\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0017",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "নিচের তথ্যগুলো লক্ষ কর :\ni. কোনো সংখ্যা অঙ্ক দ্বারা লেখাকে অঙ্ক পাতন বলে\nii. অঙ্কপাতনে দশটি প্রতীকই ব্যবহার করা হয়\niii. ৯ অপেক্ষা বড় সব সংখ্যাই দুই বা ততোধিক অঙ্ক পাশাপাশি বসিয়ে লেখা হয়।\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও ii"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0018",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কোনো সংখ্যায় ব্যবহৃত—\ni. অঙ্কগুলোর মান তার অবস্থানের ওপর নির্ভর করে\nii. অঙ্কগুলোর মান তার স্বকীয় মানের ওপর নির্ভর করে\niii. একই অঙ্কের স্থান পরিবর্তনের ফলে স্থানীয় মানের পরিবর্তন হয়\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0019",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "৫৫৫ সংখ্যাটিতে— [অগ্রণী স্কুল এন্ড কলেজ, ঢাকা]\ni. ডানদিক থেকে এর ১ম স্থানের স্থানীয় মান ৫\nii. ডানদিক থেকে এর ২য় স্থানের স্বকীয় মান ৫\niii. শেষের ৫ এর স্থানীয় মান ৫০০০\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0020",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "নিচের তথ্যগুলো লক্ষ কর : [বাগেরহাট সরকারি উচ্চ বিদ্যালয়]\ni. পাটিগণিতের দশটি প্রতীক বা অঙ্ক দ্বারা সব সংখ্যাই লেখা যায় না\nii. ১ এর প্রকৃত মান এক\niii. শূন্য এর প্রকৃত মান নেই\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0021",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "shared-stimulus",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "২, ০, ৩, ৪, ৬, ৯ কয়েকটি অঙ্ক।\nএখানে স্বাভাবিক সংখ্যা কয়টি?",
+      "options": {
+        "ক": "৪টি",
+        "খ": "৫টি",
+        "গ": "৬টি",
+        "ঘ": "৯টি"
+      },
+      "answer": "খ",
+      "explanation": "এখানে শূন্য ব্যতীত বাকি সংখ্যাগুলো স্বাভাবিক সংখ্যা।",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0022",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "shared-stimulus",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "২, ০, ৩, ৪, ৬, ৯ কয়েকটি অঙ্ক।\nঅঙ্কগুলো দ্বারা গঠিত সংখ্যায় ৩ এর স্থানীয় মান কত?",
+      "options": {
+        "ক": "৩০০০০",
+        "খ": "৩০০০",
+        "গ": "৩০০",
+        "ঘ": "৩০"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0023",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "shared-stimulus",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "২, ০, ৩, ৪, ৬, ৯ কয়েকটি অঙ্ক।\nপ্রথম তিনটি অঙ্ক দ্বারা গঠিত সংখ্যার ২ এর স্থানীয় মান কত?",
+      "options": {
+        "ক": "২",
+        "খ": "২০",
+        "গ": "২০০",
+        "ঘ": "২০০০"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0024",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "এক অঙ্কের বৃহত্তম সংখ্যা কোনটি?",
+      "options": {
+        "ক": "০",
+        "খ": "১",
+        "গ": "৫",
+        "ঘ": "৯"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0025",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "চার বা ততোধিক অঙ্কে লিখিত সংখ্যা সহজে ও শুদ্ধভাবে পড়ার জন্য কী ব্যবহার করা হয়?",
+      "options": {
+        "ক": "–",
+        "খ": "+",
+        "ঘ": "ঃ",
+        "গ": ","
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0026",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "“বিশ হাজার সত্তর” সংখ্যাটি কমা ব্যবহার করে অঙ্কে লিখলে কোনটি সঠিক হবে?",
+      "options": {
+        "ক": "২,০৭০",
+        "খ": "২০,০৭০",
+        "গ": "২,০০,৭০",
+        "ঘ": "২,০০,০৭০"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0027",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "তিন অঙ্কের ক্ষুদ্রতম সংখ্যার আগের সংখ্যাটি কত?",
+      "options": {
+        "ক": "১০০০",
+        "খ": "৯৯৯",
+        "গ": "১০১",
+        "ঘ": "৯৯"
+      },
+      "answer": "ঘ",
+      "explanation": "তিন অঙ্কের ক্ষুদ্রতম সংখ্যা ১০০। আগের সংখ্যা (১০০ – ১) = ৯৯।",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0028",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "পাঁচ অঙ্কের বৃহত্তম সংখ্যা নিচের কোনটি?",
+      "options": {
+        "ক": "৯৯৯",
+        "খ": "৯৯৯৯",
+        "গ": "১০০০০",
+        "ঘ": "৯৯৯৯৯"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ [বগুড়া জিলা স্কুল]",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0029",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "নিচের কোনটি পাঁচ অঙ্কের বৃহত্তম সংখ্যার পরের সংখ্যা?",
+      "options": {
+        "ক": "১০০০০",
+        "খ": "৯৯৯৯৯",
+        "গ": "১০০০০০",
+        "ঘ": "১০০০০১"
+      },
+      "answer": "গ",
+      "explanation": "পাঁচ অঙ্কের বৃহত্তম সংখ্যা ৯৯৯৯৯। পরের সংখ্যা (৯৯৯৯৯ + ১) = ১০০০০০।",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0030",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "medium",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "চার অঙ্কের বৃহত্তম সংখ্যাটির পরের সংখ্যাটি কত?",
+      "options": {
+        "ক": "১০০০",
+        "খ": "১০০১",
+        "গ": "১০০",
+        "ঘ": "১০০০০"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0031",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "বড় থেকে ছোট ক্রমে অঙ্কপাতন করলে কোন ধরনের সংখ্যা পাওয়া যায়?",
+      "options": {
+        "ক": "বৃহত্তম",
+        "খ": "ক্ষুদ্রতম",
+        "গ": "ভগ্নাংশ সংখ্যা",
+        "ঘ": "দশমিক সংখ্যা"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0032",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "অঙ্কপাতনের যেকোনো অবস্থানে ৯ এর স্থানীয় মান—",
+      "options": {
+        "ক": "বৃহত্তম",
+        "খ": "ক্ষুদ্রতম",
+        "গ": "ঋণাত্মক",
+        "ঘ": "মিশ্র ভগ্নাংশ"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0033",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "medium",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "নিযুতের ঘরে ২ এবং লক্ষের ঘরে ৫ থাকলে কত পড়া হয়?",
+      "options": {
+        "ক": "পঁচিশ",
+        "খ": "বায়ান্ন",
+        "গ": "পঁচিশ লক্ষ",
+        "ঘ": "দুই লক্ষ"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0034",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "medium",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "দেশীয় সংখ্যাপঠন রীতিতে সংখ্যার ডানদিক থেকে প্রথম, দ্বিতীয় ও তৃতীয় স্থান যথাক্রমে প্রকাশ করে—",
+      "options": {
+        "ক": "হাজার, অযুত ও লক্ষ",
+        "খ": "লক্ষ, নিযুত ও কোটি",
+        "গ": "শতক, হাজার, লক্ষ",
+        "ঘ": "একক, দশক ও শতক"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0035",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "২৩, ৩৮, ৯০ কে পড়া হয় যথাক্রমে—",
+      "options": {
+        "ক": "তেইশ, আটত্রিশ, নব্বই",
+        "খ": "দুই, তিন, নয়",
+        "গ": "তেইশ, আটত্রিশ, নয়",
+        "ঘ": "বত্রিশ, তিরাশি, নয়"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0036",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "medium",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "৮, ৩, ০, ৫, ৪ অঙ্কগুলো দ্বারা গঠিত পাঁচ অঙ্কের ক্ষুদ্রতম সংখ্যা কোনটি?",
+      "options": {
+        "ক": "০৩৪৫৮",
+        "খ": "৩০৪৫৮",
+        "গ": "৩৪৫০৮",
+        "ঘ": "৮৫৪৩০"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0037",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "medium",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "৬, ৭, ২, ০, ৪, ৩ অঙ্কগুলো দ্বারা গঠিত ছয় অঙ্কের বৃহত্তম সংখ্যা নিচের কোনটি?",
+      "options": {
+        "ক": "২০৩৪৬৭",
+        "খ": "৭০৬৪৩২",
+        "গ": "৭৬৪৩০২",
+        "ঘ": "৭৬৪৩২০"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0038",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "medium",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "নিচের কোনটি ছয় অঙ্কের ক্ষুদ্রতম সংখ্যা?",
+      "options": {
+        "ক": "৯৯৯৯৯৯৯",
+        "খ": "৯০০০০০",
+        "গ": "৬৬৬৬৬৬",
+        "ঘ": "১০০০০০"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0039",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "৬, ৭, ২, ০, ৪ অঙ্কগুলো দ্বারা গঠিত পাঁচ অঙ্কের বৃহত্তম সংখ্যা কোনটি?",
+      "options": {
+        "ক": "৬৭২০৪",
+        "খ": "৭০৬২৪",
+        "গ": "৭০৬৪২",
+        "ঘ": "৭৬৪২০"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ [ভি. জে. সরকারি উচ্চ বিদ্যালয়, চুয়াডাঙ্গা]",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0040",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "পাঁচ অঙ্কবিশিষ্ট একটি সংখ্যার অযুতের ঘরে ৮ ও হাজারের ঘরে ৫ এবং অবশিষ্ট অঙ্কগুলো শূন্য (০) থাকলে সংখ্যাটি কীভাবে পড়তে হবে?",
+      "options": {
+        "ক": "আট লক্ষ পাঁচ হাজার",
+        "খ": "পঁচাশি লক্ষ",
+        "গ": "পঁচাশি হাজার",
+        "ঘ": "আট হাজার পাঁচশ"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ [সরকারি জুবিলী উচ্চ বিদ্যালয়, সুনামগঞ্জ]",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0041",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "২৭২৪৫৬২৮ কে কমা বসিয়ে লিখলে কোনটি হবে?",
+      "options": {
+        "ক": "২৭২,৪৫,৬২,৮",
+        "খ": "২৭,২৪,৫৬,২৮",
+        "গ": "২,৭,২,৪,৫,৬,২,৮",
+        "ঘ": "২,৭২,৪৫,৬২৮"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0042",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "৩২৫৮৫২৩ কে কথায় লিখলে নিচের কোনটি হবে?",
+      "options": {
+        "ক": "তিন কোটি পঁচিশ হাজার তেইশ",
+        "খ": "বত্রিশ লক্ষ আটান্ন হাজার পাঁচশ তেইশ",
+        "গ": "বত্রিশ লক্ষ পাঁচশ তেইশ",
+        "ঘ": "তিন দুই পাঁচ আট দুই তিন"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0043",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "medium",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "৭৩৪৫৫ সংখ্যাটির অঙ্কগুলোকে বিপরীতভাবে সাজিয়ে কথায় প্রকাশ করলে নিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "পঞ্চান্ন হাজার তিনশ সাঁইত্রিশ",
+        "খ": "পঞ্চান্ন হাজার চারশ সাঁইত্রিশ",
+        "গ": "পঞ্চান্ন হাজার তিনশ সাতচল্লিশ",
+        "ঘ": "পঞ্চান্ন হাজার সাতশ তেতাল্লিশ"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0044",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "“এগার কোটি তের লক্ষ পাঁচশ তিন” কে অঙ্কে লিখলে নিচের কোনটি হবে?",
+      "options": {
+        "ক": "১১০১৩০০০৫০৩",
+        "খ": "১১০১৩০০৫০৩",
+        "গ": "১১১৩০০৫০৩",
+        "ঘ": "১১০১৩০৫০৩"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0045",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "আটানব্বই কোটি সাত লক্ষ পাঁচ হাজার নয়। নিচের কোনটি এর সঠিক সংখ্যারূপ?",
+      "options": {
+        "ক": "৯৮০৭০৫০০৯",
+        "খ": "৯০৮৭০৫০০৯",
+        "গ": "৯৮০৭৫০০০৯",
+        "ঘ": "৯৮৭৫০৯০"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ [সায়েম উদ্দীন মেমোরিয়াল স্কুল এন্ড কলেজ, নওগাঁ]",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0046",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "৪, ০, ৫, ৩, ৯, ৮, ৭ একই অঙ্কে মাত্র একবার ব্যবহার করে সাত অঙ্কের ক্ষুদ্রতম সংখ্যা নিচের কোনটি?",
+      "options": {
+        "ক": "৯৮,৭৫,৪৩০",
+        "খ": "৮৯,৭৫,৪৩০",
+        "গ": "৩৪,৫৭,৮৯০",
+        "ঘ": "৩০,৪৫,৭৮৯"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ [নওগাঁ জিলা স্কুল]",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0047",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "নিচের তথ্যগুলো লক্ষ কর :\ni. চার বা ততোধিক অঙ্কে লিখিত সংখ্যা সহজে ও শুদ্ধভাবে পড়ার জন্য কমা (,) ব্যবহার করা হয়।\nii. দেশীয় সংখ্যাপঠন রীতিতে সংখ্যার ডানদিক থেকে প্রথম, দ্বিতীয় ও তৃতীয় স্থান যথাক্রমে হাজার, অযুত ও লক্ষ।\niii. এক অঙ্কের বৃহত্তম সংখ্যা ৯।\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0048",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "hard",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "দেশীয় সংখ্যাপঠন রীতিতে—\ni. অযুত ও হাজারের ঘর মিলিয়ে যত হাজার হয়, তত হাজার পড়া হয়\nii. নিযুত ও লক্ষের ঘর মিলিয়ে যত লক্ষ হয়, তত লক্ষ হিসেবে পড়া হয়\niii. হাজারের ঘরে সর্বোচ্চ দুই অঙ্কবিশিষ্ট সংখ্যা লেখা যায়।\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0049",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "নিচের তথ্যগুলো লক্ষ কর : [খুলনা জিলা স্কুল]\ni. সাত অঙ্কের বৃহত্তম সংখ্যা ৭০০০০০০\nii. শতকের ঘরের ১, ২, ৩ ইত্যাদি অঙ্কগুলোকে পড়া হয় যথাক্রমে একশ, দুইশ, তিনশ ইত্যাদি\niii. পাঁচ হাজার দুইশত বত্রিশ ঃ ৫২৩২\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0050",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "shared-stimulus",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "৪, ০, ৫, ৩, ৯, ৮, ৭\nউদ্দীপকের অঙ্কগুলো মাত্র একবার ব্যবহার করে সাত অঙ্কের বৃহত্তম সংখ্যা নিচের কোনটি?",
+      "options": {
+        "ক": "৯৮,৭৫,৪৩০",
+        "খ": "৮৯,৭৫,৪৩০",
+        "গ": "৩৪,৫৭,৮৯০",
+        "ঘ": "৩০,৪৫,৭৮৯"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0051",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "shared-stimulus",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "৪, ০, ৫, ৩, ৯, ৮, ৭\nউদ্দীপকের অঙ্কগুলো মাত্র একবার ব্যবহার করে সাত অঙ্কের ক্ষুদ্রতম সংখ্যা নিচের কোনটি?",
+      "options": {
+        "ক": "৯৮,৭৫,৪৩০",
+        "খ": "৯০,৮৭,৫৪৩",
+        "গ": "৩৪,৫৭,৮৯০",
+        "ঘ": "৩০,৪৫,৭৮৯"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0052",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "shared-stimulus",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "৬৭৫৮২৩ একটি সংখ্যা।\nউপরে প্রদত্ত সংখ্যাটি কত অঙ্কের সংখ্যা?",
+      "options": {
+        "ক": "৪",
+        "খ": "৫",
+        "গ": "৬",
+        "ঘ": "৭"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0053",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "shared-stimulus",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "hard",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "৬৭৫৮২৩ একটি সংখ্যা।\nউপরে প্রদত্ত সংখ্যাটিকে কথায় প্রকাশ করলে নিচের কোনটি হবে?",
+      "options": {
+        "ক": "সাতষট্টি লক্ষ পাঁচ হাজার আটশ তেইশ",
+        "খ": "ছয় লক্ষ আটাত্তর হাজার তেইশ",
+        "গ": "ছয় লক্ষ পঁচাত্তর হাজার আটশ তেইশ",
+        "ঘ": "পয়ষট্টি হাজার আটশ তেইশ"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0054",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "shared-stimulus",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "৬৭৫৮২৩ একটি সংখ্যা।\nউপরে প্রদত্ত সংখ্যাটির অঙ্কগুলোকে বিপরীতক্রমে সাজালে সংখ্যাটি কত হবে?",
+      "options": {
+        "ক": "৭৬৫৮২৩",
+        "খ": "৬৭৫৮৩২",
+        "গ": "৫৭৬৩২৮",
+        "ঘ": "৩২৮৫৭৬"
+      },
+      "answer": "ঘ",
+      "explanation": "৬৭৫৮২৩ সংখ্যাটি বিপরীতক্রমে সাজালে হবে = ৩২৮৫৭৬।",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0055",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কোনো সংখ্যা শুদ্ধভাবে ও সহজে পড়ার জন্য যে রীতিতে ডানদিক থেকে তিন অঙ্ক পরপর কমা (,) বসানো হয়, তা কোন পদ্ধতি?",
+      "options": {
+        "ক": "দেশীয়পঠন রীতি",
+        "খ": "আন্তর্জাতিক গণনা পদ্ধতি",
+        "গ": "ভগ্নাংশ রীতি",
+        "ঘ": "যৌগিক রীতি"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0056",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "আন্তর্জাতিক গণনা পদ্ধতিতে সংখ্যার ডানদিক থেকে কত অঙ্ক পরপর কমা (,) বসানো হয়?",
+      "options": {
+        "ক": "এক অঙ্ক পরপর",
+        "খ": "দুই অঙ্ক পরপর",
+        "গ": "তিন অঙ্ক পরপর",
+        "ঘ": "চার অঙ্ক পরপর"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0057",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "১ বিলিয়নে কত মিলিয়ন?",
+      "options": {
+        "ক": "১০",
+        "খ": "১০০",
+        "গ": "১০০০",
+        "ঘ": "১০০০০"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ [খুলনা মডেল স্কুল এন্ড কলেজ]",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0058",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "medium",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "২০৪,০০,০০,০০ সংখ্যাটি কথায় প্রকাশ করলে—",
+      "options": {
+        "ক": "দুইশ চার বিলিয়ন",
+        "খ": "২ বিলিয়ন ৪০ মিলিয়ন",
+        "গ": "২০৪ মিলিয়ন",
+        "ঘ": "বিশ হাজার মিলিয়ন"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0059",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "সঠিক কোনটি?",
+      "options": {
+        "ক": "২০৪, ৩৪০, ৪৩২, ০০৪",
+        "খ": "২০, ৪৩, ৪০, ৪৩, ২০০৪",
+        "গ": "২০৪৩, ৪০৪, ৩২",
+        "ঘ": "২, ০৪৩৪০, ৪৩২, ০০৪"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ [সাতক্ষীরা পুলিশ লাইন মাধ্যমিক বিদ্যালয়]",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0060",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "medium",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "আন্তর্জাতিক গণনা পদ্ধতিতে—\ni. হাজারের ঘরে অনূর্ধ্ব তিন অঙ্কবিশিষ্ট সংখ্যা লেখা যায়\nii. হাজারের ঘরের বাম দিকে মিলিয়নের ঘর বিদ্যমান থাকে\niii. বিলিয়নের ঘরে অনূর্ধ্ব তিন অঙ্কবিশিষ্ট সংখ্যা লেখা যায়\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0061",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "medium",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "নিচের তথ্যগুলো লক্ষ কর :\ni. মিলিয়নের ঘরে অনূর্ধ্ব তিন অঙ্কবিশিষ্ট সংখ্যা লেখা যায়\nii. বিলিয়নের ঘরের বামের ঘর মিলিয়নের\niii. মিলিয়নের ঘরের বামের ঘর বিলিয়নের\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0062",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "medium",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "হাজারশতকদশকএকক১১১০০০ছকে লিখিত সংখ্যাটি আন্তর্জাতিক পদ্ধতিতে পড়লে কী হবে?",
+      "options": {
+        "ক": "একশ এগারো হাজার",
+        "খ": "এক মিলিয়ন এগারো হাজার",
+        "গ": "এগারো শ এগারো হাজার",
+        "ঘ": "এগারো মিলিয়ন এগারো হাজার"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0063",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "উপরে উল্লিখিত পদ্ধতিতে শতকের ঘরে সর্বোচ্চ কত অঙ্কবিশিষ্ট সংখ্যা লেখা যায়?",
+      "options": {
+        "ক": "এক",
+        "খ": "দুই",
+        "গ": "তিন",
+        "ঘ": "চার"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0064",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "shared-stimulus",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "১,০০,০০০; ২২২,০০০,০০০,০০০\nকমা ব্যবহার করে প্রথম সংখ্যাটির আন্তর্জাতিক গণনার সঠিক রূপ কোনটি?",
+      "options": {
+        "ক": "১,০০০০০",
+        "খ": "১০,০০০০",
+        "গ": "১০০,০০০",
+        "ঘ": "১,০০,০০০"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0065",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "shared-stimulus",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "১,০০,০০০; ২২২,০০০,০০০,০০০\nদেশীয় পদ্ধতিতে প্রথম সংখ্যাটির লিখিত রূপ কোনটি?",
+      "options": {
+        "ক": "একশত হাজার",
+        "খ": "এক লক্ষ",
+        "গ": "দশ লক্ষ",
+        "ঘ": "১ কোটি"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0066",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "shared-stimulus",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "১,০০,০০০; ২২২,০০০,০০০,০০০\nদ্বিতীয় সংখ্যাটি কথায় প্রকাশ করলে হবে?",
+      "options": {
+        "ক": "২০৮ মিলিয়ন",
+        "খ": "বিশ হাজার মিলিয়ন",
+        "গ": "২ বিলিয়ন চল্লিশ মিলিয়ন",
+        "ঘ": "দুইশ বাইশ বিলিয়ন"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0067",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "medium",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "আন্তর্জাতিক গণনা রীতিতে মিলিয়নের ঘরে সর্বডানের ১ এর স্থানীয় মান কত?",
+      "options": {
+        "ক": "১ দশক",
+        "খ": "১ শতক",
+        "গ": "১ মিলিয়ন",
+        "ঘ": "১ বিলিয়ন"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0068",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "১৫ মিলিয়নে ৫ এর স্থানীয় মান দেশীয় রীতিতে কত লক্ষ?",
+      "options": {
+        "ক": "২",
+        "খ": "১৫",
+        "গ": "৫০",
+        "ঘ": "৫০০"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0069",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "৮০০ কোটিতে কত বিলিয়ন?",
+      "options": {
+        "ক": "১ বিলিয়ন",
+        "খ": "৮ বিলিয়ন",
+        "গ": "৮০ বিলিয়ন",
+        "ঘ": "৮০০ বিলিয়ন"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ [ভি.জে. সরকারি উচ্চ বিদ্যালয়, চুয়াডাঙ্গা]",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0070",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "এক মিলিয়নে কত লক্ষ?",
+      "options": {
+        "ক": "৫",
+        "খ": "১০",
+        "গ": "৫০",
+        "ঘ": "১০০"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ [ভোলা সরকারি বালিকা উচ্চ বিদ্যালয়]",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0071",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "১১ মিলিয়নে সর্বডানে অবস্থিত ১ এর স্থানীয় মান দেশীয় রীতিতে কত লক্ষ?",
+      "options": {
+        "ক": "২",
+        "খ": "১০",
+        "গ": "১০০",
+        "ঘ": "১০০০"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ [ভোলা সরকারি বালিকা উচ্চ বিদ্যালয়]",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0072",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "এক বিলিয়নে কত কোটি?",
+      "options": {
+        "ক": "১০০",
+        "খ": "৫০",
+        "গ": "১০",
+        "ঘ": "৫"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ [বগুড়া সরকারি বালিকা উচ্চ বিদ্যালয়]",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0073",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "৫ মিলিয়নে কত লক্ষ?",
+      "options": {
+        "ক": "৫",
+        "খ": "১০",
+        "গ": "২০",
+        "ঘ": "৫০"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ [বিয়াম মডেল স্কুল এন্ড কলেজ, বগুড়া]",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0074",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "৫০০ কোটিতে কত বিলিয়ন?",
+      "options": {
+        "ক": "৫০",
+        "খ": "৪০",
+        "গ": "২০",
+        "ঘ": "৫"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0075",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "$১ ২$ বিলিয়ন = কত লক্ষ?",
+      "options": {
+        "ক": "১০০",
+        "খ": "২০০০",
+        "গ": "৪,০০০",
+        "ঘ": "৫,০০০"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ [বাগেরহাট সরকারি উচ্চ বিদ্যালয়]",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0076",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "২০০০ কোটিতে কত বিলিয়ন?",
+      "options": {
+        "ক": "১০",
+        "খ": "২০",
+        "গ": "১০০",
+        "ঘ": "২০০"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ [চুয়াডাঙ্গা সরকারি বালিকা বিদ্যালয়]",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0077",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "easy",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "আন্তর্জাতিক রীতিতে—\ni. ১ মিলিয়ন = ১০ লক্ষ\nii. ৫০ মিলিয়ন = ৫০০ লক্ষ\niii. হাজারের ঘরে অনূর্ধ্ব ৩ অঙ্কবিশিষ্ট সংখ্যা লেখা যায়\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0078",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "নিচের তথ্যগুলো লক্ষ কর :\ni. বিলিয়নের ঘরের সর্বডানে যে সংখ্যা থাকবে তার স্থানীয় মান তত বিলিয়ন\nii. ১ বিলিয়ন = ১০০ কোটি\niii. ৬০০ লক্ষ = ৬০ মিলিয়ন\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0079",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "shared-stimulus",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "medium",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "৫০০০০০০, ১০০ কোটি ও ১০ লক্ষ।\nকমা ব্যবহার করে তৃতীয় সংখ্যাটির আন্তর্জাতিক সঠিক রূপ কোনটি?",
+      "options": {
+        "ক": "১০,০০০,০০",
+        "খ": "১,০০০,০০০",
+        "গ": "১০০০,০০০",
+        "ঘ": "১০,০০,০০,০"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0080",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "shared-stimulus",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "medium",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "৫০০০০০০, ১০০ কোটি ও ১০ লক্ষ।\nপ্রথম সংখ্যাটি কত মিলিয়নের সমান?",
+      "options": {
+        "ক": "৫",
+        "খ": "৫০",
+        "গ": "৫০০",
+        "ঘ": "৫০০০"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-math-1-1-mcq-0081",
+      "class": 6,
+      "subject": "math",
+      "chapter": "ch-1-1",
+      "type": "mcq",
+      "subtype": "shared-stimulus",
+      "tags": [
+        "math"
+      ],
+      "difficulty": "medium",
+      "difficultySource": "source",
+      "marks": 1,
+      "text": "৫০০০০০০, ১০০ কোটি ও ১০ লক্ষ।\nদ্বিতীয় সংখ্যাটি কত বিলিয়নের সমান?",
+      "options": {
+        "ক": "১০০",
+        "খ": "২০",
+        "গ": "১০",
+        "ঘ": "১"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ১.১ — স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "review": {
+        "status": "ok"
       }
     }
   ]

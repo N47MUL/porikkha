@@ -120,7 +120,7 @@
       "difficultySource": null,
       "marks": 10,
       "stimulus": {
-        "text": "a = 1, b = 2, c = 3 হলে,\n[বিন্দুবাসিনী সরকারি বালক উচ্চ বিদ্যালয়, টাঙ্গাইল]",
+        "text": "a = 1, b = 2, c = 3 হলে,",
         "images": []
       },
       "parts": [
@@ -172,7 +172,7 @@
       "difficultySource": null,
       "marks": 10,
       "stimulus": {
-        "text": "$(x + y)^{3}$ এবং $x^{3} + 3x^{2}y + 3xy^{2} + y^{3}$ দুইটি বীজগণিতীয় রাশি। [চট্টগ্রাম কলেজিয়েট স্কুল]",
+        "text": "$(x + y)^{3}$ এবং $x^{3} + 3x^{2}y + 3xy^{2} + y^{3}$ দুইটি বীজগণিতীয় রাশি।",
         "images": []
       },
       "parts": [
@@ -607,7 +607,7 @@
           "level": "comprehension",
           "marks": 4,
           "difficulty": "unrated",
-          "text": "$\\frac{(\\text{ী} + \\text{ু})২ + (\\text{ী} - \\text{ু})২}{৪}$ এর মান নির্ণয় কর।",
+          "text": "$\\frac{(x + y)^{2} + (x - y)^{2}}{4}$ এর মান নির্ণয় কর।",
           "modelAnswer": ""
         },
         {
@@ -800,7 +800,7 @@
       "difficulty": "unrated",
       "difficultySource": null,
       "marks": 1,
-      "text": "a = 6, b = 4 এবং c = 8 হলে $\\frac{\\text{ধন}}{\\text{প}}$ এর মান কোনটি?",
+      "text": "a = 6, b = 4 এবং c = 8 হলে $\\frac{ab}{c}$ এর মান কোনটি?",
       "options": {
         "ক": "12",
         "খ": "3",

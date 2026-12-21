@@ -660,6 +660,63 @@
               "file": "data/questions/class-6/bangla-2/ch-13.json"
             }
           ]
+        },
+        {
+          "id": "english-2",
+          "name": "English 2nd Paper",
+          "pattern": "data/patterns/class-6-english-2.json",
+          "questionTypes": {
+            "parts-of-speech": "Parts of Speech",
+            "gap-clues": "Fill in the Blanks",
+            "table": "Substitution Table",
+            "right-form": "Right Form of Verbs",
+            "changing": "Changing Sentences",
+            "punctuation": "Punctuation & Capitalization",
+            "letter": "Letter / E-mail / Application",
+            "composition": "Composition"
+          },
+          "chapters": [
+            {
+              "id": "ch-01",
+              "name": "Identify Parts of Speech",
+              "file": "data/questions/class-6/english-2/ch-01.json"
+            },
+            {
+              "id": "ch-02",
+              "name": "Fill in the Blanks (with Clues)",
+              "file": "data/questions/class-6/english-2/ch-02.json"
+            },
+            {
+              "id": "ch-03",
+              "name": "Substitution Table",
+              "file": "data/questions/class-6/english-2/ch-03.json"
+            },
+            {
+              "id": "ch-04",
+              "name": "Right Form of Verbs",
+              "file": "data/questions/class-6/english-2/ch-04.json"
+            },
+            {
+              "id": "ch-05",
+              "name": "Changing Sentences",
+              "file": "data/questions/class-6/english-2/ch-05.json"
+            },
+            {
+              "id": "ch-06",
+              "name": "Punctuation and Capitalization",
+              "file": "data/questions/class-6/english-2/ch-06.json"
+            },
+            {
+              "id": "ch-07",
+              "name": "Letter / E-mail / Application",
+              "file": "data/questions/class-6/english-2/ch-07.json"
+            },
+            {
+              "id": "ch-08",
+              "name": "Composition Writing",
+              "file": "data/questions/class-6/english-2/ch-08.json"
+            }
+          ]
         }
       ]
     },

@@ -1,0 +1,108 @@
+{
+  "patternId": "class-6-english-2-v1",
+  "class": 6,
+  "subject": "english-2",
+  "title": "Class 6 — English 2nd Paper",
+  "fullMarks": 50,
+  "durationMinutes": 90,
+  "source": "ব্যবহারকারীর প্রদত্ত ৫০ নম্বরের প্রশ্ন বিভাজন",
+  "note": "rules ক্ষেত্রটি শুধু নোট; ইঞ্জিন এখনো যাচাই করে না।",
+  "sections": [
+    {
+      "key": "parts-of-speech",
+      "heading": "Identify Parts of Speech",
+      "questionType": "parts-of-speech",
+      "count": 1,
+      "attempt": 1,
+      "marksEach": 5,
+      "instructions": "Identify the parts of speech of the words in the brackets. (0.5 × 10 = 5)",
+      "rules": [
+        "0.5 × 10 = 5 marks"
+      ]
+    },
+    {
+      "key": "gap-clues",
+      "heading": "Fill in the Blanks (with Clues)",
+      "questionType": "gap-clues",
+      "count": 1,
+      "attempt": 1,
+      "marksEach": 5,
+      "instructions": "Fill in the blanks with the words from the box. You may need to change the forms of some of the words. (0.5 × 10 = 5)",
+      "rules": [
+        "0.5 × 10 = 5 marks"
+      ]
+    },
+    {
+      "key": "table",
+      "heading": "Substitution Table",
+      "questionType": "table",
+      "count": 1,
+      "attempt": 1,
+      "marksEach": 5,
+      "instructions": "Make five meaningful sentences using parts of sentences from each column of the table. (1 × 5 = 5)",
+      "rules": [
+        "1 × 5 = 5 marks"
+      ]
+    },
+    {
+      "key": "right-form",
+      "heading": "Right Form of Verbs",
+      "questionType": "right-form",
+      "count": 1,
+      "attempt": 1,
+      "marksEach": 5,
+      "instructions": "Fill in the gaps with the right form of verbs given in the brackets. (0.5 × 10 = 5)",
+      "rules": [
+        "0.5 × 10 = 5 marks"
+      ]
+    },
+    {
+      "key": "changing",
+      "heading": "Changing Sentences",
+      "questionType": "changing",
+      "count": 1,
+      "attempt": 1,
+      "marksEach": 5,
+      "instructions": "Transform the following sentences as directed. (1 × 5 = 5)",
+      "rules": [
+        "1 × 5 = 5 marks"
+      ]
+    },
+    {
+      "key": "punctuation",
+      "heading": "Punctuation and Capitalization",
+      "questionType": "punctuation",
+      "count": 1,
+      "attempt": 1,
+      "marksEach": 5,
+      "instructions": "Use appropriate punctuation marks and capital letters where necessary. (0.5 × 10 = 5)",
+      "rules": [
+        "0.5 × 10 = 5 marks"
+      ]
+    },
+    {
+      "key": "letter",
+      "heading": "Letter / E-mail / Application",
+      "questionType": "letter",
+      "count": 1,
+      "attempt": 1,
+      "marksEach": 8,
+      "instructions": "Write a letter / e-mail / application as directed. (8 marks)",
+      "rules": [
+        "1 mandatory = 8 marks"
+      ]
+    },
+    {
+      "key": "composition",
+      "heading": "Composition Writing",
+      "questionType": "composition",
+      "count": 1,
+      "attempt": 1,
+      "marksEach": 12,
+      "instructions": "Write a short composition on the given topic. (12 marks)",
+      "rules": [
+        "1 mandatory = 12 marks"
+      ]
+    }
+  ]
+}

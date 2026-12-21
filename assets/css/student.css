@@ -37,7 +37,7 @@
   margin-bottom:0;
 }
 .q-meta-row{
-  font-family:PBn,"Noto Sans Bengali",system-ui,sans-serif;
+  font-family:"Times New Roman",Times,PBn,"Noto Sans Bengali",serif;
   display:flex;align-items:center;gap:8px;flex-wrap:wrap;
   padding-bottom:10px;margin-bottom:12px;
   border-bottom:2px dashed #cbd5e1;
@@ -74,7 +74,7 @@
 .q-part-lbl{font-weight:700;color:var(--accent-dark);min-width:1.4em}
 .q-part-txt{flex:1;min-width:0;font-weight:700;color:#0f172a}
 
-.q-ans-lbl{font-family:PBn,"Noto Sans Bengali",system-ui,sans-serif;font-size:.88rem;color:var(--muted);margin-top:14px}
+.q-ans-lbl{font-family:"Times New Roman",Times,PBn,"Noto Sans Bengali",serif;font-size:.88rem;color:var(--muted);margin-top:14px}
 .wans{font-family:"Times New Roman", Times, PBn, serif;font-size:1.02rem;min-height:92px}
 
 .flash-nav{margin-top:16px}

@@ -1,4 +1,5 @@
-/* Result page: score, per-question review, self-marking of written answers, sharing */
+/* Result page: clean header (no chapter list, no student name), 12h date ("21st December 2026 · 10:38 PM"),
+   SVG Donut + horizontal Bar Chart dashboard, per-question review, self-marking & sharing */
 (async function () {
   P.shell('student', 'student');
   const root = P.$('#result');
@@ -10,14 +11,100 @@
   if (data && data.subject.demo) P.demoBanner();
   let filter = 'all';
 
+  function niceDateTime(ts) {
+    const d = new Date(ts);
+    const day = d.getDate();
+    const ord = (day % 10 === 1 && day !== 11) ? 'st' : (day % 10 === 2 && day !== 12) ? 'nd' : (day % 10 === 3 && day !== 13) ? 'rd' : 'th';
+    const months = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+    let h = d.getHours();
+    const ampm = h >= 12 ? 'PM' : 'AM';
+    h = h % 12 || 12;
+    const m = String(d.getMinutes()).padStart(2, '0');
+    return `${day}${ord} ${months[d.getMonth()]} ${d.getFullYear()} · ${h}:${m} ${ampm}`;
+  }
+
+  function gradeMeta(pct) {
+    if (pct >= 80) return { e: '🏆', t: P.T('অসাধারণ! দারুণ ফলাফল!', 'Outstanding result!'), c: '#16a34a', bg: '#dcfce7' };
+    if (pct >= 60) return { e: '🌟', t: P.T('খুব ভালো করেছো!', 'Great job!'), c: '#0284c7', bg: '#e0f2fe' };
+    if (pct >= 40) return { e: '💪', t: P.T('ভালো চেষ্টা, আরও এগিয়ে যাও!', 'Good effort, keep going!'), c: '#d97706', bg: '#fef3c7' };
+    return { e: '📚', t: P.T('আরেকটু অনুশীলন করলেই ভালো হবে!', 'Keep practicing, you got this!'), c: '#dc2626', bg: '#fee2e2' };
+  }
+
+  function donutSVG(correct, wrong, unanswered, pct) {
+    const total = Math.max(1, correct + wrong + unanswered);
+    const R = 54, C = 2 * Math.PI * R;
+    const lOk = (correct / total) * C;
+    const lBad = (wrong / total) * C;
+    const lUn = (unanswered / total) * C;
+    return `<svg class="res-donut" viewBox="0 0 140 140" aria-hidden="true">
+      <circle cx="70" cy="70" r="${R}" fill="none" stroke="#e2e8f0" stroke-width="16"/>
+      ${correct > 0 ? `<circle cx="70" cy="70" r="${R}" fill="none" stroke="#16a34a" stroke-width="16" stroke-dasharray="${lOk.toFixed(2)} ${C.toFixed(2)}" stroke-dashoffset="0" transform="rotate(-90 70 70)"/>` : ''}
+      ${wrong > 0 ? `<circle cx="70" cy="70" r="${R}" fill="none" stroke="#dc2626" stroke-width="16" stroke-dasharray="${lBad.toFixed(2)} ${C.toFixed(2)}" stroke-dashoffset="${(-lOk).toFixed(2)}" transform="rotate(-90 70 70)"/>` : ''}
+      ${unanswered > 0 ? `<circle cx="70" cy="70" r="${R}" fill="none" stroke="#f59e0b" stroke-width="16" stroke-dasharray="${lUn.toFixed(2)} ${C.toFixed(2)}" stroke-dashoffset="${(-(lOk + lBad)).toFixed(2)}" transform="rotate(-90 70 70)"/>` : ''}
+      <text x="70" y="67" text-anchor="middle" font-size="22" font-weight="700" fill="#132036">${P.fmt(pct)}%</text>
+      <text x="70" y="86" text-anchor="middle" font-size="11" font-weight="700" fill="#64748b">${P.T('স্কোর', 'SCORE')}</text>
+    </svg>`;
+  }
+
   const draw = () => {
     const s = P.summarize(r);
-    let h = `<div class="card"><h1>${P.esc(r.title)}</h1><p class="muted">${P.esc(r.className)} · ${P.esc(r.subjectName)}${r.chapters && r.chapters.length ? ' · ' + r.chapters.map(P.esc).join(', ') : ''}<br>${P.dateStr(r.finishedAt)}${r.studentName ? ' · ' + P.esc(r.studentName) : ''}${r.auto ? ' · <b>' + P.T('সময় শেষ হওয়ায় নিজে থেকে জমা হয়েছে', 'auto-submitted when time ended') + '</b>' : ''}</p>
-    <div class="score"><div><b>${P.fmt(s.obtained)} / ${P.fmt(s.total)}</b>${P.T('প্রাপ্ত নম্বর', 'Marks')}</div><div><b>${P.fmt(s.percent)}%</b>${P.T('শতকরা', 'Percentage')}</div><div><b>${P.n(s.correct)}</b>${P.T('সঠিক', 'Correct')}</div><div><b>${P.n(s.wrong)}</b>${P.T('ভুল', 'Wrong')}</div><div><b>${P.n(s.unanswered)}</b>${P.T('উত্তরহীন', 'Unanswered')}</div><div><b>${P.fmt(s.mcqGot)} / ${P.fmt(s.mcqTotal)}</b>${P.T('বহুনির্বাচনি', 'MCQ marks')}</div><div><b>${P.fmt(s.selfGot)}</b>${P.T('লিখিত (নিজে দেওয়া)', 'Written (self-marked)')}</div><div><b>${P.n(Math.round(r.timeUsedSec / 60))} ${P.T('মিনিট', 'min')}</b>${P.T('সময় লেগেছে', 'Time used')}</div></div>
-    ${s.pendingMarks > 0 ? `<div class="notice warn">${P.T(`লিখিত প্রশ্নের ${P.fmt(s.pendingMarks)} নম্বর এখনো যোগ হয়নি। নিচে আদর্শ উত্তর দেখে নিজে (বা শিক্ষকের সাহায্যে) নম্বর বসাও — মোট নম্বর নিজে থেকে হালনাগাদ হবে। সৃজনশীল ও লিখিত প্রশ্ন স্বয়ংক্রিয়ভাবে মূল্যায়ন করা হয় না।`, `${P.fmt(s.pendingMarks)} marks of written questions are not counted yet. Compare with the model answers below and enter marks yourself (or with a teacher); the total updates automatically. Creative and written questions are not auto-marked.`)}</div>` : ''}</div>`;
-    h += `<div class="card"><h2>${P.T('শিক্ষককে ফলাফল পাঠাও', 'Share with your teacher')}</h2><div class="row"><button class="btn" id="shShare">${P.T('শেয়ার করো', 'Share')}</button><button class="btn ghost" id="shCopy">${P.T('লেখা কপি', 'Copy text')}</button><button class="btn ghost" id="shCard">${P.T('ফলাফল কার্ড (ছবি)', 'Result card (image)')}</button><button class="btn ghost" id="shCode">${P.T('ফলাফল কোড কপি', 'Copy result code')}</button></div><div class="notice" style="margin-top:12px">${P.T('<b>মনে রাখো:</b> এই ফলাফল শুধু তোমার ডিভাইসে তৈরি হয়েছে এবং কোনো সার্ভারে জমা হয়নি। কোনো স্থায়ী অনলাইন লিংক নেই। কোড/ছবি/লেখা শিক্ষককে পাঠালে তিনি তা দেখতে পারবেন, তবে এগুলো যাচাইকৃত নয় (নিজ-প্রতিবেদিত)। ব্রাউজারের ডেটা মুছলে ইতিহাস হারিয়ে যেতে পারে।', '<b>Remember:</b> this result was created on your device only and is not stored on any server. There is no permanent online link. A teacher can read the code, image or text you send, but they are self-reported and not verified. Clearing browser data can erase your history.')}</div></div>`;
-    h += `<div class="card"><h2>${P.T('প্রশ্নভিত্তিক পর্যালোচনা', 'Question-wise review')}</h2><div class="chips" style="margin-bottom:8px">${[['all', P.T('সব', 'All')], ['wrong', P.T('ভুল', 'Wrong')], ['unanswered', P.T('উত্তরহীন', 'Unanswered')], ['written', P.T('লিখিত', 'Written')]].map((f) => `<button class="chip ${filter === f[0] ? 'on' : ''}" data-f="${f[0]}">${f[1]}</button>`).join('')}</div>${data ? review() : `<div class="notice warn">${P.T('প্রশ্নব্যাংক লোড করা যায়নি, তাই বিস্তারিত পর্যালোচনা দেখানো যাচ্ছে না।', 'The question bank could not be loaded, so the detailed review is unavailable.')}</div>`}</div>`;
-    h += `<div class="row"><a class="btn" href="student.html">${P.T('নতুন পরীক্ষা', 'New exam')}</a><a class="btn ghost" href="history.html">${P.T('ইতিহাস', 'History')}</a></div>`;
+    const gm = gradeMeta(s.percent);
+    const qTot = Math.max(1, s.correct + s.wrong + s.unanswered);
+    const wOk = Math.round((s.correct / qTot) * 100);
+    const wBad = Math.round((s.wrong / qTot) * 100);
+    const wUn = Math.round((s.unanswered / qTot) * 100);
+    const wTot = s.total > 0 ? Math.min(100, Math.round((s.obtained / s.total) * 100)) : 0;
+
+    let h = `<div class="card res-hero">
+      <div class="res-top">
+        <div>
+          <span class="res-grade-pill" style="background:${gm.bg};color:${gm.c};border-color:${gm.c}">${gm.e} ${gm.t}</span>
+          <h1 style="margin:.45rem 0 .2rem">${P.esc(r.title)}</h1>
+          <div class="muted small"><b>${P.esc(r.className)} · ${P.esc(r.subjectName)}</b><br>${niceDateTime(r.finishedAt)}${r.auto ? ' · <b>' + P.T('সময় শেষ হওয়ায় জমা হয়েছে', 'auto-submitted') + '</b>' : ''}</div>
+        </div>
+        <div class="res-total-box">
+          <span>${P.T('প্রাপ্ত নম্বর', 'Marks')}</span>
+          <b>${P.fmt(s.obtained)} <small>/ ${P.fmt(s.total)}</small></b>
+        </div>
+      </div>
+
+      <div class="res-chart-grid">
+        <div class="res-donut-wrap">${donutSVG(s.correct, s.wrong, s.unanswered, s.percent)}</div>
+        <div class="res-bars">
+          <div class="rbar">
+            <div class="rbar-lbl"><span>✅ ${P.T('সঠিক', 'Correct')}</span><b>${P.n(s.correct)} (${P.n(wOk)}%)</b></div>
+            <div class="rbar-track"><i style="width:${wOk}%;background:#16a34a"></i></div>
+          </div>
+          <div class="rbar">
+            <div class="rbar-lbl"><span>❌ ${P.T('ভুল', 'Wrong')}</span><b>${P.n(s.wrong)} (${P.n(wBad)}%)</b></div>
+            <div class="rbar-track"><i style="width:${wBad}%;background:#dc2626"></i></div>
+          </div>
+          <div class="rbar">
+            <div class="rbar-lbl"><span>⚪ ${P.T('উত্তরহীন', 'Unanswered')}</span><b>${P.n(s.unanswered)} (${P.n(wUn)}%)</b></div>
+            <div class="rbar-track"><i style="width:${wUn}%;background:#f59e0b"></i></div>
+          </div>
+          <div class="rbar">
+            <div class="rbar-lbl"><span>🎯 ${P.T('মোট অর্জন', 'Total Score')}</span><b>${P.fmt(s.obtained)} / ${P.fmt(s.total)} (${P.n(wTot)}%)</b></div>
+            <div class="rbar-track"><i style="width:${wTot}%;background:#0284c7"></i></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="res-pills">
+        <div class="rpill c-blue"><b>${P.fmt(s.mcqGot)} / ${P.fmt(s.mcqTotal)}</b><span>${P.T('বহুনির্বাচনি', 'MCQ')}</span></div>
+        <div class="rpill c-purple"><b>${P.fmt(s.selfGot)}</b><span>${P.T('লিখিত (নিজে দেওয়া)', 'Written (self)')}</span></div>
+        <div class="rpill c-amber"><b>${P.n(Math.round(r.timeUsedSec / 60))} ${P.T('মিনিট', 'min')}</b><span>${P.T('সময় লেগেছে', 'Time used')}</span></div>
+        <div class="rpill c-green"><b>${P.fmt(s.percent)}%</b><span>${P.T('শতকরা', 'Percentage')}</span></div>
+      </div>
+
+      ${s.pendingMarks > 0 ? `<div class="notice warn">${P.T(`লিখিত প্রশ্নের ${P.fmt(s.pendingMarks)} নম্বর এখনো যোগ হয়নি। নিচে আদর্শ উত্তর দেখে নিজে নম্বর বসাও — মোট নম্বর নিজে থেকেই হালনাগাদ হবে।`, `${P.fmt(s.pendingMarks)} marks of written questions are not counted yet. Enter marks below to update your total.`)}</div>` : ''}
+    </div>`;
+
+    h += `<div class="card"><h2>${P.T('📤 শিক্ষককে ফলাফল পাঠাও', '📤 Share with your teacher')}</h2><div class="row"><button class="btn" id="shShare">${P.T('শেয়ার করো', 'Share')}</button><button class="btn ghost" id="shCopy">${P.T('লেখা কপি', 'Copy text')}</button><button class="btn ghost" id="shCard">${P.T('ফলাফল কার্ড (ছবি)', 'Result card (image)')}</button><button class="btn ghost" id="shCode">${P.T('ফলাফল কোড কপি', 'Copy result code')}</button></div><div class="notice" style="margin-top:12px">${P.T('<b>মনে রাখো:</b> এই ফলাফল শুধু তোমার ডিভাইসে তৈরি হয়েছে এবং কোনো সার্ভারে জমা হয়নি। ব্রাউজারের ডেটা মুছলে ইতিহাস হারিয়ে যেতে পারে।', '<b>Remember:</b> this result was created on your device only and is not stored on any server.')}</div></div>`;
+
+    h += `<div class="card"><h2>${P.T('📝 প্রশ্নভিত্তিক পর্যালোচনা', '📝 Question-wise review')}</h2><div class="chips" style="margin-bottom:10px">${[['all', P.T('সব', 'All')], ['wrong', P.T('ভুল', 'Wrong')], ['unanswered', P.T('উত্তরহীন', 'Unanswered')], ['written', P.T('লিখিত', 'Written')]].map((f) => `<button class="chip ${filter === f[0] ? 'on' : ''}" data-f="${f[0]}">${f[1]}</button>`).join('')}</div>${data ? review() : `<div class="notice warn">${P.T('প্রশ্নব্যাংক লোড করা যায়নি, তাই বিস্তারিত পর্যালোচনা দেখানো যাচ্ছে না।', 'The question bank could not be loaded, so the detailed review is unavailable.')}</div>`}</div>`;
+
+    h += `<div class="row"><a class="btn" href="student.html">${P.T('🚀 নতুন পরীক্ষা', '🚀 New exam')}</a><a class="btn ghost" href="history.html">${P.T('📊 ইতিহাস', '📊 History')}</a></div>`;
     root.innerHTML = h;
   };
 

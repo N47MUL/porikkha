@@ -42,11 +42,16 @@
     h += `<p class="p-sub"><b>${P.esc(paper.title || '')}</b></p><p class="p-sub">${P.esc(data.cls.name)} · ${P.esc(subj)}${key ? ' — ' + P.T('উত্তরমালা', 'Answer key') : ''}</p>`;
     h += `<div class="p-meta"><span>${P.T('সময়', 'Time')}: ${paper.duration ? dg(paper, paper.duration) + ' ' + P.T('মিনিট', 'minutes') : '—'}</span><span>${P.T('পূর্ণমান', 'Full marks')}: ${dg(paper, +(+total).toFixed(2))}</span></div>`;
     if (paper.instructions && !key) h += `<div class="p-ins">${P.math(paper.instructions)}</div>`;
+    const isEng = data.subject && (data.subject.id === 'english-1' || data.subject.id === 'english-2');
     model.forEach((m) => {
       if (m.sec.heading) h += `<h2 class="p-sec">${P.esc(m.sec.heading)}</h2>`;
       const ins = m.sec.instructions || P.autoInstruction(m.sec);
       if (ins && !key) h += `<div class="p-ins">${P.math(ins)}</div>`;
+      const isMcqSec = m.items.length > 0 && m.items.every((it) => it.r.kind === 'mcq');
+      const use2Col = !isEng && !key && m.items.length >= 2;
+      if (use2Col) h += `<div class="${isMcqSec ? 'p-cols p-cols-mcq' : 'p-cols'}">`;
       m.items.forEach((it) => (h += qHTML(paper, it, key)));
+      if (use2Col) h += `</div>`;
     });
     return h + '</div>';
   };

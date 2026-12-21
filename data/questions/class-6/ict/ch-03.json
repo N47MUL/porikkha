@@ -1,0 +1,4563 @@
+{
+  "chapter": "ch-03",
+  "questions": [
+    {
+      "id": "c6-ict-03-mcq-0001",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কোনো যন্ত্র ব্যবহারের আগে কোনটি অবশ্যই জানা প্রয়োজন?",
+      "options": {
+        "ক": "যন্ত্রাটির নাম",
+        "খ": "যন্ত্রটির দাম",
+        "গ": "নিরাপদ ব্যবহার কৌশল",
+        "ঘ": "উৎপাদনকারী প্রতিষ্ঠানের নাম"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "comprehension"
+    },
+    {
+      "id": "c6-ict-03-mcq-0002",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কম্পিউটারকে শীতাতপ নিয়ন্ত্রিত কক্ষে রাখা জরুরি। এটা একটি ভুল ধারণা কেননা-",
+      "options": {
+        "ক": "ঠাণ্ডায় কম্পিউটার দ্রুত নষ্ট হয়",
+        "খ": "গরমে কম্পিউটার ভালো কাজ করে",
+        "গ": "কম্পিউটারের তাপমাত্রা সহ্যের ক্ষমতা অনেক বেশি",
+        "ঘ": "কম্পিউটার যেকোনো তাপমাত্রা সহ্য করতে পারে"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "higher"
+    },
+    {
+      "id": "c6-ict-03-mcq-0003",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কম্পিউটারের প্রসেসরকে ঠাণ্ডা রাখার জন্য তার উপর কী লাগানো হয়?",
+      "options": {
+        "ক": "লাইট",
+        "খ": "ফ্যান",
+        "গ": "বায়ু প্রবেশের পথ",
+        "ঘ": "এয়ারকন্ডিশনার"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "knowledge"
+    },
+    {
+      "id": "c6-ict-03-mcq-0004",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "বর্তমান সময়ের কম্পিউটার ব্যবহারকারী হচ্ছে —",
+      "options": {
+        "ক": "স্কুলগামী ছেলেমেয়ে",
+        "খ": "সরকারি কর্মকর্তাগণ",
+        "গ": "প্রাপ্তবয়স্ক মানুষ",
+        "ঘ": "সব বয়সের মানুষ"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "comprehension"
+    },
+    {
+      "id": "c6-ict-03-mcq-0005",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "বর্তমানে যারা কম্পিউটার তৈরির সাথে জড়িত আছেন তারা কোন বিষয়কে অধিক গুরুত্বের সাথে বিবেচনা করছেন?",
+      "options": {
+        "ক": "কম্পিউটার ব্যবহারের সুযোগ সুবিধা",
+        "খ": "কম্পিউটার তৈরির উপকরণ ও নকশা",
+        "গ": "কম্পিউটার ব্যবহারকারীর স্বাস্থ্য ঝুঁকি",
+        "ঘ": "কম্পিউটারের ক্রয়মূল্য ও ব্যবহার খরচ"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "higher"
+    },
+    {
+      "id": "c6-ict-03-mcq-0006",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কোন কম্পিউটারে সবসময় বৈদ্যুতিক সংযোগ দিতে হয়?",
+      "options": {
+        "ক": "ডেস্কটপ",
+        "খ": "ল্যাপটপ",
+        "গ": "ট্যাবলেট পিসি",
+        "ঘ": "নোটবুক"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "knowledge"
+    },
+    {
+      "id": "c6-ict-03-mcq-0007",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "ল্যাপটপ কম্পিউটারে বৈদ্যুতিক সংযোগ প্রয়োজন হয় কেন ?",
+      "options": {
+        "ক": "কম্পিউটার চালু করতে",
+        "খ": "অপারেটিং সিস্টেম সচল করতে",
+        "গ": "ব্যাটারি চার্জ দিতে",
+        "ঘ": "ব্যাটারি পরিবর্তন করতে"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "comprehension"
+    },
+    {
+      "id": "c6-ict-03-mcq-0008",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "বিদ্যুতের ভোল্টেজ কত এর বেশি হলে আমরা অনুভব করতে পারি?",
+      "options": {
+        "ক": "২০ ভোল্ট",
+        "খ": "৩০ ভোল্ট",
+        "গ": "৪০ ভোল্ট",
+        "ঘ": "৫০ ভোল্ট"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — খুলনা জিলা স্কুল; গভ. মুসলিম হাই স্কুল, চট্টগ্রাম; খুলনা কলেজিয়েট গালর্স স্কুল",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-mcq-0009",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কোন ধরনের সংযোগকে কখনো হেলাফেলা করে নিতে হয় না?",
+      "options": {
+        "ক": "বিদ্যুৎ",
+        "খ": "কম্পিউটার",
+        "গ": "মোবাইল ফোন",
+        "ঘ": "ল্যাপটপ"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "knowledge"
+    },
+    {
+      "id": "c6-ict-03-mcq-0010",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "বিদ্যুতের সঠিক ব্যবহার কোনটি?",
+      "options": {
+        "ক": "যেকোনো সকেট থেকে প্লাগে বিদ্যুৎ সংযোগ",
+        "খ": "যেকোনো সকেট থেকে নির্দিষ্ট প্লাগে বিদ্যুৎ সংযোগ",
+        "গ": "যেকোনো সকেট থেকে সব প্লাগে বিদ্যুৎ সংযোগ",
+        "ঘ": "যেকোনো সকেট থেকে সঠিক প্লাগে বিদ্যুৎ সংযোগ"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "comprehension"
+    },
+    {
+      "id": "c6-ict-03-mcq-0011",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "মাংসপেশি ব্যবহার করে হাত পা নাড়াচাড়া করার জন্য আমাদের মস্তিষ্ক থেকে স্নায়ুর ভেতর দিয়ে কী পাঠানো হয়?",
+      "options": {
+        "ক": "চুম্বক সংকেত",
+        "খ": "বৈদ্যুতিক সংকেত",
+        "গ": "আকর্ষণ সংকেত",
+        "ঘ": "বিকর্ষণ সংকেত"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "higher"
+    },
+    {
+      "id": "c6-ict-03-mcq-0012",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "একজন ব্যক্তির মস্তিষ্ক কখন বৈদ্যুতিক শক অনুভব করবে?",
+      "options": {
+        "ক": "বিদ্যুৎ প্রবাহের সময় কম হলে",
+        "খ": "বিদ্যুৎ প্রবাহের পরিমাণ কম হলে",
+        "গ": "বিদ্যুৎ প্রবাহের পরিমাণ বেশি হলে",
+        "ঘ": "কম ভোল্টের বিদ্যুৎ প্রবাহিত হলে"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "comprehension"
+    },
+    {
+      "id": "c6-ict-03-mcq-0013",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কম্পিউটারের কোন অংশকে ঠাণ্ডা রাখতে আলাদাভাবে ফ্যান ব্যবহার করা হয়?",
+      "options": {
+        "ক": "ইনপুট ডিভাইস",
+        "খ": "আউটপুট ডিভাইস",
+        "গ": "মেমোরি",
+        "ঘ": "প্রসেসর"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "knowledge"
+    },
+    {
+      "id": "c6-ict-03-mcq-0014",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "মাদারবোর্ডের সাথে সংযুক্ত ফ্যানটি নষ্ট হয়ে গেলে শাহীনের কম্পিউটারে কী ধরনের সমস্যা দেখা দিতে পারে?",
+      "options": {
+        "ক": "প্রসেসরের বিকল অবস্থা",
+        "খ": "কি-বোর্ডের কার্যক্ষমতা হ্রাস",
+        "গ": "মনিটরে ভুল আউটপুট প্রদর্শন",
+        "ঘ": "হার্ড ডিস্কের তথ্য উধাও হওয়া"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "application"
+    },
+    {
+      "id": "c6-ict-03-mcq-0015",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কম্পিউটারের ভেতরের তাপমাত্রা–",
+      "options": {
+        "ক": "বাইরের তাপমাত্রার অনুরূপ",
+        "খ": "বাইরের তাপমাত্রা থেকে কম",
+        "গ": "বাইরের তাপমাত্রা থেকে সামান্য বেশি",
+        "ঘ": "বাইরের তাপমাত্রা থেকে অনেক বেশি"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "comprehension"
+    },
+    {
+      "id": "c6-ict-03-mcq-0016",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কম্পিউটারে ফ্যান লাগানো থাকে কেন?",
+      "options": {
+        "ক": "ব্যবহারকারীর ব্যবহারের সুবিধার্থে",
+        "খ": "ভেতরের গরম বাতাস বের করে দেওয়ার জন্য",
+        "গ": "ভেতরের ঠাণ্ডা বাতাস বের করে দেওয়ার জন্য",
+        "ঘ": "বাইরের গরম বাতাস টেনে নেওয়ার জন্য"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "comprehension"
+    },
+    {
+      "id": "c6-ict-03-mcq-0017",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "পরিষ্কার করার সময় কম্পিউটার কোন অবস্থায় রাখা উচিত? ]",
+      "options": {
+        "ক": "চালু",
+        "খ": "বন্ধ",
+        "গ": "বিদ্যুৎ সংযুক্ত",
+        "ঘ": "মডেম যুক্ত"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-mcq-0018",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "বিদ্যুৎ সংযোগের সময় কোনটি খেয়াল রাখা প্রয়োজন?",
+      "options": {
+        "ক": "ভোল্টেজ ঠিক আছে কিনা",
+        "খ": "কক্ষে বায়ু প্রবাহ আছে কিনা",
+        "গ": "যন্ত্র সচল আছে কিনা",
+        "ঘ": "সঠিক সকেট সঠিক প্লাগ ব্যবহৃত হচ্ছে কিনা"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "application"
+    },
+    {
+      "id": "c6-ict-03-mcq-0019",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কম্পিউটারের তাপমাত্রা সহ্যের ক্ষমতা কেমন?",
+      "options": {
+        "ক": "মানুষের সমান",
+        "খ": "মানুষের চেয়ে কম",
+        "গ": "মানুষের চেয়ে একটু বেশি",
+        "ঘ": "মানুষের চেয়ে অনেক বেশি"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "comprehension"
+    },
+    {
+      "id": "c6-ict-03-mcq-0020",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কেউ যখন বৈদ্যুতিক শক খায় তখন –\ni. শরীরের ভেতর দিয়ে বিদ্যুৎ প্রবাহিত হয়\nii. মস্তিষ্ক থেকে পাঠানো সংকেতগুলো চাপা পড়ে যায়\niii. সে হাত-পা নাড়াতে পারে না\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "comprehension",
+      "statements": [
+        "i. শরীরের ভেতর দিয়ে বিদ্যুৎ প্রবাহিত হয়",
+        "ii. মস্তিষ্ক থেকে পাঠানো সংকেতগুলো চাপা পড়ে যায়",
+        "iii. সে হাত-পা নাড়াতে পারে না"
+      ]
+    },
+    {
+      "id": "c6-ict-03-mcq-0021",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "আমরা যখন বিদ্যুৎ ব্যবহার করব তখন—\ni. এটি ঠিক করে ব্যবহার করব\nii. সঠিক সকেটে সঠিক প্লাগ সংযোগ দেব\niii. তারের প্লাস্টিক সরিয়ে প্লাগে ঢুকিয়ে সংযোগ নেব\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "comprehension",
+      "statements": [
+        "i. এটি ঠিক করে ব্যবহার করব",
+        "ii. সঠিক সকেটে সঠিক প্লাগ সংযোগ দেব",
+        "iii. তারের প্লাস্টিক সরিয়ে প্লাগে ঢুকিয়ে সংযোগ নেব"
+      ]
+    },
+    {
+      "id": "c6-ict-03-mcq-0022",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "বর্তমান যুগের ছেলেমেয়েদের শেখানো হচ্ছে–\ni. আইসিটি যন্ত্রপাতির নিরাপদ ব্যবহার\nii. নির্ভয়ে আইসিটি যন্ত্রপাতি ব্যবহার করতে\niii. গোপনীয়তা রক্ষা করে আইসিটি ব্যবহার করতে\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "comprehension",
+      "statements": [
+        "i. আইসিটি যন্ত্রপাতির নিরাপদ ব্যবহার",
+        "ii. নির্ভয়ে আইসিটি যন্ত্রপাতি ব্যবহার করতে",
+        "iii. গোপনীয়তা রক্ষা করে আইসিটি ব্যবহার করতে"
+      ]
+    },
+    {
+      "id": "c6-ict-03-mcq-0023",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "বর্তমানে সব কম্পিউটার এমনভাবে তৈরি করা হয় যাতে-\ni. এটি ছোট-বড় সবাই ব্যবহার করতে পারে\nii. এটি ব্যবহার করার কারণে কোনো বিপদ না ঘটে\niii. এটি ব্যবহার করায় ব্যবহারকারী স্বাস্থ্য ঝুঁকির সম্মুখীন না হয়\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "comprehension",
+      "statements": [
+        "i. এটি ছোট-বড় সবাই ব্যবহার করতে পারে",
+        "ii. এটি ব্যবহার করার কারণে কোনো বিপদ না ঘটে",
+        "iii. এটি ব্যবহার করায় ব্যবহারকারী স্বাস্থ্য ঝুঁকির সম্মুখীন না হয়"
+      ]
+    },
+    {
+      "id": "c6-ict-03-mcq-0024",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "বৈদ্যুতিক সংযোগ দিতে হয়–\ni. ডেস্কটপ কম্পিউটারে\nii. ল্যাপটপ কম্পিউটারে\niii. ট্যাবলেট পিসিতে\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "comprehension",
+      "statements": [
+        "i. ডেস্কটপ কম্পিউটারে",
+        "ii. ল্যাপটপ কম্পিউটারে",
+        "iii. ট্যাবলেট পিসিতে"
+      ]
+    },
+    {
+      "id": "c6-ict-03-mcq-0025",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "মস্তিষ্ক থেকে স্নায়ুর ভেতর দিয়ে যে সংকেত পাঠানো হয় তা–\ni. বৈদ্যুতিক সংকেত\nii. পরিমাণে খুব অল্প\niii. শরীরের জন্য ক্ষতিকর\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "comprehension",
+      "statements": [
+        "i. বৈদ্যুতিক সংকেত",
+        "ii. পরিমাণে খুব অল্প",
+        "iii. শরীরের জন্য ক্ষতিকর"
+      ]
+    },
+    {
+      "id": "c6-ict-03-mcq-0026",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কাজ করার সময় কম্পিউটারের যে অংশগুলো অনেক গরম হতে পারে–\ni. প্রসেসর\nii. কি-বোর্ড\niii. মাদারবোর্ডের বিভিন্ন আইসি\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "comprehension",
+      "statements": [
+        "i. প্রসেসর",
+        "ii. কি-বোর্ড",
+        "iii. মাদারবোর্ডের বিভিন্ন আইসি"
+      ]
+    },
+    {
+      "id": "c6-ict-03-mcq-0027",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কম্পিউটার দীর্ঘদিন ব্যবহার করতে চাইলে সিয়ামকে লক্ষ রাখতে হবে–\ni. কোন দিক দিয়ে কম্পিউটারে ঠাণ্ডা বাতাস ঢুকছে\nii. কোন দিক দিয়ে কম্পিউটারের গরম বাতাস বের হচ্ছে\niii. কম্পিউটারে বাতাস ঢোকা ও বের হবার পথ যাতে বন্ধ না হয়\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "application",
+      "statements": [
+        "i. কোন দিক দিয়ে কম্পিউটারে ঠাণ্ডা বাতাস ঢুকছে",
+        "ii. কোন দিক দিয়ে কম্পিউটারের গরম বাতাস বের হচ্ছে",
+        "iii. কম্পিউটারে বাতাস ঢোকা ও বের হবার পথ যাতে বন্ধ না হয়"
+      ]
+    },
+    {
+      "id": "c6-ict-03-mcq-0028",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "shared-stimulus",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "তথ্য ও যোগাযোগ প্রযুক্তির শিক্ষক আরিফুজ্জামান ক্লাসে ঢুকে সুইচ টিপে একটা ফ্যান চালু করলেন। তারপর শিক্ষার্থীদের ফ্যানের তারটি দেখিয়ে বললেন- এই তারের ভেতর দিয়ে যেমন বিদ্যুৎ প্রবাহিত হয় তেমনি আমাদের স্নায়ুর ভেতর দিয়েও বিদ্যুৎ প্রবাহিত হয়। তবে তার ভোল্টেজ খুবই কম।\nআরিফুজ্জামানের দেখানো তারটির ভেতর দিয়ে কত ভোল্টেজে বিদ্যুৎ প্রবাহিত হয়?",
+      "options": {
+        "ক": "৫০ ভোল্ট",
+        "খ": "১০০ ভোল্ট",
+        "গ": "১২০ ভোল্ট",
+        "ঘ": "২২০ ভোল্ট"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "comprehension",
+      "stimulus": {
+        "text": "তথ্য ও যোগাযোগ প্রযুক্তির শিক্ষক আরিফুজ্জামান ক্লাসে ঢুকে সুইচ টিপে একটা ফ্যান চালু করলেন। তারপর শিক্ষার্থীদের ফ্যানের তারটি দেখিয়ে বললেন- এই তারের ভেতর দিয়ে যেমন বিদ্যুৎ প্রবাহিত হয় তেমনি আমাদের স্নায়ুর ভেতর দিয়েও বিদ্যুৎ প্রবাহিত হয়। তবে তার ভোল্টেজ খুবই কম।",
+        "images": []
+      }
+    },
+    {
+      "id": "c6-ict-03-mcq-0029",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "shared-stimulus",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "তথ্য ও যোগাযোগ প্রযুক্তির শিক্ষক আরিফুজ্জামান ক্লাসে ঢুকে সুইচ টিপে একটা ফ্যান চালু করলেন। তারপর শিক্ষার্থীদের ফ্যানের তারটি দেখিয়ে বললেন- এই তারের ভেতর দিয়ে যেমন বিদ্যুৎ প্রবাহিত হয় তেমনি আমাদের স্নায়ুর ভেতর দিয়েও বিদ্যুৎ প্রবাহিত হয়। তবে তার ভোল্টেজ খুবই কম।\nকেউ যদি তারের উপর থেকে প্লাস্টিকটি সরিয়ে বৈদ্যুতিক সংযোগ থাকা অবস্থায় হাত দিয়ে স্পর্শ করে তাহলে-\ni. সে বিদ্যুতায়িত হবে\nii. সে তার হাত পা নাড়াতে পারবে না\niii. হৃদস্পন্দন থেমে তার মৃত্যু ঘটতে পারে\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "higher",
+      "statements": [
+        "i. সে বিদ্যুতায়িত হবে",
+        "ii. সে তার হাত পা নাড়াতে পারবে না",
+        "iii. হৃদস্পন্দন থেমে তার মৃত্যু ঘটতে পারে"
+      ],
+      "stimulus": {
+        "text": "তথ্য ও যোগাযোগ প্রযুক্তির শিক্ষক আরিফুজ্জামান ক্লাসে ঢুকে সুইচ টিপে একটা ফ্যান চালু করলেন। তারপর শিক্ষার্থীদের ফ্যানের তারটি দেখিয়ে বললেন- এই তারের ভেতর দিয়ে যেমন বিদ্যুৎ প্রবাহিত হয় তেমনি আমাদের স্নায়ুর ভেতর দিয়েও বিদ্যুৎ প্রবাহিত হয়। তবে তার ভোল্টেজ খুবই কম।",
+        "images": []
+      }
+    },
+    {
+      "id": "c6-ict-03-mcq-0030",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কম্পিউটার ভাইরাস কীভাবে কম্পিউটারে বাসা বাঁধে?",
+      "options": {
+        "ক": "প্রোগ্রাম দিয়ে",
+        "খ": "হার্ডওয়্যারকে ধ্বংস করে দিয়ে",
+        "গ": "সবার অজান্তে",
+        "ঘ": "নিম্ন স্তরের ভাইরাস থেকে"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ২ : আইসিটি যন্ত্রপাতি রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-mcq-0031",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কম্পিউটারের সামনে বসে থাকলে যে শারীরিক সমস্যা হয়–]",
+      "options": {
+        "ক": "কিডনিতে পাথর",
+        "খ": "মাথা ব্যথা",
+        "গ": "কোমরে ব্যথা",
+        "ঘ": "পায়ে ব্যথা"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ২ : আইসিটি যন্ত্রপাতি রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-mcq-0032",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "যারা গাড়ি চালায় তাদের কিছু দিন পর পর গাড়ির কী পাল্টাতে হয়?",
+      "options": {
+        "ক": "রং",
+        "খ": "কাচ",
+        "গ": "জিপিএস",
+        "ঘ": "ইঞ্জিন ওয়েল"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ২ : আইসিটি যন্ত্রপাতি রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "knowledge"
+    },
+    {
+      "id": "c6-ict-03-mcq-0033",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কীসের অভাবে আমাদের মূল্যবান বিভিন্ন সামগ্রী নষ্ট হয়ে যেতে পারে?",
+      "options": {
+        "ক": "ব্যবহার জ্ঞান",
+        "খ": "উপযুক্ত ঢাকনা",
+        "গ": "সঠিক রক্ষণাবেক্ষণ",
+        "ঘ": "নির্দিষ্ট তাপমাত্রা"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ২ : আইসিটি যন্ত্রপাতি রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "comprehension"
+    },
+    {
+      "id": "c6-ict-03-mcq-0034",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "আজকাল বেশিরভাগ কম্পিউটারে কীরূপ মনিটর ব্যবহার করা হয়?",
+      "options": {
+        "ক": "সিআরটি",
+        "খ": "এলসিডি",
+        "গ": "এলইডি",
+        "ঘ": "টাচ স্ক্রিন"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ২ : আইসিটি যন্ত্রপাতি রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "knowledge"
+    },
+    {
+      "id": "c6-ict-03-mcq-0035",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কোন যন্ত্রটির পৃষ্ঠদেশ কাচ নয়?",
+      "options": {
+        "ক": "টেলিভিশন",
+        "খ": "সিআরটি মনিটর",
+        "গ": "এলসিডি মনিটর",
+        "ঘ": "মোবাইল ফোন"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ২ : আইসিটি যন্ত্রপাতি রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "knowledge"
+    },
+    {
+      "id": "c6-ict-03-mcq-0036",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "রাইমার বাবা রাইমাকে একটি এলসিডি মনিটর কিনে দিল এবং রাইমাকে এটি বারবার করে পরিষ্কার করতে নিষেধ করল। তার এরূপ নিষেধ করার কারণ কী?",
+      "options": {
+        "ক": "পরিষ্কার করার সময় মনিটর ভেঙে যেতে পারে",
+        "খ": "ঘষাঘষিতে মনিটরের পিক্সেলগুলো ক্ষতিগ্রস্ত হতে পারে",
+        "গ": "এলসিডি মনিটরে কখনো ধুলোবালি জমতে পারে না",
+        "ঘ": "রাইমা এরূপ কাজের উপযুক্ত নয়"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ২ : আইসিটি যন্ত্রপাতি রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "higher"
+    },
+    {
+      "id": "c6-ict-03-mcq-0037",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "নিচের কোনটি দিয়ে ছবি আঁকা সম্ভব?",
+      "options": {
+        "ক": "স্পিকার",
+        "খ": "মাউস",
+        "গ": "মনিটর",
+        "ঘ": "প্রিন্টার"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ২ : আইসিটি যন্ত্রপাতি রক্ষণাবেক্ষণ — পটুয়াখালী সরকারি জুবিলী উচ্চ বিদ্যালয়",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-mcq-0038",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কম্পিউটার প্রসেসরকে ঠাণ্ডা করতে হলে কী করতে হয়?",
+      "options": {
+        "ক": "এয়ারকন্ডিশনড রুমে রাখতে হয়",
+        "খ": "পানি দিতে হয়",
+        "গ": "ফ্যান লাগাতে হয়",
+        "ঘ": "ভেজা কম্বল দিয়ে ঢেকে রাখতে হয়"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ২ : আইসিটি যন্ত্রপাতি রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-mcq-0039",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "যারা ভাইরাস হতে বাঁচতে চায় তাদের নিয়মিত নতুন নতুন অ্যান্টি ভাইরাস প্রোগ্রাম কিনতে হয় কেন?",
+      "options": {
+        "ক": "নিয়মিত ভাইরাস বংশবৃদ্ধি করছে",
+        "খ": "নিয়মিত নতুন নতুন ভাইরাস তৈরি হচ্ছে",
+        "গ": "ক ও খ উভয়টিই সত্য",
+        "ঘ": "ক ও খ উভয়টিই মিথ্যা"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ২ : আইসিটি যন্ত্রপাতি রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-mcq-0040",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কম্পিউটারকে ভাইরাসমুক্ত রাখতে কী ব্যবহার করতে হয়?",
+      "options": {
+        "ক": "ফ্যান",
+        "খ": "ক্লিনার",
+        "গ": "এন্টিভাইরাস",
+        "ঘ": "ভিনেগার মিশ্রিত পানি"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ২ : আইসিটি যন্ত্রপাতি রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-mcq-0041",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কম্পিউটার নষ্টের অন্যতম কারণ–",
+      "options": {
+        "ক": "বৈদ্যুতিক সর্টসার্কিট",
+        "খ": "VIRUS",
+        "গ": "একটানা কম্পিউটার চালু রাখা",
+        "ঘ": "সঠিক প্রোগ্রাম ব্যবহার না করা"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ২ : আইসিটি যন্ত্রপাতি রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-mcq-0042",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "বর্তমানে কোন ধরনের মাউস বেশি ব্যবহার করা হয়?",
+      "options": {
+        "ক": "লাইট মাউস",
+        "খ": "বল মাউস",
+        "গ": "প্যাডলেস মাউস",
+        "ঘ": "অপটিক্যাল মাউস"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ২ : আইসিটি যন্ত্রপাতি রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-mcq-0043",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "এলসিডি মনিটর পরিষ্কারের চেষ্টা করা ভালো নয় কেন?",
+      "options": {
+        "ক": "হাত চুলকাতে পারে",
+        "খ": "পিক্সেল ক্ষতিগ্রস্ত হতে পারে",
+        "গ": "কাচ ভেঙে যেতে পারে",
+        "ঘ": "বৈদ্যুতিক শক লাগতে পারে"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ২ : আইসিটি যন্ত্রপাতি রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-mcq-0044",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কম্পিউটারের মনিটর পরিষ্কার করার ক্লিনার না থাকলে কী ব্যবহার করতে হবে?",
+      "options": {
+        "ক": "ভিনেগার মিশ্রিত পানি",
+        "খ": "লবণ মিশ্রিত পানি",
+        "গ": "বরফ পানি",
+        "ঘ": "বৃষ্টির পানি"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ২ : আইসিটি যন্ত্রপাতি রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-mcq-0045",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "মাউস পরিষ্কার করতে প্রথমে কী ব্যবহার করতে হয়?",
+      "options": {
+        "ক": "টিস্যু",
+        "খ": "গ্লাস ক্লিনার",
+        "গ": "সুতি কাপড়",
+        "ঘ": "কটন বাড"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ২ : আইসিটি যন্ত্রপাতি রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-mcq-0046",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "নিচের কোনটি দিয়ে ছবি আঁকা সম্ভব?",
+      "options": {
+        "ক": "স্পিকার",
+        "খ": "মাউস",
+        "গ": "মনিটর",
+        "ঘ": "প্রিন্টার"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ২ : আইসিটি যন্ত্রপাতি রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-mcq-0047",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "মেরুদণ্ডের ব্যথা সাধারণত কীসের জন্য সবচেয়ে বেশি হয়ে থাকে?",
+      "options": {
+        "ক": "অতিরিক্ত কাজের জন্য",
+        "খ": "নিয়মমতো না বসার জন্য",
+        "গ": "পাদানি (Foot) ব্যবহার না করার জন্য",
+        "ঘ": "কাজের ফাঁকে বিরতি না নেওয়ার জন্য"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ২ : আইসিটি যন্ত্রপাতি রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-mcq-0048",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "LCD মনিটরের পৃষ্ঠদেশ–",
+      "options": {
+        "ক": "কাচের তৈরি",
+        "খ": "পানির তৈরি",
+        "গ": "কাঠের তৈরি",
+        "ঘ": "কোনোটিই নয়"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ২ : আইসিটি যন্ত্রপাতি রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-mcq-0049",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "মনিটরের উপর ধুলোবালি জমলে প্রথমে কী দিয়ে পরিষ্কার করতে হবে?",
+      "options": {
+        "ক": "শক্ত সুতি কাপড়",
+        "খ": "নরম সুতি কাপড়",
+        "গ": "নরম সিল্কের কাপড়",
+        "ঘ": "নরম পশমি কাপড়"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ২ : আইসিটি যন্ত্রপাতি রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "application"
+    },
+    {
+      "id": "c6-ict-03-mcq-0050",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কোন মনিটরের স্ক্রিন গ্লাস ক্লিনার দিয়ে পরিষ্কার করা যাবে না?",
+      "options": {
+        "ক": "LCD",
+        "খ": "LED",
+        "গ": "CRT",
+        "ঘ": "Normal"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ২ : আইসিটি যন্ত্রপাতি রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "knowledge"
+    },
+    {
+      "id": "c6-ict-03-mcq-0051",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "মনিটর পরিষ্কার করার ক্ষেত্রে—",
+      "options": {
+        "ক": "সুতি কাপড় ব্যবহার করা যাবে না",
+        "খ": "ভিনেগার ব্যবহার করা যাবে না",
+        "গ": "সাবান ব্যবহার করা যাবে না",
+        "ঘ": "পানি ব্যবহার করা যাবে না"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ২ : আইসিটি যন্ত্রপাতি রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "comprehension"
+    },
+    {
+      "id": "c6-ict-03-mcq-0052",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "সিআরটি মনিটর পরিষ্কারের ক্ষেত্রে সীমা গ্লাস ক্লিনারের পরিবর্তে কোনটি ব্যবহার করতে পারবে?",
+      "options": {
+        "ক": "সাবান",
+        "খ": "স্প্রিট",
+        "গ": "লবণ",
+        "ঘ": "ভিনেগার"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ২ : আইসিটি যন্ত্রপাতি রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "application"
+    },
+    {
+      "id": "c6-ict-03-mcq-0053",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কম্পিউটারের যেকোনো অংশ পরিষ্কার করার সময় কোনটি বন্ধ রাখতে হবে?",
+      "options": {
+        "ক": "মনিটরের সংযোগ",
+        "খ": "বৈদ্যুতিক সংযোগ",
+        "গ": "কি- বোর্ডের সংযোগ",
+        "ঘ": "ঘরের দরজা"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ২ : আইসিটি যন্ত্রপাতি রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "application"
+    },
+    {
+      "id": "c6-ict-03-mcq-0054",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কম্পিউটার ব্যবহার করার সময় তার কাছাকাছি কী রাখা যাবে না?",
+      "options": {
+        "ক": "কি-বোর্ড",
+        "খ": "মাউস",
+        "গ": "শুকনা খাবার",
+        "ঘ": "কোনো ধরনের ড্রিংক"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ২ : আইসিটি যন্ত্রপাতি রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "knowledge"
+    },
+    {
+      "id": "c6-ict-03-mcq-0055",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কম্পিউটারের ভেতর পানি ঢুকে গেলে কী হতে পারে?",
+      "options": {
+        "ক": "প্রচণ্ড শব্দ",
+        "খ": "ধোঁয়া সৃষ্টি",
+        "গ": "শর্ট সার্কিট",
+        "ঘ": "ভাইরাস আক্রান্ত"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ২ : আইসিটি যন্ত্রপাতি রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "comprehension"
+    },
+    {
+      "id": "c6-ict-03-mcq-0056",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কম্পিউটারের ভেতর পানি ঢুকলে বৈদ্যুতিক সার্কিটগুলো শর্ট সার্কিট হতে পারে। এর কারণ কী?",
+      "options": {
+        "ক": "পানি বিদ্যুৎ পরিবাহী",
+        "খ": "পানি বিদ্যুৎ অপরিবাহী",
+        "গ": "পানি একটি তরল পদার্থ",
+        "ঘ": "পানি দ্রুত অবস্থান পরিবর্তন করে"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ২ : আইসিটি যন্ত্রপাতি রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "higher"
+    },
+    {
+      "id": "c6-ict-03-mcq-0057",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কি-বোর্ডের প্রত্যেকটা কি এর চারপাশ কী দিয়ে পরিষ্কার করা যায়?",
+      "options": {
+        "ক": "শক্ত কাপড়",
+        "খ": "দেশলাইয়ের কাঠি",
+        "গ": "কটন বাড",
+        "ঘ": "চিকন তার"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ২ : আইসিটি যন্ত্রপাতি রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "knowledge"
+    },
+    {
+      "id": "c6-ict-03-mcq-0058",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "অপটিক্যাল মাউস কীভাবে কাজ করে?",
+      "options": {
+        "ক": "বৈদ্যুতিক সংকেতের মাধ্যমে",
+        "খ": "আলোর প্রতিফলন ঘটিয়ে",
+        "গ": "চুম্বক সংকেতের মাধ্যমে",
+        "ঘ": "প্রতিসরণ কোণ তৈরি করে"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ২ : আইসিটি যন্ত্রপাতি রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "comprehension"
+    },
+    {
+      "id": "c6-ict-03-mcq-0059",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "হাতের আঙুল ব্যবহার করার কারণে কি-বোর্ডে কী জমতে পারে?",
+      "options": {
+        "ক": "পানি",
+        "খ": "ঘাম",
+        "গ": "ধুলোবালি",
+        "ঘ": "রোগজীবাণু"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ২ : আইসিটি যন্ত্রপাতি রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "knowledge"
+    },
+    {
+      "id": "c6-ict-03-mcq-0060",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কি-বোর্ডের কি গুলো কী দিয়ে মুছতে হয়?",
+      "options": {
+        "ক": "কটন বাড",
+        "খ": "শক্ত সুতি কাপড়",
+        "গ": "ভেজা পশমি কাপড়",
+        "ঘ": "শুকনো নরম সুতি কাপড়"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ২ : আইসিটি যন্ত্রপাতি রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "knowledge"
+    },
+    {
+      "id": "c6-ict-03-mcq-0061",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কি-বোর্ড পরিষ্কারে পাপিয়া ব্যবহার করবে—\ni. ভিনেগার\nii. কটন বাড\niii. নরম সুতি কাপড়\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ২ : আইসিটি যন্ত্রপাতি রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "application",
+      "statements": [
+        "i. ভিনেগার",
+        "ii. কটন বাড",
+        "iii. নরম সুতি কাপড়"
+      ]
+    },
+    {
+      "id": "c6-ict-03-mcq-0062",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "আজকাল যেসব মাউস ব্যবহৃত হয় তার প্রায় সবই—\ni. অপটিক্যাল মাউস\nii. আলো প্রতিফলিত করে কাজ করে\niii. পানিতে ভিজিয়ে পরিষ্কার করা যায়\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ২ : আইসিটি যন্ত্রপাতি রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "comprehension",
+      "statements": [
+        "i. অপটিক্যাল মাউস",
+        "ii. আলো প্রতিফলিত করে কাজ করে",
+        "iii. পানিতে ভিজিয়ে পরিষ্কার করা যায়"
+      ]
+    },
+    {
+      "id": "c6-ict-03-mcq-0063",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "এলসিডি মনিটর পরিষ্কার না করাই ভালো। কারণ—\ni. এর পৃষ্ঠদেশ কাচ নয়\nii. পৃষ্ঠদেশে সহজে দাগ পড়ে যেতে পারে\niii. ঘষলে মনিটরের ভেতরের পিক্সেলগুলো ক্ষতিগ্রস্ত হতে পারে\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ২ : আইসিটি যন্ত্রপাতি রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "comprehension",
+      "statements": [
+        "i. এর পৃষ্ঠদেশ কাচ নয়",
+        "ii. পৃষ্ঠদেশে সহজে দাগ পড়ে যেতে পারে",
+        "iii. ঘষলে মনিটরের ভেতরের পিক্সেলগুলো ক্ষতিগ্রস্ত হতে পারে"
+      ]
+    },
+    {
+      "id": "c6-ict-03-mcq-0064",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "চন্দন তার সিআরটি মনিটরটি পরিষ্কার করতে ব্যবহার করবে-\ni. সাবান\nii. গ্লাস ক্লিনার\niii. নরম সুতি কাপড়\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ২ : আইসিটি যন্ত্রপাতি রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "application",
+      "statements": [
+        "i. সাবান",
+        "ii. গ্লাস ক্লিনার",
+        "iii. নরম সুতি কাপড়"
+      ]
+    },
+    {
+      "id": "c6-ict-03-mcq-0065",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কম্পিউটারের যেকোনো অংশ পরিষ্কার করার সময়–\ni. কম্পিউটার বন্ধ রাখতে হবে\nii. কম্পিউটারের বৈদ্যুতিক সংযোগ বন্ধ রাখতে হবে\niii. কম্পিউটার রুমের দরজা জানালা বন্ধ রাখতে হবে\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ২ : আইসিটি যন্ত্রপাতি রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "comprehension",
+      "statements": [
+        "i. কম্পিউটার বন্ধ রাখতে হবে",
+        "ii. কম্পিউটারের বৈদ্যুতিক সংযোগ বন্ধ রাখতে হবে",
+        "iii. কম্পিউটার রুমের দরজা জানালা বন্ধ রাখতে হবে"
+      ]
+    },
+    {
+      "id": "c6-ict-03-mcq-0066",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কাজ করার সময় হঠাৎ কি-বোর্ডের উপর পানি পড়ে গেলে যা করতে হবে-\ni. সাথে সাথে কম্পিউটার কার্যক্ষমতা\nii. পানি দিয়ে কি-বোর্ডটি ভালোভাবে পরিষ্কার করতে হবে\niii. কি-বোর্ডটি দীর্ঘ সময় ফ্যানের বাতাসে রেখে দিতে হবে\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ২ : আইসিটি যন্ত্রপাতি রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "application",
+      "statements": [
+        "i. সাথে সাথে কম্পিউটার কার্যক্ষমতা",
+        "ii. পানি দিয়ে কি-বোর্ডটি ভালোভাবে পরিষ্কার করতে হবে",
+        "iii. কি-বোর্ডটি দীর্ঘ সময় ফ্যানের বাতাসে রেখে দিতে হবে"
+      ]
+    },
+    {
+      "id": "c6-ict-03-mcq-0067",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কম্পিউটারের ফ্যান বাইরে থেকে টেনে নেয়–\ni. বাতাস\nii. ধুলোবালি\niii. জলীয়বাষ্প\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ২ : আইসিটি যন্ত্রপাতি রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "comprehension",
+      "statements": [
+        "i. বাতাস",
+        "ii. ধুলোবালি",
+        "iii. জলীয়বাষ্প"
+      ]
+    },
+    {
+      "id": "c6-ict-03-mcq-0068",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কম্পিউটারটি বেশি গরম হয়ে উঠবে যদি ধুলোবালি জমে বন্ধ হয়ে যায়–\ni. কম্পিউটারের কার্যক্ষমতা\nii. কম্পিউটারের বাতাস ঢোকার পথ\niii. কম্পিউটারের বাতাস বের হওয়ার পথ\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ২ : আইসিটি যন্ত্রপাতি রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "application",
+      "statements": [
+        "i. কম্পিউটারের কার্যক্ষমতা",
+        "ii. কম্পিউটারের বাতাস ঢোকার পথ",
+        "iii. কম্পিউটারের বাতাস বের হওয়ার পথ"
+      ]
+    },
+    {
+      "id": "c6-ict-03-mcq-0069",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "ভাইরাস সম্পর্কে নিচের কোন বাক্য সঠিক?\ni. পাশাপাশি এক কম্পিউটার থেকে অন্য কম্পিউটারে যেতে পারে\nii. নেটওয়ার্ক দিয়ে যেতে পারে\niii. তথ্য উপাত্ত কপি করার সময় যেতে পারে\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ২ : আইসিটি যন্ত্রপাতি রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "statements": [
+        "i. পাশাপাশি এক কম্পিউটার থেকে অন্য কম্পিউটারে যেতে পারে",
+        "ii. নেটওয়ার্ক দিয়ে যেতে পারে",
+        "iii. তথ্য উপাত্ত কপি করার সময় যেতে পারে"
+      ]
+    },
+    {
+      "id": "c6-ict-03-mcq-0070",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "ভাইরাসের উৎস হলো– দ\ni. সিডি\nii. পেনড্রাইভ\niii. হার্ডডিস্ক\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ২ : আইসিটি যন্ত্রপাতি রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "statements": [
+        "i. সিডি",
+        "ii. পেনড্রাইভ",
+        "iii. হার্ডডিস্ক"
+      ]
+    },
+    {
+      "id": "c6-ict-03-mcq-0071",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "shared-stimulus",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "শিমুদের বাড়ি রাস্তার পাশে। বাতাস প্রবেশের জন্য জানালা প্রায় সব সময়ই খোলা রাখতে হয়। তার একটি কম্পিউটার আছে যেটির মাউস ও কি-বোর্ড মাঝে মাঝে কাজ করে না।\nশিমু তার মাউসটি পরিষ্কার করতে প্রথমে কী ব্যবহার করতে পারে?",
+      "options": {
+        "ক": "গ্লাস ক্লিনার",
+        "খ": "ভেজা নরম কাপড়",
+        "গ": "সুতি কাপড়",
+        "ঘ": "কটন বাড"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ২ : আইসিটি যন্ত্রপাতি রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "stimulus": {
+        "text": "শিমুদের বাড়ি রাস্তার পাশে। বাতাস প্রবেশের জন্য জানালা প্রায় সব সময়ই খোলা রাখতে হয়। তার একটি কম্পিউটার আছে যেটির মাউস ও কি-বোর্ড মাঝে মাঝে কাজ করে না।",
+        "images": []
+      }
+    },
+    {
+      "id": "c6-ict-03-mcq-0072",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "shared-stimulus",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "শিমুদের বাড়ি রাস্তার পাশে। বাতাস প্রবেশের জন্য জানালা প্রায় সব সময়ই খোলা রাখতে হয়। তার একটি কম্পিউটার আছে যেটির মাউস ও কি-বোর্ড মাঝে মাঝে কাজ করে না।\nশিমুর কম্পিউটারের কি-বোর্ড ও মাউস কাজ না করার কারণ–\ni. কক্ষটিতে অতিরিক্ত ধুলোবালির প্রবেশ\nii. কক্ষে এয়ার কন্ডিশন ব্যবহার না করে\niii. কম্পিউটার রক্ষণাবেক্ষণে অসতর্কতা\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ২ : আইসিটি যন্ত্রপাতি রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "statements": [
+        "i. কক্ষটিতে অতিরিক্ত ধুলোবালির প্রবেশ",
+        "ii. কক্ষে এয়ার কন্ডিশন ব্যবহার না করে",
+        "iii. কম্পিউটার রক্ষণাবেক্ষণে অসতর্কতা"
+      ],
+      "stimulus": {
+        "text": "শিমুদের বাড়ি রাস্তার পাশে। বাতাস প্রবেশের জন্য জানালা প্রায় সব সময়ই খোলা রাখতে হয়। তার একটি কম্পিউটার আছে যেটির মাউস ও কি-বোর্ড মাঝে মাঝে কাজ করে না।",
+        "images": []
+      }
+    },
+    {
+      "id": "c6-ict-03-mcq-0073",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "shared-stimulus",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "নিলয়ের এলসিডি মনিটর ঠিকভাবে কাজ করছে না। গতকাল নিলয় যখন বাসায় ছিল না তখন তার মা কাপড় দিয়ে ঘষে মনিটরটি পরিষ্কার করেছে মনিটরের পৃষ্ঠদেশে কিছু দাগও দেখা যাচ্ছে।\n[বিন্দুবাসিনী সরকারি বালিকা উচ্চ বিদ্যালয়, টাঙ্গাইল]\nনিলয়ের মনিটরের পৃষ্ঠদেশে দাগ পড়েছে কারণ তার মনিটরের পৃষ্ঠদেশ–",
+      "options": {
+        "ক": "পাতলা",
+        "খ": "সরু",
+        "গ": "কাচ",
+        "ঘ": "কাচ নয়"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ২ : আইসিটি যন্ত্রপাতি রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "stimulus": {
+        "text": "নিলয়ের এলসিডি মনিটর ঠিকভাবে কাজ করছে না। গতকাল নিলয় যখন বাসায় ছিল না তখন তার মা কাপড় দিয়ে ঘষে মনিটরটি পরিষ্কার করেছে মনিটরের পৃষ্ঠদেশে কিছু দাগও দেখা যাচ্ছে।\n[বিন্দুবাসিনী সরকারি বালিকা উচ্চ বিদ্যালয়, টাঙ্গাইল]",
+        "images": []
+      }
+    },
+    {
+      "id": "c6-ict-03-mcq-0074",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "shared-stimulus",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "নিলয়ের এলসিডি মনিটর ঠিকভাবে কাজ করছে না। গতকাল নিলয় যখন বাসায় ছিল না তখন তার মা কাপড় দিয়ে ঘষে মনিটরটি পরিষ্কার করেছে মনিটরের পৃষ্ঠদেশে কিছু দাগও দেখা যাচ্ছে।\n[বিন্দুবাসিনী সরকারি বালিকা উচ্চ বিদ্যালয়, টাঙ্গাইল]\nICT যন্ত্রপাতির মধ্যে মনিটর—\ni. ইনপুট ডিভাইস\nii. আউটপুট ডিভাইস\niii. গুরুত্বপূর্ণ ডিভাইস\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ২ : আইসিটি যন্ত্রপাতি রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "statements": [
+        "i. ইনপুট ডিভাইস",
+        "ii. আউটপুট ডিভাইস",
+        "iii. গুরুত্বপূর্ণ ডিভাইস"
+      ],
+      "stimulus": {
+        "text": "নিলয়ের এলসিডি মনিটর ঠিকভাবে কাজ করছে না। গতকাল নিলয় যখন বাসায় ছিল না তখন তার মা কাপড় দিয়ে ঘষে মনিটরটি পরিষ্কার করেছে মনিটরের পৃষ্ঠদেশে কিছু দাগও দেখা যাচ্ছে।\n[বিন্দুবাসিনী সরকারি বালিকা উচ্চ বিদ্যালয়, টাঙ্গাইল]",
+        "images": []
+      }
+    },
+    {
+      "id": "c6-ict-03-mcq-0075",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কোন সফটওয়্যারের জন্য ভাইরাস তৈরি করা হয় না?",
+      "options": {
+        "ক": "উইন্ডোজ",
+        "খ": "ম্যাকওএস",
+        "গ": "লিনাক্স",
+        "ঘ": "এমএসডস"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৩ : সফটওয়্যার রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "higher"
+    },
+    {
+      "id": "c6-ict-03-mcq-0076",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কম্পিউটার ভাইরাসের যন্ত্রণা থেকে মুক্তি পেতে শায়লা কোনটি ব্যবহার করতে পারে?",
+      "options": {
+        "ক": "ভাইরাসযুক্ত সিডি",
+        "খ": "মুক্ত সফটওয়্যার",
+        "গ": "কম্পিউটার নেটওয়ার্ক",
+        "ঘ": "দামি সফটওয়্যার"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৩ : সফটওয়্যার রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "application"
+    },
+    {
+      "id": "c6-ict-03-mcq-0077",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কম্পিউটার ভাইরাস ছড়ানোর মাধ্যম কোনটি?",
+      "options": {
+        "ক": "কি-বোর্ড",
+        "খ": "মনিটর",
+        "গ": "পেনড্রাইভ",
+        "ঘ": "এন্টিভাইরাস"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৩ : সফটওয়্যার রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "comprehension"
+    },
+    {
+      "id": "c6-ict-03-mcq-0078",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "অসৎ মানুষরা কেন ভাইরাস তৈরি করে?",
+      "options": {
+        "ক": "না বুঝে",
+        "খ": "পরীক্ষা করার জন্য",
+        "গ": "মানুষের উপকারের জন্য",
+        "ঘ": "মানুষকে কষ্ট দেওয়ার জন্য"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৩ : সফটওয়্যার রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "comprehension"
+    },
+    {
+      "id": "c6-ict-03-mcq-0079",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কম্পিউটারের সফটওয়্যার সঠিকভাবে রক্ষণাবেক্ষণ না করলে ব্যবহারকারীকে অত্যন্ত জটিল ধরনের কী যন্ত্রণা সহ্য করতে হয়?",
+      "options": {
+        "ক": "রোগজীবাণু",
+        "খ": "ভাইরাস",
+        "গ": "কম্পিউটার গেম",
+        "ঘ": "এন্টিভাইরাস"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৩ : সফটওয়্যার রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "higher"
+    },
+    {
+      "id": "c6-ict-03-mcq-0080",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কম্পিউটার ব্যবহারকারীকে কখন সবচেয়ে বেশি যন্ত্রণা সহ্য করতে হয়?",
+      "options": {
+        "ক": "হার্ডওয়্যারের যত্ন না নিলে",
+        "খ": "সফটওয়্যারের যত্ন না নিলে",
+        "গ": "ইন্টারনেট ব্যবহার না করলে",
+        "ঘ": "আইপিএস ব্যবহার না করলে"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৩ : সফটওয়্যার রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "higher"
+    },
+    {
+      "id": "c6-ict-03-mcq-0081",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "সফটওয়্যারের সবচেয়ে বড় শত্রু কোনটি?",
+      "options": {
+        "ক": "সিডি",
+        "খ": "পেনড্রাইভ",
+        "গ": "ভাইরাস",
+        "ঘ": "এন্টিভাইরাস"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৩ : সফটওয়্যার রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-mcq-0082",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "এন্টিভাইরাস প্রোগ্রাম কী?",
+      "options": {
+        "ক": "ভাইরাসের হাত থেকে রক্ষা পাওয়ার প্রোগ্রাম",
+        "খ": "এক ধরনের ক্ষতিকর ভাইরাস প্রোগ্রাম",
+        "গ": "এক ধরনের গেম প্রোগ্রাম",
+        "ঘ": "কম্পিউটার পরিচালনা করার প্রোগ্রাম"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৩ : সফটওয়্যার রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-mcq-0083",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কম্পিউটারের ভাইরাস ও মানুষের ভাইরাসের মধ্যে কোন ক্ষেত্রে মিল আছে?",
+      "options": {
+        "ক": "ভাইরাসের সংখ্যা বৃদ্ধিতে",
+        "খ": "খাদ্য খাওয়ার ক্ষেত্রে",
+        "গ": "চোখে দেখার ক্ষেত্রে",
+        "ঘ": "কাজের ক্ষেত্রে"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৩ : সফটওয়্যার রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-mcq-0084",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কম্পিউটার ব্যবহার করার সময় কোন জিনিসটি কাছাকাছি না রাখাই ভালো?",
+      "options": {
+        "ক": "পানি বা তরল",
+        "খ": "কটনবাড",
+        "গ": "তুলা",
+        "ঘ": "কাপড়"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৩ : সফটওয়্যার রক্ষণাবেক্ষণ — সিটি সরকারি বালিকা উচ্চ বিদ্যালয়, চট্টগ্রাম",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-mcq-0085",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "ওয়ার্ড প্রসেসর কী?",
+      "options": {
+        "ক": "সফটওয়্যার",
+        "খ": "হার্ডওয়্যার",
+        "গ": "ফার্মওয়্যার",
+        "ঘ": "ওএস"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৩ : সফটওয়্যার রক্ষণাবেক্ষণ — চট্টগ্রাম সরকারি গার্লস স্কুল",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-mcq-0086",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কম্পিউটার ভাইরাস কীভাবে ছড়ায়?",
+      "options": {
+        "ক": "প্রিন্টারের মাধ্যমে",
+        "খ": "স্ক্যানারের মাধ্যমে",
+        "গ": "মাইক্রোফোনের মাধ্যমে",
+        "ঘ": "কম্পিউটার নেটওয়ার্কের মাধ্যমে"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৩ : সফটওয়্যার রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "comprehension"
+    },
+    {
+      "id": "c6-ict-03-mcq-0087",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "রাজিবের পেনড্রাইভে ভাইরাস আছে। এই পেনড্রাইভটি রনি যদি তার নিজের কম্পিউটারে সংযুক্ত করে তাহলে কী ঘটবে?",
+      "options": {
+        "ক": "ভাইরাসটি তার কম্পিউটারে ছড়িয়ে পড়বে",
+        "খ": "ভাইরাসটি তার কম্পিউটারে ঢোকাতে পারবে না",
+        "গ": "ভাইরাসটি সাময়িকভাবে তার কম্পিউটারে থাকবে",
+        "ঘ": "ভাইরাসটি তার কম্পিউটারে ঢোকার অনুমতি চাইবে"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৩ : সফটওয়্যার রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "application"
+    },
+    {
+      "id": "c6-ict-03-mcq-0088",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কম্পিউটার ভাইরাসের হাত থেকে কম্পিউটারকে রক্ষা করতে লিখনকে কী ব্যবহার করতে হবে?",
+      "options": {
+        "ক": "এন্টিভাইরাস",
+        "খ": "ভালো ভাইরাস",
+        "গ": "ভাইরাসযুক্ত সিডি",
+        "ঘ": "ভাইরাসমুক্ত পেন ড্রাইভ"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৩ : সফটওয়্যার রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "application"
+    },
+    {
+      "id": "c6-ict-03-mcq-0089",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "ভাইরাস তৈরি করে কে?",
+      "options": {
+        "ক": "প্রকৃতি",
+        "খ": "সৎ মানুষ",
+        "গ": "অসৎ মানুষ",
+        "ঘ": "রোবট"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৩ : সফটওয়্যার রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "knowledge"
+    },
+    {
+      "id": "c6-ict-03-mcq-0090",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "এন্টিভাইরাস কী? [ সেন্ট জোসেফ্ মাধ্যমিক বিদ্যালয়, খুলনা;",
+      "options": {
+        "ক": "এক ধরনের ওষুধ",
+        "খ": "ভাইরাস প্রতিকারের যন্ত্র",
+        "গ": "এক ধরনের জীবাণু",
+        "ঘ": "ভাইরাস প্রতিরোধী প্রোগ্রাম"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৩ : সফটওয়্যার রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-mcq-0091",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কম্পিউটারে একটি ভাইরাস ঢুকলে সেটি কীভাবে অসংখ্য ভাইরাসে পরিণত হতে পারে?",
+      "options": {
+        "ক": "প্রকৃতিগতভাবে বৃদ্ধি পেয়ে",
+        "খ": "স্বয়ংক্রিয়ভাবে কপি হয়ে",
+        "গ": "অন্য প্রোগ্রাম নষ্ট করে",
+        "ঘ": "নতুন প্রোগ্রাম সৃষ্টি করে"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৩ : সফটওয়্যার রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "application"
+    },
+    {
+      "id": "c6-ict-03-mcq-0092",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কম্পিউটার ভাইরাসের সাথে সত্যিকারের ভাইরাসের পার্থক্য কোথায়?",
+      "options": {
+        "ক": "সৃষ্টিতে",
+        "খ": "কাজের ক্ষেত্রে",
+        "গ": "ব্যবহারের ক্ষেত্রে",
+        "ঘ": "দেখার ক্ষেত্রে"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৩ : সফটওয়্যার রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "comprehension"
+    },
+    {
+      "id": "c6-ict-03-mcq-0093",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "প্রকৃতপক্ষে কম্পিউটার ভাইরাস জিনিসটি কী?",
+      "options": {
+        "ক": "ছোট জীবাণু",
+        "খ": "ছোট প্রোগ্রাম",
+        "গ": "ছোট গেম",
+        "ঘ": "ছোট মেসেজ"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৩ : সফটওয়্যার রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-mcq-0094",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "সঠিক রক্ষণাবেক্ষণ প্রয়োজন—\ni. কম্পিউটার হার্ডওয়্যারের\nii. কম্পিউটার সফটওয়্যারের\niii. কম্পিউটার ভাইরাসের\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৩ : সফটওয়্যার রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "comprehension",
+      "statements": [
+        "i. কম্পিউটার হার্ডওয়্যারের",
+        "ii. কম্পিউটার সফটওয়্যারের",
+        "iii. কম্পিউটার ভাইরাসের"
+      ]
+    },
+    {
+      "id": "c6-ict-03-mcq-0095",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "একজন কম্পিউটার ব্যবহারকারী হিসেবে যন্ত্রণা সহ্য করতে হবে–\ni. কম্পিউটার হার্ডওয়্যারের যত্ন না নিলে\nii. কম্পিউটার সফটওয়্যারের যত্ন না নিলে\niii. দামি সফটওয়্যার ব্যবহার না করলে\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৩ : সফটওয়্যার রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "application",
+      "statements": [
+        "i. কম্পিউটার হার্ডওয়্যারের যত্ন না নিলে",
+        "ii. কম্পিউটার সফটওয়্যারের যত্ন না নিলে",
+        "iii. দামি সফটওয়্যার ব্যবহার না করলে"
+      ]
+    },
+    {
+      "id": "c6-ict-03-mcq-0096",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কম্পিউটার ভাইরাস–\ni. অসৎ মানুষের সৃষ্টি\nii. এক ধরনের কম্পিউটার প্রোগ্রাম\niii. এক কম্পিউটার থেকে অন্য কম্পিউটারে ছড়াতে পারে\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৩ : সফটওয়্যার রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "comprehension",
+      "statements": [
+        "i. অসৎ মানুষের সৃষ্টি",
+        "ii. এক ধরনের কম্পিউটার প্রোগ্রাম",
+        "iii. এক কম্পিউটার থেকে অন্য কম্পিউটারে ছড়াতে পারে"
+      ]
+    },
+    {
+      "id": "c6-ict-03-mcq-0097",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "একটা ভাইরাস একটা কম্পিউটারে ঢুকতে পারলে—\ni. সেটা অসংখ্য ভাইরাসে পরিণত হয়\nii. সেটা কম্পিউটারের সব প্রোগ্রাম নষ্ট করে দেয়\niii. সেটা স্বয়ংক্রিয়ভাবে অন্য কম্পিউটারে যেতে পারে\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৩ : সফটওয়্যার রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "comprehension",
+      "statements": [
+        "i. সেটা অসংখ্য ভাইরাসে পরিণত হয়",
+        "ii. সেটা কম্পিউটারের সব প্রোগ্রাম নষ্ট করে দেয়",
+        "iii. সেটা স্বয়ংক্রিয়ভাবে অন্য কম্পিউটারে যেতে পারে"
+      ]
+    },
+    {
+      "id": "c6-ict-03-mcq-0098",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কম্পিউটার ভাইরাস ছড়াতে পারে—\ni. সিডির মাধ্যমে\nii. পেন ড্রাইভের মাধ্যমে\niii. কম্পিউটার নেটওয়ার্কের মাধ্যমে\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৩ : সফটওয়্যার রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "comprehension",
+      "statements": [
+        "i. সিডির মাধ্যমে",
+        "ii. পেন ড্রাইভের মাধ্যমে",
+        "iii. কম্পিউটার নেটওয়ার্কের মাধ্যমে"
+      ]
+    },
+    {
+      "id": "c6-ict-03-mcq-0099",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "একটা কম্পিউটার থেকে আরেকটা কম্পিউটারে ভাইরাস যেতে পারে—\ni. তথ্য উপাত্ত কপি করার সময়\nii. কম্পিউটার নেটওয়ার্ক ব্যবহার করে\niii. কম্পিউটার দুইটি পাশাপাশি রাখলে\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৩ : সফটওয়্যার রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "comprehension",
+      "statements": [
+        "i. তথ্য উপাত্ত কপি করার সময়",
+        "ii. কম্পিউটার নেটওয়ার্ক ব্যবহার করে",
+        "iii. কম্পিউটার দুইটি পাশাপাশি রাখলে"
+      ]
+    },
+    {
+      "id": "c6-ict-03-mcq-0100",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কম্পিউটারকে ভাইরাস মুক্ত রাখার জন্য ব্যবহার করতে হয়–\ni. এন্টিভাইরাস প্রোগ্রাম\nii. ওপেন সোর্স সফটওয়্যার\niii. এয়ার কন্ডিশন্ড রুম\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৩ : সফটওয়্যার রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "application",
+      "statements": [
+        "i. এন্টিভাইরাস প্রোগ্রাম",
+        "ii. ওপেন সোর্স সফটওয়্যার",
+        "iii. এয়ার কন্ডিশন্ড রুম"
+      ]
+    },
+    {
+      "id": "c6-ict-03-mcq-0101",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "এন্টিভাইরাস সম্পর্কে যা প্রযোজ্য—\ni. অসৎ মানুষের সৃষ্টি\nii. ভাইরাস প্রতিরোধকারী প্রোগ্রাম\niii. ব্যবহারের জন্য অনেক দাম দিয়ে কিনতে হয়\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৩ : সফটওয়্যার রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "higher",
+      "statements": [
+        "i. অসৎ মানুষের সৃষ্টি",
+        "ii. ভাইরাস প্রতিরোধকারী প্রোগ্রাম",
+        "iii. ব্যবহারের জন্য অনেক দাম দিয়ে কিনতে হয়"
+      ]
+    },
+    {
+      "id": "c6-ict-03-mcq-0102",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "ভাইরাস আক্রান্ত হলে কম্পিউটারের—\ni. কাজে সমস্যা দেখা দিবে\nii. ফাইল নষ্ট হয়ে যাবে\niii. অপ্রয়োজনীয় ফাইল তৈরি হবে\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৩ : সফটওয়্যার রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "comprehension",
+      "statements": [
+        "i. কাজে সমস্যা দেখা দিবে",
+        "ii. ফাইল নষ্ট হয়ে যাবে",
+        "iii. অপ্রয়োজনীয় ফাইল তৈরি হবে"
+      ]
+    },
+    {
+      "id": "c6-ict-03-mcq-0103",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "অনেক বেশি সময় কম্পিউটারের সামনে বসে থাকলে যে ধরনের শারীরিক সমস্যা হতে পারে\ni. পিঠে ব্যথা\nii. হতাশাগ্রস্ত হওয়া\niii. চোখের সমস্যা\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৩ : সফটওয়্যার রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "statements": [
+        "i. পিঠে ব্যথা",
+        "ii. হতাশাগ্রস্ত হওয়া",
+        "iii. চোখের সমস্যা"
+      ]
+    },
+    {
+      "id": "c6-ict-03-mcq-0104",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "মুক্ত বা ওপেন সোর্স কম্পিউটারে কোনটি তৈরি হয় না?",
+      "options": {
+        "ক": "ব্যাকটেরিয়া",
+        "খ": "ভাইরাস",
+        "গ": "সফটওয়্যার",
+        "ঘ": "হার্ডওয়্যার"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৩ : সফটওয়্যার রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-mcq-0105",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কম্পিউটারের সফটওয়্যার আক্রান্ত হওয়ার মাধ্যম কোনটি?",
+      "options": {
+        "ক": "মানুষের হাত",
+        "খ": "জীবাণু আক্রান্ত মানুষ",
+        "গ": "পেনড্রাইভ",
+        "ঘ": "সুইচ বোর্ড"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৩ : সফটওয়্যার রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-mcq-0106",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "অনেক বেশি সময় ধরে কম্পিউটারের সামনে বসে থাকলে যে সকল শারীরিক সমস্যা হতে পারে, সেগুলো হলো–\ni. পিঠে ব্যথা\nii. কানের সমস্যা\niii. চোখের সমস্যা\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৩ : সফটওয়্যার রক্ষণাবেক্ষণ — নোয়াখালী সরকারি বালিকা উচ্চ বিদ্যালয়",
+      "review": {
+        "status": "ok"
+      },
+      "statements": [
+        "i. পিঠে ব্যথা",
+        "ii. কানের সমস্যা",
+        "iii. চোখের সমস্যা"
+      ]
+    },
+    {
+      "id": "c6-ict-03-mcq-0107",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কম্পিউটার ব্যবহারকারী হিসেবে আমাদের সকলের সফটওয়্যার রক্ষণাবেক্ষণের ব্যাপারে সতর্ক থাকা প্রয়োজন। কেননা—\ni. ভাইরাস সফটওয়্যারের বড় শত্রু\nii. এন্টিভাইরাস ব্যবহার করা অনেক খরচের ব্যাপার\niii. অসৎ মানুষরা প্রতিনিয়ত ভাইরাস তৈরি করে ছড়িয়ে দিচ্ছে\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৩ : সফটওয়্যার রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "higher",
+      "statements": [
+        "i. ভাইরাস সফটওয়্যারের বড় শত্রু",
+        "ii. এন্টিভাইরাস ব্যবহার করা অনেক খরচের ব্যাপার",
+        "iii. অসৎ মানুষরা প্রতিনিয়ত ভাইরাস তৈরি করে ছড়িয়ে দিচ্ছে"
+      ]
+    },
+    {
+      "id": "c6-ict-03-mcq-0108",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "shared-stimulus",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "তুতুল তার কম্পিউটারে ইন্টারনেট থেকে কিছু বই এবং ছবি ডাউনলোড করল। পরে সে দেখল তার কম্পিউটার ভাইরাস দ্বারা আক্রান্ত হয়েছে এবং এটি ঠিকমতো কাজ করছে না। [পটুয়াখালী সরকারি বালিকা উচ্চ বিদ্যালয়]\nতুতুলের কম্পিউটার কীসের মাধ্যমে ভাইরাস আক্রান্ত হয়েছে?",
+      "options": {
+        "ক": "সফটওয়্যার",
+        "খ": "পেন ড্রাইভ",
+        "গ": "সিডি",
+        "ঘ": "কম্পিউটার নেটওয়ার্ক"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৩ : সফটওয়্যার রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "stimulus": {
+        "text": "তুতুল তার কম্পিউটারে ইন্টারনেট থেকে কিছু বই এবং ছবি ডাউনলোড করল। পরে সে দেখল তার কম্পিউটার ভাইরাস দ্বারা আক্রান্ত হয়েছে এবং এটি ঠিকমতো কাজ করছে না। [পটুয়াখালী সরকারি বালিকা উচ্চ বিদ্যালয়]",
+        "images": []
+      }
+    },
+    {
+      "id": "c6-ict-03-mcq-0109",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "shared-stimulus",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "তুতুল তার কম্পিউটারে ইন্টারনেট থেকে কিছু বই এবং ছবি ডাউনলোড করল। পরে সে দেখল তার কম্পিউটার ভাইরাস দ্বারা আক্রান্ত হয়েছে এবং এটি ঠিকমতো কাজ করছে না। [পটুয়াখালী সরকারি বালিকা উচ্চ বিদ্যালয়]\nতুতুলের কম্পিউটারে এ ধরনের সমস্যা সৃষ্টি হতো না যদি সে—\ni. এন্টিভাইরাস প্রোগ্রাম ব্যবহার করত\nii. ওপেন সোর্স সফটওয়্যার ব্যবহার করত\niii.নিয়মিত ইন্টারনেট ব্যবহার করত\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৩ : সফটওয়্যার রক্ষণাবেক্ষণ",
+      "review": {
+        "status": "ok"
+      },
+      "statements": [
+        "i. এন্টিভাইরাস প্রোগ্রাম ব্যবহার করত",
+        "ii. ওপেন সোর্স সফটওয়্যার ব্যবহার করত",
+        "iii.নিয়মিত ইন্টারনেট ব্যবহার করত"
+      ],
+      "stimulus": {
+        "text": "তুতুল তার কম্পিউটারে ইন্টারনেট থেকে কিছু বই এবং ছবি ডাউনলোড করল। পরে সে দেখল তার কম্পিউটার ভাইরাস দ্বারা আক্রান্ত হয়েছে এবং এটি ঠিকমতো কাজ করছে না। [পটুয়াখালী সরকারি বালিকা উচ্চ বিদ্যালয়]",
+        "images": []
+      }
+    },
+    {
+      "id": "c6-ict-03-mcq-0110",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "প্রযুক্তি কখন আমাদের ক্ষতি করতে পারে?",
+      "options": {
+        "ক": "চোখে দেখতে না পারলে",
+        "খ": "সঠিক ব্যবহার না করলে",
+        "গ": "প্রযুক্তির কাছে গেলে",
+        "ঘ": "প্রযুক্তিতে হাত দিতে"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৪ ও ৫ : আইসিটি ব্যবহারে ঝুঁকি ও সতর্কতা অবলম্বনের পন্থা — গভঃ মুসলিম হাই স্কুল, চট্টগ্রাম",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-mcq-0111",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "শিশু, কিশোর ও বয়স্কদের অবসর বিনোদন–",
+      "options": {
+        "ক": "ক্রিকেট",
+        "খ": "ফুটবল",
+        "গ": "কম্পিউটার গেমস",
+        "ঘ": "দাবা"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৪ ও ৫ : আইসিটি ব্যবহারে ঝুঁকি ও সতর্কতা অবলম্বনের পন্থা — হরিমোহন সরকারি উচ্চ বিদ্যালয়",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-mcq-0112",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কম্পিউটার কীভাবে মানুষের বিপদের কারণ হতে পারে?",
+      "options": {
+        "ক": "কম্পিউটারে গেম খেললে",
+        "খ": "কম্পিউটারে কার্টুন দেখলে",
+        "গ": "কম্পিউটারে সিনেমা দেখলে",
+        "ঘ": "কম্পিউটার নিয়ে বাড়াবাড়ি করলে"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৪ ও ৫ : আইসিটি ব্যবহারে ঝুঁকি ও সতর্কতা অবলম্বনের পন্থা",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "comprehension"
+    },
+    {
+      "id": "c6-ict-03-mcq-0113",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কম্পিউটার কীভাবে আমাদের বিপদের কারণ হতে পারে?",
+      "options": {
+        "ক": "দৈনন্দিন কাজে ব্যবহার করি",
+        "খ": "দৈনন্দিন কাজে ব্যবহার না করি",
+        "গ": "দৈনন্দিন কাজে বাড়াবাড়ি রকমের ব্যবহার করি",
+        "ঘ": "দৈনন্দিন কাজে অতি অল্প রকমের ব্যবহার করি"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৪ ও ৫ : আইসিটি ব্যবহারে ঝুঁকি ও সতর্কতা অবলম্বনের পন্থা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-mcq-0114",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কম্পিউটার ব্যবহার করতে সবচেয়ে কী দরকার?",
+      "options": {
+        "ক": "হাতের দক্ষতা",
+        "খ": "বুদ্ধিমত্তা",
+        "গ": "সময়ানুবর্তিতা",
+        "ঘ": "নিয়মিত"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৪ ও ৫ : আইসিটি ব্যবহারে ঝুঁকি ও সতর্কতা অবলম্বনের পন্থা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-mcq-0115",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "তথ্য ও যোগাযোগ প্রযুক্তির ব্যবহার একটু ভুল হলে–",
+      "options": {
+        "ক": "অনেক বড় সর্বনাশ হতে পারে",
+        "খ": "একটু ক্ষতি হতে পারে",
+        "গ": "অর্থদণ্ড হতে পারে",
+        "ঘ": "তেমন কিছুই হবে না"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৪ ও ৫ : আইসিটি ব্যবহারে ঝুঁকি ও সতর্কতা অবলম্বনের পন্থা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-mcq-0116",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "টুইটারের উদ্দেশ্য কী?",
+      "options": {
+        "ক": "ভিডিও দেখা",
+        "খ": "গান শোনা",
+        "গ": "সংবাদ বিনিময়",
+        "ঘ": "সামাজিক যোগাযোগ"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৪ ও ৫ : আইসিটি ব্যবহারে ঝুঁকি ও সতর্কতা অবলম্বনের পন্থা — ভোলা সরকারি উচ্চ বিদ্যালয়",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-mcq-0117",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কম্পিউটার ব্যবহার করতে কী দরকার হয়?",
+      "options": {
+        "ক": "বুদ্ধিমত্তা",
+        "খ": "সাহস",
+        "গ": "আত্মবিশ্বাস",
+        "ঘ": "সাহায্য"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৪ ও ৫ : আইসিটি ব্যবহারে ঝুঁকি ও সতর্কতা অবলম্বনের পন্থা",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "knowledge"
+    },
+    {
+      "id": "c6-ict-03-mcq-0118",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "ছোট শিশুদের দীর্ঘ সময় কম্পিউটারে গেম খেলতে দেওয়া ঠিক নয় কেন?",
+      "options": {
+        "ক": "কম্পিউটার গেম তাদের অলস করে তুলবে",
+        "খ": "কম্পিউটার গেমের প্রতি তারা আসক্ত হয়ে পড়বে",
+        "গ": "কম্পিউটার ব্যবহারে তাদের বিতৃষ্ণা জন্মাবে",
+        "ঘ": "তারা কম্পিউটারকে সাধারণ খেলনা মনে করবে"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৪ ও ৫ : আইসিটি ব্যবহারে ঝুঁকি ও সতর্কতা অবলম্বনের পন্থা",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "higher"
+    },
+    {
+      "id": "c6-ict-03-mcq-0119",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কম্পিউটার নষ্টের অন্যতম কারণ–",
+      "options": {
+        "ক": "বৈদ্যুতিক সর্টসার্কিট",
+        "খ": "VIRUS",
+        "গ": "একটানা কম্পিউটার চালু রাখা",
+        "ঘ": "সঠিক প্রোগ্রাম ব্যবহার না করা"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৪ ও ৫ : আইসিটি ব্যবহারে ঝুঁকি ও সতর্কতা অবলম্বনের পন্থা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-mcq-0120",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কম্পিউটারকে ভাইরাস মুক্ত রাখতে কী ব্যবহার করতে হয়?",
+      "options": {
+        "ক": "ফ্যান",
+        "খ": "ক্লিনার",
+        "গ": "এন্টিভাইরাস",
+        "ঘ": "ভিনেগার মিশ্রিত পানি"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৪ ও ৫ : আইসিটি ব্যবহারে ঝুঁকি ও সতর্কতা অবলম্বনের পন্থা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-mcq-0121",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "মাঠে ছোটাছুটি না করে কম্পিউটার গেম খেললে শিশুরা-",
+      "options": {
+        "ক": "জ্ঞানী হবে",
+        "খ": "কর্মক্ষম হবে",
+        "গ": "রোগ মুক্ত থাকবে",
+        "ঘ": "মানসিকভাবে অসুস্থ হয়ে পড়বে"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৪ ও ৫ : আইসিটি ব্যবহারে ঝুঁকি ও সতর্কতা অবলম্বনের পন্থা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-mcq-0122",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "অনেক বেশি সময় ধরে কম্পিউটারে কাজ করলে কোন ধরনের সমস্যা দেখা দিতে পারে?",
+      "options": {
+        "ক": "শারীরিক",
+        "খ": "মানসিক",
+        "গ": "আর্থিক",
+        "ঘ": "পারিবারিক"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৪ ও ৫ : আইসিটি ব্যবহারে ঝুঁকি ও সতর্কতা অবলম্বনের পন্থা",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "knowledge"
+    },
+    {
+      "id": "c6-ict-03-mcq-0123",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "কম্পিউটারের সামাজিক নেটওয়ার্ক ওয়েবসাইটগুলোর মাত্রাতিরিক্ত ব্যবহার মানুষের ওপর কীরূপ প্রভাব ফেলছে?",
+      "options": {
+        "ক": "মানুষকে সামাজিক করছে",
+        "খ": "মানুষকে অসামাজিক করে তুলছে",
+        "গ": "মানুষের রোগমুক্তি ঘটাচ্ছে",
+        "ঘ": "মানুষকে সময়ের ব্যাপারে সচেতন করছে"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৪ ও ৫ : আইসিটি ব্যবহারে ঝুঁকি ও সতর্কতা অবলম্বনের পন্থা",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "higher"
+    },
+    {
+      "id": "c6-ict-03-mcq-0124",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "প্রযুক্তি কোন ক্ষেত্রে ক্ষতির কারণ হয়ে দাঁড়াবে?",
+      "options": {
+        "ক": "আমাদের হাতের মুঠোয় চলে এলে",
+        "খ": "আমরা প্রযুক্তিকে ব্যবহার করতে পারলে",
+        "গ": "প্রযুক্তি আমাদের ব্যবহার করতে পারলে",
+        "ঘ": "নতুন প্রযুক্তি আবিষ্কার করতে না পারলে"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৪ ও ৫ : আইসিটি ব্যবহারে ঝুঁকি ও সতর্কতা অবলম্বনের পন্থা",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "comprehension"
+    },
+    {
+      "id": "c6-ict-03-mcq-0125",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "সারাদিন কম্পিউটারে কাজ করার কারণে শিমুল ইদানীং তার পিঠে ব্যথা অনুভব করছে। তার এখন কী করণীয়?",
+      "options": {
+        "ক": "কম্পিউটার বিক্রি করে দেওয়া",
+        "খ": "কম্পিউটার ব্যবহার না করা",
+        "গ": "কম্পিউটারটি অন্য কাউকে দিয়ে দেওয়া",
+        "ঘ": "পরিমিত পরিমাণে কম্পিউটার ব্যবহার করা"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৪ ও ৫ : আইসিটি ব্যবহারে ঝুঁকি ও সতর্কতা অবলম্বনের পন্থা",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "higher"
+    },
+    {
+      "id": "c6-ict-03-mcq-0126",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "যারা অনেক বেশি সময় ধরে কম্পিউটার ব্যবহার করে ডাক্তাররা তাদের জন্য কী বের করেছেন?",
+      "options": {
+        "ক": "এক ধরনের ওষুধ",
+        "খ": "এক ধরনের পিঠের ব্যায়াম",
+        "গ": "এক ধরনের হাতের ব্যায়াম",
+        "ঘ": "এক ধরনের পেটের ব্যায়াম"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৪ ও ৫ : আইসিটি ব্যবহারে ঝুঁকি ও সতর্কতা অবলম্বনের পন্থা",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "knowledge"
+    },
+    {
+      "id": "c6-ict-03-mcq-0127",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "সামাাজিক যোগাযোগ গড়ে উঠতে পারে কীভাবে?",
+      "options": {
+        "ক": "ছেলের সাথে মেয়ের",
+        "খ": "মানুষের সাথে মানুষের",
+        "গ": "শিশুদের সাথে বড়দের",
+        "ঘ": "কম্পিউটারের সাথে মানুষের"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৪ ও ৫ : আইসিটি ব্যবহারে ঝুঁকি ও সতর্কতা অবলম্বনের পন্থা",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "knowledge"
+    },
+    {
+      "id": "c6-ict-03-mcq-0128",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "general",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "সামাজিক যোগাযোগ নেটওয়ার্ক হচ্ছে–",
+      "options": {
+        "ক": "মেইনবুক",
+        "খ": "ফ্ল্যাশবুক",
+        "গ": "ফেসবুক",
+        "ঘ": "টেক্সট বুক"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৪ ও ৫ : আইসিটি ব্যবহারে ঝুঁকি ও সতর্কতা অবলম্বনের পন্থা",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-mcq-0129",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "তথ্য ও যোগাযোগ প্রযুক্তি—\ni. তুলনামূলকভাবে অনেক নতুন প্রযুক্তি\nii. আমরা নিজেদের জীবনে ব্যবহার করব\niii. প্রয়োজনের অতিরিক্ত কখনই ব্যবহার করব না\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৪ ও ৫ : আইসিটি ব্যবহারে ঝুঁকি ও সতর্কতা অবলম্বনের পন্থা",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "comprehension",
+      "statements": [
+        "i. তুলনামূলকভাবে অনেক নতুন প্রযুক্তি",
+        "ii. আমরা নিজেদের জীবনে ব্যবহার করব",
+        "iii. প্রয়োজনের অতিরিক্ত কখনই ব্যবহার করব না"
+      ]
+    },
+    {
+      "id": "c6-ict-03-mcq-0130",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "তথ্য ও যোগাযোগ প্রযুক্তি তখনই আমাদের জন্য ক্ষতিকর হবে যখন —\ni. আমরা একে মাত্রাতিরিক্ত ব্যবহার করব\nii. আমরা একে জীবনের বিভিন্ন ক্ষেত্রে ব্যবহার করব\niii. আমরা একে আমাদেরকে ব্যবহার করতে দিব\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "খ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৪ ও ৫ : আইসিটি ব্যবহারে ঝুঁকি ও সতর্কতা অবলম্বনের পন্থা",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "higher",
+      "statements": [
+        "i. আমরা একে মাত্রাতিরিক্ত ব্যবহার করব",
+        "ii. আমরা একে জীবনের বিভিন্ন ক্ষেত্রে ব্যবহার করব",
+        "iii. আমরা একে আমাদেরকে ব্যবহার করতে দিব"
+      ]
+    },
+    {
+      "id": "c6-ict-03-mcq-0131",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "ছোট শিশুদের খুব বেশি সময় ধরে কম্পিউটার গেম খেলতে দেওয়া উচিত নয়। কারণ এতে —\ni. তারা কম্পিউটার গেমে আসক্ত হয়ে পড়বে\nii. তাদের মধ্যে বিভিন্ন শারীরিক সমস্যা দেখা দিবে\niii. তাদের মানসিক বিকাশ ব্যাহত হতে পারে\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৪ ও ৫ : আইসিটি ব্যবহারে ঝুঁকি ও সতর্কতা অবলম্বনের পন্থা",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "higher",
+      "statements": [
+        "i. তারা কম্পিউটার গেমে আসক্ত হয়ে পড়বে",
+        "ii. তাদের মধ্যে বিভিন্ন শারীরিক সমস্যা দেখা দিবে",
+        "iii. তাদের মানসিক বিকাশ ব্যাহত হতে পারে"
+      ]
+    },
+    {
+      "id": "c6-ict-03-mcq-0132",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "রাইসার বয়স বারো বছর। তার শারীরিক সুস্থতা বজায় থাকবে—\ni. সাঁতার কাটলে\nii. দৌড়াদৌড়ি করলে\niii. কম্পিউটার গেম খেললে\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৪ ও ৫ : আইসিটি ব্যবহারে ঝুঁকি ও সতর্কতা অবলম্বনের পন্থা",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "application",
+      "statements": [
+        "i. সাঁতার কাটলে",
+        "ii. দৌড়াদৌড়ি করলে",
+        "iii. কম্পিউটার গেম খেললে"
+      ]
+    },
+    {
+      "id": "c6-ict-03-mcq-0133",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "জনাব সাজ্জাদ দিনের বেশিরভাগ সময় কম্পিউটারে কাজ করেন। এ কারণে তার মধ্যে যেসব শারীরিক সমস্যা দেখা দিতে পারে-\ni. পিঠে ব্যথা\nii. আঙুলে ব্যথা\niii. চোখের সমস্যা\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৪ ও ৫ : আইসিটি ব্যবহারে ঝুঁকি ও সতর্কতা অবলম্বনের পন্থা",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "application",
+      "statements": [
+        "i. পিঠে ব্যথা",
+        "ii. আঙুলে ব্যথা",
+        "iii. চোখের সমস্যা"
+      ]
+    },
+    {
+      "id": "c6-ict-03-mcq-0134",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "multi-statement",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "আজকাল আমরা কম্পিউটার ব্যবহার করে একজন অন্যজনের সাথে সামাজিকভাবে যোগাযোগ করতে পারি। তরুণ তরুণীদের উপর এরূপ যোগাযোগের প্রভাব হলো-\ni. তারা এটাকে সত্যিকারের সামাজিক সম্পর্ক মনে করছে\nii. তারা মানুষের স্বাভাবিক সম্পর্কটার কথা ভুলে যাচ্ছে\niii. তারা অসামাজিক মানুষ হয়ে বড় হয়ে উঠছে\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৪ ও ৫ : আইসিটি ব্যবহারে ঝুঁকি ও সতর্কতা অবলম্বনের পন্থা",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "higher",
+      "statements": [
+        "i. তারা এটাকে সত্যিকারের সামাজিক সম্পর্ক মনে করছে",
+        "ii. তারা মানুষের স্বাভাবিক সম্পর্কটার কথা ভুলে যাচ্ছে",
+        "iii. তারা অসামাজিক মানুষ হয়ে বড় হয়ে উঠছে"
+      ]
+    },
+    {
+      "id": "c6-ict-03-mcq-0135",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "shared-stimulus",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "ষষ্ঠ শ্রেণিতে ওঠার পর জারিফকে তার বাবা একটা কম্পিউটার কিনে দেন। কম্পিউটার পেয়ে জারিফ মাঠে বন্ধুদের সাথে খেলাধুলা করা ছেড়ে দেয়।\nজারিফ এখন তার অবসর সময় কীভাবে কাটায়?",
+      "options": {
+        "ক": "ফুটবল খেলে",
+        "খ": "পড়াশোনা করে",
+        "গ": "টেলিভিশন দেখে",
+        "ঘ": "কম্পিউটারে গেম খেলে"
+      },
+      "answer": "ঘ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৪ ও ৫ : আইসিটি ব্যবহারে ঝুঁকি ও সতর্কতা অবলম্বনের পন্থা",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "application",
+      "stimulus": {
+        "text": "ষষ্ঠ শ্রেণিতে ওঠার পর জারিফকে তার বাবা একটা কম্পিউটার কিনে দেন। কম্পিউটার পেয়ে জারিফ মাঠে বন্ধুদের সাথে খেলাধুলা করা ছেড়ে দেয়।",
+        "images": []
+      }
+    },
+    {
+      "id": "c6-ict-03-mcq-0136",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "shared-stimulus",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "ষষ্ঠ শ্রেণিতে ওঠার পর জারিফকে তার বাবা একটা কম্পিউটার কিনে দেন। কম্পিউটার পেয়ে জারিফ মাঠে বন্ধুদের সাথে খেলাধুলা করা ছেড়ে দেয়।\nজারিফের অবসর সময় কাটানোর ক্ষেত্রে ব্যবহৃত প্রযুক্তিটি—\ni. তাকে বুদ্ধিমান করে তুলবে\nii. তাকে অসামাজিক করে তুলবে\niii. তাকে শারীরিক ও মানসিকভাবে অসুস্থ করে তুলবে\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৪ ও ৫ : আইসিটি ব্যবহারে ঝুঁকি ও সতর্কতা অবলম্বনের পন্থা",
+      "review": {
+        "status": "ok"
+      },
+      "cognitiveLevel": "higher",
+      "statements": [
+        "i. তাকে বুদ্ধিমান করে তুলবে",
+        "ii. তাকে অসামাজিক করে তুলবে",
+        "iii. তাকে শারীরিক ও মানসিকভাবে অসুস্থ করে তুলবে"
+      ],
+      "stimulus": {
+        "text": "ষষ্ঠ শ্রেণিতে ওঠার পর জারিফকে তার বাবা একটা কম্পিউটার কিনে দেন। কম্পিউটার পেয়ে জারিফ মাঠে বন্ধুদের সাথে খেলাধুলা করা ছেড়ে দেয়।",
+        "images": []
+      }
+    },
+    {
+      "id": "c6-ict-03-mcq-0137",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "shared-stimulus",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "মাহিমা ঘুম থেকে উঠেই টেলিভিশনে কার্টুন দেখতে শুরু করে। এ সময় সে বাবা-মাকে বিরক্ত করে না বলে বাবা মাও বেশ খুশি। [ভোলা সরকারি উচ্চ বিদ্যালয়]\nমাহিমার কার্টুন দেখাকে বলা যায়–",
+      "options": {
+        "ক": "সময় কাটানো",
+        "খ": "প্রয়োজন মেটানো",
+        "গ": "কার্টুনের প্রতি আসক্তি",
+        "ঘ": "আনন্দ উপভোগ করা"
+      },
+      "answer": "গ",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৪ ও ৫ : আইসিটি ব্যবহারে ঝুঁকি ও সতর্কতা অবলম্বনের পন্থা",
+      "review": {
+        "status": "ok"
+      },
+      "stimulus": {
+        "text": "মাহিমা ঘুম থেকে উঠেই টেলিভিশনে কার্টুন দেখতে শুরু করে। এ সময় সে বাবা-মাকে বিরক্ত করে না বলে বাবা মাও বেশ খুশি। [ভোলা সরকারি উচ্চ বিদ্যালয়]",
+        "images": []
+      }
+    },
+    {
+      "id": "c6-ict-03-mcq-0138",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "mcq",
+      "subtype": "shared-stimulus",
+      "tags": [
+        "ict"
+      ],
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 1,
+      "text": "মাহিমা ঘুম থেকে উঠেই টেলিভিশনে কার্টুন দেখতে শুরু করে। এ সময় সে বাবা-মাকে বিরক্ত করে না বলে বাবা মাও বেশ খুশি। [ভোলা সরকারি উচ্চ বিদ্যালয়]\nমাহিমার প্রতি বাবা মার আচরণে সে–\ni. অসামাজিক হয়ে উঠতে পারে\nii. মানসিকভাবে অসুস্থ হয়ে উঠতে পারে\niii. সৃজনশীল মানুষ হিসেবে গড়ে উঠতে পারে\nনিচের কোনটি সঠিক?",
+      "options": {
+        "ক": "i ও ii",
+        "খ": "i ও iii",
+        "গ": "ii ও iii",
+        "ঘ": "i, ii ও iii"
+      },
+      "answer": "ক",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার — পাঠ ৪ ও ৫ : আইসিটি ব্যবহারে ঝুঁকি ও সতর্কতা অবলম্বনের পন্থা",
+      "review": {
+        "status": "ok"
+      },
+      "statements": [
+        "i. অসামাজিক হয়ে উঠতে পারে",
+        "ii. মানসিকভাবে অসুস্থ হয়ে উঠতে পারে",
+        "iii. সৃজনশীল মানুষ হিসেবে গড়ে উঠতে পারে"
+      ],
+      "stimulus": {
+        "text": "মাহিমা ঘুম থেকে উঠেই টেলিভিশনে কার্টুন দেখতে শুরু করে। এ সময় সে বাবা-মাকে বিরক্ত করে না বলে বাবা মাও বেশ খুশি। [ভোলা সরকারি উচ্চ বিদ্যালয়]",
+        "images": []
+      }
+    },
+    {
+      "id": "c6-ict-03-short-o0001",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "onudhabon",
+      "tags": [
+        "ict"
+      ],
+      "cognitiveLevel": "comprehension",
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 2,
+      "text": "তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার কেন গুরুত্বপূর্ণ?",
+      "modelAnswer": "তথ্য ও যোগাযোগ প্রযুক্তির যন্ত্রপাতি, যেমন কম্পিউটার, মডেম বা প্রিন্টার সঠিক ও নিরাপদভাবে ব্যবহার করা খুব গুরুত্বপূর্ণ। ভুলভাবে ব্যবহারের কারণে বৈদ্যুতিক শক বা যন্ত্রপাতি নষ্ট হওয়ার ঝুঁকি থাকে। বৈদ্যুতিক শক শরীরের মস্তিষ্কের সংকেতকে বাধাগ্রস্ত করতে পারে, যা- হাত-পা নাড়ানো বা হৃৎপিন্ডের স্পন্দন বন্ধ করার মতো গুরুতর সমস্যার সৃষ্টি করতে পারে। তাই সঠিক সকেটে প্লাগ দেওয়া, খোলা তার স্পর্শ না করা এবং বৈদ্যুতিক সংযোগে সতর্ক থাকা জরুরি।",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-short-o0002",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "onudhabon",
+      "tags": [
+        "ict"
+      ],
+      "cognitiveLevel": "comprehension",
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 2,
+      "text": "কম্পিউটার ব্যবহারের সময় তাপমাত্রা নিয়ে কী সতর্কতা নিতে হবে?",
+      "modelAnswer": "কম্পিউটারের প্রসেসর ও মাদারবোর্ড অনেক ভাপ উৎপন্ন করে। তাই কম্পিউটারের ভেতরে ফ্যান লাগানো হয়, যা বাইরের ঠান্ডা বাতাস টেনে এনে ভেতরের গরম বাতাস বের করে দেয়। কম্পিউটার ব্যবহারের সময় নিশ্চিত করতে হবে যেন ফ্যানের বাতাস প্রবেশ ও নির্গমনের পথ বন্ধ না হয়। ফ্যান ঠিকভাবে কাজ না করলে কম্পিউটার তাপজনিত সমস্যায় পড়তে পারে।",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-short-o0003",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "onudhabon",
+      "tags": [
+        "ict"
+      ],
+      "cognitiveLevel": "comprehension",
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 2,
+      "text": "বৈদ্যুতিক সংযোগে কী কী সতর্কতা মেনে চলতে হবে?",
+      "modelAnswer": "বৈদ্যুতিক সংযোগ সব সময় সঠিক সকেটে দিতে হবে। কখনোই খোলা তারের প্লাস্টিক সরিয়ে প্লাগে ঢুকিয়ে বিদ্যুৎ সংযোগ দেওয়া উচিত নয়। যদি খোলা তারে বিদ্যুৎ সংযোগ দেওয়া হয়, তাহলে ভয়ানক বৈদ্যুতিক শকের শিকার হওয়ার ঝুঁকি থাকে। তাই বৈদ্যুতিক সংযোগে সতর্ক থাকা অত্যন্ত জরুরি এবং কারও ভুল দেখলে তাৎক্ষণিক বাধা দেওয়া উচিত।",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-short-o0004",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "onudhabon",
+      "tags": [
+        "ict"
+      ],
+      "cognitiveLevel": "comprehension",
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 2,
+      "text": "কম্পিউটার দীর্ঘস্থায়ী রাখতে কী কী বিষয় খেয়াল রাখা প্রয়োজন।",
+      "modelAnswer": "কম্পিউটার দীর্ঘস্থায়ী রাখতে সঠিক তাপ নিয়ন্ত্রণ ও বিদ্যুৎ সংযোগ নিশ্চিত করতে হবে। কম্পিউটারের ভেতরের তাপমাত্রা নিয়ন্ত্রণে প্রসেসরের ওপর লাগানো ফ্যানের বায়ু চলাচল বাধাহীন রাখতে হবে। বিদ্যুৎ সংযোগে সঠিক সকেট ও প্লাগ ব্যবহার করতে হবে। কোনোভাবেই খোলা তারে সংযোগ দেওয়া উচিত নয়। এসব সতর্কতা মেনে চললে কম্পিউটার দীর্ঘদিন ভালোভাবে কাজ করবে।",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-short-o0005",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "onudhabon",
+      "tags": [
+        "ict"
+      ],
+      "cognitiveLevel": "comprehension",
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 2,
+      "text": "বাড়িতে কী করে গ্লাস ক্লিনার তৈরি করা যায়?",
+      "modelAnswer": "এক গ্লাস পানিতে এক চামচ ভিনেগার দিয়ে সেটাকে গ্লাস ক্লিনার হিসেবে ব্যবহার করা যায়। নরম সুতি কাপড়ে এই গ্লাস ক্লিনার লাগিয়ে মনিটর বা অন্যান্য গ্লাস পরিষ্কার করা যায়।",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-short-o0006",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "onudhabon",
+      "tags": [
+        "ict"
+      ],
+      "cognitiveLevel": "comprehension",
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 2,
+      "text": "এলসিডি বা এলইডি মনিটর পরিষ্কার করা উচিত নয় কেন?",
+      "modelAnswer": "এলসিডি বা এলইডি মনিটরের পৃষ্ঠদেশ কাচ নয়, তাই পরিষ্কার করার সময় দাগ পড়ে যেতে পারে। ঘষাঘষি করলে পিক্সেলগুলোও ক্ষতিগ্রস্ত হতে পারে। তাই এ ধরনের মনিটর পরিষ্কার করার চেষ্টা না করাই ভালো।",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-short-o0007",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "onudhabon",
+      "tags": [
+        "ict"
+      ],
+      "cognitiveLevel": "comprehension",
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 2,
+      "text": "সিআরটি মনিটর সঠিকভাবে পরিষ্কার করার প্রক্রিয়া কী?",
+      "modelAnswer": "সিআরটি মনিটরে ধুলাবালি পড়ে অপরিষ্কার হলে প্রথমে নরম সুতি কাপড় দিয়ে মুছে সেটা পরিষ্কার করা যায়। প্রয়োজনে নরম সুতি কাপড়টিতে একটু গ্লাস ক্লিনার ব্যবহার করতে হবে। যদি গ্লাস ক্লিনার না থাকে তাহলে এক গ্লাস পানিতে এক চামচ ভিনেগার দিয়ে সেটাকে গ্লাস ক্লিনার হিসেবে ব্যবহার করতে হবে। তবে পরিষ্কার করার আগে কম্পিউটার বন্ধ করে তার বৈদ্যুতিক সংযোগ বিচ্ছিন্ন করা উচিত।",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-short-o0008",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "onudhabon",
+      "tags": [
+        "ict"
+      ],
+      "cognitiveLevel": "comprehension",
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 2,
+      "text": "পানি বা যেকোনো পানীয় কম্পিউটারে ঢুকে গেলে কি করতে হবে?",
+      "modelAnswer": "পানি বা অন্যান্য পানীয় বিদ্যুৎ পরিবাহী, কম্পিউটারের ভিতর সেটা ঢুকে গেলে বৈদ্যুতিক সার্কিটগুলো শর্ট সার্কিট হতে পারে। এরকম কিছু হলে সাথে সাথে কম্পিউটার বন্ধ করে দীর্ঘ সময় একটা ফ্যানের নিচে রেখে অপেক্ষা করতে হবে যেন পানিটুকু শুকিয়ে যায়।",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-short-o0009",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "onudhabon",
+      "tags": [
+        "ict"
+      ],
+      "cognitiveLevel": "comprehension",
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 2,
+      "text": "কম্পিউটারের কাছে পানি বা অন্যান্য তরল রাখা কেন ক্ষতিকর?",
+      "modelAnswer": "কম্পিউটারের কাছে পানি, কোনো ধরনের ড্রিংক বা অন্যান্য তরল রাখলে তা দুর্ঘটনাক্রমে পড়ে যেতে পারে। তরল বিদ্যুৎ পরিবাহী হওয়ায় এটি কম্পিউটারের ভেতরে ঢুকে বৈদ্যুতিক সার্কিট শর্ট সার্কিট ঘটাতে পারে। ফলে কম্পিউটার নষ্ট হতে পারে। যদি তরল পড়ে যায়, তাহলে সাথে সাথে কম্পিউটার বন্ধ করে দীর্ঘক্ষণ ফ্যানের নিচে রেখে শুকিয়ে নেওয়া উচিত।",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-short-o0010",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "onudhabon",
+      "tags": [
+        "ict"
+      ],
+      "cognitiveLevel": "comprehension",
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 2,
+      "text": "কম্পিউটারে ধুলাবালি জমলে কী ক্ষতি হয়?",
+      "modelAnswer": "কম্পিউটারের ফ্যান বাতাস টানার সময় ধুলাবালি টেনে আনতে পারে। এতে বাতাস ঢোকার ও বের হওয়ার পথ বন্ধ হয়ে গেলে কম্পিউটার অতিরিক্ত গরম হতে পারে। তাই ধুলাবালি জমলে তা পরিষ্কার করা জরুরি।",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-short-o0011",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "onudhabon",
+      "tags": [
+        "ict"
+      ],
+      "cognitiveLevel": "comprehension",
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 2,
+      "text": "কী-বোর্ড পরিষ্কার করার জন্য কী কী পদক্ষেপ নেওয়া উচিত?",
+      "modelAnswer": "কী-বোর্ড পরিষ্কার করতে শুকনো নরম সুতি কাপড় দিয়ে কীগুলো মুছতে হয়। কী-এর চারপাশ পরিষ্কার করতে কটন বাড ব্যবহার করা যায়। পরে কী-বোর্ড উল্টো করে হালকা ঝাকি দিলে ভেতরের ধূলাবালি বের হয়ে যায়। নিয়মিত পরিষ্কার করলে কী-বোর্ড রোগজীবাণুমুক্ত থাকে।",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-short-o0012",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "onudhabon",
+      "tags": [
+        "ict"
+      ],
+      "cognitiveLevel": "comprehension",
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 2,
+      "text": "অপটিক্যাল মাউস ঠিকমতো কাজ না করলে কী করতে হবে?",
+      "modelAnswer": "অপটিক্যাল মাউসের লেন্স পরিষ্কার না থাকলে তা ঠিকভাবে কাজ করে না। মাউস খুলে উল্টো করে যেখানে ময়লা জমেছে তা কটন বাড দিয়ে পরিষ্কার করা উচিত। পরে নরম সুতি কাপড় দিয়ে মুছে নিতে হয়। পরিষ্কার করার সময় মাউসটি কম্পিউটার থেকে বিচ্ছিন্ন করা উচিত।",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-short-o0013",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "onudhabon",
+      "tags": [
+        "ict"
+      ],
+      "cognitiveLevel": "comprehension",
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 2,
+      "text": "কম্পিউটার ভাইরাস কী? বুঝিয়ে লেখ।",
+      "modelAnswer": "কম্পিউটার ভাইরাস হলো এক ধরনের ক্ষতিকারক প্রোগ্রাম যা স্বয়ংক্রিয়ভাবে নির্বাহ হয়। এই ধরনের প্রোগ্রামের কারণে কম্পিউটার ঠিকভাবে কাজ করতে পারে না। এটি সাধারণত নেটওয়ার্ক এর মাধ্যমে এক কম্পিউটার থেকে আরও অনেক কম্পিউটারে ছড়িয়ে পড়তে পারে।",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-short-o0014",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "onudhabon",
+      "tags": [
+        "ict"
+      ],
+      "cognitiveLevel": "comprehension",
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 2,
+      "text": "কম্পিউটার ভাইরাস কীভাবে কাজ করে?",
+      "modelAnswer": "কম্পিউটার ভাইরাস একটি ছোট প্রোগ্রাম, যা কম্পিউটারের স্বাভাবিক কার্যক্রমে বাধা সৃষ্টি করে। এটি একটি কম্পিউটারে প্রবেশ করে বংশবৃদ্ধি করে এবং নেটওয়ার্ক বা তথ্য কপি করার মাধ্যমে অন্য কম্পিউটারে ছড়িয়ে পড়ে। ভাইরাস ব্যবহারকারীর অজান্তে কম্পিউটারে ঢুকে ডেটা নষ্ট করা, প্রোগ্রাম কাজ না করা বা সিস্টেম ধীরগতির মতো সমস্যার সৃষ্টি করে।",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-short-o0015",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "onudhabon",
+      "tags": [
+        "ict"
+      ],
+      "cognitiveLevel": "comprehension",
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 2,
+      "text": "কম্পিউটার ভাইরাস ছড়ানোর প্রধান মাধ্যমগুলো কী কী?",
+      "modelAnswer": "কম্পিউটার ভাইরাস প্রধানত সিডি, পেনড্রাইভ, ই-মেইল বা ফাইল শেয়ারিংয়ের মাধ্যমে ছড়ায়। নেটওয়ার্ক ব্যবহার করে ভাইরাস দ্রুত ছড়িয়ে পড়তে পারে। অন্য কোনো কম্পিউটার থেকে কোনো ফাইল বা সফটওয়্যার কপি করার সময় সতর্ক না থাকলে ভাইরাস ছড়ানোর ঝুঁকি বাড়ে।",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-short-o0016",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "onudhabon",
+      "tags": [
+        "ict"
+      ],
+      "cognitiveLevel": "comprehension",
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 2,
+      "text": "কম্পিউটার ভাইরাসের বৈশিষ্ট্যগুলো লিখ।",
+      "modelAnswer": "কম্পিউটার ভাইরাসের বৈশিষ্ট্যগুলো হলো—\n১. ভাইরাস এক কম্পিউটার থেকে অন্য কম্পিউটারে ছড়িয়ে পড়তে পারে।\n২. কম্পিউটারে কোনো ভাইরাস ঢুকতে পারলে অসংখ্য ভাইরাসে পরিণত হয়।\n৩. ভাইরাস সবার অজান্তে একটি কম্পিউটারে বাসা বাঁধে।",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-short-o0017",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "onudhabon",
+      "tags": [
+        "ict"
+      ],
+      "cognitiveLevel": "comprehension",
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 2,
+      "text": "কম্পিউটার ভাইরাস থেকে রক্ষা পাওয়ার উপায় কী?",
+      "modelAnswer": "কম্পিউটার ভাইরাস থেকে রক্ষা পেতে এন্টিভাইরাস প্রোগ্রাম ব্যবহার করা প্রয়োজন। নিয়মিত এন্টিভাইরাস প্রোগ্রাম আপডেট করা উচিত, কারণ নতুন ভাইরাস প্রতিনিয়ত তৈরি হয়। এছাড়া মুক্ত সফটওয়্যার বা ওপেন সোর্স অপারেটিং সিস্টেম ব্যবহার করলে ভাইরাসের ঝুঁকি কমে যায়।",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-short-o0018",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "onudhabon",
+      "tags": [
+        "ict"
+      ],
+      "cognitiveLevel": "comprehension",
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 2,
+      "text": "মুক্ত সফটওয়্যার ভাইরাস থেকে রক্ষা করতে কীভাবে সাহায্য করে?",
+      "modelAnswer": "মুক্ত সফটওয়্যার বা ওপেন সোর্স অপারেটিং সিস্টেম সাধারণত ভাইরাসের আক্রমণ থেকে নিরাপদ থাকে, কারণ এগুলোর জন্য ভাইরাস তৈরি করা হয় না। মুক্ত সফটওয়্যার ব্যবহার করলে এন্টিভাইরাস প্রোগ্রামে অতিরিক্ত খরচ করতে হয় না এবং ভাইরাসজনিত সমস্যার সম্ভাবনা কম থাকে।",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-short-o0019",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "onudhabon",
+      "tags": [
+        "ict"
+      ],
+      "cognitiveLevel": "comprehension",
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 2,
+      "text": "অ্যান্টিভাইরাস ব্যবহার কেন গুরুত্বপূর্ণ?",
+      "modelAnswer": "অ্যান্টিভাইরাস ব্যবহার গুরুত্বপূর্ণ কারণ এটি কম্পিউটারকে ভাইরাস এবং অন্যান্য ক্ষতিকারক প্রোগ্রামের আক্রমণ থেকে রক্ষা করে। অ্যান্টিভাইরাস নিয়মিত স্ক্যান করে সন্দেহজনক ফাইল শনাক্ত ও মুছে ফেলে। এটি অনলাইনে ব্রাউজিং এবং ডাউনলোডের সময়ও সুরক্ষা দেয়। অ্যান্টিভাইরাস ব্যবহার করলে কম্পিউটারের কার্যক্ষমতা স্বাভাবিক থাকে এবং গুরুত্বপূর্ণ ডেটা নিরাপদ থাকে।",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-short-o0020",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "onudhabon",
+      "tags": [
+        "ict"
+      ],
+      "cognitiveLevel": "comprehension",
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 2,
+      "text": "কেন কম্পিউটার ব্যবহারে বুদ্ধিমত্তার প্রয়োজন?",
+      "modelAnswer": "কম্পিউটার আমাদের দৈনন্দিন কাজে সাহায্য করার জন্য তৈরি হয়েছে। তবে এটি ব্যবহার করতে বুদ্ধিমত্তার প্রয়োজন, কারণ অতিরিক্ত বা ভুল ব্যবহার ক্ষতির কারণ হতে পারে। উদাহরণস্বরূপ, ছোট বাচ্চারা মাঠে খেলার পরিবর্তে অতিরিক্ত কম্পিউটার গেমে আসক্ত হলে শারীরিক ও মানসিক সমস্যায় ভুগতে পারে। তাই কম্পিউটারের সঠিক ব্যবহার সম্পর্কে সচেতন হওয়া প্রয়োজন।",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-short-o0021",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "onudhabon",
+      "tags": [
+        "ict"
+      ],
+      "cognitiveLevel": "comprehension",
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 2,
+      "text": "অতিরিক্ত কম্পিউটার ব্যবহারের ফলে কী ধরনের শারীরিক সমস্যা হতে পারে?",
+      "modelAnswer": "অতিরিক্ত কম্পিউটার ব্যবহারের ফলে পিঠে ব্যথা, কোমরে ব্যথা, আঙুলে ব্যথা এবং চোখের সমস্যার মতো শারীরিক সমস্যা দেখা দিতে পারে। দীর্ঘক্ষণ কম্পিউটারের সামনে বসে থাকার কারণে শরীরের স্বাভাবিক কার্যক্রম ব্যাহত হয়। এমনকি এতে করে মানসিক ভারসাম্যহীন হওয়ার সম্ভাবনা দেখা দেয়।",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-short-o0022",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "onudhabon",
+      "tags": [
+        "ict"
+      ],
+      "cognitiveLevel": "comprehension",
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 2,
+      "text": "কীভাবে প্রযুক্তি আমাদের সামাজিক সম্পর্ককে প্রভাবিত করতে পারে?",
+      "modelAnswer": "তথ্য ও যোগাযোগ প্রযুক্তি সহজে সামাজিক যোগাযোগের সুযোগ তৈরি করেছে। তবে অতিরিক্ত ব্যবহার অনেক সময় মানুষকে প্রকৃত সামাজিক সম্পর্ক থেকে দূরে সরিয়ে দেয়। তরুণরা ভার্চুয়াল সম্পর্ককে সত্যিকারের সামাজিক সম্পর্ক মনে করতে পারে। ফলে তারা প্রকৃত সামাজিক যোগাযোগ ও মানুষের সাথে স্বাভাবিক মেলামেশার অভ্যাস হারিয়ে অসামাজিক হয়ে উঠতে পারে।",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "id": "c6-ict-03-short-o0023",
+      "class": 6,
+      "subject": "ict",
+      "chapter": "ch-03",
+      "type": "onudhabon",
+      "tags": [
+        "ict"
+      ],
+      "cognitiveLevel": "comprehension",
+      "difficulty": "unrated",
+      "difficultySource": null,
+      "marks": 2,
+      "text": "তথ্য ও যোগাযোগ প্রযুক্তি ব্যবহারে আমাদের কী বিষয়ে সচেতন হওয়া উচিত?",
+      "modelAnswer": "তথ্য ও যোগাযোগ প্রযুক্তি আমাদের জন্য উপকারী হলেও এটি ব্যবহারে সচেতন হতে হবে। এটি যেন আমাদের ক্ষতি না করে, সে ব্যাপারে সতর্ক থাকা জরুরি। প্রযুক্তিকে নিয়ন্ত্রণে রেখে সঠিক কাজে ব্যবহার করতে হবে। মনে রাখতে হবে, প্রযুক্তি আমাদের ব্যবহার না করে, বরং আমরা যেন প্রযুক্তিকে নিয়ন্ত্রণ করি।",
+      "explanation": "",
+      "source": "ষষ্ঠ শ্রেণি তথ্য ও যোগাযোগ প্রযুক্তি — তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+      "review": {
+        "status": "ok"
+      }
+    }
+  ]
+}

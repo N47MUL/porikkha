@@ -359,6 +359,42 @@
               "file": "data/questions/class-6/islam/ch-05.json"
             }
           ]
+        },
+        {
+          "id": "ict",
+          "name": "তথ্য ও যোগাযোগ প্রযুক্তি",
+          "pattern": "data/patterns/class-6-ict.json",
+          "questionTypes": {
+            "mcq": "বহুনির্বাচনি",
+            "onudhabon": "অনুধাবনমূলক"
+          },
+          "chapters": [
+            {
+              "id": "ch-01",
+              "name": "তথ্য ও যোগাযোগ প্রযুক্তি পরিচিতি",
+              "file": "data/questions/class-6/ict/ch-01.json"
+            },
+            {
+              "id": "ch-02",
+              "name": "তথ্য ও যোগাযোগ প্রযুক্তি সংশ্লিষ্ট যন্ত্রপাতি",
+              "file": "data/questions/class-6/ict/ch-02.json"
+            },
+            {
+              "id": "ch-03",
+              "name": "তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার",
+              "file": "data/questions/class-6/ict/ch-03.json"
+            },
+            {
+              "id": "ch-04",
+              "name": "ওয়ার্ড প্রসেসিং",
+              "file": "data/questions/class-6/ict/ch-04.json"
+            },
+            {
+              "id": "ch-05",
+              "name": "ইন্টারনেট পরিচিতি",
+              "file": "data/questions/class-6/ict/ch-05.json"
+            }
+          ]
         }
       ]
     },

@@ -1,0 +1,35 @@
+{
+  "patternId": "class-6-ict-v1",
+  "class": 6,
+  "subject": "ict",
+  "title": "ষষ্ঠ শ্রেণি — তথ্য ও যোগাযোগ প্রযুক্তি",
+  "fullMarks": 50,
+  "durationMinutes": null,
+  "source": "এনসিটিবি প্রচলিত নম্বর বিভাজন (বহুনির্বাচনি ২৫ + সংক্ষিপ্ত/রচনামূলক ২৫)",
+  "note": "rules ক্ষেত্রটি শুধু নোট; ইঞ্জিন এখনো যাচাই করে না।",
+  "sections": [
+    {
+      "key": "objective",
+      "heading": "ক-বিভাগ: বহুনির্বাচনি",
+      "questionType": "mcq",
+      "count": 25,
+      "marksEach": 1,
+      "instructions": "সঠিক উত্তরটি বেছে নাও।",
+      "rules": [
+        "মোট ২৫টি বহুনির্বাচনি প্রশ্ন, প্রতিটি ১ নম্বর"
+      ]
+    },
+    {
+      "key": "short",
+      "heading": "খ-বিভাগ: সংক্ষিপ্ত / অনুধাবনমূলক প্রশ্ন",
+      "questionType": "onudhabon",
+      "count": 10,
+      "attempt": 5,
+      "marksEach": 5,
+      "instructions": "যেকোনো ৫টি প্রশ্নের উত্তর দাও।",
+      "rules": [
+        "সংক্ষিপ্ত/অনুধাবনমূলক প্রশ্ন ব্যাংক থেকে প্রশ্ন নির্বাচন"
+      ]
+    }
+  ]
+}

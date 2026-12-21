@@ -1,0 +1,129 @@
+{
+  "patternId": "class-6-english-1-v1",
+  "class": 6,
+  "subject": "english-1",
+  "title": "Class 6 — English 1st Paper",
+  "fullMarks": 100,
+  "durationMinutes": 180,
+  "source": "ব্যবহারকারীর প্রদত্ত ১০০ নম্বরের প্রশ্ন বিভাজন (Reading 70 + Writing 30)",
+  "note": "rules ক্ষেত্রটি শুধু নোট; ইঞ্জিন এখনো যাচাই করে না।",
+  "sections": [
+    {
+      "key": "seen-mcq",
+      "heading": "1. MCQ (Seen Passage 1)",
+      "questionType": "seen-mcq",
+      "count": 1,
+      "attempt": 1,
+      "marksEach": 7,
+      "instructions": "Choose the correct answer from the alternatives. (1 × 7 = 7)"
+    },
+    {
+      "key": "seen-qa",
+      "heading": "2. Answering Questions (Seen Passage 1)",
+      "questionType": "seen-qa",
+      "count": 1,
+      "attempt": 1,
+      "marksEach": 10,
+      "instructions": "Answer the following questions from the passage. (2 × 5 = 10)"
+    },
+    {
+      "key": "gap-fill",
+      "heading": "3. Gap Filling (Seen Passage 2)",
+      "questionType": "gap-fill",
+      "count": 1,
+      "attempt": 1,
+      "marksEach": 5,
+      "instructions": "Fill in each gap with a suitable word based on the passage. (1 × 5 = 5)"
+    },
+    {
+      "key": "vocabulary",
+      "heading": "4. Vocabulary — Synonyms & Antonyms (Seen Passage 2)",
+      "questionType": "vocabulary",
+      "count": 1,
+      "attempt": 1,
+      "marksEach": 5,
+      "instructions": "Write the synonyms or antonyms of the words as directed. (1 × 5 = 5)"
+    },
+    {
+      "key": "info-transfer",
+      "heading": "5. Information Transfer (Unseen Passage)",
+      "questionType": "info-transfer",
+      "count": 1,
+      "attempt": 1,
+      "marksEach": 5,
+      "instructions": "Complete the table with the information given in the passage. (1 × 5 = 5)"
+    },
+    {
+      "key": "true-false",
+      "heading": "6. True / False (Unseen Passage)",
+      "questionType": "true-false",
+      "count": 1,
+      "attempt": 1,
+      "marksEach": 5,
+      "instructions": "Read the statements and write True or False (with correct answer if false). (1 × 5 = 5)"
+    },
+    {
+      "key": "summary",
+      "heading": "7. Writing Summary (Unseen Passage)",
+      "questionType": "summary",
+      "count": 1,
+      "attempt": 1,
+      "marksEach": 10,
+      "instructions": "Summarize the passage in your own words. (10)"
+    },
+    {
+      "key": "matching",
+      "heading": "8. Column Matching",
+      "questionType": "matching",
+      "count": 1,
+      "attempt": 1,
+      "marksEach": 5,
+      "instructions": "Match the phrases in Column A with Column B to make complete sentences. (1 × 5 = 5)"
+    },
+    {
+      "key": "rearrange",
+      "heading": "9. Re-arranging Sentences",
+      "questionType": "rearrange",
+      "count": 1,
+      "attempt": 1,
+      "marksEach": 8,
+      "instructions": "Rearrange the following sentences in correct order. (1 × 8 = 8)"
+    },
+    {
+      "key": "poem-qa",
+      "heading": "10. Questions from Poems",
+      "questionType": "poem-qa",
+      "count": 1,
+      "attempt": 1,
+      "marksEach": 10,
+      "instructions": "Answer any five out of eight questions from the poem. (2 × 5 = 10)"
+    },
+    {
+      "key": "story",
+      "heading": "11. Completing Stories",
+      "questionType": "story",
+      "count": 1,
+      "attempt": 1,
+      "marksEach": 10,
+      "instructions": "Complete the following story and give a suitable title. (10)"
+    },
+    {
+      "key": "paragraph",
+      "heading": "12. Writing Paragraph",
+      "questionType": "paragraph",
+      "count": 1,
+      "attempt": 1,
+      "marksEach": 10,
+      "instructions": "Write a paragraph in about 120 words. (10)"
+    },
+    {
+      "key": "dialogue",
+      "heading": "13. Writing Dialogue",
+      "questionType": "dialogue",
+      "count": 1,
+      "attempt": 1,
+      "marksEach": 10,
+      "instructions": "Write a dialogue on the given topic. (10)"
+    }
+  ]
+}

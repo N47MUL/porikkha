@@ -717,6 +717,73 @@
               "file": "data/questions/class-6/english-2/ch-08.json"
             }
           ]
+        },
+        {
+          "id": "english-1",
+          "name": "English 1st Paper",
+          "pattern": "data/patterns/class-6-english-1.json",
+          "questionTypes": {
+            "seen-mcq": "Seen MCQ",
+            "seen-qa": "Seen Q&A",
+            "gap-fill": "Gap Filling",
+            "vocabulary": "Vocabulary",
+            "info-transfer": "Information Transfer",
+            "true-false": "True / False",
+            "summary": "Summary",
+            "matching": "Matching",
+            "rearrange": "Re-arrange",
+            "poem-qa": "Poem Q&A",
+            "story": "Completing Story",
+            "paragraph": "Paragraph",
+            "dialogue": "Dialogue"
+          },
+          "chapters": [
+            {
+              "id": "ch-01",
+              "name": "Seen Passage 1 — MCQ & Questions",
+              "file": "data/questions/class-6/english-1/ch-01.json"
+            },
+            {
+              "id": "ch-02",
+              "name": "Seen Passage 2 — Gap Filling & Vocabulary",
+              "file": "data/questions/class-6/english-1/ch-02.json"
+            },
+            {
+              "id": "ch-03",
+              "name": "Unseen Passage — Info, True/False & Summary",
+              "file": "data/questions/class-6/english-1/ch-03.json"
+            },
+            {
+              "id": "ch-04",
+              "name": "Column Matching",
+              "file": "data/questions/class-6/english-1/ch-04.json"
+            },
+            {
+              "id": "ch-05",
+              "name": "Re-arranging Sentences",
+              "file": "data/questions/class-6/english-1/ch-05.json"
+            },
+            {
+              "id": "ch-06",
+              "name": "Questions from Poems",
+              "file": "data/questions/class-6/english-1/ch-06.json"
+            },
+            {
+              "id": "ch-07",
+              "name": "Completing Stories",
+              "file": "data/questions/class-6/english-1/ch-07.json"
+            },
+            {
+              "id": "ch-08",
+              "name": "Writing Paragraph",
+              "file": "data/questions/class-6/english-1/ch-08.json"
+            },
+            {
+              "id": "ch-09",
+              "name": "Writing Dialogue",
+              "file": "data/questions/class-6/english-1/ch-09.json"
+            }
+          ]
         }
       ]
     },

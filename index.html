@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" type="image/svg+xml" href="assets/logos/favicon.svg"><title>হোম — পরীক্ষা</title>
-<link rel="stylesheet" href="assets/vendor/katex/katex.min.css"><link rel="stylesheet" href="assets/css/base.css?v=khata5">
+<link rel="stylesheet" href="assets/vendor/katex/katex.min.css"><link rel="stylesheet" href="assets/css/base.css?v=khata6">
 </head><body>
 <main><div class="wrap">
 
@@ -59,22 +59,22 @@
   </a>
 </div>
 
-<div class="sec-title">
-  <h2 data-en="🎒 Class 6 Subjects">🎒 ষষ্ঠ শ্রেণির বিষয়সমূহ</h2>
-  <a href="student.html" class="small" style="font-weight:700;text-decoration:none" data-en="See all →">সব দেখো →</a>
+<div class="how-strip">
+  <div class="how-card"><span class="how-num">১</span><div><b data-en="Pick your topic">বিষয় ও অধ্যায় বাছো</b><span data-en="Choose class, subject & exact chapters.">শ্রেণি, বিষয় ও পছন্দের অধ্যায় বেছে নাও।</span></div></div>
+  <div class="how-card"><span class="how-num">২</span><div><b data-en="Take a live exam">সময় ধরে পরীক্ষা দাও</b><span data-en="All questions on one page + flashcard mode.">সব প্রশ্ন এক পেজে বা ফ্ল্যাশকার্ড মোডে!</span></div></div>
+  <div class="how-card"><span class="how-num">৩</span><div><b data-en="Instant score & key">সাথে সাথে ফল ও উত্তর</b><span data-en="Auto-marked MCQs, model answers & confetti!">অটো-মার্কিং, আদর্শ উত্তর ও কনফেটি!</span></div></div>
 </div>
-<div class="subj-grid">
-  <a class="subj-card" href="student.html" style="--sc:#0284c7"><div class="subj-emoji">📖</div><b data-en="Bangla 1st">বাংলা ১ম পত্র</b><span data-en="28 chapters">২৮টি অধ্যায়</span></a>
-  <a class="subj-card" href="student.html" style="--sc:#0ea5e9"><div class="subj-emoji">✍️</div><b data-en="Bangla 2nd">বাংলা ২য় পত্র</b><span data-en="13 chapters">১৩টি অধ্যায়</span></a>
-  <a class="subj-card" href="student.html" style="--sc:#7c3aed"><div class="subj-emoji">🔤</div><b data-en="English 1st">English 1st</b><span data-en="Reading + Writing">Reading + Writing</span></a>
-  <a class="subj-card" href="student.html" style="--sc:#9333ea"><div class="subj-emoji">📘</div><b data-en="English 2nd">English 2nd</b><span data-en="Grammar + Writing">Grammar + Writing</span></a>
-  <a class="subj-card" href="student.html" style="--sc:#f97316"><div class="subj-emoji">📐</div><b data-en="Math">গণিত</b><span data-en="KaTeX · 1,341 Qs">KaTeX · ১,৩৪১ প্রশ্ন</span></a>
-  <a class="subj-card" href="student.html" style="--sc:#16a34a"><div class="subj-emoji">🔬</div><b data-en="Science">বিজ্ঞান</b><span data-en="14 chapters">১৪টি অধ্যায়</span></a>
-  <a class="subj-card" href="student.html" style="--sc:#0d9488"><div class="subj-emoji">🌍</div><b data-en="BGS">বাংলাদেশ ও বিশ্বপরিচয়</b><span data-en="8 chapters">৮টি অধ্যায়</span></a>
-  <a class="subj-card" href="student.html" style="--sc:#15803d"><div class="subj-emoji">🕌</div><b data-en="Islam">ইসলাম ও নৈতিক শিক্ষা</b><span data-en="5 chapters">৫টি অধ্যায়</span></a>
-  <a class="subj-card" href="student.html" style="--sc:#0891b2"><div class="subj-emoji">💻</div><b data-en="ICT">তথ্য ও যোগাযোগ প্রযুক্তি</b><span data-en="5 chapters">৫টি অধ্যায়</span></a>
-  <a class="subj-card" href="student.html" style="--sc:#d97706"><div class="subj-emoji">🪔</div><b data-en="Hinduism">হিন্দুধর্ম</b><span data-en="8 chapters">৮টি অধ্যায়</span></a>
-</div>
+
+<section class="quiz-box" id="miniQuiz">
+  <div class="quiz-head">
+    <span class="quiz-pill" data-en="⚡ Quick Challenge">⚡ আজকের বোনাস কুইজ</span>
+    <span class="spacer"></span>
+    <button class="btn ghost sm" id="mqNext" data-en="Another 🎲">আরেকটা প্রশ্ন 🎲</button>
+  </div>
+  <div class="quiz-q" id="mqQ"></div>
+  <div class="quiz-opts" id="mqOpts"></div>
+  <div class="quiz-msg" id="mqMsg"></div>
+</section>
 
 <div class="sticky-note">
   <h3 data-en="💡 Good to know">💡 জেনে রাখো</h3>
@@ -90,5 +90,44 @@
 <script src="assets/vendor/katex/katex.min.js"></script>
 <script src="assets/js/fx.js?v=khata1"></script>
 <script src="assets/js/i18n.js?v=khata1"></script><script src="assets/js/data-loader.js?v=d02ce9c"></script><script src="assets/js/picker.js?v=d02ce9c"></script><script src="assets/js/pattern-engine.js?v=d02ce9c"></script><script src="assets/js/render.js?v=d02ce9c"></script><script src="assets/js/storage.js?v=d02ce9c"></script><script src="assets/js/marker.js?v=d02ce9c"></script><script src="assets/js/exam-engine.js?v=d02ce9c"></script><script src="assets/js/share.js?v=d02ce9c"></script>
-<script>P.shell("home");</script>
+<script>
+P.shell("home");
+(function () {
+  const QS = [
+    { q: 'ক্ষুদ্রতম মৌলিক সংখ্যা কোনটি?', o: ['১', '২', '৩', '০'], a: 1 },
+    { q: 'সমাজ গঠনের প্রথম ধাপ কোনটি?', o: ['বিদ্যালয়', 'পরিবার', 'বাজার', 'সমিতি'], a: 1 },
+    { q: 'Which one is a noun?', o: ['Happy', 'Quickly', 'Freedom', 'Run'], a: 2 },
+    { q: 'একটি কম্পিউটারের মস্তিষ্ক বলা হয় কাকে?', o: ['RAM', 'CPU', 'Monitor', 'Mouse'], a: 1 },
+    { q: 'মানবদেহের স্বাভাবিক তাপমাত্রা কত?', o: ['৯৬.৬° F', '৯৭.৬° F', '৯৮.৬° F', '৯৯.৬° F'], a: 2 },
+  ];
+  let idx = Math.floor(Math.random() * QS.length);
+  const qEl = P.$('#mqQ'), oEl = P.$('#mqOpts'), mEl = P.$('#mqMsg');
+  function draw() {
+    const it = QS[idx];
+    qEl.textContent = it.q;
+    mEl.textContent = '';
+    oEl.innerHTML = it.o.map((t, i) => `<button class="opt" data-i="${i}"><span class="k">${['ক','খ','গ','ঘ'][i]}.</span><span>${t}</span></button>`).join('');
+  }
+  oEl.onclick = (e) => {
+    const b = e.target.closest('.opt'); if (!b || oEl.dataset.done === '1') return;
+    const pick = +b.dataset.i, ans = QS[idx].a;
+    oEl.dataset.done = '1';
+    oEl.querySelectorAll('.opt').forEach((btn, i) => {
+      if (i === ans) btn.classList.add('right');
+      else if (i === pick) btn.classList.add('wrong');
+    });
+    if (pick === ans) {
+      mEl.style.color = '#15803d';
+      mEl.textContent = P.T('🎉 সাবাশ! একদম সঠিক উত্তর!', '🎉 Awesome! Correct answer!');
+      if (P.sfx) P.sfx.submit();
+      if (P.confetti) P.confetti();
+    } else {
+      mEl.style.color = '#dc2626';
+      mEl.textContent = P.T(`😅 হয়নি! সঠিক উত্তর: ${QS[idx].o[ans]}`, `😅 Not quite! Answer: ${QS[idx].o[ans]}`);
+    }
+  };
+  P.$('#mqNext').onclick = () => { idx = (idx + 1) % QS.length; oEl.dataset.done = ''; draw(); };
+  draw();
+})();
+</script>
 </body></html>

@@ -1,0 +1,24 @@
+{
+  "patternId": "class-6-math-v1",
+  "class": 6,
+  "subject": "math",
+  "title": "ষষ্ঠ শ্রেণি — গণিত",
+  "fullMarks": 70,
+  "durationMinutes": null,
+  "source": "এনসিটিবি প্রচলিত সৃজনশীল নম্বর বিভাজন (ক=২, খ=৪, গ=৪)",
+  "note": "rules ক্ষেত্রটি শুধু নোট; ইঞ্জিন এখনো যাচাই করে না।",
+  "sections": [
+    {
+      "key": "creative",
+      "heading": "ক-বিভাগ: সৃজনশীল প্রশ্ন",
+      "questionType": "cq",
+      "count": 11,
+      "attempt": 7,
+      "marksEach": 10,
+      "instructions": "১১টির মধ্যে যেকোনো ৭টির উত্তর দাও। (ক=২, খ=৪, গ=৪ নম্বর)",
+      "rules": [
+        "প্রতিটি সৃজনশীল প্রশ্নে ক=২, খ=৪, গ=৪, মোট ১০ নম্বর"
+      ]
+    }
+  ]
+}

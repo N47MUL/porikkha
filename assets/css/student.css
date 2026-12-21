@@ -1,11 +1,10 @@
 /* Student-only screens: clean distraction-free exam layout */
 .exam-top{
   position:sticky;top:0;z-index:30;
-  background:rgba(255,255,255,.88);
-  backdrop-filter:blur(14px);
-  -webkit-backdrop-filter:blur(14px);
-  border-bottom:1px solid var(--line);
-  box-shadow:0 2px 12px rgba(15,23,42,.05);
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  -webkit-backdrop-filter:blur(10px);
+  border-bottom:2.5px dashed #38bdf8;
 }
 .exam-top .wrap{display:flex;gap:12px;align-items:center;padding-top:10px;padding-bottom:10px}
 .exam-top h1{font-size:1.06rem;margin:0;color:var(--ink)}

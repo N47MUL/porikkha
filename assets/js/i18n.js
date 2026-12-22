@@ -40,7 +40,7 @@ window.P = window.P || {};
   P.confirm = (title, body, yes, no) => P.dialog(title, body, [{ label: no || P.T('না', 'No'), cls: 'ghost', value: false }, { label: yes || P.T('হ্যাঁ', 'Yes'), value: true }]);
 
   const IC = {
-    home: '🏠', student: '🎒', teacher: '📝', history: '📊', about: 'ℹ️',
+    home: '🏠', practice: '📖', student: '🎒', teacher: '📝', history: '📊', about: 'ℹ️',
     school: '🎓', book: '📚', list: '🗂️', shapes: '🧩', sliders: '⚙️', check: '✅'
   };
   P.icon = (k) => `<span aria-hidden="true">${IC[k] || '•'}</span>`;
@@ -49,6 +49,7 @@ window.P = window.P || {};
     if (mode) document.body.classList.add(mode);
     const nav = [
       ['index.html', 'home', 'হোম', 'Home'],
+      ['practice.html', 'practice', 'অনুশীলন', 'Practice'],
       ['student.html', 'student', 'শিক্ষার্থী', 'Student'],
       ['teacher.html', 'teacher', 'শিক্ষক', 'Teacher'],
       ['history.html', 'history', 'ফলাফল', 'History'],

@@ -39,7 +39,7 @@
         const cnt = (c.subjects || []).length;
         const cc = CLASS_COLORS[idx % CLASS_COLORS.length];
         return `<button class="wiz-class-card ${S.classId == c.id ? 'on' : ''} ${cnt ? '' : 'empty'}" style="--cc:${cc}" data-class="${c.id}">
-          <span class="wiz-class-num">${P.n(c.id)}</span>
+          <span class="wiz-class-num">${P.esc(c.badge || P.n(c.id))}</span>
           <b>${P.esc(c.name)}</b>
           <span class="wiz-class-meta">${cnt ? P.T(`${P.n(cnt)}টি বিষয়`, `${cnt} subjects`) : P.T('শীঘ্রই আসছে', 'Coming soon')}</span>
         </button>`;

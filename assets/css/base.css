@@ -274,7 +274,7 @@ main{padding:26px 0 56px;flex:1}
 .wiz-class-card.on{background:#fde68a;border-color:#0284c7;box-shadow:4px 4px 0 #0284c7}
 .wiz-class-card.empty{opacity:.68}
 .wiz-class-num{
-  width:46px;height:46px;border-radius:14px;
+  min-width:46px;height:46px;padding:0 9px;border-radius:14px;
   display:inline-flex;align-items:center;justify-content:center;
   font-size:1.35rem;font-weight:700;color:#fff;
   background:var(--cc);border:2px solid var(--stroke);

@@ -107,7 +107,7 @@
   });
   root.addEventListener('change', async (e) => {
     const t = e.target, d = t.dataset;
-    if (t.id === 'cls') { T.classId = t.value ? +t.value : null; T.subjectId = null; T.data = null; T.chapters = []; renderSetup(); }
+    if (t.id === 'cls') { T.classId = t.value ? (isNaN(+t.value) ? t.value : +t.value) : null; T.subjectId = null; T.data = null; T.chapters = []; renderSetup(); }
     else if (t.id === 'sub') { T.subjectId = t.value || null; if (T.subjectId) { await loadSubject(T.classId, T.subjectId); T.chapters = T.data.subject.chapters.map((c) => c.id); } else T.data = null; renderSetup(); }
     else if (d.ch) { T.chapters = t.checked ? T.chapters.concat(d.ch) : T.chapters.filter((x) => x !== d.ch); renderSetup(); }
     else if (t.name === 'pat') { T.usePattern = t.value === '1'; renderSetup(); }

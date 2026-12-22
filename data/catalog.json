@@ -781,26 +781,31 @@
             }
           ]
         }
-      ]
+      ],
+      "badge": "6"
     },
     {
       "id": 7,
       "name": "সপ্তম শ্রেণি",
-      "subjects": []
+      "subjects": [],
+      "badge": "7"
     },
     {
       "id": 8,
       "name": "অষ্টম শ্রেণি",
+      "subjects": [],
+      "badge": "8"
+    },
+    {
+      "id": "ssc",
+      "name": "এসএসসি (নবম–দশম)",
+      "badge": "SSC",
       "subjects": []
     },
     {
-      "id": 9,
-      "name": "নবম শ্রেণি",
-      "subjects": []
-    },
-    {
-      "id": 10,
-      "name": "দশম শ্রেণি",
+      "id": "hsc",
+      "name": "এইচএসসি (একাদশ–দ্বাদশ)",
+      "badge": "HSC",
       "subjects": []
     }
   ]

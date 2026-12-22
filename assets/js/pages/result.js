@@ -114,7 +114,7 @@
     return list.map(({ it, i }) => {
       const x = P.resolve(it.e, data); if (!x) return `<div class="qline"><div class="body muted">${P.T('প্রশ্নটি প্রশ্নব্যাংকে নেই', 'Question missing from the bank')}</div></div>`;
       const q = x.q; const st = { correct: ['good', P.T('সঠিক', 'Correct')], wrong: ['bad', P.T('ভুল', 'Wrong')], unanswered: ['warn', P.T('উত্তরহীন', 'Unanswered')], written: ['', P.T('লিখিত', 'Written')] }[it.status] || ['', ''];
-      let h = `<div class="qline" style="display:block"><div class="row"><b>${P.n(i + 1)}.</b><span class="badge">${P.fmt(it.marks)} ${P.T('নম্বর', 'marks')}</span>${P.diffBadge(x.difficulty)}${P.reviewBadge(q)}<span class="notice ${st[0]}" style="padding:1px 10px;margin:0">${st[1]}</span></div>`;
+      let h = `<div class="qline" style="display:block"><div class="row"><b>${P.n(i + 1)}.</b><span class="badge">${P.fmt(it.marks)} ${P.T('নম্বর', 'marks')}</span>${P.reviewBadge(q)}<span class="notice ${st[0]}" style="padding:1px 10px;margin:0">${st[1]}</span></div>`;
       if (x.kind === 'mcq') {
         h += `<div style="margin:6px 0">${P.blockHTML(q)}</div>` + P.optionKeys(q).map((k) => `<div class="opt ${k === q.answer ? 'right' : k === it.given ? 'wrong' : ''}" style="cursor:default"><span class="k">(${P.esc(k)})</span><span>${P.math(q.options[k])}${k === it.given ? ' <i>' + P.T('(তোমার উত্তর)', '(your answer)') + '</i>' : ''}${k === q.answer ? ' ✔' : ''}</span></div>`).join('');
         if (!q.answer) h += `<div class="notice warn">${P.T('এই প্রশ্নের সঠিক উত্তর ডেটায় দেওয়া নেই।', 'No correct answer is provided for this question.')}</div>`;

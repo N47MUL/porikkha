@@ -243,7 +243,6 @@
       <div class="q-meta-row">
         <span class="qno-pill">${P.n(i + 1)}</span>
         <span class="badge q-sec-badge">${P.esc(tLabel)}</span>
-        ${P.diffBadge(q.difficulty)}
         <span class="spacer"></span>
         <button class="btn ghost sm prac-toggle">${showAllAns ? P.T('🙈 উত্তর লুকাও', '🙈 Hide answer') : P.T('👁️ উত্তর দেখো', '👁️ Show answer')}</button>
       </div>

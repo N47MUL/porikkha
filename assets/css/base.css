@@ -253,6 +253,106 @@ main{padding:26px 0 56px;flex:1}
 .rpill.c-amber{box-shadow:3px 3px 0 #f59e0b;background:#fffbeb}
 .rpill.c-green{box-shadow:3px 3px 0 #16a34a;background:#f0fdf4}
 
+/* ---- Wizard / Picker Cards (shared by Student & Teacher) ---- */
+.wiz-head{margin:6px 0 16px}
+.wiz-head h2{margin:0 0 3px;font-size:1.32rem}
+.wiz-head p{margin:0;color:var(--muted);font-size:.93rem}
+
+.wiz-class-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:600px){.wiz-class-grid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:860px){.wiz-class-grid{grid-template-columns:repeat(5,1fr)}}
+.wiz-class-card{
+  --cc:#0284c7;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;
+  background:#fff;border:2px solid var(--stroke);border-radius:18px;
+  padding:18px 12px 15px;cursor:pointer;font:inherit;color:var(--ink);
+  text-align:center;
+  box-shadow:3px 3px 0 var(--cc);
+  transition:transform .16s var(--ease),box-shadow .16s var(--ease),background .16s;
+}
+.wiz-class-card:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--cc);background:#f8fbff}
+.wiz-class-card.on{background:#fde68a;border-color:#0284c7;box-shadow:4px 4px 0 #0284c7}
+.wiz-class-card.empty{opacity:.68}
+.wiz-class-num{
+  width:46px;height:46px;border-radius:14px;
+  display:inline-flex;align-items:center;justify-content:center;
+  font-size:1.35rem;font-weight:700;color:#fff;
+  background:var(--cc);border:2px solid var(--stroke);
+  box-shadow:2px 2px 0 var(--stroke);
+}
+.wiz-class-card b{font-size:1.02rem;line-height:1.25}
+.wiz-class-meta{font-size:.78rem;font-weight:700;color:var(--muted);background:#f1f5f9;border-radius:999px;padding:2px 9px}
+.wiz-class-card.on .wiz-class-meta{background:#fff;color:#0369a1}
+
+.wiz-subj-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:600px){.wiz-subj-grid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:900px){.wiz-subj-grid{grid-template-columns:repeat(5,1fr)}}
+.wiz-subj-card{
+  --sc:#0284c7;
+  display:flex;flex-direction:column;align-items:flex-start;gap:5px;
+  background:#fff;border:2px solid var(--stroke);border-radius:16px;
+  padding:14px 14px 13px;cursor:pointer;font:inherit;color:var(--ink);
+  text-align:left;
+  box-shadow:3px 3px 0 var(--sc);
+  transition:transform .16s var(--ease),box-shadow .16s var(--ease),background .16s;
+}
+.wiz-subj-card:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--sc);background:#f8fbff}
+.wiz-subj-card.on{background:#fde68a;border-color:var(--sc);box-shadow:4px 4px 0 var(--sc)}
+.wiz-subj-em{font-size:1.65rem;line-height:1.15;margin-bottom:2px}
+.wiz-subj-card b{font-size:.96rem;line-height:1.3}
+.wiz-subj-meta{font-size:.78rem;color:var(--muted);font-weight:700}
+
+/* Organized Chapter Picker (Student & Teacher) */
+.ch-toolbar{
+  display:flex;align-items:center;gap:8px;flex-wrap:wrap;
+  background:#f8fafc;border:1.5px solid #cbd5e1;border-radius:13px;
+  padding:8px 12px;margin-bottom:14px;
+}
+.ch-count-pill{
+  display:inline-flex;align-items:center;gap:5px;
+  background:#e0f2fe;color:#0369a1;border:1.5px solid #7dd3fc;
+  border-radius:999px;padding:3px 11px;font-size:.86rem;font-weight:700;
+}
+.chgrp{
+  background:#fff;border:1.5px solid #cbd5e1;border-radius:15px;
+  padding:12px 14px 14px;margin:10px 0 14px;
+  box-shadow:0 2px 0 rgba(19,32,54,.05);
+}
+.chgrp-head{
+  display:flex;align-items:center;gap:8px;flex-wrap:wrap;
+  padding-bottom:9px;margin-bottom:11px;
+  border-bottom:1.5px dashed #cbd5e1;
+}
+.chgrp-title{font-size:1rem;font-weight:700;color:#0f172a;display:inline-flex;align-items:center;gap:6px}
+.chgrp-actions{display:inline-flex;align-items:center;gap:6px;margin-left:auto}
+.ch-mini-btn{
+  font:inherit;font-size:.8rem;font-weight:700;cursor:pointer;
+  background:#fff;color:#334155;border:1.5px solid #cbd5e1;border-radius:999px;
+  padding:3px 11px;transition:background .12s,border-color .12s,color .12s;
+}
+.ch-mini-btn:hover{background:#e0f2fe;border-color:#0284c7;color:#0369a1}
+.ch-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:9px}
+.ch-card{
+  display:flex;align-items:center;gap:8px;
+  background:#f8fafc;border:1.5px solid #cbd5e1;border-radius:12px;
+  padding:9px 11px;cursor:pointer;user-select:none;
+  font-size:.93rem;font-weight:700;color:#1e293b;
+  transition:transform .12s var(--ease),box-shadow .12s var(--ease),background .12s,border-color .12s;
+}
+.ch-card:hover{background:#f0f9ff;border-color:#7dd3fc;transform:translateY(-1px)}
+.ch-card input{accent-color:#0284c7;width:16px;height:16px;flex:none;margin:0}
+.ch-card .ch-name{flex:1;min-width:0;line-height:1.3}
+.ch-card .ch-n{
+  flex:none;font-size:.76rem;font-weight:700;color:#475569;
+  background:#e2e8f0;border-radius:999px;padding:1px 7px;
+  font-variant-numeric:tabular-nums;
+}
+.ch-card.on{
+  background:#fef9c3;border-color:#0284c7;color:#0f172a;
+  box-shadow:2px 2px 0 #0284c7;
+}
+.ch-card.on .ch-n{background:#fff;color:#0369a1;border:1px solid #bae6fd}
+
 /* ---- Practice Reader ---- */
 .prac-controls{display:grid;gap:10px;grid-template-columns:1fr}
 @media(min-width:640px){.prac-controls{grid-template-columns:repeat(2,1fr)}}

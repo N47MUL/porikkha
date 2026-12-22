@@ -1,18 +1,37 @@
 /* Question units, filters, random drawing, shortage warnings */
 (function (P) {
   P.FIXED_MARK_TYPES = ['mcq', 'gyan', 'onudhabon', 'short']; // marks come from the question bank, never overridden
-  // ---- chapter selection split by genre (গদ্য / পদ্য / আনন্দপাঠ); one plain list if the subject has no genres
-  const GENRES = { goddo: ['গদ্য', 'Prose'], poddo: ['পদ্য', 'Poetry'], anondopath: ['আনন্দপাঠ', 'Ananda path'] };
+  // ---- shared subject emoji & accent palette for consistent cards across Home, Student, Teacher ----
+  const SUBJ_META = {
+    'bangla-1':  ['📖', '#0284c7'],
+    'bangla-2':  ['✍️', '#0ea5e9'],
+    'english-1': ['🔤', '#7c3aed'],
+    'english-2': ['📘', '#6366f1'],
+    'math':      ['📐', '#ea580c'],
+    'science':   ['🔬', '#16a34a'],
+    'bgs':       ['🌍', '#0d9488'],
+    'islam':     ['🕌', '#15803d'],
+    'ict':       ['💻', '#2563eb'],
+    'hindu':     ['🪔', '#d97706'],
+  };
+  P.subjectMeta = (id) => SUBJ_META[id] || ['📚', '#0284c7'];
+
+  // ---- chapter selection split by genre (গদ্য / পদ্য / আনন্দপাঠ); one clean grid if the subject has no genres
+  const GENRES = {
+    goddo:      ['গদ্য', 'Prose', '📚'],
+    poddo:      ['পদ্য', 'Poetry', '🎵'],
+    anondopath: ['আনন্দপাঠ', 'Ananda path', '📖'],
+  };
   P.chapterGroups = function (chapters) {
-    if (!chapters.some((c) => GENRES[c.genre])) return [{ key: '', title: null, list: chapters }];
+    if (!chapters.some((c) => GENRES[c.genre])) return [{ key: '', title: null, icon: '📑', list: chapters }];
     const groups = [];
-    Object.keys(GENRES).forEach((k) => { const list = chapters.filter((c) => c.genre === k); if (list.length) groups.push({ key: k, title: P.T(GENRES[k][0], GENRES[k][1]), list }); });
-    const rest = chapters.filter((c) => !GENRES[c.genre]); if (rest.length) groups.push({ key: '_other', title: P.T('অন্যান্য', 'Other'), list: rest });
+    Object.keys(GENRES).forEach((k) => { const list = chapters.filter((c) => c.genre === k); if (list.length) groups.push({ key: k, title: P.T(GENRES[k][0], GENRES[k][1]), icon: GENRES[k][2], list }); });
+    const rest = chapters.filter((c) => !GENRES[c.genre]); if (rest.length) groups.push({ key: '_other', title: P.T('অন্যান্য', 'Other'), icon: '📑', list: rest });
     return groups;
   };
   P.chapterPickerHTML = function (chapters, chip) {
-    return P.chapterGroups(chapters).map((g) => (g.title === null ? `<div class="chips">${g.list.map(chip).join('')}</div>`
-      : `<div class="chgrp" style="margin:10px 0 14px"><div class="row" style="margin-bottom:6px;align-items:center"><b>${P.esc(g.title)}</b><button class="btn ghost sm" data-allch="1" data-grp="${g.key}">${P.T('সব', 'All')}</button><button class="btn ghost sm" data-allch="0" data-grp="${g.key}">${P.T('বাদ দাও', 'None')}</button></div><div class="chips">${g.list.map(chip).join('')}</div></div>`)).join('');
+    return P.chapterGroups(chapters).map((g) => (g.title === null ? `<div class="ch-grid">${g.list.map(chip).join('')}</div>`
+      : `<div class="chgrp"><div class="chgrp-head"><span class="chgrp-title">${g.icon} ${P.esc(g.title)}</span><span class="badge">${P.n(g.list.length)}</span><div class="chgrp-actions"><button class="ch-mini-btn" type="button" data-allch="1" data-grp="${g.key}">${P.T('সব', 'All')}</button><button class="ch-mini-btn" type="button" data-allch="0" data-grp="${g.key}">${P.T('বাদ দাও', 'None')}</button></div></div><div class="ch-grid">${g.list.map(chip).join('')}</div></div>`)).join('');
   };
   // all / none, for the whole subject or for one group (grp)
   P.applyAllch = function (selected, chapters, allch, grp) {

@@ -30,16 +30,41 @@
     return { groups, total, shortage: groups.reduce((a, g) => a + g.shortage, 0) };
   }
 
+  const CLASS_COLORS = ['#0284c7', '#0d9488', '#7c3aed', '#ea580c', '#db2777'];
   function render() {
     let h = stepsBar();
     if (S.step === 1) {
-      h += `<h2>${P.T('১. শ্রেণি বাছাই করো', 'Step 1 — Choose your class')}</h2><div class="chips">${cat.classes.map((c) => `<button class="chip ${S.classId == c.id ? 'on' : ''}" data-class="${c.id}">${P.esc(c.name)}</button>`).join('')}</div>`;
+      h += `<div class="wiz-head"><h2>${P.T('১. শ্রেণি বাছাই করো', 'Step 1 — Choose your class')}</h2><p>${P.T('তোমার শ্রেণি বেছে নিয়ে পরীক্ষা শুরু করো।', 'Pick your class to get started.')}</p></div>`;
+      h += `<div class="wiz-class-grid">${cat.classes.map((c, idx) => {
+        const cnt = (c.subjects || []).length;
+        const cc = CLASS_COLORS[idx % CLASS_COLORS.length];
+        return `<button class="wiz-class-card ${S.classId == c.id ? 'on' : ''} ${cnt ? '' : 'empty'}" style="--cc:${cc}" data-class="${c.id}">
+          <span class="wiz-class-num">${P.n(c.id)}</span>
+          <b>${P.esc(c.name)}</b>
+          <span class="wiz-class-meta">${cnt ? P.T(`${P.n(cnt)}টি বিষয়`, `${cnt} subjects`) : P.T('শীঘ্রই আসছে', 'Coming soon')}</span>
+        </button>`;
+      }).join('')}</div>`;
     } else if (S.step === 2) {
       const c = P.getClass(cat, S.classId);
-      h += `<h2>${P.T('২. বিষয় বাছাই করো', 'Step 2 — Choose a subject')}</h2>`;
-      h += c.subjects.length ? `<div class="chips">${c.subjects.map((s) => `<button class="chip ${S.subjectId === s.id ? 'on' : ''}" data-subject="${s.id}">${P.esc(s.name)}${s.demo ? ' <span class="badge demo">DEMO</span>' : ''}</button>`).join('')}</div>` : `<div class="notice warn">${P.T('এই শ্রেণির কোনো বিষয় এখনো যোগ করা হয়নি।', 'No subjects have been added for this class yet.')}</div>`;
+      h += `<div class="wiz-head"><h2>${P.T('২. বিষয় বাছাই করো', 'Step 2 — Choose a subject')}</h2><p>${P.esc(c.name)} · ${P.T('যে বিষয়ে পরীক্ষা দিতে চাও সেটি বেছে নাও।', 'Choose the subject for your exam.')}</p></div>`;
+      h += c.subjects.length ? `<div class="wiz-subj-grid">${c.subjects.map((s) => {
+        const [em, sc] = P.subjectMeta(s.id);
+        const chCnt = (s.chapters || []).length;
+        return `<button class="wiz-subj-card ${S.subjectId === s.id ? 'on' : ''}" style="--sc:${sc}" data-subject="${s.id}">
+          <span class="wiz-subj-em">${em}</span>
+          <b>${P.esc(s.name)}${s.demo ? ' <span class="badge demo">DEMO</span>' : ''}</b>
+          <span class="wiz-subj-meta">${chCnt ? P.T(`${P.n(chCnt)}টি অধ্যায়`, `${chCnt} chapters`) : ''}</span>
+        </button>`;
+      }).join('')}</div>` : `<div class="notice warn">${P.T('এই শ্রেণির কোনো বিষয় এখনো যোগ করা হয়নি।', 'No subjects have been added for this class yet.')}</div>`;
     } else if (S.step === 3) {
-      h += `<h2>${P.T('৩. অধ্যায় বাছাই করো', 'Step 3 — Choose chapters')}</h2><div class="row" style="margin-bottom:8px"><button class="btn ghost sm" data-allch="1">${P.T('সব অধ্যায়', 'All chapters')}</button><button class="btn ghost sm" data-allch="0">${P.T('সব বাদ দাও', 'Clear')}</button></div>${P.chapterPickerHTML(S.data.subject.chapters, (ch) => { const n = S.units.filter((u) => u.chapter === ch.id && u.part === null).length; return `<label class="chip ${S.chapters.includes(ch.id) ? 'on' : ''}"><input type="checkbox" data-ch="${ch.id}" ${S.chapters.includes(ch.id) ? 'checked' : ''}> ${P.esc(ch.name)} <span class="muted small">(${P.n(n)})</span></label>`; })}</div>`;
+      const totalCh = S.data.subject.chapters.length;
+      h += `<div class="wiz-head"><h2>${P.T('৩. অধ্যায় বাছাই করো', 'Step 3 — Choose chapters')}</h2><p>${P.esc(S.data.subject.name)} · ${P.T('যে অধ্যায়গুলো থেকে প্রশ্ন আসবে সেগুলোতে টিক দাও।', 'Check the chapters you want to include.')}</p></div>`;
+      h += `<div class="ch-toolbar"><span class="ch-count-pill">✅ ${P.n(S.chapters.length)} / ${P.n(totalCh)} ${P.T('নির্বাচিত', 'selected')}</span><span class="spacer"></span><button class="ch-mini-btn" type="button" data-allch="1">${P.T('সব অধ্যায়', 'All chapters')}</button><button class="ch-mini-btn" type="button" data-allch="0">${P.T('সব বাদ দাও', 'Clear all')}</button></div>`;
+      h += P.chapterPickerHTML(S.data.subject.chapters, (ch) => {
+        const n = S.units.filter((u) => u.chapter === ch.id && u.part === null).length;
+        const on = S.chapters.includes(ch.id);
+        return `<label class="ch-card ${on ? 'on' : ''}"><input type="checkbox" data-ch="${ch.id}" ${on ? 'checked' : ''}><span class="ch-name">${P.esc(ch.name)}</span><span class="ch-n">${P.n(n)}</span></label>`;
+      });
       if (S.data.problems.length) h += `<div class="notice warn">${S.data.problems.map(P.esc).join('<br>')}</div>`;
     } else if (S.step === 4) {
       const keys = typeKeys().sort((a, b) => order(a) - order(b));

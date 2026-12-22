@@ -265,6 +265,11 @@ main{padding:26px 0 56px;flex:1}
 .prac-opt.right:hover{background:var(--good-soft)}
 .prac-ans{margin-top:12px;line-height:1.68}
 .prac-tick{font-weight:700;color:var(--good)}
+.prac-card .q-cq-part{display:flex;gap:8px;align-items:baseline;margin:8px 0}
+.prac-card .q-part-lbl{font-weight:700;color:var(--accent-dark);min-width:1.4em;flex:none}
+.prac-card .q-part-txt{flex:1;min-width:0}
+.prac-card .q-meta-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding-bottom:10px;margin-bottom:10px;border-bottom:2px dashed #cbd5e1}
+.prac-card .qno-pill{font-weight:700;font-size:.88rem;color:#fff;background:var(--accent);border:2px solid var(--stroke);border-radius:999px;padding:2px 11px;box-shadow:2px 2px 0 var(--stroke)}
 
 /* ---- Yellow Sticky Note ("💡 জেনে রাখো") ---- */
 .sticky-note{

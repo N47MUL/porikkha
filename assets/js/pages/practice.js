@@ -90,6 +90,87 @@
     return P.math(raw || '');
   }
 
+  // Smart organizer for Practice reading: puts passages in cream box, bolds numbered Q headers,
+  // strips inline "1 × 7 = 7" marks in Practice, and turns stacked (i) + (a)(b)/(c)(d) MCQs into clean 2×2 mini-cards!
+  function formatRichBlock(o) {
+    if (!o) return '';
+    const tbls = (o.tables || []).map(P.tableHTML).join('');
+    let raw = String(o.text || '');
+    // Strip trailing inline marks like "1 × 7 = 7", "2 × 5 = 10", "1 x 5 = 5" in Practice
+    raw = raw.replace(/\s+\d+\s*[×x✕]\s*\d+\s*=\s*\d+\s*(?=\n|$)/g, '');
+    const lines = raw.split('\n').map((l) => l.trim());
+    let out = '';
+    let passageBuf = [];
+    let inPassage = false;
+    let i = 0;
+
+    const flushPassage = () => {
+      if (!passageBuf.length) return;
+      out += `<div class="stim q-passage">${passageBuf.map((p) => `<div class="q-body-line">${P.math(p)}</div>`).join('')}</div>`;
+      passageBuf = [];
+      inPassage = false;
+    };
+
+    const isHead = (t) => /^(?:Read the (?:following|above|passage)|Choose the correct|\d{1,2}\.\s+[A-Z]|Write a (?:paragraph|dialogue|short)|Answer (?:any|the following)|Rearrange the|Transform the|Use appropriate|Fill in the|Identify the|Make (?:four|five)|Complete the|Summarize the)/i.test(t);
+
+    while (i < lines.length) {
+      const t = lines[i];
+      if (!t) {
+        if (inPassage && passageBuf.length) passageBuf.push('');
+        i++; continue;
+      }
+      // Start of a reading passage instruction
+      if (/^Read the (?:following|passage|text)/i.test(t)) {
+        flushPassage();
+        out += `<div class="q-head-line">${P.math(t)}</div>`;
+        inPassage = true;
+        i++; continue;
+      }
+      // Numbered section heading
+      if (isHead(t)) {
+        flushPassage();
+        out += `<div class="q-head-line">${P.math(t)}</div>`;
+        // For unseen-p Q5, place table immediately under Q5
+        if (tbls && o.type === 'unseen-p' && /^5\.\s/.test(t)) {
+          out += `<div class="q-inline-tbl">${tbls}</div>`;
+        }
+        i++; continue;
+      }
+      if (inPassage) {
+        passageBuf.push(t);
+        i++; continue;
+      }
+      // Sub-MCQ card: (i) stem followed by (a)...(b)... and/or (c)...(d)...
+      if (/^\((?:i|ii|iii|iv|v|vi|vii|viii)\)\s+/i.test(t)) {
+        const next1 = lines[i + 1] || '';
+        const next2 = lines[i + 2] || '';
+        if (/\(a\)\s/.test(next1) && /\(b\)\s/.test(next1)) {
+          const splitOpts = (ln) => ln.split(/(?=\([a-d]\)\s)/).map((s) => s.trim()).filter(Boolean);
+          const opts = splitOpts(next1);
+          let adv = 2;
+          if (/\(c\)\s/.test(next2) && /\(d\)\s/.test(next2)) {
+            opts.push(...splitOpts(next2));
+            adv = 3;
+          }
+          const mNum = t.match(/^(\((?:i|ii|iii|iv|v|vi|vii|viii)\))\s*(.*)$/i);
+          out += `<div class="en-mcq-card">
+            <div class="en-mcq-stem"><span class="en-mcq-no">${P.esc(mNum[1])}</span> ${P.math(mNum[2])}</div>
+            <div class="en-mcq-grid">${opts.map((op) => `<span class="en-mcq-opt">${P.math(op)}</span>`).join('')}</div>
+          </div>`;
+          i += adv; continue;
+        }
+        out += `<div class="q-sub-line">${P.math(t.replace(/^(\((?:i|ii|iii|iv|v|vi|vii|viii)\))([A-Za-z])/, '$1 $2'))}</div>`;
+        i++; continue;
+      }
+      out += `<div class="q-body-line">${P.math(t)}</div>`;
+      i++;
+    }
+    flushPassage();
+    if (tbls && o.type !== 'unseen-p') out += tbls;
+    out += P.imgHTML(o.images);
+    return out;
+  }
+
   function drawQuestions() {
     if (!subjData) return;
     const chQs = (subjData.questions || []).filter((q) => !selCh || q.chapter === selCh);
@@ -145,7 +226,7 @@
       const partsAns = (q.parts || []).map((p) => p.modelAnswer ? `<div style="margin:6px 0"><b>${P.esc(p.label)}.</b> ${formatCleanText(p.modelAnswer)}</div>` : '').join('');
       ansHTML = `<div class="notice good prac-ans ${openCls}"><b>${P.T('আদর্শ উত্তর', 'Model Answer')}:</b>${partsAns || ' ' + P.T('দেওয়া নেই', 'Not provided')}</div>`;
     } else {
-      body = `<div class="q-passage-wrap">${P.blockHTML(q)}</div>`;
+      body = `<div class="q-passage-wrap">${formatRichBlock(q)}</div>`;
       ansHTML = `<div class="notice good prac-ans ${openCls}"><b>${P.T('আদর্শ উত্তর', 'Model Answer')}:</b><br>${q.modelAnswer ? formatCleanText(q.modelAnswer) : P.T('দেওয়া নেই', 'Not provided')}</div>`;
     }
 

@@ -140,26 +140,35 @@
         passageBuf.push(t);
         i++; continue;
       }
-      // Sub-MCQ card: (i) stem followed by (a)...(b)... and/or (c)...(d)...
-      if (/^\((?:i|ii|iii|iv|v|vi|vii|viii)\)\s+/i.test(t)) {
-        const next1 = lines[i + 1] || '';
-        const next2 = lines[i + 2] || '';
-        if (/\(a\)\s/.test(next1) && /\(b\)\s/.test(next1)) {
-          const splitOpts = (ln) => ln.split(/(?=\([a-d]\)\s)/).map((s) => s.trim()).filter(Boolean);
-          const opts = splitOpts(next1);
-          let adv = 2;
-          if (/\(c\)\s/.test(next2) && /\(d\)\s/.test(next2)) {
-            opts.push(...splitOpts(next2));
-            adv = 3;
-          }
-          const mNum = t.match(/^(\((?:i|ii|iii|iv|v|vi|vii|viii)\))\s*(.*)$/i);
-          out += `<div class="en-mcq-card">
-            <div class="en-mcq-stem"><span class="en-mcq-no">${P.esc(mNum[1])}</span> ${P.math(mNum[2])}</div>
-            <div class="en-mcq-grid">${opts.map((op) => `<span class="en-mcq-opt">${P.math(op)}</span>`).join('')}</div>
-          </div>`;
-          i += adv; continue;
+      // Sub-MCQ card: (i) stem (optional space) followed by (a)..(d) across 1–4 lines (even without spaces before (b)/(d))
+      if (/^\((?:i|ii|iii|iv|v|vi|vii|viii)\)/i.test(t)) {
+        const mNum = t.match(/^(\((?:i|ii|iii|iv|v|vi|vii|viii)\))\s*(.*)$/i);
+        const optLines = [];
+        let j = i + 1;
+        while (j < lines.length && optLines.length < 4) {
+          const lj = lines[j];
+          if (!lj) { j++; continue; }
+          if (/^\((?:i|ii|iii|iv|v|vi|vii|viii)\)/i.test(lj) || isHead(lj)) break;
+          optLines.push(lj);
+          j++;
+          const joinedSoFar = optLines.join(' ');
+          if (/\(a\)/i.test(joinedSoFar) && /\(b\)/i.test(joinedSoFar) && /\(c\)/i.test(joinedSoFar) && /\(d\)/i.test(joinedSoFar)) break;
         }
-        out += `<div class="q-sub-line">${P.math(t.replace(/^(\((?:i|ii|iii|iv|v|vi|vii|viii)\))([A-Za-z])/, '$1 $2'))}</div>`;
+        const optBlob = optLines.join(' ');
+        if (/\(a\)/i.test(optBlob) && /\(b\)/i.test(optBlob) && /\(c\)/i.test(optBlob) && /\(d\)/i.test(optBlob)) {
+          const opts = optBlob
+            .split(/(?=\([a-d]\))/i)
+            .map((s) => s.trim().replace(/^(\([a-d]\))\s*/i, '$1 '))
+            .filter((s) => /^\([a-d]\)\s+/i.test(s));
+          if (opts.length >= 2) {
+            out += `<div class="en-mcq-card">
+              <div class="en-mcq-stem"><span class="en-mcq-no">${P.esc(mNum[1])}</span> ${P.math(mNum[2])}</div>
+              <div class="en-mcq-grid">${opts.map((op) => `<span class="en-mcq-opt">${P.math(op)}</span>`).join('')}</div>
+            </div>`;
+            i = j; continue;
+          }
+        }
+        out += `<div class="q-sub-line">${P.math(mNum[1] + ' ' + mNum[2])}</div>`;
         i++; continue;
       }
       out += `<div class="q-body-line">${P.math(t)}</div>`;

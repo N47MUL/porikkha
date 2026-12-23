@@ -4325,6 +4325,3336 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0001",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-phy2/top-cq-image2.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0001-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তড়িৎ দ্বিমেরু ভ্রামক কি?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0001-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "চার্জিত গোলাকার পরিবাহীর কেন্দ্রে তড়িৎ প্রাবল্য শূন্য কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0001-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "D বিন্দুতে তড়িৎ ক্ষেত্রের প্রাবলের মান নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0001-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "B ও D বিন্দুর বিভবের পরিমাণ সমান হবে কি না যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0002",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রের ধারকের প্রত্যেক পাতের ক্ষেত্রফল সমান এবং পাতগুলোর মধ্যবর্তী দূরত্বd সমান এবং ধারকত্ব পাওয়া যায় 0.1μF। পরবর্তীতে ab অবস্থানে আরেকটি পাত স্থাপন করা হয়।",
+    "images": [
+     "data/media/hsc-phy2/top-cq-image5.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0002-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "গুস এর সূত্র বিবৃত করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0002-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "তড়িৎ দ্বিমেরুর সংযোগ রেখার উপর কোন বিন্দুতে তড়িৎ প্রাবল্যের ভেক্টর রূপ লেখো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0002-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "পাত স্থাপন করার পূর্বে ব্যবস্থার ধারকত্ব কত হবে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0002-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "পাত স্থাপন করায় ব্যবস্থার সঞ্চিত শক্তির পরিবর্তন ঘটবে কী না? গাণিতিকভাবে যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0003",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$30cm^{2}$ ক্ষেত্রফলের দুটি পাতকে পরস্পর হতে 3cm দূরে স্থাপন করে একটি সমান্তরাল পাত ধারক তৈরি করা হলো। এবার, k=7 ও 3mm পুরুত্বের ডাই ইলেকট্রিক পাতকে ধারকের পাতদ্বয়ের মাঝে স্থাপন করা হলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0003-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "আপেক্ষিক রোধ কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0003-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "তড়িত দ্বিমেরু অক্ষের লম্ব সমদ্বিখন্ডক এর ওপর একটি আধান গতিশীল রাখতে কোনো কাজ করতে হয় না– ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0003-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "ডাই ইলেকট্রিক পাত স্থাপন করার পূর্বে উদ্দীপকের ধারকটির ধারকত্ব নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0003-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ডাই ইলেকট্রিক পাত স্থাপন করার পরে উদ্দীপকের ধারকটির সঞ্চিত শক্তির কোনো পরিবর্তন হবে কি-না গাণিতিক বিশ্লেষণের মাধ্যমে দেখাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0004",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি সমান্তরাল পাত ধারকের প্রত্যেকটি পাতের ক্ষেত্রফল $4cm^{2}$। পাতদ্বয়ের মধ্যবর্তী দূরত্ব 2 cm। মধ্যবর্তী মাধ্যম বায়ু। প্রত্যেক পাতে সঞ্চিত চার্জ 3.894 × $10^{-11}$ C।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0004-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "চার্জের কোয়ান্টায়ন কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0004-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "পরিবর্তনশীল ধারক ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0004-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "ধারকের ধারকত্ব নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0004-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "যদি ধারকের উপরের অর্ধাংশ পরবৈদ্যুতিক ধ্রুবক 2 বিশিষ্ট কোন মাধ্যম দ্বারা পূর্ণ করা হয় তবে ধারকে মোট সঞ্চিত শক্তির কেমন পরিবর্তন হবে?",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0005",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দুইটি বিন্দু আধান −3.2μC এবং +5.8μC পরস্পর হতে 5m দূরত্বে 1.12 পরাবৈদ্যুতিক মাধ্যমে অবস্থিত। চিত্রে OP ⊥ AB এবং AB = 5m। O, AB এর মধ্যবিন্দু এবং OP = $\\sqrt{2}$m।",
+    "images": [
+     "data/media/hsc-phy2/top-cq-image25.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0005-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তড়িৎ ফ্লাক্স কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0005-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "জড় জগতের তাপীয় মৃত্য কীভাবে ঘটবে ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0005-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "আধান দুটির মধ্যবর্তী বল নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0005-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "বর্ণিত আধানদ্বয়ের জন্য O বিন্দু এবং P বিন্দুর তড়িৎ প্রাবল্য একই হবে কিনা? গাণিতিকভাবে যাচাই পূর্বক মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0006",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "3C, −2C এবং 3C তিনটি আধান যথাক্রমে একটি সমদ্বিবাহু ত্রিভুজ ABC এর C, D এবং B বিন্দুতে স্থাপন করা হল। এখানে AB = AC, BD = CD এবং 2BC = 3AD = 12m।",
+    "images": [
+     "data/media/hsc-phy2/top-cq-image29.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0006-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "আধানের কোয়ান্টায়ন এর সংজ্ঞা দাও।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0006-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দুই আধানের মধ্যে ক্রিয়াশীল বল শূন্য মাধ্যমে সর্বোচ্চ হয় কেন?– ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0006-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "A বিন্দুতে লব্ধি বল নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0006-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ত্রিভুজের কেন্দ্রে তড়িৎ বিভব D বিন্দুর তড়িৎ বিভবের সমান হওয়া সম্ভ কি? গাণিতিক বিশ্লেষণের মাধ্যমে মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0007",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিচের চিত্রটি লক্ষ করো:",
+    "images": [
+     "data/media/hsc-phy2/top-cq-image36.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0007-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ধারক কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0007-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সমোষ্ণ প্রক্রিয়ায় কৃতকাজ সরবরাহকৃত তাপশক্তির সমান। ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0007-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে আধানদ্বয়ের সংযোগ সরলরেখার মধ্যবিন্দুতে তড়িৎ প্রাবল্য নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0007-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে আধানদ্বয়ের মধ্যবর্তী দূরত্ব 10 cm কমাতে কি পরিমাণ কাজ করতে হবে তা গাণিতিক বিশ্লেষণের সাহায্যে নির্ণয় করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0008",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিচের বর্তনী চিত্র লক্ষ্য করো।",
+    "images": [
+     "data/media/hsc-phy2/top-cq-image39.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0008-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "চার্জের কোয়ান্টায়ন কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0008-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "চার্জের তলমাত্রিক ঘনত্বের সাথে তড়িৎপ্রাবল্যের সম্পর্ক দেখাও।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0008-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "ধারকগুলোর তূল্য ধারকত্ব নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0008-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "কী ব্যবস্থা গ্রহণ করলে ধারকগুলোতে 9500J শক্তি সঞ্চিত থাকবে? গাণিতিক বিশ্লেষণ করে মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0009",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "সারাহ বায়ু মাধ্যমে 10 × $10^{-4}$ $m^{2}$ ক্ষেত্রফল বিশিষ্ট দুটি পাত 2cm দূরত্বে রেখে সমান্তরাল পাত ধারক গঠন করলেন। সিçত শক্তি বৃদ্ধির লক্ষ্যে ধারকটিকে 5 পরাবৈদ্যুতিক ধ্রুবক বিশিষ্ট মাধ্যম দ্বারা নিচের অর্ধেক পূর্ণ করলো। উভয় ক্ষেত্রে প্রযুক্ত বিভব 220V।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0009-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তড়িৎ দ্বিমেরু কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0009-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "চার্জিত গোলকের কেন্দ্রে তড়িৎ প্রাবল্য শূন্য−ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0009-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "বায়ু মাধ্যমে সমান্তরাল পাত ধারকটির ধারকত্ব নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0009-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "সারাহ সফল হয়েছিলো কি-না? গাণিতিক বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0010",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রের বর্তনীর তথ্য হতে নিচের প্রশ্নগুলোর উত্তর দাও।",
+    "images": [
+     "data/media/hsc-phy2/top-cq-image48.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0010-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ব্ল্যাক হোল কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0010-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "জেনার ভোল্টেজে p-n জংশন ডায়োড নষ্ট হয়ে যায় কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0010-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "বর্তনীর তুল্য ধারকত্ব নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0010-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "বর্তনীর কোন ধারকটিতে সিçত শক্তির পরিমাণ সবচেয়ে বেশি? গাণিতিক বিশ্লেষণপূর্বক মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0011",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিচের চিত্রে দুটি ধারকের শ্রেণি সমবায় ও সমান্তরাল সমবায়ের ক্ষেত্রে আধান '(Q) বনাম ভোল্টেজ (V)' লেখচিত্র দেখানো হলো। এখানে OS ও OP দ্বারা যথাক্রমে শ্রেণি সমবায় ও সমান্তরাল সমবায় বুঝানো হয়েছে।",
+    "images": [
+     "data/media/hsc-phy2/top-cq-image61.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0011-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "গাউসের সূত্রটি বিবৃত করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0011-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "স্থির চার্জের উপর চৌম্বকক্ষেত্রের কোনো চৌম্বক বল প্রয়োগ করে না– ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0011-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে উল্লেখিত ধাক দু’টির ধারকত্ব নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0011-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক অনুসারে ধারকগুলোর উভয় সমবায়ের ক্ষেত্রে সঞ্চিত শক্তির তুলনা করে মন্তব্য করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0012",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-phy2/top-cq-image67.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0012-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "পরাবৈদ্যুতিক ধ্রুবক কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0012-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কুলম্বের সূত্রের সীমাবদ্ধতা লেখো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0012-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "O বিন্দুতে তড়িৎ প্রাবল্যের মান কত হবে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0012-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "+3C আধানকে A থেকে O তে আনার ক্ষেত্রে যে পরিমাণ কৃতকাজ হবে এবং তা S থেকে O তে আনার চেয়ে বেশি হবে কিনা– গাণিতিকভাবে যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0013",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "উদ্দীপকটি লক্ষ কর এবং প্রশ্নগুলোর উত্তর দাও:\nপ্রথমে একটি সরু 2 মিটার দৈর্ঘ্যের তারকে 3μC চার্জ প্রদান করা হলো। পরবর্তীতে চার্জশূন্য করে কোন ঘনকের বাহু বিবেচনা করে উক্ত ঘনকের কেন্দ্রে 10°C চার্জ প্রদান করা হলো: [∈$_{0}$ = 8.85 × $10^{12}$ $C^{2}$ $N^{-1}$ $m^{2}$]",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0013-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তড়িৎ ফ্লাক্স কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0013-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "গতিশীল চার্জের ক্ষেত্রে কুলম্বের সূত্র প্রযোজ্য নয় কেন ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0013-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "তারটির কেন্দ্র হতে 1.5m দূরে তড়িৎ প্রাবল্য নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0013-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ঘনকের তলের মধ্য দিয়ে অতিক্রান্ত তড়িৎ ফ্লাক্স নির্ণয় করা সম্ভব কিনা গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0014",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিচের চিত্রে চার্জদ্বয় শূন্য মাধ্যমে স্থাপন করা আছে।",
+    "images": [
+     "data/media/hsc-phy2/top-cq-image74.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0014-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "বিন্দু চার্জ কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0014-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "পৃথিবীর তড়িৎ বিভব শূন্য– ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0014-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "চার্জদ্বয়ের সংযোজন রেখার ঠিক মধ্যবিন্দুতে তড়িৎ প্রাবল্য নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0014-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "চার্জদ্বয়ের সংযোজন রেখার উপরস্থ কোনো একটি নির্দিষ্ট বিন্দুতে তড়িৎ প্রাবল্য ও বিভব উভয়ই শূন্য হওয়া সম্ভব কি না? গাণিতিক বিশ্লেষণের মাধ্যমে মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0015",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-phy2/top-cq-image76.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0015-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তড়িৎ দ্বি-মেরু কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0015-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "চার্জিত গোলাকার পরিবাহীর কেন্দ্রে তড়িৎ প্রাবল্য শূন্য হয় কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0015-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "বর্তনীর তুল্য ধারকত্বের মান নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0015-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "সর্বোচ্চ শক্তি সঞ্চয়ের জন্য উদ্দীপকের বর্তনীটি যথার্থ কী না? গাণিতিক ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0016",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রে একটি ফাঁপা পরিবাহী গোলকের পৃষ্ঠে +30 C চার্জ সুষমভাবে বন্টিত যার কেন্দ্র O হতে A ও B বিন্দুর দূরত্ব যথাক্রমে 0.4 m ও 0.8 m।",
+    "images": [
+     "data/media/hsc-phy2/top-cq-image80.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0016-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তড়িৎ দ্বিমেরু/দ্বিপোল কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0016-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "আধানের কোয়ান্টায়ন ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0016-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "A বিন্দুতে তড়িৎ প্রাবল্য ও বিভবের মান নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0016-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "গোলকের B বিন্দুতে বিভব A বিন্দুতে বিভবের দ্বিগুণ হবে কি-না? গাণিতিক যুক্তি দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0017",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "প্রতিটি 0.02m ব্যাসার্ধ বিশিষ্ট আটটি গোলকের প্রত্যেকটিতে 2C করে চার্জ প্রদান করা হলো। পরবর্তীতে উল্লিখিত গোলকগুলোকে একটি বৃহৎ গোলকে রূপান্তরিত করা হলো। [এক্ষেত্রে কোনো চার্জ অপচয় বা অন্য কোনোভাবে সংযোজিত হয় নাই]",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0017-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "পরাবৈদ্যুতিক ধ্রুবক কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0017-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "আধানের কোয়ান্টায়ন ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0017-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উল্লিখিত যে কোনো একটি ক্ষুদ্র গোলকে চার্জের তল ঘনত্বের মান নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0017-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের ক্ষুদ্র গোলকগুলোর পৃষ্ঠে বিভবের সমষ্টি এবং রূপান্তরিত বৃহৎ গোলকের বিভব কি একই হবে? গাণিতিক বিশ্লেষণপূর্বক মন্তব্য প্রদান করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0018",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "সমান মানের সমধর্মী 20 gm ভরের দুটি চার্জিত শোলাবলকে 23 cm লম্ব সুতা দিয়ে ঝুলিয়ে দেওয়া হলে এর পরস্পরকে বিকর্ষণ করে 20 cm দূরে সরে স্থির হয়ে যায়। [g = 9.$8ms^{-2}$]",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0018-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "সুসংগত উৎস কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0018-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "অ্যামিটার যন্ত্রটির অভ্যন্তরীণ রোধ কম না বেশি থাকা ভাল এবং কেন– ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0018-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "প্রতিটি শোলাবলের চার্জের পরিমাণ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0018-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "শোলাবলদ্বয়ে চার্জের মান অর্ধেক করা হলে ক্রিয়াশীল বিকর্ষণ বলের শতকরা কি পরিবর্তন হবে তা নির্ণয়পূর্বক মতামত নাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0019",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চারটি ধারককে উপরের চিত্রানুযায়ী সংযুক্ত করা হল এবং a ও b বিন্দুদ্বয়ের মধ্যে, $V_{ab}$ = 15 V বিভব পার্থক্য বজায় রাখা হলো।",
+    "images": [
+     "data/media/hsc-phy2/top-cq-image89.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0019-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ধারকত্ব কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0019-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সমবিভব তলে আধান স্থানান্তর করলে কোন কাজ হয় না কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0019-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "ধারকগুলোর তুল্য ধারকত্ব নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0019-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ধারকগুলোতে সঞ্চিত আধানের পরিমাণ নির্ণয় করো এবং a ও b মধ্য প্রদত্ত বিভবের কীভাবে পতন হয়েছে তার গাণিতিক ব্যাখ্যা দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0020",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রে ABC একটি সমবাহু ত্রিভুজ। চিত্রানুসারে A বিন্দুতে স্থাপিত বস্তুটি ভারসাম্যভাবে ঝুলে থাকলে কিনা তা পরীক্সা করা হচ্ছিল।",
+    "images": [
+     "data/media/hsc-phy2/top-cq-image93.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0020-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ফ্যারাড কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0020-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কোনো বস্তুতে যেকোন মানের চার্জ থাকতে পারে না– ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0020-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের A বিন্দুতে মোট বিভব নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0020-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের A বিন্দুতে 2 kg ভরের বস্তুটিকে স্থির রাখতে হলে কি ব্যবস্থা গ্রহণ করতে হবে– গাণিতিকভাবে যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0021",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "উদ্দীপকে C বিন্দু AB এর মধ্যবিন্দু।",
+    "images": [
+     "data/media/hsc-phy2/top-cq-image97.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0021-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "কার্শফের ২য় সূত্রটি লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0021-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "আপেক্ষিক রোধের উপর তাপমাত্রার প্রভাব ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0021-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "D বিন্দুতে বিভব কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0021-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "AB রেখার উপর কোন বিন্দুতে তড়িৎ প্রাবল্য শূন্য হবে কি না– গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0022",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রে প্রদর্শিত বর্তনীতে প্রত্যেক ধারকের ধারকত্ব 2μF।",
+    "images": [
+     "data/media/hsc-phy2/top-cq-image99.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0022-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ইলেকট্রন ভোল্ট কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0022-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কোন তড়িৎক্ষেত্রে দুই বিন্দুর বিভব পার্থক্য 10 V ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0022-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "বর্তনীতে মোট চার্জ কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0022-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "বর্তনীতে মোট শক্তি $C_{1}$ ধারকে সঞ্চিত শক্তির চারগুণের বেশি নয়– গাণিতিকভাবে দেখাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0023",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "বায়ু মাধ্যমে কোনো সমান্তরাল পাত ধারকের প্রতিটি পাতের ক্ষেত্রফল 1 × $10^{-4}$ $m^{2}$ এবং পাতদ্বয়ের মধ্যবর্তী দূরত্ব 1 × $10^{-3}$m। ধারকটিকে 2μC আধানে চার্জিত করলে পাতদ্বয়ের মধ্যে 4 mV বিভব পার্থক্যের সৃষ্টি হয়। পরবর্তীতে পাত দুটিকে সমদ্বিখন্ডিত করে একই ব্যবধানে রেখে দুটি ধারক তৈরি করে শ্রেণি সমবায়ে সাজানো হলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0023-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ডাই ইলেকট্রিক মাধ্যম কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0023-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "“চার্জিত গোলকের কেন্দ্রে প্রাবল্য শূন্য”– ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0023-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "আদি অবস্থায় ধারকের পাতদ্বয়ের মধ্যবিন্দুতে তড়িৎ প্রাবল্য নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0023-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "পরবর্তী ঘটনায় সিçত শক্তি পূর্বাপেক্ষা বৃদ্ধি পাবে কিনা– গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0024",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-phy2/top-cq-image104.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0024-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "গাউসের সূত্রটি লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0024-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "তড়িৎ প্রবাহ স্কেলার নাকি ভেক্টর রাশি এবং কেন ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0024-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "চিত্র-০১ এর বর্তনীটিকে 20°C তাপমাত্রার 2 kg পানিতে ডুবিয়ে 1 ঘণ্টা ধরে বিদ্যুৎ সরবরাহ করলে পানির চূড়ান্ত তাপমাত্রা কত হবে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0024-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "চিত্র-২ এ $E_{2}$ = 7V ও $E_{1}$ = 18V হলে, বর্তনীটির প্রতিটি লুপে শক্তি সংরক্ষণ নীতি প্রযোজ্য হয়? গাণিতিক বিশ্লেষণসহ মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0025",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-phy2/top-cq-image106.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0025-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "পরাবৈদ্যুতিক ধ্রুবক কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0025-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "চার্জিত গোলকের কেন্দ্রে প্রাবল্য শুন্য হয় কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0025-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের চিত্র-০১ বর্তনীর তুল্য ধারকত্ব নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0025-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক অনুসারে কোন চিত্রের ধারক বর্তনীতে অধিক শক্তি সিçত হবে? গাণিতিক বিশ্লেষণের সাহায্যে ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0026",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "বায়ুপূর্ণ কোনো ধারকের পাতদ্বয়ের মধ্যবর্তী দূরত্ব 1 cm এবং প্রতি পতের ক্ষেত্রফল 1.2 $m^{2}$। ধারকটি 3 × $10^{-3}$ C চার্জ সংরক্ষণ করতে পারে। রাতুল ধারকটির ধারকত্ব বৃদ্ধির জন্য 0.75 cm পুরত্ব বিশিষ্ট 2.5 পরাবৈদ্যুতিক মাধ্যমে প্রবেশ করালো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0026-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তড়িৎ দ্বিমেরু কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0026-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "তড়িৎ ক্ষেত্রে একক ধনাত্মক চার্জের স্থান পরিবর্তন করলে কাজ কখনো শুন্য হতে পারে কি? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0026-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক অনুসারে ধারকটির প্রাথমিক অবস্থার ধারকত্ব নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0026-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "রাতুল সফল হবে কি? গাণিতিক বিশ্লেষণসহ ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0027",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি সমান্তরাল পাত ধারকের প্রতি পাতের ক্ষেত্রফল $4mm^{2}$। পাতদ্বয় বায়ুতে পরস্পর হতে 0.5 m ব্যবধানে অবস্থিত। প্রত্যেক পাতে চার্জের পরিমাণ 9 × $10^{-9}$ C।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0027-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তড়িৎ দ্বিমেরু কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0027-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "চার্জের কোয়ান্টায়ন ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0027-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "ধারকটির ধারকত্ব নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0027-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "পাতদ্বয়ের মধ্যকার বিভব পার্থক্য অর্ধেক করা হলে ধারকের সঞ্চিত শক্তির কী পরিবর্তন ঘটবে?",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0028",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-phy2/top-cq-image113.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0028-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তাড়ন বেগের সংজ্ঞা দাও।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0028-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "নিরাপত্তা ফিউজে সরু ও সংকর ধাতুর তার ব্যবহার করা হয় কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0028-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "চাবি (K) খোলা অবস্থায় AB এর মধ্য দিয়ে তড়ি প্রবাহ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0028-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "চাবি (K) খোলা এবং বন্ধ থাকা অবস্থায় AB এর দুই প্রান্তের বিভব পার্থক্যের পরিবর্তন গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0029",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি সমান্তরাল পাত ধারকের প্রতিটি পাতের ক্ষেত্রফল 4 $mm^{2}$। বায়– মাধ্যমে পাত দুটির মধ্যবর্তী দূরত্ব 0.5 m। প্রতিটি পাতে 9×$10^{-9}$C আধান দেওয়া আছে।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0029-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "গাউসের সূত্রটি (Gauss' law) বিবৃত করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0029-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "একটি বিন্দু আধানের মান 2.3×$10^{-19}$C হতে পারে না কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0029-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "ধারকটির ধারকত্ব (capacitance) নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0029-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "যদি পাতদ্বয়ের বিভব পার্থক্য অর্ধেক করা হয়, তবে ধারকের সঞ্চিত শক্তি কি আগের শক্তির এক-চতুর্থাংশ হবে? গাণিতিকভাবে ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0030",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "3 × $10^{-16}$C চার্জযুক্ত একটি তেলের ফোঁটার গোলাকার পৃষ্ঠের বিভব 500 V। পূর্বের ন্যায় দুটি ফোঁটা একত্রিত হয়ে একটি গোলাকার ফোঁটা তৈরি হলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0030-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ভরবেগের সংরক্ষণ সূত্রটি লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0030-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "নৌকা থেকে তীরে লাফ দেওয়া কঠিন কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0030-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "নতুন ফোঁটাটির পৃষ্ঠের বিভব কত হবে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0030-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "এরূপ দুটি বিপরীত চার্জযুক্ত তেলের ফোঁটা ব্যবহার করে কি ডাইপোল তৈরি করা সম্ভব? ডাইপোল মোমেন্ট কত হবে?",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0031",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "ABC একটি সমবাহু ত্রিভুজ যার প্রতিটি বাহুর দৈর্ঘ্য 3m। প্রথমে A বিন্দুতে 250 C আধান রাখা হলো। এরপর B বিন্দুতে −250 C আধান রাখা হলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0031-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "গাউসের সূত্রটি বিবৃত কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0031-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "10eV বলতে কী বোঝায়?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0031-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "প্রথম ক্ষেত্রে, C বিন্দুতে বিভব কত হবে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0031-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "B বিন্দুতে আধান স্থাপনের পূর্বে এবং পরে, C বিন্দুতে তড়িৎ প্রাবল্যের পরিবর্তন গাণিতিক প্রমাণসহ দেখাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0032",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১: একটি অঞ্চলের তড়িৎ ক্ষেত্র $^{→}$ = $\\frac{2}{5}$ $E_{0}$ $\\hat{i}$ + $\\frac{3}{5}$ $E_{0}$ $\\hat{j}$ দ্বারা প্রকাশ করা হয়েছে; যেখানে $E_{0}$ ​= 4.0 × $10^{3}$ N/C।\nদৃশ্যকল্প-২: একটি 0.10 m বাহুবিশিষ্ট সমবাহু ত্রিভুজের তিন কোণায় +q, +2q এবং -4q আধান আছে, যেখানে q = 1.0 × $10^{-7}$ C।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0032-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "গাউসীয় তল (Gaussian surface) কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0032-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "‘সকল ডাই-ইলেকট্রিকই অন্তরক, কিন্তু সকল অন্তরক ডাই-ইলেকট্রিক নয়’ –ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0032-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-১ এ Y-Z তলের সমান্তরালে অবস্থিত 0.4 $m^{2}$ ক্ষেত্রফলের একটি আয়তাকার তলের মধ্য দিয়ে তড়িৎ ফ্লাক্স (flux) গণনা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0032-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-২ এর ত্রিভুজে আধানগুলো একত্রিত করতে কি 9 × $10^{-3}$ J শক্তি প্রয়োজন হবে? সঠিক যুক্তিসহ এটি মূল্যায়ন করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0033",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি 2 মিটার বাহুবিশিষ্ট বর্গক্ষেত্রের 3 কোণায় যথাক্রমে 10nC, -15nC, 10nC আধান রাখা হলো এবং একটি একই দৈর্ঘ্যর সমবাহু ত্রিভুজের 2 কোণায় +10C এবং -10C স্থাপন করা হলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0033-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "আধান কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0033-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "আধানের কোয়ান্টায়ন বলতে কি বুঝ?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0033-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "সমবাহু ত্রিভুজের ৩য় কোণায় তড়িৎ প্রাবাল্য নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0033-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "বর্গক্ষেত্রটির কেন্দ্রে বিভব 5V হলে কেন্দ্রে তড়িৎ প্রাবাল্য কত হতে পারে বলে মনে করো? গাণিতিকভাবে নির্ণয় করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0034",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিচের বর্তনীটি লক্ষ করো এবং প্রশ্নগুলোর উত্তর দাও।",
+    "images": [
+     "data/media/hsc-phy2/partb-cq-image7.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0034-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "বিন্দু চার্জ কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0034-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "IeV বলতে কী বুঝো? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0034-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "বর্তনীটির মধ্যবর্তী ধারকের সিçত চার্জের পরিমাণ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0034-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "সর্বাধিক শক্তি সçয়ের জন্য উদ্দীপকের সমবায়টি কি যথার্থ? গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0035",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image5.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0035-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "বিভব কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0035-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "একক চার্জ দ্বারা সৃষ্ট তড়িৎক্ষেত্র সুষম হয় না কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0035-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "বর্তনীর তুল্যধারকত্ব নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0035-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "বর্তনীটি থেকে অধিক পরিমাণ সঞ্চিত শক্তি পেতে হলে কীভাবে সংযোগ দিতে হবে? গাণিতিক বিশ্লেষণের মাধ্যমে সিদ্ধান্ত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0036",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A ও B বিন্দুতে যথাক্রমে 10×$10^{-6}$C ও 5×$10^{-6}$C আধান আছে। AB এর মধ্যবিন্দু C হতে D বিন্দুর দূরত্ব 20cm। B বিন্দুর আধান C বিন্দুতে আনা হলো।",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image28.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0036-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "মোলার আপেক্ষিক তাপ কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0036-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কোনো গোলাকার পরিবাহীর ধারকত্ব ব্যাসার্ধের সাথে কীভাবে পরিবর্তিত হয়? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0036-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের 'D' বিন্দুর তড়িৎ প্রাবল্য নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0036-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের 'ই' বিন্দুর আধানকে 'ঈ' বিন্দুতে আনতে বাহ্যিক বল দ্বারা কার্য সম্পাদন হবে না-কি তড়িৎ ক্ষেত্র নিজেই কাজ করবে– গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0037",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রে 12cm দৈর্ঘ্যের বাহুবিশিষ্ট একটি সমবাহু ত্রিভুজের তিনটি কৌণিক বিন্দুতে প্রদত্ত চার্জিত হালকা বস্তু তিনটি রাখা আছে। P, BD বাহুর মধ্যবিন্দু।",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image34.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0037-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "আধানের কোয়ান্টায়ন কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0037-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সমান্তরাল পাত ধারকের অভ্যন্তরে তড়িৎ প্রাবল্য সুষম হয় কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0037-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "P বিন্দুতে বিভবের মান কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0037-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "চ বিন্দুতে কত চার্জ স্থাপন করা হলে অ বিন্দুতে রক্ষিত চার্জিত বস্তুটি স্থির থাকবে− গাণিতিকভাবে বিশ্লেষণের মাধ্যমে যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0038",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্র-১ ও চিত্র-২ এ ভিন্ন ডায়ইলেকট্রিক মিডিয়াম সম্বলিত দুটি ধারক দেখানো হলো:",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image40.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0038-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "প্রত্যাবর্তী প্রক্রিয়া কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0038-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "অর্ধপরিবাহীতে ডোপিং এর ভূমিকা আছে কি? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0038-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "চিত্র- এর ধারকত্ব নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0038-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "চিত্র-১ এবং চিত্র-২ এর সঞ্চিত শক্তির কোনো পার্থক্য থাকবে কি? গাণিতিক বিশেদ্দষণসহ মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0039",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রে AB = AC = 1m\nসুতার সাহয্যে সমভর, সমধর্মী ও সমান আধানবিশিষ্ট দুটি বস্তু A বিন্দু থেকে মুক্তভাবে ঝুলানো হয়েছে। যেখানে আধানদ্বয়ের মান 5.4 × $10^{-6}$C এবং BC = 1m। আধানদ্বয়ের অবস্থান B ও C বিন্দুতে। [g = 9.8 m/$s^{2}$]",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image55.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0039-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তড়িৎ ফ্লাক্স কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0039-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ধারকের কোন সমবায়ের ক্ষেত্রে সর্বোচ্চ সঞ্চিত শক্তি পাওয়া যায়? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0039-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "বস্তু দুটির ভর নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0039-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "A বিন্দুতে 5.4 × $10^{-6}$C মানের চার্জ স্থাপন করলে ABC ত্রিভুজের মধ্যমাত্রয়ের ছেদ বিন্দুতে − 1 C চার্জ স্থির রাখা সম্ভব কি-না? গাণিতিকভাবে যাচাই করে মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0040",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি ধারক 150টি বৃত্তাকার টিনের পাতের তৈরি। প্রতিটি পাত পরস্পর হতে 0.4 mm পুরু এবং 7.6 × $10^{-3}$ m ব্যাসার্ধের অভ্রের চাদর দ্বারা পৃথকীকৃত। অভ্রের পরাকবদু্যতিক ধ্রুবক 6 এবং একটি অন্তর একটি পাত পরস্পর যুক্ত। [ε$_{0}$ = 8.854 × $10^{-12}$ $C^{2}$ $N^{-1}$ $m^{-2}$]",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0040-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "জড় প্রসঙ্গ কাঠামো কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0040-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "তড়িৎ ক্ষেত্রে কোনো বিন্দুর বিভব 1.5 V বলতে কী বোঝায়?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0040-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের ধারকের ধারকত্ব নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0040-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "220 V বৈদ্যুতিক উৎসের সাথে 100টি টিনের পাত ও 0.6 mm পুরুত্ব মানের ধারক যুক্ত করলে উৎপন্ন শক্তি পূর্ববর্তী ধারকের উৎপন্ন শক্তি থেকে একই থাকবে না−উত্তরের সপক্ষে গাণিতিক যুক্তি দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0041",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "উপরের চিত্রানুযায়ী বায়ু মাধ্যমে অবস্থিত ABCD আয়তক্ষেত্রের A ও C বিন্দুতে যথাকক্রমে + 1.5 × $10^{-3}$ C এবং − 2.5 × $10^{-3}$ C চার্জ স্থাপন করা হলো। [∈$_{0}$ = 8.854 × $10^{-12}$ $C^{2}$ $N^{-1}$ $m^{-2}$]",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image74.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0041-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "বিন্দু চার্জ কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0041-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কোনো মাধ্যমের পরাকবদু্যতিক ধ্রুবক 2.5 বলতে কী বুঝ? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0041-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "B বিন্দুতে তড়িৎ প্রাবল্য নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0041-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "যদি B ও D বিন্দুতে একটি ধাতব তার দ্বারা যুক্ত করা হয় তবে ধনাত্মক আধান কোন দিক হতে প্রবাহিত হবে? গাণিতিকভাবে বিশেদ্দষণের মাধ্যমে মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0042",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রে বায়ু মাধ্যমে বর্গক্ষেত্রের A, B ও C বিন্দুতে যথাকক্রমে $q_{1}$ = 2 × $10^{-9}$ C, $q_{2}$ = 3 × $10^{-9}$C ও $q_{3}$ = − 4 × $10^{-9 C}$ চার্জ আছে। বর্গক্ষেত্রের প্রতিটি বাহুর দৈর্ঘ্য 1m.",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image86.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0042-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ধারক কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0042-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "চার্জের তলমাত্রিক ঘনত্ব তড়িৎ প্রাবল্যের ∈$_{0}$ গুণ− ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0042-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "বর্গক্ষেত্রের কেন্দ্র P তে তড়িৎ প্রাবল্য নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0042-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "যে কোনো চার্জকে D বিন্দু হতে P বিন্দুতে আনতে কাজ সম্পাদিত হবে কি-না− গাণিতিকভাবে বিশেদ্দষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0043",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রে ঊঋেঐ বর্গক্ষেত্রটির কেন্দ্র O।\nEF = FG = GH = HE = 1m\nপ্রথমে E, F ও ে বিন্দুতে যথাকক্রমে + 3C, − 3C, ও + 3C চার্জ হয়েছে।\nদ্বিতীয় ক্ষেত্রে H বিন্দুতে +1C চার্জের একটি হালকা বস্তু স্থাপন করা হলো।",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image92.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0043-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "কোষের অভ্যন্তরীণ রোধ কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0043-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "বিভিন্ন পরিবাহকের রোধের উষ্ণতা সহগ বিভিন্ন হয়− ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0043-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "প্রথম ক্ষেত্রে বর্গক্ষেত্রের কেন্দ্রে বিভব এর মান কত হবে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0043-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দ্বিতীয় ক্ষেত্রে রক্ষিত বস্তুটি কোন দিকে গতিশীল হবে? গাণিতিকভাবে বিশেদ্দষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0044",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "পরীক্ষাগারে দেখা যায়, একটি সমান্তরাল পাত ধারকের প্রত্যেকটি পাতের ক্ষেত্রফল 1.55 $m^{2}$। পাতদ্বয়ের মধ্যবর্তী দূরত্ব 2 cm এবং তা বাতাস দ্বারা পূর্ণ আছে। পাতদ্বয়ের বিভব পার্থক্য 50 V। পাতদ্বয়ের মধ্যে 2.5 ডাইইলেকট্রিক ধ্রুবকবিশিষ্ট পদার্থ দ্বারা পূর্ণ করলে সঞ্চিত শক্তির পরিবর্তন হয়। এক্ষেত্রে ∈$_{0}$ = 8.854 × $10^{-12}$ $C^{2}$ $N^{-1}$ $m^{-2}$।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0044-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তড়িচ্চালক বল কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0044-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সার্কিটে সান্ট ব্যবহার করা হয় কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0044-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক অনুসারে ধারকটির ধারকত্ব নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0044-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ধারকটি ডাইইলেকট্রিক পদার্থ দ্বারা পূর্ণ করলে সঞ্চিত শক্তির যে পরিবর্তন হয় তা গাণিতিকভাবে বিশেদ্দষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0045",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি সমান্তরাল পাত ধারকের পাতদ্বয়ের মধ্যবর্তী দূরত্ব 4 cm এবং এটি বায়ু দ্বারা পূর্ণ। ধারকটিতে 9.6 μC চার্জ প্রদান করায় পাতদ্বয়ের মধ্যে 200 $NC^{-1}$ তড়িৎ প্রাবল্যের সৃষ্টি হয়। পরবর্তীতে ধারকটির পাতদ্বয়ের মধ্যবর্তী স্থানে K = 1.5 মানের পরাকবদু্যতিক মাধ্যম দ্বারা পূর্ণ করা হলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0045-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "এনট্রপি কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0045-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "রুদ্ধতাপীয় প্রসারণে সিস্টেম শীতল হয়@ ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0045-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "প্রথম ক্ষেত্রে ধারকটির ধারকত্ব নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0045-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দ্বিতীয় ক্ষেত্রে ধারকটির সঞ্চিত শক্তির পরিবর্তন গাণিতিকভাবে বিশেদ্দষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0046",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিচের বর্তনীটি লক্ষ করো:",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image113.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0046-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তড়িৎ পরিবাহিতা কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0046-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "তড়িৎ প্রবাহের ফলে পরিবাহীতে তাপ উৎপন্ন হয় কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0046-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "চাবি K খোলা (OFF) অবস্থায় AB এর মধ্য দিয়ে তড়িৎ প্রবাহ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0046-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "চাবি K বন্ধ (ON) এবং খোলা (OFF) অবস্থায় AB এর দুই প্রান্তের বিভব পার্থক্যের পরিবর্তন গাণিতিকভাবে বিশেদ্দষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0047",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "উদ্দীপকটি লক্ষ করো:\nপ্রতিটি পাতের ক্ষেত্রফল $2cm^{2}$; ∈$_{o}$ = 8.854 × $10^{-12}$ $Nm^{2}$ $C^{-2}$",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image127.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0047-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "বৈদ্যুতিক দ্বিপোলের সংজ্ঞা দাও।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0047-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "γ-রশ্মি বৈদ্যুতিক ক্ষেত্র দ্বারা বিক্ষিক্রত হয় না।− ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0047-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের ধারকটির ধারকত্ব নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0047-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের M বিন্দু হতে N বিন্দুতে + 2C আধানকে নিতে কোনো কাজ সম্পন্ন হবে কি? − গাণিতিক বিশেদ্দষণের মাধ্যমে দেখাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0048",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "সমান ব্যাসার্ধের দুটি গোলক X ও Y শূন্যস্থানে পরস্পর থেকে 30 cm দূরে অবস্থিত। A গোলকে চার্জ + 6 × $10^{-12}$C এবং B গোলকে চার্জ + 24 ×$10^{-12}$ আছে।",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image136.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0048-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ধারকত্বের সংজ্ঞা দাও।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0048-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কুলম্বের সূত্রের সীমাবদ্ধতা ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0048-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "R বিন্দুতে তড়িৎ বিভব নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0048-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "R বিন্দুতে তড়িৎ প্রাবল্য শূন্য হতে পারে কী? গাণিতিক বিশেদ্দষণ করে যুক্তি উপস্থাপন করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0049",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image149.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0049-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "সান্ট কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0049-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "তড়িৎ ক্ষেত্রের ধারণা ব্যাখ্যায় কুলম্বের সূত্রের সীমাবদ্ধতা ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0049-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "গোলকদ্বয়ের সংযোজক সরলরেখা বরাবর নিরপেক্ষ বিন্দুর অবস্থান নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0049-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "গোলকদ্বয় একটি পরিবাহী তার দ্বারা সংযুক্ত করা হলে গোলকদ্বয়ে চূড়ান্ত চার্জের পরিমাণের তূলনামূলক বিশেদ্দষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0050",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "সমান ব্যাসার্ধের দুটি গোলক X ও Y শূন্যস্থানে পরস্পর থেকে 30 cm দূরে অবস্থিত। A গোলকে চার্জ + 6 × $10^{-12}$C এবং B গোলকে চার্জ + 24 × $10^{-12}$C আছে।",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image155.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0050-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "অপবর্তন কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0050-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ডিজিটাল ও এনালগ পদ্ধতির মধ্যে পার্থক্য নিরূপণ করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0050-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "R বিন্দুতে তড়িৎ বিভব নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0050-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "R বিন্দুতে তড়িৎপ্রাবল্য শূন্য হতে পারে কিনা? গাণিতিক বিশেদ্দষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0051",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রে একটি বৃত্তাকার পথের A এবং B বিন্দুতে দুটি চার্জ স্থাপন করা হয়েছে।\nP বৃত্তের কেন্দ্র, বৃত্তের ব্যাসার্ধ 15 cm এবং AB = BC = CD = DA।",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image168.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0051-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তড়িৎ ফ্লাক্স কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0051-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কোনো বস্তুর আধান 7.5 e হতে পারে না কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0051-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের P বিন্দুতে তড়িৎ প্রাবল্যের মান নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0051-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "C ও D বিন্দুর সাথে একটি পরিবাহী তার যুক্ত করলে, পরিবাহীর মুক্ত ইলেকট্রনগুলো কোন দিকে গতিশীল হবে? গাণিতিকভাবে মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0052",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image173.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0052-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ধারক কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0052-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ধারক এবং তড়িৎ কোষের তুলনা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0052-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "বর্তনীর তুল্য ধারকত্ব বের করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0052-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "বর্তনীর কোন ধারকটিতে সঞ্চিত শক্তির পরিমাণ সবচেয়ে বেশি? গাণিতিক বিশেদ্দষণপূর্বক মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0053",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "20 $cm^{2}$ ক্ষেত্রফলের দুটি ধাতব পাতকে 3 cm ব্যবধানে রেখে চিত্র অনুযায়ী ধারক তৈরি করা হলো। পরবর্তীতে K = 5 এবং 2 mm পুরুত্ব বিশিষ্ট একটি বণ্ডক পাতদ্বয়ের মাঝে রেখে ধারকত্ব নির্ণয় করা হলো।",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image182.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0053-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "1 eV বলতে কী বুঝ?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0053-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কোনো ধারকের গায়ে 0.025 μF − 220 V লেখা থাকলে কী বুঝায়− ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0053-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "প্রথম ক্ষেত্রে পাতদ্বয় সম্পূর্ণ চার্জিত হলে সঞ্চিত শক্তির পরিমাণ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0053-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "১ম ক্ষেত্রের তুলনায় ২য় ক্ষেত্রে ধারকের কীরূপ পরিবর্তন হবে− গাণিতিকভাবে নির্ণয় করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0054",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image190.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0054-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ইঞ্জিনের কর্মদক্ষতা কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0054-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "চার্জিত গোলাকার পরিবাহীর কেন্দ্রে তড়িৎ প্রাবল্য শূন্য হয় কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0054-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের P বিন্দুতে তড়িৎ বিভব বের করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0054-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "OP রেখা দ্বিমেরুর মধ্য বিন্দুতে যথাকক্রমে 0° এবং 90° কোণ উৎপন্ন করলে P বিন্দুতে তড়িৎ প্রাবল্যের কীরূপ পরিবর্তন হবে? গাণিতিক ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0055",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দ্বাদশ শ্রেণির ছাত্রী লাবিবা বলল, A বিন্দুতে স্থাপিত P বস্তুটি ঝুলবে। কিন্তু তার বান্ধবী লামিসা বলল, একটি সম্ভব নয়।",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image191.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0055-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "গাউসের সূত্রটি বিবৃত করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0055-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "চার্জিত গোলাকার পরিবাহীর কেন্দ্র থেকে দূরত্ব-বনাম বিভব লেখচিত্রের প্রকৃতি ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0055-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের A বিন্দুর বিভবের মান কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0055-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে উল্লিখিত দুই জনের মধ্যে কার উক্তিটি সঠিক? গাণিতিকভাবে যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0056",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রানুযায়ী বর্তনীতে যুক্ত ধারকগুলোর প্রতিটির মান 900 PF। পাতদ্বয়ের ব্যবধান 0.4 cm। ∈$_{0}$ = 8.85 × $10^{-12}$ $C^{2}$ $N^{-1}$ $m^{-2}$।",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image217.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0056-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ইলেকট্রনের তাড়ন বেগ কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0056-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কার্শফের প্রথম সূত্র চার্জের সংরক্ষণ নীতি মেনে চলে– ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0056-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "ধারককে যে কোনো একটি পাতের ক্ষেত্রফল নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0056-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$C_{3}$ ধারকের অপসারণ করে $C_{1}$ ধারকের মধ্যে কাগজ (K = 3) দ্বারা পূর্ণ করা হলে, বর্তনীর সঞ্চিত তড়িৎ শক্তি পূর্বাপেক্ষা বেশি হবে কিনা? গাণিতিকভাবে যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0057",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image218.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0057-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ধারকত্ব কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0057-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কোনো বস্তুতে চার্জের মান নিরবচ্ছিন্ন হতে পারে না– ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0057-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "বর্তনীর AB অংশের বিভব পার্থক্য কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0057-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$R_{5}$ রোধ অপসারণ করে বর্তনী সম্পূর্ণ করলে মূল প্রবাহের কীরূপ পরিবর্তন হবে? গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0058",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রানুযায়ী বর্গক্ষেত্রের কেন্দ্র O-তে 1 μC চার্জিত 12 kg ভরের একটি ধাতব গোলক রাখা হলো।",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image220.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0058-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "গাউসের সূত্রটি বিবৃত করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0058-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "বর্তনীতে প্রবাহ পরিমাপে অ্যামিটারকে শ্রেণিতে সংযুক্ত করার কারণ ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0058-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের ‘O’ বিন্দুতে মোট বিভব কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0058-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ধাতব গোলকটিকে সাম্যাবস্থায় রাখতে কী পরিমাণ বল কোনদিকে প্রয়োগ করতে হবে? গাণিতিকভাবে যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

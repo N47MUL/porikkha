@@ -2675,6 +2675,2302 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-phy2-10-cq-0001",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি ট্রানজিস্টরের কালেক্টর প্রবাহ 0.072A এবং বেইজ প্রবাহ 0.008A। অপর ট্রানজিস্টরের ইমিটার প্রবাহ 0.065A এবং বেইজ প্রবাহ 0.005A।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-10-cq-0001-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "জেনার ক্রিয়া কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0001-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "নিম্ন তাপমাত্রায় অর্ধপরিবাহি অন্তরকের মত আচরণ করে কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0001-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "প্রথম ট্রানজিস্টরের প্রবাহ বিবর্ধন গুণক কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0001-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের ক্ষেত্রে কোন ট্রানজিস্টরের প্রবাহলাভ বেশি বলে তুমি মনে করো? বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-cq-0002",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-phy2/top-cq-image9.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-10-cq-0002-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "লরেঞ্জ বল কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0002-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "চৌম্বক হিসটেরোসিস ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0002-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "চিত্র-১ এ প্রদর্শিত প্রবাহের সমীকরণ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0002-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ট্রানজিস্টর-১ ও ট্রানজিস্টর-২ এর মধ্যে প্রবাহ বিবর্ধক গুণক ও প্রবাহ লাভ এর জন্য কোনটি বেশি উপযোগী?– গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-cq-0003",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "উদ্দীপকের প্রদত্ত বর্তনীটি লক্ষ্য করো। $n_{ρ}$ : $n_{s}$ = 20 : 1 এবং প্রতিটি ডায়োডের নী ভোল্টেজ 0.3V।",
+    "images": [
+     "data/media/hsc-phy2/top-cq-image16.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-10-cq-0003-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "কাল দীর্ঘায়ন কি?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0003-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ফোটনের স্থির ভর শূন্য কোনো ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0003-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "আউটপুট ভোল্টেজ $V_{0}$ এর মান নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0003-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রদত্ত সার্কিটটি দিক পরবর্তী প্রবাহকে সম্পূর্ণরূপে একমুখী প্রবাহে রূপান্তর করতে সক্ষম কিনা তা প্রয়োজনীয় চিত্রসহ বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-cq-0004",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "সাধারণ এমিটার ট্রানজিস্টর সার্কিট এর ইনপুট ভোল্টেজ 1.1V থেকে বৃদ্ধি করে 1.6 V করা হয়। এতে পীঠ প্রবাহ 8 mA থেকে বৃদ্ধি পেয়ে 28 mA হয়। ফলে আউটপুট লোড রেজিস্ট্যান্স 150 ohm এর জন্য কারেন্ট গেইন 75 পাওয়া যায়।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-10-cq-0004-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ডোপায়ন কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0004-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "বিশুদ্ধ অর্ধ পরিবাহীতে অপদ্রব্য মিশ্রিত করা হয় কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0004-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "এমিটার প্রবাহের পরিবর্তন নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0004-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের ট্রানজিস্টর থেকে ক্ষমতা লাভ 35,000 পাওয়া সম্ভব কি-না? গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-cq-0005",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-phy2/top-cq-image23.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-10-cq-0005-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "আলোর সমবর্তন কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0005-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ফার্মটের নীতি ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0005-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "চিত্র হতে প্রবাহ লাভ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0005-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "চিত্রটি কীভাবে সুইচ হিসেবে ব্যবহৃত হয়, চিত্রসহ ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-cq-0006",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি সাধারণ নিঃসারক ট্রানজিস্টরের গতীয় রোধ ($R_{1}$) এর মান 65Ω। নিৎসারক প্রবাহ, $I_{C}$ = 4.5mA এবং প্রবাহ লাভ β = 95।",
+    "images": [
+     "data/media/hsc-phy2/top-cq-image33.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-10-cq-0006-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ডোপিং কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0006-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "p − type সেমিকন্ডাক্টরে ত্রিযোজী মৌল ব্যবহার করা হয় কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0006-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "ট্রানজিস্টরটির নিঃসারক ($I_{E}$) প্রবাহের মান নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0006-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের তথ্য থেকে 150% ভোল্টেজ লাভ ($V_{A}$) পাওয়া সম্ভব কিনা? গাণিতিক বিশ্লেষণ পূর্বক মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-cq-0007",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-phy2/top-cq-image41.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-10-cq-0007-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "P − type অর্ধপরিবাহী কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0007-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "তাপমাত্রা বৃদ্ধিতে অর্ধপরিবাহীর রোধ কমে– ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0007-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "বর্তনীতে প্রবাহ লাভ কত হবে? নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0007-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের বর্তনীটি সুইচ হিসেবে কাজ করানো সম্ভব– বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-cq-0008",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "কক্সবাজারের লোহাগড়ায় ট্রেন কর্তৃক হাতীর মৃতু্য রোধে কৃত্রিম বুদ্ধিমত্তা সংযুক্ত সেন্সরই নিরাপদ। বক্সবাজারগামী ট্রেনের সেন্সরে বর্তনী চিত্র-১ এর অনুরূপ লজিক পেট এবং জোরালো হর্ণ তৈরিতে চিত্র-২ এর ন্যায় বর্তনী ব্যবহার করা হয়।",
+    "images": [
+     "data/media/hsc-phy2/top-cq-image47.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-10-cq-0008-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "P-টাইপ অর্ধ-পরিবাহী কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0008-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ডোপিং এর প্রয়োজনীয়তা ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0008-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "বর্তনী চিত্র-১ এর সত্যক সারণী লেখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0008-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "২নং চিত্রের বর্তনীটি হর্ণ তৈরির উপযোগী কি না? গাণিতিকভাবে ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-cq-0009",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিচে একটি কমন এমিটার n-p-n ট্রানজিস্টর বর্তনী দেখানো হলো।",
+    "images": [
+     "data/media/hsc-phy2/top-cq-image51.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-10-cq-0009-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ভরত্রুটি কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0009-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "p-n জাংশন ডায়োডের বৈশিষ্ট্য সূচক লেখচিত্র অাঁকো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0009-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "প্রবাহ বিবর্ধন গুণক নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0009-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের বর্তনী থেকে বিবর্ধিত সংকেত পাওয়া সম্ভব কিনা ভোল্টেজ গেইন নির্ণয়ের মাধ্যমে গাণিতিকভাবে দেখাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-cq-0010",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রে একটি সাধারণ নিঃসারক p-n-p অ্যামপ্লিফায়ার বর্তনী দেখানো হয়েছে। যেখানে ভূমি প্রবাহ, $I_{B}$ = 0.2 × $10^{-3}$ A ও নিঃসারক প্রবাহ, $I_{E}$ = 10 × $10^{-3}$ A।",
+    "images": [
+     "data/media/hsc-phy2/top-cq-image55.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-10-cq-0010-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "শক্তি ব্যান্ড কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0010-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কৃষ্ণবিবর হতে আলো নির্গত হতে পারে না কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0010-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "কারেন্ট গেইন β নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0010-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$V_{CC}$ = 20 V এবং লোড রোধ $R_{L}$ = 1000Ω হলে নিঃসারক এবং সংগ্রাহকের মধ্যে বিভব পতন $V_{CE}$ = 10.2 V হবে– বক্তব্যটির যথার্থতা গাণিতিকভাবে যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-cq-0011",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিচের চিত্রে একটি কমন এমিটার n p n ট্রানজিস্টর বর্তনী দেখানো হলো:",
+    "images": [
+     "data/media/hsc-phy2/top-cq-image65.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-10-cq-0011-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "কৃষ্ণ গহ্বর কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0011-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "p-n ফাংশনের (I-V) লেখচিত্র অংকন করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0011-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের বর্তনীর পাওয়ার গেইন নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0011-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের বর্তনীকে ভোল্টেজ বিবর্ধক হিসেবে ব্যবহার করা যাবে কি-না? গাণিতিক বিশ্লেষণের মাধ্যমে যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-cq-0012",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি কমন ইমিটার ট্রানজিস্টরের জন্য B = 70, $R_{C}$ = 6 kΩ, $R_{E}$ = 1 kΩ, ডিসি সাপ্লাই ভোল্টেজ $V_{CC}$ = 12V, বেস-ইমিটার ভোল্টেজ 0.7V। ধরে নাও বেস সরাসরি গ্রাউন্ডের সাথে যুক্ত নয়।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-10-cq-0012-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "লীকেজ প্রবাহ কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0012-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ট্রানজিস্টারে পীঠের পুরুত্ব কম রাখা হয় কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0012-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "বেস কারেন্ট বের করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0012-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের তথ্যমতে ট্রানজিস্টরটি বিবর্ধক হিসাবে যথোপযুক্ত কিনা? গাণিতিক যুক্তি দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-cq-0013",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "উদ্দীপকটি লক্ষ্য করে নিচের প্রশ্নগুলোর উত্তর দাও:",
+    "images": [
+     "data/media/hsc-phy2/top-cq-image73.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-10-cq-0013-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "রেকটিফায়ার কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0013-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "p-n ফাংশন ডায়োডে বিভব প্রাচীর সৃষ্টির কারণ ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0013-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "প্রথম বর্তনীটির (চিত্র-১) কারেন্ট গেইন নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0013-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দ্বিতীয় বর্তনীর চিত্র (চিত্র-২) এর বিভব গেইন প্রথম বর্তনীর (চিত্র-১) এর তুলনায় বাড়বে গাণিতিক বিশ্লেষণ করে সিদ্ধান্তটি যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-cq-0014",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "পদার্থ বিজ্ঞান বিষয়ের জনৈক শিক্ষক শ্রেণিতে একদিন P − N জাংশন সৃষ্টি ও P − N জাংশনের বৈশিষ্ট্য লেখ নিয়ে আলোচনা করলেন। তিনি জাংশনকে কিভাবে সম্মুখবর্তী ও বিপরীতমুখী ঝোঁক ব্যবহার করতে হয় সেটিও বর্তনী চিত্রসহ বিস্তারিত বর্ণনা করলেন অতঃপর নিচের চিত্রটি অংকন করলেন।",
+    "images": [
+     "data/media/hsc-phy2/top-cq-image78.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-10-cq-0014-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "লজিক গেট কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0014-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "NAND কে সার্বজনগেইট বলা হয় কেন– ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0014-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের লেখচিত্রে BC অংশের গতীয় রোধ কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0014-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের (P − N) জাংশনের V − I লেখচিত্রে ভিন্নতা পাওয়ার তুলনামূলক আলোচনা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-cq-0015",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রে p-n জাংশনের I-V লেখচিত্র দেখানো হয়েছে।",
+    "images": [
+     "data/media/hsc-phy2/top-cq-image83.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-10-cq-0015-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "সর্বজনীন সেট কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0015-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ট্রানজিস্টার কীভাবে সুইচ হিসেবে কাজ করে– ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0015-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "AB অংশের গতীয় রোধ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0015-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "লেখচিত্রের AB ও ACD অংশে বিভব পার্থক্যের সাথে তড়িৎ প্রবাহের ভিন্নতার কারণ বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-cq-0016",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$I_{E}$ = 0.70 mA ; $I_{B}$ = 0.04 mA",
+    "images": [
+     "data/media/hsc-phy2/top-cq-image92.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-10-cq-0016-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ডায়োড কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0016-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "লাল বা রক্তিম দানব কিভাবে সৃষ্টি হয়?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0016-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের ট্রান্সজিস্টর প্রবাহ লাভ বের করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0016-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "বর্তনীটির ইনপুটে একটি দুর্বল সংকেত প্রয়োগ করে আউটপুটে একটি বিবর্ধিত সংকেত পাওয়া যাবে– উক্তিটির যথার্থতা যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-cq-0017",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি n-p-n ট্রানজিস্টরকে সাধারণত নিঃসারক বিন্যাসে সজ্জিত করা হলো। এক্ষেত্রে নিঃসারক প্রবাহ 1.75mA এবং পীঠ প্রবাহ 0.07 mA পাওয়া গেল। পরবর্তীতে সাধারণ পীঠ বিন্যাসে নিঃসারক প্রবাহ এবং সংগ্রাহক প্রবাহ 4 গুণ করা হলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-10-cq-0017-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "বায়াস ভোল্টেজ কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0017-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "একটি ট্রানজিস্টর কীভাবে সুইচ হিসেবে আচরণ করে ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0017-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের প্রথম বিন্যাসে প্রবাহ লাভ গুণক নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0017-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "বিবর্ধক হিসেবে উদ্দীপকের কোন বিন্যাস বেশি কার্যকর? বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-cq-0018",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি সাধারণ নিঃসারক ট্রানজিস্টর সংযোগে 0.95V ও 1.15 V বিভব প্রয়োগ করলে যথাক্রমে 10 mA ও 30 mA নিঃসারক প্রবাহ পাওয়া যায়। ট্রানজিস্টরটির প্রবাহ বিবর্ধন গুণক α = 0.98 এবং ভার রোধ 100Ω।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-10-cq-0018-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "কুরী কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0018-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "শৃঙ্খল বিক্রিয়া ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0018-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "ট্রানজিস্টরটির প্রবাহ লাভ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0018-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের ট্রানজিস্টর সংযোগটি বিবর্ধন হিসেবে কাজ করে– গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-cq-0019",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "এখানে, $I_{c}$ = 35 mA",
+    "images": [
+     "data/media/hsc-phy2/top-cq-image105.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-10-cq-0019-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ডোপিং কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0019-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ডোপিং বাড়ালে p-n জাংশনের $V_{bi}$ বাড়ে নাকি কমে নাকি অপরিবর্তিত থাকে? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0019-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "প্রদত্ত চিত্র থেকে $I_{B}$ এর মান নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0019-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "চিত্র অনুসারে Output Signal এর মান Input Signal এর মান অপেক্ষা বেশি হবে কিনা? গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-cq-0020",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "ভূমি প্রবাহ, $I_{B}$ = 0.25 × $10^{-3}$ A\nনিঃসারক প্রবাহ, $I_{E}$ = 11 × $10^{-3}$ A।",
+    "images": [
+     "data/media/hsc-phy2/top-cq-image112.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-10-cq-0020-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "শ্বেত বামন কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0020-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "“চন্দ্রশেখর সীমা বলতে কী বোঝায়?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0020-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "কারেন্ট গেইন α নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0020-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$V_{CC}$ = 30 V এবং তার রোধ $R_{L}$ = 1100 Ω হলে নিঃসরক এবং সংগ্রাহকের মধ্যে বিভব পতন $V_{CE}$ = 10.7V হবে- বক্তব্যটির যথার্থতা যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-cq-0021",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রে, $I_{E}$​=3mA এবং $I_{B}$​=15μA।",
+    "images": [
+     "data/media/hsc-phy2/cadet-cq-image10.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-10-cq-0021-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "নিঃশেষিত স্তর (Depletion layer) এর সংজ্ঞা দাও।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0021-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "পূর্ণ তরঙ্গ রেকটিফায়ারের (full wave rectifier) বর্তনী চিত্র অঙ্কন করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0021-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "প্রবাহ লাভ গুণক (β) নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0021-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে উল্লিখিত ডিভাইসটি বৈদ্যুতিক সুইচ হিসেবে অত্যন্ত জনপ্রিয়—গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-cq-0022",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "কোনো ট্রানজিস্টরের সাধারণ নিঃসারক সংযোগে প্রবাহ বিবর্ধন 50 এবং এর অন্তর্গামী ও বহির্গামী রোধ যথাক্রমে 5Ω ও 50 Ω।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-10-cq-0022-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "সার্বজনীন গেইট কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0022-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "“ডায়োড আধান নিরপেক্ষ” ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0022-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "ট্রানজিস্টরটির সাধারণ পীঠ সংযোগের প্রবাহ বিবর্ধন নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0022-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ট্রানজিস্টরটির উদ্দীপকের সংযোগের ক্ষেত্রে ক্ষমতা লাভ এর ভোল্টেজ লাভের চেয়ে বেশি− বাক্যটির যথার্থতা আলোচনা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-cq-0023",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "উদ্দীপকে একটি সাধারণ নিঃসারক n − p − n বর্তনী দেখানো হলো।",
+    "images": [
+     "data/media/hsc-phy2/partb-cq-image11.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-10-cq-0023-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ডোপিং কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0023-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "Break down voltage কাকে বলে? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0023-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের বর্তনীতে α = 0.98 হলে ক্ষমতা লাভ কত হবে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0023-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের বর্তনী থেকে বহিঃগামী সিগন্যালের ক্ষমতা ও অন্তঃগামী সিগন্যালের ক্ষমতা কিরূপ পরিবর্তন হবে? গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-cq-0024",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি দুর্বল সংকেত 125 গুণ বিবর্ধিত করার জন্য একটি কমন এমিটার ট্রানজিস্টরের পীঠপ্রবাহ 20μA পরিবর্তন করলে সংগ্রাহক প্রবাহে 3 mA পরিবর্তন হয়।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-10-cq-0024-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "বিশুদ্ধ অর্ধপরিবাহী কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0024-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সম্মুখ ঝোঁকে একটি p-n জংশন ডায়োড পরিবাহীর ন্যায় আচরণ করে–ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0024-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের ট্রানজিস্টরটি প্রবাহ বিবর্ধক গুণক নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0024-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের ট্রানজিস্টরটি দ্বারা লক্ষ্য অর্জন করা সম্ভব কি-না–গাণিতিকভাবে ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-cq-0025",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিচের বর্তনীটি লক্ষ করো এবং প্রশ্নগুলোর উত্তর দাও:",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image15.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-10-cq-0025-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "অর্ধ-পরিবাহী কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0025-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "p-টাইট ও n-টাইপ অর্ধপরিবাহীর মধ্যে পার্থক্য লেখো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0025-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের ট্রানজিস্টরের প্রবাহ বিবর্ধন গুণক নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0025-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের বর্তনীতে $R_{L}$ এর মান অর্ধেক করা হলে ভোল্টেজ গেইন পূর্বের অর্ধেক হবে কিনা– গাণিতিকভাবে যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-cq-0026",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image32.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-10-cq-0026-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "নিউক্লিয় চুল্লি কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0026-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "একটি কোষ কখন ধ্রুব কারেন্ট উৎস হিসাবে কাজ করে? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0026-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের চিত্র-১ এ বর্ণিত বর্তনীর সত্যক সারণি তৈরি করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0026-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের চিত্র-২ এ বর্ণিত সত্যক সারণি যে লজিক গেইট নির্দেশ করে তা দিয়ে চিত্র-১ এ বর্ণিত বর্তনী বাস্তবায়ন করা যাবে কিনা– বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-cq-0027",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image37.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-10-cq-0027-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "নিউক্লিয়ার ফিশান কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0027-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "অক্ষত পরমাণুর সংখ্যা বনাম সময় লেখচিত্রটির প্রকৃতি ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0027-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের বর্তনীর লজিক গেট-এর আউটপুট, বুলিয়ানে প্রকাশ করে ট্রূথ টেবিল লেখো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0027-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের বর্তনীটি শুধু NAND গেট দ্বারা বাস্তবায়ন সম্ভব− সত্যতা সঠিক বর্তনী চিত্র দ্বারা যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-cq-0028",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image42.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-10-cq-0028-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "সান্ট কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0028-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সমআয়তন প্রক্রিয়ায় কী পরিমাণ কাজ হয়? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0028-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "বর্তনীর সর্বোচ্চ তড়িৎ প্রবাহ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0028-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে R এর পরিবর্তে একটি P-N জাংশন ডায়োড ব্যবহার করলে I~V লেখচিত্রের কোনো পরিবর্তন পরিলক্ষিত হবে কি? বিশেদ্দষণসহ মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-cq-0029",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "100Ω রোধের একটি বৈদ্যুতিক বা্ব হতে সর্বাধিক উজ্জ্বলতা পেতে কমপক্ষে 220 V প্রয়োজন। বা্বটিকে একটি কমন ইমিটর ট্রানজিস্টরের আউটপুটে যুক্ত করা হলো। ইনপুটে 1.15V বিভব প্রয়োগ করা হলে বেস প্রবাহ 30 mA পাওয়া যায়। ট্রানজিস্টরের প্রবাহ লাভ, β = 75।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-10-cq-0029-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ডোপিং কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0029-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "অর্ধপরিবাহীকে তাপ দিলে পরিবাহীর ন্যায় আচরণ করে@ ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0029-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের ট্রানজিস্টরের প্রবাহ বিবর্ধক গুণক α নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0029-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের বা্বটি হতে সর্বাধিক উজ্জ্বলতা পাওয়া যাবে কিনা@ গাণিতিক বিশেদ্দষণসহ যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-cq-0030",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "সাধারণ এমিটার ট্রানজিস্টার সার্কিট এর ইনপুট ভোল্টেজ 1.1 V থেকে বৃদ্ধি করে 1.6V করা হয়। এতে পীঠ প্রবাহ 8 mA থেকে বৃদ্ধি পেয়ে 28 mA হয়। ফলে আউটপুট লোড রেজিস্টান্স 150 Ω এর জন্য কারেন্ট গেইন 75 পাওয়া যায়।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-10-cq-0030-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "অর্ধপরিবাহী কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0030-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দুটি পৃথক p-n জাংশন ডায়োডকে জোড়া লাগিয়ে p-n-p ট্রানজিস্টর তৈরি করা যায় না কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0030-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "এমিটার প্রবাহের পরিবর্তন নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0030-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের ট্রানজিস্টর থেকে ক্ষমতা লাভ 35,000 পাওয়া সম্ভব কি-না? গাণিতিকভাবে বিশেদ্দষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-cq-0031",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্র-১ এ নিঃসারক প্রবাহ 1.45 mA এবং সংগ্রাহক প্রবাহ 1.08 mA ২নং চিত্রে ভূমি প্রবাহ 0.11 mA এবং β = 10.",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image95.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-10-cq-0031-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ডোপিং কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0031-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ডায়োডের ক্ষেত্রে বিপরীত ঝোঁকের লেখচিত্র ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0031-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "১নং চিত্রের উপাত্ত থেকে প্রবাহ বিবর্ধন গুণক (α) নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0031-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "বিবর্ধক হিসেবে বর্তনী দুটির কার্যকারিতার তুলনামূলক গাণিতিক বিশেদ্দষণ করে স্বপক্ষে যুক্তি দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-cq-0032",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি ট্রানজিস্টরের সাধারণ পীঠ সংযোগ থাকা অবস্থায় পীঠ প্রবাহ ও নিঃসারক প্রবাহের মান যথাকক্রমে 0.04 mA ও 0.7 mA পাওয়া যায়।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-10-cq-0032-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তাপগতিবিদ্যার ১ম সূত্রটি লেখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0032-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ডোপিং কেন করা হয়? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0032-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক অনুযায়ী ট্রানজিস্টরটির প্রবাহ বিবর্ধক গুণকের মান নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0032-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ট্রানজিস্টরটির প্রবাহ লাভ β এর মানের পরিবর্তন কিরূপ হবে যদি পীঠ প্রবাহের মান দ্বিগুণ করা হয়? গাণিতিক বিশেদ্দষণসহকারে উত্তর দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-cq-0033",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "উদ্দীপকটি লক্ষ করো:\nট্রানজিস্টরের প্রবাহ বিবর্ধক গুণক 0.96 এবং অন্তরোধ 100Ω।",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image114.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-10-cq-0033-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "লিকেজ প্রবাহ কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0033-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কোনো গোলীয় পরিবাহীর ধারকত্ব কোন কোন বিষয়ের উপর নির্ভর করে? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0033-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "$I_{C}$ এর মান নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0033-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে ভোল্টেজ গেইন 100 অপেক্ষা বেশি@ যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-cq-0034",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিচের উদ্দীপকটি লক্ষ করো:",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image131.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-10-cq-0034-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "নিঃশেষিত স্তর কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0034-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "p-n-p ট্রানজিস্টর অপেক্ষা n-p-n ট্রানজিস্টর অধিক কার্যকর কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0034-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "১নং বর্তনীর সত্যক সারণি লেখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0034-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের সত্যক সারণির লজিক গেইটের সাথে একটি NOT গেইট যুক্ত করলে কোনো লজিক গেইট তৈরি হবে কিনা− তা চিত্র ও সত্যক সারণির সাহায্যে ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-cq-0035",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রে p-n জাংশনের I − V লেখচিত্র দেখানো হয়েছে:",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image138.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-10-cq-0035-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ডোপিং কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0035-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "তাপমাত্রার সাথে অর্ধপরিবাহীর রোধের পরিবর্তন ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0035-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "AB অংশের গতীয় রোধ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0035-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "লেখচিত্রের AB ও ACD অংশে বিভব পার্থক্যের সাথে তড়িৎ প্রবাহের ভিন্নতার কারণ বিশেদ্দষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-cq-0036",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image152.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-10-cq-0036-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ডিপ্লেশন লেয়ার কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0036-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "বিপরীত ঝোঁকে ডায়োডে তড়িৎ প্রবাহ হয় না কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0036-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "বর্তনীতে প্রবাহ লাভ কত হবে? নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0036-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের বর্তনীটি সুইচ হিসাবেও কাজ করানো সম্ভব− বিশেদ্দষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-cq-0037",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি (pnp) ট্রানজিস্টরে $10^{-8}$ sec সময়ে 100 টি হোল এমিটার অঞ্চল হতে নির্গত হয় যার মধ্যে 97% পীঠ অঞ্চল অতিকক্রম করে সংগ্রাহক অঞ্চলে পৌঁছে।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-10-cq-0037-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "অক্টাল নম্বর পদ্ধতি কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0037-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সিলিকন অপেক্ষা জার্মেনিয়ামের ক্ষেত্রে যোজন ইলেকট্রন সহজে পরিবহণ ব্যান্ডে যাবে −ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0037-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "এমিটার প্রবাহ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0037-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের আলোকে α = $\\frac{β}{1 + β}$ এর সত্যতা যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-cq-0038",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image184.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-10-cq-0038-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ডোপিং কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0038-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "n-টাইপ অর্ধপরিবাহী তড়িৎ নিরপেক্ষ কি-না? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0038-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের বিন্যাসে প্রবাহ বিবর্ধন কত হবে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0038-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "নিঃসারক বাহুর মধ্য দিয়ে কী পরিমাণ তড়িৎ প্রবাহ পাঠালে বহির্গামীতে 5 Watt ক্ষমতা পাওয়া যাবে? গাণিতিকভাবে বিশেদ্দষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-cq-0039",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি কমন এমিটার n-p-n ট্রানজিস্টর বর্তনী দেখানো হলো। ট্রানজিস্টরটির গতীয় রোধ 40Ω এবং কারেন্ট গেইন 75।",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image194.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-10-cq-0039-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "p-টাইপ অর্ধপরিবাহী কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0039-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "তাপমাত্রা বৃদ্ধিতে অর্ধপরিবাহীর রোধ কমে@ ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0039-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "ট্রানজিস্টরটির প্রবাহ বিবর্ধন গুণক নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0039-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের বর্তনী থেকে 120 মানের ভোল্টেজ গেইন পাওয়া সম্ভব কিনা? গাণিতিক বিশেদ্দষণের মাধ্যমে যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-cq-0040",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি ট্রানজিস্টরের কালেক্টর প্রবাহ 0.072A এবং বেইজ প্রবাহ 0.008 A। অপর একটি ট্রানজিস্টরের ইমিটার প্রবাহ 0.065 A এবং বেইজ প্রবাহ 0.005 A।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-10-cq-0040-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "শক্তি ব্যান্ড কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0040-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ডোপিং তড়িৎ পরিবাহিতার জন্য সহায়ক– ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0040-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "প্রথম ট্রানজিস্টরের প্রবাহ বিবর্ধন গুণক বের করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0040-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রবাহ বিবর্ধক হিসেবে কোন ট্রানজিস্টরটি বেশি উপযোগী? বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

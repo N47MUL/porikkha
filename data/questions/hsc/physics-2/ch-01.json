@@ -4600,6 +4600,3354 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0001",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি কার্নো ইঞ্জিনের উৎসের তাপমাত্রা 340K। এই তাপমাত্রায় ইঞ্জিনটি উৎস হতে 2000J তাপ শোষণ করে এবং তাপগ্রাহকে 240K তাপমাত্রায় 1000J তাপ বর্জন করে।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0001-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "পানির ত্রৈধ বিন্দু কি?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0001-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$C_{v}$ < $C_{p}$ কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0001-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "এনট্রপির পরিবর্তন নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0001-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ইঞ্জিনটির উৎসের তাপমাত্রা 110K বাড়ালে দক্ষতার কিরূপ পরিবর্তন হবে? বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0002",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "2 মোল পরিমাণ দ্বি-পারমাণবিক গ্যাসের একটি সিস্টেম নিচের চিত্রের ন্যায় যথাকমে AB পথে ধীরে ধীরে ও পরে ACB পথে রূপান্তরিত হয়ে B বিন্দুতে উপনীত হলো। $C_{V}$ = 20.$77Jmol^{-1}$ $K^{-1}$ এবং R = 8.314J $mol^{-1}$ $K^{-1}$।",
+    "images": [
+     "data/media/hsc-phy2/top-cq-image7.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0002-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "সমোষ্ণ প্রক্রিয়া কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0002-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, রুদ্ধতাপীয় প্রসারণে সিসেটম শীতল হয়।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0002-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "ACB পদে অভ্যন্তরীণ শক্তির পরিবর্তন নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0002-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ACB ও AB পথের কোনটিতে এনট্রপির পরিবর্তন বেশী হবে? গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0003",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "কোনো ইঞ্জিন এর অন্তর্গামী তাপের $\\frac{1}{5}$অংশ কাজে রূপান্তর করে। গ্রাহকের তাপমাত্রাকে আরও 62°C বৃদ্ধি করলে দক্ষতা দ্বিগুণ হয়। দক্ষতা বৃদ্ধির উদ্দেশ্যে উৎসের তাপমাত্রা 100°C বাড়ানো হলো এবং পরবর্তীতে গ্রাহকের তাপমাত্রা সমপরিমাণ কমানো হলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0003-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তাড়ণ বেগ কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0003-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "শান্টের রোধ শূন্য বা অসীম হয় কিনা? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0003-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উৎসের তাপমাত্রা বের করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0003-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দক্ষতা বাড়ানোর কোন পন্থাটি অধিকতর গ্রহণযোগ্য– গাণিতিকভাবে দেখাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0004",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি কার্নোর ইঞ্জিনের তাপ উৎস ও তাপ গ্রাহকের তাপমাত্রা যথাক্রমে 227°C ও 102°C। ইঞ্জিনটি প্রতি চক্রে 252×$10^{4}$J ভাগ করে এবং এর জন্য তাপ গাহকের মধ্যে সব সময় 2 লিটার পানি থাকতে হয়।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0004-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "মেয়ারের প্রকল্পটি লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0004-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "বুদ্ধতাপীয় লেখ সমোষ্ণ লেখ অপেক্ষা অধিক খাড়া– ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0004-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "তাপ গ্রাহকের পানির তাপমাত্রা 27°C হতে 100°C এর বাষ্পে পরিণত হতে এন্ট্রপির পরিবর্তন নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0004-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের ইঞ্জিনটির দ্বারা প্রতি চক্রে কাজের পরিমাণ বের করা যাবে কিনা গাণিতিকি ভাবে ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0005",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রে লেখচিত্রটি 20 gm $O_{2}$ গ্যাসের জন্য প্রযোজ্য। A বিন্দুতে তাপমাত্রা 27°C এবং B বিন্দুতে তাপমাত্রা 50°C।",
+    "images": [
+     "data/media/hsc-phy2/top-cq-image28.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0005-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "অভ্যন্তরীণ শক্তি কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0005-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "“মহাবিশ্বের এন্ট্রপি ধীরে ধীরে বৃদ্ধি পাচ্ছে”– কারণ ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0005-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "BC পথে সরবরাহকৃত তাপের পরিমাণ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0005-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "AB এবং BD পথে কাজের পরিমাণ সমান হবে কী না– গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0006",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রে একটি কার্নোচক্র দেখানো হয়েছে। এখানে কার্যনির্বাহক বস্তু 80gm হিলিয়াম গ্যাস।",
+    "images": [
+     "data/media/hsc-phy2/top-cq-image34.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0006-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তাপগতিবিদ্যার ১ম সূত্র বিবৃত করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0006-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "চার্জিত গোলকের ক্ষেত্রে তড়িৎ বিভব বনাম দূরত্বের লেখচিত্র অংকন করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0006-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের প্রথম ধাপে কৃতকাজের মান নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0006-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে উল্লেখিত ইঞ্জিনটির দক্ষতা নির্ণয় সম্ভব কি-না গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0007",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "P প্রক্রিয়ার 4 kg পানিকে 0°C তাপমাত্রা থেকে বাষ্পে রূপান্তরিত করা হলো। অন্যদিকে Q প্রক্রিয়ায় 20°C তাপমাত্রার 10 kg পানিকে 100°C তাপমাত্রার পানিতে পরিণত করা হলো। (পানির আপেক্ষিক তাপ $4200Jkg^{-1}$ $k^{-1}$ এবং পানির বাষ্পীভবনের আপেক্ষিক সুপ্ততাপ 2.26×$10^{6}$ $Jkg^{-1}$)",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0007-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "পানির ত্রৈধবিন্দু কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0007-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "P − V লেখচিত্রে রুদ্ধতাপীয় রেখাকে সম-এন্ট্রপি রেখা বলা হয় কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0007-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে P প্রক্রিয়ায় মোট প্রয়োজনীয় তাপ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0007-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে কোন প্রক্রিয়ায় বিশৃংখলার মাত্রা বেশি? গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0008",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি কার্নো ইঞ্জিন 1200°C এবং 600°C তাপমাত্রায় কার্যরত। উচ্চ তাপমাত্রায় এটি 2.52 × 106J তাপ শোষণ করে।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0008-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "লরেন্টজ বল কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0008-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ফ্যারাডের তাড়িতচৌম্বক আবেশের দ্বিতীয় সূত্রটি লেখ ও ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0008-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "প্রতি সাইকেলে ইঞ্জিনটি কী পরিমাণ কাজ করবে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0008-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ইঞ্জিনটির দক্ষতা বৃদ্ধিকল্পে উৎসের তাপমাত্রা বাড়াতে হবে না কি, গ্রাহকের তাপমাত্রা সমপরিমাণ কমাতে হবে– গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0009",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রে প্রদত্ত কার্নো চক্রের প্রতি স্তরে সংকোচন বা প্রসারণের অনুপাত 1 : 3 এবং CD রেখার তাপমাত্রা 127°C। উক্ত চক্রে কার্যনির্বাহক বস্তু হিসেবে দ্বিপরমাণুক গ্যাস (γ = 1.4) ব্যবহার করা হয়েছে।",
+    "images": [
+     "data/media/hsc-phy2/top-cq-image52.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0009-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "গাউসের সূত্রটি বিবৃত করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0009-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "বিশ্বজগৎ ক্রমে ক্রমে তাপীয় মৃতু্যর দিকে এগিয়ে চলছে– ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0009-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "AB রেখার তাপমাত্রা নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0009-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের কার্নো ইঞ্জিনের দক্ষতা দ্বিগুণ করতে সংকোচন ও প্রসারণের অনুপাত 1:8 হতে হবে কিনা? গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0010",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "কোন একটি কার্ণো ইঞ্জিনের প্রতি স্তরে সংকোচন ও প্রসারণের অনুপাত 1 : 2। এতে কার্যনির্বাহক বস্তু হিসেবে 3 mole $O_{2}$ গ্যাস ব্যবহার করা হলো। [γ = 1.40]",
+    "images": [
+     "data/media/hsc-phy2/top-cq-image59.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0010-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "পয়েন্টিং ভেক্টর কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0010-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সূর্য থেকে আগত আলোর তরঙ্গমুখের প্রকৃতি কীরূপ হবে? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0010-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের BC রেখার কৃতকাজ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0010-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উৎসের তাপমাত্রা স্থির রেখে ইঞ্জিনটির দক্ষতা দুইগুণ করতে হলে কী ব্যবস্থা গ্রহণ করতে হবে– গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0011",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A ইঞ্জিনের কর্মদক্ষতা 20% এবং B ইঞ্জিনের কর্মদক্ষতা 40%। উভয় ইঞ্জিনের তাপ উৎসের তাপমাত্রা সমান, কিন্তু A ইঞ্জিনের চেয়ে B ইঞ্জিনের তাপ গ্রাহকের তাপমাত্রা 100 K কম।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0011-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "এনট্রপি কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0011-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "রুদ্ধতাপীয় প্রসারণে সিস্টেম শীতল হয়– ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0011-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের উভয় ইঞ্জিনের তাপ উৎসের তাপমাত্রা নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0011-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "B ইঞ্জিনের তাপ গ্রাহকের তাপমাত্রা যদি 50 K বৃদ্ধি করা হয় তবে এর কর্মদক্ষতার কীরূপ পরিবর্তন হবে? গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0012",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দুটি কার্নোর তাপ ইঞ্জিনের উৎসের তাপমাত্রা যথাক্রমে 50°C ও 60°C। ১ম ও ২য় ইঞ্জিনের প্রতি স্তরে সংকোচন ও প্রসারণের অনুপাত যথাক্রমে 1 : 3 ও 1 : 4। উভয় ইঞ্জিনের কার্যনির্বাহী বস্তু হিসেবে 1 mol দ্বিপরমাণুক গ্যাস ব্যবহার করা হয়েছে।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0012-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "পানির ত্রৈধ বিন্দু কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0012-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "এনট্রপির পরিবর্তন সর্বদা ধনাত্মক– ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0012-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "১ম ইঞ্জিনের সমোষ্ণ সংকোচন প্রক্রিয়ায় কৃতকাজের মান নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0012-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের কার্নোর তাপ ইঞ্জিন দুটির মধ্যে কোনটি অধিক কর্মক্ষম তা গাণিতিক বিশ্লেষণের সাহায্যে মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0013",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "সিয়াম 1kg বরফকে −10° C তাপমাত্রা হতে 30°C তাপমাত্রার পানিতে পরিণত করে। সামির 30°C তাপমাত্রার 1kg পানিকে 100°C তাপমাত্রার বাষ্পে পরিণত করে। সিয়াম দাবি করল তার প্রক্রিয়াটি বেশি শৃঙ্খল।\n($S_{w}$ = $4200Jkg^{-1}$ $K^{-1}$, $L_{f}$ = 3.36 × $10^{5}$ $Jkg^{-1}$,\n$S_{ice}$ = $2100Jkg^{-1}$ $K^{-1}$ এবং $L_{v}$ = 2.26 × $10^{6}$ $Jkg^{-1}$)",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0013-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তাপগতিবিদ্যার প্রথম সূত্র বিবৃত করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0013-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "রুদ্ধতাপীয় প্রসারণ এবং সংকোচনে অন্তঃস্থ শক্তির পরিবর্তন ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0013-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "সামিরের প্রক্রিয়ায় মোট প্রয়োজনীয় তাপ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0013-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "সিয়ামের দাবি সঠিক কিনা– গাণিতিক বিশ্লেষণ মাধ্যমে যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0014",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "তাপ সুপরিবাহী ও অপরিবাহী পদার্থের তৈরি দুটি ঘর্ষণহীন পিস্টনযুক্ত সিলিন্ডারে 3 × $10^{5}$ Pa চাপে ও 750K তাপমাত্রায় 1 মোল নাইট্রোজেন গ্যাস আছে। অতঃপর উভয় সিলিন্ডারে চাপের পরিমাণ অর্ধেক করা হলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0014-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তাপগতিবিদ্যার প্রথম সূত্র (ক্লসিয়াসের বিবৃতি) বিবৃত করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0014-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "বিশ্বের তাপীয় মৃতু্য ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0014-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "অপরিবাহী সিলিন্ডারের চূড়ান্ত তাপমাত্রা নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0014-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "সিলিন্ডারদ্বয়ের মধ্যে কৃতকাজের তুলনা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0015",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "−34°C তাপমাত্রার 0.5kg ভরের এক টুকরো বরফকে 50°C তাপমাত্রার 10kg পানিতে ছেড়ে দেয়া হলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0015-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তাপগতিবিদ্যার ন্যূন্যতম সূত্রটি লেখো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0015-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ইঞ্জিনের দক্ষতা 100% হওয়া সম্ভব নয় কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0015-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "মিশ্রণের তাপমাত্রা নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0015-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উক্ত ঘটনায় পরিবেশের ভারসাম্য বজায় থাকবে কিনা? গাণিতিক বিশ্লেষণপূর্বক মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0016",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি কার্নো ইঞ্জিনের তাপ উৎস ও তাপ গ্রাহকের তাপমাত্রা যথাক্রমে 927°C ও 427°C। ইঞ্জিনটি তাপ উৎস থেকে 2000J তাপ গ্রহণ করে। একজন ইঞ্জিনিয়ার উক্ত ইঞ্জিনের দক্ষতা 70% এ উন্নীত করেন।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0016-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তাপ গতিবিদ্যার ১ম সূত্রটি বিবৃত করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0016-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "জগতের তাপীয় মৃতু্য বলতে কী বোঝায়– ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0016-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "ইঞ্জিনটির কৃতকাজের পরিমাণ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0016-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের ইঞ্জিনিয়ার কী কী ব্যবস্থা করলে উক্ত দক্ষতা অর্জন করতে সমর্থ হবেন– গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0017",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-phy2/top-cq-image103.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0017-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তাপ গতিবিদ্যার ১ম সূত্র লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0017-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, $C_{p}$ > $C_{v}$।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0017-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "C বিন্দুতে চাপ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0017-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রতিটি ধাপে এনট্রপি হিসাব করে ইঞ্জিনটির প্রত্যাগামিতা কী যাচাই করা সম্ভব? গাণিতিক বিশ্লেষণপূর্বক তোমার মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0018",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১: 27°C তাপমাত্রায় ও প্রমাণ বায়ুমণ্ডলীয় চাপে কিছু পরিমাণ গ্যাসকে রুদ্ধতাপীয় প্রক্রিয়ায় সংনমিত করে আয়তন প্রাথমিক আয়তনের এক-তৃতীয়াংশ করা হলো।\nদৃশ্যকল্প-২: 0°C তাপমাত্রার 200 gm বরফকে প্রথম 0°C তাপমাত্রার পানিতে এবং পরবর্তীতে এই 0°C তাপমাত্রার পানিকে 100°C তাপমাত্রার পানিতে রূপান্তরিত করা হলো। বরফ গলনের সুপ্ততাপ 336000 $Jkg^{-1}$, পানির আপেক্ষিক তাপ 4200 $Jkg^{-1}$ $K^{-1}$।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0018-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তাপ ইঞ্জিন কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0018-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "তাপগতিবিদ্যার ১ম সূত্রটি শক্তির নিত্যতা সূত্রের বিশেষ রূপ– ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0018-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-০১ এ বর্ণিত গ্যাসের চূড়ান্ত তাপমাত্রা নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0018-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-২ এ বর্ণিত প্রক্রিয়ার উভয় ধাপে এনট্রপির পরিবর্তন সমান হবে কিনা গাণিতিকভাবে ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0019",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "রহিম 250 gm বরফ একটা নির্দিষ্ট উচ্চতা থেকে ফেলে দিলে তা অভিকর্ষের টানে নিচে পড়ে যে তাপ উৎপন্ন করে তাতে 15% বরফ গলে যায়। এখানে সমস্ত যান্ত্রিক শক্তি তাপ শক্তিতে রূপান্তরিত হয়। বরফ গলনের আপেক্ষিক সুপ্ততাপ $336000Jkg^{-1}$ এবং পানির আপেক্ষিক তাপ 4200 $Jkg^{-1}$ $K^{-1}$।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0019-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তাপমাত্রার শূন্যতম সূত্র কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0019-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "প্রত্যাবর্তী প্রক্রিয়ায় এন্ট্রপি স্থির থাকে কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0019-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "রহিমের 0°C তাপমাত্রার 250 gm বরফ 100°C তাপমাত্রার পানিতে পরিণত হতে এন্ট্রপির পরিবর্তন নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0019-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "রহিম যে উচ্চতা থেকে বরফটি ফেলেছিল তা নির্ণয় করা যাবে কিনা তা গাণিতিকভাবে যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0020",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "ব্যবহারিক ক্লাসে একজন শিক্ষার্থী আদর্শ তাপমাত্রা ও চাপে এক মোল হিলিয়াম গ্যাস নিয়ে পরীক্ষা করছিল। সে হিলিয়াম গ্যাসের আয়তন প্রথমে সমোষ্ণ প্রক্রিয়ায় ও পরে রুদ্ধতাপীয় প্রক্রিয়ায় প্রসারিত করে 1.5 গুণ করল।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0020-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "মৌলিক ব্যবধান কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0020-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $C_{p}$ > $C_{v}$",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0020-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "রুদ্ধতাপীয় প্রক্রিয়ায় গ্যাসটির চূড়ান্ত চাপ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0020-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক অনুসারে কোন প্রক্রিয়ায় বেশি কাজ সম্পন্ন হয়েছে? গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0021",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি কার্নো ইঞ্জিনের (Carnot engine) দক্ষতা 40%। এর তাপগ্রাহকের (sink) তাপমাত্রা 7°C। দক্ষতা 100% করার জন্য তাহমিদ তাপগ্রাহকের তাপমাত্রা 0°C এ নামিয়ে আনল।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0021-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "অভ্যন্তরীণ শক্তি (internal energy) কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0021-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$C_{p}$​ কেন $C_{v}$​ অপেক্ষা বড়? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0021-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "ইঞ্জিনের উৎসের (source) তাপমাত্রা নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0021-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "তাহমিদ কি সফল হয়েছিল? গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0022",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি তাপ ইঞ্জিনের কার্যনির্বাহক বস্তু উৎস থেকে 650 K তাপমাত্রায় 1300 J তাপ শোষণ করে এবং 350 K তাপমাত্রায় গ্রাহকে 550 J তাপ বর্জন করে।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0022-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "সমোষ্ণ প্রক্রিয়া কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0022-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "রুদ্ধতাপীয় সংকোচনের সময় তাপমাত্রা বৃদ্ধি পায় কেন? ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0022-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "তাপ ইঞ্জিনটির দক্ষতা নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0022-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "তাপ ইঞ্জিনটি প্রত্যাগামী নাকি অপ্রত্যাগামী? গাণিতিক বিশ্লেষণের মাধ্যমে সিদ্ধান্ত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0023",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি কার্নো চক্র 427°C প্রাথমিক তাপমাত্রায় কাজ করছে। প্রতিটি ধাপে সংকোচন ও প্রসারণ অনুপাত 1:5। এটি একটি দ্বি-পারমাণবিক গ্যাস ব্যবহার করে।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0023-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "বদ্ধ সিস্টেম কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0023-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সকল স্বতঃùুর্ত প্রক্রিয়াই অপ্রত্যাগামী প্রক্রিয়া– ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0023-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "কার্নো চক্রের নিম্ন তাপমাত্রা নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0023-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ইঞ্জিনটির দক্ষতা 1.5 গুণ বৃদ্ধি করা কি সম্ভব? গাণিতিকভাবে ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0024",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-phy2/cadet-cq-image3.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0024-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "প্রত্যাবর্তী প্রক্রিয়া কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0024-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "Cₚ > Cᵥ কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0024-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "কার্নো ইঞ্জিনটির দক্ষতা নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0024-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উপরের কার্নো চক্রের মোট এনট্রপির পরিবর্তন শূন্য। গাণিতিকভাবে বিশ্লেষণ কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0025",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দুটি সিলিন্ডার নেওয়া হলো যার একটি তাপ সুপরিবাহী উপাদান দিয়ে তৈরি এবং অন্যটি তাপ কুপরিবাহী (insulating) উপাদান দিয়ে তৈরি (যার তাপমাত্রা ধ্রুব রাখা হয়েছে)। উভয় সিলিন্ডারে ঘর্ষণহীন পিস্টন রয়েছে। সিলিন্ডার দুটিতে পৃথকভাবে 2 mole He গ্যাস রাখা হয়েছে যার চাপ 1 × $10^{5}$ Pa এবং তাপমাত্রা 123°C। উভয় সিলিন্ডারের চাপের মান আদি চাপের এক-তৃতীয়াংশ হলো। (He গ্যাসের জন্য γ=1.67 এবং R=8.31 Jmole−1K−1)",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0025-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তাপগতিবিদ্যার শূন্যতম সূত্র (Zeroth law of thermodynamics) বিবৃত করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0025-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "গ্যাসের কেন দুটি আপেক্ষিক তাপ থাকে? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0025-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "কুপরিবাহী সিলিন্ডারটির চূড়ান্ত তাপমাত্রা গণনা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0025-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "সিলিন্ডার দুটির দ্বারা কৃতকাজের পরিমাণ গাণিতিক বিশ্লেষণের মাধ্যমে তুলনা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0026",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "1 mole নাইট্রোজেন গ্যাস 1.7×$10^{5}$Pa চাপে এবং 500 K তাপমাত্রায় দুটি পৃথক সিলিন্ডারে রাখা আছে যার সাথে ঘর্ষণহীন পিস্টন যুক্ত। একটি সিলিন্ডার তাপ সুপরিবাহী উপাদান দিয়ে তৈরি এবং অন্যটি তাপ কুপরিবাহী (non-conducting) উপাদান দিয়ে তৈরি। এরপর উভয় সিলিন্ডারের চাপ অর্ধেক করা হলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0026-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তাপগতিবিদ্যার শূন্যতম সূত্র (Zeroth law of thermodynamics) বিবৃত করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0026-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সম-আয়তন (isochoric) প্রক্রিয়ায় কৃতকাজ কেন শূন্য হয়? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0026-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "কুপরিবাহী সিলিন্ডারটির চূড়ান্ত তাপমাত্রা নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0026-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "সিলিন্ডার দুটির মধ্যে কোনটিতে কৃতকাজের পরিমাণ বেশি হবে তা যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0027",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "পদার্থবিজ্ঞান গবেষণাগারে একজন শিক্ষার্থী 70 g গ্যাস নিলেন যা একটি পিস্টনযুক্ত সিলিন্ডারে আবদ্ধ। গ্যাসের তাপমাত্রা 25°C, চাপ 1×$10^{5}$Pa এবং আয়তন 0.$03m^{3}$। শিক্ষার্থী গ্যাসটিকে স্থির চাপে উত্তপ্ত করলেন যতক্ষণ না এর আয়তন 0.04 $m^{3}$ হয়। গ্যাসের আণবিক ভর 44 g এবং মোলার আপেক্ষিক তাপ 20.4 $Jmol^{-1}$ $K^{-1}$। (R = 8.314 $Jmol^{-1}$ $K^{-1}$, γ = 1.4, পানির আপেক্ষিক তাপ $4200Jmol^{-1}$ $K^{-1}$)।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0027-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তল ঘনত্ব (Surface density) কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0027-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "মহাবিশ্বের তাপীয় মৃতু্য (thermal death) এর জন্য এন্ট্রপি দায়ী—ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0027-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "রুদ্ধতাপীয় (adiabatic) প্রক্রিয়ায় সিস্টেম দ্বারা কৃতকাজের পরিমাণ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0027-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে উল্লিখিত সিস্টেম থেকে সরবরাহকৃত তাপ দিয়ে কি 2 kg পানির তাপমাত্রা 20°C থেকে 100°C এ উন্নীত করা সম্ভব? গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0028",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি তাপীয়ভাবে কুপরিবাহী (insulated) দৃঢ় সিলিন্ডারকে একটি পাতলা অভ্যন্তরীণ পর্দা দ্বারা দুটি সমান অংশে বিভক্ত করা হয়েছে। অংশ অ-তে 400 K তাপমাত্রায় 1 mole আদর্শ গ্যাস আছে। অংশ B সম্পূর্ণ শূন্য (vacuum)। পর্দাটিতে একটি ছোট ছিদ্র করা হলো, যার ফলে গ্যাসটি অংশ ই-তে অবাধে প্রসারিত হয়ে সম্পূর্ণ সিলিন্ডারটি পূর্ণ করল।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0028-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তাপগতিবিদ্যার শূন্যতম সূত্র (Zeroth law of thermodynamics) বিবৃত করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0028-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "তুমি একটি টেবিলের ওপর 80°C তাপমাত্রার এক কাপ চা রাখলে যেখানে কক্ষের বায়–র তাপমাত্রা 20°C। এক ঘণ্টা পর চা ঠান্ডা হয়ে 20°C এ পৌঁছালো। এটি কি তাপগতিবিদ্যার ২য় সূত্র লঙ্ঘন করে? কেন বা কেন নয়? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0028-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "গ্যাসটির চূড়ান্ত তাপমাত্রা নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0028-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "এই প্রক্রিয়াটি কি প্রত্যাবর্তী (reversible) নাকি অপ্রত্যাবর্তী (irreversible)? তাপগতিবিদ্যার ২য় সূত্রের আলোকে মন্তব্য করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0029",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "প্রদত্ত কার্নো ইঞ্জিনটিতে 2mol He গ্যাস ব্যবহৃত হয়েছে। প্রতি ধাপে প্রসারণ এবং সংকোচনের অনুপাত 3:1 এবং উৎসের তাপমাত্রা $T_{1}$ = 600K।",
+    "images": [
+     "data/media/hsc-phy2/partb-cq-image3.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0029-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ত্রৈধ বিন্দু কি?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0029-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "Cp সর্বদা Cv অপেক্ষা বড় কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0029-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "ইঞ্জিনটির তাপগ্রাহকের তাপমাত্রা $T_{2}$ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0029-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রদত্ত ইঞ্জিনটির দক্ষতা নির্ণয়পূর্বক AB এবং DA ধাপে কৃত কাজ নির্ণয় করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0030",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দুটি পত্র A ও B এর উপাদান যথাক্রমে তাপ সুপরিবাহী ও তাপ কুপরিবাহী। উভয় পাত্রে 64g $O_{2}$ গ্যাস রয়েছে। পাত্র দুটির আয়তন ও চাপের পরিবর্তন নিচের লেখচিত্রে দেখানো হলো।",
+    "images": [
+     "data/media/hsc-phy2/partb-cq-image5.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0030-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "বিচ্ছিন্ন সিস্টেম কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0030-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "গ্যাসের দুটি আপেক্ষিক তাপ থাকার কারণ ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0030-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উভয় পাত্রের গ্যাসের প্রাথমিক আয়তন নিণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0030-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "চাপ পরিবর্তনে উদ্দীপকের কোন পাত্রের গ্যাস দ্বারা বেশি কাজ সম্পাদিত হবে? গাণিতিকভাবে বিশ্লেষণ করে তোমার মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0031",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "পরীক্ষাগারে আদর্শ তাপমাত্রা ও চাপে একটি সিলিন্ডারে দুই মোল হিলিয়াম গ্যাস রাখা আছে। পরীক্ষা সম্পন্নের এক পর্যায়ে পরীক্ষক সমোষ্ণ ও রুদ্ধতাপীয় প্রক্রিয়ায় গ্যাসের আয়তন দ্বিগুণ করলো এবং মন্তব্য করলো রুদ্ধতাপীয় প্রক্রিয়ায় গ্যাসের আয়তন দ্বিগুণ করতে সমোঞ্চ প্রক্রিয়ার তুলনায় কম কাজ করতে হয়।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0031-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তাপগতিবিদ্যার ১ম সূত্রটি লিখো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0031-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সমআয়তন প্রক্রিয়ায় সিস্টেমের কৃতকাজ শূণ্য-ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0031-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "রুদ্ধতাপীয় প্রক্রিয়ায় গ্যাসটির চূড়ান্ত চাপ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0031-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "পরীক্ষকের মন্তব্য যথার্থ ছিল কিনা গাণিতিকভাব্যোচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0032",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি কেটলিতে 20°C তাপমাত্রার 1 kg পানিকে 100°C তাপমাত্রার বাষ্পে পরিণত করা হলো। এর ফলে 1 atm চাপে এর আদি আয়তন বৃদ্ধি পেয়ে $10^{-3}$ $m^{3}$ থেকে 1.617 $m^{3}$ হয়।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0032-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "বন্ধনশক্তি কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0032-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কোনো বস্তুর চার্জ 0.8 × $10^{-19}$ C হতে পারে না– ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0032-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "অন্তঃস্থ শক্তির পরিবর্তন কত হবে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0032-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "এন্ট্রপির কীরূপ পরিবর্তন হবে– গাণিতিকভাবে ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0033",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "পরীক্ষাগারে একটি তাপইঞ্জিন 500K তাপমাত্রার উৎস হতে 1000J তাপ গ্রহণ করে 300K তাপমাত্রার গ্রাহকে 600J তাপ বর্জন করে।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0033-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তাপগতিবিদ্যার শূন্যতম সূত্রটি লেখো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0033-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "তাপগতিবিদ্যার প্রথম সূত্রটি শক্তির নিত্যতা সূত্রের বিশেষ রূপ– ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0033-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "তাপ ইঞ্জিনটির দক্ষতা নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0033-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের তাপ ইঞ্জিনটি পরিবেশবান্ধব কি-না? গাণিতিক যুক্তিসহ মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0034",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি কার্নো ইঞ্জিনের কর্মদক্ষতা 40% এবং তাপগ্রাহকের তাপমাত্রা 7°C। কবির ইঞ্জিনটির দক্ষতা 100% করার জন্য সিল্কের তাপমাত্রা 0K রেখে পরীক্ষা চালালো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0034-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তাপীয় সমতা কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0034-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "“সমআয়তন প্রক্রিয়ায় সিস্টেমের কৃতকাজ শূন্য”।–ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0034-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উৎসের তাপমাত্রা নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0034-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "কবির কি সফল হয়েছিল? গাণিতিভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0035",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি কার্ণো ইঞ্জিন 327°C তাপমাত্রার তাপ উৎস থেকে 2.5 × $10^{6}$J তাপশক্তি গ্রহণ করে এবং 27°C তাপমাত্রার তাপগ্রাহকে তাপ বর্জন করে। দক্ষতা বৃদ্ধির লক্ষ্যে প্রথম পর্যায়ে উৎসের তাপমাত্রা 50°C বৃদ্ধি এবং দ্বিতীয় পর্যায়ে গ্রাহকের তাপমাত্রা 50°C nvm Kiv হলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0035-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "পানির ত্রৈধ বিন্দু কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0035-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "রুদ্ধতাপীয় প্রসারণে সিস্টেম শীতল হয় কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0035-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "ইঞ্জিন তাপগ্রাহকে যে তাপ বর্জন করে তা নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0035-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের ইঞ্জিনের দক্ষতা বৃদ্ধির জন্য কোন পর্যায়টি অধিকতর গ্রহণযোগ্য– গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0036",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্র-কার্নো ইঞ্জিন\nকার্নো ইঞ্জিনের সিলিন্ডারটি উৎস হতে 8.4 × $10^{4}$J তাপশক্তি নিয়ে অন্তরকে স্থাপিত হলে গ্যাসের প্রসারণ ঘটে এরপর এটি গ্রাহকে তাপ বর্জন করে। রফিক ইঞ্জিনটির তাপগ্রাহকের তাপমাত্রা পরিবর্তন করে দক্ষতা দ্বিগুণ করার চেষ্টা করলো।",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image30.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0036-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "বিভব বিভাজক কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0036-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কম অভ্যন্তরীণ রোধবিশিষ্ট একাধিক ব্যাটারীকে কীভাবে ব্যবহার করলে বেশি বিদ্যুৎ প্রবাহ পাওয়া যাবে? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0036-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "কার্নো ইঞ্জিনের সিলিন্ডারটি গ্রাহকে কত তাপ বর্জন করবে তা নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0036-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "রফিক সফল হয়েছিল কিনা– গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0037",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্র-১ চিত্র-২\nচিত্র-১ ও চিত্র-২ এ দুটি ইঞ্জিনে ব্যবহৃত 1 mole $H_{2}$ গ্যাসের P ~ V লেখচিত্র দেখানো হলো।",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image31.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0037-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তড়িৎ দ্বিমেরু কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0037-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "একটি ডায়োড-এ কখন ব্রেকডাউন ঘটে? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0037-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "চিত্র-১ অনুসারে গ্যাসকে A থেকে B অবস্থানে নিলে এন্ট্রপির পরিবর্তন নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0037-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ইঞ্জিনদ্বয়ের মধ্যে কোনটি বেশি কার্যকর? গাণিতিক বিশ্লেষণসহ মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0038",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিচের চিত্রে ABCD একটি কার্নো চকক্র দেখানো হয়েছে। উৎসের তাপমাত্রা 127°C:\n$P_{1}$ = 3.7 × $10^{5}$ $Nm^{-2}$ এবং প্রতিটি ধাপে সংকোচন বা প্রসারণের অনুপাত 2 : 1\nএখানে γ = 1.4 এবং মোল সংখ্যা 1",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image54.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0038-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "এনট্রপি কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0038-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "চলন্ত ফ্যানের নিচে ভেজা শরীরে ঠান্ডা অনুভব হয় কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0038-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "$P_{3}$ এর মান নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0038-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের চকেক্র মোট কৃতকাজ শূন্য হবে কিনা− গাণিতিকভাবে বিশেদ্দষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0039",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "5 × $10^{5}$ Pa চাপে কোনো আবদ্ধ গ্যাসে 2400 J তাপ সরবরাহ করায় গ্যাসের আয়তন 1.6 × $10^{3}$ $cm^{3}$ থেকে পরিবর্তিত হয়ে 3.2 × $10^{3}$ $cm^{3}$ হলো। একজন শিক্ষার্থী উক্ত গ্যাসের অন্তঃস্থ শক্তির পরিবর্তন 1.6 × $10^{3}$J পেল। সে উক্ত গ্যাসের তাপমাত্রা পরিমাপের জন্য একটি রোধ থার্মোমিটার ব্যবহার করলো। থার্মোমিটারটির বরফবিন্দু, বাষ্পবিন্দু ও গ্যাসের চূড়ান্ত তাপমাত্রায় রোধ যথাকক্রমে 12Ω, 24Ω ও 36Ω প্রদর্শন করে।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0039-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "প্রত্যাবর্তী প্রক্রিয়া কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0039-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$C_{P}$ > $C_{V}$ কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0039-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে বর্ণিত গ্যাসের চূড়ান্ত তাপমাত্রা নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0039-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের শিক্ষার্থীর প্রাক্রত অন্তঃস্থ শক্তির পবির্তন সঠিক ছিল কি-না@ গাণিতিক বিশেদ্দষণের মাধ্যমে যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0040",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "পরীক্ষাগারে আদর্শ তাপমাত্রা ও চাপে একটি সিলিন্ডারে এক মোল কার্বন ডাইঅক্সাইড গ্যাস রাখা আছে। পরীক্ষা সম্পন্নের এক পর্যায়ে শিক্ষক শিক্ষার্থীদের বললেন, রূদ্ধতাপীয় প্রক্রিয়ায় গ্যাসের আয়তন ২ গুণ করতে সমোষ্ণ প্রক্রিয়ার তুলনায় কম কাজ করত হবে।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0040-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "অভ্যন্তরীণ শক্তি কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0040-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "রুদ্ধতাপীয় প্রসারণে সিস্টেমে উষ্ণতা হ্রাস পায়@ ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0040-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "রুদ্ধতাপীয় প্রক্রিয়ায় গ্যাসটির চূড়ান্ত চাপ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0040-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "শিক্ষকের বক্তব্য যথার্থ ছিল কিনা@ গাণিতিকভাবে যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0041",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি কার্নো ইঞ্জিনের উৎসের তাপমাত্রা 340 K। এই তাপমাত্রায় ইঞ্জিনটি উৎস হতে 2200 J তাপ শোষণ করে এবং তাপ গ্রাহকে 240 K তাপমাত্রা 1200 J তাপ বর্জন করে।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0041-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "প্লাংকের তাপগতিবিদ্যার ২য় সূত্র বিবৃত করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0041-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "H = 0.24 $I^{2}$Rt সমীকরণ অনুসারে H − R লেখ চিত্রটি অংকন করে প্রকৃতি কীরূপ হবে ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0041-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের আলোকে এনট্রপির পরিবর্তন নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0041-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ইঞ্জিনটির উৎসের তাপমাত্রা 120 K বাড়ালে দক্ষতার কীরূপ পরিবর্তন হবে? গাণিতিকভাবে উপস্থাপন করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0042",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দুটি কার্নো-ইঞ্জিনের উৎসের তাপমাত্রা যথাকক্রমে 327°C এবং 227°C। ইঞ্জিনদ্বয়ের প্রতিস্তরে সংকোচন ও প্রসারণের অনুপাত যথাকক্রমে 1 : 2 এবং 1 : 3। উভয় ইঞ্জিনের কার্যনির্বাহক বস্তু 2 mol দ্বি-পরমাণুক গ্যাস।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0042-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "এনট্রপি কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0042-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "গ্যাসের ক্ষেত্রে দুই ধরনের আপেক্ষিক তাপ থাকে কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0042-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের প্রথম ইঞ্জিনের ক্ষেত্রে সমোষ্ণ প্রসারণে কৃতকাজ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0042-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের কার্নো-ইঞ্জিনদ্বয়ের মধ্যে কোনটি বেশি কার্যক্ষম→গাণিতিক বিশেদ্দষণের মাধ্যমে যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0043",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "পিস্বন যুক্ত একই ধরনের দুটি ভিন্ন সিলিন্ডারে 10°C তাপমাত্রার\n8 gm করে হাইড্রোজেন গ্যাস আছে। প্রথম সিলিন্ডারে আয়তন স্থির রেখে 410 J তাপ প্রদান করায় গ্যাসের তাপমাত্রা 15°C এ উন্নীত হলো। অপরপক্ষে দ্বিতীয় সিলিন্ডারে চাপ স্থির রেখে 410J তাপ প্রদান করা হলো। [মোলার গ্যাস ধ্রুবক R = 8.31 $Jmol^{-1}$ $K^{-1}$]",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0043-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তাপ গতিবিদ্যার শূন্য সূত্রটি বিবৃত করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0043-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "রুদ্ধ তাপীয় প্রসারণে সিস্টেম শীতল হয় কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0043-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "স্থির আয়তনে মোলার তাপ ধারণক্ষমতা ($C_{V)}$ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0043-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দ্বিতীয় সিলিন্ডারে গ্যাসের তাপমাত্রা 15°C এ উন্নীত হবে কিনা? গাণিতিকভাবে বিশেদ্দষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0044",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "কার্নো ইঞ্জিনের প্রতি স্তরে সংকোচন বা প্রসারণের অনুপাত 1 : 6, এতে কার্যনির্বাহক বস্তু হিসাবে 3 মোল দ্বি-পরমাণুক গ্যাস ব্যবহার করা হলো।\n(γ = 1.4)",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image85.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0044-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "পানির ত্রৈধ বিন্দু কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0044-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "প্রত্যাবর্তী প্রক্রিয়ায় এন্ট্রপি স্থির থাকে কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0044-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "কার্যনির্বাহক বস্তুকে A হতে B বিন্দুতে আনতে কৃতকাজ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0044-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রদত্ত ইঞ্জিনের কর্মদক্ষতা 55% অপেক্ষা বেশি হওয়া সম্ভব কি? গাণিতিকভাবে বিশেদ্দষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0045",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি কার্নো ইঞ্জিনের তাপ উৎস ও তাপ গ্রাহকের তাপমাত্রা যথাকক্রমে 727°C ও 227°C। ইঞ্জিনটি তাপ উৎস থেকে 1000 J তাপ গ্রহণ করে। একজন ইঞ্জিনিয়ার উক্ত ইঞ্জিনের দক্ষতা 60% এ উন্নীত করেন।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0045-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "প্রত্যাবর্তী প্রক্রিয়া কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0045-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "মহাবিশ্বের এনট্রপির সর্বদা বৃদ্ধি পাচ্ছে− ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0045-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "ইঞ্জিনটির কৃতকাজের মান কত",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0045-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "তাপগ্রাহকের কী পরিবর্তন করে উদ্দীপকের ইঞ্জিনিয়ার প্রদত্ত দক্ষতায় উন্নীত করতে সক্ষম হয়েছিলেন? গাণিতিকভাবে ব্যাখ্যা দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0046",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "উপরের লেখচিত্র n = 1 mole গ্যাসের জন্য P − V লেখের চকক্রীয় প্রক্রিয়া দেখানো হয়েছে। B বিন্দুতে উৎস হতে 200 J তাপ গৃহীত হয়।",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image96.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0046-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তাপীয় সিস্টেম কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0046-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "রুদ্ধতাপীয় সংকোচনে চাপের পরিবর্তন অধিকতর কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0046-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "CA ও AB পথে মোট কৃত কাজ কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0046-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "BC পথে অভ্যন্তরীণ শক্তির পরিবর্তন নির্ণয় করা সম্ভব হবে কি? গাণিতিকভাবে যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0047",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি তাপ ইঞ্জিন তাপ উৎস হতে 600 K তাপমাত্রায় 1100 J তাপ গ্রহণ করে 90 K তাপমাত্রার তাপগ্রাহকে 300 J তাপ বর্জন করে। তাপ উৎস ও তাপগ্রাহকে তাপমাত্রা বাড়ানো এবং কমানোর ব্যবস্থা আছে।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0047-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "এনট্রপি কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0047-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "গ্যাসের ক্ষেত্রে দুটি আপেক্ষিক তাপ থাকার কারণ বুঝিয়ে লেখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0047-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "ইঞ্জিনটির দক্ষতা নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0047-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "তাপ ইঞ্জিনটিকে প্রত্যাবর্তী করতে কী পদক্ষেপ গ্রহণ করা যেতে পারে? গাণিতিক বিশেদ্দষণসহ মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0048",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিচের লেখচিত্রে ২ মোল কোনো গ্যাসের তাপমাত্রার সাথে চাপের পরিবর্তন দেখানো হলো। OA অংশে গ্যাসের আয়তন স্থির থাকে। স্থির আয়তনে গ্যাসের মোলার আপেক্ষিক তাপ 12.5 J $mol^{-1}$ $K^{-1}$।",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image112.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0048-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "প্রত্যাবর্তী প্রক্রিয়ার সংজ্ঞা দাও।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0048-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সমোষ্ণ প্রক্রিয়া ধীর প্রক্রিয়া কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0048-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "OA রেখায় অভ্যন্তরীণ শক্তির পরিবর্তন নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0048-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "লেখচিত্রের AB ও BC অংশের কৃতকাজ গাণিতিক বিশেদ্দষণ সহকারে তুলনা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0049",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিচের উদ্দীপকটি লক্ষ করো:\nচিত্রে গ্যাসের চাপ ও তাপমাত্রার পরিবর্তন দেখানো হয়েছে। এখানে Q থেকে R এ যেতে তাপগতীয় ব্যবস্থায় 80J তাপশক্তি সরবরাহ করা হয়েছে।",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image126.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0049-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "অভ্যন্তরীণ শক্তি কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0049-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "রুদ্ধতাপীয় প্রসারণে সিস্টেম শীতল হয়− ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0049-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক অনুসারে R অবস্থানে আসতে তাপগতীয় ব্যবস্থাটিতে অন্তঃস্থ শক্তির পরিবর্তন কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0049-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক অনুসারে, PQRP চকেক্রর প্রতিট ধাপে কাজের তুলনা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0050",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "56g নাইট্রোজেন গ্যাসকে একটি ইঞ্জিনের সাহায্যে প্রথমে সমোষ্ণ প্রক্রিয়ায় ও পরে রুদ্ধতাপীয় প্রক্রিয়ায় আয়তন তিনগুণ করা হলো। ইঞ্জিনটি 127°C এবং 27°C তাপমাত্রায় কার্যকর আছে। (নাইট্রোজেনের আনবিক ভর 28g)",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0050-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তাপগতিবিদ্যার শূন্যতম সূত্রটি বিবৃত করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0050-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সংবেদনশীল বৈদ্যুতিক যন্ত্রে সান্টের ব্যবহার জরুরি কেন?− ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0050-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "ইঞ্জিনটির কর্মদক্ষতা নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0050-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের কোন প্রক্রিয়ায় কৃতকাজ বেশি হবে?− গাণিতিক বিশেদ্দষণের মাধ্যমে মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0051",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "উদ্দীপক চিত্রের উভয় কার্নোচকেক্র কার্যনির্বাহক বস্তু হিসেবে 1 মোল দ্বিপারমাণবিক গ্যাস ব্যবহৃত হয়েছে। চকক্র দুটির প্রতি চকেক্র সংকোচন ও প্রসারনের অনুপাত যথাকক্রমে 1 : 3 এবং 1 : 4।\n(R = 8.31 $Jmol^{-1}$ $K^{-1}$)।",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image135.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0051-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "রেফিক্রজারেটরের কর্মসম্পাদন সহগ কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0051-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সমআয়তন প্রক্রিয়ায় সিস্টেমে প্রদত্ত তাপ সম্পূর্ণটাই অভ্যন্তরীণ শক্তি বৃদ্ধির কাজে ব্যবহৃত হয়। ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0051-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের ১ম কার্নোচকেক্রর, কার্যনির্বাহক বস্তুকে B থেকে C-তে নিতে মোট কৃতকাজ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0051-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক অনুসারে, কোন কার্নো চকক্রটি বেশি কার্যকর? গাণিতিকভাবে বিশেদ্দষণ করে মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0052",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি তাপগতীয় ব্যবস্থায় 14g নাইট্রোজেন গ্যাস 30°C তাপমাত্রায় ও 1 বায়ুমন্ডলীয় চাপে রক্ষিত আছে। স্থিরচাপে এতে তাপশক্তি সরবরাহ করা হলে তাপমাত্রা 35°C হয়। পরবর্তীতে উপরোক্ত প্রক্রিয়াটি সমোষ্ণ প্রক্রিয়ায় একটি আদি অবস্থান হতে একই আয়তনের পরিবর্তন করে কৃত কাজের পরিমাপ করা হলো− (R=8.31 $Jmol^{-1}$ $K^{-1}$, $C_{v}$ = 20.8 $Jmol^{-1}$ $K^{-1}$)",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0052-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তাপের যান্ত্রিক সমতা কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0052-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "গাড়ির টায়ার বিস্পোরণের সময় কী ধরনের তাপগতীয় প্রক্রিয়া সংগঠিত হয়? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0052-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের স্থির চাপের ক্ষেত্রে অভ্যন্তরীণ শক্তির পরিবর্তন নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0052-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "স্থির চাপ প্রক্রিয়া এবং সমোষ্ণ প্রক্রিয়ায় উদ্দীপকের নির্ণেয় কৃত কাজের মান সমান হবে কি? গাণিতিকভাবে বিশেদ্দষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0053",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিচের উদ্দীপকটি লক্ষ করো :\nচিত্রে গ্যাসের চাপ ও তাপমাত্রার পরিবর্তন দেখানো হয়েছে। এখানে, Q থেকে R এ যেতে তাপগতীয় ব্যবস্থায় 80J তাপশক্তি সরবরাহ করা হয়েছে।",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image154.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0053-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "অভ্যন্তরীণ শক্তি কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0053-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "রুদ্ধতাপীয় সংকোচনে সিস্টেম উষ্ণ হয়− ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0053-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক অনুসারে R অবস্থানে আসতে তাপগতীয় ব্যবস্থাটি অন্তঃস্থ শক্তির পরিবর্তন কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0053-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক অনুসারে, PQRP চকেক্রর প্রতিটি ধাপে কাজের তুলনা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0054",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "56 g নাইট্রোজেন গ্যাসকে একটি ইঞ্জিনের সাহায্যে প্রথমে সমোষ্ণ প্রক্রিয়ায় এবং পরে রুদ্ধতাপীয় প্রক্রিয়ায় আয়তন তিনগুণ করা হয়। ইঞ্জিনটি 127°C ও 27°C তাপমাত্রায় কার্যকর আছে। (নাইট্রোজেনের আণবিক ভর 28 g)",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0054-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তাপ গতিবিদ্যার শূন্যতম সূত্রটি বিবৃত করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0054-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ফটোইলেকট্রনের গতিশক্তি আলোর তীব্রতা নয় কম্পাঙ্ক নির্ভর− ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0054-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "ইঞ্জিনটির কর্মদক্ষতা নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0054-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের কোন প্রক্রিয়ায় কৃতকাজ বেশি হবে? গাণিতিক বিশেদ্দষণের মাধ্যমে মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0055",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রে একটি কার্নো ইঞ্জিনের P-V লেখচিত্র দেখানো হলো।",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image167.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0055-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তাপ ইঞ্জিন কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0055-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "গ্যাসের মোলার আপেক্ষিক তাপ দুই প্রকার কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0055-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "ইঞ্জিন কর্তৃক কৃতকাজের পরিমাণ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0055-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের কার্নো ইঞ্জিনের তাপগ্রাহকের তাপমাত্রা দ্বিগুণ করলে দক্ষতা অর্ধেক হবে কিনা−গাণিতিকভাবে বিশেদ্দষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0056",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "ক্লসিয়াস পিস্বন যুক্ত সিলিন্ডারে এক মোল হাইড্রোজেন গ্যাস নিয়ে P − V এর লেখচিত্র নিম্নে প্রদর্শিত চকক্রটির অনুরূপ একটির চকক্র পেলেন। ক্লসিয়াসের মতে এটি একটি প্রত্যাবর্তী চকক্র।",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image181.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0056-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তাপগতিবিদ্যার ২য় সূত্র বিবৃত করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0056-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "রুদ্ধতাপীয় প্রক্রিয়ায় গ্যাসকে সংকুচিত করলে তাপমাত্রা বৃদ্ধি পায়− ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0056-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক অনুসারে হাইড্রোজেন গ্যাসকে B হতে C তে আনতে কৃতকাজের পরিমাণ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0056-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ক্লসিয়াসের দাবিটি যৌক্তিক কিনা ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0057",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রে 1 mole পরিমাণ কোনো গ্যাসের ক্ষেত্রে দুটি সমোষ্ণ লেখ দেখানো হয়েছে। গ্যাসটির স্থির আয়তনে মোলার আপেক্ষিক তাপ 25.18 J $mol^{-1}$ $K^{-1}$.",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image188.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0057-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "এনট্রপি কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0057-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "তাপ উৎস ও তাপগ্রাহকের তাপমাত্রার মধ্যে পার্থক্য কমে গেলে ইঞ্জিনের দক্ষতাও কমে যায়@ ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0057-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "CD অংশে কৃতকাজের পরিমাণ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0057-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "A হতে C তে নিতে তাপশক্তির পরিবর্তন B হতে D তে নিতে তাপশক্তির পরিবর্তনের সমান হবে কিনা? গাণিতিকভাবে বিশেদ্দষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0058",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দ্বি পারমাণবিক গ্যাস সম্বলিত একটি কার্নো ইঞ্জিন 500K তাপমাত্রার উৎস হতে তাপ গ্রহণ করে। প্রতি প্রসারণে এর আয়তন তিনগুণ হয়।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0058-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তড়িৎ দ্বিমেরু কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0058-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "রূদ্ধতাপীয় সংকোচনের সময় সিস্টেমের অভ্যন্তরীণ শক্তি বৃদ্ধি পায়@ ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0058-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের ইঞ্জিনটির প্রাথমিক দক্ষতা নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0058-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ইঞ্জিনের দক্ষতা 60% করতে হলে কী ব্যবস্থা নিতে হবে? গাণিতিক বিশেদ্দষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0059",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "উপরের P−V চিত্রটি একটি প্রত্যাবর্তী তাপ ইঞ্জিনের।",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image216.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0059-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "বদ্ধ সিস্টেম কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0059-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সমোষ্ণ প্রক্রিয়ায় অভ্যন্তরীণ শক্তির পরিবর্তন শূন্য কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0059-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের তাপ ইঞ্জিনে সমোষ্ণ প্রসারণে এনট্রপির পরিবর্তন নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0059-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উৎসের তাপমাত্রা স্থির রেখে ইঞ্জিনটির দক্ষতা 1.5 গুণ করা সম্ভব কিনা? গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

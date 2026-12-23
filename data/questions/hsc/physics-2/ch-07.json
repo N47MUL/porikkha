@@ -3650,6 +3650,2548 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-phy2-07-cq-0001",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "ইয়ং এর দ্বি-চিড় পরীক্ষার চিড় দুটির মধ্যবর্তী দূরত্ব 0.5mm এবং চিড় হতে পর্দার দূরত্ব 1m। এই পরীক্ষায় 6000$\\hat{A}$ তরঙ্গ দৈর্ঘ্যের আলো ব্যবহার করলে পর্দার উপর একটি নির্দিষ্ট বিন্দু p-তে n-তম উজ্জ্বল ডোরা তৈরি হয় এবং একই ব্যবস্থায় 5000$\\hat{A}$ তরঙ্গ দৈর্ঘ্যের আলো ব্যবহার করলে ঐ বিন্দুতে (n+1)-তম উজ্জ্বল ডোরা তৈরি হয়।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-07-cq-0001-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "প্রিজমের ক্ষেত্রে বিচ্যুতি কোণ কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0001-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কাঁচের তৈরি একটি উভোত্তল লেন্সকে কাঁচের চেয়ে বেশি প্রতিসরাঙ্কের মাধ্যমে রাখলে এটি কীরূপ আচরণ করবে? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0001-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "nএর মান নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0001-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "পরীক্ষাটিতে কত তরঙ্গদৈর্ঘ্যের আলো ব্যবহার করলে উক্ত বিন্দুতে সপ্তম অন্ধকার বিন্দু তৈরি হবে? গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-cq-0002",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "লীনা পরীক্ষাগারে একটি গ্রেটিং পাত নিয়ে তার উপর 5600$\\hat{A}$ তরঙ্গদৈর্ঘ্যের একবর্ণী আলো লম্বভাবে ফেলে অপবর্তন সৃষ্টি করল। পরবর্তীতে একই গ্রেটিং-এর শুধু একটি চিড় ব্যবহার করে অপবর্তন সৃষ্টি করলো। সে উভয় ক্ষেত্রে দ্বিতীয় ক্রমের জন্য অপবর্তন সৃষ্টি করেছিল। চিড় ও ডোরার বেধ যথাক্রমে 0.005mm এবং 0.01mm। আবার চিত্র-১ এর ইয়ং এর দ্বিচিড় পরীক্ষায় ব্যবহৃত আলোর তরঙ্গ দৈর্ঘ্য 6500$\\hat{A}$ এবং চির দুটির মধ্যবর্তী দূরত্ব 0.2mm।",
+    "images": [
+     "data/media/hsc-phy2/top-cq-image11.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-07-cq-0002-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "কম্পটন তরঙ্গ দৈর্ঘ্য কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0002-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সমান গতিশক্তির প্রোটন ও ইলেকট্রন এর মধ্যে কোনটির ডি-ব্রগলি তরঙ্গ দৈর্ঘ্য ক্ষুদ্রতর এবং কেন?– ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0002-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে লিনার উভয় পরীক্ষায় অপবর্তন কোণের পরিবর্তন কত হবে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0002-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "চিত্র-২ এর p-বিন্দুতে প্রাপ্ত ডোরা এবং ৫ম অন্ধকার ডোরার মধ্যবর্তী দূরত্ব একটি উজ্জ্বল ডোরার প্রস্থের সমান– গাণিতিকভাবে মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-cq-0003",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প: ইয়ং-এর দ্বি-চির পরীক্ষণে ব্যবহৃত আলোর তরঙ্গদৈর্ঘ্য λ = 5000Å। চিরদ্বয়ের মধ্যবর্তী দূরত্ব d = 1mm এবং পর্দা D = 2m দূরে অবস্থিত। স্বাভাবিক অবস্থায় পর্দায় সুষম ডোরার সৃষ্টি হয়। পরীক্ষাগারে একজন শিক্ষার্থী অসাবধনতা বশত একটি চিরের সামনে μ = 1.5 প্রতিসরণাঙ্কের একটি অত্যন্ত পাতলা কাঁচের প্লেট স্থাপন করল। এর ফলে কেন্দ্রীয় উজ্জ্বল ডোরটি সরে গিয়ে ঠিক সেই অবস্থানে গেল, যেখানে আগে ৫ম উজ্জ্বল ডোরাটি ছিল।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-07-cq-0003-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "আলোর সমবর্তন কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0003-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "একটি গ্রেটিং এর প্রতি ইঞ্চিতে 10,000 টি দাগ থাকলে গ্রেটিং ধ্রুবক মিটার এককে নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0003-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "কাঁচের প্লেটটি বসানোর আগে ডোরার ব্যবধান (Fringe Widh) কত ছিল তা নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0003-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "কেন্দ্রীয় উজ্জ্বল ডোরটি পর্দার উপর উলম্ব বরাবর কতটুকু রৈখিক দূরত্বে সরে গিয়েছিল এবং কাঁচের প্লেটটির গুরুত্ব (Thickness) নির্ণয় করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-cq-0004",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রে ইয়ং এর দ্বি-চিড় পরীক্ষণটি দেখানো হলো:",
+    "images": [
+     "data/media/hsc-phy2/top-cq-image37.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-07-cq-0004-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ক্ষয়ধ্রুবক কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0004-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "আলোর ব্যতিচার সৃষ্টির শর্তগুলো লেখো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0004-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "পর্দার উপর চতুর্থ অন্ধকার ডোরার অবস্থান নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0004-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের P বিন্দুতে কী ধরণের ব্যতিচার সৃষ্টি হবে গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-cq-0005",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "ইয়ং এর দ্বি-চির পরীক্ষায় চিরদ্বয়ের মধ্যবর্তী দূরত্ব 2mm। চিরের উপর একবর্ণী আলো ফেলায় চির থেকে 1m দূরে স্থাপিত পর্দায় ডোরার প্রস্থ পাওয়া গেল 0.295 mm।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-07-cq-0005-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "আলোর সমবর্তন কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0005-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "একটি চশমার ক্ষমতা − 4D বলতে কী বুঝ?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0005-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের দ্বি-চির পরীক্ষায় ব্যবহৃত আলোর তরঙ্গদৈর্ঘ্য নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0005-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের দ্বি-চির পরীক্ষায় 7500 ° তরঙ্গদৈর্ঘ্যের আলো ব্যবহার করে একই প্রস্থের ডোরা পাওয়ার জন্য পর্দার দূরত্বের কীরূপ পরিবর্তন করতে হবে? গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-cq-0006",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "কোন অপবর্তন গ্রেটিং এর প্রতি সেন্টিমিটারে 6000 রেখা রয়েছে। এর উপর 5896$\\hat{A}$ তরঙ্গদৈর্ঘ্যের আলো আপতিত করা হলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-07-cq-0006-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "হল ক্রিয়া কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0006-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "হিসটেরেসিস লুপ কী এবং এর সাহায্যে পদার্থের কী কী বিষয় জানা যায়?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0006-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "প্রথম ক্রম চরমের জন্য অপবর্তন কোণ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0006-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের পরীক্ষায় ৩য় ক্রম অবম পাওয়া যাবে কি না? গাণিতিকভাবে দেখাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-cq-0007",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "আলোর ব্যতিচার পরীক্ষণে শিক্ষার্থীরা প্রথম দু’টি সুসংগত উৎস ব্যবহার করলো যেগুলো থেকে সমদশাবিশিষ্ট 5500$\\hat{A}$ তরঙ্গদৈর্ঘ্যে আলোক তরঙ্গ নির্গত হয়। তারা পর্দায় মিলিত তরঙ্গদ্বয়ের পথপার্থক্য 1100$\\hat{A}$ লক্ষ্য করলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-07-cq-0007-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ফার্মাট-এর নীতি লেখো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0007-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "বিপদ সংকেতে সবসময় লাল আলো ব্যবহার করা হয় কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0007-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উৎস থেকে নির্গত প্রতিটি ফোটনের শক্তি হিসাব করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0007-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "শিক্ষার্থীরা উক্ত পরীক্ষণে কোন ধরনের ব্যতিচার লক্ষ্য করলো– গাণিতিক বিশ্লেষণসহ যুক্তি দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-cq-0008",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "ইয়ং এর দ্বি-চির পরীক্ষায় 5800$\\hat{A}$ তরঙ্গদৈর্ঘ্যের আলো ব্যবহার করা হয়েছে। পরবর্তীতে দ্বি-চিরটি 0.2 mm প্রস্থের একক চির দ্বারা প্রতিস্থাপন করা হলো।",
+    "images": [
+     "data/media/hsc-phy2/top-cq-image84.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-07-cq-0008-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "গৌণ উৎস কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0008-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "রাদারফোর্ডের α-কণা বিক্ষেপণ পরীক্ষায় কিছু α-কণা বেঁকে যাওয়ার কারণ ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0008-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "ব্যতিচার ঝালরের প্রস্থ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0008-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উভয়ক্ষেত্রে একই তরঙ্গদৈর্ঘ্যের আলোর জন্য ১ম চরমের কৌণিক বিস্তার অভিন্ন হবে কিনা? গাণিতিকভাবে ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-cq-0009",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একজন শিক্ষার্থী ল্যাবে 6200 ° তরঙ্গদৈর্ঘ্যের আলো ব্যবহার করে ইয়ং এর দ্বি-চিড় পরীক্ষা সম্পাদন করে। এক্ষেত্রে পর্দার দূরত্ব 1 m, চিড়দ্বয়ের মধ্যবর্তী দূরত্ব 0.2 mm।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-07-cq-0009-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "পয়েন্টিং ভেক্টর কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0009-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "আলোর ব্যতিচার পরীক্ষায় সুসংগত উৎস ব্যবহার করা হয় কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0009-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে 7 তম উজ্জ্বল ডোরার কৌণিক সরন নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0009-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে চিড়দ্বয়ের ব্যবধান দ্বিগুণ কররে পূর্বের 7 তম উজ্জ্বল ডোরার স্থানে পরিবর্তিত ডোরার সংখ্যা কী হবে? উদ্দীপকের আলোকে গাণিতিক বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-cq-0010",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "ইয়ং এর দ্বি-চির পরীক্ষায় 6000 ° তরঙ্গদৈর্ঘ্যের আলো প্রয়োগ করা হলো। চিরদ্বয়ের মধ্যবর্তী দূরত্ব 0.1mm এবং চির হতে পর্দার দূরত্ব 2m।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-07-cq-0010-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "সমবর্তিত আলো কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0010-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "পথ পার্থক্য ও দশা পার্থক্যের মধ্যে সম্পর্ক লেখো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0010-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "কেন্দ্রীয় উজ্জ্বল ডোরা হতে দশম উজ্জ্বল ডোরার দূরত্ব নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0010-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দশম উজ্জ্বল ডোরা এবং দশম অন্ধকার ডোরার মধ্যকার কৌণিক অবস্থান তুলনা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-cq-0011",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি সমতল অপবর্তন গ্রেটিং এর চিরের ও দাগের বেধ যথাক্রমে 0.0006mm এবং 0.001mm। 5000 ° তরঙ্গদৈর্ঘ্যের একবর্ণী আলোক তরঙ্গ লম্বভাবে গ্রেটিং তলের উপর আপত্তি করে একটি ল্যাবে ৪র্থ ক্রমের অপবর্তন পাওয়ার চেষ্টা করলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-07-cq-0011-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তাড়িৎ চৌম্বকীয় তরঙ্গ কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0011-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "রান্নার কাজে মাইক্রো তরঙ্গ ব্যবহার করা হয় কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0011-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "গ্রেটিং এর প্রতি সেন্টিমিটারে রেখার সংখ্যা নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0011-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "৪র্থ ক্রমের অপবর্তন পাওয়া সম্ভব হয়েছিল কিনা গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-cq-0012",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "রায়হান অপটিকস ল্যাবে 600 nm তরঙ্গদৈর্ঘ্য বিশিষ্ট একবর্ণী আলোক 2 μm প্রস্থের একটি অপবর্তন চিড়ের উপর লম্বভাবে আপতিত করল। সে ধারণা করেছিল যে, সে নয়টি চরম বিন্দু দেখতে পাবে।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-07-cq-0012-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "স্বকীয় আবেশ কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0012-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "220V AC, 220V DC অপেক্ষা অধিক বিপদজনক ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0012-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "১ম ক্রম চরমগুলোর মধ্যবর্তী কৌণিক দূরত্ব নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0012-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "রায়হানের ধারণা সঠিক ছিল কি না গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-cq-0013",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি ইয়ং-এর দ্বি-চিড় পরীক্ষণে 4200$\\hat{A}$তরঙ্গদৈর্ঘ্যের আলোক রশ্মি ব্যবহার করা হয়েছে। এক্ষেত্রে চিড়দ্বরে মধ্যবর্তী দূরত্ব 1 mm পর্দা হতে চিড়ের দূরত্ব 1,5 m এবং পর্দার দৈর্ঘ্য 40 mm।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-07-cq-0013-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "সুসংগত উৎস কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0013-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ব্যতিচার ও অপবর্তন আলোকীয় ঘটনা দুটির মৌলিক পার্থক্য – ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0013-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "পরীক্ষণটিতে পর্দায় সৃষ্ট ডোরাগুলোর প্রস্থ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0013-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের চিড় দুটির মধ্যবর্তী দূরত্ব ব্যবহৃত আলোর তরঙ্গ দৈর্ঘ্যের দ্বিগুণ করা হলে পর্দায় সর্বোচ্চ কয়টি উজ্জ্বল ডোর পাওয়া সম্ভব–গাণিতিক বিশ্লেষণের মাধ্যমে যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-cq-0014",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "ইয়ং এর দ্বিচিড় পরীক্ষায় চিড় দুটির ব্যবধানে 0.4 mm এবং পর্দার দূরত্ব 1m। 3100 ° তরঙ্গদৈর্ঘ্যের আলো চিড়ের উপর ফেলা হলে পর্দায় কেন্দ্র হতে ডানে বা বায়ে ১২টি উজ্জ্বল ডোরা দেখা যায়। চিড়ের মধ্যবর্তী ব্যবধান কমানো হলে পর্দায় দৃশ্যমান ডোরার পরিবর্তন হয়।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-07-cq-0014-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "আলোর অপবর্তন কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0014-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "আলোর ব্যতিচার সংগঠিত হওয়ার যেকোনো ৪টি শর্ত লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0014-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "পর্দায় 12 তম উজ্জ্বল ডোরার কৌণিক সরণ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0014-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "চিড় দুটির ব্যবধান অর্ধেক করা হলে পূর্ববর্তী 12টি উজ্জ্বল ডোরার স্থানে পরিবর্তিত ডোরার সংখ্যার কী পরিবর্তন হবে? উদ্দীপকের আলোকে গাণিতিক বিশ্লেষণ দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-cq-0015",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "পদার্থবিজ্ঞান ল্যাবরেটরীতে একটি গ্রেটিং রয়েছে যার প্রতি সে.মি. তে 6000 রেখা আছে। এর উপর 5200 ° তরঙ্গ দৈর্ঘ্যের আলো পতিত হলো। ২য় একটি গ্রেটিং এর প্রতি সে.মি. তে 9000 রেখা আছে। এর উপর 4500 ° তরঙ্গ দৈর্ঘ্যের আলো আপতিত হলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-07-cq-0015-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "কাল দীর্ঘায়ন কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0015-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "একই গতিশক্তিসম্পন্ন প্রোটন ও ইলেক্ট্রনের মধ্যে ইলেক্ট্রনের ডি ব্রগলী তরঙ্গদৈর্ঘ্য বেশি কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0015-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "১ম গ্রেটিং এর জন্য ২য় চরমের জন্য অপবর্তন কোন নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0015-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "১ম ও ২য় গ্রেটিং এ ২য় চরমের জন্য একই অপবর্তন কোণ সৃষ্টিতে তরঙ্গ দৈর্ঘ্যের কী পরিবর্তন করতে হবে তা গাণিতিক বিশ্লেষণ করে মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-cq-0016",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "ইয়ং এর দ্বিচির পরীক্ষায় ব্যবহৃত আলোক উৎসের তরঙ্গদৈর্ঘ্যের মান 5896 ° । চিরদ্বয়ের মধ্যবর্তী দূরত্ব 2mm এবং চির ও পর্দার লম্ব দূরত্ব 1m। পরবর্তীতে চিরদ্বয়ের মধ্যবর্তী দূরত্ব অর্ধেক এবং চির ও পর্দার দূরত্ব দ্বিগুণ করা হলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-07-cq-0016-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "আলোর সমবর্তন কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0016-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ব্যতিচার পরীক্ষায় সুসঙ্গত আলোক উৎস ব্যবহার করা হয় কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0016-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "১ম ক্ষেত্রে কেন্দ্রীয় উজ্জ্বল ডোরা হতে দশম উজ্জ্বল ডোরার দূরত্ব নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0016-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "২য় ক্ষেত্রে ডোরা প্রস্থের কী পরিবর্তন ঘটবে?",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-cq-0017",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "ইয়ং-এর দ্বি-চির পরীক্ষায় চিরদ্বয়ের মধ্যবর্তী দূরত্ব 1.5 mm এবং ব্যবহৃত আলোর তরঙ্গদৈর্ঘ্য 5400 Å। চির থেকে পর্দার দূরত্ব 2.0 m। পানির প্রতিসরাঙ্ক 4/3।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-07-cq-0017-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "আলোক তরঙ্গের ব্যতিচার (interference of light wave) কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0017-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "প্রকৃতির কোনো উৎসই সুসংগত নয় - ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0017-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "৮ম উজ্জ্বল ডোরার কৌণিক সরণ (angular displacement) নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0017-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "পানিতে ডোবালে ডোরার প্রস্থ কি একই থাকবে? গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-cq-0018",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-phy2/cadet-cq-image2.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-07-cq-0018-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "আলোর অপবর্তন কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0018-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "আলোর দুটি সদৃশ উৎস ব্যতিচার সৃষ্টি করতে পারে না - ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0018-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "পরপর দুটি ব্যতিচার ডোরার মধ্যবর্তী দূরত্ব নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0018-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের চিরগুলো থেকে কত দূরে পর্দা স্থাপন করলে এর উপর ডোরার প্রস্থ 1mm হবে? গাণিতিকভাবে বিশ্লেষণ কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-cq-0019",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি ল্যাবরেটরিতে মিস্টার X বায়– মাধ্যমে ইয়ং-এর দ্বি-চির পরীক্ষা সম্পাদন করেন, যেখানে চির দুটির মধ্যবর্তী দূরত্ব ছিল 0.66 cm এবং চির থেকে পর্দার দূরত্ব ছিল 166 cm। তিনি দেখেন কেন্দ্রীয় চরম থেকে 16তম চরমের দূরত্ব 0.16 cm। আবার, মিস্টার X 1.66 প্রতিসরণাঙ্কের মাধ্যমে একই পরীক্ষাটি করলেন।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-07-cq-0019-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তরঙ্গমুখ কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0019-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "আলোর সমবর্তন ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0019-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের পরীক্ষায় ব্যবহৃত আলোর তরঙ্গদৈর্ঘ্য নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0019-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "বাতাসের পরিবর্তে উদ্দীপকে উল্লিখিত মাধ্যমে পরীক্ষাটি করা হলে ডোরার প্রস্থের কী পরিবর্তন হবে—গাণিতিকভাবে ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-cq-0020",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একদল শিক্ষার্থী চির থেকে পর্দা 1.0 m দূরে রেখে ইয়ং-এর দ্বি-চির পরীক্ষা সম্পন্ন করছিল। চিরদ্বয়ের মধ্যবর্তী দূরত্ব ছিল 4×$10^{-4}$ m। তারা লাল আলো ব্যবহার করে 40টি ডোরা (fringe) পেল। এরপর তারা সবুজ ও নীল আলো ব্যবহার করল (λ$_{r}$​=6200$Å$, λ$_{g}$​=4950$Å$ to 57000$Å$, λ$_{b}$​=4500$Å$ to 4950$Å$)।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-07-cq-0020-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তরঙ্গমুখ (Wave front) কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0020-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ট্রানজিস্টরের ভূমি (base) কেন পাতলা হয়? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0020-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "লাল আলোর জন্য ডোরার প্রস্থ (width of the fringe) গণনা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0020-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "শিক্ষার্থীরা যদি আরো 20টি ডোরা পেতে চায়, তবে কোন রঙের আলো ব্যবহার করতে হবে? গাণিতিক বিশ্লেষণের মাধ্যমে মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-cq-0021",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "শান্তা ও সামিয়া দুইজন ছাত্রী অপবর্তন গ্রেটিং নিয়ে পরীক্ষা করছিল। শান্তা প্রতি সেমি এ 5000 দাগ বিশিষ্ট অপবর্তন গ্রেটিং এ 579.6 nm তরঙ্গদৈর্ঘ্যর আলো ফেলল। অন্যদিকে সামিয়া ব্যবহার করলো প্রতি সেমি এ 1.3×$10^{6}$ সংখ্যক দাগবিশিষ্ট অপবর্তন গ্রেটিং এ 300 nm তরঙ্গদৈর্ঘ্যর আলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-07-cq-0021-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তরঙ্গমুখ কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0021-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দূরবর্তী কোনো উৎস থেকে আগত রশ্মিগুচ্ছ কী ধরনের তরঙ্গমুখ সৃষ্টি করে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0021-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "শান্তার পরীক্ষণে ১ম চরমের জন্য অপবর্তন কোণ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0021-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "সামিয়ার পরীক্ষায় তরঙ্গ দৈর্ঘ্যের কীরূপ পরিবর্তন আনলে ২য় চরমের জন্য শান্তা ও সামিয়ার উভয় ক্ষেত্রে অপবর্তন কোণ একই পাওয়া যাবে? বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-cq-0022",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "কোনো ব্যতিচার পরীক্ষায় ব্যবহৃত চিরদ্বয়ের মধ্যবর্তী দূরত্ব 0.1 mm এবং চিরদ্বয় হতে পর্দার দূরত্ব 1.5 m। ব্যতিচারে গঠিত কেন্দ্রীয় উজ্জ্বল ডোরা হতে ১০ম অন্ধকার ডোরার কৌণিক দূরত্ব 3°।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-07-cq-0022-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "সমবর্তিত আলো কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0022-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "প্রতিফলক দূরবীক্ষণ যন্ত্র ব্যবহারের সুবিধা আলোচনা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0022-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের পরীক্ষার ব্যবহৃত আলোর তরঙ্গদৈর্ঘ্যে নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0022-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "পরীক্ষণটিতে ব্যবহৃত আলো স্থির রেখে চিরদ্বয়ের মধ্যবর্তী দূরত্ব দ্বিগুণ করে পর্দার দূরত্ব 0.5m বৃদ্ধি করা হলে গঠিত ডোরা ব্যবধানের পরিবর্তন বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-cq-0023",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্র অনুযায়ী ইয়ং এর দ্বিচিড় পরীক্ষায় দুই চিড়ের মধ্যবর্তী দূরত্ব 2a = 0.5mm এবং চির থেকে পর্দার দূরত্ব 1.4m কেন্দ্রীয় উজ্জ্বল বিন্দু ০ হতে দ্বিতীয় উজ্জ্বল P বিন্দুর দূরত্ব 6mm।",
+    "images": [
+     "data/media/hsc-phy2/partb-cq-image10.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-07-cq-0023-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "পয়েন্টিং ভেক্টর কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0023-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দশা পার্থক্য পথ পার্থক্যের $\\frac{2\\pi}{\\lambda}$গুণ ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0023-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে ব্যবহৃত আলোর তরঙ্গদৈর্ঘ্য নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0023-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে ব্যবহৃত আলো পরিবর্তন না করে ডোরার প্রস্থ তিনগুণ করতে হলে, পর্দাকে কতটুকু সরাতে হবে– গাণিতিকভাবে যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-cq-0024",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "বায়ু মাধ্যমে ইয়াং-এর দ্বি-চির পরীক্ষায় ব্যবহৃত আলোর তরঙ্গ দৈর্ঘ্য 5400 $^{°}$ । চিরদ্বয়ের মধ্যবর্তী দূরত্ব 1.5mm এবং চির হতে পর্দার দূরত্ব 2.0m। পানির প্রতিসরণাঙ্ক $\\frac{4}{3}$।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-07-cq-0024-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "আলোর ব্যতিচার কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0024-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "রান্নার কাজে মাইক্রো-তরঙ্গ ব্যবহার করা হয় কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0024-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "পর্দায় সৃষ্ট অষ্টম উজ্জ্বল ডোরার কৌণিক সরণ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0024-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "পরীক্ষণটি পানিতে সম্পন্ন করা হলে ডোরার প্রস্থ একই থাকবে কি-না? গাণিতিক বিশ্লেষণসহ মন্তব্য করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-cq-0025",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "আলোর ব্যতিচার পরীক্ষণে শিক্ষার্থীরা প্রথম দুটি সুসঙ্গত উৎস ব্যবহার করলো যেগুলো থেকে সমদশাবিশিষ্ট 5500Å তরঙ্গদৈর্ঘের আলোক নিগৃত হয়। তারা পর্দায় মিলিত তরঙ্গদ্বয়ের পথ পার্থক্য 1100Å লক্ষ করলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-07-cq-0025-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "গ্রেটিং ধ্রুবক কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0025-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "আলোর অপবর্তন ও ব্যতিচার এক নয়− ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0025-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উৎস থেকে নির্গত প্রতিটি ফোটনের শক্তি হিসাব করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0025-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "শিক্ষার্থীরা উক্ত পরীক্ষণে কোন ধরনের ব্যতিচার লক্ষ করলো? গাণিতিক বিশ্লেষণসহ যুক্তি দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-cq-0026",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "বায়ু মাধ্যমে ইয়ং এর দ্বিচিড় পরীক্ষায় ব্যবহৃত আলোক তরঙ্গদৈর্ঘ্য 5400 ° । চিড়দ্বয়ের মধ্যবর্তী দূরত্ব 2.5mm এবং চিড় হতে পর্দার দূরত্ব 2m। [গ্লিসারিনের প্রতিসরাঙ্ক = 1.46]",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-07-cq-0026-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "অজড় কাঠামো কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0026-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "হাইড্রোজেন বোমা বিেùারণে নিউক্লিয় বিক্রিয়া কীভাবে সংঘটিত হয়? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0026-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "পর্দায় সৃষ্ট কেন্দ্রীয় উজ্জ্বল ডোরা থেকে ১২তম উজ্জ্বল ডোরার কৌণিক সরণ কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0026-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "পরীক্ষাটি গ্লিসারিনে সম্পন্ন করলে ডোরার প্রস্থের কোনো পরিবর্তন হবে কি? গাণিতিক বিশ্লেষণসহ মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-cq-0027",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "ইয়ং-এর দ্বিচিড় পরীক্ষণে পর্দার লম্ব দূরত্ব চিড়দ্বয়ের দূরত্বের 50 গুণ। প্রথম পরীক্ষণে লাল ও নীল আলো দ্বারা সৃষ্ট বর্ণালি পৃথকভাবে পর্যবেক্ষণ করা হলো। নীল ও লাল আলোর তরঙ্গদৈর্ঘ্য যথাক্রমে 4000 ° ও 7000 ° ।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-07-cq-0027-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "হাইগেনসের নীতিটি বিবৃত করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0027-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দৈর্ঘ্য সংকোচনের ধারণা হতে মহাকাশযানের বেগ এর ভূমিকা ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0027-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "লাল আলোর ক্ষেত্রে কেন্দ্রীয় উজ্জ্বল হতে ৩য় উজ্জ্বল ডোরার দূরত্ব কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0027-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রথম পরীক্ষণে, লাল ডোরার প্রস্থের সমান নীল ডোরা পর্দায় দেখতে হলে পর্দার দূরত্ব কীরূপ পরিবর্তন করতে হবে− গাণিতিক বিশেদ্দষণের সাহায্যে ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-cq-0028",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "ইয়ং এর দ্বি-চিড় পরীক্ষায় চিড়দ্বয়ের মধ্যবর্তী দূরত্ব 1 mm. চিড় ও পর্দার মধ্যবর্তী দূরত্ব 1m এবং ব্যবহৃত আলোর তরঙ্গদৈর্ঘ্য 5.88 × $10^{-7}$m. পর্দার উপর P একটি বিন্দু যা কেন্দ্রীয় উজ্জ্বল ডোরা থেকে 2.5 cm দূরে অবস্থিত।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-07-cq-0028-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "গ্রেটিং ধ্রুবক কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0028-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "অপবর্তনে আলোর ডোরাপ্রস্থ সমান হয় না কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0028-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "কেন্দ্রীয় উজ্জ্বল ডোরা থেকে 17 তম উজ্জ্বল ডোরার কৌণিক ব্যবধান নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0028-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "পরীক্ষণটি 1.33 প্রতিসরাঙ্কের পানি মাধ্যমে করা হলে P বিন্দুতে উজ্জ্বল নাকি অন্ধকার ডোরা গঠিত হবে তা গাণিতিক বিশেদ্দষণের মাধ্যমে নির্ণয় করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-cq-0029",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নির্দিষ্ট তরঙ্গকদর্ঘ্যের আলো দিয়ে 6 × $10^{-3}$ mm প্রস্থের চিড় আলোকিত করে অপবর্তন সৃষ্টি করা হলো। ফলে কেন্দ্রীয় চরমের উভয় পাশে তৃতীয় কক্রমের অবমগুলোর মধ্যবর্তী কৌণিক দূরত্ব 34.26° পাওয়া গেল। লেন্স থেকে পর্দার দূরত্ব 150 cm।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-07-cq-0029-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "আলোর সমবর্তন কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0029-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ব্যতিচারে সুসংগত উৎস ব্যবহার করা হয় কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0029-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের আলোর তরঙ্গদৈর্ঘ্য বের করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0029-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের চিড়ে 6000 ° তরঙ্গকদর্ঘ্যের আলো ফেললে কেন্দ্রীয় চরমের উভয় পাশে দ্বিতীয় কক্রমের অবম ও চরমের রৈখিক দূরত্বের পার্থক্য এবং তৃতীয় কক্রমের অবম ও চরমের রৈখিক দূরত্বের পার্থক্য একই হবে কিনা? গাণিতিভাবে বিশেদ্দষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-cq-0030",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একজন পরীক্ষার্থী সমতল অপবর্তন গ্রেটিং ব্যবহার করে আলোর অপবর্তন পর্যবেক্ষণ করছিল। অপবর্তন গ্রেটিং এর চিড়ের ও দাগের বেধ যথাকক্রমে 0.005 mm এবং 0.001 mm। ব্যবহৃত আলোর তরঙ্গ দৈর্ঘ্য 4000$Å$। পর্দায় কেন্দ্রীয় চরমের উভয়পাশে গৌণ চরম দেখতে পায়।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-07-cq-0030-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "আলোর সুসঙ্গত উৎস কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0030-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ডোপিং কীভাবে অর্ধপরিবাহীর তড়িৎ পরিবাহিতাকে প্রভাবিত করে? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0030-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "প্রথম কক্রমের উজ্জ্বল রেখার জন্য অপবর্তন কোণ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0030-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক অনুসারে ৬ষ্ঠ অবমের জন্য অপবর্তন সম্ভব কি-না? গাণিতিকভাবে ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-cq-0031",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "ইয়ং এর দ্বি-চিড় পরীক্ষায় চিড়দ্বয়ের মধ্যবর্তী দূরত্ব 0.4 mm এবং চিড় হতে পর্দার দূরত্ব 1.2 m। ব্যবহৃত আলোর তরঙ্গদৈর্ঘ্য 3800$Å$। কেন্দ্রীয় উজ্জ্বল বিন্দুর উভয় পাশে 9.12 mm পর্যন্ত আলোর বিস্তৃতি পাওয়া যায়। [একটি চিড়ের প্রস্থ 0.1 mm]",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-07-cq-0031-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "অন্তঃস্থ শক্তি কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0031-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ট্রানজিস্টরের বেস পাতলা করা হয় কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0031-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "কেন্দ্রীয় উজ্জ্বল বিন্দুর যেকোনো এক পাশে সর্বোচ্চ কতকক্রম উজ্জ্বল বিন্দু পাওয়া যাবে? নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0031-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের দ্বি-চিড় এর পরিবর্তে একক চিড়ের পরীক্ষণে পঞ্চম কক্রম চরমের ক্ষেত্রে কৌণিক সরণ একই হবে কি না→বিশেদ্দষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-cq-0032",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "আলোর ব্যতিচার পরীক্ষা করার জন্য ছাত্ররা দুটি সুসংগত উৎস ব্যবহার করল। উৎস হতে নির্গত আলোর তরঙ্গদৈর্ঘ্য 4500$Å$। উৎস হতে পর্দার দূরত্ব 1m এবং ডোরার প্রস্থ 5mm।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-07-cq-0032-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "পয়েন্টিং ভেক্টর কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0032-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ব্যতিচার পরীক্ষায় সুসংগত আলোর উৎস ব্যবহার করা হয় কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0032-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উক্ত উৎস হতে নির্গত ফোটনের শক্তি হিসাব করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0032-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "পর্দার কেন্দ্র হতে 6.38 mm দূরে কোন ধরনের ডোরা সৃষ্টি হবে তার গাণিতিক বিশেদ্দষণ দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-cq-0033",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রে কেন্দ্রীয় চরম বিন্দু O হতে ৪র্থ চরম বিন্দু P এর দূরত্ব 6mm।",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image88.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-07-cq-0033-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "গ্রেটিং ধ্রুবক কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0033-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দশা পার্থক্য পথ পার্থক্যের $\\frac{2π}{λ}$ গুণ− ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0033-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে ব্যবহৃত আলোর তরঙ্গ দৈর্ঘ্য নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0033-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের চিরদ্বয় হতে পর্দার দূরত্ব অর্ধেক করা হলে, ডোরার ব্যবধান বর্তমান ডোরার প্রস্থের সমান হবে কিনা? গাণিতিকভাবে বিশেদ্দষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-cq-0034",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্র অনুযায়ী ইয়ং এর দ্বিচিড় পরীক্ষায় দুই চিড়ের মধ্যবর্তী দূরত্ব 2a = 0.5 mm এবং চিড় থেকে পর্দার দূরত্ব 1.4 m কেন্দ্রীয় উব্ধল বিন্দু O হতে দ্বিতীয় উজ্জ্বল P বিন্দুর দূরত্ব 6 mm ($x_{n}$).",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image94.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-07-cq-0034-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তরঙ্গমুখ বলতে কী বুঝ?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0034-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "রাস্তার সিগনাল বাতিতে লাল বর্ণের বাতি ব্যবহার করার কারণ ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0034-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে ব্যবহারকৃত আলোর তরঙ্গ দৈর্ঘ্য বের করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0034-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে ব্যবহৃত আলো পরিবর্তন না করে ডোরার প্রস্থ দ্বিগুণ করতে হলে পর্দাকে সরাতে হবে− গাণিতিকভাবে উক্তিটি ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-cq-0035",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি সমতল অপবর্তন গ্রেটিং এর চিড় এবং দাগের প্রস্থ যথাকক্রমে 1 × $10^{-6}$ m ও 1.5 × $10^{-6}$ m। গ্রেটিংটির উপর 5500 ্য তরঙ্গকদর্ঘ্যের আলো দ্বারা আলোকিত করা হলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-07-cq-0035-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "গঠনমূলক ব্যতিচার কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0035-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ইয়ং-এর দ্বি-চিড় পরীক্ষায় চিড়দ্বয়ের ব্যবধান স্বল্প হওয়া প্রয়োজন কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0035-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "একক দৈর্ঘ্যে চিড়ের সংখ্যা নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0035-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের গ্রেটিং থেকে ৫ম কক্রমের উজ্জ্বল পট্রি পাওয়া যাবে কি-না? গাণিতিক বিশেদ্দষণসহ যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-cq-0036",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "বায়ুতে ইয়ং এর দ্বিচিড় পরীক্ষায় দুটি চিড়ের মধ্যবর্তী দূরত্ব 0.4 mm এবং চিড় হতে পর্দার দূরত্ব 1m। কেন্দ্রীয় উজ্জ্বল ডোরা হতে 12 তম উজ্জ্বল ডোরার দূরত্ব 9.3 mm। পরবর্তীতে পরীক্ষণটি পানিতে সম্পন্ন করা হলো। পানির প্রতিসরাঙ্ক $\\frac{4}{3}$।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-07-cq-0036-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "সমবর্তন কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0036-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "পয়েন্টিং ভেক্টর ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0036-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "বায়ুতে ব্যবহৃত আলোর তরঙ্গদৈর্ঘ্য নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0036-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "পানিতে কেন্দ্রীয় উজ্জ্বল ডোরা হতে 9.3 mm দূরত্বে উজ্জ্বল ডোরার সংখ্যার পরিবর্তন হবে কি-না যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-cq-0037",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "উদ্দীপকটি লক্ষ করো:\nদ্বি−চির পরীক্ষণটিতে 5890 ° আলোক রশ্মি ব্যবহার করা হলো।",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image129.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-07-cq-0037-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "সুসঙ্গত উৎস কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0037-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "তরঙ্গমুখের প্রকৃতি উৎস হতে দূরত্ব নির্ভর − ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0037-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "পরপর দুটি উজ্জ্বল ডোরার দুরত্ব নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0037-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "P বিন্দুটিতে কোন ধরনের ব্যতিচার পাওয়া যাবে গাণিতিক ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-cq-0038",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "ইয়ং এর দ্বি-চির পরীক্ষায় 5890$Å$ আলো ব্যবহারে 1.5m দূরে স্থাপিত পর্দায় ব্যতিচার সব্ধা সৃষ্টি করা হলো, চিরদ্বয়ের মধ্যবর্তী দূরত্ব 1 mm।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-07-cq-0038-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "হাইগেনসের নীতি লেখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0038-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "অনুকদর্ঘ্য তরঙ্গ সমবর্তীত হয় না কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0038-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "প্রথম উব্ধল ডোরার কৌণিক বিস্তার নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0038-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "চির ও পর্দার অবস্থান অপরিবর্তীত রেখে দশম উজ্জ্বল ডোরার অবস্থানে ১৫তম অন্ধকার ডোরা সৃষ্টি করা যাবে কিনা? গাণিতিক ব্যাখ্যা দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-cq-0039",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "ইয়ং−এর দ্বিচির পরীক্ষণে ব্যবহৃত আলোক উৎসের তরঙ্গদৈর্ঘ্য 5896 ° , চিরদ্বয়ের মধ্যবর্তী দূরত্ব 2mm এবং চিড় ও পর্দার লম্ব দূরত্ব 1m। পরবর্তীতে চিড়দ্বয়ের মধ্যবর্তী দূরত্ব অর্ধেক এবং চিড় ও পর্দার দূরত্ব দ্বিগুণ করা হলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-07-cq-0039-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তরঙ্গমুখ কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0039-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ব্যতিচার ও অপবর্তন আলোক ঘটনা দুটির মাঝে মৌলিক পার্থক্য কী? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0039-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "১ম ক্ষেত্রে দশম উজ্জ্বল ডোরার কেন্দ্রীয় উজ্জ্বল ডোরা হতে দূরত্ব নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0039-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দ্বিতীয় ক্ষেত্রে ডোরা প্রস্থ পরিবর্তন হয়− গাণিতিক ব্যাখ্যা দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-cq-0040",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "ইয়ং এর দ্বি-চির পরীক্ষায় 5890 ° আলো ব্যবহারে চিরদ্বয় থেকে 1.5 m দূরে স্থাপিত পর্দায় ব্যতিচার সব্ধা সৃষ্টি করা হলো। চিরদ্বয়ের মধ্যবর্তী দূরত্ব 1 mm।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-07-cq-0040-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "হাইগেনসের নীতি লেখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0040-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "অনুকদর্ঘ্য তরঙ্গ সমবর্তীত হয় না কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0040-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "প্রথম উজ্জ্বল ডোরার কৌণিক বিস্তার নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0040-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "চির ও পর্দার অবস্থান অপরিবর্তিত রেখে দশম উজ্জ্বল ডোরার অবস্থানে ১৫তম অন্ধকার ডোরা সৃষ্টি করা যাবে কী? গাণিতিক ব্যাখ্যা দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-cq-0041",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "বায়ু মাধ্যমে ইয়ং-এর দ্বিচিড় পরীক্ষায় ব্যবহৃত আলোর তরঙ্গ দৈর্ঘ্য λ = 3800 ° এবং $S_{2}$P − $S_{1}$P = 6λ।",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image170.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-07-cq-0041-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "গ্রেটিং ধ্রুবক কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0041-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ফক্রনহফার শ্রেণি অপবর্তনে উত্তল লেন্স ব্যবহার করা হয় কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0041-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "চিত্রে O এবং P বিন্দুর মধ্যকার দূরত্ব নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0041-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "সমগ্র পরীক্ষাটিকে 1.30 প্রতিসরাঙ্কের কোনো মাধ্যমে সম্পন্ন করা হলে ১২তম অন্ধকার ডোরার কৌণিক অবস্থানের কী পরিবর্তন হবে? গাণিতিকভাবে বিশেদ্দষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-cq-0042",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "ইয়াং এর দ্বিচিড় পরীক্ষায় চিড়দ্বয়ের মধ্যবর্তী ব্যবধান 1 mm এর থেকে পর্দার দূরত্ব 1 m। ব্যবহৃত আলোর তরঙ্গ দৈর্ঘ্য 6000 ° ।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-07-cq-0042-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তরঙ্গ মুখ কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0042-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সু-সংগত উৎসের বৈশিষ্ট্য ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0042-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের পর্দায় সৃষ্ট ডোরাগুলোর প্রস্থ কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0042-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের চিড় দুটির মধ্যবর্তী দূরত্ব ব্যবহৃত আলোর তরঙ্গ দৈর্ঘ্যের দ্বিগুণ হলে পর্দায় সর্বোচ্চ কয়টি উজ্জ্বল ডোরা পাওয়া সম্ভব? তোমার উত্তর গাণিতিক বিশেদ্দষণে দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-cq-0043",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "পদার্থবিজ্ঞান ল্যাবের ইয়ং এর দ্বিচিড় পরীক্ষায় একবর্ণী 5890 ্য তরঙ্গকদর্ঘ্যের আলোক উৎস, চিড়দ্বয় 0.8 mm ব্যবধানে এবং পর্দা চিড়দ্বয় হতে 1 m দূরত্বে আছে। রিমা পর্দাকে চিড়দ্বয়ের দিকে 5.2 cm সরিয়ে এবং সীমা পর্দাকে বিপরীত দিকে 5.2 cm দূরে সরিয়ে ব্যতিচার সব্ধা পর্যবেক্ষণ করে। রিমা ডোরার প্রস্থের পরিবর্তন 0.02 mm দেখল।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-07-cq-0043-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "আলোর সমবর্তন কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0043-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ফক্রনহফার শ্রেণি অপবর্তনে উত্তল লেন্স ব্যবহার করা যায় হয় কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0043-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "পর্দার প্রাথমিক অবস্থানে প্রতিটি ডোরার প্রস্থ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0043-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "রিমার পরীক্ষায় কেন্দ্রীয় উজ্জ্ব পল্লি হতে তৃতীয় অন্ধকার পল্লির দূরত্ব প্রাথমিক অবস্থান থেকে যতটুকু কমে সীমার পরীক্ষায় ততটুকু বৃদ্ধি পায়− গাণিতিকভাবে যাচাইপূর্বক বিশেদ্দষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-cq-0044",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রে ইয়ং এর দ্বিচিড় পরীক্ষার একটি ব্যবস্থা দেখানো হলো। চিড়ে 3100$Å$ তরঙ্গকদর্ঘ্যের আলো ফেলা হলে পর্দার কেন্দ্র হতে উভয় দিকে 10টি ডোরা দেখা গেল।",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image192.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-07-cq-0044-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "সুসঙ্গত উৎস কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0044-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "রেডনের অর্ধায়ু 3.82 দিন বলতে কী বুঝায়?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0044-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "পর্দায় 10 তম উজ্জ্বল ডোরার কৌণিক সরণ কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0044-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে চিড় দুটির ব্যবধান অর্ধেক করা হলে পর্দায় ডোরার সংখ্যার কী পরিবর্তন হবে? গাণিতিক বিশেদ্দষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-cq-0045",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "[P বিন্দুতে দশা পার্থক্য = 6π, আলোর কম্পাংক = $10^{16}$Hz, $S_{1}$ $S_{2}$ = 1 mm, পানির প্রতিসরাঙ্ক = 1.33।]\nচিত্রে ইয়ং-এর দ্বি-চিড় পরীক্ষার তথ্য দেওয়া হলো।",
+    "images": [
+     "data/media/hsc-phy2/board-2325-image219.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-07-cq-0045-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "আলোর সমবর্তন কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0045-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ইয়ং-এর দ্বিচিড় পরীক্ষায় ব্যতিচার ঝালরের কেন্দ্রীয় পট্টির ঔজ্জ্বল্য অন্যান্য উজ্জ্বল ডোরার চেয়ে বেশি কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0045-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "O ও P বিন্দুর মধ্যকার দূরত্ব নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0045-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "পরীক্ষাটি পানিতে সম্পন্ন করলে ডোরার প্রস্থের পরিবর্তন গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

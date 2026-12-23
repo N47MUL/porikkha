@@ -927,7 +927,7 @@
         {
           "id": "physics-2",
           "name": "পদার্থবিজ্ঞান ২য় পত্র",
-          "questionTypes": {"mcq": "বহুনির্বাচনি"},
+          "questionTypes": {"mcq": "বহুনির্বাচনি", "cq": "সৃজনশীল"},
           "chapters": [
             {"id": "ch-01", "name": "তাপগতিবিদ্যা", "file": "data/questions/hsc/physics-2/ch-01.json"},
             {"id": "ch-02", "name": "স্থির তড়িৎ", "file": "data/questions/hsc/physics-2/ch-02.json"},

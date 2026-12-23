@@ -1375,6 +1375,458 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-phy2-05-cq-0001",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "মুখ্য কুন্ডলীর 50% ফ্লাক্স গৌণ কুন্ডলীতে আবিষ্ট হয়।",
+    "images": [
+     "data/media/hsc-phy2/top-cq-image6.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-05-cq-0001-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "লেন্জ এর সূত্র বিবৃত করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-05-cq-0001-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "p-n জাংশন ডায়োডের I-V লেখচিত্রের বিমুখী ঝোঁকের বৈশিষ্ট্য লেখচিত্র অঙ্কনপূর্বক ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-05-cq-0001-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "মুখ্য কুন্ডলীতে তড়িৎ প্রবাহ 1A হলে মুখ্য কুন্ডীতে আবিষ্ট ফ্লাক্স কত হবে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-05-cq-0001-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "কী ব্যবস্থা গ্রহণ করলে মুখ্য ও গৌণ কুন্ডলীতে আবিষ্ট তড়িচ্চালক শক্তি সমান হবে?",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-05-cq-0002",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি AC উৎসের বিস্তার 220V এবং কম্পাংক 50Hz। এর সাথে 100Ω এর একটি বৈদ্যুতিক রুম হিটার সংযুক্ত করা হলো। পরবর্তীতে ঐ হিটারকে 220V এর DC উৎসের সাথে যুক্ত করা হলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-05-cq-0002-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "স্বকীয় আবেশ গুনাংক কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-05-cq-0002-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "220 Volt D.C অপেক্ষা 220 Volt A.C কারেন্ট বেশি বিপজ্জনক– ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-05-cq-0002-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের হিটারটির প্রবাহের গড়বর্গের বর্গমূলীয় মান নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-05-cq-0002-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "কোন সংযোগে হিটারটি বেশি কার্যকর হবে গাণিতিক বিশ্লেষণের মাধ্যমে মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-05-cq-0003",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিচের চিত্রে একটি দিক পরিবর্তী প্রবাহের সমীকরণ i=40 sin ωt",
+    "images": [
+     "data/media/hsc-phy2/top-cq-image82.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-05-cq-0003-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ফ্যারাডের দ্বিতীয় সূত্রটি লেখো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-05-cq-0003-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ট্রান্সফর্মার DC তে চলে না– ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-05-cq-0003-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের আলোকে দিক পরিবর্তী প্রবাহের বর্গমূলীয় গড়মান নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-05-cq-0003-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে যখন, t = $\\frac{3T}{4}$তখন দিক পরিবর্তী প্রবাহের মান এর শীর্ষমানের সমান কি-না গাণিতিক বিশ্লেষণসহ যুক্তি দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-05-cq-0004",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি AC উৎসের বিস্তার 220 V এবং কম্পাঙ্ক 50 Hz। এর সাথে 1200Ω এর একটি বৈদ্যুতিক রুম হিটার সংযুক্ত করা হলো। পরবর্তীতে ঐ হিটারকে 220 V এর DC উৎসের সাথে যুক্ত করা হলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-05-cq-0004-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "হেনরী কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-05-cq-0004-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "DC 220V অপেক্ষা AC 220V বেশী বিপদজনক কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-05-cq-0004-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে AC উৎসের গড় ভোল্টেজ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-05-cq-0004-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "কোন সংযোগে হিটারটি বেশী কার্যকর– গাণিতিক বিশ্লেষণসহকারে মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-05-cq-0005",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দুটি কুণ্ডলী A ও B এর মধ্যে পারস্পরিক আবেশ গুণাঙ্ক 4 Henry। কুণ্ডলী A তে প্রবাহ 1A থেকে 6A এ 0.04 সেকেন্ডে বৃদ্ধি পায়। কুণ্ডলীর পাক সংখ্যা 500।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-05-cq-0005-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ভূ-চৌম্বকত্বের বিচ্যুতি কোণ কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-05-cq-0005-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "চৌম্বক ক্ষেত্রে স্থাপিত তড়িৎবাহী কুণ্ডলীতে টর্কের সৃষ্টি হয় কেন? ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-05-cq-0005-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "B তে আবিষ্ট তড়িৎচালক শক্তি নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-05-cq-0005-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "যদি B এর পাক সংখ্যা তিনগুণ করা হয় তবে চৌম্বক ফ্লাক্সের গড় পরিবর্তন 1Wb/sec হয়- গাণিতিকভাবে বিশ্লেষণ কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-05-cq-0006",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "300 পাক বিশিষ্ট একটি কুণ্ডলীর স্বকীয় আবেশ গুণাঙ্ক 10 mH। 3A বিদ্যুৎ প্রবাহের ফলে চৌম্বক ফ্লাক্স φ পরিলক্ষিত হয়।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-05-cq-0006-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ফর্ম ফ্যাক্টর কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-05-cq-0006-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "DC 220V এর চেয়ে AC 220V বেশি বিপজ্জনক কেন? ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-05-cq-0006-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "পরিলক্ষিত চৌম্বক ফ্লাক্স φ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-05-cq-0006-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "যদি 10 মিনিটে প্রবাহ +3A থেকে পরিবর্তিত হয়ে -2A হয়, তবে উপরের ক্ষেত্রে কোনো তড়িৎচালক শক্তি আবিষ্ট হবে কি? গাণিতিক ব্যাখ্যাসহ বিশ্লেষণ কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-05-cq-0007",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি AC উৎসের বিস্তার 220 V এবং কম্পাঙ্ক 50 Hz। এর সাথে 1000 Ω এর একটি ইলেকট্রিক রুম হিটার যুক্ত করা হলো। পরবর্তীতে, হিটারটি 220 V এর DC উৎসের সাথে যুক্ত করা হলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-05-cq-0007-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "লেঞ্জ-এর সূত্রটি বিবৃত কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-05-cq-0007-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "স্বকীয় আবেশ গুণাঙ্ক 10 Henry বলতে কী বোঝ?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-05-cq-0007-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকটির তড়িৎচালক শক্তির সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-05-cq-0007-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "কোন সংযোগের ক্ষেত্রে রুম হিটারটি বেশি কার্যকর হবে? গাণিতিক যুক্তি সহ তোমার উত্তর দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-05-cq-0008",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি AC উৎসের বিস্তার 220V এবং কম্পাঙ্ক 50Hz। এর সাথে 1000 Ω এর একটি বৈদ্যুতিক রুম হিটার সংযুক্ত করা হলো। পরবর্তীতে ঐ হিটারকে 220V এর DC উৎসের সাথে যুক্ত করা হলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-05-cq-0008-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "কার্যাপেক্ষক কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-05-cq-0008-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "চলমান বস্তুর দৈর্ঘ্য কখনো শূন্য হয়না– ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-05-cq-0008-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের পরিবর্তী তড়িচ্চালক বলের সমীকরণ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-05-cq-0008-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "কোন সংযোগে রুম হিটারটি বেশি কার্যকর গাণিতিকভাবে ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

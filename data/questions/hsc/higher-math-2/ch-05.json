@@ -2276,6 +2276,2806 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0001",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি $(x+1)^{30}$ বিস্তৃতিতে r তম পদের সহগ (r+6) তম পদের সহগের সমান হয় তবে r এর মান হবে—",
+   "options": {
+    "ক": "12",
+    "খ": "13",
+    "গ": "27",
+    "ঘ": "28"
+   },
+   "answer": "খ",
+   "explanation": "$(x+1)^{30}$ এর $r+6$ ও $r$ তম পদের সহগ সমান\n∴$(r+6)+r=n+2$\nবা, $2r+6=30+2$\nবা, $2r=26$\nবা, $r=13$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0002",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( \\frac{1}{x^{2}}+x^{2}-2\\right) ^{7}$ এর বিস্তৃতির মধ্যপদটি কত তম?",
+   "options": {
+    "ক": "3 তম",
+    "খ": "4 তম",
+    "গ": "7 তম",
+    "ঘ": "8 তম"
+   },
+   "answer": "ঘ",
+   "explanation": "$\\left( \\frac{1}{x^{2}}+x^{2}-2\\right) ^{7}=\\left( x-\\frac{1}{x}\\right) ^{14}$\nমধ্যপদ = $\\left( \\frac{n}{2}+1\\right)$তম পদ = $\\left( \\frac{14}{2}+1\\right)$ তম পদ = 8ম পদ।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0003",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(1-x)^{-3}$ এর বিস্তৃতির 5 এর পদের সহগ কত?",
+   "options": {
+    "ক": "–15",
+    "খ": "–10",
+    "গ": "10",
+    "ঘ": "15"
+   },
+   "answer": "ঘ",
+   "explanation": "$(1+x)^{-3}$ এর $(r+1)$তম পদ = $(-1)^{r}\\frac{1}{2}(r+1)(r+2)x'$\n$r=4$ হলে, (4+1) তম বা 5 তম পদের সহগ = $1.\\frac{1}{2}.5.6=15$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0004",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(1-x)^{-3}$ এর বিস্তৃতিতে $x^{3}$ এর সহগ কোনটি?",
+   "options": {
+    "ক": "–27",
+    "খ": "–10",
+    "গ": "10",
+    "ঘ": "27"
+   },
+   "answer": "গ",
+   "explanation": "$(1-x)^{3}=1+3x+6x^{2}+10x^{3}+.....+x^{3}$ এর সহগ = $10$.",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0005",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(a+bx)^{2n};\\;n\\in N$ এর সম্প্রসারণে মধ্যপদ কততম?",
+   "options": {
+    "ক": "$n-1$",
+    "খ": "$n+1$",
+    "গ": "$\\frac{n}{2}+1$",
+    "ঘ": "$\\frac{n}{2}-1$"
+   },
+   "answer": "খ",
+   "explanation": "মধ্যপদ = $\\left( \\frac{2n}{2}+1\\right)$ তম পদ = $(n+1)$ তম পদ।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0006",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(1+x)^{8}$ এর বিস্তৃতিতে ৪র্থ ও ৫ম পদ সমান হলে, $x$ এর মান কত?",
+   "options": {
+    "ক": "$\\frac{4}{5}$",
+    "খ": "$\\frac{5}{4}$",
+    "গ": "$\\frac{3}{4}$",
+    "ঘ": "$\\frac{4}{3}$"
+   },
+   "answer": "ক",
+   "explanation": "$T_{3+i}=T_{4+i}$\nবা, $^{a}C_{3}x^{3}=^{8}C_{4}x^{4}$\nবা, $56x^{3}=70x^{4}$\n$\\therefore x=\\frac{56}{70}=\\frac{4}{5}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0007",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( 4x^{2}-2+\\frac{1}{4x^{2}}\\right) ^{5}$ এর বিস্তৃতিতে $x$ বর্জিত পদটি কততম?",
+   "options": {
+    "ক": "৫ম",
+    "খ": "৬ষ্ঠ",
+    "গ": "১০ম",
+    "ঘ": "১১তম"
+   },
+   "answer": "খ",
+   "explanation": "$\\left( 4x^{2}-2+\\frac{1}{4x^{2}}\\right) ^{5}=\\left( 2x-\\frac{1}{2x}\\right) ^{10}$\n$\\therefore r=\\frac{10-0}{1+1}=5$\n∴(5+1) তম বা ৬ষ্ঠ পদ।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0008",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(2n+x)^{5}$ এর বিস্তৃতিতে $x^{4}$ এর সহগ 40 হলে $\\alpha$ এর মান—",
+   "options": {
+    "ক": "$1$",
+    "খ": "$\\sqrt{2}$",
+    "গ": "$2$",
+    "ঘ": "$4$"
+   },
+   "answer": "ঘ",
+   "explanation": "$^{5}C_{4}.(2a)^{5-4}=40$\nবা, $5.2.a=40$ $\\therefore a=4$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0009",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(3-x^{2})^{7}$ এর বিস্তৃতিতে ৪র্থ পদ—",
+   "options": {
+    "ক": "$-2835x^{6}$",
+    "খ": "$-35x^{6}$",
+    "গ": "$35x^{6}$",
+    "ঘ": "$2835x^{6}$"
+   },
+   "answer": "ক",
+   "explanation": "৪র্থ পদ, $T_{3+1}=^{7}C_{3}.3^{7-5}(-x^{2})^{3}$\n$=35.81(-x^{6})=-2835x^{6}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0010",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( 2x+\\frac{1}{6x}\\right) ^{10}$ এর বিস্তৃতিতে কত তম পদটি $x$ বর্জিত?",
+   "options": {
+    "ক": "5",
+    "খ": "10",
+    "গ": "6",
+    "ঘ": "11"
+   },
+   "answer": "গ",
+   "explanation": "$r=\\frac{10-0}{1+1}=5$\n$\\therefore(5+1)$তম বা 6ষ্ঠ পদ $x$ বর্জিত।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0011",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(1-2x)^{5}$ এর বিস্তৃতিতে $x^{3}$ এর সহগ কত?",
+   "options": {
+    "ক": "$-80$",
+    "খ": "$-10$",
+    "গ": "$10$",
+    "ঘ": "$80$"
+   },
+   "answer": "ক",
+   "explanation": "$x^{3}$ এর সহগ $^{5}C_{3}(-2x)^{3}=-80x^{5}$\nসহগ = $-80$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0012",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(2+x)^{17}$ এর বিস্তৃতিতে মধ্যপদ দুটি হলো—",
+   "options": {
+    "ক": "৭ম ও ৮ম পদ",
+    "খ": "৮ম ও ৯ম পদ",
+    "গ": "৯ম ও ১০ম পদ",
+    "ঘ": "১০ম ও ১১তম পদ"
+   },
+   "answer": "গ",
+   "explanation": "১ম মধ্যপদ = $\\left( \\frac{17-1}{2}+1\\right)$তম পদ = 9ম পদ\n২য় মধ্যপদ = 10ম পদ।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0013",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(y+1)^{2n}$ এর বিস্তারে $y^{n+1}$ এর সহগ—",
+   "options": {
+    "ক": "$^{2n}C_{n+1}$",
+    "খ": "$^{2n}C_{n}$",
+    "গ": "$^{2n}C_{n-1}$",
+    "ঘ": "$^{2n+1}C_{n}$"
+   },
+   "answer": "ক",
+   "explanation": "$(1+y)^{2n}$ এর বিস্তৃতিতে $T_{r+i}$ তম পদ =\n$^{2n}C_{r}.y$ $\\therefore y^{n+1}$ এর সহগ = $^{2n}C_{n+1}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0014",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$-x(1+x)^{-1}$ এর বিস্তৃতিতে ১ম তিনটি পদের সহগের সমষ্টি কত?",
+   "options": {
+    "ক": "$-3$",
+    "খ": "$-1$",
+    "গ": "$1$",
+    "ঘ": "$3$"
+   },
+   "answer": "খ",
+   "explanation": "$-x(1+x)^{-1}=-x(1-x+x^{2}-x^{3}+.......)$\n$=-x+x^{2}-x^{3}+x^{4}.......$\n∴বিস্তৃতিটির ১ম তিনটি পদের সহগের সমষ্টি =$-1+1-1=-1$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0015",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( x-\\frac{1}{x}\\right) ^{8}$ এর বিস্তৃতির মধ্যপদের মান কত?",
+   "options": {
+    "ক": "$-70$",
+    "খ": "$-56$",
+    "গ": "$56$",
+    "ঘ": "$70$"
+   },
+   "answer": "ঘ",
+   "explanation": "এখানে, $\\left( x-\\frac{1}{x}\\right) ^{8}$ এর খাত, $n=8$ যা জোড় সংখ্যা।\n∴মধ্যপদের মান = $^{n}C_{\\frac{n}{2}}.a^{\\frac{n}{2}}.x^{\\frac{n}{2}}=^{8}C_{4}.x^{4}.\\left( -\\frac{1}{x}\\right) ^{4}=70$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0016",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( x-\\frac{1}{x^{2}}\\right) ^{9}$ এর বিস্তৃতিতে $x$ বর্জিত পদটির মান কত?",
+   "options": {
+    "ক": "$-84$",
+    "খ": "$-36$",
+    "গ": "$36$",
+    "ঘ": "$84$"
+   },
+   "answer": "ক",
+   "explanation": "$\\left( x-\\frac{1}{x^{2}}\\right) ^{9}$ এর বিস্তৃতিতে সাধারণ পদ = $^{9}C_{r}x^{9-r}\\left( -\\frac{1}{x^{2}}\\right)$\n$=(-1)^{r}.^{9}C_{r}x^{9-3r}$\n$x$ বর্জিত পদের ক্ষেত্রে; $9-3r=0$ $\\therefore r=3$\n$\\therefore x$ বর্জিত পদটির মান = $(-1)^{3}.^{9}C_{3}=-84$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0017",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(1+x)^{n}$ এর বিস্তৃতিতে সাধারণ পদ $(-1)^{r}(r+1)x^{r}$ হলে $n$-এর মান কোনটি? (যখন $\\left| x\\right| <1$)",
+   "options": {
+    "ক": "$2$",
+    "খ": "$-1$",
+    "গ": "$-2$",
+    "ঘ": "$-3$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0018",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$^{10}C_{2}+^{10}C_{3}+^{10}C_{4}+.......+^{10}C_{18}$ এর মান কোনটি?",
+   "options": {
+    "ক": "$2^{10}+1$",
+    "খ": "$2^{10}$",
+    "গ": "$2^{10}-1$",
+    "ঘ": "$2^{10}-11$"
+   },
+   "answer": "ঘ",
+   "explanation": "$^{10}C_{2}+^{10}C_{3}+^{10}C_{4}+......+^{10}C_{10}$\n$=^{10}C_{1}+^{10}C_{2}+^{10}C_{3}+.....+^{10}C_{10}-^{10}C_{1}$\n$=(2^{10}-1)-10=2^{10}-11$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0019",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{1}{\\sqrt{1-7x}}$ এর বিস্তৃতিতে $x^{2}$ এর সহগ—",
+   "options": {
+    "ক": "$-\\frac{147}{4}$",
+    "খ": "$-\\frac{147}{8}$",
+    "গ": "$\\frac{147}{8}$",
+    "ঘ": "$\\frac{147}{4}$"
+   },
+   "answer": "গ",
+   "explanation": "$\\frac{1}{\\sqrt{1-7x}}=(1-7x)^{^{-\\frac{1}{2}}}$\n$=1+\\left( -\\frac{1}{2}\\right) 7x+\\frac{-\\frac{1}{2}\\left( \\frac{1}{2}-1\\right) }{2!}(7x)^{2}+.......$\n$=1-\\frac{7}{2^{x}}+\\frac{3}{8}.49x^{2}+.......$\n∴$x^{2}$ এর সহগ = $\\frac{3}{8}.49=\\frac{147}{8}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0020",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( x^{2}+2+\\frac{1}{x^{2}}\\right)$ এর বিস্তৃতিতে মধ্যপদটি হলো—",
+   "options": {
+    "ক": "চতুর্থ",
+    "খ": "পঞ্চম",
+    "গ": "অষ্টম",
+    "ঘ": "নবম"
+   },
+   "answer": "ঘ",
+   "explanation": "$\\left( x^{2}+2+\\frac{1}{x^{2}}\\right) ^{8}=\\left\\{ \\left( x+\\frac{1}{x}\\right) ^{2}\\right\\} ^{8}$ $=\\left( x+\\frac{1}{x}\\right) ^{16}$\nরাশিটির ঘাত, $n=16$ যা জোড় সংখ্যা\n∴মধ্যপদটি হলো = $\\left( \\frac{n}{2}+1\\right)$ তম পদ\n= $\\left( \\frac{16}{2}+1\\right)$ তম পদ\n= $(8+1)$ তম পদ = 9 তম পদ",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0021",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(a+x)^{n}$ এর বিস্তৃতির $r$-তম পদ হলো—",
+   "options": {
+    "ক": "$^{n}C_{r-1}a^{n-r+1}.x^{r-1}$",
+    "খ": "$^{n}C_{r}a^{n-r}.x^{r}$",
+    "গ": "$^{n}C_{r-1}a^{r-1}.x^{n-r+1}$",
+    "ঘ": "$^{n}C_{r}a^{r}.x^{n-r}$"
+   },
+   "answer": "খ",
+   "explanation": "$(a+x)^{n}$ এর বিস্তৃতিতে r তম পদই হলো সাধারণ পদ\n∴r তম পদ/সাধারণ পদ = $^{n}C_{r}a^{n-r}.x^{r}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0022",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( 1+\\frac{x}{3}\\right) ^{-1}$ এর বিস্তৃতিটি অভিসারী হলে, নিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "$\\left| x\\right| \\le3$",
+    "খ": "$\\left| x\\right| <3$",
+    "গ": "$\\left| x\\right| >3$",
+    "ঘ": "$\\left| x\\right| \\ge3$"
+   },
+   "answer": "খ",
+   "explanation": "$\\left( 1+\\frac{x}{3}\\right) ^{-1}$ এর বিস্তৃতিটি অভিসারী হলে, $\\left| \\frac{x}{3}\\right| <1$\nবা, $\\frac{\\left| x\\right| }{3}<1$ $\\therefore\\left| x\\right| <3$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0023",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( x+\\frac{1}{x}\\right) ^{33}$ এর বিস্তৃতিতে কোন পদটি মধ্যপদ?",
+   "options": {
+    "ক": "১৬তম",
+    "খ": "১৭তম",
+    "গ": "১৬তম এবং ১৭তম",
+    "ঘ": "১৭তম এবং ১৮তম"
+   },
+   "answer": "ঘ",
+   "explanation": "এখানে, ঘাত, n= 33 যা বিজোড় সংখ্যা\n∴রাশিটির বিস্তৃতিতে মধ্যপদ হতে দুইটি।\nমধ্যপদ দুইটি হচ্ছে $\\left( \\frac{n+1}{2}\\right)$ তম পদ বা $\\left( \\frac{33+1}{2}\\right)$ তম পদ\nবা, 17 তম পদ এবং $\\left( \\frac{n+3}{2}\\right)$ তম পদ বা $\\left( \\frac{33+3}{2}\\right)$ তম পদ বা 18 তম পদ।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0024",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( \\frac{1}{x^{2}}-x^{2}\\right) ^{4}$ এর বিস্তৃতিতে কততম পদটি $x$ বর্জিত?",
+   "options": {
+    "ক": "2",
+    "খ": "3",
+    "গ": "8",
+    "ঘ": "9"
+   },
+   "answer": "খ",
+   "explanation": "$\\left( \\frac{1}{x^{2}}-x^{2}\\right) ^{4}$ এর বিস্তৃতিতে সাধারণ পদ = $^{4}C_{r}\\left( \\frac{1}{x^{2}}\\right) ^{4-r}.(-x^{2})^{r} =(-1)^{r}\\;\\;^{4}C_{r}\\;\\;x^{4r-8}$\n$x$ বর্জিত পদের ক্ষেত্রে, $4r-8=0$\n$\\therefore r=2$\n$\\therefore(r+1)=(2+1)$ তম পদটি বা ৩য় পদটি $x$ বর্জিত।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0025",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(1-2x)^{-1}$ এর বিস্তৃতিতে $x^{n}$ এর সহগ কোনটি?",
+   "options": {
+    "ক": "$(-2)^{n}$",
+    "খ": "$(-1)^{n}$",
+    "গ": "$2^{n}$",
+    "ঘ": "$1$"
+   },
+   "answer": "গ",
+   "explanation": "$(1-2x)^{-1}=1+2x+(2x)^{2}+(2x)^{3}+.......+(2x)^{n}+......$\n∴$x^{n}$ এর সহগ = $2^{n}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0026",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( \\frac{a}{x}+x\\right) ^{13}$ এর বিস্তারে 6-তম ও 7-তম পদের সহগ সমান হলে $a$ এর মান কোনটি?",
+   "options": {
+    "ক": "$\\frac{4}{3}$",
+    "খ": "$1$",
+    "গ": "$\\pm1$",
+    "ঘ": "$\\frac{3}{4}$"
+   },
+   "answer": "ক",
+   "explanation": "এখানে, 6-তম পদ = $^{13}C_{5}.\\left( \\frac{a}{x}\\right) ^{13-5}.x^{5}=^{13}C_{3}.a^{7}.x^{-1}$\n7-তম পদ = $^{13}C_{6}.\\left( \\frac{a}{x}\\right) ^{13-6}.x^{6}=^{13}C_{6}.a^{7}.x^{-1}$\nশর্তমতে, $^{13}C_{5}\\;\\;a^{8}=^{13}C_{6}\\;\\;a^{7}$\nবা, $\\frac{a^{8}}{a^{7}}=\\frac{^{13}C_{6}}{^{13}C_{5}}$\nবা, $a=\\frac{1716}{1287}$\n$\\therefore a=\\frac{4}{3}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0027",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( x-\\frac{y}{2}\\right) ^{n}$ এর বিস্তৃতিতে—\ni. প্রথম পদ = $x^{n}$\nii. ৩য় পদ = $-\\frac{n(n-1)}{8}x^{n-2}y^{2}$\niii.$n$ বিজোড় হলে মধ্যপদ হবে $\\left( \\frac{n+1}{2}\\right)$ ও $\\left( \\frac{n+3}{2}\\right)$তম পদ\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0028",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(x+5)^{13}$ এর বিস্তৃতিতে—\ni. পদ সংখ্যা = 14\nii. ৩য় পদ = $^{13}C_{3}x^{10}5^{3}$\niii.৮ম পদ একটি মধ্যপদ\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0029",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(1+3x)^{17}$ এর বিস্তৃতিতে—\ni. পদের সংখ্যা 18\nii. মধ্যপদ দুইটি\niii.$x^{6}$ এর সহগ $^{17}C_{6}.3^{6}$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0030",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(1-x)^{11}$ এর বিস্তৃতিতে—\ni. মোট পদের সংখ্যা 12\nii. ১ম পদের মান 1\niii.শেষ পদের মান $-x^{11}$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0031",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(1+x)^{n}$ এর বিস্তৃতিতে—\ni. পদসংখ্যা সসীম হয় যখন $n$ ধনাত্মক পূর্ণসংখ্যা\nii. পদসংখ্যা সসীম হয় যখন $n$ ঋণাত্মক পূর্ণসংখ্যা\niii. পদসংখ্যা সসীম হয় যখন $n$ ভগ্নাংশ\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0032",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( \\frac{x}{y}+\\frac{y}{x}\\right) ^{10}$ এর বিস্তৃতিতে—\ni. পদ সংখ্যা 11\nii. মধ্যপদ সংখ্যা 2\niii.তৃতীয় পদের সহগ 45\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "i. এখানে, 10 জোড় সংখ্যা।\n∴রাশিটির পদ সংখ্যা হবে বিজোড় সংখ্যক এবং এক্ষেত্রে মোট পদ = $(10+1)$টি = 11টি\nii. 10 জোড় সংখ্যা হওয়ায় এর মধ্যপদ একটি থাকবে\niii. ৩য় পদের সংখ্যা = $^{10}C_{2}=45$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0033",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $(1+2x)^{-2}$\nউদ্দীপকের বিস্তৃতিতে $x^{n}$ এর সহগ কোনটি?",
+   "options": {
+    "ক": "$(-2)^{\\frac{n}{n}}$",
+    "খ": "$(-2)^{n}(n+1)$",
+    "গ": "$(-1)^{n}(n+1)$",
+    "ঘ": "$(-1)^{n}n$"
+   },
+   "answer": "খ",
+   "explanation": "$(1+2x)^{-2}=1-2(2x)+3(2x)^{2}-4(2x^{3})+....$\n$+(-1)^{n}(n+1).(2x)^{n}$\n$\\therefore x^{n}$ এর সহগ = $(-1)^{n}.2^{n}(n+1)=(-2)^{n}(n+1)$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0034",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $(1+2x)^{-2}$\n$x$ এর কোন মানের জন্য বিস্তৃতিটি বৈধ?",
+   "options": {
+    "ক": "$\\left| x\\right| >\\frac{1}{2}$",
+    "খ": "$\\left| x\\right| <\\frac{1}{2}$",
+    "গ": "$\\left| x\\right| <-\\frac{1}{2}$",
+    "ঘ": "$\\left| x\\right| >-\\frac{1}{2}$"
+   },
+   "answer": "খ",
+   "explanation": "বৈধ হবে যদি, $\\left| 2x\\right| <1$\nবা $\\left| x\\right| <\\frac{1}{2}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0035",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $(1-2x)^{11}$ একটি রাশি।\nউদ্দীপকের রাশিটির বিস্তৃতিতে মধ্যপদ কোনটি?",
+   "options": {
+    "ক": "5 তম পদ",
+    "খ": "6 তম পদ",
+    "গ": "5 তম পদ ও 6 তম পদ",
+    "ঘ": "6 তম পদ ও 7 তম পদ"
+   },
+   "answer": "ঘ",
+   "explanation": "১ম মধ্যপদ = $\\left( \\frac{n-1}{2}+1\\right)$ তম পদ\n$=\\left( \\frac{11-1}{2}+i\\right)$ তম পদ = 6 তম পদ\n২য় মধ্যপদ = 7 তম পদ",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0036",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $(1-2x)^{11}$ একটি রাশি।\nউদ্দীপকের রাশিটির বিস্তৃতিতে ৬ষ্ঠ পদের সহগ কত?",
+   "options": {
+    "ক": "$-14784$",
+    "খ": "$-462$",
+    "গ": "$462$",
+    "ঘ": "$14784$"
+   },
+   "answer": "ক",
+   "explanation": "$(1-2x)^{11}$-এ 6ষ্ঠ পদ বা (5+1)তম পদ = $^{11}C_{5}.2^{5}.x^{5} =-14784x^{5}$\n∴6ষ্ঠ পদের সহগ = $-14784$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0037",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $(x^{3}+3x^{2}y+3xy^{2}+y^{3})^{5}$ একটি রাশি।\nরাশিটির বিস্তৃতিতে মোট পদসংখ্যা কত?",
+   "options": {
+    "ক": "5",
+    "খ": "10",
+    "গ": "16",
+    "ঘ": "20"
+   },
+   "answer": "গ",
+   "explanation": "এখানে, $(x^{3}+3x^{2}y+3xy^{2}+y^{3})^{5}$= $\\{(x+y)^{3}\\}^{5}$\n$=(x+y)^{15}$\n∴রাশিটির ঘাত, $n=15$\n∴পদসংখ্যা = $n+1=15+1=16$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0038",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $(x^{3}+3x^{2}y+3xy^{2}+y^{3})^{5}$ একটি রাশি।\nবিস্তৃতির মধ্যপদ কয়টি?",
+   "options": {
+    "ক": "0",
+    "খ": "1",
+    "গ": "2",
+    "ঘ": "3"
+   },
+   "answer": "গ",
+   "explanation": "এখানে, রাশিটির ঘাত, $n=15$ যা বিজোড় সংখ্যা।\n∴রাশিটির বিস্তৃতিতে মধ্যপদ হবে 2টি।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0039",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(1+x)^{n}$ এর বিস্তৃতিতে $(r+1)$-তম পদ $^{n}C_{r}x^{r}$ হলে $^{n}C_{0}+^{n}C_{2}+^{n}C_{0}+........+^{n}C_{0}$=?",
+   "options": {
+    "ক": "$2^{n}$",
+    "খ": "$2^{n}-1$",
+    "গ": "$2^{n-1}$",
+    "ঘ": "$n2^{n-1}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0040",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( \\frac{x}{z}+\\frac{z}{x}\\right) ^{10}$ এর বিস্তৃতিতে কততম পদ মধ্যপদ?",
+   "options": {
+    "ক": "4",
+    "খ": "5",
+    "গ": "6",
+    "ঘ": "0"
+   },
+   "answer": "গ",
+   "explanation": "$\\left( \\frac{x}{z}+\\frac{z}{x}\\right) ^{10}$ বিস্তৃতিতে একটি মধ্যপদ $\\left( \\frac{10}{2}+1\\right)$ বা 6 তম পদ।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0041",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(x^{2}+2xy+y^{2})^{39}$ এর বিস্তৃতিতে কোন পদটি মধ্যপদ?",
+   "options": {
+    "ক": "20 তম পদ",
+    "খ": "20 তম ও 21 তম",
+    "গ": "40 তম",
+    "ঘ": "40 তম ও 41 তম"
+   },
+   "answer": "গ",
+   "explanation": "$\\{(x+y)^{2}\\}^{39}=(x+y)^{78}$ এর বিস্তৃতিতে মধ্যপদ $\\left( \\frac{78}{2}+1\\right)$ তম পদ = 40 তম পদ।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0042",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( x-\\frac{1}{x}\\right) ^{-\\frac{1}{2}}$ এর বিস্তৃতিতে $x$-এর কোন মানের জন্য বৈধ?",
+   "options": {
+    "ক": "$x<-1$ অথবা $x>1$",
+    "খ": "$-1<x<1$",
+    "গ": "$-\\frac{1}{2}<x<\\frac{1}{2}$",
+    "ঘ": "$-\\frac{3}{2}<x<\\frac{3}{2}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0043",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$a$ এর কোন মানের জন্য $(1+ax)^{8}$ এর বিস্তৃতিতে $x^{3}$ ও $x^{4}$ এর সহগ পরস্পর সমান হবে?",
+   "options": {
+    "ক": "$\\frac{5}{4}$",
+    "খ": "$\\frac{4}{5}$",
+    "গ": "$\\frac{16}{5}$",
+    "ঘ": "$\\frac{5}{16}$"
+   },
+   "answer": "খ",
+   "explanation": "$(1+ax)^{8}$ এর বিস্তৃতিতে $x^{3}$ এর সহগ = $^{8}C_{3}a^{3}$ এবং $x^{4}$ এর সহগ = $^{8}C_{4}a^{4}$\nপ্রশ্নমতে, $^{8}C_{4}a^{4}=^{8}C_{3}a^{3}$ বা, $a=\\frac{^{8}C_{3}}{^{8}C_{4}}=\\frac{4}{5}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0044",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি $y-1=2x+3x^{2}+4x^{3}+.......\\infty$ হলে, $x=-\\frac{1}{2}$ এর জন্য $y$ এর মান কত?",
+   "options": {
+    "ক": "$\\frac{9}{4}$",
+    "খ": "$\\frac{4}{9}$",
+    "গ": "$\\frac{2}{3}$",
+    "ঘ": "$\\frac{3}{2}$"
+   },
+   "answer": "খ",
+   "explanation": "$y-1=2x+3x^{2}+4x^{3}+.......$\nবা, $y=1+2x+3x^{2}+4x^{3}+.......$\nবা, $y=(1-x)^{-2}$\nবা, $y=\\left( 1+\\frac{1}{2}\\right) ^{-2}$\n$\\therefore y=\\frac{4}{9}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0045",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$-x(1+x)^{-1}$ এর বিস্তৃতিতে ১ম তিনটি পদের সহগের সমষ্টি কত?",
+   "options": {
+    "ক": "$-3$",
+    "খ": "$-1$",
+    "গ": "$1$",
+    "ঘ": "$3$"
+   },
+   "answer": "খ",
+   "explanation": "$-x(1+x)^{-1}=-x(1-x+x^{2}-x^{3}+..........)$\n$=-x+x-x^{3}+x^{4}........$\n১ম তিনটি পদের সহগের সমষ্টি = $-1+1-1=-1$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0046",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( x^{2}-2+\\frac{1}{x^{2}}\\right) ^{6}$ দ্বিপদী রাশিটির বিস্তৃতিতে $x$ বর্জিত পদের মান নিচের কোনটি?",
+   "options": {
+    "ক": "–924",
+    "খ": "924",
+    "গ": "940",
+    "ঘ": "932"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0047",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(1-2x)^{-1}$ এর বিস্তৃতিতে $x^{n}$ এর সহগ কত?",
+   "options": {
+    "ক": "$(-2)^{n}$",
+    "খ": "$(-1)^{n}$",
+    "গ": "$2^{n}$",
+    "ঘ": "$1$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0048",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(m+2x)^{5}$-এর বিস্তৃতিতে $x^{3}$ এর সহগ $320$ হলে, $m$-এর মান কত?",
+   "options": {
+    "ক": "$0$",
+    "খ": "$\\pm1$",
+    "গ": "$\\pm2$",
+    "ঘ": "$\\pm3$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0049",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( x-\\frac{1}{x^{2}}\\right) ^{9}$ এর বিস্তৃতিতে $x$ বর্জিত পদের মান কত?",
+   "options": {
+    "ক": "–84",
+    "খ": "–36",
+    "গ": "36",
+    "ঘ": "84"
+   },
+   "answer": "ক",
+   "explanation": "$r=\\frac{1.9}{1+2}-0=3$\nপদের মান = $^{9}C_{3}.(-1)^{3}=-84$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0050",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( \\frac{k}{3}+3\\right) ^{6}$ এর মধ্যপদ 540 হলে k–এর মান কত?",
+   "options": {
+    "ক": "27",
+    "খ": "3",
+    "গ": "20",
+    "ঘ": "5"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0051",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$m$ এর কোন মানের জন্য $(1+mx)^{8}$ এর বিস্তৃতিতে $x^{3}$ এবং $x^{4}$ এর সহগ সমান হবে?",
+   "options": {
+    "ক": "$\\frac{4}{5}$",
+    "খ": "$\\frac{5}{4}$",
+    "গ": "$\\frac{3}{4}$",
+    "ঘ": "$\\frac{4}{3}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0052",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( \\frac{a}{b}+\\frac{b}{a}\\right) ^{14}$ এর বিস্তৃতিতে মধ্যপদ নিচের কোনটি?",
+   "options": {
+    "ক": "$^{14}C_{8}.\\frac{a}{b}$",
+    "খ": "$^{14}C_{8}.\\frac{b}{a}$",
+    "গ": "$^{14}C_{8}$",
+    "ঘ": "$^{14}C_{7}$"
+   },
+   "answer": "ঘ",
+   "explanation": "এখানে, n=14 একটি জোড় সংখ্যা। ফলে পদসংখ্যা বিজোড় সংখ্যক এবং এক্ষেত্রে মধ্যপদ হবে 1টি এবং তা হলো $\\left( \\frac{14}{2}+1\\right)$তম বা 8 তম পদ।\n∴8 তম পদের মান = $^{14}C_{7}\\left( \\frac{a}{b}\\right) ^{14-7}\\left( \\frac{b}{a}\\right) ^{7}=^{14}C_{7}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0053",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(1-2x)^{-1}$ এর বিস্তৃতিতে $x^{n}$ এর সহগ কোনটি?",
+   "options": {
+    "ক": "$(-2)^{n}$",
+    "খ": "$(-1)^{n}$",
+    "গ": "$2^{n}$",
+    "ঘ": "$1$"
+   },
+   "answer": "গ",
+   "explanation": "$(1-2x)^{-1}=1+2x+(2x)^{2}+.......+(2x)^{n}+.....$\n$x^{n}$ এর সহগ = $2^{n}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0054",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{1}{1-5x+6x^{2}}$ এর বিস্তৃতিতে $x^{7}$ এর সহগ কত?",
+   "options": {
+    "ক": "$4059$",
+    "খ": "$3059$",
+    "গ": "$2059$",
+    "ঘ": "$1059$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0055",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( x^{2}-\\frac{1}{x^{2}}\\right) ^{4}$ এর মধ্যপদ কোনটি?",
+   "options": {
+    "ক": "$-4$",
+    "খ": "$-12$",
+    "গ": "$-6$",
+    "ঘ": "$6$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0056",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$-x(1-x)^{-1}$ এর বিস্তৃতির ২য় এবং ৩য় পদের সহগের সমষ্টি কত?",
+   "options": {
+    "ক": "$-2$",
+    "খ": "$-1$",
+    "গ": "$0$",
+    "ঘ": "$2$"
+   },
+   "answer": "ক",
+   "explanation": "$-x(1+x+x^{2}+x^{3}+.......)=$\n$-x-x^{2}-x^{3}-x^{4}......$\n২য় এবং ৩য় পদের সহগের সমষ্টি = $-1-1=-2$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0057",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( x+\\frac{2}{x}\\right) ^{8}$-এর বিস্তৃতিতে মধ্যপদ কোনটি?",
+   "options": {
+    "ক": "$1100$",
+    "খ": "$1120$",
+    "গ": "$1125$",
+    "ঘ": "$1130$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0058",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( x^{2}-\\frac{1}{x^{3}}\\right) ^{10}$ এর বিস্তৃতিতে মধ্যপদ কোনটি?",
+   "options": {
+    "ক": "$^{10}-C_{5}x^{5}$",
+    "খ": "$^{10}C_{5}x^{-10}$",
+    "গ": "$^{10}-C_{6}x^{-10}$",
+    "ঘ": "$^{10}-C_{5}x^{-5}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0059",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| x\\right| <1$ হলে $(1+x)^{-2}$=কত?",
+   "options": {
+    "ক": "$1+2x+3x^{2}+4x^{3}+.....$",
+    "খ": "$1-2x+3x^{2}-4x^{3}+.....$",
+    "গ": "$1+3x+6x^{2}+10x^{3}+.....$",
+    "ঘ": "$1-3x+6x^{2}-10x^{3}+.....$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0060",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$^{n}C_{5}=^{n}C_{8}$ হলে $n$ এর মান—",
+   "options": {
+    "ক": "$8$",
+    "খ": "$13$",
+    "গ": "$20$",
+    "ঘ": "$40$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0061",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(1+3x)^{10}$ এর বিস্তৃতিতে 3 তম পদের সহগ কত?",
+   "options": {
+    "ক": "$405$",
+    "খ": "$810$",
+    "গ": "$3240$",
+    "ঘ": "$19440$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0062",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(1+3x+6x^{2}+10x^{3}+.......)^{\\frac{1}{3}}$ এর বিস্তৃতিতে $x^{r}$ এর সহগ কোনটি?",
+   "options": {
+    "ক": "$-1$",
+    "খ": "$1$",
+    "গ": "$-r$",
+    "ঘ": "$r$"
+   },
+   "answer": "খ",
+   "explanation": "$(1+3x+6x^{2}+10x^{3}+......)^{\\frac{1}{3}}$\n= $\\left\\{ \\left( 1-x\\right) ^{-3}\\right\\} ^{\\frac{1}{3}}=-(1-x)^{-1}$\n$=1+x+x^{2}+.......+x^{r}+.....$\n$x^{r}$ এর সহগ = 1",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0063",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$1+1.\\frac{1}{2^{2}}+\\frac{1.3}{2!2^{4}}+\\frac{1.3.5}{3!2^{6}}+........\\infty$ ধারাটির যোগফল হলো—",
+   "options": {
+    "ক": "$\\frac{1}{\\sqrt{2}}$",
+    "খ": "$2^{\\frac{1}{2}}$",
+    "গ": "$\\left( \\frac{1}{2}\\right) ^{\\frac{1}{2}}$",
+    "ঘ": "$\\sqrt{2}$"
+   },
+   "answer": "ঘ",
+   "explanation": "$1+1.\\frac{1}{2^{2}}+\\frac{1.3}{2!2^{4}}+\\frac{1.3.5}{3!2^{6}}+........\\infty$\n= $1+\\left( \\frac{-1}{2}\\right) .\\left( \\frac{-1}{2}\\right) +\\frac{\\left( \\frac{-1}{2}\\right) \\left( \\frac{-1}{2}-1\\right) }{2!}.\\left( \\frac{-1}{2}\\right) ^{4}.......\\infty$\n= $\\left( 1-\\frac{1}{2}\\right) ^{-\\frac{1}{2}}=\\left( \\frac{1}{2}\\right) ^{-\\frac{1}{2}}=2^{-\\frac{1}{2}}=\\sqrt{2}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0064",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{1}{2}+\\frac{1}{4}+\\frac{1}{8}+\\frac{1}{16}+......\\infty$ ধারাটির মান কত?",
+   "options": {
+    "ক": "$\\frac{1}{3}$",
+    "খ": "$\\frac{2}{9}$",
+    "গ": "$1$",
+    "ঘ": "$2$"
+   },
+   "answer": "গ",
+   "explanation": "$S_{\\alpha}=\\frac{a}{1-r}=\\frac{\\frac{1}{2}}{1-\\frac{1}{2}}=\\frac{\\frac{1}{2}}{\\frac{1}{2}}=1$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0065",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( x-\\frac{1}{x}\\right) ^{16}$ এর বিস্তৃতিতে মধ্যপদটির মান কত?",
+   "options": {
+    "ক": "$17820$",
+    "খ": "$18702$",
+    "গ": "$12870$",
+    "ঘ": "$13780$"
+   },
+   "answer": "গ",
+   "explanation": "$\\left( x-\\frac{1}{x}\\right) ^{16}$ এর বিস্তৃতিতে মধ্যপদ = $\\left( \\frac{16}{2}+1\\right)$ তম পদ = $(8+1)$ তম পদ = 9 তম পদ\n9 তম পদ = $^{16}C_{8}x^{16-8}.\\left( -\\frac{1}{x}\\right) ^{8}=12870.x^{8}.\\frac{1}{x^{8}}=12870$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0066",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$a$ এর মান কত হলে $(a+x)^{5}$ এর বিস্তৃতিতে $x^{3}$ ও $x^{4}$ এর সহগ পরস্পর সমান হবে?",
+   "options": {
+    "ক": "$3$",
+    "খ": "$1$",
+    "গ": "$\\frac{1}{2}$",
+    "ঘ": "$\\frac{1}{3}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0067",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( 2x+\\frac{1}{6x}\\right) ^{10}$ এর বিস্তৃতিতে $x$ মুক্ত পদ কোনটি?",
+   "options": {
+    "ক": "5th",
+    "খ": "6th",
+    "গ": "10th",
+    "ঘ": "11th"
+   },
+   "answer": "খ",
+   "explanation": "$\\left( 2x+\\frac{1}{6x}\\right) ^{10}$ এর বিস্তৃতিতে $r+1$ তম পদ =\n$^{10}C_{r}.(2x)^{10-r}.\\left( \\frac{1}{6x}\\right) ^{r}=^{10}C_{r}.2^{10-r}.\\left( \\frac{1}{6}\\right) ^{r}.x^{10-2r}$\n$x$-মুক্ত পদে, $10-2r=0$\nবা, $2r=10$\nবা, $r=5$\n$\\therefore(5+1)$ বা 6 তম পদ $x$ মুক্ত।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0068",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( 2x-\\frac{1}{4x^{2}}\\right) ^{12}$ এর বিস্তৃতিতে $x^{3}$ এর সহগ কোনটি হবে?",
+   "options": {
+    "ক": "$495$",
+    "খ": "$4223$",
+    "গ": "$-1760$",
+    "ঘ": "$1760$"
+   },
+   "answer": "গ",
+   "explanation": "$\\left( 2x-\\frac{1}{4x^{2}}\\right) ^{12}=(2x)^{12}+^{12}C_{1}.(2x)^{11}.\\left( -\\frac{1}{4x^{2}}\\right)$\n$+^{12}C_{2}.(2x)^{10}.\\left( -\\frac{1}{4x^{2}}\\right) ^{2}+^{12}C_{3}.(2x)^{9}.\\left( -\\frac{1}{4x^{2}}\\right) ^{3}+.......$\n= $4096x^{12}-12.2048.x^{11}.\\frac{1}{4x^{2}}+$\n$66.1024x^{10}.\\frac{1}{16x^{4}}-220.512x^{9}.\\frac{1}{64x^{6}}.......$\n$=4096x^{12}-6144x^{9}+4224x^{6}-1760x^{3}+.......$\n$\\therefore x^{2}$ এর সহগ $-1760$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0069",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( \\frac{x}{y}+\\frac{y}{x}\\right) ^{10}$ এর বিস্তৃতিতে কত তম পদ মধ্যপদ?",
+   "options": {
+    "ক": "5",
+    "খ": "6",
+    "গ": "7",
+    "ঘ": "8"
+   },
+   "answer": "খ",
+   "explanation": "এখানে, $n=10$ যা জোড় সংখ্যা\n∴মধ্যপদ = $\\left( \\frac{n}{2}+1\\right)$তম পদ = $\\left( \\frac{10}{2}+1\\right)$তম পদ\n= (5+1) তম পদ = 6 তম পদ",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0070",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(b+2x)^{5}$ এর বিস্তৃতিতে $x^{3}$ এর সহগ 320। b এর মান কত?",
+   "options": {
+    "ক": "$\\pm4$",
+    "খ": "$\\pm2$",
+    "গ": "$4$",
+    "ঘ": "$-2$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0071",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(1-ax)^{8}$ এর বিস্তৃতিতে $x^{2}$ ও $x^{3}$ এর সহগ সমান হলে $a$ এর মান কত?",
+   "options": {
+    "ক": "$\\frac{1}{2}$",
+    "খ": "$-\\frac{1}{2}$",
+    "গ": "$2$",
+    "ঘ": "$-2$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0072",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(1-y)^{5}$ এর বিস্তৃতির ৪র্থ পদের সহগ কত?",
+   "options": {
+    "ক": "$10$",
+    "খ": "$-10$",
+    "গ": "$5$",
+    "ঘ": "$-5$"
+   },
+   "answer": "খ",
+   "explanation": "$(1-y)^{5}=$\n$1+^{5}C_{1}(-y)+^{5}C_{2}.(-y)^{2}+^{5}C_{3}(-y)^{3}+.......$\n$=1-5y+10y^{2}-10y^{3}+.......$\nচতুর্থ পদের সহগ $-10$.",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0073",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( x-\\frac{1}{9x}\\right) ^{7}$ এর বিস্তৃতিতে পদের সংখ্যা কত?",
+   "options": {
+    "ক": "$6$",
+    "খ": "$7$",
+    "গ": "$8$",
+    "ঘ": "$9$"
+   },
+   "answer": "ঘ",
+   "explanation": "$\\left( x-\\frac{1}{9x}\\right) ^{7}$ এর বিস্তৃতিতে পদের সংখ্যা = (7+1)টি = 8টি।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0074",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( 1-\\frac{x}{4}\\right) ^{\\frac{1}{2}}$ এর বিস্তৃতিতে দ্বিতীয় পদ—",
+   "options": {
+    "ক": "$-\\frac{x}{8}$",
+    "খ": "$-\\frac{x}{4}$",
+    "গ": "$\\frac{x}{4}$",
+    "ঘ": "$\\frac{x}{8}$"
+   },
+   "answer": "ক",
+   "explanation": "$\\left( 1-\\frac{x}{4}\\right) ^{\\frac{1}{2}}=1+\\frac{1}{2}.\\left( -\\frac{x}{4}\\right) +.....$\n$=1-\\frac{x}{8}+.......$\n$\\therefore\\left( 1-\\frac{x}{4}\\right) ^{\\frac{1}{2}}$ এর বিস্তৃতিতে দ্বিতীয় পদ = $-\\frac{x}{8}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0075",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(2+x^{2})^{5}$ বিস্তৃতির ৩য় পদ নিচের কোনটি?",
+   "options": {
+    "ক": "$70x^{4}$",
+    "খ": "$80x^{4}$",
+    "গ": "$90x^{4}$",
+    "ঘ": "$100x^{4}$"
+   },
+   "answer": "খ",
+   "explanation": "$(2+x^{2})^{5}$ এর বিস্তৃতিতে ৩য় পদ = $^{5}C_{2}.(2)^{5-2}.(x^{2})^{2} =10.2^{3}.x^{4}=10.8.x^{4}=80x^{4}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0076",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( 2x^{2}-\\frac{1}{2x}\\right) ^{8}$ বিস্তৃতির $x^{7}$ এর সহগ কত?",
+   "options": {
+    "ক": "224",
+    "খ": "–224",
+    "গ": "422",
+    "ঘ": "–422"
+   },
+   "answer": "খ",
+   "explanation": "$(r+1)$-তম পদ = $^{8}C_{r}(2x^{2})^{8-r}.\\left( \\frac{1}{-2x}\\right) ^{r}$\n$=^{8}C_{r}2^{8-r}.x^{16-2r}.(-1)^{r}.\\frac{1}{2^{r}x^{r}}$\n$=(-1)^{r}\\;\\;^{8}C_{r}\\;\\;2^{8-2r}\\;\\;x^{16-3r}$\nপদটিতে $x^{7}$ থাকলে, $16-3r=7$\nবা, $3r=9$ $\\therefore r=3$\n$\\therefore x^{7}$ এর সহগ = $(-1)^{3}\\;\\;^{8}C_{3}2^{2}=-56\\times4=-224$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0077",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( 2x+\\frac{1}{6x}\\right) ^{10}$ এর বিস্তৃতিতে $x$ বর্জিত পদ কোনটি?",
+   "options": {
+    "ক": "$\\frac{12}{13}$",
+    "খ": "$\\frac{28}{27}$",
+    "গ": "$\\frac{36}{5}$",
+    "ঘ": "$\\frac{48}{7}$"
+   },
+   "answer": "খ",
+   "explanation": "প্রদত্ত রাশি = $\\left( 2x+\\frac{1}{6x}\\right) ^{10}$\nমনে করি, প্রদত্ত রাশিটির বিস্তৃতিতে $(r+1)$ তম পদটি $x$ বর্জিত।\n$\\therefore(r+1)$-তম পদ\n$=^{10}C_{r}(2x)^{10-r}\\left( \\frac{1}{6x}\\right) ^{2}$\n$=^{10}C_{r}\\;\\;2^{10-r}.\\;x^{10-r}\\left( \\frac{1}{6}\\right) ^{r}\\;\\;x^{-r}$\n$=^{10}C_{r}\\;\\;2^{10-r}\\;\\;x^{10-r}\\;\\;\\left( \\frac{1}{6}\\right) ^{1}$\n$x$ বর্জিত পদটির মান = $^{10}C_{5}\\;\\;2^{10-5}\\left( \\frac{1}{6}\\right) ^{5}$\n= $^{10}C_{5}\\;\\;2^{10-5}\\;\\;\\left( \\frac{1}{6}\\right) ^{5}$\n= $^{10}C_{5}\\;\\;2^{5}\\;\\;\\frac{1}{2^{3}3^{3}}=\\frac{252}{243}=\\frac{28}{27}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0078",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( 2x-\\frac{1}{x}\\right) ^{5}$ এর বিস্তৃতিতে $x$-এর সর্বোচ্চ ঘাতের সহগ কত?",
+   "options": {
+    "ক": "$-1$",
+    "খ": "$16$",
+    "গ": "$32$",
+    "ঘ": "$64$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0079",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( x^{2}-2+\\frac{1}{x^{2}}\\right) ^{8}$-এর বিস্তৃতিতে পদ সংখ্যা কত?",
+   "options": {
+    "ক": "$6$",
+    "খ": "$7$",
+    "গ": "$12$",
+    "ঘ": "$13$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0080",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(a+x)^{2n}$ এর বিস্তৃতিতে মধ্যপদ কোনটি? $(n\\in N)$",
+   "options": {
+    "ক": "$(n-1)$ তম",
+    "খ": "$n$-তম",
+    "গ": "$(n+1)$ তম",
+    "ঘ": "$\\frac{n+1}{2}$ তম"
+   },
+   "answer": "গ",
+   "explanation": "$(a+x)^{2n}$ এর ঘাত = $2n:n\\in N$\nঅর্থাৎ $2n$ একটি জোড়সংখ্যা।\n$\\therefore(a+x)^{2n}$ এর বিস্তৃতিতে মধ্যপদ =\n$\\left( \\frac{2n}{2}+1\\right)$ তম পদ = $(n+1)$ তম পদ",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0081",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(a-x)^{n}$ বিস্তৃতির সাধারণ পদটি কত?",
+   "options": {
+    "ক": "$^{n}C_{r}\\;\\;a^{n-r}\\;\\;(-x)^{r}$",
+    "খ": "$^{n}C_{r}\\;\\;a^{n-r}\\;\\;(x)^{r}$",
+    "গ": "$^{n}C_{r}\\;\\;a^{n+r}\\;\\;(-x)^{r}$",
+    "ঘ": "$^{n}C_{r}\\;\\;a^{n-r}\\;\\;(-ax)^{r}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0082",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(a+x)^{7}$ এর বিস্তৃতিতে পদের সংখ্যা কয়টি হবে?",
+   "options": {
+    "ক": "$6$",
+    "খ": "$7$",
+    "গ": "$8$",
+    "ঘ": "$9$"
+   },
+   "answer": "গ",
+   "explanation": "$(a+x)^{7}$ এর বিস্তৃতিতে পদের সংখ্যা = (7+1)টি = 8টি।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0083",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(a+x)^{n}$ এর বিস্তৃতিতে $n$ জোড় সংখ্যা হলে মধ্যপদ কোনটি?",
+   "options": {
+    "ক": "$\\frac{n}{2}-1$",
+    "খ": "$n-1$",
+    "গ": "$\\frac{n}{2}+1$",
+    "ঘ": "$n+1$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0084",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(1-2x)^{21}$ এর বিস্তৃতিতে মধ্যপদ কোনটি?",
+   "options": {
+    "ক": "11 ও 12 তম পদ",
+    "খ": "12 তম পদ",
+    "গ": "11 তম পদ",
+    "ঘ": "10 ও 11 তম পদ"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0085",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(x+y)^{9}$ এর বিস্তৃতিতে $x^{4}y^{5}$ পদটির সহগ কোনটি?",
+   "options": {
+    "ক": "$^{9}C_{4}$",
+    "খ": "$^{9}C_{5}$",
+    "গ": "$^{4}C_{9}$",
+    "ঘ": "$^{5}C_{9}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0086",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( \\frac{x}{y}+\\frac{y}{x}\\right) ^{10}$ এর বিস্তৃতিতে মধ্যপদ কত?",
+   "options": {
+    "ক": "$250$",
+    "খ": "$252$",
+    "গ": "$251$",
+    "ঘ": "$253$"
+   },
+   "answer": "খ",
+   "explanation": "$\\left( \\frac{x}{y}+\\frac{y}{x}\\right) ^{10}$ এর বিস্তৃতিতে মধ্যপদ = $\\left( \\frac{10}{2}+1\\right)$ তম পদ = $(5+1)$ তম পদ = 6 তম পদ\n∴6 তম পদ = $^{10}C_{5}.\\left( \\frac{x}{y}\\right) ^{5}.\\left( \\frac{y}{x}\\right) ^{5}=252.\\frac{x^{5}}{y^{5}}.\\frac{y^{5}}{x^{5}}=252$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0087",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$a$ এর কোন মানের জন্য $(1+ax)^{8}$ এর বিস্তৃতিতে $x$ এবং $x^{2}$ এর সহগ পরস্পর সমান হবে?",
+   "options": {
+    "ক": "$\\frac{7}{2}$",
+    "খ": "$\\frac{2}{7}$",
+    "গ": "$\\frac{1}{7}$",
+    "ঘ": "$7$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0088",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(1+x)^{n}$ এর বিস্তৃতিতে অভিসারী হওয়ার শর্ত কী?",
+   "options": {
+    "ক": "$\\left| x\\right| <1$",
+    "খ": "$\\left| x\\right| >1$",
+    "গ": "$\\left| x\\right| <-1$",
+    "ঘ": "$\\left| x\\right| >-1$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0089",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( 5x-\\frac{1}{3x^{2}}\\right) ^{19}$ এর বিস্তৃতিতে কয়টি মধ্যপদ আছে?",
+   "options": {
+    "ক": "1টি",
+    "খ": "3টি",
+    "গ": "2টি",
+    "ঘ": "4টি"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0090",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( x^{2}-2+\\frac{1}{x^{2}}\\right) ^{5}$ এর বিস্তৃতিতে পদের সংখ্যা কত?",
+   "options": {
+    "ক": "5",
+    "খ": "6",
+    "গ": "10",
+    "ঘ": "11"
+   },
+   "answer": "ঘ",
+   "explanation": "প্রদত্ত রাশি = $\\left( x^{2}-2+\\frac{1}{x^{2}}\\right) ^{5}$\n$=\\left\\{ \\left( x-\\frac{1}{x}\\right) ^{2}\\right\\} ^{5}=\\left( x-\\frac{1}{x}\\right) ^{10}$\n∴রাশিটির বিস্তৃতিতে পদের সংখ্যা = (10+1)টি = 11টি।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0091",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$^{n}C_{2}$ কত?",
+   "options": {
+    "ক": "$\\frac{n(n-1)}{11}$",
+    "খ": "$\\frac{n}{21}$",
+    "গ": "$\\frac{n(n-1)}{2!}$",
+    "ঘ": "$\\frac{n(n-1)(n-2)}{2!}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0092",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( x-\\frac{1}{x^{2}}\\right) ^{9}$ এর বিস্তৃতিতে ধ্রুবক পদটির মান কত?",
+   "options": {
+    "ক": "$36$",
+    "খ": "$-36$",
+    "গ": "$84$",
+    "ঘ": "$-84$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0093",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( x-\\frac{1}{x}\\right) ^{5}$ এর বিস্তৃতিতে মোট পদসংখ্যা কয়টি?",
+   "options": {
+    "ক": "6টি",
+    "খ": "7টি",
+    "গ": "5টি",
+    "ঘ": "4টি"
+   },
+   "answer": "ক",
+   "explanation": "$\\left( x-\\frac{1}{x}\\right) ^{5}$ এর বিস্তৃতিতে মোট পদসংখ্যা = 5+1 = 6",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0094",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( x^{2}+\\frac{1}{x^{2}}+2\\right) ^{6}$ এর বিস্তৃতিতে মধ্যপদ—",
+   "options": {
+    "ক": "৪র্থ পদ",
+    "খ": "৩য় এবং ৪র্থ পদ",
+    "গ": "৬ষ্ঠ এবং ৭ম পদ",
+    "ঘ": "৭ম পদ"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0095",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( 2x^{3}-\\frac{1}{x^{2}}\\right) ^{6}$ এর বিস্তৃতিতে $\\frac{1}{x^{2}}$ এর সহগ কত?",
+   "options": {
+    "ক": "4",
+    "খ": "50",
+    "গ": "60",
+    "ঘ": "06"
+   },
+   "answer": "গ",
+   "explanation": "$\\left( 2x^{3}-\\frac{1}{x^{2}}\\right) ^{6}=(2x^{3})^{6}+^{6}C_{1}.(2x^{3})^{5}.\\left( -\\frac{1}{x^{2}}\\right)$\n$+^{6}C_{2}.(2x^{3})^{4}.\\left( -\\frac{1}{x^{2}}\\right) ^{2}+^{6}C_{3}.(2x^{3})^{3}.\\left( -\\frac{1}{x^{2}}\\right) ^{3}$\n$+^{6}C_{4}.(2x^{3})^{2}.\\left( -\\frac{1}{x^{2}}\\right) ^{4}+.......$\n$=64x^{18}-6.32.x^{15}.\\frac{1}{x^{2}}+15.16.x^{12}.\\frac{1}{x^{2}}$\n$-20.8.x^{9}.\\frac{1}{x^{6}}+15.4x^{6}.\\frac{1}{x^{3}}.......$\n= $64x^{18}-192x^{13}+240x^{10}-160x^{3}+60.\\frac{1}{x^{2}}-.......$\n$\\therefore\\frac{1}{x^{2}}$ এর সহগ 60.",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0096",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( 2x^{3}+\\frac{1}{x^{3}}\\right) ^{8}$ এর বিস্তৃতিতে $x$ বর্জিত পদ কোনটি?",
+   "options": {
+    "ক": "$70$",
+    "খ": "$112$",
+    "গ": "$560$",
+    "ঘ": "$1120$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0097",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(1-x)^{-1}$ এর বিস্তৃতিতে $x^{r}$ এর সহগ কত?",
+   "options": {
+    "ক": "$(-1)^{r}$",
+    "খ": "$1$",
+    "গ": "$(r+1)$",
+    "ঘ": "$(-1)^{r}(r+1)$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0098",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(1-x)^{8}(1+x)^{7}$ এর বিস্তৃতিতে $x^{2}$ এর সহগ—",
+   "options": {
+    "ক": "$35$",
+    "খ": "$7$",
+    "গ": "$-35$",
+    "ঘ": "$-7$"
+   },
+   "answer": "ঘ",
+   "explanation": "$(1-x)^{8}(1+x)^{7}$\n= $\\left( 1-8x+\\frac{8.7}{2}.x^{2}+.......\\right) \\left( 1+7x+\\frac{7.6}{2}.x^{2}+.......\\right)$\n= $(1-8x+28x^{2}+.......)(1+7x+21x^{2}+..........)$\n= $1+7x-8x+21x^{2}-56x^{2}+28x^{2}+.....$\n= $=1-x-7x^{2}..........$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0099",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( 2x^{2}-\\frac{1}{x}\\right) ^{20}$-এর বিস্তৃতিতে $x^{10}$ এর সহগ নিচের কোনটি?",
+   "options": {
+    "ক": "$^{20}C_{10}2^{10}$",
+    "খ": "$^{20}C_{9}2^{9}$",
+    "গ": "$^{20}C_{10}$",
+    "ঘ": "$^{20}C_{9}$"
+   },
+   "answer": "ক",
+   "explanation": "$\\left( 2x^{2}-\\frac{1}{x}\\right) ^{20}$ $^{20}C_{10}$এর বিস্তৃতিতে $(r+1)$ তম পদ $=^{20}C_{r}\\;\\;(2x^{2})^{20-r}.\\left( -\\frac{1}{x}\\right) ^{r}$\n$=^{20}C_{r}.(-1)^{r}.2^{20-r}.x^{40-3r}$\nবিস্তৃতিটির যে পদে $x^{10}$ বিদ্যমান তার জন্য, $40-3r=10$\nবা, $3r=40-10$\nবা, $r=\\frac{30}{3}$ $\\therefore r=10$\n∴বিস্তৃতিতে $x^{10}$ এর সহগ =\n$^{20}C_{10}.(-1)^{10}.2^{20-10}=^{20}C_{10}.2^{10}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0100",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( x^{2}+\\frac{1}{x^{2}}\\right) ^{10}$ এর মধ্যপদ কততম পদ?",
+   "options": {
+    "ক": "10তম পদ",
+    "খ": "11তম পদ",
+    "গ": "5তম পদ",
+    "ঘ": "6ষ্ঠ পদ"
+   },
+   "answer": "ঘ",
+   "explanation": "$\\left( x^{2}+\\frac{1}{x^{2}}\\right) ^{10}$ এর ঘাত জোড়সংখ্যা\n∴রাশিটির মধ্যপদ = $\\left( \\frac{10}{2}+1\\right)$ তম পদ = $(5+1)$ তম পদ\n= 6 তম পদ",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0101",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(1-2x)^{-1}$ এর বিস্তৃতিতে $x^{r}$ এর সহগ কত?",
+   "options": {
+    "ক": "$-2$",
+    "খ": "$-2^{r}$",
+    "গ": "$2^{r}$",
+    "ঘ": "$2^{-1}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0102",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( \\frac{x}{y}+\\frac{y}{x}\\right) ^{10}$ এর বিস্তৃতিতে মধ্যপদের মান কত?",
+   "options": {
+    "ক": "$^{10}C_{5}$",
+    "খ": "$^{10}C_{6}$",
+    "গ": "$^{10}C_{5}\\left( \\frac{y}{x}\\right) ^{5}$",
+    "ঘ": "$^{10}C_{6}\\left( \\frac{y}{x}\\right) ^{6}$"
+   },
+   "answer": "ক",
+   "explanation": "$\\left( \\frac{x}{y}+\\frac{y}{x}\\right) ^{10}$ এর বিস্তৃতিতে মধ্যপদ = $\\left( \\frac{10}{2}+1\\right)$ তম পদ = (5+1) তম পদ = 6 তম পদ\nবিস্তৃতিটির (5+1) তম বা 6 তম পদ = $^{10}C_{5}\\left( \\frac{x}{y}\\right) ^{5}.\\left( \\frac{y}{x}\\right) ^{5}$\n$=^{10}C_{5}.\\frac{x^{5}}{y^{5}}.\\frac{y^{5}}{x^{5}}=^{10}C_{5}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0103",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( x^{2}-\\frac{1}{x^{2}}\\right) ^{18}$ এর বিস্তৃতিতে মধ্যপদের মান কত?",
+   "options": {
+    "ক": "$-^{18}C_{10}$",
+    "খ": "$-^{18}C_{9}$",
+    "গ": "$^{18}C_{9}$",
+    "ঘ": "$^{18}C_{10}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0104",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( x-\\frac{1}{x}\\right) ^{16}$ এর বিস্তৃতিতে মধ্যপদটির মান কত?",
+   "options": {
+    "ক": "17820",
+    "খ": "18702",
+    "গ": "13780",
+    "ঘ": "12870"
+   },
+   "answer": "ঘ",
+   "explanation": "$\\left( x-\\frac{1}{x}\\right) ^{16}$ এর বিস্তৃতিতে মধ্যপদ = $\\left( \\frac{16}{2}+1\\right)$ তম পদ = (8+1) তম পদ = 9 তম পদ\n9 তম পদ = $^{14}C_{8}.x^{8}.\\left( -\\frac{1}{x}\\right) ^{8}=12870.x^{8}.\\frac{1}{x^{8}}=12870$\n∴মধ্যপদ = 12870",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0105",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( 3x^{2}-\\frac{1}{2x}\\right) ^{9}$ এর বিস্তৃতিতে কততম পদ $x$ বর্জিত?",
+   "options": {
+    "ক": "৫ম",
+    "খ": "৬ষ্ঠ",
+    "গ": "৭ম",
+    "ঘ": "৮ম"
+   },
+   "answer": "গ",
+   "explanation": "$\\left( 3x^{2}-\\frac{1}{2x}\\right) ^{9}$ এর বিস্তৃতিতে $(r+1)$ তম পদ =\n$^{9}C_{r}.(3x^{2})^{9-r}.\\left( -\\frac{1}{2x}\\right) ^{r}$\n$=^{9}C_{r}(-1)^{r}.2^{-r}.3^{9-r}.x^{18-3r}$\n$x$ বর্জিত পদে, $18-3r=0$\nবা, $3r=18$\nবা, $r=\\frac{18}{3}$\nবা, $r=6$\n∴(6+1) বা, 7 তম পদ $x$ বর্জিত।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0106",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "প্যাসকেলের ত্রিভুজে চতুর্থ সারির উপাদান কয়টি?",
+   "options": {
+    "ক": "2",
+    "খ": "3",
+    "গ": "4",
+    "ঘ": "5"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0107",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(1-4x+4x^{2})^{5}$ এর বিস্তৃতিতে মোট পদের সংখ্যা কয়টি?",
+   "options": {
+    "ক": "5",
+    "খ": "6",
+    "গ": "10",
+    "ঘ": "11"
+   },
+   "answer": "ঘ",
+   "explanation": "$(1-4x+4x^{2})^{5}$=\n$\\{(1^{2}-2.1.2x+(2x)^{2}\\}^{5}$\n= $\\{(1-2x)^{2}\\}^{5}=(1-2x)^{10}$\n∴বিস্তৃতিতে মোট পদের সংখ্যা = (10+1) টি = 11টি।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0108",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( 1-\\frac{x}{8}\\right) ^{-\\frac{1}{2}}$ এর বিস্তৃতি-\ni. অভিসৃত হবে যদি $\\left| x\\right| <8$ হয়\nii. এর মধ্যপদ নাই\niii.$1+\\frac{1}{2^{2}}+\\frac{1.3}{2^{4}.2!}+\\frac{1.3.5}{2^{6}.3!}+.....\\infty$ ধারাটির সমষ্টি $\\sqrt{2}$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0109",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(x+3)^{11}$ এর বিস্তৃতিতে—\ni. পদসংখ্যা 12\nii. ২য় পদ $^{11}C_{2}x^{9}3^{2}$\niii.৭ম পদ একটি মধ্যপদ\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0110",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(1+x)^{n}$ এর বিস্তৃতিতে—\ni. পদসংখ্যা সসীম হয় যখন n ধনাত্মক পূর্ণসংখ্যা\nii. পদসংখ্যা অসীম হয় যখন n ঋণাত্মক পূর্ণসংখ্যা\niii.পদসংখ্যা সসীম হয় যখন n ভগ্নাংশ\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0111",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( x^{2}-2+\\frac{1}{x^{2}}\\right) ^{6}$ এর বিস্তৃতিতে—\ni. মধ্যপদ দুইটি\nii. $x$ বর্জিত পদ $^{12}C_{4}$\niii.পদ সংখ্যা 13টি\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0112",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(1-x)^{11}$ এর বিস্তৃতিতে—\ni. মোট পদের সংখ্যা 12\nii. ১ম পদের মান 1\niii.শেষ পদের মান $-x^{11}$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

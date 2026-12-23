@@ -2741,6 +2741,2931 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0001",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বৈধভাবে দুইটি ছক্কা নিক্ষেপ করলে দুইটি ছক্কায় প্রাপ্ত সংখ্যার যোগফল 4 এর চেয়ে কম হওয়ার সম্ভাবনা কত?",
+   "options": {
+    "ক": "$\\frac{1}{12}$",
+    "খ": "$\\frac{1}{6}$",
+    "গ": "$\\frac{1}{4}$",
+    "ঘ": "$\\frac{1}{2}$"
+   },
+   "answer": "ক",
+   "explanation": "4 এর চেয়ে কম অনুকূল নমুনা : (1, 1), (1, 2), (2, 1); 3 টি।\nসম্ভাবনা = $\\frac{3}{36}=\\frac{1}{12}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0002",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A ও B দুইটি ঘটনা এবং $P(A\\cap B)=P(A).P(B)$ হলে ঘটনাদ্বয়—",
+   "options": {
+    "ক": "স্বাধীন",
+    "খ": "অধীন",
+    "গ": "বর্জনশীল",
+    "ঘ": "নিশ্চিত"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0003",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি ছক্কা নিক্ষেপ করলে ছক্কায় মৌলিক সংখ্যা উঠার সম্ভাবনা কত?",
+   "options": {
+    "ক": "$\\frac{1}{6}$",
+    "খ": "$\\frac{1}{3}$",
+    "গ": "$\\frac{1}{2}$",
+    "ঘ": "$\\frac{2}{3}$"
+   },
+   "answer": "গ",
+   "explanation": "ছক্কায় মৌলিক সংখ্যা = 3টি (2, 3, 5)\nসম্ভাবনা = $\\frac{3}{6}=\\frac{1}{2}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0004",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দুইটি অসীম রাশির গাণিতিক গড় ও ভেদাঙ্ক যথাক্রমে 15 ও 16 হলে রাশি দুইটি কত?",
+   "options": {
+    "ক": "7, 23",
+    "খ": "8, 22",
+    "গ": "9, 21",
+    "ঘ": "10, 20"
+   },
+   "answer": "গ",
+   "explanation": "Option test: 9, 21 এর ভেদাঙ্ক 36।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0005",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "10, 11 ও 12 এই তথ্যসারির গড় ব্যবধানাঙ্ক কত?",
+   "options": {
+    "ক": "0.67%",
+    "খ": "6.06%",
+    "গ": "4.6%",
+    "ঘ": "6.67%"
+   },
+   "answer": "খ",
+   "explanation": "এখানে, $\\bar{x}=\\frac{10+11+12}{3}=\\frac{33}{3}=11$\n∴গড় ব্যবধান = $\\frac{\\left| 10-11\\right| +\\left| 11-11\\right| +\\left| 12-11\\right| }{3}$\n$=\\frac{1+0+1}{3}=\\frac{2}{3}$\n∴গড় ব্যবধান = $\\frac{\\text{ গড় ব্যবধান }}{\\bar{x}}\\times100$\n$=\\frac{\\frac{2}{3}}{11}\\times100=6.06\\%$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0006",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "20 থেকে 30 পর্যন্ত সংখ্যা হতে যেকোনো একটিকে দৈব চয়নের মাধ্যমে নিলে সেই সংখ্যাটি 5 বা 7 এর গুণিতক হওয়ার সম্ভাবনা কত?",
+   "options": {
+    "ক": "$\\frac{3}{11}$",
+    "খ": "$\\frac{2}{11}$",
+    "গ": "$\\frac{5}{11}$",
+    "ঘ": "$\\frac{7}{11}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0007",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বাক্সে 15টি লাল ও 10টি কালো মার্বেল আছে। দৈবচয়নে একটির পর আরেকটি মোট দুটি মার্বেল বাক্স হতে তোলা হলো। মার্বেল দুটি একই রঙের সম্ভাবনা কত?",
+   "options": {
+    "ক": "$\\frac{1}{4}$",
+    "খ": "$\\frac{3}{4}$",
+    "গ": "$\\frac{1}{2}$",
+    "ঘ": "$\\frac{3}{2}$"
+   },
+   "answer": "গ",
+   "explanation": "$P(RR)=\\frac{15.14}{25.24}.P(BB)=\\frac{10.9}{25.24}$\nমোট = $\\frac{15.14}{25.24}+\\frac{10.9}{25.24}=\\frac{1}{2}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0008",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "3, 4 ও 5 এই তিনটি সংখ্যার গড় ব্যবধান কোনটি?",
+   "options": {
+    "ক": "4",
+    "খ": "1",
+    "গ": "$\\frac{2}{3}$",
+    "ঘ": "$\\frac{4}{9}$"
+   },
+   "answer": "গ",
+   "explanation": "গড় ব্যবধান : $\\frac{\\sum \\left| x_{i}-\\bar{x}\\right| }{n}$\n$=\\frac{1+0+1}{3}=\\frac{2}{3}[\\bar{x}=4]$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0009",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A ও B স্বাধীন ঘটনা এবং P(A) = $\\frac{3}{4}$ ও P(B) = $\\frac{1}{3}$ হলে, $P(A\\cap B)$ কোনটি?",
+   "options": {
+    "ক": "$\\frac{1}{12}$",
+    "খ": "$\\frac{1}{4}$",
+    "গ": "$\\frac{1}{3}$",
+    "ঘ": "$\\frac{3}{4}$"
+   },
+   "answer": "খ",
+   "explanation": "$P(A\\cap B)=P(A).P(B)=\\frac{3}{4}.\\frac{1}{3}=\\frac{1}{4}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0010",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "25 জন শ্রমিকের বেতনের পরিমিত ব্যবধান 16 হলে, তাদের বেতনের ভেদাঙ্ক কত?",
+   "options": {
+    "ক": "4",
+    "খ": "5",
+    "গ": "256",
+    "ঘ": "625"
+   },
+   "answer": "গ",
+   "explanation": "পরিমিত ব্যবধান = √ভেদাঙ্ক\nবা, 16 = √ভেদাঙ্ক\nবা, ভেদাঙ্ক = 256",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0011",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি তাসের প্যাকেট হতে দৈবভাবে একটি তাস টানলে তা টে°া হওয়ার সম্ভাবনা—",
+   "options": {
+    "ক": "$\\frac{4}{13}$",
+    "খ": "$\\frac{1}{4}$",
+    "গ": "$\\frac{1}{13}$",
+    "ঘ": "$\\frac{1}{52}$"
+   },
+   "answer": "গ",
+   "explanation": "মোট তাস = 52 টি\nটে°া = 4টি; সম্ভাবনা = $\\frac{4}{52}=\\frac{1}{13}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0012",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি তাসের প্যাকেট হতে দৈবভাবে একটি তাস টেনে টে°া না পাওয়ার সম্ভাবনা কত?",
+   "options": {
+    "ক": "$\\frac{1}{26}$",
+    "খ": "$\\frac{1}{13}$",
+    "গ": "$\\frac{25}{26}$",
+    "ঘ": "$\\frac{12}{13}$"
+   },
+   "answer": "ঘ",
+   "explanation": "টে°া পাওয়ার সম্ভাবনা = $\\frac{4}{52}=\\frac{1}{13}$\nটে°া না পাওয়ার সম্ভাবনা = $1-\\frac{1}{13}=\\frac{12}{13}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0013",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি পরীক্ষায় প্রাপ্ত নম্বর যথাক্রমে 12, 14, 16, 15 ও 18 প্রদত্ত নম্বরগুলোর পরিমিত ব্যবধান কত?",
+   "options": {
+    "ক": "2",
+    "খ": "4",
+    "গ": "$2\\sqrt{5}$",
+    "ঘ": "$\\sqrt{\\frac{8}{5}}$"
+   },
+   "answer": "ক",
+   "explanation": "এখানে, $\\bar{x}=\\frac{12+14+16+15+18}{5}=\\frac{75}{5}=15$\n∴পরিমিত ব্যবধান,\n$\\sigma=\\sqrt{\\frac{(12-15)^{2}+(14-15)^{2}+(16-15)^{2}+(15-15)^{2}+(18-15)^{2}}{5}}$\n$=\\sqrt{\\frac{9+1+1+0+9}{5}=}\\sqrt{\\frac{20}{5}}=\\sqrt{4}=2$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0014",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "P(A) = $\\frac{1}{2}$, P(B) = $\\frac{1}{5}$ এবং A ও B ঘটনাদ্বয় স্বাধীন হলে, $P(A\\cup B)$ এর মান কত?",
+   "options": {
+    "ক": "$\\frac{3}{5}$",
+    "খ": "$\\frac{1}{10}$",
+    "গ": "$\\frac{7}{10}$",
+    "ঘ": "$\\frac{4}{5}$"
+   },
+   "answer": "ক",
+   "explanation": "$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$\n$=\\frac{1}{2}+\\frac{1}{5}-\\frac{1}{2}.\\frac{1}{5}=\\frac{3}{5}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0015",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "3টি কলম, 4টি পেন্সিল ও 5টি বইয়ের মধ্যে থেকে দৈবভাবে একটি বস্তু নেয়া হলো। তা কলম হওয়ার সম্ভাবনা কত?",
+   "options": {
+    "ক": "0.20",
+    "খ": "0.25",
+    "গ": "0.50",
+    "ঘ": "0.75"
+   },
+   "answer": "খ",
+   "explanation": "P (কলম) = অনুকূল নমুনা / মোট নমুনা = 1 / 12 = 0.25",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0016",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$P(A)=\\frac{1}{6},\\;\\;P(B)=\\frac{4}{5}$ A ও B স্বাধীন হলে $P(A\\cup B)$=?",
+   "options": {
+    "ক": "$\\frac{4}{30}$",
+    "খ": "$\\frac{25}{30}$",
+    "গ": "$\\frac{29}{30}$",
+    "ঘ": "$\\frac{33}{30}$"
+   },
+   "answer": "খ",
+   "explanation": "$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$\n$=P(A)+P(B)-P(A).P(B)$\n$=\\frac{1}{6}+\\frac{4}{5}-\\frac{1}{6}.\\frac{4}{5}$\n$=\\frac{1}{6}+\\frac{4}{5}-\\frac{2}{15}$\n$=\\frac{5+24-4}{30}=\\frac{25}{30}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0017",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি সমস্যা সমাধান করতে পারার ক্ষেত্রে A এর সম্ভাবনা $\\frac{5}{9}$ এবং B এর সম্ভাবনা $\\frac{7}{8}$ হলে তারা একত্রে সমস্যাটি সমাধান করতে পারার সম্ভাবনা কত?",
+   "options": {
+    "ক": "$\\frac{1}{18}$",
+    "খ": "$\\frac{35}{72}$",
+    "গ": "$\\frac{37}{72}$",
+    "ঘ": "$\\frac{17}{18}$"
+   },
+   "answer": "ঘ",
+   "explanation": "$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$\n= $P(A)+P(B)-P(A).P(B)$\n= $\\frac{5}{9}+\\frac{7}{8}-\\frac{5}{9}.\\frac{7}{8}=\\frac{17}{18}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0018",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "5, 7, 9, 11 সংখ্যাগুলির পরিমিত ব্যবধান কত?",
+   "options": {
+    "ক": "$\\sqrt{5}$",
+    "খ": "$\\sqrt{8}$",
+    "গ": "$5$",
+    "ঘ": "$8$"
+   },
+   "answer": "ক",
+   "explanation": "এখানে, $\\bar{x}=\\frac{5+7+9+11}{4}=8$\n∴পরিমিত ব্যবধান =\n$\\sqrt{\\frac{(5-8)^{2}+(7-8)^{2}+(9-8)^{2}+(11-8)^{2}}{4}}$\n$=\\sqrt{\\frac{9+1+1+9}{4}}=\\sqrt{\\frac{20}{4}}=\\sqrt{5}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0019",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বিস্তার পরিমাপে জনপেক্ষ (Absolute) পরিমাপ কোনটি?",
+   "options": {
+    "ক": "বিভেদাঙ্ক",
+    "খ": "চতুর্থক ব্যবধান",
+    "গ": "পরিসরাঙ্ক",
+    "ঘ": "গড় ব্যবধানাঙ্ক"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0020",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সম্ভাব্যতায় A ঘটনা এবং এর পূরক ঘটনা AC এর ক্ষেত্রে কোনটি সত্য?",
+   "options": {
+    "ক": "$0<P(A)<1$",
+    "খ": "$0\\le P(A^{C})<1$",
+    "গ": "$0<P(A^{C})<1$",
+    "ঘ": "$0\\le P(A^{C})\\le1$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0021",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "0, 1, 2, 4, 5, 10 সংখ্যাগুলো হতে দৈবভাবে একটি নিলে তার মৌলিক ও জোড় হওয়ার সম্ভাবনা কত?",
+   "options": {
+    "ক": "$\\frac{1}{6}$",
+    "খ": "$\\frac{2}{3}$",
+    "গ": "$\\frac{1}{3}$",
+    "ঘ": "$\\frac{5}{6}$"
+   },
+   "answer": "ক",
+   "explanation": "এখানে, মোট সংখ্যা 6টি\nএবং মৌলিক ও জোড় সংখ্যা 1টি\n∴সংখ্যাটি মৌলিক ও জোড় হওয়ার সম্ভাবনা = $\\frac{1}{6}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0022",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দুইটি নিরপেক্ষ ছক্কা একত্রে নিক্ষেপ করা হলে, ছক্কার মানদ্বয় সমান হলে তার সম্ভাবনা কত?",
+   "options": {
+    "ক": "$\\frac{1}{36}$",
+    "খ": "$\\frac{4}{36}$",
+    "গ": "$\\frac{6}{36}$",
+    "ঘ": "$\\frac{12}{36}$"
+   },
+   "answer": "গ",
+   "explanation": "দুইটি ছক্কা নিক্ষেপে মোট নমুনা বিন্দু = 36টি\nঅনুকূল নমুনা 6টি হলো:(1,1), (2,2), (3,3), (4,4), (5,5), (6,6)\n∴ছক্কার মানদ্বয় সমান হবার সম্ভাবনা = $\\frac{6}{36}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0023",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "30, 35, 32, 45, 60 উপাত্ত হতে পরিসর নির্ণয় কর।",
+   "options": {
+    "ক": "3",
+    "খ": "5",
+    "গ": "15",
+    "ঘ": "30"
+   },
+   "answer": "ঘ",
+   "explanation": "পরিসর = সর্বোচ্চ মান-সর্বনিম্ন মান = 60–30 = 30",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0024",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "2, 3, 4, 7 সংখ্যা চারটির গড় ব্যবধান কত?",
+   "options": {
+    "ক": "0",
+    "খ": "$\\frac{2}{3}$",
+    "গ": "$\\frac{3}{2}$",
+    "ঘ": "4"
+   },
+   "answer": "গ",
+   "explanation": "এখানে, $\\bar{x}=\\frac{2+3+4+7}{4}=\\frac{16}{4}=4$\nগড় ব্যবধান = $\\frac{\\sum \\left| x_{1}-\\bar{x}\\right| }{n}$\n$=\\frac{\\left| 2-4\\right| +\\left| 3-4\\right| +\\left| 4-4\\right| +\\left| 7-4\\right| }{4}$\n$=\\frac{2+1+0+3}{4}=\\frac{6}{4}=\\frac{1}{2}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0025",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি লুডুর গুটি পরপর 3 বার নিক্ষেপ করা হলে 3 বারই হয় উঠার সম্ভাবনা কত?",
+   "options": {
+    "ক": "$\\frac{1}{216}$",
+    "খ": "$\\frac{1}{72}$",
+    "গ": "$\\frac{1}{6}$",
+    "ঘ": "$\\frac{1}{2}$"
+   },
+   "answer": "ক",
+   "explanation": "একটি লুডুর গুটি পরপর 3 বার নিক্ষেপ করলে মোট নমুনা বিন্দু = $6^{3}=216$টি\n3 বারই ছয় উঠার ঘটনা 1টি [(6,6,6)]\n∴3 বারই ছয় উঠার সম্ভাবনা = $\\frac{1}{216}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0026",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো পরিবারের তিন জন বালকের বয়স 3, 4, 5 বছর হলে বালকদের বয়সের পরিমিত ব্যবধান—",
+   "options": {
+    "ক": "$\\sqrt{\\frac{2}{3}}$",
+    "খ": "$\\frac{2}{3}$",
+    "গ": "$\\sqrt{\\frac{3}{2}}$",
+    "ঘ": "$\\frac{3}{2}$"
+   },
+   "answer": "ক",
+   "explanation": "$\\bar{x}=\\frac{3+4+5}{3}=\\frac{12}{3}=4$\nপরিমিত ব্যবধান, $\\sigma=\\sqrt{\\frac{\\sum (x_{1}-\\bar{x})^{2}}{n}}$\n$=\\sqrt{\\frac{(3-4)^{2}+(4-4)^{2}+(5-4)^{2}}{3}}$\n$=\\sqrt{\\frac{1+0+1}{3}}=\\sqrt{\\frac{2}{3}}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0027",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি ছক্কা একবার নিক্ষেপ করলে 4 পাওয়ার সম্ভাবনা কত?",
+   "options": {
+    "ক": "$\\frac{1}{6}$",
+    "খ": "$\\frac{1}{3}$",
+    "গ": "$\\frac{1}{2}$",
+    "ঘ": "$\\frac{2}{3}$"
+   },
+   "answer": "ক",
+   "explanation": "ছক্কার গুটি নিক্ষেপ করলে মোট ঘটনা 6টি: {1, 2, 3, 4, 5, 6}\n∴ছক্কায় 4 উঠার সম্ভাবনা = $\\frac{1}{6}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0028",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A ও B যে কোনো দুইটি ঘটনা যেখানে $P(A\\cap B)=0$. নিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "ঘটনা দুইটি পরস্পর স্বাধীন",
+    "খ": "ঘটনা দুইটি পরস্পর বর্জনশীল",
+    "গ": "ঘটনা দুইটি পরস্পর অধীন",
+    "ঘ": "ঘটনা দুইটি পরস্পর অবর্জনশীল"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0029",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "2, 5, 8 তথ্য সারির পরিসর কত?",
+   "options": {
+    "ক": "3",
+    "খ": "6",
+    "গ": "7",
+    "ঘ": "10"
+   },
+   "answer": "খ",
+   "explanation": "পরিসর = সর্বোচ্চ মান-সর্বনিম্ন মান = 8–2 = 6",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0030",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি ছক্কা নিক্ষেপে ২ দ্বারা বিভাজ্য সংখ্যা উঠার সম্ভাবনা কত?",
+   "options": {
+    "ক": "$\\frac{1}{6}$",
+    "খ": "$\\frac{1}{3}$",
+    "গ": "$\\frac{1}{2}$",
+    "ঘ": "$\\frac{2}{3}$"
+   },
+   "answer": "গ",
+   "explanation": "একটি ছক্কা নিক্ষেপে অনুকূল নমুনা বিন্দু 1, 2, 3, 4, 5, 6 অর্থাৎ 6টি 2 দ্বারা বিভাজ্য সংখ্যা উঠার নমুনাবিন্দু 2, 4, 6 অর্থাৎ 3টি।\n∴2 দ্বারা বিভাজ্য সংখ্যা উঠার সম্ভাবনা = $\\frac{3}{6}=\\frac{1}{2}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0031",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A ও B দুইটি ঘটনা এবং $P(A\\cap B)=0$ হলে ঘটনাদ্বয়—",
+   "options": {
+    "ক": "বর্জনশীল",
+    "খ": "অবর্জনশীল",
+    "গ": "স্বাধীন",
+    "ঘ": "শর্তাধীন"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0032",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দুইটি ঘটনার মধ্যে একটি ঘটনা ঘটলে অপরটি ঘটবে না এরূপ ঘটনাকে কী বলে?",
+   "options": {
+    "ক": "পূরক ঘটনা",
+    "খ": "সম্ভাব্য ঘটনা",
+    "গ": "বর্জনশীল ঘটনা",
+    "ঘ": "স্বাধীন ঘটনা"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0033",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি মুদ্রা তিনবার নিক্ষেপ করা হলে নমুনা বিন্দুর সংখ্যা কত?",
+   "options": {
+    "ক": "6",
+    "খ": "8",
+    "গ": "10",
+    "ঘ": "12"
+   },
+   "answer": "খ",
+   "explanation": "একটি মুদ্রা তিনবার নিক্ষেপে নমুনা বিন্দুর সংখ্যা = $2^{3}=8$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0034",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "36 থেকে 40 পর্যন্ত সংখ্যাগুলো হতে যে কোনো একটিকে দৈবভাবে নিলে তা মৌলিক হওয়ার সম্ভাবনা কত?",
+   "options": {
+    "ক": "$\\frac{2}{11}$",
+    "খ": "$\\frac{1}{5}$",
+    "গ": "$\\frac{3}{11}$",
+    "ঘ": "$\\frac{3}{10}$"
+   },
+   "answer": "ক",
+   "explanation": "30 থেকে 40 পর্যন্ত মোট সংখ্যা 11টি\nসংখ্যাগুলোর মধ্যে মৌলিক সংখ্যা 31 ও 37 অর্থাৎ 2টি\n∴সংখ্যাটি মৌলিক হওয়ার সম্ভাবনা = $\\frac{2}{11}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0035",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বাক্সে 7টি লাল ও 3টি নীল বল আছে। প্রতিস্থাপন না করে নিরপেক্ষভাবে পর পর তিনটি বল তুললে সেগুলো নীল হওয়ার সম্ভাবনা কত?",
+   "options": {
+    "ক": "$\\frac{233}{360}$",
+    "খ": "$\\frac{3}{5}$",
+    "গ": "$\\frac{1}{120}$",
+    "ঘ": "$\\frac{3}{500}$"
+   },
+   "answer": "গ",
+   "explanation": "তিনটি বল নীল হওয়ার সম্ভাবনা = $\\frac{^{3}C_{3}}{^{10}C_{3}}=\\frac{1}{120}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0036",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "2, 4 ও 6 এর ভেদাঙ্ক কোনটি?",
+   "options": {
+    "ক": "$\\frac{8}{3}$",
+    "খ": "$8$",
+    "গ": "$136$",
+    "ঘ": "$\\frac{136}{3}$"
+   },
+   "answer": "ক",
+   "explanation": "$\\bar{x}=\\frac{2+4+6}{3}=\\frac{12}{3}=4$\nভেদাঙ্ক, $\\sigma=\\frac{\\sum (x_{i}-\\bar{x})^{2}}{n}$\n$=\\frac{(2-4)^{2}+(4-4)^{2}+(6-4)^{2}}{3}$\n$=\\frac{4+0+4}{3}=\\frac{8}{3}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0037",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি ছক্কার গুটি নিক্ষেপ করা হলে—\ni. জোড় সংখ্যা উঠার সম্ভাবনা = $\\frac{1}{2}$\nii. 4 অপেক্ষা বৃহত্তম সংখ্যা পাওয়ার সম্ভাবনা $=\\frac{1}{3}$\niii.5 অপেক্ষা ক্ষুদ্রতর সংখ্যা পাওয়ার সম্ভাবনা = $\\frac{2}{3}$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0038",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বাক্সে 5টি নীল, 3টি লাল ও 4টি কালো বল আছে। দৈবভাবে একটি বল উত্তোলন করলে বলটি—\ni. নীল না হওয়ার সম্ভাবনা $\\frac{5}{12}$\nii. লাল হওয়ার সম্ভাবনা $\\frac{1}{4}$\niii.নীল বা লাল হওয়ার সম্ভাবনা $\\frac{2}{3}$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "i। নীল না হওয়ার সম্ভাবনা = $1-\\frac{5}{12}=\\frac{7}{12}$\nii। লাল না হওয়ার সম্ভাবনা = $\\frac{5}{12}+\\frac{3}{12}=\\frac{8}{12}=\\frac{2}{3}$\niii। নীল বা লাল হওয়ার সম্ভাবনা = $\\frac{5}{12}+\\frac{3}{12}=\\frac{8}{12}=\\frac{2}{3}$\nসুতরাং ii ও iii সঠিক।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0039",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$P(A)=\\frac{1}{3},\\;\\;P(B)=\\frac{3}{5}$, A ও B স্বাধীন হলে—\ni. $P(A\\cap B)=\\frac{1}{5}$\nii. $P(A\\cup B)=\\frac{11}{15}$\niii.$P(\\bar{A}\\cap\\bar{B})=\\frac{4}{15}$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "i. $P(A\\cap B)=P(A)\\times P(B)$=$\\frac{1}{3}\\times\\frac{3}{5}=\\frac{1}{5}$ [∴A ও B স্বাধীন]\nii. $P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$\n$=\\frac{1}{3}+\\frac{3}{5}-\\frac{1}{5}=\\frac{5+9-3}{15}=\\frac{11}{15}$\niii. $P(\\bar{A}\\cap\\bar{B})=P(\\bar{A})\\times P(\\bar{B})=\\{1-P(A)\\}\\{1-P(B)\\} =\\left( 1-\\frac{1}{3}\\right) .\\left( 1-\\frac{3}{5}\\right) =\\frac{2}{3}\\times\\frac{2}{5}=\\frac{4}{15}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0040",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "3, 4 ও 5 সংখ্যা তিনটির—\ni. গাণিতিক গড় 4\nii. গড় ব্যবধান $\\frac{2}{3}$\niii.ভেদাঙ্ক $\\frac{4}{9}$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "i. গাণিতিক গড় = $\\frac{3+4+5}{3}=4$\nii. গড় ব্যবধান = $\\frac{\\sum \\left| x_{i}-\\bar{x}\\right| }{n}=\\frac{\\left| 3-4\\right| +\\left| 4-4\\right| +\\left| 15-4\\right| }{3}$\n$=\\frac{1+0+1}{3}=\\frac{2}{3}$\niii. ভেদাঙ্ক = $\\frac{\\sum (x_{i}-\\bar{x})^{2}}{n}$\n$=\\frac{(3-4)^{2}+(4-4)^{2}+(5-4^{2})}{3}$\n$=\\frac{1+0+1}{3}=\\frac{2}{3}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0041",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বাক্সে 4টি সাদা, 3টি কালো ও 5টি সবুজ মার্বেল রাখা আছে। নির্বিচারে বাক্স হতে 3টি মার্বেল তোলা হলে মার্বেলগুলোর সম্ভাবনা—\ni. 3টি সবুজ হলে $\\frac{1}{22}$\nii. 3টি ভিন্ন রং এর হলে $\\frac{3}{11}$\niii.সর্বাধিক 2টি সাদা হলে $\\frac{9}{11}$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0042",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: তথ্য সারি $A=\\{-2,-1,1,2\\}$\nতথ্য সারি A এর গড় ব্যবধান নিচের কোনটি?",
+   "options": {
+    "ক": "$\\frac{3}{2}$",
+    "খ": "$\\frac{2}{3}$",
+    "গ": "$\\frac{4}{5}$",
+    "ঘ": "$\\frac{5}{4}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0043",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: তথ্য সারি $A=\\{-2,-1,1,2\\}$\nতথ্য সারি A এর ভেদাঙ্ক নিচের কোনটি?",
+   "options": {
+    "ক": "$\\frac{3}{5}$",
+    "খ": "$\\frac{2}{5}$",
+    "গ": "$\\frac{5}{2}$",
+    "ঘ": "$\\frac{5}{3}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0044",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: মোস্তাফিজের প্রথম ৬ ওভারের বোলিং এ রান খরচ হয় যথাক্রমে 1, 3, 6, 5, 4, 2।\nসংখ্যাগুলোর পরিমিত ব্যবধান কত?",
+   "options": {
+    "ক": "1.7",
+    "খ": "2.91",
+    "গ": "4.18",
+    "ঘ": "2.04"
+   },
+   "answer": "ক",
+   "explanation": "এখানে, $\\bar{x}=\\frac{1+3+6+5+4+2}{6}=\\frac{21}{6}=3.5$\nপরিমিত ব্যবধান, $\\sigma=\\sqrt{\\frac{\\sum (x_{i}-\\bar{x})^{2}}{n}}$\n$=\\sqrt{\\frac{(1-3.5)^{2}+(3-3.5)^{2}+(6-3.5)^{2}+(5-3.5)^{2}+(4-3.5)^{2}+(2-3.5)^{2}}{6}}$\n$=\\sqrt{\\frac{6.25+0.25+6.25+2.25+0.25+2.25}{6}}$\n$=\\sqrt{\\frac{17.5}{6}}=1.7$ (প্রায়)",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0045",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: মোস্তাফিজের প্রথম ৬ ওভারের বোলিং এ রান খরচ হয় যথাক্রমে 1, 3, 6, 5, 4, 2।\nমৌলিক বা 2 এর গুণিতক হওয়ার সম্ভাবনা কত?",
+   "options": {
+    "ক": "$\\frac{7}{6}$",
+    "খ": "$\\frac{6}{6}$",
+    "গ": "$\\frac{5}{6}$",
+    "ঘ": "$\\frac{4}{6}$"
+   },
+   "answer": "গ",
+   "explanation": "মৌলিক সংখ্যার ঘটনা A\nএবং 2 এর গুণিতক সংখ্যার ঘটনা B হলে,\n$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$\n$=\\frac{3}{6}+\\frac{3}{6}-\\frac{1}{6}=\\frac{3+3-1}{6}=\\frac{5}{6}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0046",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: দুইটি তথ্যের গাণিতিক গড় 7 এবং ভেদাঙ্ক 4.\nবিভেদাঙ্ক কোনটি?",
+   "options": {
+    "ক": "$\\frac{200}{7}\\%$",
+    "খ": "$\\frac{4}{7}$",
+    "গ": "$\\frac{200}{7}$",
+    "ঘ": "$\\frac{400}{7}\\%$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0047",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: দুইটি তথ্যের গাণিতিক গড় 7 এবং ভেদাঙ্ক 4.\nমান দুটি কোনটি?",
+   "options": {
+    "ক": "9, 5",
+    "খ": "8, 6",
+    "গ": "11, 3",
+    "ঘ": "7, 7"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0048",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A ও B দুইটি স্বাধীন ঘটনা এবং $P(A)=\\frac{1}{5}$ ও $P(B)=\\frac{5}{7}$ হলে, $P(A\\cap B)$=?",
+   "options": {
+    "ক": "$\\frac{7}{5}$",
+    "খ": "$\\frac{1}{7}$",
+    "গ": "$\\frac{2}{7}$",
+    "ঘ": "$\\frac{7}{2}$"
+   },
+   "answer": "খ",
+   "explanation": "$P(A\\cap B)=P(A)\\times P(B)=\\frac{1}{5}\\times\\frac{5}{7}=\\frac{1}{7}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0049",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "–65, –125 সংখ্যা দুইটির পরিমিত ব্যবধান কত?",
+   "options": {
+    "ক": "–30",
+    "খ": "30",
+    "গ": "–95",
+    "ঘ": "90"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0050",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি $P(A)=\\frac{3}{10},\\;\\;P(B)=\\frac{2}{5}$ এবং $P(A\\cap B)=\\frac{1}{5}$ হয় তবে B ঘটনা ঘটার শর্তে A ঘটনা ঘটার সম্ভাবনা কত?",
+   "options": {
+    "ক": "$\\frac{5}{7}$",
+    "খ": "$\\frac{1}{3}$",
+    "গ": "$\\frac{1}{6}$",
+    "ঘ": "$\\frac{1}{2}$"
+   },
+   "answer": "ঘ",
+   "explanation": "$P(A|B)=\\frac{P(A\\cap B)}{P(B)}$= $\\frac{\\frac{1}{5}}{\\frac{2}{5}}=\\frac{1}{2}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0051",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "30, 35, 32, 45, 60 উপাত্ত হতে পরিসর নির্ণয় কর।",
+   "options": {
+    "ক": "3",
+    "খ": "5",
+    "গ": "15",
+    "ঘ": "30"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0052",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A ও B দুইটি ঘটনা এবং $P(A\\cap B)=0$ হলে ঘটনাদ্বয়—",
+   "options": {
+    "ক": "বর্জনশীল",
+    "খ": "অবর্জনশীল",
+    "গ": "স্বাধীন",
+    "ঘ": "শর্তাধীন"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0053",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "5, 6, 7 ও 9 এর ভেদাঙ্ক কত?",
+   "options": {
+    "ক": "2.1",
+    "খ": "4",
+    "গ": "5",
+    "ঘ": "7"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0054",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "52 খানা তাসের প্যাকেট হতে নিরপেক্ষভাবে যে কোনো একটি তাস টেনে রাজা না পাবার সম্ভাবনা—",
+   "options": {
+    "ক": "$\\frac{11}{12}$",
+    "খ": "$\\frac{12}{13}$",
+    "গ": "$\\frac{1}{13}$",
+    "ঘ": "$\\frac{13}{12}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0055",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দ্বাদশ শ্রেণির তিনজন ছাত্র ফাহিম, পলাশ এবং রবিন এর জন্ম 2001 সালে। তাদের প্রত্যেকের জন্মদিন 5 জুলাই হওয়ার সম্ভাবনা কত?",
+   "options": {
+    "ক": "1",
+    "খ": "$\\frac{364}{365}\\times\\frac{363}{365}$",
+    "গ": "$\\frac{1}{365}\\times\\frac{364}{365}\\times\\frac{363}{365}$",
+    "ঘ": "$\\frac{1}{365}\\times\\frac{1}{365}\\times\\frac{1}{365}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0056",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দুইটি নিরপেক্ষ ছক্কা একত্রে নিক্ষেপ করা হলে, ছক্কার মানদ্বয় সমান হবে তার সম্ভাবনা কত?",
+   "options": {
+    "ক": "$\\frac{1}{36}$",
+    "খ": "$\\frac{4}{36}$",
+    "গ": "$\\frac{6}{36}$",
+    "ঘ": "$\\frac{12}{36}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0057",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "52 খানা তাসের একটি প্যাকেট হতে একটি তাস উঠানো হলো, তাসটি হরতন বা টে°া হবার সম্ভাবনা নিচের কোনটি?",
+   "options": {
+    "ক": "$\\frac{17}{52}$",
+    "খ": "$\\frac{3}{13}$",
+    "গ": "$\\frac{4}{13}$",
+    "ঘ": "$\\frac{1}{52}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0058",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি ব্যাগে 12টি লাল ও 16টি কালো বল আছে। পর পর দুইটি বল নেওয়া হলে, উভয়টি একই রঙ্গের হওয়ার সম্ভাবনা কত?",
+   "options": {
+    "ক": "$\\frac{23}{28}$",
+    "খ": "$\\frac{31}{56}$",
+    "গ": "$\\frac{23}{56}$",
+    "ঘ": "$\\frac{31}{63}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0059",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "–2a, –a, 0, a, 2a সংখ্যাগুলোর ভেদাঙ্ক কত?",
+   "options": {
+    "ক": "$-2a^{2}$",
+    "খ": "$-3a^{2}$",
+    "গ": "$2a^{2}$",
+    "ঘ": "$3a^{2}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0060",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দুইটি ছক্কা একত্রে নিক্ষেপ করা হলে, উভয় ছক্কায় একই সংখ্যা আসার সম্ভাবনা কত?",
+   "options": {
+    "ক": "$\\frac{1}{6}$",
+    "খ": "$\\frac{1}{3}$",
+    "গ": "$\\frac{1}{2}$",
+    "ঘ": "$\\frac{1}{5}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0061",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো ঘটনা ঘটবার সম্ভাব্যতা x ও না ঘটার সম্ভাব্যতা y হলে নিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "$x-y=1$",
+    "খ": "$x=y-1$",
+    "গ": "$2x+y=1$",
+    "ঘ": "$x+y=1$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0062",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "প্রথম পাঁচটি স্বাভাবিক সংখ্যার ভেদাঙ্ক কোনটি?",
+   "options": {
+    "ক": "2",
+    "খ": "6",
+    "গ": "4",
+    "ঘ": "$\\frac{25}{12}$"
+   },
+   "answer": "ক",
+   "explanation": "ভেদাঙ্ক = $\\frac{n^{2}-1}{12}=\\frac{5^{2}-1}{12}=2$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0063",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি মুদ্রা দু’বার নিক্ষেপ করা হলে উভয়ক্ষেত্রে হেড উঠার সম্ভাবনা কত?",
+   "options": {
+    "ক": "0.25",
+    "খ": "0.50",
+    "গ": "0.75",
+    "ঘ": "1"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0064",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "52টি তাসের প্যাকেট হতে নিরপেক্ষভাবে একটি তাস নিলে তাসটি টে°া না পাওয়ার সম্ভাবনা কত?",
+   "options": {
+    "ক": "$\\frac{1}{13}$",
+    "খ": "$\\frac{4}{13}$",
+    "গ": "$\\frac{6}{13}$",
+    "ঘ": "$\\frac{12}{13}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0065",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "8, 10, 3, 4, 11 তথ্য সারিটির মধ্যমা নিচের কোনটি?",
+   "options": {
+    "ক": "4",
+    "খ": "6",
+    "গ": "8",
+    "ঘ": "19"
+   },
+   "answer": "গ",
+   "explanation": "তথ্যগুলোকে মানের ঊর্ধ্বক্রমে সাজালে 3, 4, 8, 10, 11\n∴মধ্যমা = 8",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0066",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বাক্সে 5টি লাল, 4টি কালো ও 6টি সাদা বল আছে। পুনঃস্থাপন না করে বাক্স থেকে পরপর 2টি বল তোলা হলো। ১ম তোলা বলটি লাল হলে ২য় বার তোলা বলটি লাল হওয়ার সম্ভাবনা কোনটি?",
+   "options": {
+    "ক": "$\\frac{4}{15}$",
+    "খ": "$\\frac{4}{14}$",
+    "গ": "$\\frac{5}{15}$",
+    "ঘ": "$\\frac{5}{14}$"
+   },
+   "answer": "খ",
+   "explanation": "প্রথম বলটি লাল হওয়ার সম্ভাবনা = $\\frac{5}{15}=\\frac{1}{3}$\nদ্বিতীয় বলটি লাল হওয়ার সম্ভাব্যতা = $\\frac{4}{14}$ [$\\because$পুনঃস্থাপন করা যাবে না]",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0067",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দুটি ছক্কা একত্রে নিক্ষেপ করা হলে দুটিতেই 5 পাওয়ার সম্ভাবনা নিচের কোনটি?",
+   "options": {
+    "ক": "$\\frac{1}{36}$",
+    "খ": "$\\frac{2}{36}$",
+    "গ": "$\\frac{2}{25}$",
+    "ঘ": "$\\frac{11}{25}$"
+   },
+   "answer": "ক",
+   "explanation": "মোট নমুনা বিন্দু = 36টি\nঅনুকূল নমুনাবিন্দু = 1টি [(5,5)]\n∴দুইটিতে 5 পাওয়ার সম্ভাব্যতা = $\\frac{1}{36}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0068",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "10 ও 20 সংখ্যাদ্বয়ের পরিমিত ব্যবধান কোনটি?",
+   "options": {
+    "ক": "5",
+    "খ": "10",
+    "গ": "15",
+    "ঘ": "25"
+   },
+   "answer": "ক",
+   "explanation": "পরিমিত ব্যবধান, $\\sigma=\\frac{20-10}{2}=5$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0069",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "0, 1, 2, 3, 4, 5 সংখ্যাগুলো হতে যে কোনো ১টি নিলে তার মৌলিক ও যৌগিক না হওয়ার সম্ভাবনা কত?",
+   "options": {
+    "ক": "$\\frac{1}{6}$",
+    "খ": "$\\frac{1}{3}$",
+    "গ": "$\\frac{3}{4}$",
+    "ঘ": "$\\frac{5}{6}$"
+   },
+   "answer": "ক",
+   "explanation": "মৌলিক ও যৌগিক না হওয়ার সম্ভাবনা = $\\frac{1}{6}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0070",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের উপাত্তটির পরিসর কত?\n$\\begin{array}{|c|c|c|c|} \\hline \\text{শ্রেণি} & \\text{5-10} & \\text{10-15} & \\text{15-20} \\\\ \\hline \\text{গণসংখ্যা} & \\text{5} & \\text{7} & \\text{12} \\\\ \\hline \\end{array}$",
+   "options": {
+    "ক": "5",
+    "খ": "10",
+    "গ": "15",
+    "ঘ": "20"
+   },
+   "answer": "গ",
+   "explanation": "পরিসর = 20–5 = 15",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0071",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি ছক্কা এবং দুইটি মুদ্রা একত্রে নিক্ষেপ করলে মোট নমুনা বিন্দু কয়টি?",
+   "options": {
+    "ক": "3",
+    "খ": "10",
+    "গ": "24",
+    "ঘ": "12"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0072",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দ্বাদশ শ্রেণির 9 জন ছাত্রের গণিতে প্রাপ্ত নম্বর 40, 45, 50, 55, 60, 65, 70, 75, 80 হলে পরিসর কত?",
+   "options": {
+    "ক": "35",
+    "খ": "40",
+    "গ": "45",
+    "ঘ": "50"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0073",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "(2, 3, 2, 3, 1, 4, 2) সেটের প্রচুরক কোনটি?",
+   "options": {
+    "ক": "1",
+    "খ": "2",
+    "গ": "3",
+    "ঘ": "4"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0074",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "1 থেকে 50 পর্যন্ত সংখ্যাগুলি হতে দৈবচয়নে একটি সংখ্যা নেওয়া হলে সংখ্যাটি বর্গসংখ্যা হবার সম্ভাবনা কত?",
+   "options": {
+    "ক": "$\\frac{7}{50}$",
+    "খ": "$\\frac{4}{25}$",
+    "গ": "$\\frac{9}{50}$",
+    "ঘ": "$\\frac{1}{5}$"
+   },
+   "answer": "ক",
+   "explanation": "1 থেকে 50 পর্যন্ত বর্গ সংখ্যা, 1,4, 9, 16, 25, 36, 49\n∴বর্গ সংখ্যা হবার সম্ভাবনা = $\\frac{7}{50}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0075",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি ব্যাগে 4টি লাল ও 5টি কালো বল আছে। তা থেকে দৈবচয়নে 2টি বল উত্তোলন করলে তা লাল হবার সম্ভাবনা কত?",
+   "options": {
+    "ক": "$\\frac{1}{2}$",
+    "খ": "$\\frac{2}{9}$",
+    "গ": "$\\frac{1}{6}$",
+    "ঘ": "$\\frac{5}{18}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0076",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "2 থেকে 30 পর্যন্ত সংখ্যা হতে যে কোনো একটি পূর্ণসংখ্যা দৈবচয়নে নির্বাচন করলে সংখ্যাটি মৌলিক হওয়ার সম্ভাবনা কত?",
+   "options": {
+    "ক": "$\\frac{5}{14}$",
+    "খ": "$\\frac{19}{29}$",
+    "গ": "$\\frac{9}{28}$",
+    "ঘ": "$\\frac{9}{29}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0077",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\sum x=230,\\;\\;\\sum x^{2}=5750,\\;\\;n=10$ হলে, পরিমিত ব্যবধান কত?",
+   "options": {
+    "ক": "1104",
+    "খ": "46",
+    "গ": "33.22",
+    "ঘ": "6.78"
+   },
+   "answer": "ঘ",
+   "explanation": "এখানে, $\\sum x=230$\n$\\sum x^{2}=5750$ এবং $n=10$ পরিমিত ব্যবধান,\n$\\sigma=\\sqrt{\\frac{\\sum x^{2}}{n}-\\left( \\frac{\\sum x}{n}\\right) ^{2}}$\n$=\\sqrt{\\frac{5750}{10}-\\left( \\frac{230}{10}\\right) ^{2}}$\n$=\\sqrt{575-(23)^{2}}=\\sqrt{575-529}=\\sqrt{46}=6.78$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0078",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "2, 3, 3, 4 এর গড় ব্যবধান কত?",
+   "options": {
+    "ক": "0",
+    "খ": "0.5",
+    "গ": "0.6",
+    "ঘ": "1"
+   },
+   "answer": "খ",
+   "explanation": "সংখ্যাগুলো গড়, $\\bar{x}=\\frac{2+3+3+4}{4}=\\frac{12}{4}=3$\nগড় ব্যবধান = $\\frac{\\left| x-\\bar{x}\\right| +\\left| x_{2}-\\bar{x}\\right| +\\left| x_{3}-\\bar{x}\\right| +\\left| x_{4}-\\bar{x}\\right| }{n}$\n= $\\frac{\\left| 2-3\\right| +\\left| 3-3\\right| +\\left| 3-3\\right| +\\left| 4-3\\right| }{4}$\n$=\\frac{1+0+0+1}{4}=\\frac{2}{4}=0.5$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0079",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "52টি তাসের প্যাকেটে 4টি রাণী আছে। নিরপেক্ষভাবে যেকোনো একখানা তাস টেনে রাণী না পাওয়ার সম্ভাবনা কত?",
+   "options": {
+    "ক": "$1$",
+    "খ": "$\\frac{12}{13}$",
+    "গ": "$\\frac{1}{13}$",
+    "ঘ": "$0$"
+   },
+   "answer": "খ",
+   "explanation": "নিরপেক্ষভাবে একটি তাস টেনে রাণী পাওয়ার সম্ভাবনা = $\\frac{4}{52}=\\frac{1}{13}$\n∴একটি তাস টেনে রাণী না পাওয়ার সম্ভাবনা = $1-\\frac{1}{13}=\\frac{13-1}{13}=\\frac{12}{13}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0080",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "1 থেকে 20 পর্যন্ত স্বাভাবিক সংখ্যাগুলো হতে একটি সংখ্যা খুশিমতো নিলে সংখ্যাটি পূর্ণবর্গ হওয়ার সম্ভাবনা কত?",
+   "options": {
+    "ক": "$\\frac{1}{4}$",
+    "খ": "$\\frac{3}{20}$",
+    "গ": "$\\frac{1}{5}$",
+    "ঘ": "$\\frac{4}{5}$"
+   },
+   "answer": "গ",
+   "explanation": "1 থেকে 20 পর্যন্ত মোট স্বাভাবিক সংখ্যা 20টি\nএদের মধ্যে পূর্ণবর্গ সংখ্যা 1, 4, 9, 16\nঅর্থাৎ 4টি\n∴1টি সংখ্যা নিলে সংখ্যাটি পূর্ণবর্গ হওয়ার সম্ভাবনা = $\\frac{4}{20}=\\frac{1}{5}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0081",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো তথ্যসারির পরিসরকে এর সর্বোচ্চ ও সর্বনিম্ন মানের যোগফল দ্বারা ভাগ করলে যে একক মুক্ত সংখ্যা পাওয়া যায় তাকে ঐ তথ্যসারির কী বলা হয়?",
+   "options": {
+    "ক": "চতুর্থক",
+    "খ": "পরিসরাঙ্ক",
+    "গ": "গড় ব্যবধানাঙ্ক",
+    "ঘ": "পরিমিত ব্যবধান"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0082",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দুইটি ছক্কা একই সাথে নিক্ষেপ করলে প্রাপ্ত বিন্দুর সমষ্টি 7 হওয়ায় সম্ভাব্যতা—",
+   "options": {
+    "ক": "$\\frac{1}{6}$",
+    "খ": "$\\frac{1}{36}$",
+    "গ": "$\\frac{5}{36}$",
+    "ঘ": "$\\frac{7}{36}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0083",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "5, 6, 7, 10 উপাত্তগুলোর পরিমিত ব্যবধান কত?",
+   "options": {
+    "ক": "1.5",
+    "খ": "1.82",
+    "গ": "1.24",
+    "ঘ": "1.87"
+   },
+   "answer": "গ",
+   "explanation": "সংখ্যাগুলোর গড়, $\\bar{x}=\\frac{5+6+7+10}{4}=\\frac{28}{4}=7$\n∴পরিমিত ব্যবধান,\n$\\sigma=\\sqrt{\\frac{(5-\\bar{x})^{2}+(6+\\bar{x})^{2}+(7-\\bar{x})^{2}+(10-\\bar{x})^{2}}{7}}$\n$=\\sqrt{\\frac{(5-7)^{2}+(6-7)^{2}+(7-7)^{2}+(10-7)^{2}}{7}}$\n$=\\sqrt{\\frac{4+1+0+9}{9}}=\\sqrt{\\frac{14}{9}}=1.24$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0084",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বাক্সে 10টি নীল ও 15টি লাল মার্বেল আছে। একজন বালক ইচ্ছামত দুটি মার্বেল তুলল। মার্বেলগুলো একই রংয়ের হবার সম্ভাব্যতা কত?",
+   "options": {
+    "ক": "$\\frac{1}{2}$",
+    "খ": "$\\frac{4}{5}$",
+    "গ": "$\\frac{3}{20}$",
+    "ঘ": "$\\frac{7}{20}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0085",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "1, 2, 4, 6 তথ্যসারির পরিমিত ব্যবধান নিচের কোনটি?",
+   "options": {
+    "ক": "1.25",
+    "খ": "1.55",
+    "গ": "1.75",
+    "ঘ": "1.92"
+   },
+   "answer": "ঘ",
+   "explanation": "সংখ্যাগুলোর গড়, $\\bar{x}=\\frac{1+2+4+6}{4}=\\frac{13}{4}=3.25$\n∴পরিমিত ব্যবধান,\n$\\sigma=\\sqrt{\\frac{(1-3.25)^{2}+(2-3.25)^{2}+(4-3.25)^{2}+(6-3.25)^{2}}{4}}$\n$=\\sqrt{\\frac{5.0625+1.5625+0.5625+7.5625}{4}}$\n$=\\sqrt{\\frac{14.75}{4}}=\\sqrt{3.6875}=1.92$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0086",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$P(A)=\\frac{1}{3},\\;\\;P(B)=\\frac{1}{2},\\;\\;P(A\\cap B)=\\frac{1}{6}$ হলে কোনটি সঠিক?",
+   "options": {
+    "ক": "A ও B বর্জনশীল",
+    "খ": "A ও B নির্ভরশীল",
+    "গ": "A ও B স্বাধীন",
+    "ঘ": "A ও B অধীন"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0087",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তিনটি ছক্কা একত্রে নিক্ষেপ করলে প্রতিটিতে একই সংখ্যা উঠার সম্ভাবনা—",
+   "options": {
+    "ক": "$\\frac{1}{216}$",
+    "খ": "$\\frac{1}{36}$",
+    "গ": "$\\frac{1}{6}$",
+    "ঘ": "$1$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0088",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "4, 6, 7, 10 উপাত্তগুলোর গড় ব্যবধান কত?",
+   "options": {
+    "ক": "3.75",
+    "খ": "2.75",
+    "গ": "1.75",
+    "ঘ": "0.75"
+   },
+   "answer": "গ",
+   "explanation": "সংখ্যাগুলোর গড়, $\\bar{x}=\\frac{4+6+7+10}{4}=\\frac{27}{4}=6.75$\nগড় ব্যবধান =\n$\\frac{\\left| 4-6.75\\right| +\\left| 6-6.75\\right| +\\left| 7-6.75\\right| +\\left| 10-6.75\\right| }{4}$\n$=\\frac{2.75+0.75+0.25+3.25}{4}=\\frac{7}{4}=1.75$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0089",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "52 খানা তাসের প্যাকেটে 4টি টে°া আছে। নিরপেক্ষভাবে যে কোনো একখানা তাস টেনে টে°া না পাওয়ার সম্ভাবনা কত?",
+   "options": {
+    "ক": "$\\frac{1}{13}$",
+    "খ": "$\\frac{12}{13}$",
+    "গ": "$\\frac{4}{13}$",
+    "ঘ": "$\\frac{6}{13}$"
+   },
+   "answer": "খ",
+   "explanation": "এক প্যাকেটে তাস = 52টি এবং টে°া 4টি\n∴নিরপেক্ষভাবে 1টি তাস নিলে টে°া পাওয়ার সম্ভাবনা =\n$\\frac{4}{52}=\\frac{1}{13}$\nটে°া না পাওয়ার সম্ভাবনা = $1-\\frac{1}{13}=\\frac{15-1}{13}=\\frac{12}{13}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0090",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$n=3,\\;\\;\\sum x_{i}=9$ এবং $\\sum x_{i}^{2}=75$ হলে, ভেদাঙ্ক কত?",
+   "options": {
+    "ক": "256",
+    "খ": "16",
+    "গ": "8",
+    "ঘ": "4"
+   },
+   "answer": "খ",
+   "explanation": "এখানে, $n=3;\\;\\;\\sum n_{i}=9$ এবং $\\sum x_{i}^{2}=75$\n∴ভেদাঙ্ক, $\\sigma^{2}=\\frac{\\sum n_{i}^{2}}{n}-\\left( \\frac{\\sum x_{i}}{n}\\right) ^{2}$\n$=\\frac{75}{3}-\\left( \\frac{9}{3}\\right) ^{2}=25-3^{2}=25-9=16$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0091",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A ও B একটি সমস্যা সমাধান করার সম্ভাব্যতা যথাক্রমে $\\frac{1}{3}$ এবং $\\frac{3}{4}$। তারা একত্রে সমস্যাটি সমাধান করার সম্ভাব্যতা কত?",
+   "options": {
+    "ক": "$\\frac{1}{4}$",
+    "খ": "$\\frac{1}{6}$",
+    "গ": "$\\frac{5}{6}$",
+    "ঘ": "$\\frac{1}{2}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0092",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি থলিতে 8টি সবুজ এবং 5টি লাল বল আছে। নিরপেক্ষভাবে 2টি বল তোলা হলে বল দুইটির ভিন্ন রং এর সম্ভাব্যতা হবে—",
+   "options": {
+    "ক": "$\\frac{48}{91}$",
+    "খ": "$\\frac{40}{78}$",
+    "গ": "$\\frac{13}{78}$",
+    "ঘ": "$\\frac{13}{40}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0093",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "–5, 0, 5 এর পরিমিত ব্যবধান নিচের কোনটি?",
+   "options": {
+    "ক": "0",
+    "খ": "5",
+    "গ": "4.082",
+    "ঘ": "50"
+   },
+   "answer": "গ",
+   "explanation": "এখানে, $\\sum n=-5+0+5=0$\n$\\sum x^{2}=(-5)^{2}+0^{2}+5^{2}$\n$=25+0+25=50$\nপরিমিত ব্যবধান = $\\sqrt{\\frac{\\sum x^{2}}{n}-\\left( \\frac{\\sum x}{n}\\right) ^{2}}$\n= $\\sqrt{\\frac{50}{3}-\\frac{0}{3}}=\\sqrt{\\frac{50}{3}}=4.082$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0094",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A ও B দুইটি স্বাধীন ঘটনা এবং P(A) = 0.3, P(A$\\cup$B)=0.8 হলে P(B)=?",
+   "options": {
+    "ক": "$\\frac{6}{25}$",
+    "খ": "$\\frac{3}{8}$",
+    "গ": "$\\frac{1}{2}$",
+    "ঘ": "$\\frac{5}{7}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0095",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "1 থেকে 99 পর্যন্ত সংখ্যাগুলি হতে দৈবচয়নে একটি সংখ্যা নেয়া হলে সংখ্যাটি বর্গ সংখ্যা হবার সম্ভাবনা কত?",
+   "options": {
+    "ক": "$\\frac{1}{11}$",
+    "খ": "$\\frac{11}{99}$",
+    "গ": "$\\frac{4}{33}$",
+    "ঘ": "$\\frac{1}{10}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0096",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দুইটি ছক্কা ও একটি মুদ্রা একত্রে নিক্ষেপ করলে নমুনাক্ষেত্রের মোট নমুনা বিন্দু কয়টি?",
+   "options": {
+    "ক": "9",
+    "খ": "18",
+    "গ": "36",
+    "ঘ": "72"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0097",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "1 হতে 10 পর্যন্ত সংখ্যাগুলি থেকে দৈবচয়নে একটি সংখ্যা নিলে সেটি 3 এর গুণিতক হওয়ার সম্ভাবনা কত?",
+   "options": {
+    "ক": "$\\frac{1}{10}$",
+    "খ": "$\\frac{1}{5}$",
+    "গ": "$\\frac{3}{10}$",
+    "ঘ": "$\\frac{2}{5}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0098",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "5, 6, 10 উপাত্ত তিনটির গড় ব্যবধান কোনটি?",
+   "options": {
+    "ক": "7",
+    "খ": "$\\sqrt{\\frac{14}{3}}$",
+    "গ": "6",
+    "ঘ": "2"
+   },
+   "answer": "ঘ",
+   "explanation": "সংখ্যাগুলোর গড়, $\\bar{x}=\\frac{5+6+10}{3}=\\frac{21}{3}=7$\nগড় ব্যবধান = $\\frac{\\left| 5-7\\right| +\\left| 6-7\\right| +\\left| 10-7\\right| }{3}$\n$=\\frac{2+1+3}{3}=\\frac{6}{3}=2$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0099",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "10 জন শ্রমিকের বয়স হলো 18, 20, 35, 55, 38, 24, 45, 85, 37, 53। প্রদত্ত উপাত্তের গড় কত?",
+   "options": {
+    "ক": "41",
+    "খ": "51",
+    "গ": "61",
+    "ঘ": "71"
+   },
+   "answer": "ক",
+   "explanation": "প্রদত্ত উপাত্তের গড় =\n$\\frac{18+20+35+55+38+24+45+85+37+53}{10}$\n$=\\frac{410}{10}=41$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0100",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "52টি তাসের প্যাকেট থেকে 1টি তাস দৈবচয়িতভাবে উঠানো হলো। তাসটি কালো অথবা রাণী হওয়ার সম্ভাবনা কত?",
+   "options": {
+    "ক": "$\\frac{7}{52}$",
+    "খ": "$\\frac{7}{13}$",
+    "গ": "$\\frac{15}{26}$",
+    "ঘ": "$\\frac{11}{13}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0101",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "2, 4, 6, 8, 10, 12 সংখ্যাগুলোর ভেদাঙ্ক কত?",
+   "options": {
+    "ক": "11.67",
+    "খ": "5.83",
+    "গ": "2.91",
+    "ঘ": "1.1"
+   },
+   "answer": "ক",
+   "explanation": "এখানে, $\\sum x=2+4+6+8+10+12=42$\n$\\sum x^{2}=2^{2}+4^{2}+6^{2}+8^{2}+(10)^{2}+(12)^{2}$\n= $4+16+36+64+100+144=364$\nভেদাঙ্ক, $\\sigma=\\frac{\\sum x^{2}}{n}-\\left( \\frac{\\sum x}{n}\\right) ^{2}$\n= $\\frac{364}{6}-\\left( \\frac{46}{6}\\right) ^{2}=60.6666-49=11.67$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0102",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি পাত্রে 7টি লাল ও 8টি কালো বল আছে, দুটি বল তোলা হলে বর্ণগুলো লাল না হওয়ার সম্ভাবনা কত?",
+   "options": {
+    "ক": "$\\frac{1}{5}$",
+    "খ": "$\\frac{4}{5}$",
+    "গ": "$\\frac{2}{7}$",
+    "ঘ": "$\\frac{2}{15}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0103",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A ও B বর্জনশীল ঘটনা হলে $P(A\\cup B)$=?",
+   "options": {
+    "ক": "$P(A)+P(B)$",
+    "খ": "$P(A)-P(B)$",
+    "গ": "$P(A)+P(B)+P(A\\cap B)$",
+    "ঘ": "$P(A)+P(B)-P(A\\cap B)$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0104",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি ছক্কা ও একটি মুদ্রা একত্রে নিক্ষেপ করা হলো। ছক্কায় ছয় আসার সম্ভাবনা কত?",
+   "options": {
+    "ক": "1",
+    "খ": "$\\frac{1}{6}$",
+    "গ": "$\\frac{1}{3}$",
+    "ঘ": "$\\frac{1}{2}$"
+   },
+   "answer": "খ",
+   "explanation": "একটি ছক্কা ও একটি মুদ্রা একত্রে নিক্ষেপ নমুনা বিন্দু 1H, 1T, 2H, 2T, 3H, 3T, 4H, 4T, 5H, 5T, 6H, 6T অর্থাৎ 12টি।\nছক্কায় ছয় আসার নমুনা বিন্দু 6H, 6T অর্থাৎ 2টি।\n∴ছক্কায় ছয় আসার সম্ভাবনা = $\\frac{2}{12}$টি = $\\frac{1}{6}$টি।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0105",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি মুদ্রা তিনবার নিক্ষেপ করা হলে নমুনা বিন্দুর সংখ্যা = ?",
+   "options": {
+    "ক": "6",
+    "খ": "8",
+    "গ": "9",
+    "ঘ": "2"
+   },
+   "answer": "খ",
+   "explanation": "একটি মুদ্রা তিনবার নিক্ষেপের নমুনা বিন্দু HHH, HHT, HTH, HTT, THH, THT, TTH, TTT অর্থাৎ 8টি।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0106",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A ও B স্বাধীন ঘটনা এবং $P(A)=\\frac{1}{5}$ ও $P(B)=\\frac{5}{7}$ হলে, $P(A\\cap B)$ = কত?",
+   "options": {
+    "ক": "$\\frac{2}{35}$",
+    "খ": "$\\frac{1}{7}$",
+    "গ": "$\\frac{5}{30}$",
+    "ঘ": "$\\frac{18}{35}$"
+   },
+   "answer": "খ",
+   "explanation": "এখানে, A ও B স্বাধীন ঘটনা।\n$\\therefore P(A\\cap B)=P(A).P(B)=\\frac{1}{5}.\\frac{5}{7}=\\frac{1}{7}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0107",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$P(A)=\\frac{1}{3}$ এবং $P(B)=\\frac{1}{5}$ হলে $P(A\\cup B)=\\frac{8}{15}$ হলে, A ও B ঘটনাদ্বয়—",
+   "options": {
+    "ক": "বর্জনশীল",
+    "খ": "অবর্জনশীল",
+    "গ": "শর্তাধীন",
+    "ঘ": "স্বাধীন"
+   },
+   "answer": "ক",
+   "explanation": "$P(A)+P(B)=\\frac{1}{3}+\\frac{1}{5}=\\frac{5+3}{15}=\\frac{8}{15}$\n$\\therefore P(A)+P(B)=P(A\\cup B)$\n$=\\frac{5+3}{15}=\\frac{8}{15}$\n$\\therefore P(A)+P(B)=P(A\\cup B)$\n$\\therefore$A ও B ঘটনাদ্বয় বর্জনশীল।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0108",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি মুদ্রা ও একটি ছক্কা একত্রে নিক্ষেপ করলে ছক্কায় জোড় সংখ্যা পাওয়ার সম্ভাবনা কত?",
+   "options": {
+    "ক": "$\\frac{1}{2}$",
+    "খ": "$\\frac{1}{4}$",
+    "গ": "$\\frac{1}{6}$",
+    "ঘ": "$\\frac{1}{12}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0109",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "10, 8, 3, 5, 12 উপাত্তের পরিসর কত?",
+   "options": {
+    "ক": "7",
+    "খ": "8",
+    "গ": "9",
+    "ঘ": "11"
+   },
+   "answer": "গ",
+   "explanation": "এখানে, $x_{L}=3$ এবং $x_{H}=12$\n∴পরিসর = $x_{H}-x_{L}=9$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0110",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A ও B দুটি ঘটনার ক্ষেত্রে $P(A\\cap B)=P(B)\\times P(A/B)$ হলে কোনটি সঠিক?",
+   "options": {
+    "ক": "A ও B স্বাধীন",
+    "খ": "A এর উপর B নির্ভরশীল",
+    "গ": "B এর উপর A নির্ভরশীল",
+    "ঘ": "A ও B উভয়ই নির্ভরশীল"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0111",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$P(A)=\\frac{1}{3},\\;\\;P(B)=\\frac{3}{4},\\;\\;A,B$ স্বাধীন হলে $P(A\\cup B)$=কত?",
+   "options": {
+    "ক": "$\\frac{5}{6}$",
+    "খ": "$\\frac{6}{5}$",
+    "গ": "$\\frac{13}{12}$",
+    "ঘ": "$\\frac{1}{12}$"
+   },
+   "answer": "ক",
+   "explanation": "এখানে, A ও B স্বাধীন।\n$\\therefore P(A\\cap B)=P(A).P(B)=\\frac{1}{3}.\\frac{3}{4}=\\frac{1}{4}$\n$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$\n$=\\frac{1}{3}+\\frac{3}{4}-\\frac{1}{4}=\\frac{4+9-3}{12}$\n$=\\frac{13-3}{12}=\\frac{10}{12}=\\frac{5}{6}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0112",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "3, 4, 4, 5 তথ্য সারির ভেদাঙ্ক কত?",
+   "options": {
+    "ক": "0.3",
+    "খ": "0.4",
+    "গ": "0.5",
+    "ঘ": "0.6"
+   },
+   "answer": "গ",
+   "explanation": "এখানে, 3+4+4+5=16\n$\\sum x^{2}=3^{2}+4^{2}+4^{2}+5^{2}$\n$=9+16+16+25=66$\nভেদাঙ্ক, $\\sigma=\\frac{\\sum x^{2}}{n}-\\left( \\frac{\\sum x}{n}\\right) ^{2}$\n$=\\frac{66}{4}-\\left( \\frac{16}{4}\\right) ^{2}=16.5-16=0.5$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0113",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি ব্যাগে 5টি সাদা এবং 6টি লাল বল আছে। নিরপেক্ষভাবে 1টি বল উঠালে, বলটি লাল হওয়ার সম্ভাবনা কত?",
+   "options": {
+    "ক": "$\\frac{1}{6}$",
+    "খ": "$\\frac{1}{5}$",
+    "গ": "$\\frac{5}{11}$",
+    "ঘ": "$\\frac{6}{11}$"
+   },
+   "answer": "ঘ",
+   "explanation": "এখানে, মোট বল = (5+6)টি = 11টি\nনিরপেক্ষভাবে 1টি বল উঠালে বলটি লাল হওয়ার সম্ভাবনা = $\\frac{6}{11}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0114",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$P(A)=\\frac{1}{5},\\;\\;P(B)=\\frac{5}{6}$ এবং A ও B স্বাধীন হলে $P(A\\cap B)$ এর মান কত?",
+   "options": {
+    "ক": "$\\frac{1}{6}$",
+    "খ": "$\\frac{1}{5}$",
+    "গ": "$\\frac{2}{3}$",
+    "ঘ": "$\\frac{29}{30}$"
+   },
+   "answer": "ক",
+   "explanation": "$P(A\\cap B)=P(A).P(B)=\\frac{1}{5}.\\frac{5}{6}=\\frac{1}{6}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0115",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "2.4 সংখ্যা দুইটির পরিমিত ব্যবধান কোনটি?",
+   "options": {
+    "ক": "0.5",
+    "খ": "1",
+    "গ": "2",
+    "ঘ": "3"
+   },
+   "answer": "খ",
+   "explanation": "এখানে, গড়. $\\bar{x}=\\frac{2+4}{2}=\\frac{6}{2}=3$\nপরিমিত ব্যবধান = $\\sqrt{\\frac{(2-3)^{2}+(4-3)^{2}}{2}}$\n$=\\sqrt{\\frac{1+1}{2}}=\\sqrt{\\frac{2}{2}}=\\sqrt{1}=1$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0116",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "1, 2, 3, 4, 5, 6, 7, 8 সংখ্যাগুলির গাণিতিক গড় কত?",
+   "options": {
+    "ক": "4",
+    "খ": "5",
+    "গ": "4.5",
+    "ঘ": "5.5"
+   },
+   "answer": "গ",
+   "explanation": "সংখ্যাগুলোর সমষ্টি =1+2+3+4+5+6+7+8=36\n∴সংখ্যাগুলোর গড় = $\\frac{36}{8}=4.5$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0117",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "জনির 10 জন বন্ধুর বয়সের গড় ও পরিমিত ব্যবহার যথাক্রমে 10 ও 2 হলে, বয়সের বিভেদাঙ্ক কত?",
+   "options": {
+    "ক": "10%",
+    "খ": "20%",
+    "গ": "30%",
+    "ঘ": "40%"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

@@ -944,6 +944,2831 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0001",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো বস্তুকণা স্থির অবস্থা হতে $\\frac{4m}{s^{2}}$ সমত্বরণে যাত্রা করলে পঞ্চম সেকেন্ডে অতিক্রান্ত দূরত্ব—",
+   "options": {
+    "ক": "18m",
+    "খ": "22m",
+    "গ": "50m",
+    "ঘ": "100m"
+   },
+   "answer": "ক",
+   "explanation": "$S_{t}=u+\\frac{1}{2}a(2t-1)$\n= $0+\\frac{1}{2}.4(2.5-1)=18m$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0002",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "u বেগে এবং $\\alpha$ কোণে প্রক্ষিপ্ত বস্তুকণার $\\alpha$ এর কোন মানের জন্য অনুভূমিক পাল্লা সর্বাধিক হবে?",
+   "options": {
+    "ক": "$30{}^{\\circ}$",
+    "খ": "$45{}^{\\circ}$",
+    "গ": "$60{}^{\\circ}$",
+    "ঘ": "$90{}^{\\circ}$"
+   },
+   "answer": "খ",
+   "explanation": "u বেগে এবং $\\alpha$ কোণে প্রক্ষিপ্ত বস্তুকণার অনুভূমিক পাল্লা, $R=\\frac{u^{2}\\sin2\\alpha}{g}$\nR এর মান সর্বাধিক হবে যদি $\\sin2\\alpha$ এর মান সর্বোচ্চ হয়। $\\sin2\\alpha$ এর সর্বোচ্চ মান 1।\nঅর্থাৎ, $\\sin2\\alpha=1=\\sin90{}^{\\circ}$\nবা, $2\\alpha=90{}^{\\circ}$\n$\\therefore\\alpha=\\frac{90{}^{\\circ}}{2}=45{}^{\\circ}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0003",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দুটি ট্রেন একই রেলপথে বিপরীত দিক থেকে একই 60m/sec গতিবেগে পরস্পরের দিকে অগ্রসর হচ্ছে। 1200m দূরত্বে একে অপরকে দেখতে পেল। মন্দনের সর্বোচ্চ মান নির্ণয় কর যাতে সংঘর্ষ এড়ানো যেতে পারে।",
+   "options": {
+    "ক": "2m/sec$^{2}$",
+    "খ": "3m/sec$^{2}$",
+    "গ": "4m/sec$^{2}$",
+    "ঘ": "5m/sec$^{2}$"
+   },
+   "answer": "খ",
+   "explanation": "সংঘর্ষ এড়ানোর জন্য, $fx=u^{2}$\nবা, $f.1200=(60)^{2}$\nবা, $f=3ms^{-2}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0004",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বল অনুভূমিকের সাথে $30{}^{\\circ}$ কোণে $\\sqrt{8g}m/\\sec$ বেগে প্রক্ষিপ্ত হলে, সর্বোচ্চ উচ্চতা কত মিটার হবে?",
+   "options": {
+    "ক": "4m",
+    "খ": "6m",
+    "গ": "1m",
+    "ঘ": "10m"
+   },
+   "answer": "গ",
+   "explanation": "$H=\\frac{u^{2}\\sin^{2}\\alpha}{2g}=\\frac{8g\\times\\sin^{2}30{}^{\\circ}}{2g}=1m$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0005",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ভূমির সাথে $60{}^{\\circ}$ কোণে এবং $9.8ms^{-1}$ বেগে একটি ক্রিকেট বল নিক্ষিপ্ত হলে, ইহা সর্বাধিক কত উচ্চতায় উঠবে?",
+   "options": {
+    "ক": "1.255 মিটার",
+    "খ": "3.675 মিটার",
+    "গ": "4.239 মিটার",
+    "ঘ": "7.350 মিটার"
+   },
+   "answer": "খ",
+   "explanation": "$H=\\frac{u^{2}\\sin^{2}\\alpha}{2g}$\n$=\\frac{(9.8)^{2}\\times\\sin^{2}60{}^{\\circ}}{2g}=3.675m$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0006",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দুটি নৌকা 3 একক ও 4 একক বেগে পরস্পর বিপরীত দিকে চলছে। ১ম নৌকার সাপেক্ষে ২য় নৌকার আপেক্ষিক বেগ কোনটি?",
+   "options": {
+    "ক": "7",
+    "খ": "5",
+    "গ": "3",
+    "ঘ": "1"
+   },
+   "answer": "ক",
+   "explanation": "পরস্পর বিপরীত দিকে ক্রিয়াশীল হলে আপেক্ষিক বেগ = $v_{A}+v_{B}=3+4=7$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0007",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$2m/s$ বেগে ও $30{}^{\\circ}$ কোণে ভূমি হতে নিক্ষিপ্ত প্রক্ষেপকের সর্বাধিক উচ্চতা—",
+   "options": {
+    "ক": "$\\frac{1}{2g}$",
+    "খ": "$\\frac{1}{g}$",
+    "গ": "$\\frac{2}{g}$",
+    "ঘ": "$\\frac{2\\sqrt{3}}{g}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0008",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি কণা সমত্বরণে 5 মি./সে. আদিবেগে 50 সে.মি. পথ অতিক্রম করে 10 মি./সে. গতিবেগ অর্জন করে। কণাটির ত্বরণ কত?",
+   "options": {
+    "ক": "$-75ms^{-2}$",
+    "খ": "$75ms^{-2}$",
+    "গ": "$\\frac{-3}{4}ms^{-2}$",
+    "ঘ": "$\\frac{3}{4}ms^{-2}$"
+   },
+   "answer": "খ",
+   "explanation": "$v^{2}=u^{2}+2as$\nবা, $10^{2}=5^{2}+2a.\\frac{1}{2}$\nবা, $a=75ms^{-2}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0009",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বায়ুশূন্য স্থানে নিক্ষিপ্ত বস্তুর গতিপথ একটি—",
+   "options": {
+    "ক": "পরাবৃত্ত",
+    "খ": "উপবৃত্ত",
+    "গ": "অধিবৃত্ত",
+    "ঘ": "বৃত্ত"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0010",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "X ও Y দুটি বস্তু সমান্তরাল দুটি রাস্তা বরাবর একই দিকে যথাক্রমে 20km/h এবং 10km/h বেগে চলছে। Y বাসের সাপেক্ষে X বাসের আপেক্ষিক বেগ কত?",
+   "options": {
+    "ক": "0",
+    "খ": "10",
+    "গ": "20",
+    "ঘ": "30"
+   },
+   "answer": "খ",
+   "explanation": "Y বাসের সাপেক্ষে X বাসের আপেক্ষিক বেগ = (20–10) km/hr = 10 km / h",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0011",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "অনুভূমিকের সাথে $\\alpha$ কোণে $u$ বেগে প্রক্ষিপ্ত কণার অনুভূমিক পাল্লা $R=\\frac{u^{2}\\sin2\\alpha}{g}$। প্রক্ষেপণ কোণ $\\alpha$ কত হলে R বৃহত্তম কোণ?",
+   "options": {
+    "ক": "$30{}^{\\circ}$",
+    "খ": "$45{}^{\\circ}$",
+    "গ": "$60{}^{\\circ}$",
+    "ঘ": "$90{}^{\\circ}$"
+   },
+   "answer": "খ",
+   "explanation": "$R=\\frac{u^{2}\\sin2\\alpha}{g}$ এর মান সর্বোচ্চ হবে যখন $\\sin2\\alpha$ এর মান সর্বোচ্চ হয় অর্থাৎ 1 হয়।\nএক্ষেত্রে, $\\sin2\\alpha=1=\\sin90{}^{\\circ}$\nবা, $2\\alpha=90{}^{\\circ}$\n$\\therefore\\alpha\\frac{90{}^{\\circ}}{2}=45{}^{\\circ}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0012",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "u গতিবেগে ও অনুভূমিকের সাথে $\\alpha$ কোণে প্রক্ষিপ্ত বস্তুর অনুভূমিক পাল্লা—",
+   "options": {
+    "ক": "$(u\\;\\;\\sin\\;\\;2\\alpha)/g$",
+    "খ": "$(u^{2}\\;\\;\\sin\\;\\;2\\alpha)/g$",
+    "গ": "$(u\\;\\;\\sin\\;\\;2\\alpha)/2g$",
+    "ঘ": "$(u^{2}\\;\\;\\sin\\;\\;2\\alpha)/2g$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0013",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একখানা গাড়ি সমত্বরণে 25 km/hr আদিবেগে 150 km অতিক্রম করে 60 km/hr চূড়ান্ত বেগ প্রাপ্ত হয়। গাড়িটির ত্বরণ কত?",
+   "options": {
+    "ক": "$9.92km/h^{2}$",
+    "খ": "$14.08km/h^{2}$",
+    "গ": "$19.83km/h^{2}$",
+    "ঘ": "$28.16km/h^{2}$"
+   },
+   "answer": "ক",
+   "explanation": "$v^{2}=u^{2}+2as$\nবা, $(60)^{2}=(25)^{2}+2.a.150$\nবা, $a=9.92$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0014",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ভূমি হতে v খাড়া উপরের দিকে নিক্ষিপ্ত বস্তুর সর্বাধিক উচ্চতা নিচের কোনটি?",
+   "options": {
+    "ক": "$\\frac{v}{g}$",
+    "খ": "$\\frac{v}{2g}$",
+    "গ": "$\\frac{v^{2}}{g}$",
+    "ঘ": "$\\frac{v^{2}}{2g}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0015",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{u}{\\sqrt{3}}$ বেগে $30{}^{\\circ}$ কোণে প্রক্ষিপ্ত কণার সর্বোচ্চ উচ্চতায় বেগ কত একক/সে. ?",
+   "options": {
+    "ক": "$\\frac{2u}{\\sqrt{3}}$",
+    "খ": "$\\frac{u}{\\sqrt{3}}$",
+    "গ": "$\\frac{u}{2}$",
+    "ঘ": "$\\frac{u}{2\\sqrt{2}}$"
+   },
+   "answer": "গ",
+   "explanation": "সর্বোচ্চ উচ্চতায় কণাটির বেগের অনুভূমিক উপাংশ ক্রিয়া করবে এবং উল্লম্ব উপাংশ শূন্য হবে।\n∴সর্বোচ্চ উচ্চতায় অনুভূমিক উপাংশ = $\\frac{u}{\\sqrt{3}}\\cos30{}^{\\circ}$\n$=\\frac{u}{\\sqrt{3}}.\\frac{\\sqrt{3}}{2}=\\frac{u}{2}$\n∴সর্বোচ্চ উচ্চতায় বেগ = $\\sqrt{0^{2}+\\left( \\frac{u}{2}\\right) ^{2}}=\\frac{u}{2}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0016",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বস্তু ভূমি থেকে $\\alpha$ কোণে নিক্ষেপ করা হলো। অনুভূমিক পাল্লা সর্বাধিক পেতে হলে $\\alpha$ এর মান কত?",
+   "options": {
+    "ক": "$0$",
+    "খ": "$\\frac{\\pi}{4}$",
+    "গ": "$\\frac{\\pi}{3}$",
+    "ঘ": "$\\frac{\\pi}{2}$"
+   },
+   "answer": "খ",
+   "explanation": "$\\alpha$ কোণে নিক্ষিপ্ত বস্তুর অনুভূমিক পাল্লা, $R=\\frac{u^{2}\\sin2\\alpha}{g}$\nএখানে, R এর মান সর্বাধিক হবে যদি $\\sin2\\alpha$ এর মান সর্বোচ্চ হয়।\nআমরা জানি, $\\sin2\\alpha$ এর সর্বোচ্চ মান 1। অর্থাৎ $\\sin2\\alpha=1=\\sin\\frac{\\pi}{2}$\nবা, $2\\alpha=\\frac{\\pi}{2}$\n$\\therefore\\alpha=\\frac{\\pi}{4}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0017",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি কণা স্থিরাবস্থা হতে $2ms^{-1}$ সমত্বরণে ১ম সেকেন্ডে 1m দূরত্ব অতিক্রম করে। পরবর্তী 1 সেকেন্ডে কণাটির অতিক্রান্ত দূরত্ব কত?",
+   "options": {
+    "ক": "1",
+    "খ": "2",
+    "গ": "3",
+    "ঘ": "4"
+   },
+   "answer": "গ",
+   "explanation": "১ম সেকেন্ড শেষে বেগ, $v=at=2.1=2ms^{-1}$\nপরবর্তী 1 সেকেন্ডে অতিক্রান্ত দূরত্ব, $s=vt+\\frac{1}{2}at^{2}$\n$=2.1+\\frac{1}{2}.2.1^{2}=2+1=3m$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0018",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সরলরেখায় সমত্বরণে চলমান বস্তুর গতিসূত্র কোনটি?",
+   "options": {
+    "ক": "$v=u+ft$",
+    "খ": "$s=ut+\\frac{1}{2}ft^{2}$",
+    "গ": "$v^{2}=u^{2}-2fs$",
+    "ঘ": "$v=u-ft$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0019",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি শূন্য কূপে একটি পাথর টুকরা ফেলার 4 sec পরে উহার তলদেশে পতনের শব্দ শোনা গেল। শব্দের বেগ 330ms$^{-1}$ হলে কূপের গভীরতা কত?",
+   "options": {
+    "ক": "70.4 m",
+    "খ": "76.5 m",
+    "গ": "78.4 m",
+    "ঘ": "79.4 m"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0020",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "2.45 km প্রস্থের নদীতে পানির স্রোতের $\\frac{7}{3}$ গুণ বেগে ও স্রোতের সাথে লম্বভাবে একজন সাঁতারু নদী সোজাসুজি পাড়ি দেওয়ার জন্য যাত্রা শুরু করল। সে অপর তীরে যাত্রা বিন্দুর ঠিক বিপরীত স্থান হতে কত দূরত্বে ভাঁটিতে পৌঁছাবে?",
+   "options": {
+    "ক": "0.32 km",
+    "খ": "1.05 km",
+    "গ": "1.50 km",
+    "ঘ": "5.72 km"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0021",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সরলরেখায় গতিশীল একটি কণা $3ms^{-1}$ সমত্বরণে 20 সেকেন্ড যাবৎ চলে গড়বেগ $50ms^{-1}$ প্রাপ্ত হলে তার আদিবেগ কোনটি?",
+   "options": {
+    "ক": "$40ms^{-1}$",
+    "খ": "$35ms^{-1}$",
+    "গ": "$20ms^{-1}$",
+    "ঘ": "$10ms^{-1}$"
+   },
+   "answer": "গ",
+   "explanation": "আদিবেগ u হলে, 20 sec শেষে বেগ, $v=u+at$\n$=u+3\\times20=u+60$\nগড় বেগ, $\\bar{v}=\\frac{v+4}{2}$\nবা, $50=\\frac{u+u+60}{2}$\nবা, $50=u+30$\n$\\therefore u=20ms^{-1}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0022",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "[[img:data/media/hsc-hm2/mcq-c9-23.png]]\n$135{}^{\\circ}$\n$120{}^{\\circ}$\nচিত্রে প্রদর্শিত বলত্রয় O বিন্দুতে সাম্যাবস্থায় থাকলে, P বলটির মান কত?",
+   "options": {
+    "ক": "$4\\sqrt{3}N$",
+    "খ": "$2N$",
+    "গ": "$2\\sqrt{3}N$",
+    "ঘ": "$\\sqrt{3}N$"
+   },
+   "answer": "গ",
+   "explanation": "$\\frac{P}{\\sin120{}^{\\circ}}=\\frac{2\\sqrt{2}}{\\sin135{}^{\\circ}}$\nবা, $\\frac{P}{\\frac{\\sqrt{3}}{2}}=\\frac{2\\sqrt{2}}{\\sin(90{}^{\\circ}+45{}^{\\circ})}=\\frac{2\\sqrt{2}}{\\cos45{}^{\\circ}}=\\frac{2\\sqrt{2}}{\\frac{1}{\\sqrt{2}}}=4$\n$\\therefore P=4\\times\\frac{\\sqrt{3}}{2}=2\\sqrt{3}N$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0023",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "30 m/s বেগে একটি বস্তুকণা $30{}^{\\circ}$ কোণে প্রক্ষিপ্ত হলে প্রক্ষেপকটির—\ni. অনুভূমিক পাল্লা: 79.53 m\nii. সর্বাধিক উচ্চতা: 11.48 m\niii.বিচরণকাল: 3.06 sec\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0024",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি কণা $10m/\\sec$ বেগে এবং $30{}^{\\circ}$ কোণে প্রক্ষিপ্ত হলে—\ni. সর্বাধিক উচ্চতা $\\frac{25}{2g}m$\nii. উড্ডয়নকাল $\\frac{10}{g}\\sec$\niii.অনুভূমিক পাল্লা $\\frac{50}{g}m$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0025",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "প্রক্ষেপক কোণ $45{}^{\\circ}$ হলে—\ni. $R=\\frac{u^{2}}{g}$\nii. $H=\\frac{u^{2}}{4g}$\niii.$T=\\frac{u}{g}$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0026",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "9.8 মিটার/সেকেন্ড আদিবেগে এবং অনুভূমিকের সাথে $30{}^{\\circ}$ কোণে একটি বস্তুকে শূন্যে নিক্ষেপ করা হলো।\ni. বস্তুটির সর্বাধিক উচ্চতা = 2.45 মিটার\nii. সর্বাধিক অনুভূমিক পাল্লা = 9.8 মিটার\niii.বিচরণকাল = 1 সেকেন্ড\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0027",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "u গতিবেগে অনুভূমিকের $\\alpha$ কোণে একটি বস্তুকণা প্রক্ষিপ্ত হলে—\ni. বায়ুশূন্য স্থানে বস্তুকণাটির গতিপথ একটি পরাবৃত্ত\nii. অনুভূমিক পাল্লা R বৃহত্তম হলে, $R=\\frac{u^{2}}{g}$\niii.বস্তুকণাটির বিচরণকাল $\\frac{u\\sin g\\alpha}{g}$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0028",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি গাড়ী 15 m/s আদিবেগে এবং 4m/s$^{2}$ সমত্বরণে চলে 150m দূরে অবস্থিত একটি খুঁটিকে অতিক্রম করে। খুঁটিটি অতিক্রমের মুহূর্তে গাড়িটির বেগ কত ছিল?",
+   "options": {
+    "ক": "37.75 m/s",
+    "খ": "30.75 m/s",
+    "গ": "29.75 m/s",
+    "ঘ": "28.75 m/s"
+   },
+   "answer": "ক",
+   "explanation": "$v^{2}=u^{2}+2fs$\n$=(15)^{2}+2.4.150=225+1200=1425$\nবা, $v=\\sqrt{1425}$\n$\\therefore v=37.75m/s$ (প্রায়)",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0029",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ভূমি হতে u আদিবেগে একটি বস্তু উল্লম্বভাবে উপরের দিকে নিক্ষেপ করলে বস্তুটি সর্বাধিক কত উপরে উঠবে?",
+   "options": {
+    "ক": "$\\frac{u^{2}}{g}$",
+    "খ": "$\\frac{u^{2}}{2g}$",
+    "গ": "$\\frac{u}{g}$",
+    "ঘ": "$\\frac{2u}{g}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0030",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "a বেগে খাড়া উপরের দিকে নিক্ষিপ্ত প্রক্ষেপকের—\ni. সর্বাধিক উচ্চতা = $\\frac{u^{2}}{2g}$\nii. বিচরণকাল = $\\frac{2u}{g}$\niii.উত্থানকাল = $\\frac{u}{g}$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0031",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "স্থিরাবস্থা 2m উঁচু থেকে অবাধে খাড়া নিম্নমুখী পড়ন্ত বস্তুর ভূমিতে পতনকাল কত সেকেন্ড?",
+   "options": {
+    "ক": "$\\sqrt{\\frac{2}{g}}$",
+    "খ": "$2\\sqrt{\\frac{1}{g}}$",
+    "গ": "$\\sqrt{\\frac{1}{g}}$",
+    "ঘ": "$\\sqrt{\\frac{g}{2}}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0032",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: একজন ক্রিকেটার একটি ক্রিকেট বলকে অনুভূমিকের সাথে $60{}^{\\circ}$ কোণে $20ms^{-1}$ বেগে আঘাত করল।\nবলটির বিচরণকাল কত?",
+   "options": {
+    "ক": "$\\frac{10}{g}$ সে.",
+    "খ": "$\\frac{10\\sqrt{3}}{g}$ সে.",
+    "গ": "$\\frac{20}{g}$ সে.",
+    "ঘ": "$\\frac{20\\sqrt{3}}{g}$ সে."
+   },
+   "answer": "ঘ",
+   "explanation": "বিচরণকাল, $T=\\frac{24\\sin\\alpha}{g}=\\frac{2\\times20\\times\\sin60{}^{\\circ}}{g}$ সে.\n$=\\frac{2\\times20\\times\\frac{\\sqrt{3}}{2}}{g}$ সে. = $\\frac{20\\sqrt{3}}{g}$ সে.",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0033",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: একজন ক্রিকেটার একটি ক্রিকেট বলকে অনুভূমিকের সাথে $60{}^{\\circ}$ কোণে $20ms^{-1}$ বেগে আঘাত করল।\nবলটি ভূমি হতে সর্বোচ্চ কত উচ্চতায় উঠবে?",
+   "options": {
+    "ক": "$\\frac{50}{g}$ মি.",
+    "খ": "$\\frac{100}{g}$ মি.",
+    "গ": "$\\frac{150}{g}$ মি.",
+    "ঘ": "$\\frac{300}{g}$ মি."
+   },
+   "answer": "গ",
+   "explanation": "সর্বোচ্চ উচ্চতা, $H=\\frac{u^{2}\\sin^{2}\\alpha}{2g}$\n$=\\frac{(20)^{2}\\times\\sin^{2}60{}^{\\circ}}{2g}$ মি.\n$=\\frac{400\\times\\left( \\frac{\\sqrt{3}}{2}\\right) ^{2}}{2g}$ মি. = $\\frac{150}{g}$ মি.",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0034",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: u আদিবেগে ভূমির সাথে $60{}^{\\circ}$ কোণে একটি বস্তুকণা নিক্ষেপ করা হলে t সময় পর তা ভূমিতে ফিরে আসে।\nউল্লম্ব দিকে u এর উপাংশ কোনটি?",
+   "options": {
+    "ক": "$\\frac{2u}{\\sqrt{3}}$",
+    "খ": "$\\frac{\\sqrt{3}u}{2}$",
+    "গ": "$\\frac{u}{\\sqrt{2}}$",
+    "ঘ": "$\\frac{u}{2}$"
+   },
+   "answer": "খ",
+   "explanation": "উল্লম্ব দিকে u এর উপাংশ = $u\\sin\\alpha=u\\sin60{}^{\\circ}$\n$=u.\\frac{\\sqrt{3}}{2}=\\frac{\\sqrt{3}u}{2}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0035",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: u আদিবেগে ভূমির সাথে $60{}^{\\circ}$ কোণে একটি বস্তুকণা নিক্ষেপ করা হলে t সময় পর তা ভূমিতে ফিরে আসে।\nঅনুভূমিক পাল্লা কত?",
+   "options": {
+    "ক": "$\\frac{u^{2}}{2g}$",
+    "খ": "$\\frac{u^{2}}{\\sqrt{2}g}$",
+    "গ": "$\\frac{\\sqrt{3}u^{2}}{2g}$",
+    "ঘ": "$\\frac{2u^{2}}{\\sqrt{3}g}$"
+   },
+   "answer": "গ",
+   "explanation": "অনুভূমিক পাল্লা, $R=\\frac{u^{2}}{g}\\sin2\\alpha$\n$=\\frac{u^{2}}{g}\\sin(2.60{}^{\\circ})=\\frac{u^{2}}{g}\\sin120{}^{\\circ}$\n$=\\frac{u^{2}}{g}.\\frac{\\sqrt{3}}{2}=\\frac{\\sqrt{3}u^{2}}{2g}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0036",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো স্তম্ভের শীর্ষ হতে 19.5m/s বেগে খাড়া উপরের দিকে নিক্ষিপ্ত কোনো কণা 5 sec পরে স্তম্ভের পাদদেশে পতিত হলে স্তম্ভের উচ্চতা হবে—",
+   "options": {
+    "ক": "20m",
+    "খ": "25m",
+    "গ": "30m",
+    "ঘ": "50m"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0037",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একজন লোক তার কাঁধে অনুভূমিকভাবে স্থাপিত 6 ফুট দীর্ঘ একটি লাঠির এক প্রান্তে হাত রেখে অপর প্রান্তে W ওজনের এক বস্তু বহন করছে। কাঁধের উপর চাপের পরিমাণ বস্তুটির ওজনের তিনগুণ হলে কাঁধ হতে হাতের দূরত্ব হবে—",
+   "options": {
+    "ক": "$3ft$",
+    "খ": "$4ft$",
+    "গ": "$2ft$",
+    "ঘ": "$1ft$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0038",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো লঞ্চ 12 km/h বেগে চলে 6 km/h বেগে প্রবাহিত নদীর এক তীর থেকে কত কোণে যাত্রা করলে অপর তীরে সোজাসুজি যেতে পারবে?",
+   "options": {
+    "ক": "$120{}^{\\circ}$",
+    "খ": "$90{}^{\\circ}$",
+    "গ": "$130{}^{\\circ}$",
+    "ঘ": "$150{}^{\\circ}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0039",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি গাড়ি 25 m/sec আদিবেগে এবং 2 m/sec ত্বরণে চলে 100m দূরে অবস্থিত একটি পিলারকে অতিক্রম করে। পিলারটি অতিক্রমের মুহূর্তে গাড়িটির গতিবেগ কত ছিল?",
+   "options": {
+    "ক": "$225m/\\sec$",
+    "খ": "$15m/\\sec$",
+    "গ": "$102.5m/\\sec$",
+    "ঘ": "$5\\sqrt{41}m/\\sec$"
+   },
+   "answer": "ঘ",
+   "explanation": "$v^{2}=u^{2}+2as$\nবা, $v^{2}=(25)^{2}+2\\times2\\times100$\n$\\therefore v=5\\sqrt{41}m/\\sec$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0040",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "20 m/sec বেগে উড্ডয়মান একটি বেলুন হতে একটি পাথর ফেলে দেওয়া হলো এবং সেটি 20 sec পর ভূমিতে আঘাত করল। পাথরটি বেলুন থেকে পড়ার সময় বেলুনের উচ্চতা কত ছিল?",
+   "options": {
+    "ক": "375 m",
+    "খ": "380 m",
+    "গ": "390 m",
+    "ঘ": "1560 m"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0041",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি কোনো কণার উপর ক্রিয়ারত দুইটি সমান বলের লব্ধি তাদের গুণফলের তিনগুণ হয়, তাহলে বলদ্বয়ের অন্তর্গত কোণের মান—",
+   "options": {
+    "ক": "$90{}^{\\circ}$",
+    "খ": "$60{}^{\\circ}$",
+    "গ": "$45{}^{\\circ}$",
+    "ঘ": "$30{}^{\\circ}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0042",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি প্রক্ষেপক এর সর্বাধিক অনুভূমিক পাল্লা 200 মিটার। প্রক্ষেপকটির সর্বাধিক উচ্চতা কত?",
+   "options": {
+    "ক": "5m",
+    "খ": "50m",
+    "গ": "75m",
+    "ঘ": "100m"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0043",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সরলরেখায় গতিশীল একটি কণা 3 ms$^{-2}$ সমত্বরণে 20 সেকেন্ড যাবৎ চলে গড়বেগ 50 ms$^{-1}$ প্রাপ্ত হলে তার আদিবেগ কোনটি?",
+   "options": {
+    "ক": "40ms$^{-1}$",
+    "খ": "35ms$^{-1}$",
+    "গ": "20ms$^{-1}$",
+    "ঘ": "10ms$^{-1}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0044",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি প্রাসের বৃহত্তম অনুভূমিক পাল্লা 2000 মিটার। প্রাসটির সর্বাধিক উচ্চতা নিচের কোনটি?",
+   "options": {
+    "ক": "50 মিটার",
+    "খ": "500 মিটার",
+    "গ": "750 মিটার",
+    "ঘ": "1000 মিটার"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0045",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "32 ফুট/সে. আদিবেগে কোনো বস্তু অনুভূমিকের সাথে $30{}^{\\circ}$ কোণে প্রক্ষিপ্ত হলে, ভ্রমণকাল কত সেকেন্ড?",
+   "options": {
+    "ক": "0.5",
+    "খ": "1",
+    "গ": "1.5",
+    "ঘ": "2"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0046",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি শূন্য কূপে একটি পাথর ফেললে 2 সেকেন্ডে তা কূপের তলদেশে পৌঁছালে কূপের গভীরতা কত মিটার?",
+   "options": {
+    "ক": "14.71",
+    "খ": "19.62",
+    "গ": "44.15",
+    "ঘ": "39.24"
+   },
+   "answer": "খ",
+   "explanation": "$h=\\frac{1}{2}gt^{2}=\\frac{1}{2}\\times9.81\\times2^{2}=19.62m$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0047",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "এক খণ্ড পাথর ভূমি থেকে u বেগে খাড়া উপরের দিকে নিক্ষেপ করলে সর্বাধিক উচ্চতা—",
+   "options": {
+    "ক": "$\\frac{u}{g}$",
+    "খ": "$\\frac{u^{2}}{g}$",
+    "গ": "$\\frac{u}{2g}$",
+    "ঘ": "$\\frac{u^{2}}{2g}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0048",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "u বেগে এবং $\\alpha$ কোণে প্রক্ষিপ্ত একটি বস্তুর বিচরণকাল কত?",
+   "options": {
+    "ক": "$\\frac{u^{2}}{g}$",
+    "খ": "$\\frac{2u\\;\\;\\sin\\alpha}{g}$",
+    "গ": "$\\frac{u\\;\\;\\sin\\alpha}{2g}$",
+    "ঘ": "$\\frac{u^{2}}{2g}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0049",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি মিনারের শীর্ষ থেকে 19.6 মি./সে. বেগে খাড়া উপরের দিকে নিক্ষিপ্ত একখণ্ড পাথর 5 সেকেন্ড সময়ে ভূমিতে পতিত হলে, মিনারের উচ্চতা কত?",
+   "options": {
+    "ক": "18 মি.",
+    "খ": "20.5 মি.",
+    "গ": "24.5 মি.",
+    "ঘ": "29.5 মি."
+   },
+   "answer": "গ",
+   "explanation": "$h=-ut+\\frac{1}{2}gt^{2}$\n$=-19.5\\times5+\\frac{1}{2}\\times9.8\\times5^{2}=25.4$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0050",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কত ডিগ্রী কোণে নিক্ষিপ্ত বস্তুর পাল্লা সর্বাধিক?",
+   "options": {
+    "ক": "$0{}^{\\circ}$",
+    "খ": "$30{}^{\\circ}$",
+    "গ": "$45{}^{\\circ}$",
+    "ঘ": "$60{}^{\\circ}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0051",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি কণা স্থিরাবস্থা হতে যাত্রা শুরু করে সমত্বরণে চলে চতুর্থ সেকেন্ডে 14 মিটার দূরত্ব অতিক্রম করে। অষ্টম সেকেন্ডে কণাটি কত মিটার দূরত্ব অতিক্রম করবে?",
+   "options": {
+    "ক": "20",
+    "খ": "25",
+    "গ": "30",
+    "ঘ": "40"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0052",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বালক 29.4 মি./সে. বেগে খাড়া উপরের দিকে একটি বল নিক্ষেপ করলে বলটির সর্বোচ্চ উচ্চতা কত মিটার হবে?",
+   "options": {
+    "ক": "33.3",
+    "খ": "22.2",
+    "গ": "29.4",
+    "ঘ": "44.1"
+   },
+   "answer": "ঘ",
+   "explanation": "$H=\\frac{u^{2}}{2g}=\\frac{(29.4)^{2}}{2\\times4.9}=44.1$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0053",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "50 মিটার দূরত্ব অতিক্রম করতে একখানা গাড়ীর গতিবেগ 10 মিটার/সে. হতে 20 মিটার/সে. হলে 250 মিটার যাবার পর গাড়িটির গতিবেগ কত হবে?",
+   "options": {
+    "ক": "40 মিটার/সে.",
+    "খ": "1000 মিটার/সে.",
+    "গ": "150 মিটার/সে.",
+    "ঘ": "220 মিটার/সে."
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0054",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "98 মিটার/সে. বেগে একটি বস্তু কণা 73.5 মিটার উচ্চতা থেকে নিচে নিক্ষিপ্ত হলে কত সময় পর বস্তুকণাটি ভূমি স্পর্শ করবে?",
+   "options": {
+    "ক": "2.5 সে.",
+    "খ": "3 সে.",
+    "গ": "$\\sqrt{15}$ সে.",
+    "ঘ": "5 সে."
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0055",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সরলরেখায় সমত্বরণে চলমান বস্তুর গতিসূত্র কোনটি?",
+   "options": {
+    "ক": "$v=u+ft$",
+    "খ": "$s=ut-\\frac{1}{2}ft^{2}$",
+    "গ": "$v^{2}=u^{2}-2fs$",
+    "ঘ": "$v=u-ft$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0056",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নৌকার বেগ স্রোতের বেগের দ্বিগুণ। স্রোতের দিক বরাবর 100 মিটার গিয়ে আবার ফিরে আসতে নৌকাটির 40 মিনিট সময় লাগে। নৌকার বেগ কত?",
+   "options": {
+    "ক": "$\\frac{5}{2}$ মিটার / মিনিট",
+    "খ": "$\\frac{10}{3}$ মিটার / মিনিট",
+    "গ": "$5$ মিটার / মিনিট",
+    "ঘ": "$\\frac{20}{3}$ মিটার / মিনিট"
+   },
+   "answer": "ঘ",
+   "explanation": "নৌকার বেগ = 2 u m/min\nস্রোতের বেগ = u m/min\n$u+2u=\\frac{100}{t_{1}}$\nবা, $t_{1}=\\frac{100}{3u}$\n$2u-u=\\frac{100}{t_{2}}$\n$\\therefore t_{2}=\\frac{100}{u}$\n$t_{1}+t_{2}=\\frac{100}{3u}+\\frac{100}{u}$\nবা, $40=\\frac{400}{3u}$\nবা, $3u=10$\n$\\therefore u=\\frac{10}{3}$\n∴নৌকার বেগ, $2u=\\frac{20}{3}$ m/min",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0057",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "অনুভূমিকের সাথে $45{}^{\\circ}$ কোণে নিক্ষিপ্ত কোনো বস্তুর সর্বোচ্চ উচ্চতা H এবং অনুভূমিক পাল্লা R হলে কোনটি সঠিক?",
+   "options": {
+    "ক": "R = 2H",
+    "খ": "2R = H",
+    "গ": "R = 4H",
+    "ঘ": "4H = R"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0058",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বুলেট কোনো দেওয়ালের মধ্যে 2 ইঞ্চি ঢোকার পর বেগ অর্ধেক হয়। বুলেটটির বেগ শূন্য হবার পূর্বে বুলেটটি দেওয়ালের মধ্যে আরও কত দূরে ঢুকবে?",
+   "options": {
+    "ক": "$\\frac{5}{3}$ ইঞ্চি",
+    "খ": "$\\frac{3}{5}$ ইঞ্চি",
+    "গ": "$\\frac{2}{3}$ ইঞ্চি",
+    "ঘ": "$\\frac{3}{2}$ ইঞ্চি"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0059",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি পাথর u বেগে এবং অনুভূমিকভাবে $\\alpha$ কোণে নিক্ষেপ করলে তার বৃহত্তম উচ্চতা 40 মিটার হয়। পাথরটির নিক্ষেপণ বেগের খাড়া উপাংশ কত?",
+   "options": {
+    "ক": "7 মি./সে.",
+    "খ": "14 মি./সে.",
+    "গ": "21 মি./সে.",
+    "ঘ": "28 মি./সে."
+   },
+   "answer": "ঘ",
+   "explanation": "$H=\\frac{u^{2}\\sin^{2}\\alpha}{2g}$\nবা, $u\\sin\\alpha=\\sqrt{2Hg}=28ms^{-1}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0060",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "64 মিটার উঁচু দালানের ছাদ থেকে একটি পাথর ছেড়ে দিলে ভূমিতে আসতে কত সময় লাগবে?",
+   "options": {
+    "ক": "2.6",
+    "খ": "3.6",
+    "গ": "4.6",
+    "ঘ": "5.6"
+   },
+   "answer": "খ",
+   "explanation": "এখানে, উচ্চতা, h = 64 মিটার\nআদিবেগ, $u=0$ মি./সে.\nঅভিকর্ষজ ত্বরণ, $g=9.8$ মি./সে.$^{2}$\nসময় = t\nএখন, $h=ut+\\frac{1}{2}gt^{2}$\nবা, $64=0.t+\\frac{1}{2}\\times9.8\\times t^{2}$\nবা, $t^{2}=\\frac{64\\times2}{9.8}$\nবা, $t=\\sqrt{\\frac{128}{9.8}}$\n$\\therefore t=3.6$ সে.\n∴ভূমিতে আসতে 3.6 সে. সময় লাগবে।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0061",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "4m/s বেগে খাড়া উপরের দিকে উঠন্ত একটি বেলুন থেকে একখণ্ড পাথর ফেলে দেওয়া হলো। পাথর খণ্ডটি 3 সেকেন্ডে ভূমিতে পতিত হলে কত উঁচু থেকে পাথর খণ্ডটি ফেলা হয়েছিল?",
+   "options": {
+    "ক": "56.1 m",
+    "খ": "44.1 m",
+    "গ": "32.1 m",
+    "ঘ": "12 m"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0062",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি শূন্য কূপের মধ্যে একটি পাথরের টুকরো ছেড়ে দেওয়ার পর তা 18 মি./সে. বেগে কূপের তলদেশে পতিত হয়। কূপের গভীরতা কত?",
+   "options": {
+    "ক": "918 মি.",
+    "খ": "1.836 মি.",
+    "গ": "16.53 মি.",
+    "ঘ": "33.06 মি."
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0063",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি মিনারের শীর্ষ হতে 19.5 মিটার/সেকেন্ড নিক্ষিপ্ত একটি বস্তু 5 sec পরে মিনারের পাদদেশে পতিত হয়। মিনারের উচ্চতা নির্ণয় কর।",
+   "options": {
+    "ক": "15 মি.",
+    "খ": "25 মি.",
+    "গ": "50 মি.",
+    "ঘ": "220 মি."
+   },
+   "answer": "খ",
+   "explanation": "$h=-ut+\\frac{1}{2}gt^{2}$\n$=-19.5\\times5+\\frac{1}{2}\\times9.8\\times5^{2} =25m$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0064",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একজন সাইকেল চালক সোজা পথে 3 ঘণ্টায় 30 কি.মি. পর প্রথম রাস্তার সাথে লম্বভাবে অপর একটি পথে 8 কি.মি./ঘণ্টা বেগে 3 ঘণ্টা চলল। তার গড়বেগ কত?",
+   "options": {
+    "ক": "$6\\frac{1}{4}km/h$",
+    "খ": "$8\\frac{3}{4}km/h$",
+    "গ": "$3\\frac{3}{4}km/h$",
+    "ঘ": "$6\\;\\;km/h$"
+   },
+   "answer": "খ",
+   "explanation": "গড় বেগ $\\vec{V}=\\frac{30+(8\\times5)\\;\\;km}{(3+5)\\;\\;h}$\n$=\\frac{70km}{8h}=8\\frac{3}{4}kmh^{-1}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0065",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি প্রক্ষেপক 21 মি./সে. বেগে এবং অনুভূমিকের সাথে $30{}^{\\circ}$ কোণে শূন্যে নিক্ষেপ করা হলো। এর পাল্লা কত?",
+   "options": {
+    "ক": "38.97 মি.",
+    "খ": "19.48 মি.",
+    "গ": "0.38 মি.",
+    "ঘ": "0.54 মি."
+   },
+   "answer": "ক",
+   "explanation": "$R=\\frac{u^{2}\\sin2\\alpha}{g}$\n$=\\frac{(21)^{2}\\times\\sin(2\\times30{}^{\\circ})}{9.8}=38.97m$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0066",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি কণা স্থিতিবস্থা হতে সমত্বরণে সরলপথে চলে 3 সেকেন্ডে 2 মিটার দূরত্ব অতিক্রম করে এবং পরবর্তী কিছু দূরত্ব সমবেগে যায়। প্রথম 3 সেকেন্ড পরে কণাটির বেগ কত?",
+   "options": {
+    "ক": "$\\frac{1}{3}m/\\sec$",
+    "খ": "$\\frac{4}{3}m/\\sec$",
+    "গ": "$\\frac{2}{3}m/\\sec$",
+    "ঘ": "$\\frac{1}{4}m/\\sec$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0067",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$u$ ও $f$ ধ্রুবক হলে $v^{2}=u^{2}+2fs$ এর লেখচিত্রটি হবে—",
+   "options": {
+    "ক": "পরাবৃত্ত",
+    "খ": "উপবৃত্ত",
+    "গ": "অধিবৃত্ত",
+    "ঘ": "বৃত্ত"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0068",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একজন সাইকেল চালক সোজাপথে 3 ঘণ্টায় 30 কি.মি. যাওয়ার পর প্রথম রাস্তার সাথে লম্বভাবে অপর একটি পথে 8 কি.মি./ঘণ্টা বেগে 5 ঘণ্টা চলল। তার গড় বেগ—",
+   "options": {
+    "ক": "9 কি.মি./ঘণ্টা",
+    "খ": "6.25 কি.মি./ঘণ্টা",
+    "গ": "8.75 কি.মি./ঘণ্টা",
+    "ঘ": "16.25 কি.মি./ঘণ্টা"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0069",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "স্রোতের বেগের দ্বিগুণ বেগ সম্পন্ন কোনো ব্যক্তি সোজাসুজিভাবে নদী পার হতে চায়। স্রোতের সাথে কত কোণে তাকে সাঁতার দিতে হবে?",
+   "options": {
+    "ক": "$60{}^{\\circ}$",
+    "খ": "$90{}^{\\circ}$",
+    "গ": "$110{}^{\\circ}$",
+    "ঘ": "$120{}^{\\circ}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0070",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$45{}^{\\circ}$ কোণে নিক্ষিপ্ত কোনো বস্তুর অনুভূমিক পাল্লা ও সর্বোচ্চ উচ্চতা যথাক্রমে R ও H হলে কোন সম্পর্কটি সত্য হবে?",
+   "options": {
+    "ক": "2R = H",
+    "খ": "R = H",
+    "গ": "R = 2H",
+    "ঘ": "R = 4H"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0071",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বিড়াল 21 মিটার দূরে একটি ইঁদুর দেখে তাকে ধরার জন্য স্থিরাবস্থা থেকে 2 মি./সে.$^{2}$ সমত্বরণে দৌড়াতে লাগল। যদি ইঁদুরটি 20 মি./সে. সমবেগে দৌড়াতে থাকে, তবে কত সেকেন্ড পরে বিড়ালটি ইঁদুরটিকে ধরতে পারবে?",
+   "options": {
+    "ক": "20",
+    "খ": "21",
+    "গ": "24",
+    "ঘ": "30"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0072",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "এক ব্যক্তি কোনো স্থানে যাওয়ার সময় ঘণ্টায় 4 মাইল বেগে যায় এবং আসার সময় ঘণ্টায় 3 মাইল বেগে ফেরত আসে। তার গড় গতিবেগ কত?",
+   "options": {
+    "ক": "$\\frac{12}{7}mile/h$",
+    "খ": "$\\frac{24}{7}mile/h$",
+    "গ": "$7mile/h$",
+    "ঘ": "$14mile/h$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0073",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি প্রক্ষেপকের 21 মি./সে. বেগে এর অনুভূমিকের সাথে $30{}^{\\circ}$ কোণে শূন্যে নিক্ষেপ করা হলো। এর পাল্লা কত?",
+   "options": {
+    "ক": "35.97",
+    "খ": "36.97",
+    "গ": "37.97",
+    "ঘ": "38.97"
+   },
+   "answer": "ঘ",
+   "explanation": "এখানে, আদিবেগ, $u=21ms^{-1}$\nনিক্ষেপণ কোণ, $\\alpha=30{}^{\\circ}$, অভিকর্ষজ ত্বরণ, $g=3.8ms^{-2}$\nঅনুভূমিক পাল্লা, $R=\\frac{u^{2}\\sin2\\alpha}{g}$\n$=\\frac{(21ms^{-1})^{2}\\times\\sin(2.30{}^{\\circ})}{9.8ms^{-2}}$\n$=\\frac{441\\times\\sin60{}^{\\circ}}{9.8}m=\\frac{441\\times\\frac{\\sqrt{3}}{2}}{9.8}m=38.97m$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0074",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একজন ব্যক্তি একটি পাথরকে ভূমি বরাবর সর্বোচ্চ 80m দূরে পাঠাতে পারে, পাথরের সর্বোচ্চ উচ্চতা কত?",
+   "options": {
+    "ক": "20m",
+    "খ": "40m",
+    "গ": "80m",
+    "ঘ": "160m"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0075",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "19.6ms$^{-1}$ বেগে এবং অনুভূমিকের সাথে $30{}^{\\circ}$ কোণে একটি বস্তু নিক্ষেপ করা হলো। এর অনুভূমিক পাল্লা কত?",
+   "options": {
+    "ক": "1.73m",
+    "খ": "19.6m",
+    "গ": "16.98m",
+    "ঘ": "33.9m"
+   },
+   "answer": "ঘ",
+   "explanation": "এখানে, আদিবেগ, $u=19.6ms^{-1}$\nনিক্ষেপ কোণ, $\\alpha=30{}^{\\circ}$\nঅনুভূমিক পাল্লা, $R=\\frac{u^{2}\\sin2\\alpha}{g}$\n$=\\frac{(19.6)^{2}\\times\\sin(2.30{}^{\\circ})}{9.8}=\\frac{384.16\\times\\frac{\\sqrt{3}}{2}}{9.8}=33.95m$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0076",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বস্তু সুষম বেগে চললে এর ত্বরণ কী হবে?",
+   "options": {
+    "ক": "ধনাত্মক",
+    "খ": "ঋণাত্মক",
+    "গ": "সুষম",
+    "ঘ": "কোনো ত্বরণ হবে না"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0077",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বুলেট 4 মি./সে. আদি বেগে দেওয়ালের মধ্যে 2 মিটার প্রবেশ করে থেমে যায়। বুলেটটির মন্দন কত মি./সে.$^{2}$?",
+   "options": {
+    "ক": "1",
+    "খ": "2",
+    "গ": "3",
+    "ঘ": "4"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0078",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$u$ বেগে অনুভূমিকের সাথে $\\alpha$ কোণে প্রক্ষিপ্ত বস্তুর সর্বাধিক উচ্চতা—",
+   "options": {
+    "ক": "$\\frac{u^{2}\\sin2\\alpha}{2g}$",
+    "খ": "$\\frac{u^{2}\\cos2\\alpha}{2g}$",
+    "গ": "$\\frac{u^{2}\\sin\\alpha}{2g}$",
+    "ঘ": "$\\frac{u^{2}\\cos^{2}\\alpha}{2g}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0079",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ভূমি হতে u আদিবেগে খাড়া ঊর্ধ্বমুখে নিক্ষিপ্ত কোনো বস্তুর সর্বোচ্চ উচ্চতা—",
+   "options": {
+    "ক": "$\\frac{u}{2g}$",
+    "খ": "$\\frac{u^{2}}{g}$",
+    "গ": "$\\frac{2u^{2}}{g}$",
+    "ঘ": "$\\frac{2u}{g}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0080",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "19.6 মি./সে. গতিবেগে খাড়া উপরের দিকে নিক্ষিপ্ত কণার বিচরণকাল কত সেকেন্ড?",
+   "options": {
+    "ক": "2",
+    "খ": "4",
+    "গ": "5",
+    "ঘ": "6"
+   },
+   "answer": "খ",
+   "explanation": "এখানে, আদিবেগ, $4=19.6$ মি./সে.\nঅভিকর্ষজ ত্বরণ, $g=9.8$ মি. / সে.$^{2}$\nবিচরণকাল, $T=\\frac{2u}{g}=\\frac{2\\times19.6}{9.4}=4$ সে.",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0081",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "u বেগে $\\alpha$ কোণে নিক্ষিপ্ত বস্তুকণার সর্বাধিক উচ্চতার উল্লম্ব বেগ কত?",
+   "options": {
+    "ক": "$u\\cos\\alpha$",
+    "খ": "$u\\sin\\alpha$",
+    "গ": "$v\\cos\\alpha$",
+    "ঘ": "শূন্য"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0082",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একজন লোক তার অবস্থান হতে পূর্বদিকে 3 km যাওয়ার পর উত্তর দিকে আরও 4 km গেল। তার সরণ কত?",
+   "options": {
+    "ক": "4",
+    "খ": "5",
+    "গ": "6",
+    "ঘ": "7"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0083",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি মিনারের শীর্ষবিন্দু হতে অবাধে পড়ন্ত একখণ্ড পাথর 3 মিটার নিচে পৌঁছালে শীর্ষবিন্দু হতে 4 মিটার নিচে কোনো বিন্দু থেকে আর একটি পাথরখণ্ড নিচে ফেলে দেওয়া হলো। পাথর দুইটি একই সাথে ভূমিতে পড়লে মিনারের উচ্চতা কত?",
+   "options": {
+    "ক": "3.0m",
+    "খ": "2.0m",
+    "গ": "4.1m",
+    "ঘ": "5.1m"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0084",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সমবেগের ক্ষেত্রে ত্বরণের মান কোনটি?",
+   "options": {
+    "ক": "–1",
+    "খ": "0",
+    "গ": "1",
+    "ঘ": "2"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0085",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি গাড়ি স্থিরাবস্থা থেকে 3 মিটার/সে.$^{2}$ সমত্বরণে চললে 5 সে. পরে বেগ কত মিটার/সে.$^{2}$ হবে?",
+   "options": {
+    "ক": "15",
+    "খ": "20",
+    "গ": "25",
+    "ঘ": "30"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0086",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ভূমিতে একটি বোমা পড়লে এর কণাগুলি $\\sqrt{gx}$ বেগে চারদিকে ছোটে। ভূমিতে যে অংশ জুড়ে এরা ছড়িয়ে পরে তার ক্ষেত্রফল কত?",
+   "options": {
+    "ক": "$\\pi^{2}g$",
+    "খ": "$\\pi^{2}g^{2}$",
+    "গ": "$\\pi^{3}$",
+    "ঘ": "$g\\pi$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0087",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বুলেট কাঠের তক্তা ভেদ করে তার আদিবেগের এক পঞ্চমাংশ হারায়। বুলেটটি আর কতটি তক্তা ভেদ করতে পারবে?",
+   "options": {
+    "ক": "$\\frac{20}{9}$টি",
+    "খ": "$\\frac{35}{59}$টি",
+    "গ": "$\\frac{29}{9}$টি",
+    "ঘ": "$\\frac{25}{9}$টি"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0088",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো গাড়ী ঘণ্টায় 45 মাইল বেগে চলে 2 মিনিট 20 সেকেন্ডে উহা কত মাইল যাবে?",
+   "options": {
+    "ক": "$1\\frac{1}{5}$",
+    "খ": "$1\\frac{2}{5}$",
+    "গ": "$1\\frac{3}{4}$",
+    "ঘ": "$1\\frac{3}{5}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0089",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি গাড়ি 25ms$^{-1}$ আদিবেগে এবং 2ms$^{-2}$ সমত্বরণে চলে 100m দূরে অবস্থিত একটি পিলারকে অতিক্রম করে। পিলারটি অতিক্রমের মুহূর্তে গাড়িটির গতিবেগ কত ছিল?",
+   "options": {
+    "ক": "$225ms^{-1}$",
+    "খ": "$15ms^{-1}$",
+    "গ": "$1025ms^{-1}$",
+    "ঘ": "$5\\sqrt{41}ms^{-1}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0090",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "9.8 ft/s বেগে প্রক্ষিপ্ত একটি বস্তু সর্বাধিক কত ফুট দূরত্ব অতিক্রম করবে?",
+   "options": {
+    "ক": "1.5",
+    "খ": "3",
+    "গ": "4.9",
+    "ঘ": "9.8"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0091",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বিচরণ কাল T = কত?",
+   "options": {
+    "ক": "$\\frac{u^{2}\\sin^{2}\\alpha}{2g}$",
+    "খ": "$\\frac{2u^{2}\\sin2\\alpha}{g}$",
+    "গ": "$\\frac{2u\\sin\\alpha}{g}$",
+    "ঘ": "$\\frac{u\\sin\\alpha}{g}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0092",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "49 মিটার উঁচু দালানের ছাদ হতে একখণ্ড পাথর ছেড়ে দিলে ভূমিতে পড়তে কত সময় লাগে?",
+   "options": {
+    "ক": "$\\sqrt{5}$",
+    "খ": "$5$",
+    "গ": "$101$",
+    "ঘ": "$\\sqrt{10}$"
+   },
+   "answer": "ঘ",
+   "explanation": "এখানে, আদিবেগ, $u=0$\nউচ্চতা, $h=49$ মিটার\nঅভিকর্ষজ ত্বরণ, $g=9.8ms^{-2}$\nসময় = $t$\nআমরা জানি, $h=u+\\frac{1}{2}gt^{2}$\nবা, $49=0\\times t+\\frac{1}{2}\\times9.8\\times t^{2}$\nবা, $t^{2}=\\frac{49\\times2}{9.8}$\nবা, $t^{2}=10$\n$\\therefore t=\\sqrt{10}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0093",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "30 মিটার/সেকেন্ড বেগে নিক্ষিপ্ত প্রক্ষেপকের পাল্লা 60 মিটার হলে নিক্ষেপণ কোণ কত হবে?",
+   "options": {
+    "ক": "$25{}^{\\circ}$",
+    "খ": "$30{}^{\\circ}$",
+    "গ": "$20.39{}^{\\circ}$",
+    "ঘ": "$32.25{}^{\\circ}$"
+   },
+   "answer": "গ",
+   "explanation": "এখানে, আদিবেগ, u = 30 মিটার/সেকেন্ড\nঅনুভূমিক পাল্লা, R = 60 মিটার\nনিক্ষেপণ কোণ = $\\alpha$\nঅভিকর্ষজ ত্বরণ, $g=9.8$ মিটার/সেকেন্ড$^{2}$\nআমরা জানি, $R=\\frac{u^{2}}{g}\\sin2\\alpha$\nবা, $60=\\frac{(30)^{2}}{9.8}\\sin2\\alpha$\nবা, $60=\\frac{900}{9.8}\\sin2\\alpha$\nবা, $\\sin2\\alpha=\\frac{60\\times9.8}{900}$\nবা, $\\sin2\\alpha=\\left( \\frac{49}{75}\\right)$\nবা, $2\\alpha=40.793{}^{\\circ}$\nবা, $\\alpha=\\frac{40.793{}^{\\circ}}{2}$\nবা, $\\alpha=20.39{}^{\\circ}$\n$\\therefore$নিক্ষেপণ কোণ $20.39{}^{\\circ}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0094",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি প্রাসের সর্বাধিক অনুভূমিক পাল্লা 200 মিটার। প্রাসটির সর্বাধিক উচ্চতা কত?",
+   "options": {
+    "ক": "5 m",
+    "খ": "50 m",
+    "গ": "75 m",
+    "ঘ": "100 m"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0095",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "3 মি./সে. মন্দনে সরলপথে চলন্ত একটি গাড়ী 150 মিটার দূরত্বে থেকে গেলে আদিবেগ কত মি./সে.?",
+   "options": {
+    "ক": "20",
+    "খ": "30",
+    "গ": "40",
+    "ঘ": "50"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0096",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি প্রক্ষেপকের অনুভূমিক পাল্লা 60m এবং নিক্ষেপণ বেগ 28m/sec হলে নিক্ষেপণ কোণ কত?",
+   "options": {
+    "ক": "$20{}^{\\circ}$",
+    "খ": "$24.3{}^{\\circ}$",
+    "গ": "$30{}^{\\circ}$",
+    "ঘ": "$32.5{}^{\\circ}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0097",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি পাথরকে 45 মি./সে. বেগে খাড়া উপরের দিকে নিক্ষেপ করা হলে পাথরটি সর্বোচ্চ উচ্চতায় উঠায় সময়—",
+   "options": {
+    "ক": "4.59s",
+    "খ": "4.95s",
+    "গ": "9.8s",
+    "ঘ": "45.90s"
+   },
+   "answer": "ক",
+   "explanation": "এখানে, আদিবেগ, u = 45 m/s\nঅভিকর্ষজ ত্বরণ, g = 9.8 m/s$^{2}$\nসর্বোচ্চ উচ্চতায় উঠার সময়, $T=\\frac{u}{g}=\\frac{45m/s}{9.8m/s^{2}}=4.59s$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0098",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "v=u+ft সমীকরণের লেখচিত্র কেমন হবে?",
+   "options": {
+    "ক": "বক্ররেখা",
+    "খ": "অধিবৃত্ত",
+    "গ": "পরাবৃত্ত",
+    "ঘ": "সরলরেখা"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0099",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি কণা সমত্বরণে চলে 10 তম সেকেন্ডে 133 ফুট পথ অতিক্রম করলে কণাটির ত্বরণ কত?",
+   "options": {
+    "ক": "13 ft/sec$^{2}$",
+    "খ": "14 ft/sec$^{2}$",
+    "গ": "15 ft/sec$^{2}$",
+    "ঘ": "10 ft/sec$^{2}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0100",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কত বেগে বস্তুকে নিক্ষেপ করলে অভিকর্ষ ত্বরণের মানের দ্বিগুণ উচ্চতায় উঠবে?",
+   "options": {
+    "ক": "4.9ms$^{-1}$",
+    "খ": "9.8ms$^{-1}$",
+    "গ": "14.7ms$^{-1}$",
+    "ঘ": "19.6ms$^{-1}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0101",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বিন্দুতে ক্রিয়ারত 10m/s এবং 5m/s বেগের অন্তর্ভুক্ত কোণ $120{}^{\\circ}$ হলে লব্ধি ১ম বলের সাথে যে কোণ উৎপন্ন করে তার পরিমাণ—",
+   "options": {
+    "ক": "$85{}^{\\circ}$",
+    "খ": "$90{}^{\\circ}$",
+    "গ": "$60{}^{\\circ}$",
+    "ঘ": "$30{}^{\\circ}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0102",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বস্তুকণা ভূমি হতে 980 মি/সে আদিবেগে উল্লম্বভাবে উপরের দিকে নিক্ষেপ করা হলে সর্বাধিক উচ্চতা কত?",
+   "options": {
+    "ক": "49m",
+    "খ": "490m",
+    "গ": "8900m",
+    "ঘ": "49000m"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0103",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি গাড়ি $8kmh^{-1}$ বেগে চলছে। গাড়ি থেকে $16kmh^{-1}$ বেগে একটি পাথর কত কোণে নিক্ষেপ করলে পাথরটি গাড়ির বেগের সাথে সমকোণে চলবে?",
+   "options": {
+    "ক": "$45{}^{\\circ}$",
+    "খ": "$90{}^{\\circ}$",
+    "গ": "$120{}^{\\circ}$",
+    "ঘ": "$135{}^{\\circ}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0104",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি ঘোড়া 15 মিটার ব্যাসার্ধবিশিষ্ট বৃত্তাকার মাঠ এক পাক ঘুরলে তার সরণ কত মিটার হবে?",
+   "options": {
+    "ক": "15",
+    "খ": "0",
+    "গ": "30",
+    "ঘ": "60"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0105",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি কণা স্থির অবস্থা হতে $20m/s^{2}$ ত্বরণে চলতে শুরু করলে 5 তম সেকেন্ডে কণাটির অতিক্রান্ত দূরত্ব কত মিটার?",
+   "options": {
+    "ক": "90",
+    "খ": "80",
+    "গ": "70",
+    "ঘ": "60"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0106",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "32 ft/sec আদিবেগে এবং ভূমির সাথে $30{}^{\\circ}$ কোণে একটি বস্তু নিক্ষেপ করলে তার অনুভূমিক পাল্লা কত?",
+   "options": {
+    "ক": "16 ft",
+    "খ": "$15\\sqrt{3}$ ft",
+    "গ": "32 ft",
+    "ঘ": "$32\\sqrt{3}$ ft"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0107",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি গাড়ি সমত্বরণে $30km/hour$ আদিবেগে $100km$ পথ অতিক্রম করে $50km/hour$ চূড়ান্ত বেগ প্রাপ্ত হলে গাড়িটির ত্বরণ—",
+   "options": {
+    "ক": "$8km/h^{2}$",
+    "খ": "$16km/h^{2}$",
+    "গ": "$80km/h^{2}$",
+    "ঘ": "$800km/h^{2}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0108",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি কণা অনুভূমিকের সাথে $30{}^{\\circ}$ কোণে 78.4 মি./সে. বেগে নিক্ষেপ করা হল, কণাটির সর্বাধিক উচ্চতায় পৌঁছানোর সময় কত?",
+   "options": {
+    "ক": "0.04s",
+    "খ": "4s",
+    "গ": "8s",
+    "ঘ": "16s"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0109",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বায়ুহীন অবস্থায় অনুভূমিকের সাথে $\\alpha$ কোণে শূন্যে নিক্ষিপ্ত প্রক্ষেপকের অনুভূমিক পাল্লা R হলে উহার গতিপথের সমীকরণ কোনটি?",
+   "options": {
+    "ক": "$y=x\\tan\\alpha\\left( 1-\\frac{x}{R}\\right)$",
+    "খ": "$x=y\\tan\\alpha\\left( 1-\\frac{y}{R}\\right)$",
+    "গ": "$y=x\\tan\\alpha\\left( 1-\\frac{R}{x}\\right)$",
+    "ঘ": "$x=y\\tan\\alpha\\left( 1-\\frac{R}{y}\\right)$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0110",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি ট্রেন 22.5 মি./সে. গতিবেগ নিয়ে যাত্রা করে 10 সেকেন্ডে 325 মিটার গেল। এর ত্বরণ কত?",
+   "options": {
+    "ক": "1",
+    "খ": "2",
+    "গ": "3",
+    "ঘ": "4"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0111",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বালক একটি বল খাড়া 60m উর্ধ্বে নিক্ষেপ করতে পারে। বলটির বিচরণকাল কত?",
+   "options": {
+    "ক": "6.99 s",
+    "খ": "7.99 s",
+    "গ": "8.99 s",
+    "ঘ": "10 s"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0112",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "স্রোতের বেগ u এবং নৌকার বেগ v। নৌকাটি স্রোতের বিপরীত দিকে চালালে স্রোতের সাপেক্ষে নৌকাটির আপেক্ষিক বেগ হবে—",
+   "options": {
+    "ক": "u+v",
+    "খ": "u–v",
+    "গ": "v–u",
+    "ঘ": "v"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-mcq-0113",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বস্তুকে $40ms^{-1}$ বেগে অনুভূমিকের সাথে $60{}^{\\circ}$ কোণে নিক্ষেপ করা হলো। এর অনুভূমিক পাল্লা কত মিটার?",
+   "options": {
+    "ক": "141.39",
+    "খ": "140.39",
+    "গ": "140.09",
+    "ঘ": "140.93"
+   },
+   "answer": "ক",
+   "explanation": "অনুভূমিক পাল্লা, $R=\\frac{u^{2}}{g}\\sin2\\alpha$\n$=\\frac{(40)^{2}}{9.8}\\sin(2\\times60{}^{\\circ})$\n$=\\frac{1600}{9.8}\\sin120{}^{\\circ}=\\frac{1600}{9.8}\\times\\frac{\\sqrt{3}}{2}$\n= 141.39 m (প্রায়)",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

@@ -2540,6 +2540,2606 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0001",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$S=\\left\\{ \\frac{1}{2},\\frac{2}{3},\\frac{3}{4},\\frac{4}{5},.......,\\frac{n}{n+1},...\\right\\}$ সেটটির sup S = ?",
+   "options": {
+    "ক": "$\\frac{1}{2}$",
+    "খ": "$\\frac{4}{5}$",
+    "গ": "$1$",
+    "ঘ": "$\\infty$"
+   },
+   "answer": "গ",
+   "explanation": "$n\\to\\infty$ হলে, $\\frac{n}{n+1}\\to1$\n$\\therefore$Sup S = 1, Infi S = $\\frac{1}{2}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0002",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$S=\\{x:x\\in z$ এবং $8\\le x^{2}\\le27\\}$ এর গরিষ্ঠ নিম্নসীমা নিচের কোনটি?",
+   "options": {
+    "ক": "–5",
+    "খ": "–3",
+    "গ": "3",
+    "ঘ": "5"
+   },
+   "answer": "ক",
+   "explanation": "$S=\\{x\\in Z,\\;8<x^{2}<27\\}=\\{-3,\\;-4,\\;-5,\\;3,\\;4,\\;5\\}$\n$\\therefore$Sup = 5 এবং Infi = –5.",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0003",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| 2x-9\\right| >7$ অসমতাটির সমাধান-",
+   "options": {
+    "ক": "$(-\\infty,\\;1)$",
+    "খ": "$(8,\\;\\infty)$",
+    "গ": "$(-\\infty,\\;1)\\cup(8,\\;\\infty)$",
+    "ঘ": "$(-\\infty,\\;1)\\cap(8,\\;\\infty)$"
+   },
+   "answer": "গ",
+   "explanation": "$(2x-9)$ অঋণাত্মক হলে, $2x-9>7$\nবা, $2x>7+9$\nবা, $2x>16$\nবা, $x>8$\nআবার, $(2x-9)$ ঋণাত্মক হলে, $-(2x-9)>7$\nবা, $2x-9<-7$\nবা, $2x<-7+8$\nবা, $2x<2$\n$\\therefore x<1$\n∴সমাধান: $(-\\infty,1)\\cup(8,\\infty)$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0004",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$S=\\{x\\in N:5\\le x^{2}+1\\le82\\}$ এর সুপ্রিমাম কত?",
+   "options": {
+    "ক": "2",
+    "খ": "4",
+    "গ": "9",
+    "ঘ": "81"
+   },
+   "answer": "গ",
+   "explanation": "$5\\le x^{2}+1\\le82$\nবা, $4\\le x^{2}\\le81$\nবা, $2\\le x\\le9$\n∴Sup = 9, Ifi = 2",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0005",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$S=\\{x\\in R:x-x^{2}+6>0\\}$ হলে, Sup S = কত?",
+   "options": {
+    "ক": "-2",
+    "খ": "-3",
+    "গ": "2",
+    "ঘ": "3"
+   },
+   "answer": "ঘ",
+   "explanation": "$x-x^{2}+6>0$\nবা, $x^{2}-x-6<0$\nবা, $(x+2)(x-3)<0$\nবা, $-2<x<3$\n∴Sup S = 3",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0006",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left\\{ 1,\\frac{1}{2},\\frac{1}{3},....\\frac{1}{n},...\\right\\}$ সেটের একটি নিম্নসীমা-",
+   "options": {
+    "ক": "$\\frac{1}{n}$",
+    "খ": "0",
+    "গ": "2",
+    "ঘ": "1"
+   },
+   "answer": "খ",
+   "explanation": "$n\\to\\infty$ হলে, $\\frac{1}{n}\\to0$\n∴Sup = 1 এবং Infi = 0.",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0007",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x^{2}+2x-3<0$ অসমতাটির সমাধান নিচের কোনটি?",
+   "options": {
+    "ক": "$1<x<3$",
+    "খ": "$x<-3$ বা $x>1$",
+    "গ": "$-1<x<3$",
+    "ঘ": "$-3<x<1$"
+   },
+   "answer": "ঘ",
+   "explanation": "$x^{2}+2x-3<0$\nবা, $(x+3)(x-1)<0$\nবা, $-3<x<1$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0008",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "$Z\\subset N$",
+    "খ": "$N\\subset R$",
+    "গ": "$Q\\cap Q'=R$",
+    "ঘ": "$Q\\cap Q'=\\phi$"
+   },
+   "answer": "খ",
+   "explanation": "আমরা জানি, বাস্তব সংখ্যার সেট $R$ এবং স্বাভাবিক সংখ্যার সেট $N$ $\\therefore N\\subset R$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0009",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "[[img:data/media/hsc-hm2/mcq-c1-10.png]]\nউপরোক্ত সরলরেখার সমীকরণটির পরমমানে প্রকাশ কোনটি?",
+   "options": {
+    "ক": "$\\left| x-1\\right| <4$",
+    "খ": "$\\left| x+4\\right| <-1$",
+    "গ": "$\\left| x-\\frac{3}{2}\\right| <\\frac{5}{2}$",
+    "ঘ": "$\\left| x-\\frac{3}{2}\\right| >\\frac{5}{2}$"
+   },
+   "answer": "গ",
+   "explanation": "সংখ্যারেখা হতে, $-1<x<4$\nবা, $-1-\\frac{3}{2}<x-\\frac{3}{2}<4-\\frac{3}{2}$\nবা, $-\\frac{5}{2}<x-\\frac{3}{2}<\\frac{5}{2}$\n∴$\\left| x-\\frac{3}{2}\\right| <\\frac{5}{2}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0010",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$-7<x+3<5$ কে পরম মানের সাহায্যে প্রকাশ কর:",
+   "options": {
+    "ক": "$\\left| x+2\\right| <4$",
+    "খ": "$\\left| x+2\\right| <6$",
+    "গ": "$\\left| x+3\\right| <6$",
+    "ঘ": "$\\left| x+1\\right| <3$"
+   },
+   "answer": "খ",
+   "explanation": "$-7<x+3<5$ বা, $-6<x+4<6$\nবা, $\\left| x+4\\right| <6$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0011",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$S=\\left\\{ \\frac{1}{3},\\frac{1}{9},\\frac{1}{27},\\frac{1}{81},.......\\right\\}$ এর সুপ্রিমাম কত?",
+   "options": {
+    "ক": "$0$",
+    "খ": "$\\frac{1}{81}$",
+    "গ": "$\\frac{1}{3}$",
+    "ঘ": "$\\propto$"
+   },
+   "answer": "গ",
+   "explanation": "$\\left\\{ \\frac{1}{3},\\frac{1}{9},\\frac{1}{27},.......\\frac{1}{3^{n}}\\right\\}$\n$n\\to\\infty$ হলে, $\\frac{1}{3^{n}}\\to0$\n∴Sup = $\\frac{1}{3}$, Infi = 0.",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0012",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বাস্তব সংখ্যার স্বীকার্যের ক্ষেত্রে সংযোগ বিধির উদাহরণ কোনটি?",
+   "options": {
+    "ক": "2+3=3+2",
+    "খ": "(2+3)+4 = 2+(3+4)",
+    "গ": "2+0=2",
+    "ঘ": "2(3+4)=2.3+2.4"
+   },
+   "answer": "খ",
+   "explanation": "বাস্তব সংখ্যার স্বীকার্যের সংযোগ বিধি: $a,b,c\\in R$ হলে, $(a+b)+c=a+(b+c)$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0013",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| x-1\\right| \\le1$ অসমতার সমাধান সেট কোনটি?",
+   "options": {
+    "ক": "[–1, 1]",
+    "খ": "[0, 2]",
+    "গ": "(0, 2]",
+    "ঘ": "(–1, 1]"
+   },
+   "answer": "খ",
+   "explanation": "$\\left| x-1\\right| \\le1$\nবা, $-1\\le x-1\\le1$\nবা, $-1+1\\le x-1+1\\le1+1$\nবা, $0\\le x\\le2$\n∴সমাধান সেট, $S=[0,2]$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0014",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| 2x-7\\right| \\le3$ হলে নিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "$-7\\le x\\le-3$",
+    "খ": "$-5\\le x\\le-2$",
+    "গ": "$2\\le x\\le5$",
+    "ঘ": "$3\\le x\\le7$"
+   },
+   "answer": "গ",
+   "explanation": "$\\left| 2x-7\\right| \\le3$\nবা, $-3\\le2x-7\\le3$\nবা, $-3+7\\le2x-7+7\\le3+7$\nবা, $4\\le2x\\le10$\n∴$2\\le x\\le5$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0015",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$-3\\le2x\\le8$ এর সমাধানে পূর্ণসংখ্যা কয়টি?",
+   "options": {
+    "ক": "3",
+    "খ": "4",
+    "গ": "5",
+    "ঘ": "6"
+   },
+   "answer": "গ",
+   "explanation": "$-3\\le2x<8$\nবা, $-\\frac{3}{2}\\le\\frac{2x}{2}<\\frac{8}{2}$\n∴$-\\frac{3}{2}\\le x<4$\n∴ব্যবধির পূর্ণসংখ্যাগুলো হলো –1, 0, 1, 2, 3 অর্থাৎ 5টি।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0016",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "a ও b ধনাত্মক বাস্তব সংখ্যা হলে, নিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "$\\left| a-b\\right| >\\left| a\\right| +\\left| b\\right|$",
+    "খ": "$\\left| a+b\\right| <\\left| a\\right| +\\left| b\\right|$",
+    "গ": "$\\left| a+b\\right| =\\left| a\\right| +\\left| b\\right|$",
+    "ঘ": "$\\left| a-b\\right| =\\left| a\\right| +\\left| b\\right|$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0017",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$[1,3)$ ব্যবধির অসমতা রূপ নিচের কোনটি?",
+   "options": {
+    "ক": "$1<x<3$",
+    "খ": "$1\\le x<3$",
+    "গ": "$1<x\\le3$",
+    "ঘ": "$1\\le x\\le3$"
+   },
+   "answer": "খ",
+   "explanation": "$[1,3)$ ব্যবধির নিম্নসীমা 1 যা বন্ধ এবং উচ্চসীমা 3 যা খোলা।\n∴$[1,3)=1\\le x<3$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0018",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$a=3,\\;b=-7$ এবং $c=-9$ হলে $\\left| \\left| a-b\\right| -c\\right|$ এর মান কোনটি?",
+   "options": {
+    "ক": "১",
+    "খ": "৫",
+    "গ": "১৩",
+    "ঘ": "১৯"
+   },
+   "answer": "ঘ",
+   "explanation": "$\\left| \\left| a-b\\right| -c\\right|$= $\\left| \\left| 3+7\\right| +9\\right| =\\left| 10+9\\right| =\\left| 19\\right| =19$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0019",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "$N\\subset Z\\subset Q\\subset C\\subset R$",
+    "খ": "$N\\subset Q\\subset Z\\subset R\\subset C$",
+    "গ": "$N\\subset Z\\subset Q\\subset R\\subset C$",
+    "ঘ": "$N\\subset Q\\subset Z\\subset C\\subset R$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0020",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| 2x-1\\right|$ এর ক্ষেত্রে কোনটি সঠিক?",
+   "options": {
+    "ক": "$1-2x$ যখন $x<\\frac{1}{2}$",
+    "খ": "$2x-1$ যখন $x<\\frac{1}{2}$",
+    "গ": "$1+2x$ যখন $x>\\frac{1}{2}$",
+    "ঘ": "$2x+1$ যখন $x<\\frac{1}{2}$"
+   },
+   "answer": "ক",
+   "explanation": "$\\left| 2x+1\\right| =\\begin{cases}2x-1;\\quad \\text{ যখন }2x-1>0\\text{ } \\\\ \\text{ বা, }2x-1;\\;\\text{ যখন }x>\\frac{1}{2};\\;\\text{ অপশনে নেই } \\\\ 0\\quad ;\\;\\text{ যখন }2x-1=0 \\\\ \\text{ বা, }0\\quad \\text{ যখন }x=\\frac{1}{2};\\;\\text{ অপশনে নেই } \\\\ -(2x-1);\\;\\;\\text{ যখন }2x-1<0 \\\\ \\text{ বা, }1-2x\\text{ ; যখন }x<\\frac{1}{2};\\;\\text{ অপশনে নেই }\\end{cases}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0021",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি মূলদ সংখ্যা?",
+   "options": {
+    "ক": "$\\pi$",
+    "খ": "$e$",
+    "গ": "$\\frac{1}{\\sqrt{5}}$",
+    "ঘ": "$\\frac{\\sqrt{5}}{\\sqrt{125}}$"
+   },
+   "answer": "ঘ",
+   "explanation": "$\\frac{\\sqrt{5}}{\\sqrt{125}}=\\frac{\\sqrt{5}}{\\sqrt{5^{2}\\times5}}=\\frac{\\sqrt{5}}{5\\sqrt{5}}=\\frac{1}{5}$; যাহা মূলদ।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0022",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোন সম্পর্কটি সঠিক?",
+   "options": {
+    "ক": "$Z\\subset N$",
+    "খ": "$Q\\subset N$",
+    "গ": "$Q\\subset Z$",
+    "ঘ": "$Q\\subset R$"
+   },
+   "answer": "ঘ",
+   "explanation": "জানা আছে, মূলদ সংখ্যা Q, অমূলদ সংখ্যা $Q'$ এবং বাস্তব সংখ্যা R। $\\therefore Q\\cup Q'\\subset R$ হওয়ায় $Q\\subset R$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0023",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোন অসমতাটি (1, 1) বিন্দুতে সত্য?",
+   "options": {
+    "ক": "$x+y>0$",
+    "খ": "$x>1$",
+    "গ": "$x+y>3$",
+    "ঘ": "$y\\ge2x$"
+   },
+   "answer": "ক",
+   "explanation": "(1,1) বিন্দুতে, $x+y=1+1=2>0$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0024",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| 2x-7\\right| >5$ অসমতাটি বাস্তব সংখ্যার সমাধান কি?",
+   "options": {
+    "ক": "$x<1$",
+    "খ": "$x>6$",
+    "গ": "$x>6$ অথবা $x<1$",
+    "ঘ": "$x>6$ এবং $x<1$"
+   },
+   "answer": "গ",
+   "explanation": "$(2x-7)$ অঋণাত্মক হলে, $2x-7>5$\nবা, $2x>5+7$\nবা, $2x>12$\nবা, $x>\\frac{12}{2}$\n$\\therefore x=6$\nআবার, $(2x-7)$ ঋণাত্মক হলে, $-(2x-7)>5$\nবা, $2x-7<-5$\nবা, $2x<-5+7$\nবা, $2x<2$\nবা, $x<\\frac{2}{2}$\nবা, $x<1$\nনির্ণেয় সমাধান: $x>6$ অথবা $x<1$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0025",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| x-3\\right| \\le1$ অসমতার সমাধান কোনটি?",
+   "options": {
+    "ক": "$-4\\le x\\le4$",
+    "খ": "$-4<x<4$",
+    "গ": "$2<x<4$",
+    "ঘ": "$2\\le x\\le4$"
+   },
+   "answer": "ঘ",
+   "explanation": "$\\left| x-3\\right| \\le1$\nবা, $-1\\le x-3\\le1$\nবা, $-1+3\\le x-3+3\\le1+3$\nবা, $2\\le x\\le4$\nনির্ণেয় সমাধান: $2\\le x\\le4$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0026",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left\\{ \\frac{1}{2},\\;\\frac{1}{4},\\;\\frac{1}{6},\\;\\frac{1}{8},\\;..........\\right\\}$ এর ইনফিমাম কত?",
+   "options": {
+    "ক": "0",
+    "খ": "$\\frac{1}{8}$",
+    "গ": "$\\frac{1}{2}$",
+    "ঘ": "$\\infty$"
+   },
+   "answer": "ক",
+   "explanation": "এখানে, $\\left\\{ \\frac{1}{2},\\;\\frac{1}{4},\\;\\frac{1}{6},\\;\\frac{1}{8},\\quad \\right\\} =$\n$\\left\\{ \\frac{1}{2},\\frac{1}{4},\\frac{1}{6},\\frac{1}{8},\\frac{1}{10},\\frac{1}{12},.....,0\\right\\}$\n∴ইনফিমাম = 0",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0027",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(2x-5)^{2}\\le0$ এর সমাধান কোনটি?",
+   "options": {
+    "ক": "$x=2.5$",
+    "খ": "$x\\le2.5$",
+    "গ": "$x\\ge2.5$",
+    "ঘ": "$0\\le x\\le2.5$"
+   },
+   "answer": "ক",
+   "explanation": "$x=2.5$ হলে, $(2x-5)^{2}=(2\\times2.5-5)^{2}=0$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0028",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$ax-b>0$ এর সমাধান-\ni. $\\left[ \\frac{b}{a},\\;\\infty\\right) ;$ যখন $a\\ge0$\nii. $\\left( -\\infty,\\frac{b}{a}\\right)$; যখন $a<0$\niii.কোনো সমাধান নেই, যখন a=0\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0029",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বাস্তব সংখ্যার সেট-\ni. বিনিময় বিধি মানে\nii. সংযোজন বিধি মানে\niii.বণ্টন বিধি মানে\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0030",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বাস্তব সংখ্যার ক্ষেত্রে-\ni. $\\left| x\\right| =x$; যখন $x>0$\nii. $\\left| x\\right| =-x$; যখন $x<0$\niii. $\\left| x+y\\right| \\ge\\left| x\\right| +\\left| y\\right|$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0031",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "পূর্ণসংখ্যার সেট Z আবদ্ধ-\ni. যোগের ক্ষেত্রে\nii. বিয়োগের ক্ষেত্রে\niii.গুণের ক্ষেত্রে\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i",
+    "খ": "i ও ii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0032",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$p$ ও $q$ দুইটি বাস্তব সংখ্যার ক্ষেত্রে—\ni. $\\left| p+q\\right| \\le\\left| p\\right| +\\left| q\\right|$\nii. $\\left| pq\\right| =\\left| p\\right| \\left| q\\right|$\niii.$\\left| p-q\\right| \\le\\left| \\left| p\\right| -\\left| q\\right| \\right|$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0033",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "i. $N=\\{1,2,3,4.......\\}$\nii. $Z=\\{-3,-2,-1,0,1,2,3.......\\}$\niii.$Q=\\{\\pi,1,e,..........\\}$\nউপরের তথ্যের আলোকে নিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0034",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "স্বাভাবিক সংখ্যার সেট N আবদ্ধ—\ni. যোগের ক্ষেত্রে\nii. বিয়োগের ক্ষেত্রে\niii.গুণের ক্ষেত্রে\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0035",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$a,b\\in R$ হলে নিচের কোনটি সঠিক নয়?",
+   "options": {
+    "ক": "$\\left| a+b\\right| \\le\\left| a\\right| +\\left| b\\right|$",
+    "খ": "$\\left| a-b\\right| \\le\\left| a\\right| +\\left| b\\right|$",
+    "গ": "$\\left| a-b\\right| \\ge\\left| \\left| a\\right| -\\left| b\\right| \\right|$",
+    "ঘ": "$\\left| a-b\\right| \\le\\left| \\left| a\\right| -\\left| b\\right| \\right|$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0036",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| 3x+2\\right|$ এর ক্ষেত্রে কোনটি সঠিক?",
+   "options": {
+    "ক": "$3x+2;$ যখন $x\\ge-\\frac{2}{3}$",
+    "খ": "$-3x+2;$ যখন $x<\\frac{2}{3}$",
+    "গ": "$3x+2;$ যখন $x<-\\frac{2}{3}$",
+    "ঘ": "$-3x-2;$ যখন $x\\ge-\\frac{2}{3}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0037",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$a,\\;b\\;\\in R,\\;(a+b).1=a.1+b.1$, বাস্তব সংখ্যার কোন বিধি নির্দেশ করে—",
+   "options": {
+    "ক": "সংযোজন যোগ্যতা",
+    "খ": "বণ্টন যোগ্যতা",
+    "গ": "গুণের অভেদকের অস্তিত্বশীলতা",
+    "ঘ": "যোগের অভেদকের অস্তিত্বশীলতা"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0038",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$R,\\;N,\\;Z,\\;Q$ সেটগুলোর ক্ষেত্রে নিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "$R\\subset N\\subset Z\\subset Q$",
+    "খ": "$N\\subset R\\subset Z\\subset Q$",
+    "গ": "$N\\subset Z\\subset Q\\subset R$",
+    "ঘ": "$Q\\subset Z\\subset N\\subset R$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0039",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| x^{2}+1\\right| \\le10$ এর সমাধান কোনটি?",
+   "options": {
+    "ক": "$-3\\le x\\le3$",
+    "খ": "$-3\\le x<3$",
+    "গ": "$-3<x\\le3$",
+    "ঘ": "$-3<x<3$"
+   },
+   "answer": "ক",
+   "explanation": "$\\left| x^{2}+1\\right| \\le10$\nবা, $-10\\le x^{2}+1\\le10$\nবা, $-11\\le x^{2}\\le9$\n∴$-3\\le x\\le3$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0040",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "স্বাভাবিক সংখ্যার সেটকে N, পূর্ণসংখ্যার সেটকে Z, মূলদ সংখ্যার সেটকে Q, অমূলদ সংখ্যার সেটকে Q′, বাস্তব সংখ্যার সেটকে R এবং জটিল সংখ্যার সেটকে C দ্বারা সূচিত করা হলে—",
+   "options": {
+    "ক": "$N\\subset Z\\subset Q\\subset R\\subset C$",
+    "খ": "$N\\subset Z\\subset Q\\subset C\\subset R$",
+    "গ": "$N\\subset Z\\subset Q'\\subset R\\subset C$",
+    "ঘ": "$N\\subset Z\\subset Q'\\subset C\\subset R$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0041",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি মূলদ সংখ্যা?",
+   "options": {
+    "ক": "$\\pi$",
+    "খ": "$\\sqrt{2}$",
+    "গ": "2.5264.......",
+    "ঘ": "2.1212......"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0042",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| 3x+2\\right| =\\left| 5x+4\\right|$ এর সমাধান নিচের কোনটি হবে?",
+   "options": {
+    "ক": "$-1,-\\frac{3}{4}$",
+    "খ": "$1,-\\frac{3}{4}$",
+    "গ": "$1,\\frac{3}{4}$",
+    "ঘ": "$-1,\\frac{3}{4}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0043",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$-2<x-1<6$ নিচের কোনটি?",
+   "options": {
+    "ক": "$\\left| x\\right| <7$",
+    "খ": "$-1<\\left| x\\right|$",
+    "গ": "$\\left| x-3\\right| <4$",
+    "ঘ": "$\\left| x-4\\right| <3$"
+   },
+   "answer": "খ",
+   "explanation": "$-2<x-1<6$\nবা, $-2-2<x-1-2<6-2$\nবা, $-4<x-3<4$\n$\\therefore\\left| x-3\\right| <4$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0044",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$-3\\le2x<8$ এর সমাধানে পূর্ণসংখ্যা কয়টি?",
+   "options": {
+    "ক": "5",
+    "খ": "6",
+    "গ": "7",
+    "ঘ": "8"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0045",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| 2x+4\\right| \\le6$ অসমতাটির সমাধান-",
+   "options": {
+    "ক": "$-10<x<2$",
+    "খ": "$-5\\le x\\le2$",
+    "গ": "$-5\\le x\\le1$",
+    "ঘ": "$2<x\\le5$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0046",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$B=\\left\\{ 1,\\frac{1}{2},\\frac{1}{3},...\\;\\;...\\;\\;...\\right\\}$ হলে, Sup B কোনটি?",
+   "options": {
+    "ক": "0",
+    "খ": "1",
+    "গ": "2",
+    "ঘ": "–1"
+   },
+   "answer": "খ",
+   "explanation": "সেটের প্রতি উপাদান 0 এর দিকে ধাবিত। সেটের সর্বোচ্চ উপাদান 1. ∴ Sup B = 1",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0047",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| 3x+2\\right| <8$ কে পরমমান চিহ্ন ব্যতীত প্রকাশ করেলে অসমতা হবে-",
+   "options": {
+    "ক": "$-\\frac{10}{3}<x<2$",
+    "খ": "$-10<x<6$",
+    "গ": "$-\\frac{8}{3}<x<6$",
+    "ঘ": "$-5<x<2$"
+   },
+   "answer": "ক",
+   "explanation": "$-8<3x+2<8$\nবা, $-8-2<3x<8-2$\nবা, $-10<3x<6$\n∴$-\\frac{10}{3}<x<2$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0048",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$7x-x^{2}-12>0$ অসমতাটির সমাধান নিচের কোনটি?",
+   "options": {
+    "ক": "$x>-4$ এবং $x<3$",
+    "খ": "$x<3$ অথবা $x>4$",
+    "গ": "$3<x<4$",
+    "ঘ": "$-3<x<4$"
+   },
+   "answer": "গ",
+   "explanation": "$7x-x^{2}-12>0$\nবা, $x^{2}-7x+12<0$\nবা, $(x-3)(x-4)<0$\n∴$3<x<4$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0049",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$A=\\left\\{ 1,\\frac{1}{2},\\frac{1}{3},\\frac{1}{4},.......\\right\\}$ সেটের নিম্নসীমা হলো-",
+   "options": {
+    "ক": "0",
+    "খ": "1",
+    "গ": "নির্ণয়যোগ্য নয়",
+    "ঘ": "$\\frac{1}{2}$"
+   },
+   "answer": "ক",
+   "explanation": "সাধারণ পদ = $\\frac{1}{n}$, $n\\to\\propto$ হলে $\\frac{1}{n}\\to0$\n∴নিম্নসীমা = ০",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0050",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| x+1\\right| +\\left| x+3\\right| <5$ হলে, $x=?$",
+   "options": {
+    "ক": "$-\\frac{2}{9}<x<1$",
+    "খ": "$-\\frac{9}{2}<x<\\frac{1}{2}$",
+    "গ": "$-\\frac{2}{9}<x<\\frac{2}{9}$",
+    "ঘ": "$-\\frac{9}{2}<x<\\frac{9}{2}$"
+   },
+   "answer": "খ",
+   "explanation": "ধনাত্মক হলে, $x+1+x+3<5$ বা, $x<\\frac{1}{2}$\nঋণাত্মক হলে, $-(x+1)-(x+3)<5$ ∴$x>\\frac{9}{2}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0051",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বাস্তব সংখ্যার স্বীকার্যের ক্ষেত্রে সংযোগ বিধির উদাহরণ কোনটি?",
+   "options": {
+    "ক": "$2+3=3+2$",
+    "খ": "$(2+3)+4=2+(3+4)$",
+    "গ": "$2+0=2$",
+    "ঘ": "$2(3+4)=2.3+2.4$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0052",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| \\frac{x+1}{2}\\right| -2>-3$ অসমতার সমাধান নিচের কোনটি?",
+   "options": {
+    "ক": "$-3<x<-1$",
+    "খ": "$-3<x<0$",
+    "গ": "$-3<x<1$",
+    "ঘ": "$-3<x<2$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0053",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি বীজগণিতীয় সংখ্যা?",
+   "options": {
+    "ক": "$\\in$",
+    "খ": "$\\pi$",
+    "গ": "$i$",
+    "ঘ": "$\\pi i$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0054",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি অমূলদ সংখ্যা?",
+   "options": {
+    "ক": "$\\pi-\\frac{22}{7}$",
+    "খ": "$\\sqrt[3]{1000}$",
+    "গ": "$\\frac{22}{7}$",
+    "ঘ": "$\\sqrt{13689}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0055",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$0<x-1<2$ অসমতার পরমমান চিহ্নে প্রকাশ কোনটি?",
+   "options": {
+    "ক": "$\\left| x-1\\right| <1$",
+    "খ": "$\\left| x-2\\right| <3$",
+    "গ": "$\\left| x-1\\right| <1$",
+    "ঘ": "$\\left| x-1\\right| <3$"
+   },
+   "answer": "ঘ",
+   "explanation": "$0<x-1<2$\nবা, $0-1<x-1-1<2-1$\nবা, $-1<x-2<1$\n$\\therefore\\left| x-2\\right| <1$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0056",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনটি অমূলদ সংখ্যা?",
+   "options": {
+    "ক": "$\\frac{7\\pi}{22}$",
+    "খ": "$\\frac{22}{7}$",
+    "গ": "$0$",
+    "ঘ": "$\\sqrt[3]{1000}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0057",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ব্যবধি কত ধরনের হতে পারে?",
+   "options": {
+    "ক": "1",
+    "খ": "2",
+    "গ": "3",
+    "ঘ": "4"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0058",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনটি সীমিত সেট?",
+   "options": {
+    "ক": "$\\{0,\\pm1,\\pm2,.........\\}$",
+    "খ": "$x\\in N:x^{2}>16$ এবং $x^{3}<400$",
+    "গ": "$\\left\\{ \\frac{p}{q},p,q\\in Z\\;\\;\\text{ এবং }q\\ne0\\right\\}$",
+    "ঘ": "$\\{x:x\\in R,\\;\\;x<1\\;\\;\\text{ বা }x>2\\text{ }\\}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0059",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$-3\\le x\\le5$ কে পরমমান চিহ্নের সাহায্যে প্রকাশ করলে নিচের কোনটি পাওয়া যায়?",
+   "options": {
+    "ক": "$\\left| x+1\\right| \\le4$",
+    "খ": "$\\left| x-1\\right| \\le4$",
+    "গ": "$\\left| x+1\\right| \\ge4$",
+    "ঘ": "$\\left| x-1\\right| \\ge4$"
+   },
+   "answer": "খ",
+   "explanation": "$-3\\le x\\le5\\Rightarrow-3-1\\le x-1\\le5-1$\n$\\therefore\\left| x-1\\right| \\le4$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0060",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি অমূলদ সংখ্যা নয়?",
+   "options": {
+    "ক": "$\\pi$",
+    "খ": "$\\sqrt{2}$",
+    "গ": "$\\sqrt{5}$",
+    "ঘ": "$0.\\dot{2}\\dot{5}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0061",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বাস্তব সংখ্যার সেট $S=\\{x:x^{2}-x-6<0\\}$ এর বৃহত্তম নিম্নসীমা কোনটি?",
+   "options": {
+    "ক": "–1",
+    "খ": "–2",
+    "গ": "3",
+    "ঘ": "4"
+   },
+   "answer": "খ",
+   "explanation": "$x^{2}-x-6<0$\nবা, $x^{2}-3x+2x-6<0$\nবা, $(x-3)(x+2)<0$\n∴$-2<x<3$\n∴বৃহত্তম নিম্নসীমা = –2",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0062",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি মূলদ সংখ্যা?",
+   "options": {
+    "ক": "$\\sqrt{2}\\times\\sqrt{8}$",
+    "খ": "$\\sqrt{3}\\times\\sqrt{13}$",
+    "গ": "$\\sqrt{5}\\times\\sqrt{6}$",
+    "ঘ": "$\\sqrt{4}\\times\\sqrt{7}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0063",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$3x-2>2x-1$ এর সমাধান সেট কোনটি?",
+   "options": {
+    "ক": "$\\left[ 1,\\infty\\right)$",
+    "খ": "$(1,\\infty)$",
+    "গ": "$\\left[ \\frac{3}{2},\\infty\\right)$",
+    "ঘ": "$(-\\infty,\\;\\infty)$"
+   },
+   "answer": "খ",
+   "explanation": "$3x-2>2x-1$\nবা, $3x-2x>-1+2$\nবা, $x>1$\n∴সমাধান সেট, $S=(1,\\;\\infty)$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0064",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| 7-3x\\right| \\le5$ অসমতাটির সমাধান কোনটি?",
+   "options": {
+    "ক": "$-\\frac{5}{3}\\le x\\le\\frac{7}{3}$",
+    "খ": "$\\frac{2}{3}\\le x\\le4$",
+    "গ": "$x\\le-\\frac{5}{3}$",
+    "ঘ": "$x\\le-\\frac{7}{3}$ অথবা $x\\le-\\frac{5}{3}$"
+   },
+   "answer": "খ",
+   "explanation": "$\\left| 7-3x\\right| \\le5$\nবা, $-5\\le7-3x\\le5$\nবা, $-5-7\\le7-3x-7\\le5-7$\nবা, $-12\\le-3x\\le-2$\nবা, $4\\ge x\\ge\\frac{2}{3}$\n∴$\\frac{2}{3}\\le x\\le4$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0065",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি $S=\\{x\\in N:4\\le x^{2}\\le81\\}$ হয় তবে Sup S এর মান কত?",
+   "options": {
+    "ক": "2",
+    "খ": "4",
+    "গ": "9",
+    "ঘ": "81"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0066",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "অমূলদ সংখ্যা কোনটি?",
+   "options": {
+    "ক": "$\\sqrt{-2}$",
+    "খ": "$2+\\sqrt{-3}$",
+    "গ": "$\\pi$",
+    "ঘ": "$\\sqrt{9}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0067",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x^{2}\\le25$ এর সমাধান—",
+   "options": {
+    "ক": "$-5<x<5$",
+    "খ": "$-5\\le x<5$",
+    "গ": "$-5<x\\le5$",
+    "ঘ": "$-5\\le x\\le5$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0068",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$y>0$ এবং $4x-3y>1$ অসমতাগুলোর সমাধান সেট কোন চতুর্ভাগে অবস্থিত?",
+   "options": {
+    "ক": "১ম",
+    "খ": "২য়",
+    "গ": "৩য়",
+    "ঘ": "৪র্থ"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0069",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বাস্তব সংখ্যায় $-4<x-3<4$ অসমতাটির সমাধান নিচের কোনটি?",
+   "options": {
+    "ক": "$\\{x:-1<x<7\\}$",
+    "খ": "$\\{x:-1\\le x\\le7\\}$",
+    "গ": "$\\{x:-1<x<3\\}\\cap\\{x:3<x<7\\}$",
+    "ঘ": "$\\{x:-1<x<3\\}\\cup\\{x:3<x<7\\}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0070",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| x-3\\right| =8$ হলে $x$ এর মান কোনগুলো?",
+   "options": {
+    "ক": "11, 5",
+    "খ": "11, –5",
+    "গ": "–11, –5",
+    "ঘ": "–11, 5"
+   },
+   "answer": "খ",
+   "explanation": "$(x-3)$ অঋণাত্মক হলে,\n$x-3=8$ বা, $x=8+3$ বা, $x=11$\nআবার, $(x-3)$ ঋণাত্মক হলে, $-(x-3)=8$\nবা, $x-3=-8$\nবা, $x=-8+3$\nবা, $x=-5$\n$\\therefore x$ এর মান 11, –5",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0071",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| 3x+2\\right| <7$ এর সমাধান কোনটি?",
+   "options": {
+    "ক": "$-3<x<\\frac{5}{3}$",
+    "খ": "$-3<x<\\frac{7}{3}$",
+    "গ": "$3<x<4$",
+    "ঘ": "$-3<x<3$"
+   },
+   "answer": "ক",
+   "explanation": "$\\left| 3x+2\\right| <7$\nবা, $-7<3x+2<7$\nবা, $-7-2<3x+2-2<7-2$\nবা, $-9<3x<5$\nবা, $-3<x<\\frac{5}{3}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0072",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| 5-2x\\right| \\le4$ অসমতাটির সমাধান কোনটি?",
+   "options": {
+    "ক": "$-1\\le x\\le9$",
+    "খ": "$\\frac{1}{2}\\le x\\le\\frac{9}{2}$",
+    "গ": "$x\\le\\frac{1}{2}$ অথবা $x\\ge\\frac{9}{2}$",
+    "ঘ": "$\\frac{1}{2}<x<\\frac{9}{2}$"
+   },
+   "answer": "খ",
+   "explanation": "এখানে, $\\left|5-2x\\right|\\le4$\nবা, $-4\\le5-2x\\le4$\nবা, $-4-5\\le5-2x-5\\le4-5$\nবা, $-9\\le-2x\\le-1$\nবা, $\\frac{9}{2}\\ge x\\ge\\frac{1}{2}$\n∴$\\frac{1}{2}\\le x\\le\\frac{9}{2}$\n∴অসমতাটির সমাধান: $\\frac{1}{2}\\le x\\le\\frac{9}{2}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0073",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$-8<3x<6$ পরমমান চিহ্ন সহকারে প্রকাশ করলে অসমতাটি নিচের কোনটি হবে?",
+   "options": {
+    "ক": "$\\left| 3x+2\\right| <6$",
+    "খ": "$\\left| 3x+1\\right| <7$",
+    "গ": "$\\left| 3x-1\\right| <7$",
+    "ঘ": "$\\left| 3x-1\\right| <8$"
+   },
+   "answer": "খ",
+   "explanation": "এখানে, $-8<3x<6$\nবা, $-8+1<3x+1<6+1$\nবা, $-7<3x+1<7$\n∴$\\left| 3x+1\\right| <7$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0074",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x+y\\le8,\\;\\;x+y\\ge2,\\;\\;x,\\;\\;y\\;\\ge0$ শর্তাধীনে $2x+y$ এর সর্বনিম্ন মান কত?",
+   "options": {
+    "ক": "0",
+    "খ": "2",
+    "গ": "4",
+    "ঘ": "16"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0075",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$-2\\le x<2$ অসমতাটির ব্যবধিরূপ কোনটি?",
+   "options": {
+    "ক": "$(-2,2)$",
+    "খ": "$(-2,2]$",
+    "গ": "$[-2,2)$",
+    "ঘ": "$[-2,2]$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0076",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$13+\\left| -1-4\\right| -3-\\left| 8\\right|$ এর মান কোনটি?",
+   "options": {
+    "ক": "7",
+    "খ": "9",
+    "গ": "13",
+    "ঘ": "23"
+   },
+   "answer": "ক",
+   "explanation": "$13+\\left| -1-4\\right| -3-\\left| 8\\right| =13+5-3-8$\n$=18-11=7$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0077",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$A=\\left\\{ \\frac{n+1}{n},n\\in N\\right\\}$ এর সুপ্রিমাম কত?",
+   "options": {
+    "ক": "0",
+    "খ": "1",
+    "গ": "2",
+    "ঘ": "3"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0078",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| x-2\\right| <5$ এর পরমমান চিহ্ন ব্যতীত নিচের কোনটি?",
+   "options": {
+    "ক": "$-5<x<5$",
+    "খ": "$-3<x<5$",
+    "গ": "$-3<x<7$",
+    "ঘ": "$-5<x<7$"
+   },
+   "answer": "গ",
+   "explanation": "এখানে, $\\left| x-2\\right| <5$\nবা, $-5<x-2<5$\nবা, $-5+2<x-2+2<5+2$\n$\\therefore-3<x<7$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0079",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x$ এর কোন বাস্তব মানের জন্য $6+5x-x^{2}>0$?",
+   "options": {
+    "ক": "$2<x<6$",
+    "খ": "$-1<x<6$",
+    "গ": "$-6<x<1$",
+    "ঘ": "$0<x<6$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0080",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি মূলদ সংখ্যা?",
+   "options": {
+    "ক": "$\\frac{1}{\\sqrt{2}}$",
+    "খ": "$\\frac{\\sqrt{2}}{\\sqrt{8}}$",
+    "গ": "$\\pi$",
+    "ঘ": "$e$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0081",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ব্যবধি $[5,\\;7)\\cup(7,10]$ এর অসমতারূপ কোনটি?",
+   "options": {
+    "ক": "$\\{x\\in R:5<x<10\\}$",
+    "খ": "$\\{x\\in R:5\\le x\\le10\\}$",
+    "গ": "$\\{x\\in R:5<x<10,\\;x\\ne7\\}$",
+    "ঘ": "$\\{x\\in R:5\\le x\\le10,\\;x\\ne7\\}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0082",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x$ এর মান ঋণাত্মক হলে $3<\\left| x\\right| <5$ এর সমাধান হবে—",
+   "options": {
+    "ক": "$5<x<3$",
+    "খ": "$-3<x<-5$",
+    "গ": "$-5<x<-3$",
+    "ঘ": "$3<x<5$"
+   },
+   "answer": "গ",
+   "explanation": "$x$ ঋণাত্মক হলে, $3<-x<5$\nবা, $-3>x>-5$\n∴$-5<x<-3$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0083",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| 2x+5\\right| <1$ এর সমাধান সেট কোনটি?",
+   "options": {
+    "ক": "$-3<x<-2$",
+    "খ": "$-2<x<-3$",
+    "গ": "$2<x<3$",
+    "ঘ": "$x<-3$ অথবা $x>-2$"
+   },
+   "answer": "ক",
+   "explanation": "এখানে, $\\left| 2x+5\\right| <1$\nবা, $-1<2x+5<1$\nবা, $-1-5<2x+5-5<1-5$\nবা, $-6<2x<-4$\nবা, $-3<x<-2$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0084",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি অমূলদ সংখ্যা?",
+   "options": {
+    "ক": "$\\sqrt{4}$",
+    "খ": "$1.333.......$",
+    "গ": "$e$",
+    "ঘ": "$-\\frac{2}{3}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0085",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| 1-x\\right| <1$ এর সমাধান সেট কোনটি?",
+   "options": {
+    "ক": "$(-2,0)$",
+    "খ": "$[-2,0]$",
+    "গ": "$(0,2)$",
+    "ঘ": "$[0,2]$"
+   },
+   "answer": "গ",
+   "explanation": "এখানে, $\\left| 1-x\\right| <1$\nবা, $-1<1-x<1$\nবা, $-1-1<1-x-1<1-1$\nবা, $-2<-x<0$\nবা, $2>x>0$\nবা, $0<x<2$\n$\\therefore x\\in(0,2)$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0086",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$5x-x^{2}-6>0$ হলে—",
+   "options": {
+    "ক": "$x<2$",
+    "খ": "$2>x>3$",
+    "গ": "$2<x<3$",
+    "ঘ": "$x>3,\\;\\;x<2$"
+   },
+   "answer": "গ",
+   "explanation": "এখানে, $5x-x^{2}-6>0$\nবা, $x^{2}-5x+6<0$\nবা, $x^{2}-2x-3x+6<0$\nবা, $x(x-2)-3(x-2)<0$\nবা, $(x-2)(x-3)<0$\nঅসমতাটি সত্য হবে যদি $(x-2)$ ও $(x-3)$ এর একটি ধনাত্মক ও অপরটি ঋণাত্মক হয়। অর্থাৎ $2<x<3$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0087",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x$ ও $y$ সহমৌলিক এবং $\\frac{x}{y}\\in N$ হলে $y$ এর মান—",
+   "options": {
+    "ক": "1",
+    "খ": "0",
+    "গ": "2",
+    "ঘ": "3"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0088",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| x\\right| \\ge3$ অসমতার সমাধান হবে—",
+   "options": {
+    "ক": "$(-\\propto,-3]\\cup[3,\\propto)$",
+    "খ": "$[-\\propto,-3)\\cup(3,\\propto)$",
+    "গ": "$(-\\propto,-3)\\cap[3,\\propto]$",
+    "ঘ": "$(-\\propto,-3)\\cap(3,\\propto)$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0089",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$a<b$ হলে, নিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "$ac<bc$ যখন $c>0$",
+    "খ": "$ac>bc$ যখন $c>0$",
+    "গ": "$ab<bc$ যখন $c<0$",
+    "ঘ": "$ac>bc$ যখন $c=0$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0090",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x+y\\le2$ ও $3x-4y\\ge12$ অসমতাযুগলের সমাধান সেটে কোন বিন্দুটি অন্তর্ভুক্ত?",
+   "options": {
+    "ক": "$(1,-3)$",
+    "খ": "$(0,0)$",
+    "গ": "$(2,1)$",
+    "ঘ": "$(4,-1)$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0091",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$a,b\\in R$ হলে, নিচের কোনটি সত্য?",
+   "options": {
+    "ক": "$\\left| a-b\\right| \\le\\left| a\\right| +\\left| b\\right|$",
+    "খ": "$\\left| a-b\\right| \\ge\\left| a\\right| +\\left| b\\right|$",
+    "গ": "$\\left| a-b\\right| \\le\\left| a\\right| -\\left| b\\right|$",
+    "ঘ": "$\\left| a-b\\right| >\\left| a\\right| -\\left| b\\right|$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0092",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(x+2)(x+3)\\ge0$ এর সমাধান কোনটি?",
+   "options": {
+    "ক": "$-3\\le x\\le-2$",
+    "খ": "$x\\ge-3$ or $x\\le-2$",
+    "গ": "$x\\le-3$ or $x\\ge-2$",
+    "ঘ": "$x\\ge-3$ or $x\\ge-2$"
+   },
+   "answer": "গ",
+   "explanation": "$(x+2)(x+3)\\ge0$ সত্য হবে যদি $(x+2)$ ও $(x+3)$ উভয়ই ধনাত্মক অথবা ঋণাত্মক হয়।\n$x\\le-3$ অথবা $x\\ge-2$ হলে, $x+2\\ge0$ এবং $x+3\\ge0$\n∴নির্ণেয় সমাধান: $x\\le-3$ অথবা $x\\ge-2$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0093",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$-3<x<-1$ এর পরমমান নিচের কোনটি?",
+   "options": {
+    "ক": "$\\left| x-2\\right| <1$",
+    "খ": "$\\left| x+2\\right| <1$",
+    "গ": "$\\left| x-2\\right| >1$",
+    "ঘ": "$\\left| x+2\\right| >1$"
+   },
+   "answer": "খ",
+   "explanation": "$-3<x<-1$\nবা, $-3+2<x+2<-1+2$\nবা, $-1<x+2<1$\n$\\therefore\\left| x+2\\right| <1$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0094",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| x\\right| \\le7$ কে অসমতায় প্রকাশ করলে নিচের কোনটি হবে?",
+   "options": {
+    "ক": "$-7\\le x\\le7$",
+    "খ": "$-7\\le\\left| x\\right| \\le7$",
+    "গ": "$-7\\ge x\\ge4$",
+    "ঘ": "$-7\\ge\\left| x\\right| \\ge7$"
+   },
+   "answer": "ক",
+   "explanation": "$\\left| x\\right| \\le7$\n$\\left| x\\right| \\le a$ হলে, $-a\\le x\\le a$ $\\therefore-7\\le x\\le7$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0095",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| x\\right| =\\left| y\\right|$ হলে, নিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "$x=y$",
+    "খ": "$x=-y$",
+    "গ": "$\\frac{x}{y}=\\pm1$",
+    "ঘ": "$\\frac{x}{y}=0$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0096",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| x+3\\right| <2$ এর সমাধান কোনটি?",
+   "options": {
+    "ক": "$-5<x<-1$",
+    "খ": "$-1<x<-1$",
+    "গ": "$-5<3x<-1$",
+    "ঘ": "$-\\frac{2}{5}<x<-1$"
+   },
+   "answer": "ক",
+   "explanation": "$\\left| x+3\\right| <2$\nবা, $-2<x+3<2$\nবা, $-2-3<x+3<2-3$\nবা, $-5<x<-1$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0097",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি অমূলদ সংখ্যা?",
+   "options": {
+    "ক": "3.642",
+    "খ": "3.141414...",
+    "গ": "5.14265397",
+    "ঘ": "5"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0098",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| x+4\\right| >4$ অসমতার সমাধান কোনটি?",
+   "options": {
+    "ক": "$x>0$ অথবা $x<-8$",
+    "খ": "$x<0$ অথবা $x>-4$",
+    "গ": "$-8\\le x\\le0$",
+    "ঘ": "$0\\le x\\le8$"
+   },
+   "answer": "ক",
+   "explanation": "$(x+4)$ অঋণাত্মক হলে, $x+4>4$\nবা, $x>4-4$\nবা, $x>0$\nআবার, $(x+4)$ ঋণাত্মক হলে, $-(x+4)>4$\nবা, $x+4<-4$\nবা $x<-4-4$\nবা, $x<-8$\nনির্ণেয় সমাধান: $x>0$ অথবা $x<-8$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0099",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$e$ ও $\\pi$ এর মধ্যে স্বাভাবিক সংখ্যা কয়টি?",
+   "options": {
+    "ক": "2",
+    "খ": "একটিও না",
+    "গ": "1",
+    "ঘ": "3"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0100",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\sqrt{xy}=\\sqrt{x}.\\sqrt{y}$ সম্পর্কটি কোন শর্তে সম্ভব?",
+   "options": {
+    "ক": "$x>0,\\;y<0$",
+    "খ": "$x<0,\\;y>0$",
+    "গ": "$x>0,\\;y>0$",
+    "ঘ": "$x<0,\\;y<0$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0101",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বাস্তব সংখ্যার স্বীকার্য নয় কোনটি?",
+   "options": {
+    "ক": "আবদ্ধতা",
+    "খ": "অনন্যতা",
+    "গ": "বণ্টনযোগ্যতা",
+    "ঘ": "অনুবন্ধিতা"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0102",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{1}{\\left| 3x-5\\right| }>2$ এর সমাধান নিচের কোনটি?",
+   "options": {
+    "ক": "$x=-\\frac{5}{3}$",
+    "খ": "$x<\\frac{5}{3}$",
+    "গ": "$\\left\\{ x\\in R:\\;\\frac{3}{2}\\;\\;\\text{ অথবা }\\frac{5}{2}<\\text{ }x<\\frac{11}{6}\\right\\}$",
+    "ঘ": "$\\left\\{ x\\in R:\\;\\frac{3}{2}\\;\\;\\text{ অথবা - }\\frac{5}{3}<\\text{ }x<\\frac{11}{6}\\right\\}$"
+   },
+   "answer": "গ",
+   "explanation": "$\\frac{1}{\\left| 3x-5\\right| }>2;3x-5\\ne0$ বা, $x\\ne\\frac{5}{3}$\nবা, $\\left| 3x-5\\right| <\\frac{1}{2}$\nবা, $-\\frac{1}{2}<3x-5<\\frac{1}{2}$\nবা, $-\\frac{1}{2}+5<3x-5+5<\\frac{1}{2}+5$\nবা, $\\frac{-1+10}{2}<3x<\\frac{1+10}{2}$\nবা, $\\frac{9}{2}<3x<\\frac{11}{2}$\nবা, $\\frac{3}{2}<x<\\frac{11}{6},\\;\\;x\\ne\\frac{5}{3}$\nবা, $\\frac{3}{2}<x<\\frac{5}{3}$ অথবা, $\\frac{5}{3}<x<\\frac{11}{6}$\n∴সমাধান সেট, $R=\\left\\{ x\\in R:\\frac{3}{2}<x<\\frac{5}{3}\\;\\;\\text{ অথবা }\\frac{5}{3}<x<\\frac{11}{6}\\right\\}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0103",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| 3-x\\right| <7$ হলে,",
+   "options": {
+    "ক": "$-4<x<10$",
+    "খ": "$-10<x<-4$",
+    "গ": "$-10<x<4$",
+    "ঘ": "$-5<x<5$"
+   },
+   "answer": "ক",
+   "explanation": "$\\left| 3-x\\right| <7$\nবা, $-7<3-x<7$\nবা, $-7-3<3-x-3<7-3$\nবা, $-10<-x<4$\nবা, $10<x<-4$\nবা, $-4<x<10$\n$\\therefore-4<x<10$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0104",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$-5<x<9$ কে পরমমান চিহ্নের মাধ্যমে প্রকাশিত হয়েছে কোনটিতে?",
+   "options": {
+    "ক": "$\\left| x-4\\right| <5$",
+    "খ": "$\\left| x-4\\right| <-5$",
+    "গ": "$\\left| x-2\\right| <7$",
+    "ঘ": "$\\left| x-2\\right| <-7$"
+   },
+   "answer": "গ",
+   "explanation": "$-5<x<9$\nবা, $-5-2<x-2<9-2$\nবা, $-7<x-2<7$\n$\\therefore\\left| x-2\\right| <7$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

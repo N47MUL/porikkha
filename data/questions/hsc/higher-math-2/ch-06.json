@@ -2062,6 +2062,3031 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0001",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$5x^{2}-12xy+5y^{2}+22x-26y+29=0$ সমীকরণ সূচিত বক্ররেখাটি কী নির্দেশ করে?",
+   "options": {
+    "ক": "পরাবৃত্ত",
+    "খ": "উপবৃত্ত",
+    "গ": "অধিবৃত্ত",
+    "ঘ": "বৃত্ত"
+   },
+   "answer": "গ",
+   "explanation": "$5x^{2}-12xy+5y^{2}+22x-26y+29=0$\nসমীকরণটিকে $ax^{2}+2hxy+by^{2}+2gx+2fy+c=0$\nসমীকরণের সাথে তুলনা করে,\n$ab-h^{2}=5\\times5-(-6)^{2}=25-36=-11<0$\n$ab-h^{2}<0$ হওয়ায় সমীকরণটি দ্বারা সূচিত বক্ররেখাটি একটি অধিবৃত্ত নির্দেশ করে।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0002",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "[[img:data/media/hsc-hm2/mcq-c6-03.png]]\nউদ্দীপকের পরাবৃত্তের দিকাক্ষের সমীকরণ $x+y-2=0$ হলে শীর্ষবিন্দুর স্থানাঙ্ক কত?",
+   "options": {
+    "ক": "(2, 0)",
+    "খ": "(4, 2)",
+    "গ": "(2, 4)",
+    "ঘ": "(0, 2)"
+   },
+   "answer": "খ",
+   "explanation": "দিকাক্ষ $MZM'$ এর সমীকরণ, $x+y-2=0$ বা, $\\frac{x}{2}+\\frac{y}{2}=1$\nZ বিন্দুটি $x$-অক্ষে ছেদ করায় $Z$ বিন্দুর স্থানাঙ্ক $(2,0)$\n∴শীর্ষবিন্দুর স্থানাঙ্ক = $\\left( \\frac{2+6}{2},\\;\\;\\frac{0+4}{2}\\right) =\\left( \\frac{8}{2},\\;\\;\\frac{4}{2}\\right)$=(4,2)",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0003",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x^{2}-y^{2}=2$ অধিবৃত্তের ফোকাসদ্বয়ের মধ্যবর্তী দূরত্ব কোনটি?",
+   "options": {
+    "ক": "$2$",
+    "খ": "$2\\sqrt{2}$",
+    "গ": "$4$",
+    "ঘ": "$4\\sqrt{2}$"
+   },
+   "answer": "গ",
+   "explanation": "অধিবৃত্তের সমীকরণ, $x^{2}-y^{2}=2$\nবা, $\\frac{x^{2}}{2}-\\frac{y^{2}}{2}=1$\nবা, $\\frac{x^{2}}{\\left( \\sqrt{2}\\right) ^{2}}-\\frac{y^{2}}{\\left( \\sqrt{2}\\right) ^{2}}=1$\n∴উৎকেন্দ্রিকতা, $e=\\sqrt{1+\\frac{b^{2}}{a^{2}}}$\n$=\\sqrt{1+\\frac{2}{2}}=\\sqrt{1+1}=\\sqrt{2}$\nফোকাসদ্বয়ের মধ্যবর্তী দূরত্ব = $2ae=2\\times\\sqrt{2}\\times\\sqrt{2}=4$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0004",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$4x^{2}+y^{2}=1$ কণিকের উৎকেন্দ্রিকতা কোনটি?",
+   "options": {
+    "ক": "$\\frac{2}{\\sqrt{5}}$",
+    "খ": "$\\frac{2}{\\sqrt{3}}$",
+    "গ": "$\\frac{\\sqrt{3}}{2}$",
+    "ঘ": "$\\frac{\\sqrt{5}}{2}$"
+   },
+   "answer": "গ",
+   "explanation": "$\\frac{x^{2}}{\\frac{1}{4}}+\\frac{y^{2}}{1}=1$ $\\therefore e=\\sqrt{\\frac{1-\\frac{1}{4}}{1}}=\\frac{\\sqrt{3}}{2}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0005",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$y=4x+c$ সরলরেখাটি $y^{2}=32x$ বক্ররেখাকে স্পর্শ করলে $c$ এর মান কত?",
+   "options": {
+    "ক": "$-128$",
+    "খ": "$\\frac{1}{2}$",
+    "গ": "$2$",
+    "ঘ": "$128$"
+   },
+   "answer": "গ",
+   "explanation": "$x=\\frac{y-c}{4}$\n$\\therefore y^{2}=32\\times\\frac{y-c}{4}$\nবা, $y^{2}=8y-8c$\nবা, $y^{2}-8y+8c=0$\nনিশ্চায়ক = $0$ বা, $64-4.1.8c=0$ বা, $c=2$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0006",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "অধিবৃত্তের ক্ষেত্রে নিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "$e=0$",
+    "খ": "$e=1$",
+    "গ": "$0<e<1$",
+    "ঘ": "$e>1$"
+   },
+   "answer": "ঘ",
+   "explanation": "কণিকের ক্ষেত্রে $e=0$ হলে তা বৃত্ত, $e=1$ হলে তা পরাবৃত্ত, $0<e<1$ হলে তা উপবৃত্ত এবং $e>1$ হলে তা অধিবৃত্ত হয়।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0007",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$2y^{2}=5x$ পরাবৃত্তের উপকেন্দ্রের স্থানাঙ্ক কোনটি?",
+   "options": {
+    "ক": "$\\left( 0,\\frac{5}{8}\\right)$",
+    "খ": "$\\left( \\frac{5}{8},0\\right)$",
+    "গ": "$\\left( 0,\\frac{5}{2}\\right)$",
+    "ঘ": "$\\left( \\frac{5}{2},0\\right)$"
+   },
+   "answer": "খ",
+   "explanation": "প্রদত্ত পরাবৃত্ত, $2y^{2}=5x$\nবা, $y^{2}=4.\\frac{5}{8}.x$\nবা, $y^{2}=4ax$\nযেখানে $a=\\frac{5}{8}$\n∴উপকেন্দ্র = $(a,0)=\\left( \\frac{5}{8},0\\right)$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0008",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x^{2}-4y=0$ কণিকের নিয়ামকের সমীকরণ কোনটি?",
+   "options": {
+    "ক": "$y+1=0$",
+    "খ": "$y-1=0$",
+    "গ": "$x+1=0$",
+    "ঘ": "$x-1=0$"
+   },
+   "answer": "ক",
+   "explanation": "প্রদত্ত কণিক, $x^{2}-4y=0$\nবা, $x^{2}=4y$\nবা, $x^{2}=4.1.y$\nবা, $x=4ay$\nযেখানে $a=1$\nনিয়ামকের সমীকরণ, $y+a=0$ বা, $y+1=0$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0009",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x^{2}+12x+3y=0$ পরাবৃত্তের শীর্ষবিন্দু—",
+   "options": {
+    "ক": "$(-6,-12)$",
+    "খ": "$(6,12)$",
+    "গ": "$(-6,12)$",
+    "ঘ": "$(6,-12)$"
+   },
+   "answer": "গ",
+   "explanation": "$x^{2}+12x+3y=0$\n$(x+6)^{2}=-3y+36$\n$\\therefore x=-6$\n$\\therefore x=-6$ হলে, $y=12$\n∴শীর্ষবিন্দু $(-6,\\;\\;12)$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0010",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$3x^{2}+2y^{2}=6$ কণিকের উৎকেন্দ্রিকতা $\\frac{1}{\\sqrt{3}}$ হলে উপকেন্দ্র দুইটির স্থানাঙ্ক কত?",
+   "options": {
+    "ক": "$\\left( \\pm\\frac{2}{\\sqrt{3}},0\\right)$",
+    "খ": "$\\left( \\pm\\sqrt{\\frac{2}{3}},0\\right)$",
+    "গ": "$(0,\\pm\\sqrt{3})$",
+    "ঘ": "$(0,\\pm1)$"
+   },
+   "answer": "ঘ",
+   "explanation": "প্রদত্ত কণিক, $3x^{2}+2y^{2}=6$\nবা, $\\frac{x^{2}}{2}+\\frac{y^{2}}{3}=1$\nবা, $\\frac{x^{2}}{\\left( \\sqrt{2}\\right) ^{2}}+\\frac{y^{2}}{\\left( \\sqrt{3}\\right) ^{2}}=1$\nবা, $\\frac{x^{2}}{a^{2}}+\\frac{y^{2}}{b^{2}}=1$\nযেখানে $a=\\sqrt{2},\\;\\;b=\\sqrt{3}$ অর্থাৎ $a<b$\nউপকেন্দ্র দুইটির স্থানাঙ্ক = $(0,\\pm be)=\\left( 0,\\pm\\sqrt{3}.\\frac{1}{\\sqrt{3}}\\right)$\n$=(0,\\pm1)$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0011",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$y^{2}=12x$ পরাবৃত্তের উপস্থিত বিন্দু P এর কোটি 12 হলে, P বিন্দুর উপকেন্দ্রিক দূরত্ব কত?",
+   "options": {
+    "ক": "৯",
+    "খ": "১২",
+    "গ": "১৫",
+    "ঘ": "১৬"
+   },
+   "answer": "গ",
+   "explanation": "$y^{2}=12x$ পরাবৃত্তের উপরিস্থিত P বিন্দুটির ভুজ $\\alpha$ হলে P বিন্দুর স্থানাঙ্ক $(\\alpha,12)$\nসুতরাং, $(12)^{2}=12\\alpha$ $\\therefore\\alpha=12$\n$\\therefore P(12,12)$\nউপকেন্দ্র, $S(3,0)$\n∴উপকেন্দ্রের দূরত্ব, $SP=\\sqrt{(12-3)^{2}+(12-0)^{2}}$\n$=\\sqrt{225}=15$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0012",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$3x^{2}=12-4y^{2}$ সমীকরণটি কী নির্দেশ করে?",
+   "options": {
+    "ক": "বৃত্তের সমীকরণ",
+    "খ": "উপবৃত্তের সমীকরণ",
+    "গ": "পরাবৃত্তের সমীকরণ",
+    "ঘ": "অধিবৃত্তের সমীকরণ"
+   },
+   "answer": "খ",
+   "explanation": "প্রদত্ত সমীকরণ, $3x^{2}=12-4y^{2}$\nবা, $3x^{2}+4y^{2}=12$\nবা, $\\frac{x^{2}}{4}+\\frac{y^{2}}{3}=1$\nবা, $\\frac{x^{2}}{2^{2}}+\\frac{y^{2}}{(\\sqrt{3})^{2}}=1$; যা একটি উপবৃত্তের সমীকরণ নির্দেশ করে।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0013",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কেন্দ্রবিহীন কণিক কোনটি?",
+   "options": {
+    "ক": "বৃত্ত",
+    "খ": "পরাবৃত্ত",
+    "গ": "উপবৃত্ত",
+    "ঘ": "অধিবৃত্ত"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0014",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x^{2}=-4y$ পরাবৃত্তের উপকেন্দ্রের স্থানাঙ্ক—",
+   "options": {
+    "ক": "$(0,1)$",
+    "খ": "$(0,-1)$",
+    "গ": "$(1,0)$",
+    "ঘ": "$(-1,0)$"
+   },
+   "answer": "খ",
+   "explanation": "প্রদত্ত পরাবৃত্ত, $x^{2}=-4y$\n∴পরাবৃত্তটির উপকেন্দ্রের স্থানাঙ্ক = $\\left( 0,\\frac{1}{4}\\times y\\text{ এর সহগ }\\right)$\n$=\\left( 0,-\\frac{1}{4}\\times4\\right) =(0,-1)$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0015",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{x^{2}}{a^{2}}-\\frac{y^{2}}{b^{2}}=1$ অধিবৃত্তের উপকেন্দ্রিক লম্বের দৈর্ঘ্য কোনটি?",
+   "options": {
+    "ক": "$\\frac{2a^{2}}{b}$",
+    "খ": "$\\frac{2b^{2}}{a^{2}}$",
+    "গ": "$\\frac{2b^{2}}{a}$",
+    "ঘ": "$\\frac{2a^{2}}{b^{2}}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0016",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{x^{2}}{a^{2}}-\\frac{y^{2}}{9}=1$ সমীকরণ $(-5,-4)$ বিন্দুগামী, $a^{2}$ এর মান কত?",
+   "options": {
+    "ক": "$9$",
+    "খ": "$3$",
+    "গ": "$\\frac{1}{3}$",
+    "ঘ": "$\\frac{1}{9}$"
+   },
+   "answer": "ক",
+   "explanation": "$\\frac{x^{2}}{a^{2}}-\\frac{y^{2}}{9}=1$ সমীকরণ $(-5,-4)$ বিন্দুগামী\nঅর্থাৎ $\\frac{(-5)^{2}}{a^{2}}-\\frac{(-4)^{2}}{9}=1$\nবা, $\\frac{25}{a^{2}}-\\frac{16}{9}=1$\nবা, $\\frac{25}{a^{2}}=1+\\frac{16}{9}$\nবা, $\\frac{25}{a^{2}}=\\frac{25}{9}$\nবা, $a^{2}=\\frac{25\\times9}{25}$\n$\\therefore a^{2}=9$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0017",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$3y^{2}-30y+5x+55=0$ কণিকের উপকেন্দ্রের স্থানাঙ্ক কোনটি?",
+   "options": {
+    "ক": "$\\left( -\\frac{53}{12},5\\right)$",
+    "খ": "$\\left( -\\frac{43}{12},5\\right)$",
+    "গ": "$\\left( \\frac{43}{12},5\\right)$",
+    "ঘ": "$\\left( \\frac{53}{12},5\\right)$"
+   },
+   "answer": "গ",
+   "explanation": "প্রদত্ত কণিকের সমীকরণ, $3y^{2}-30y+5x+55=0$\nবা, $3(y^{2}-10y+25)=-5x+20$\nবা, $(y-5)^{2}=\\frac{1}{3}(-5x+20)$\nবা, $(y-5)^{2}=-4.\\frac{5}{12}(x-4)$\nবা, $Y^{2}=-4ax$; যেখানে $X=x-4,\\;\\;Y=y-5,\\;\\;a=\\frac{5}{12}$\nউপকেন্দ্র $X=-a$ এবং $Y=0$\nবা, $x-4=-\\frac{5}{12}$ বা, $y-5=0$\nবা, $x=-\\frac{5}{12}+4$ বা, $y=5$\n$\\therefore x=\\frac{43}{12}$\n∴উপকেন্দ্রের স্থানাঙ্ক $\\left( \\frac{43}{12},\\;\\;5\\right)$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0018",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x^{2}+8y=0$ কণিকের নিয়ামকের সমীকরণ কোনটি?",
+   "options": {
+    "ক": "$x-2=0$",
+    "খ": "$y-2=0$",
+    "গ": "$x+2=0$",
+    "ঘ": "$y+2=0$"
+   },
+   "answer": "খ",
+   "explanation": "$x^{2}+8y=0$ বা, $x^{2}=4ay$; যেখানে $a=-2$\n∴নিয়ামকের সমীকরণ, $y=-a$ বা, $y=2$\n$\\therefore y-2=0$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0019",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{(x+2)^{2}}{3}+\\frac{(y-1)^{2}}{4}=1$ উপবৃত্তের—\ni. কেন্দ্রের স্থানাঙ্ক (–2, 1)\nii. ক্ষুদ্রাক্ষের দৈর্ঘ্য 6\niii.একটি উপকেন্দ্রের লম্বের সমীকরণ $y=2$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0020",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{x^{2}}{9}+\\frac{y^{2}}{4}=1$ উপবৃত্তের—\ni. উৎকেন্দ্রিকতা $\\frac{\\sqrt{5}}{2}$\nii. উপকেন্দ্রের স্থানাঙ্ক $(\\pm\\sqrt{5},0)$\niii.ক্ষুদ্র অক্ষের দৈর্ঘ্য = 4\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0021",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$y^{2}=-2x$ পরাবৃত্তের—\ni. উপকেন্দ্রিক লম্বের সমীকরণ $2x=1$\nii. উপকেন্দ্রিক লম্বের দৈর্ঘ্য 2 একক\niii.উপকেন্দ্রের স্থানাঙ্ক $\\left( -\\frac{1}{2},0\\right)$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "$y^{2}=-2x$ বা, $y^{2}=4ax$; যেখানে, $a=-\\frac{1}{2}$\ni. উপকেন্দ্রিক লম্বের সমীকরণ, $y=-a$ বা, $y=\\frac{1}{2}$\n$\\therefore2y=1$\nii. উপকেন্দ্রিক লম্বের দৈর্ঘ্য = $\\left| 4a\\right|$ একক = $\\left| 4\\left( -\\frac{1}{2}\\right) \\right|$। একক = 2 একক\niii. উপকেন্দ্রের স্থানাঙ্ক = $(a,0)=\\left( -\\frac{1}{2},0\\right)$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0022",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{(x-1)^{2}}{9}+\\frac{y^{2}}{16}=1$ উপবৃত্তের—\ni. কেন্দ্রের স্থানাঙ্ক (1, 0)\nii. উপকেন্দ্রের স্থানাঙ্ক $(0,\\;\\;\\pm\\sqrt{7})$\niii.বৃহৎ অক্ষের দৈর্ঘ্য 8\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "$\\frac{(x-1)^{2}}{9^{2}}+\\frac{y^{2}}{16}=1$\nযেখানে, $X=x-1,\\;\\;Y=y$\n$a=3,\\;\\;b=4(a<b)$\ni. কেন্দ্রের স্থানাঙ্ক = $(0,0)=(x-1=0,\\;\\;y=0)=(1,0)$\nii. উপকেন্দ্রের স্থানাঙ্ক = $(0,\\pm be)=\\left( 0,\\pm4\\frac{\\sqrt{b^{2}-a^{2}}}{b^{2}}\\right)$\n$=\\left( 0,\\;\\;\\pm4\\frac{\\sqrt{16-9}}{16}\\right) =(0,\\;\\;\\pm\\sqrt{7})$\niii. বৃহৎ অক্ষের দৈর্ঘ্য = $2b=2\\times4=8$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0023",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{x^{2}}{4}-\\frac{y^{2}}{5}=1$ অধিবৃত্তের ক্ষেত্রে—\ni. আড় অক্ষের দৈর্ঘ্য 4 একক\nii. শীর্ষবিন্দুর স্থানাঙ্ক $\\left( \\pm\\sqrt{5},\\;\\;0\\right)$\niii.উৎকেন্দ্রিকতা $\\frac{3}{2}$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0024",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{\\left( x-3\\right) ^{2}}{3}+\\frac{\\left( y+1\\right) ^{2}}{4}=1$ উপবৃত্তের—\ni. শীর্ষের একটি স্থানাঙ্ক (3,1)\nii. ক্ষুদ্রাক্ষের দৈর্ঘ্য 6\niii.একটি উপকেন্দ্রিক লম্বের সমীকরণ y+2=0\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0025",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $9x^{2}-4y^{2}=36$ এর—\nউৎকেন্দ্রিকতা কোনটি?",
+   "options": {
+    "ক": "$\\frac{\\sqrt{13}}{2}$",
+    "খ": "$\\frac{\\sqrt{13}}{3}$",
+    "গ": "$\\frac{\\sqrt{5}}{3}$",
+    "ঘ": "$\\frac{\\sqrt{5}}{2}$"
+   },
+   "answer": "ক",
+   "explanation": "$9x^{2}-4y^{2}=36$\nবা, $\\frac{x^{2}}{4}-\\frac{y^{2}}{9}=1$ ; $e=\\sqrt{\\frac{4+9}{4}}=\\frac{\\sqrt{13}}{2}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0026",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $9x^{2}-4y^{2}=36$ এর—\nউপকেন্দ্রের স্থানাঙ্ক কোনটি?",
+   "options": {
+    "ক": "$(\\pm\\sqrt{13},0)$",
+    "খ": "$(0,\\;\\;\\pm\\sqrt{13})$",
+    "গ": "$(0,\\;\\;\\pm\\sqrt{5})$",
+    "ঘ": "$(\\pm\\sqrt{5},0)$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0027",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $\\frac{x^{2}}{9}-\\frac{y^{2}}{16}=1$ একটি কণিকের সমীকরণ।\nকণিকটির উপকেন্দ্রের স্থানাঙ্ক কোনটি?",
+   "options": {
+    "ক": "$(\\pm\\sqrt{7},0)$",
+    "খ": "$(\\pm5,0)$",
+    "গ": "$(0,\\;\\;\\pm\\sqrt{7})$",
+    "ঘ": "$(0,\\;\\;\\pm\\sqrt{5})$"
+   },
+   "answer": "খ",
+   "explanation": "$e=\\sqrt{\\frac{9+16}{9}}=\\frac{5}{3}$\nউপকেন্দ্র $(\\pm ae,\\;\\;0)=\\left( \\pm3\\frac{5}{3},0\\right) =(\\pm5,0)$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0028",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $\\frac{x^{2}}{9}-\\frac{y^{2}}{16}=1$ একটি কণিকের সমীকরণ।\nকণিকটির—\ni. অসমীতট রেখার সমীকরণ, $y=\\pm\\frac{3}{4}x$\nii. নিয়ামক রেখার সমীকরণ $5x\\pm9=0$\niii.পরামিতিক সমীকরণ, $x=3\\sec\\theta,\\;\\;y=4\\tan\\theta$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0029",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $y=ax^{2}+bx+c(a\\ne0)$ বক্ররেখাটি একটি পরাবৃত্তের সমীকরণ।\nপরাবৃত্তটির অক্ষরেখা হলো—",
+   "options": {
+    "ক": "$x$ অক্ষের সমান্তরাল",
+    "খ": "$y$ অক্ষের সমান্তরাল",
+    "গ": "$x$ অক্ষ",
+    "ঘ": "$y$ অক্ষ"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0030",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $y=ax^{2}+bx+c(a\\ne0)$ বক্ররেখাটি একটি পরাবৃত্তের সমীকরণ।\nপরাবৃত্তটির $x$ অক্ষকে স্পর্শ করলে $ax^{2}+bx+c=0$ সমীকরণের মূলদ্বয়—",
+   "options": {
+    "ক": "বাস্তব ও সমান",
+    "খ": "মূলদ ও অসমান",
+    "গ": "অমূলদ ও অসমান",
+    "ঘ": "জটিল ও অসমান"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0031",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $\\frac{x^{2}}{256}-\\frac{y^{2}}{225}=1$ একটি অধিবৃত্তের সমীকরণ।\nশীর্ষবিন্দুর স্থানাঙ্ক—",
+   "options": {
+    "ক": "$(\\pm16,0)$",
+    "খ": "$(\\pm15,0)$",
+    "গ": "$(0,\\pm16)$",
+    "ঘ": "$(0,\\pm15)$"
+   },
+   "answer": "ক",
+   "explanation": "শীর্ষবিন্দু $(\\pm a,\\;0)=(\\pm\\sqrt{256},0)=(\\pm16,\\;0)$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0032",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $\\frac{x^{2}}{256}-\\frac{y^{2}}{225}=1$ একটি অধিবৃত্তের সমীকরণ।\nউৎকেন্দ্রিকতার মান—",
+   "options": {
+    "ক": "$\\frac{\\sqrt{481}}{16}$",
+    "খ": "$\\frac{\\sqrt{481}}{15}$",
+    "গ": "$\\frac{\\sqrt{31}}{16}$",
+    "ঘ": "$\\frac{31}{16}$"
+   },
+   "answer": "ক",
+   "explanation": "$e=\\sqrt{\\frac{a^{2}+b^{2}}{a^{2}}}=\\sqrt{\\frac{256+225}{256}}=\\frac{\\sqrt{481}}{16}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0033",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $y^{2}-4y-4x+16=0$ একটি প্যারাবোলার সমীকরণ।\nপ্যারাবোলার উপকেন্দ্রের স্থানাঙ্ক কত?",
+   "options": {
+    "ক": "$(-4,-2)$",
+    "খ": "$(6,2)$",
+    "গ": "$(4,2)$",
+    "ঘ": "$(2,4)$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0034",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $y^{2}-4y-4x+16=0$ একটি প্যারাবোলার সমীকরণ।\nঅক্ষরেখার সমীকরণ কোনটি?",
+   "options": {
+    "ক": "$x-3=0$",
+    "খ": "$y-2=0$",
+    "গ": "$x=0$",
+    "ঘ": "$y=0$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0035",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $7x^{2}+16y^{2}=112$ একটি কণিক।\nউপকেন্দ্রিক লম্বের দৈর্ঘ্য কত?",
+   "options": {
+    "ক": "$\\frac{\\sqrt{7}}{8}$",
+    "খ": "$\\frac{8}{7}$",
+    "গ": "$\\frac{7}{2}$",
+    "ঘ": "$\\frac{32}{\\sqrt{7}}$"
+   },
+   "answer": "গ",
+   "explanation": "$\\frac{x^{2}}{16}+\\frac{y^{2}}{7}=1$\nউপকেন্দ্রিক লম্বের দৈর্ঘ্য = $\\frac{2b^{2}}{a}=\\frac{2.7}{4}=\\frac{7}{2}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0036",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $7x^{2}+16y^{2}=112$ একটি কণিক।\nউপকেন্দ্রের স্থানাঙ্ক—",
+   "options": {
+    "ক": "$(\\pm3,\\;\\;0)$",
+    "খ": "$(0,\\;\\;\\pm3)$",
+    "গ": "$\\left( \\pm\\frac{3\\sqrt{7}}{4},\\;\\;0\\right)$",
+    "ঘ": "$\\left( 0,\\;\\;\\pm\\frac{3\\sqrt{7}}{4}\\right)$"
+   },
+   "answer": "ক",
+   "explanation": "$e=\\sqrt{\\frac{16-7}{16}}=\\frac{3}{4}$\nউপকেন্দ্র $\\left( \\pm4,\\;\\;\\frac{3}{4},\\;\\;0\\right) =(\\pm3,\\;\\;0)$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0037",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $\\frac{x^{2}}{3}-\\frac{y^{2}}{2}=1$ একটি কণিকের সমীকরণ।\nকণিকটির উৎকেন্দ্রিকতা নিচের কোনটি?",
+   "options": {
+    "ক": "$\\frac{\\sqrt{13}}{2}$",
+    "খ": "$\\frac{\\sqrt{13}}{3}$",
+    "গ": "$\\frac{\\sqrt{5}}{\\sqrt{2}}$",
+    "ঘ": "$\\frac{\\sqrt{5}}{\\sqrt{3}}$"
+   },
+   "answer": "ঘ",
+   "explanation": "$\\frac{x^{2}}{3}-\\frac{y^{2}}{2}=1$ এ $a^{2}=3,\\;\\;b^{2}=2$\n∴উৎকেন্দ্রিকতা = $\\sqrt{\\frac{a^{2}+b^{2}}{a^{2}}}=\\sqrt{\\frac{3+2}{3}}= \\frac{\\sqrt{5}}{\\sqrt{3}}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0038",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $\\frac{x^{2}}{3}-\\frac{y^{2}}{2}=1$ একটি কণিকের সমীকরণ।\nকণিকটির উপকেন্দ্রিক লম্বের দৈর্ঘ্য নিচের কোনটি?",
+   "options": {
+    "ক": "$9$",
+    "খ": "$3\\sqrt{2}$",
+    "গ": "$\\frac{8}{3}$",
+    "ঘ": "$\\frac{4}{\\sqrt{3}}$"
+   },
+   "answer": "ঘ",
+   "explanation": "উপকেন্দ্রিক লম্বের দৈর্ঘ্য = $\\frac{2b}{a}=\\frac{2\\times2}{\\sqrt{3}}=\\frac{4}{\\sqrt{3}}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0039",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $25x^{2}-16y^{2}+400=0$ একটি অধিবৃত্তের সমীকরণ।\nঅধিবৃত্তটির শীর্ষবিন্দুর স্থানাঙ্ক কোনটি?",
+   "options": {
+    "ক": "$(\\pm2,0)$",
+    "খ": "$(0,\\pm2)$",
+    "গ": "$(0,\\pm5)$",
+    "ঘ": "$(\\pm5,0)$"
+   },
+   "answer": "গ",
+   "explanation": "অধিবৃত্তের সমীকরণ, $25x^{2}-16y^{2}+400=0$\nবা, $16y^{2}-25x^{2}=400$\nবা, $\\frac{y^{2}}{25}-\\frac{x^{2}}{16}=1$\nবা, $\\frac{y^{2}}{5^{2}}-\\frac{x^{2}}{4^{2}}=1$\nবা, $\\frac{y^{2}}{b^{2}}-\\frac{x^{2}}{a^{2}}=1$\nযেখানে, $a=4$ এবং $b=5$\nশীর্ষবিন্দুর স্থানাঙ্ক = $(0,\\pm b)=(0,\\pm5)$\nশীর্ষবিন্দুদ্বয়ের স্থানাঙ্ক = $(0,\\pm b),(0,\\pm5)$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0040",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $25x^{2}-16y^{2}+400=0$ একটি অধিবৃত্তের সমীকরণ।\nঅধিবৃত্তটির উৎকেন্দ্রিক লম্বের দৈর্ঘ্য কত?",
+   "options": {
+    "ক": "$\\frac{8}{5}$",
+    "খ": "$\\frac{5}{8}$",
+    "গ": "$\\frac{25}{2}$",
+    "ঘ": "$\\frac{32}{5}$"
+   },
+   "answer": "ঘ",
+   "explanation": "অধিবৃত্তটির উপকেন্দ্রিক লম্বের দৈর্ঘ্য $\\frac{2a^{2}}{b}=\\frac{2.4^{2}}{5}=\\frac{32}{5}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0041",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $16x^{2}-9y^{2}+144=0$ একটি কণিকের সমীকরণ।\nকণিকটির শীর্ষবিন্দুর স্থানাঙ্ক কোনটি?",
+   "options": {
+    "ক": "$(0,\\pm4)$",
+    "খ": "$(0,\\pm5)$",
+    "গ": "$(\\pm4,0)$",
+    "ঘ": "$(\\pm5,0)$"
+   },
+   "answer": "ক",
+   "explanation": "প্রদত্ত কণিকের সমীকরণ, $16x^{2}-9y^{2}+144=0$\nবা, $9y^{2}-16x^{2}=144$\nবা, $\\frac{x^{2}}{16}-\\frac{x^{2}}{9}=1$\nবা, $\\frac{y^{2}}{4}-\\frac{x^{2}}{3}=1$\nবা, $\\frac{y^{2}}{b^{2}}-\\frac{x^{2}}{a^{2}}=1$\nযেখানে, $a=3,\\;\\;b=4$\n∴কণিকটি একটি অধিবৃত্ত নির্দেশ করে।\nঅধিবৃত্তটির দীর্ঘবিন্দুর স্থানাঙ্ক = $(0,\\pm b),\\;\\;=\\;\\;(0,\\pm4)$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0042",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $16x^{2}-9y^{2}+144=0$ একটি কণিকের সমীকরণ।\nকণিকটির উপকেন্দ্রিক লম্বের দৈর্ঘ্য কত?",
+   "options": {
+    "ক": "$\\frac{32}{3}$",
+    "খ": "$\\frac{16}{3}$",
+    "গ": "$\\frac{9}{2}$",
+    "ঘ": "$\\frac{9}{4}$"
+   },
+   "answer": "গ",
+   "explanation": "অধিবৃত্তটির উপকেন্দ্রিক লম্বের দৈর্ঘ্য = $\\frac{2a^{2}}{b}=\\frac{2.3^{2}}{4}=\\frac{9}{2}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0043",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $5x^{2}+7y^{2}=1$\nউপবৃত্তটির বৃহৎ অক্ষের দৈর্ঘ্য কত?",
+   "options": {
+    "ক": "$\\frac{2}{\\sqrt{5}}$",
+    "খ": "$\\frac{2}{5}$",
+    "গ": "$\\frac{2}{\\sqrt{7}}$",
+    "ঘ": "$\\frac{2}{7}$"
+   },
+   "answer": "ক",
+   "explanation": "প্রদত্ত উপকৃত, $5x^{2}+7y^{2}=1$\nবা, $\\frac{x^{2}}{\\left( \\frac{1}{\\sqrt{5}}\\right) ^{2}}+\\frac{y^{2}}{\\left( \\frac{1}{\\sqrt{7}}\\right) ^{2}}=1$\nবা, $\\frac{x^{2}}{a^{2}}+\\frac{y^{2}}{b^{2}}=1$\nযেখানে, $a=\\frac{1}{\\sqrt{5}},\\;\\;b=\\frac{1}{\\sqrt{7}}$\nউপবৃত্তটির বৃহৎ অক্ষের দৈর্ঘ্য = $2a=2.\\frac{1}{\\sqrt{5}}=\\frac{2}{\\sqrt{5}}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0044",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $5x^{2}+7y^{2}=1$\nউপবৃত্তটির উৎকেন্দ্রিকতা কত?",
+   "options": {
+    "ক": "$\\sqrt{\\frac{2}{7}}$",
+    "খ": "$\\frac{2}{7}$",
+    "গ": "$\\frac{2\\sqrt{3}}{\\sqrt{7}}$",
+    "ঘ": "$\\frac{2}{\\sqrt{7}}$"
+   },
+   "answer": "ক",
+   "explanation": "উপবৃত্তটির উৎকেন্দ্রিকতা = $\\sqrt{1-\\frac{b^{2}}{a^{2}}}$\n=$\\sqrt{1-\\frac{\\left( \\frac{1}{\\sqrt{7}}\\right) ^{2}}{\\left( \\frac{1}{\\sqrt{5}}\\right) ^{2}}}$= $\\sqrt{1-\\frac{\\frac{1}{7}}{\\frac{1}{5}}}$ = $\\sqrt{1-\\frac{5}{7}}$ = $\\sqrt{\\frac{2}{7}}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0045",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $x^{2}=4(1-y)$ একটি কণিক।\nকণিকটির উৎকেন্দ্রিকতা—",
+   "options": {
+    "ক": "$0$",
+    "খ": "$0<e<1$",
+    "গ": "$e=1$",
+    "ঘ": "$e>1$"
+   },
+   "answer": "গ",
+   "explanation": "প্রদত্ত কণিক, $x^{2}=4(1-y);$ যা একটি পরাবৃত্ত নির্দেশ করে। পরাবৃত্তের উৎকেন্দ্রিকতা, $e=1$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0046",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $x^{2}=4(1-y)$ একটি কণিক।\nকণিকটির উপকেন্দ্রের স্থানাঙ্ক—",
+   "options": {
+    "ক": "$(0,0)$",
+    "খ": "$(0,-1)$",
+    "গ": "$(0,1)$",
+    "ঘ": "$(0,2)$"
+   },
+   "answer": "ক",
+   "explanation": "প্রদত্ত কণিক, $x^{2}=4(1-y)$\nবা, $x^{2}=4.1.(1-y)$\nবা, $x^{2}=4ay$; যেখানে, $x=x,\\;\\;y=1-y$ এবং $a=1$\nউপকেন্দ্রে $X=0$ এবং $Y=a$\nবা, $x=0$ বা, $1-y=1$\nবা, $y=1-1$\nবা, $y=0$\n∴উপকেন্দ্রের স্থানাঙ্ক $(0,0)$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0047",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $x^{2}=-y$ একটি কণিক।\nকণিকটির দিকাক্ষের সমীকরণ কোনটি?",
+   "options": {
+    "ক": "$4x-1=0$",
+    "খ": "$4x+1=0$",
+    "গ": "$4y-1=0$",
+    "ঘ": "$4y+1=0$"
+   },
+   "answer": "গ",
+   "explanation": "প্রদত্ত কণিক, $x^{2}=-y$\nবা, $x^{2}=-4.\\frac{1}{4}.y$\nবা, $x^{2}=-4ay$ যেখানে $a=\\frac{1}{4}$\n∴কণিকটি একটি পরাবৃত্ত নির্দেশ করে।\nপরাবৃত্তটির দিকাক্ষের সমীকরণ, $y-a=0$\nবা, $y-\\frac{1}{4}=0$\nবা, $4y-1=0$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0048",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $x^{2}=-y$ একটি কণিক।\nকণিকটির উপকেন্দ্রের স্থানাঙ্ক কত?",
+   "options": {
+    "ক": "$\\left( 0,\\;\\;\\frac{1}{4}\\right)$",
+    "খ": "$\\left( 0,\\;\\;-\\frac{1}{4}\\right)$",
+    "গ": "$\\left( \\frac{1}{4},\\;\\;0\\right)$",
+    "ঘ": "$\\left( -\\frac{1}{4},\\;\\;0\\right)$"
+   },
+   "answer": "খ",
+   "explanation": "পরাবৃত্তটির উপকেন্দ্রের স্থানাঙ্ক = $(0,-a)=\\left( 0,-\\frac{1}{4}\\right)$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0049",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $9x^{2}+4y^{2}=324$ একটি কণিকের সমীকরণ।\nউপকেন্দ্রিক লম্বের দৈর্ঘ্য কত?",
+   "options": {
+    "ক": "$\\frac{4}{3}$",
+    "খ": "$3$",
+    "গ": "$8$",
+    "ঘ": "$27$"
+   },
+   "answer": "গ",
+   "explanation": "$9x^{2}+4y^{2}=324$\nবা, $\\frac{x^{2}}{36}+\\frac{y^{2}}{81}=1$\nবা, $\\frac{X^{2}}{a^{2}}+\\frac{Y^{2}}{b^{2}}=1$; যা উপবৃত্ত নির্দেশ করে।\nএখানে, $a=6,\\;\\;b=9\\;\\;(a<b)$\n∴উপকেন্দ্রিক লম্বের দৈর্ঘ্য = $\\frac{2a^{2}}{b}=\\frac{2\\times36}{9}=8$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0050",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $9x^{2}+4y^{2}=324$ একটি কণিকের সমীকরণ।\nউপকেন্দ্রের স্থানাঙ্ক কোনটি?",
+   "options": {
+    "ক": "$\\left( \\pm3\\sqrt{5},0\\right)$",
+    "খ": "$\\left( 0,\\;\\;\\pm3\\sqrt{5}\\right)$",
+    "গ": "$\\left( \\pm2\\sqrt{5},0\\right)$",
+    "ঘ": "$\\left( 0,\\;\\;\\pm2\\sqrt{5}\\right)$"
+   },
+   "answer": "খ",
+   "explanation": "উপকেন্দ্রের স্থানাঙ্ক = $(0,\\pm be)=\\left( 0,\\pm9\\sqrt{\\frac{b^{2}-a^{2}}{b^{2}}}\\right)$\n$=\\left( 0,\\pm9\\sqrt{\\frac{81-36}{81}}\\right) =(0,\\pm3\\sqrt{5})$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0051",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$xy=1$ সমীকরণটি পরিচয় কী?",
+   "options": {
+    "ক": "বৃত্ত",
+    "খ": "সরলরেখা",
+    "গ": "উপবৃত্ত",
+    "ঘ": "অধিবৃত্ত"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0052",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$y^{2}=12(x+11)$ পরাবৃত্তের 1 ভুজবিশিষ্ট কোনো বিন্দুর উৎকেন্দ্রিক দূরত্ব কত?",
+   "options": {
+    "ক": "$11$",
+    "খ": "$12$",
+    "গ": "$2\\sqrt{37}$",
+    "ঘ": "$15$"
+   },
+   "answer": "ঘ",
+   "explanation": "$x=1$ হলে, $y^{2}=144$\nবা, $y=12$\n$\\therefore(x,y)=(1,12)$\nপরাবৃত্তটির উপকেন্দ্র $x+11=3$\nবা, $x=-8$ এবং $y=0$\nউপকেন্দ্র (–8,0)\nউপকেন্দ্রিক দূরত্ব = $\\sqrt{9^{2}+12^{2}}=15$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0053",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$y^{2}-2(x+3)^{2}=18$ কণিকের নিয়ামকদ্বয়ের দূরত্ব কোনটি?",
+   "options": {
+    "ক": "$4\\sqrt{3}$",
+    "খ": "$4\\sqrt{2}$",
+    "গ": "$3\\sqrt{2}$",
+    "ঘ": "$2\\sqrt{3}$"
+   },
+   "answer": "ক",
+   "explanation": "$\\frac{y^{2}}{18}-\\frac{(x+3)^{2}}{9}=1$\n$e=\\sqrt{1+\\frac{9}{18}}=\\sqrt{\\frac{27}{18}}=\\sqrt{\\frac{3}{2}}$\nনিয়ামকদ্বয়ের দূরত্ব $=\\frac{2b}{e}=\\frac{2.3\\sqrt{2}}{\\frac{\\sqrt{3}}{\\sqrt{2}}}=4\\sqrt{3}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0054",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$y^{2}=4px$ পরাবৃত্তটি $(3,-2)$ বিন্দু দিয়ে অতিক্রম করলে তার উপকেন্দ্রের স্থানাঙ্ক কত?",
+   "options": {
+    "ক": "$\\left( \\frac{2}{3},0\\right)$",
+    "খ": "$\\left( \\frac{4}{5},0\\right)$",
+    "গ": "$\\left( \\frac{2}{5},0\\right)$",
+    "ঘ": "$\\left( \\frac{1}{3},0\\right)$"
+   },
+   "answer": "ঘ",
+   "explanation": "$y^{2}=4px$ পরাবৃত্তটি $(3,-2)$ বিন্দুগামী\nঅতএব, $4=12p$\nবা, $p=\\frac{1}{3}$\n∴উপকেন্দ্র $\\left( \\frac{1}{3},0\\right)$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0055",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x^{2}-4x+4=8y$ সমীকরণটি কি নির্দেশ করে?",
+   "options": {
+    "ক": "বৃত্ত",
+    "খ": "পরাবৃত্ত",
+    "গ": "উপবৃত্ত",
+    "ঘ": "অধিবৃত্ত"
+   },
+   "answer": "খ",
+   "explanation": "$(x-2)^{2}=4.2.y$ যা পরাবৃত্ত নির্দেশ করে।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0056",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো উপবৃত্তের উপকেন্দ্রিক লম্ব বৃহদাক্ষের অর্ধেক। উপবৃত্তটির উৎকেন্দ্রিকতা কত?",
+   "options": {
+    "ক": "$\\frac{1}{2}$",
+    "খ": "$\\frac{1}{\\sqrt{2}}$",
+    "গ": "$2$",
+    "ঘ": "$\\sqrt{2}$"
+   },
+   "answer": "খ",
+   "explanation": "বৃহৎ অক্ষের দৈর্ঘ্য = $2a$\nউপকেন্দ্রিক লম্বের দৈর্ঘ্য = $\\frac{2b^{2}}{a}$\nপ্রশ্নমতে, $\\frac{2b^{2}}{a}=a$\nবা, $2b^{2}=a^{2}$\nবা, $\\frac{b^{2}}{a^{2}}=\\frac{1}{2}$\n$e=\\sqrt{1-\\frac{b^{2}}{a^{2}}}=\\sqrt{1-\\frac{1}{2}}=\\frac{1}{\\sqrt{2}}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0057",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$y^{2}=4x+4y$ পরাবৃত্তটির শীর্ষবিন্দু—",
+   "options": {
+    "ক": "$(-1,2)$",
+    "খ": "$(4,-4)$",
+    "গ": "$(2,4)$",
+    "ঘ": "$(-4,4)$"
+   },
+   "answer": "ক",
+   "explanation": "$y^{2}-4y=4x$\nবা, $y^{2}-4y+4=4x+4$\nবা, $(y-2)^{2}=4(x+1)$\n∴শীর্ষবিন্দু $(-1,2)$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0058",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$y=4x+1$ রেখাটি $y^{2}=4ax$ পরাবৃত্তকে স্পর্শ করলে $a$ এর মান কত?",
+   "options": {
+    "ক": "$8$",
+    "খ": "$\\frac{1}{4}$",
+    "গ": "$4$",
+    "ঘ": "$0$"
+   },
+   "answer": "গ",
+   "explanation": "যেহেতু $y=4x+1$ রেখাটি $y^{2}=4ax$ পরাবৃত্তকে স্পর্শ করে সেহেতু $1=\\frac{a}{4}$ $\\therefore a=4$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0059",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$9x^{2}-7y^{2}+63=0$ অধিবৃত্তের উপকেন্দ্রিক লম্বের দৈর্ঘ্য কত?",
+   "options": {
+    "ক": "$\\frac{14}{3}$",
+    "খ": "$\\frac{12}{7}$",
+    "গ": "$\\frac{9}{7}$",
+    "ঘ": "$\\frac{16}{7}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0060",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$4x^{2}+y^{2}=2$ উপবৃত্তটির বৃহৎ ও ক্ষুদ্র অক্ষের দৈর্ঘ্য যথাক্রমে—",
+   "options": {
+    "ক": "4 এবং 2",
+    "খ": "2 এবং 4",
+    "গ": "$\\sqrt{2}$ এবং $2\\sqrt{2}$",
+    "ঘ": "$2\\sqrt{2}$ এবং $\\sqrt{2}$"
+   },
+   "answer": "ঘ",
+   "explanation": "$4x^{2}+y^{2}=2$\nবা, $\\frac{x^{2}}{\\frac{1}{2}}+\\frac{y^{2}}{2}=1$\n∴বৃহৎ অক্ষের দৈর্ঘ্য = $2\\times\\sqrt{2}=2\\sqrt{2}$\nক্ষুদ্র অক্ষের দৈর্ঘ্য = $2.\\frac{1}{\\sqrt{2}}=\\sqrt{2}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0061",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$2(x-2)^{2}+(1-y)^{2}=4$ কণিকটির উপকেন্দ্রের স্থানাঙ্ক কোনটি?",
+   "options": {
+    "ক": "$(2,3)$",
+    "খ": "$(2,-1)$",
+    "গ": "$(2,-1\\pm\\sqrt{2})$",
+    "ঘ": "$(2,\\;\\;1\\pm\\sqrt{2})$"
+   },
+   "answer": "ঘ",
+   "explanation": "$2(x-2)^{2}+(y-1)^{2}=4$\nবা, $\\frac{(x-2)^{2}}{2}+\\frac{(y-1)^{2}}{4}=1$\n$\\therefore a=\\sqrt{2},\\;\\;b=2$\n$e=\\sqrt{1-\\frac{a^{2}}{b^{2}}}=\\sqrt{1-\\frac{2}{4}}=\\frac{1}{\\sqrt{2}}$\n$x-2=0$ এবং $y-1=\\pm2.\\frac{1}{\\sqrt{2}}$\n$\\therefore x=2$ $\\therefore y=1\\pm\\sqrt{2}$\nউপকেন্দ্র $(2,1\\pm\\sqrt{2})$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0062",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$y^{2}+2x-4=0$ কণিকটির উপকেন্দ্রিক লম্বের সমীকরণ কোনটি?",
+   "options": {
+    "ক": "$2y-3=0$",
+    "খ": "$2y-1=0$",
+    "গ": "$2x-3=0$",
+    "ঘ": "$2x-5=0$"
+   },
+   "answer": "ঘ",
+   "explanation": "$y^{2}+2x-4=0$\n$y^{2}=-2(x-2)$\n$=4.\\left( \\frac{-1}{2}\\right) \\;\\;(x-2)$\n$\\therefore a=-\\frac{1}{2}$\n∴উপকেন্দ্রিক লম্বের সমীকরণ, $x-2=-\\left( -\\frac{1}{2}\\right)$\n∴$2x-5=0$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0063",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$4x^{2}-5y^{2}+30=0$ কণিকটির উৎকেন্দ্রিকতা কোনটি?",
+   "options": {
+    "ক": "$\\sqrt{46}$",
+    "খ": "$\\sqrt{\\frac{46}{45}}$",
+    "গ": "$\\frac{3}{\\sqrt{5}}$",
+    "ঘ": "$\\frac{3}{2}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0064",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো উপবৃত্তের বৃহৎ অক্ষ ক্ষুদ্র অক্ষের তিনগুণ হলে, এর উৎকেন্দ্রিকতা কোনটি?",
+   "options": {
+    "ক": "$\\frac{3}{2\\sqrt{2}}$",
+    "খ": "$\\frac{2\\sqrt{2}}{3}$",
+    "গ": "$\\frac{2\\sqrt{3}}{3}$",
+    "ঘ": "$\\frac{1}{2\\sqrt{3}}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0065",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$y=3x+1$ সরলরেখাটি $y^{2}=4ax$ পরাবৃত্তকে স্পর্শ করলে, পরাবৃত্তের উপকেন্দ্রিক লম্বের দৈর্ঘ্য কত হবে?",
+   "options": {
+    "ক": "10",
+    "খ": "11",
+    "গ": "12",
+    "ঘ": "13"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0066",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$k$ এর মান কত হলে, $zx-y+k=0$ রেখাটি $y^{2}=8x$ পরাবৃত্তকে স্পর্শ করবে?",
+   "options": {
+    "ক": "1",
+    "খ": "2",
+    "গ": "3",
+    "ঘ": "4"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0067",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$5x^{2}+7y^{2}=1$ উপবৃত্তের বৃহৎ অক্ষের দৈর্ঘ্য কত?",
+   "options": {
+    "ক": "$\\frac{2}{\\sqrt{5}}$",
+    "খ": "$\\frac{2}{7}$",
+    "গ": "$\\frac{2}{\\sqrt{7}}$",
+    "ঘ": "$\\frac{2}{5}$"
+   },
+   "answer": "ক",
+   "explanation": "$5x^{2}+7y^{2}=1$\nবা, $\\frac{x^{2}}{\\left( \\frac{1}{\\sqrt{5}}\\right) ^{2}}+\\frac{y^{2}}{\\left( \\frac{1}{\\sqrt{7}}\\right) ^{2}}=1$\nবৃহৎ অক্ষের দৈর্ঘ্য = $2.\\frac{1}{\\sqrt{5}}=\\frac{2}{\\sqrt{5}}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0068",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{x^{2}}{36}+\\frac{y^{2}}{25}=1$ উপবৃত্তের পরামিতিক স্থানাঙ্ক কোনটি?",
+   "options": {
+    "ক": "$(5\\sin\\theta,\\;\\;6\\cos\\theta)$",
+    "খ": "$(5\\cos\\theta,\\;\\;6\\sin\\theta)$",
+    "গ": "$(6\\sin\\theta,\\;\\;5\\cos\\theta)$",
+    "ঘ": "$(6\\cos\\theta,\\;\\;5\\sin\\theta)$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0069",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{y^{2}}{2}-x^{2}=1$ কণিকটির উৎকেন্দ্রিকতা নিচের কোনটি?",
+   "options": {
+    "ক": "$\\sqrt{\\frac{3}{2}}$",
+    "খ": "$\\frac{\\sqrt{5}}{2}$",
+    "গ": "$\\sqrt{3}$",
+    "ঘ": "$\\sqrt{5}$"
+   },
+   "answer": "ক",
+   "explanation": "$\\frac{y^{2}}{2}-x^{2}=1$\nঅধিবৃত্তে $a^{2}=1,\\;\\;b^{2}=2$\n∴উৎকেন্দ্রিকতা, $e=\\sqrt{\\frac{a^{2}+b^{2}}{b^{2}}}=\\sqrt{\\frac{1+2}{2}}=\\sqrt{\\frac{3}{2}}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0070",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$25x^{2}-16y^{2}+400=0$ অধিবৃত্তের শীর্ষবিন্দুর স্থানাঙ্ক কোনটি?",
+   "options": {
+    "ক": "$(\\pm2,0)$",
+    "খ": "$(0,\\pm2)$",
+    "গ": "$(\\pm5,0)$",
+    "ঘ": "$(0,\\pm5)$"
+   },
+   "answer": "ঘ",
+   "explanation": "$\\frac{y^{2}}{25}-\\frac{x^{2}}{16}=1$\nশীর্ষ $(0,\\pm b)=(0,\\pm5)$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0071",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো উপবৃত্তের বৃহৎ অক্ষ ক্ষুদ্র ক্ষুদ্র অক্ষের তিনগুণ এর উৎকেন্দ্রিকতা = ?",
+   "options": {
+    "ক": "$\\frac{1}{3}$",
+    "খ": "$\\frac{1}{\\sqrt{3}}$",
+    "গ": "$\\frac{2\\sqrt{2}}{3}$",
+    "ঘ": "$\\frac{1}{\\sqrt{2}}$"
+   },
+   "answer": "গ",
+   "explanation": "বৃহৎ অক্ষের দৈর্ঘ্য = $2a$\nক্ষুদ্র অক্ষের দৈর্ঘ্য = $2b$\nপ্রশ্নমতে, $2a=3.2b$\n$\\therefore a=3b$\n$e=\\sqrt{1-\\frac{b^{2}}{a^{2}}}=\\sqrt{1-\\frac{1}{9}}=\\frac{\\sqrt{8}}{3}=\\frac{2\\sqrt{2}}{3}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0072",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x=2t,\\;\\;y=t^{2}$ দ্বারা সূচিত কণিকের উপকেন্দ্রের স্থানাঙ্ক—",
+   "options": {
+    "ক": "$(1,0)$",
+    "খ": "$(0,1)$",
+    "গ": "$(-1,0)$",
+    "ঘ": "$(0,-1)$"
+   },
+   "answer": "খ",
+   "explanation": "$x=2t;\\;\\;y=t^{2}$\nবা, $x^{2}=4t^{2}$\nবা, $x^{2}=4y$\nউপকেন্দ্র (0,1)",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0073",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$3x^{2}+4y^{2}=1$ কণিকের উৎকেন্দ্রিকতা কোনটি?",
+   "options": {
+    "ক": "$\\frac{\\sqrt{7}}{4}$",
+    "খ": "$\\frac{1}{2}$",
+    "গ": "$\\frac{1}{2\\sqrt{3}}$",
+    "ঘ": "$\\frac{1}{\\sqrt{3}}$"
+   },
+   "answer": "খ",
+   "explanation": "$3x^{2}+4y^{2}=1$\nবা, $\\frac{x^{2}}{\\left( \\frac{1}{\\sqrt{3}}\\right) ^{2}}+\\frac{y^{2}}{\\left( \\frac{1}{2}\\right) ^{2}}=1$\nউৎকেন্দ্রিকতা, $e=\\sqrt{1-\\frac{\\frac{1}{4}}{\\frac{1}{3}}}=\\sqrt{1-\\frac{3}{4}}=\\frac{1}{2}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0074",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উৎকেন্দ্রিকতা $e<1,\\;\\;e=1$ হলে কণিকের ক্ষেত্রে যথাক্রমে কোনটি সত্য?",
+   "options": {
+    "ক": "পরাবৃত্ত, উপবৃত্ত",
+    "খ": "অধিবৃত্ত, পরাবৃত্ত",
+    "গ": "উপবৃত্ত, পরাবৃত্ত",
+    "ঘ": "পরাবৃত্ত, অধিবৃত্ত"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0075",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$y^{2}=4x+8y$ পরাবৃত্তটির শীর্ষবিন্দুর স্থানাঙ্ক কত?",
+   "options": {
+    "ক": "$(4,4)$",
+    "খ": "$(-4,-4)$",
+    "গ": "$(4,-4)$",
+    "ঘ": "$(-4,4)$"
+   },
+   "answer": "ঘ",
+   "explanation": "$y^{2}-8y=4x$\nবা, $(y-4)^{2}=4(x+4)$\n∴শীর্ষবিন্দু $(-4,4)$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0076",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x=at^{2},\\;\\;y=2at$ পরামিতিক সমীকরণ নির্দেশক সঞ্চারপথ একটি—",
+   "options": {
+    "ক": "বৃত্ত",
+    "খ": "অধিবৃত্ত",
+    "গ": "পরাবৃত্ত",
+    "ঘ": "উপবৃত্ত"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0077",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "প্রধান অক্ষ দুটিকে $x$ ও $y$ অক্ষ বিবেচনা করে, একটি উপবৃত্তের ক্ষুদ্র অক্ষের দৈর্ঘ্য 4 এবং উৎকেন্দ্রিকতা $\\frac{1}{\\sqrt{5}}$ হলে উপবৃত্তের সমীকরণ—",
+   "options": {
+    "ক": "$4x^{2}-5y^{2}=16$",
+    "খ": "$4x^{2}+5y^{2}=20$",
+    "গ": "$5x^{2}-4y^{2}=20$",
+    "ঘ": "$5x^{2}+4y^{2}=20$"
+   },
+   "answer": "খ",
+   "explanation": "$2b=4$\nবা, $b=2$\n$e^{2}=\\frac{1}{5}$\nবা, $1-\\frac{b^{2}}{a^{2}}=\\frac{1}{5}$\nবা, $\\frac{b^{2}}{a^{2}}=\\frac{4}{5}$\nবা, $\\frac{4}{a^{2}}=\\frac{4}{5}$\n$\\therefore\\frac{x^{2}}{5}+\\frac{y^{2}}{4}=1$\nবা, $4x^{2}+5y^{2}=20$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0078",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$y^{2}=32x$ পরাবৃত্তের উপরিস্থিত যে বিন্দুর উপকেন্দ্রিক দূরত্ব 12 ঐ বিন্দুর ভুজ কত?",
+   "options": {
+    "ক": "$-4$",
+    "খ": "$-8$",
+    "গ": "$4$",
+    "ঘ": "$8$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0079",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$9x^{2}-16y^{2}=144$ কণিকের উৎকেন্দ্রিকতা কত?",
+   "options": {
+    "ক": "$1$",
+    "খ": "$\\frac{5}{3}$",
+    "গ": "$\\frac{5}{4}$",
+    "ঘ": "$\\frac{4}{3}$"
+   },
+   "answer": "গ",
+   "explanation": "প্রদত্ত কণিক, $9x^{2}-16y^{2}=144$\nবা, $\\frac{x^{2}}{16}-\\frac{y^{2}}{9}=1$\nবা, $\\frac{x^{2}}{4^{2}}-\\frac{y^{2}}{3^{2}}=1$\nবা, $\\frac{x^{2}}{a^{2}}-\\frac{y^{2}}{b^{2}}=1$ যেখানে $a=4$ এবং $b=3$\nকণিকটি অধিবৃত্ত নির্দেশ করে।\n∴উৎকেন্দ্রিকতা, $e=\\sqrt{1+\\frac{b^{2}}{a^{2}}}=\\sqrt{1+\\frac{3^{2}}{4^{2}}}=\\sqrt{\\frac{25}{16}}=\\frac{5}{4}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0080",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{x^{2}}{9}-\\frac{y^{2}}{4}=1$ এর উপকেন্দ্রিক লম্বের দৈর্ঘ্য—",
+   "options": {
+    "ক": "$\\frac{\\sqrt{5}}{3}$",
+    "খ": "$\\frac{\\sqrt{5}}{2}$",
+    "গ": "$\\frac{8}{3}$",
+    "ঘ": "$\\frac{13}{2}$"
+   },
+   "answer": "গ",
+   "explanation": "প্রদত্ত সমীকরণ, $\\frac{x^{2}}{9}-\\frac{y^{2}}{4}=1$\nবা, $\\frac{x^{2}}{3^{2}}-\\frac{y^{2}}{2^{2}}=1$\nবা, $\\frac{x^{2}}{a^{2}}-\\frac{y^{2}}{b^{2}}=1$; যেখানে $a=3$ এবং $b=2$\n∴সমীকরণটি একটি অধিবৃত্ত নির্দেশ করে।\n∴উপকেন্দ্রিক লম্বের দৈর্ঘ্য = $\\frac{2b^{2}}{a}=\\frac{2.2^{2}}{3}=\\frac{8}{3}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0081",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উপবৃত্তের উপকেন্দ্রিক লম্বের দৈর্ঘ্য ক্ষুদ্র অক্ষের অর্ধেক উৎকেন্দ্রিকতা কত?",
+   "options": {
+    "ক": "$\\frac{\\sqrt{3}}{2}$",
+    "খ": "$\\frac{\\sqrt{5}}{2}$",
+    "গ": "$\\frac{2}{\\sqrt{3}}$",
+    "ঘ": "$\\frac{1}{\\sqrt{2}}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0082",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$4y^{2}-5x^{2}=20$ অধিবৃত্তের উপকেন্দ্রের স্থানাঙ্ক হবে—",
+   "options": {
+    "ক": "$(\\pm3,\\;\\;0)$",
+    "খ": "$(0,\\;\\;\\pm3)$",
+    "গ": "$(0,\\;\\;3)$",
+    "ঘ": "$(1,\\;\\;4)$"
+   },
+   "answer": "খ",
+   "explanation": "প্রদত্ত অধিবৃত্ত, $4x^{2}-5x^{2}=20$\nবা, $\\frac{y^{2}}{5}-\\frac{x^{2}}{4}=1$\nবা, $\\frac{y^{2}}{\\left( \\sqrt{5}\\right) ^{2}}-\\frac{x^{2}}{2^{2}}=1$\nবা, $\\frac{y^{2}}{b^{2}}-\\frac{x^{2}}{a^{2}}=1$ যেখানে $a=2$ এবং $b=\\sqrt{5}$\nউৎকেন্দ্রিকতা, $e=\\sqrt{\\frac{b^{2}+a^{2}}{b^{2}}}=\\sqrt{\\frac{5+4}{5}}=\\sqrt{\\frac{9}{5}}=\\frac{3}{\\sqrt{5}}$\n∴উপকেন্দ্র = $(0,\\pm be)=\\left( 0,\\;\\;\\sqrt{5}.\\frac{3}{\\sqrt{5}}\\right) =(0,\\pm3)$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0083",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{x^{2}}{a^{2}}+\\frac{y^{2}}{b^{2}}=1$ উপবৃত্তটির উৎকেন্দ্রিকতা শূন্য হলে বক্ররেখাটির নাম—",
+   "options": {
+    "ক": "উপবৃত্ত",
+    "খ": "পরাবৃত্ত",
+    "গ": "অধিবৃত্ত",
+    "ঘ": "বৃত্ত"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0084",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো উপবৃত্তের উপকেন্দ্রিক লম্ব এর বৃহদাক্ষের অর্ধেক। এর উৎকেন্দ্রিকতা = কত?",
+   "options": {
+    "ক": "$\\frac{1}{2}$",
+    "খ": "$\\frac{1}{\\sqrt{2}}$",
+    "গ": "$2$",
+    "ঘ": "$\\sqrt{2}$"
+   },
+   "answer": "খ",
+   "explanation": "ধরি, উপবৃত্তের সমীকরণ, $\\frac{x^{2}}{a^{2}}+\\frac{y^{2}}{b^{2}}=1$\nযেখানে $a>b$\nউপবৃত্তটির উপকেন্দ্রিক লম্ব = $\\frac{2b^{2}}{a}$\nএবং বৃহদাক্ষের দৈর্ঘ্য = $2a$\nশর্তমতে, $\\frac{2b^{2}}{a}=\\frac{1}{2}.2a$\nবা, $\\frac{2b^{2}}{a}=a$\nবা, $a^{2}=2b^{2}$\nবা, $a=\\sqrt{2}b$\nউৎকেন্দ্রিকতা, $e=\\sqrt{1-\\frac{b^{2}}{a^{2}}}$\n$=\\sqrt{1-\\frac{b^{2}}{\\left( \\sqrt{2}b\\right) ^{2}}}=\\sqrt{\\frac{b^{2}}{2b^{2}}}=\\frac{1}{\\sqrt{2}}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0085",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি $y=2x+2$ রেখাটি $y^{2}=4ax$ পরাবৃত্তের একটি স্পর্শক হয় তবে এর উপকেন্দ্রিক লম্বের দৈর্ঘ্য কত?",
+   "options": {
+    "ক": "12",
+    "খ": "16",
+    "গ": "18",
+    "ঘ": "20"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0086",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x^{2}=6ky$ পরাবৃত্তটি $(9,2)$ বিন্দুগামী হলে, পরাবৃত্তটির উপকেন্দ্রিক লম্বের দৈর্ঘ্য কত?",
+   "options": {
+    "ক": "$\\frac{81}{2}$",
+    "খ": "$\\frac{81}{8}$",
+    "গ": "$\\frac{27}{4}$",
+    "ঘ": "$\\frac{27}{2}$"
+   },
+   "answer": "ক",
+   "explanation": "প্রদত্ত পরাবৃত্ত, $x^{2}=6ky$\nযেহেতু পরাবৃত্তটি $(9,2)$ বিন্দুগামী\nযেহেতু $81=6k.2$\nবা, $81=12k$\nবা, $k=\\frac{81}{12}$\nবা, $k=\\frac{27}{4}$\n∴পরাবৃত্তের সমীকরণ, $x^{2}=6.\\frac{27}{4}.y$\nবা, $x^{2}=\\frac{81}{2}y$ বা, $x^{2}=4.\\frac{81}{8}.y$\nবা, $x^{2}=4ay$ যেখানে $a=\\frac{81}{8}$\n∴উপকেন্দ্রিক লম্বের দৈর্ঘ্য = $4a=4.\\frac{81}{8}$ একক = $\\frac{81}{2}$ একক",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0087",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$y=3x+1$ রেখাটি $y^{2}=4ax$ পরাবৃত্তের স্পর্শক হলে পরাবৃত্তটির উপকেন্দ্রিক লম্বের দৈর্ঘ্য কোনটি?",
+   "options": {
+    "ক": "$\\frac{4}{\\sqrt{3}}$",
+    "খ": "$\\frac{4}{3}$",
+    "গ": "$3$",
+    "ঘ": "$12$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0088",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{y^{2}}{9}-\\frac{x^{2}}{7}=1$ অধিবৃত্তটির উপকেন্দ্রের স্থানাঙ্ক কোনটি?",
+   "options": {
+    "ক": "$(\\pm4,\\;\\;0)$",
+    "খ": "$\\left( \\pm4\\sqrt{7},\\;\\;0\\right)$",
+    "গ": "$(0,\\;\\;\\pm4)$",
+    "ঘ": "$(0,\\;\\;\\pm4\\sqrt{7})$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0089",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{y^{2}}{3}-\\frac{x^{2}}{4}=1$ অধিবৃত্তের অসমীতটের সমীকরণ—",
+   "options": {
+    "ক": "$2y=\\pm\\sqrt{3x}$",
+    "খ": "$\\sqrt{3}y=\\pm2x$",
+    "গ": "$3y=\\pm4x$",
+    "ঘ": "$4y=\\pm3x$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0090",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$y^{2}=8x+5$ পরাবৃত্তের উপকেন্দ্রিক লম্বের দৈর্ঘ্য কত?",
+   "options": {
+    "ক": "16",
+    "খ": "10",
+    "গ": "8",
+    "ঘ": "4"
+   },
+   "answer": "গ",
+   "explanation": "প্রদত্ত পরাবৃত্ত, $y^{2}=8x+5$\nবা, $y^{2}=8\\left( x+\\frac{5}{8}\\right)$\nবা, $y^{2}=4.2\\left( x+\\frac{5}{8}\\right)$\nবা, $y^{2}=4aX$\nযেখানে $X=x+\\frac{5}{8},\\;\\;Y=y$ এবং $a=2$\n∴উপকেন্দ্রিক লম্বের দৈর্ঘ্য = $4.a=4.2=8$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0091",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$7y^{2}=3px$ পরাবৃত্তটি $(2,3)$ বিন্দু দিয়ে যায়। পরাবৃত্তটির উপকেন্দ্রিক লম্বের দৈর্ঘ্য কত?",
+   "options": {
+    "ক": "$\\frac{3}{7}$",
+    "খ": "$\\frac{9}{8}$",
+    "গ": "$\\frac{9}{4}$",
+    "ঘ": "$\\frac{9}{2}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0092",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{x^{2}}{9}+\\frac{y^{2}}{4}=1$ উপবৃত্তের ফোকাসদ্বয়ের মধ্যবর্তী দূরত্ব—",
+   "options": {
+    "ক": "$2\\sqrt{3}$",
+    "খ": "$2\\sqrt{5}$",
+    "গ": "$2$",
+    "ঘ": "$3\\sqrt{2}$"
+   },
+   "answer": "গ",
+   "explanation": "উপবৃত্তের সমীকরণ, $\\frac{x^{2}}{9}+\\frac{y^{2}}{4}=1$\nবা, $\\frac{x^{2}}{3^{2}}+\\frac{y^{2}}{2^{2}}=1$\nবা, $\\frac{x^{2}}{a^{2}}+\\frac{y^{2}}{b^{2}}=1$ যেখানে $a=3$ এবং $b=2$\n∴উৎকেন্দ্রিকতা, $e=\\sqrt{\\frac{a^{2}-b^{2}}{a^{2}}}=\\sqrt{\\frac{9-4}{9}}=\\sqrt{\\frac{5}{9}}=\\frac{\\sqrt{5}}{3}$\nফোকাসদ্বয়ের দূরত্ব = $2ae=2.3.\\frac{\\sqrt{5}}{3}=2$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0093",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যে উপবৃত্তের উপকেন্দ্র $(1,-1)$, নিয়ামক রেখা $x-y+2=0$ এবং উৎকেন্দ্রিকতা $\\frac{1}{\\sqrt{2}}$ তার উপকেন্দ্রিক লম্বের দৈর্ঘ্য কত?",
+   "options": {
+    "ক": "$2$",
+    "খ": "$4$",
+    "গ": "$6\\sqrt{2}$",
+    "ঘ": "$8$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0094",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$y^{2}=-4ax$ হলে পরাবৃত্তের অবস্থান হবে—",
+   "options": {
+    "ক": "$x$ অক্ষের ডানে",
+    "খ": "$y$ অক্ষের ডানে",
+    "গ": "$x$ অক্ষের বামে",
+    "ঘ": "$y$ অক্ষের বামে"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0095",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{(x-4)^{2}}{64}+\\frac{(y+2)^{2}}{100}=1$ উপবৃত্তের উৎকেন্দ্রিকতা কত?",
+   "options": {
+    "ক": "$1$",
+    "খ": "$\\frac{3}{5}$",
+    "গ": "$\\frac{5}{3}$",
+    "ঘ": "$\\frac{4}{5}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0096",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x^{2}=12y$ পরাবৃত্তের নিয়ামকের সমীকরণ নিচের কোনটি?",
+   "options": {
+    "ক": "$x=0$",
+    "খ": "$y=0$",
+    "গ": "$x+3=0$",
+    "ঘ": "$y+3=0$"
+   },
+   "answer": "ঘ",
+   "explanation": "প্রদত্ত পরাবৃত্তের সমীকরণ, $x^{2}=12y$\nবা, $x^{2}=4.3.y$\nবা, $x^{2}=4ay$ যেখানে $a=3$\n∴নিয়ামকের সমীকরণ, $y=-a$\nবা, $y=-3$\n∴$y+3=0$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0097",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(3,4)$ উপকেন্দ্র ও $(0,0)$ শীর্ষবিন্দু বিশিষ্ট পরাবৃত্তের অক্ষের সমীকরণ নির্ণয় কর।",
+   "options": {
+    "ক": "$y=\\frac{4}{3}x$",
+    "খ": "$y=4x$",
+    "গ": "$y=3x$",
+    "ঘ": "$y=x$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0098",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$y^{2}=4y+4x-16$ পরাবৃত্তের উপকেন্দ্রিক লম্বের দৈর্ঘ্য কত?",
+   "options": {
+    "ক": "4",
+    "খ": "8",
+    "গ": "6",
+    "ঘ": "10"
+   },
+   "answer": "ক",
+   "explanation": "পরাবৃত্তের সমীকরণ, $y^{2}=4y+4x-16$\nবা, $y^{2}-4y+4=4x-16+4$\nবা, $(y-2)^{2}=4x-12$\nবা, $(y-2)^{2}=4.1.(x-3)$\nবা, $Y^{2}=4aX$; যেখানে $Y=y-2$\n$X=x-3$ এবং $a=1$\nউপকেন্দ্রিক লম্বের দৈর্ঘ্য = $\\left| 4a\\right| =\\left| 4.1\\right| =\\left| 4\\right| =4$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0099",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{x^{2}}{6}+\\frac{y^{2}}{4}=1$ উপবৃত্তের উৎকেন্দ্রিকতা কত?",
+   "options": {
+    "ক": "$\\frac{1}{\\sqrt{3}}$",
+    "খ": "$\\frac{1}{4}$",
+    "গ": "$\\frac{2}{3}$",
+    "ঘ": "$\\frac{1}{2}$"
+   },
+   "answer": "ক",
+   "explanation": "উপবৃত্তের সমীকরণ, $\\frac{x^{2}}{6}+\\frac{y^{2}}{4}=1$\nবা, $\\frac{x^{2}}{(\\sqrt{6})^{2}}+\\frac{y^{2}}{(2)^{2}}=1$\nবা, $\\frac{x^{2}}{a^{2}}+\\frac{y^{2}}{b^{2}}=1$\nযেখানে $a=\\sqrt{6}$ এবং $b=2$\nউৎকেন্দ্রিকতা, $e=\\sqrt{\\frac{a^{2}-b^{2}}{a^{2}}}=\\sqrt{\\frac{(\\sqrt{6})^{2}-2^{2}}{(\\sqrt{6})^{2}}}$\n$=\\sqrt{\\frac{6-4}{6}}=\\frac{1}{\\sqrt{3}}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0100",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x^{2}-y^{2}=18$ অধিবৃত্তের ফোকাসদ্বয়ের দূরত্ব কত?",
+   "options": {
+    "ক": "$2\\sqrt{2}$",
+    "খ": "$12$",
+    "গ": "$3$",
+    "ঘ": "$\\sqrt{2}$"
+   },
+   "answer": "খ",
+   "explanation": "অধিবৃত্তের সমীকরণ, $x^{2}-y^{2}=18$\nবা, $\\frac{x^{2}}{18}-\\frac{y^{2}}{18}=1$\nবা, $\\frac{x^{2}}{(\\sqrt{18})^{2}}-\\frac{y^{2}}{(\\sqrt{18})^{2}}=1$\nবা, $\\frac{x^{2}}{a^{2}}-\\frac{y^{2}}{b^{2}}=1$\nযেখানে, $a=\\sqrt{18}$ এবং $b=\\sqrt{18}$\nউৎকেন্দ্রিকতা, $e=\\sqrt{\\frac{a^{2}+b^{2}}{a^{2}}}=\\sqrt{\\frac{(\\sqrt{18})^{2}+(\\sqrt{18})^{2}}{(\\sqrt{18})^{2}}}$\n$=\\sqrt{\\frac{18+18}{18}}=\\sqrt{\\frac{36}{18}}=\\sqrt{2}$\nফোকাসদ্বয়ের দূরত্ব =\n$2ae=2.\\sqrt{18}.\\sqrt{2}=2.\\sqrt{36}=2.6=12$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0101",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x^{2}+4y^{2}=1$ উপবৃত্তের ক্ষুদ্র অক্ষের দৈর্ঘ্য কত?",
+   "options": {
+    "ক": "1",
+    "খ": "4",
+    "গ": "8",
+    "ঘ": "2"
+   },
+   "answer": "ক",
+   "explanation": "উপবৃত্তের সমীকরণ, $x^{2}=4y^{2}+1$\nবা, $\\frac{x^{2}}{1}+\\frac{y^{2}}{\\frac{1}{4}}=1$\nবা, $\\frac{x^{2}}{1^{2}}+\\frac{y^{2}}{\\left( \\frac{1}{2}\\right) ^{2}}=1$\nবা, $\\frac{x^{2}}{a^{2}}+\\frac{y^{2}}{b^{2}}=1$ [যেখানে $a=1$ এবং $b=\\frac{1}{2}$]\n∴ক্ষুদ্র অক্ষের দৈর্ঘ্য = $2b$ একক = $2.\\frac{1}{2}$ একক = 1 একক",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0102",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$y^{2}=4x$ পরাবৃত্তের মূলবিন্দুতে স্পর্শকের ঢাল কত?",
+   "options": {
+    "ক": "$-1$",
+    "খ": "$1$",
+    "গ": "$\\infty$",
+    "ঘ": "$0$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0103",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$11x^{2}+14y^{2}-4xy-48x-24y+66=0$ সমীকরণটি কোনটি নির্দেশ করে?",
+   "options": {
+    "ক": "বৃত্ত",
+    "খ": "পরাবৃত্ত",
+    "গ": "উপবৃত্ত",
+    "ঘ": "অধিবৃত্ত"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0104",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{x^{2}}{a^{2}}+\\frac{y^{2}}{b^{2}}=1(a>b)$ উপবৃত্তের নিয়ামকের সমীকরণ কোনটি?",
+   "options": {
+    "ক": "$x=\\frac{a}{e}$",
+    "খ": "$x=-\\frac{a}{e}$",
+    "গ": "$x=\\pm\\frac{a}{e}$",
+    "ঘ": "$x=\\pm\\frac{e}{a}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0105",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি $y=2x+2$ রেখাটি $y^{2}=4ax$ পরাবৃত্তকে স্পর্শ করে তবে উপকেন্দ্রিক লম্বের দৈর্ঘ্য কত?",
+   "options": {
+    "ক": "12",
+    "খ": "16",
+    "গ": "18",
+    "ঘ": "20"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0106",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$y^{2}=16x$ পরাবৃত্তের উপকেন্দ্রের স্থানাঙ্ক কোনটি?",
+   "options": {
+    "ক": "$(0,0)$",
+    "খ": "$(16,0)$",
+    "গ": "$(4,0)$",
+    "ঘ": "$(0,4)$"
+   },
+   "answer": "গ",
+   "explanation": "পরাবৃত্তের সমীকরণ, $y^{2}=16x$\nবা, $y^{2}=4.4.x$\nবা, $y^{2}=4ax$ যেখানে $a=4$\nপরাবৃত্তের উপকেন্দ্রের স্থানাঙ্ক = $(a,0)=(4,0)$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0107",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$y^{2}=2(x+3)$ পরাবৃত্তের শীর্ষবিন্দুর স্থানাঙ্ক কোনটি?",
+   "options": {
+    "ক": "$(3,0)$",
+    "খ": "$(0,3)$",
+    "গ": "$(-3,0)$",
+    "ঘ": "$(0,-3)$"
+   },
+   "answer": "গ",
+   "explanation": "প্রদত্ত পরাবৃত্ত, $y^{2}=2(x+3)$\nবা, $y^{2}=4.\\frac{1}{2}(x+3)$\nবা, $Y^{2}=4aX$ যেখানে $X=x+3$, $Y=y$ এবং $a=\\frac{1}{2}$\nশীর্ষবিন্দুতে, $X=0$ এবং $Y=0$\nবা, $x+3=0$ বা, $y=0$\nবা, $x=-3$\n∴শীর্ষবিন্দুর স্থানাঙ্ক $(-3,0)$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0108",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{(x-4)^{2}}{100}+\\frac{(y+2)^{2}}{64}=1$ উপবৃত্তের উৎকেন্দ্রিকতা কত?",
+   "options": {
+    "ক": "$1$",
+    "খ": "$\\frac{3}{5}$",
+    "গ": "$\\frac{5}{3}$",
+    "ঘ": "$\\frac{4}{5}$"
+   },
+   "answer": "খ",
+   "explanation": "প্রদত্ত উপবৃত্ত, $\\frac{(x-4)^{2}}{100}+\\frac{(y+2)^{2}}{6}=1$\nবা, $\\frac{(x-4)^{2}}{(10)^{2}}+\\frac{(x+2)^{2}}{(8)^{2}}=1$\nবা, $\\frac{X^{2}}{a^{2}}+\\frac{Y^{2}}{b^{2}}=1$ যেখানে\n$X=x-4,\\;\\;Y=y+2,\\;\\;a=10$ এবং $b=8$\n∴উপবৃত্তটির উৎকেন্দ্রিকতা, $e=\\sqrt{\\frac{a^{2}-b^{2}}{a^{2}}}$\n$=\\sqrt{\\frac{100-64}{100}}=\\sqrt{\\frac{36}{100}}=\\frac{6}{10}=\\frac{3}{5}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0109",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{x^{2}}{16}-\\frac{y^{2}}{9}=1$ অধিবৃত্তের অনুবন্ধী অক্ষের দৈর্ঘ্য কত?",
+   "options": {
+    "ক": "4",
+    "খ": "5",
+    "গ": "6",
+    "ঘ": "8"
+   },
+   "answer": "গ",
+   "explanation": "প্রদত্ত অধিবৃত্ত, $\\frac{x^{2}}{16}-\\frac{y^{2}}{9}=1$\nবা, $\\frac{x^{2}}{4^{2}}-\\frac{y^{2}}{b^{2}}=1$\nযেখানে a=4 এবং b=3\n∴অনুবন্ধী অক্ষের দৈর্ঘ্য = 2b = 2.3 একক = 6 একক",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0110",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$y^{2}=4px$ পরাবৃত্তটি (3,–2) বিন্দু দিয়ে অতিক্রম করলে তার উপকেন্দ্রের স্থানাঙ্ক কোনটি?",
+   "options": {
+    "ক": "$\\left( \\frac{2}{3},0\\right)$",
+    "খ": "$\\left( \\frac{4}{5},0\\right)$",
+    "গ": "$\\left( \\frac{2}{5},0\\right)$",
+    "ঘ": "$\\left( \\frac{1}{3},0\\right)$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0111",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$y^{2}=4x+8y$ পরাবৃত্তটির শীর্ষবিন্দু—",
+   "options": {
+    "ক": "$(1,2)$",
+    "খ": "$(-4,4)$",
+    "গ": "$(4,-4)$",
+    "ঘ": "$(-1,4)$"
+   },
+   "answer": "খ",
+   "explanation": "প্রদত্ত পরাবৃত্ত, $y^{2}=4x+8y$\nবা, $y^{2}-8y+16=4x+16$\nবা, $(y-4)^{2}=4(x+4)$\nবা, $Y^{2}=4.aX$ যেখানে $X=x+4,\\;\\;Y=y-4$ এবং $a=1$\nশীর্ষবিন্দুর স্থানাঙ্ক:\n$X=0$ এবং $Y=0$\nবা, $x+4=0$ বা, $y-4=0$\nবা, $x=-4$ বা, $y=4$\n∴পরাবৃত্তটির শীর্ষবিন্দু $(-4,4)$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0112",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x^{2}-5y^{2}=9$ অধিবৃত্তের উপকেন্দ্রিক লম্বের দৈর্ঘ্য কত?",
+   "options": {
+    "ক": "$\\frac{2}{5}$",
+    "খ": "$6\\sqrt{5}$",
+    "গ": "$\\frac{6}{5}$",
+    "ঘ": "$\\frac{18}{\\sqrt{5}}$"
+   },
+   "answer": "গ",
+   "explanation": "প্রদত্ত অধিবৃত্ত, $x^{2}-5y^{2}=9$\nবা, $\\frac{x^{2}}{9}-\\frac{5y^{2}}{9}=1$\nবা, $\\frac{x^{2}}{3^{2}}-\\frac{y^{2}}{\\left( \\frac{3}{\\sqrt{5}}\\right) ^{2}}=1$\nবা, $\\frac{x^{2}}{a^{2}}-\\frac{y^{2}}{b^{2}}=1$ যেখানে, $a=3$ এবং $b=\\frac{3}{\\sqrt{5}}$\n∴উপকেন্দ্রিক লম্বের দৈর্ঘ্য = $\\left| \\frac{2b^{2}}{a}\\right| =\\left| \\frac{2.\\left( \\frac{3}{\\sqrt{3}}\\right) ^{2}}{3}\\right|$\n$=\\left| \\frac{2.\\frac{9}{5}}{3}\\right| =\\left| \\frac{6}{5}\\right| =\\frac{6}{5}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0113",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$p$-এর মান কত হলে $px^{2}+4y^{2}=1$ উপবৃত্তটি $(\\pm1,0)$ বিন্দু দিয়ে যাবে?",
+   "options": {
+    "ক": "1",
+    "খ": "–1",
+    "গ": "0",
+    "ঘ": "–2"
+   },
+   "answer": "ক",
+   "explanation": "$px^{2}+4y^{2}=1$ উপবৃত্তটি $(\\pm1,0)$ বিন্দু দিয়ে গেলে, $p.(\\pm1)^{2}+4.0^{2}=1$\nবা, $p.1+0=1$ ∴$p=1$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0114",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$4y^{2}-9x^{2}=36$ অধিবৃত্তের শীর্ষবিন্দুর স্থানাঙ্ক—",
+   "options": {
+    "ক": "$(\\pm3,\\;\\;0)$",
+    "খ": "$(0,\\;\\;\\pm3)$",
+    "গ": "$(\\pm2,\\;\\;0)$",
+    "ঘ": "$(0,\\;\\;\\pm12)$"
+   },
+   "answer": "খ",
+   "explanation": "প্রদত্ত অধিবৃত্তের সমীকরণ, $4y^{2}-9x^{2}=36$\nবা, $\\frac{x^{2}}{9}-\\frac{x^{2}}{4}=1$\nবা, $\\frac{y^{2}}{b^{2}}-\\frac{x^{2}}{a^{2}}=1$ যেখানে $a=2$ এবং $b=3$\n∴শীর্ষবিন্দুর স্থানাঙ্ক = $(0,\\pm b)=(0,\\pm3)$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0115",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(x-4)^{2}=4(y-5)$ পরাবৃত্তের নিয়ামক রেখার সমীকরণ—",
+   "options": {
+    "ক": "$x=-6$",
+    "খ": "$x=6$",
+    "গ": "$y=-6$",
+    "ঘ": "$y=4$"
+   },
+   "answer": "ঘ",
+   "explanation": "প্রদত্ত পরাবৃত্ত, $(x-4)^{2}=4(y-5)$\nবা, $(x-4)^{2}=4.1.(y-5)$\nবা, $x^{2}=4ay$ যেখানে $X=x-4,\\;\\;Y=y-5$ এবং\n$a=1$\n∴নিয়ামক রেখার সমীকরণ, $Y=-a$ বা, $y-5=-1$\nবা, $y=-1+5$ ∴$y=4$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0116",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{x^{2}}{a^{2}}+\\frac{y^{2}}{b^{2}}=1,\\;\\;(a<b)$ উপবৃত্তের ক্ষুদ্রাক্ষের সমীকরণ—",
+   "options": {
+    "ক": "$x=0$",
+    "খ": "$y=0$",
+    "গ": "$x=a$",
+    "ঘ": "$y=b$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0117",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{x^{2}}{25}+\\frac{y^{2}}{100}=1$ উপবৃত্তের উৎকেন্দ্রিকতা কোনটি?",
+   "options": {
+    "ক": "$\\frac{\\sqrt{5}}{2}$",
+    "খ": "$\\frac{2}{\\sqrt{5}}$",
+    "গ": "$\\frac{\\sqrt{3}}{2}$",
+    "ঘ": "$\\frac{2}{\\sqrt{3}}$"
+   },
+   "answer": "গ",
+   "explanation": "উপবৃত্তের সমীকরণ, $\\frac{x^{2}}{25}+\\frac{y^{2}}{100}=1$\nবা, $\\frac{x^{2}}{5^{2}}+\\frac{y^{2}}{10^{2}}=1$\n∴উৎকেন্দ্রিকতা, $e=\\sqrt{1-\\frac{5^{2}}{10^{2}}}=\\sqrt{1-\\frac{25}{100}}$\n$=\\sqrt{\\frac{75}{100}}=\\sqrt{\\frac{3}{4}}=\\frac{\\sqrt{3}}{2}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0118",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x^{2}=4+\\frac{y^{2}}{4}$ অধিবৃত্তের উপকেন্দ্রের স্থানাঙ্ক কত?",
+   "options": {
+    "ক": "$(\\pm2,0)$",
+    "খ": "$(\\pm\\sqrt{5},0)$",
+    "গ": "$(\\pm2\\sqrt{5},0)$",
+    "ঘ": "$(\\pm5,\\;0)$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0119",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$y=mx+c$ রেখাটি $y^{2}=4ax$ পরাবৃত্তকে স্পর্শ করলে কোনটি সঠিক?",
+   "options": {
+    "ক": "$c=\\frac{a}{m}$",
+    "খ": "$c=\\frac{m}{a}$",
+    "গ": "$c=\\frac{a^{2}}{m}$",
+    "ঘ": "$c=\\frac{m^{2}}{a}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0120",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "অধিবৃত্তের উপকেন্দ্রিকতা $e$ হলে নিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "$e=0$",
+    "খ": "$e=1$",
+    "গ": "$e<1$",
+    "ঘ": "$e>1$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-mcq-0121",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x^{2}-2x+1=5y$ সমীকরণটি কী নির্দেশ করে।",
+   "options": {
+    "ক": "বৃত্ত",
+    "খ": "পরাবৃত্ত",
+    "গ": "উপবৃত্ত",
+    "ঘ": "অধিবৃত্ত"
+   },
+   "answer": "খ",
+   "explanation": "প্রদত্ত সমীকরণ, $x^{2}-2x+1=5y$\nবা, $(x-1)^{2}=5y$\nবা, $(x-1)^{2}=4.\\frac{5}{4}.y$\n∴সমীকরণটি একটি পরাবৃত্ত নির্দেশ করে।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

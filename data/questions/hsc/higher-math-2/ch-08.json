@@ -909,6 +909,2931 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0001",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$60{}^{\\circ}$ কোণে ক্রিয়ারত $\\sqrt{5}$ একক মানের দুইটি সমান বলের লব্ধি কত?",
+   "options": {
+    "ক": "$2\\sqrt{5}$",
+    "খ": "$\\sqrt{15}$",
+    "গ": "$\\sqrt{10+5\\sqrt{3}}$",
+    "ঘ": "$10+5\\sqrt{3}$"
+   },
+   "answer": "খ",
+   "explanation": "লব্ধি = $\\sqrt{\\left( \\sqrt{5}\\right) ^{2}+\\left( \\sqrt{5}\\right) ^{2}+2.\\sqrt{5}.\\sqrt{5}\\cos60{}^{\\circ}}$\n$=\\sqrt{5+5+2.5.\\frac{1}{2}}=\\sqrt{15}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0002",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "এক বিন্দুতে ক্রিয়ারত তিনটি বল $P$, $\\sqrt{3}P$, $P$ সাম্যাবস্থায় থাকলে প্রথম বল দুইটির মধ্যবর্তী কোণ—",
+   "options": {
+    "ক": "$60{}^{\\circ}$",
+    "খ": "$90{}^{\\circ}$",
+    "গ": "$120{}^{\\circ}$",
+    "ঘ": "$150{}^{\\circ}$"
+   },
+   "answer": "ঘ",
+   "explanation": "$P$ ও $\\sqrt{3}P$ এর মধ্যবর্তী কোণ $\\theta$ ও এদের লব্ধি $P$\n$P^{2}=P^{2}+\\left( \\sqrt{3}P\\right) ^{2}+2P.\\sqrt{3}P\\cos\\theta$\nবা, $P^{2}=P^{2}+3P^{2}+2\\sqrt{3}P^{2}\\cos\\theta$\nবা, $\\cos\\theta=-\\frac{3}{2\\sqrt{3}}=-\\frac{\\sqrt{3}}{2}$\nবা, $\\cos\\theta=\\cos150{}^{\\circ}$\n$\\therefore\\theta=150{}^{\\circ}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0003",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ত্রিভুজের অন্তঃস্থ কোণত্রয়ের সমদ্বিখন্ডকত্রয়ের ছেদবিন্দুকে কী বলা হয়?",
+   "options": {
+    "ক": "অন্তঃকেন্দ্র",
+    "খ": "পরিকেন্দ্র",
+    "গ": "ভরকেন্দ্র",
+    "ঘ": "লম্বকেন্দ্র"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0004",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "24 মিটার দীর্ঘ একটি দণ্ডের দুই প্রান্তে 12N এবং 8N মানের দুইটি সদৃশ সমান্তরাল বল ক্রিয়ারত হলে তাদের লব্ধি 8N বল হতে কত দূরে অবস্থান করবে?",
+   "options": {
+    "ক": "8 মিটার",
+    "খ": "9.6 মিটার",
+    "গ": "14.4 মিটার",
+    "ঘ": "20 মিটার"
+   },
+   "answer": "গ",
+   "explanation": "A C B\n24–x\nx\n12N 8N\n$\\therefore8x=12(24-x)$\nবা, $20x=12\\times24$\nবা, $x=14.4$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0005",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একই অনুভূমিক রেখায় 10 কেজি ও 5 কেজি ওজনের দুটি বিসদৃশ সমান্তরাল বল দুটি বিন্দুতে ক্রিয়ারত আছে। বৃহত্তর বল থেকে এদের লব্ধির প্রয়োগ বিন্দুর দূরত্ব 25 সে.মি. হলে বল দুটির মধ্যবর্তী দূরত্ব কত?",
+   "options": {
+    "ক": "৫০ সে.মি.",
+    "খ": "৭৫ সে.মি.",
+    "গ": "২৫ সে.মি.",
+    "ঘ": "১৫ সে.মি."
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0006",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "এক বিন্দুতে ক্রিয়ারত 7N মানের দুটি সমান বলের লব্ধি 7N হলে, বলদ্বয়ের মধ্যবর্তী কোণ কোনটি?",
+   "options": {
+    "ক": "$120{}^{\\circ}$",
+    "খ": "$90{}^{\\circ}$",
+    "গ": "$60{}^{\\circ}$",
+    "ঘ": "$30{}^{\\circ}$"
+   },
+   "answer": "ক",
+   "explanation": "$7^{2}=7^{2}+7^{2}+2.7.7\\cos\\alpha$\nবা, $\\cos\\alpha=\\frac{-1}{2}$\nবা, $\\infty=120{}^{\\circ}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0007",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি কণার উপর কার্যরত P ও Q মানের বলদ্বয় সমান ও একই রেখায় বিপরীতমুখী হলে, এদের লব্ধি কোনটি?",
+   "options": {
+    "ক": "$0$",
+    "খ": "$P+Q$",
+    "গ": "$P^{2}+Q^{2}$",
+    "ঘ": "$\\sqrt{P^{2}+Q^{2}}$"
+   },
+   "answer": "ক",
+   "explanation": "$R=\\sqrt{P^{2}+(-P)^{2}+2P(-P)\\cos0{}^{\\circ}}$\n$=\\sqrt{P^{2}+P^{2}-2P^{2}}$\n$=\\sqrt{2P^{2}-2P^{2}}=0$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0008",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দুটি সমান বলের লব্ধির বর্গ তাদের গুণফলের দ্বিগুণ হলে বলদ্বয়ের অন্তর্গত কোণ—",
+   "options": {
+    "ক": "$0{}^{\\circ}$",
+    "খ": "$90{}^{\\circ}$",
+    "গ": "$135{}^{\\circ}$",
+    "ঘ": "$180{}^{\\circ}$"
+   },
+   "answer": "খ",
+   "explanation": "$R^{2}=P^{2}+Q^{2}+2PQ\\cos\\alpha$\nবা, $2.P.P=P^{2}+P^{2}+2P^{2}\\cos\\alpha$\nবা, $\\cos\\alpha=0$\n$\\therefore\\alpha=90{}^{\\circ}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0009",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "12N ও 16N সদৃশ সমান্তরাল বলদ্বয় A ও B বিন্দুতে এবং লব্ধি C বিন্দুতে ক্রিয়াশীল যেখানে AB = 14 মিটার। BC এর মান কত মিটার?",
+   "options": {
+    "ক": "$42$",
+    "খ": "$\\frac{49}{2}$",
+    "গ": "$8$",
+    "ঘ": "$6$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0010",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "3N ও 4N মানের দুটি বল লম্বভাবে ক্রিয়া করলে লব্ধির মান কত?",
+   "options": {
+    "ক": "$2N$",
+    "খ": "$3N$",
+    "গ": "$5N$",
+    "ঘ": "$7N$"
+   },
+   "answer": "গ",
+   "explanation": "$R^{2}=P^{2}+Q^{2}+2PQ\\cos90{}^{\\circ}$\n$=P^{2}+Q^{2}=3^{2}+4^{2}=25$ $\\therefore R=5$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0011",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$2N,\\;\\;4N$ এবং $6N$ বলত্রয় একটি বস্তুর উপর ক্রিয়া করে ভারসাম্য সৃষ্টি করে। $2N$ ও $6N$ এর মধ্যবর্তী কোণ কত?",
+   "options": {
+    "ক": "$0{}^{\\circ}$",
+    "খ": "$90{}^{\\circ}$",
+    "গ": "$180{}^{\\circ}$",
+    "ঘ": "$270{}^{\\circ}$"
+   },
+   "answer": "গ",
+   "explanation": "$2^{2}+6^{2}+2.2.6\\cos\\alpha=4^{2}$\nবা, $\\cos\\alpha=-1$ $\\therefore\\alpha=180{}^{\\circ}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0012",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\sqrt{3}$ একক দুটি সমান বল $120{}^{\\circ}$ কোণে এক বিন্দুতে ক্রিয়াশীল হলে তাদের লব্ধির মান কত?",
+   "options": {
+    "ক": "$\\sqrt{3}$ একক",
+    "খ": "$3$ একক",
+    "গ": "$2\\sqrt{3}$ একক",
+    "ঘ": "$4\\sqrt{3}$ একক"
+   },
+   "answer": "ক",
+   "explanation": "$R=\\sqrt{(\\sqrt{3})^{2}+(\\sqrt{3})^{2}+2.\\sqrt{3}.\\sqrt{3}\\cos120}$\n$=\\sqrt{3+3+6.\\left( -\\frac{1}{2}\\right) }=\\sqrt{3}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0013",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একই বিন্দুতে ক্রিয়ারত দুইটি বল P ও 2P। তাদের লব্ধি R, P বলের উপর লম্ব হলে তাদের অন্তর্গত কোণ কত?",
+   "options": {
+    "ক": "$30{}^{\\circ}$",
+    "খ": "$60{}^{\\circ}$",
+    "গ": "$90{}^{\\circ}$",
+    "ঘ": "$120{}^{\\circ}$"
+   },
+   "answer": "ঘ",
+   "explanation": "$P+Q\\cos\\alpha=0$\nবা, $P+2P\\cos\\alpha=0$\nবা, $\\cos\\alpha=\\frac{-1}{2}$\n$\\therefore\\alpha=120{}^{\\circ}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0014",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "u ও v দুটি বেগ পরস্পর বিপরীত দিকে ক্রিয়া করলে এদের লব্ধি বেগ হবে—",
+   "options": {
+    "ক": "$\\sqrt{u+v}$",
+    "খ": "$u+v$",
+    "গ": "$u-v$",
+    "ঘ": "$\\sqrt{u-v}$"
+   },
+   "answer": "গ",
+   "explanation": "u ও v দুটি বেগ পরস্পর বিপরীত দিকে ক্রিয়া করলে এবং $u>v$ হলে, লব্ধি = $u-v$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0015",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো বিন্দুতে $120{}^{\\circ}$ কোণে ক্রিয়াশীল দুইটি বলের বৃহত্তম বলটি 16N এবং ক্ষুদ্রতম বলটি লব্ধির সাথে সমকোণ উৎপন্ন করে। ক্ষুদ্রতম বলটি কত?",
+   "options": {
+    "ক": "$\\sqrt{3}N$",
+    "খ": "$3N$",
+    "গ": "$8N$",
+    "ঘ": "$8\\sqrt{3}N$"
+   },
+   "answer": "গ",
+   "explanation": "বল ক্ষুদ্রতম বলের সাথে লম্ব হলে $P+Q\\cos\\alpha=0$;\nP ক্ষুদ্রতম বল\nবা, $P+16.\\cos120{}^{\\circ}=0$\nবা, $P-8=0$\nবা, $P=8$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0016",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো বিন্দুতে ভারসাম্য সৃষ্টিকারী 1N, 1N এবং 2N মানের তিনটি বলের ১ম দুইটির অন্তর্ভুক্ত কোণ কোনটি?",
+   "options": {
+    "ক": "$0{}^{\\circ}$",
+    "খ": "$90{}^{\\circ}$",
+    "গ": "$120{}^{\\circ}$",
+    "ঘ": "$180{}^{\\circ}$"
+   },
+   "answer": "ক",
+   "explanation": "1N, 1N এবং 2N বল তিনটি ভারসাম্য সৃষ্টি করলে 1N এবং 1N বল দুইটির লব্ধি হবে 2N বলের সমান।\nএখন, 1N এবং 1N বলের মধ্যবর্তী কোণ $\\alpha$ হলে, $2^{2}=1^{2}+1^{2}+2.1.1\\cos\\alpha$\nবা, $4=1+1+2\\cos\\alpha$\nবা, $2\\cos\\alpha=4-2=2$\nবা, $\\cos\\alpha=1=\\cos0{}^{\\circ}$ $\\therefore\\alpha=0{}^{\\circ}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0017",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "5p এবং 4p মানের দুইটি বল একটি কণার উপর $\\alpha$ কোণে ক্রিয়া করে। তাদের লব্ধি $\\sqrt{21}p$ হলে $\\alpha$ এর মান কত?",
+   "options": {
+    "ক": "$30{}^{\\circ}$",
+    "খ": "$60{}^{\\circ}$",
+    "গ": "$90{}^{\\circ}$",
+    "ঘ": "$120{}^{\\circ}$"
+   },
+   "answer": "ঘ",
+   "explanation": "$R^{2}=P^{2}+Q^{2}+2PQ\\cos\\alpha$\nবা, $(\\sqrt{21}p)^{2}=(5p)^{2}+(4p)^{2}+2.5.p.4p.\\cos\\alpha$\nবা, $21p^{2}=25p^{2}+16p^{2}+40p^{2}\\cos\\alpha$\nবা, $40p^{2}\\cos\\alpha=21p^{2}-41p^{2}$\nবা, $40p^{2}\\cos\\alpha=-20p^{2}$\nবা, $\\cos\\alpha=\\frac{-20p^{2}}{40p^{2}}$\nবা, $\\cos\\alpha=\\frac{1}{2}$\nবা, $\\cos\\beta=\\cos120{}^{\\circ}$\n$\\therefore\\alpha=120{}^{\\circ}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0018",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "11N ও 13N বলদ্বয় পরস্পর লম্বভাবে ক্রিয়া করলে লব্ধির মান কত হবে?",
+   "options": {
+    "ক": "$2\\sqrt{6}N$",
+    "খ": "$\\sqrt{290}N$",
+    "গ": "$24N$",
+    "ঘ": "$290N$"
+   },
+   "answer": "খ",
+   "explanation": "লব্ধি, $R=\\sqrt{P^{2}+Q^{2}}$\n$=\\sqrt{(11N)^{2}+(13N)^{2}}=\\sqrt{121N^{2}+169N^{2}} =\\sqrt{290}N$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0019",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "30 মিটার দৈর্ঘ্যবিশিষ্ট AB দণ্ডের A প্রান্তে 20 কেজি ওজন ও B প্রান্তে P কেজি ওজন ঝুলানো আছে। এদের লব্ধি C বিন্দুতে ক্রিয়াশীল। AC এর দৈর্ঘ্য 20 মিটার হলে P বলটির মান কত?",
+   "options": {
+    "ক": "10N",
+    "খ": "30N",
+    "গ": "40N",
+    "ঘ": "50N"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0020",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বিন্দুতে 3N, 5N ও 7N মানের তিনটি বল ভিন্ন ভিন্ন রেখা বরাবর ক্রিয়ারত থেকে সাম্যাবস্থার সৃষ্টি করেছে। ক্ষুদ্রতর বল দুইটির অন্তর্ভুক্ত কোণ কত?",
+   "options": {
+    "ক": "$60{}^{\\circ}$",
+    "খ": "$120{}^{\\circ}$",
+    "গ": "$\\cos^{-1}\\left( \\frac{31}{42}\\right)$",
+    "ঘ": "$\\cos^{-1}\\left( \\frac{17}{14}\\right)$"
+   },
+   "answer": "ক",
+   "explanation": "বলত্রয় 3N, 5N, 7N\n3N ও 5N বলদ্বয়ের অন্তর্ভুক্ত কোণ $\\alpha$ হলে,\n$7^{2}=3^{2}+5^{2}+2.3.5\\cos\\alpha$\nবা, $9+25+30\\cos\\alpha=49$\nবা, $30\\cos\\alpha=15$\nবা, $\\cos\\alpha=\\frac{1}{2}$\n$\\therefore\\alpha=60{}^{\\circ}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0021",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "2N এবং 3N মানের দুইটি বল পরস্পর বিপরীত দিকে ক্রিয়া করে। এদের লব্ধি কোন দিকে ক্রিয়া করবে?",
+   "options": {
+    "ক": "3N বলের ক্রিয়ারেখার সাথে লম্ব বরাবর",
+    "খ": "3N বলের ক্রিয়ারেখা বরাবর",
+    "গ": "2N বলের ক্রিয়ারেখা বরাবর",
+    "ঘ": "2N বলের ক্রিয়ারেখার সাথে লম্ব বরাবর"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0022",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সমবিন্দু দুইটি বলের লব্ধি বৃহত্তম হয় যখন বলদ্বয়ের অন্তর্গত কোণ—",
+   "options": {
+    "ক": "$0{}^{\\circ}$",
+    "খ": "$45{}^{\\circ}$",
+    "গ": "$90{}^{\\circ}$",
+    "ঘ": "$180{}^{\\circ}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0023",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ত্রিভুজের বাহুত্রয়ের লম্ব সমদ্বিখণ্ডক তিনটির ছেদবিন্দু হলো—",
+   "options": {
+    "ক": "অন্তঃকেন্দ্র",
+    "খ": "পরিকেন্দ্র",
+    "গ": "ভরকেন্দ্র",
+    "ঘ": "লম্বকেন্দ্র"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0024",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\sqrt{3}$ এককের দুইটি সমান বল $120{}^{\\circ}$ কোণে একটি বিন্দুতে কাজ করে তাদের লব্ধির মান কত?",
+   "options": {
+    "ক": "$\\sqrt{3}$",
+    "খ": "$4\\sqrt{3}$",
+    "গ": "$3$",
+    "ঘ": "$2\\sqrt{3}$"
+   },
+   "answer": "ক",
+   "explanation": "লব্ধি =\n$\\sqrt{(\\sqrt{3})^{2}+(\\sqrt{3})^{2}+2.2\\sqrt{2}.\\sqrt{3}.\\cos120{}^{\\circ}}$\n$=\\sqrt{3+3+2.\\sqrt{3}.\\sqrt{3}.\\left( -\\frac{1}{2}\\right) } =\\sqrt{3+3-3}=\\sqrt{3}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0025",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "P ও 25N মানের দুইটি বলের লব্ধি 20N যা P এর সাথে লম্বভাবে স্থাপিত হলে P এর মান কোনটি?",
+   "options": {
+    "ক": "10N",
+    "খ": "20N",
+    "গ": "25N",
+    "ঘ": "15N"
+   },
+   "answer": "ঘ",
+   "explanation": "বলদ্বয়ের অন্তর্গত কোণ, $\\alpha$ হলে, $\\tan90{}^{\\circ}=\\frac{25\\sin\\alpha}{P+25\\cos\\alpha}$\nবা, $\\frac{1}{0}=\\frac{25\\sin\\alpha}{P+25\\cos\\alpha}=0$\n$\\therefore\\cos\\alpha=-\\frac{P}{25}$\nআবার, $(20)^{2}=P^{2}+(25)^{2}+2.P.25\\left( -\\frac{P}{25}\\right)$\nবা, $400=P^{2}+625-2P^{2}$\nবা, $P^{2}=625-400=225$\n$\\therefore P=15N$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0026",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "4N ও 6N মানের দুইটি বল এক বিন্দুতে পরস্পর বিপরীত দিকে ক্রিয়া করলে এদের লব্ধি কোনটি?",
+   "options": {
+    "ক": "2N",
+    "খ": "5.21N",
+    "গ": "7.21N",
+    "ঘ": "10N"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0027",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "P ও Q দুইটি সমান ও সমান্তরাল বল বিপরীত দিকে ক্রিয়াশীল হলে তাদের লব্ধি কত?",
+   "options": {
+    "ক": "P+Q",
+    "খ": "P–Q",
+    "গ": "Q–P",
+    "ঘ": "0"
+   },
+   "answer": "ঘ",
+   "explanation": "বিপরীত দিকে ক্রিয়াশীল বলের ক্ষেত্রে লব্ধি বল = $P\\sim Q$ $=P-P\\quad [\\therefore P=Q]=0$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0028",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "10N ও 8N মানের দুইটি বল এক বিন্দুতে পরস্পর বিপরীত দিকে ক্রিয়া করলে তাদের লব্ধির মান কোনটি?",
+   "options": {
+    "ক": "164 N",
+    "খ": "18 N",
+    "গ": "$\\sqrt{164}$N",
+    "ঘ": "2N"
+   },
+   "answer": "ঘ",
+   "explanation": "লব্ধি, R = 10N–8N = 2N\n$42\\times AC=24\\times BC$\nবা, $\\frac{AC}{BC}=\\frac{24}{42}=\\frac{4}{7}=4:7$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0029",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো বিন্দুতে ক্রিয়ারত $(2+2\\sqrt{2})$N মানের দুইটি সমান বলের লব্ধি বল $(4+4\\sqrt{2})$N হলে, তাদের অন্তর্ভুক্ত কোণ কত?",
+   "options": {
+    "ক": "$0{}^{\\circ}$",
+    "খ": "$45{}^{\\circ}$",
+    "গ": "$90{}^{\\circ}$",
+    "ঘ": "$180{}^{\\circ}$"
+   },
+   "answer": "ক",
+   "explanation": "$R^{2}=P^{2}+Q^{2}+2PQ\\cos\\alpha$\nবা, $(4+4\\sqrt{2})^{2}=(2+2\\sqrt{2})^{2}+(2+2\\sqrt{2})^{2}.$\n$2.(2+2\\sqrt{2}).(2+2\\sqrt{2})^{2}.\\cos\\alpha$\nবা, $(24+11\\sqrt{2})\\cos\\alpha=48+32\\sqrt{2}-24-16\\sqrt{2}$\nবা, $\\cos\\alpha=\\frac{24+16\\sqrt{2}}{24+16\\sqrt{2}}$\nবা, $\\cos\\alpha=1$\nবা, $\\cos\\alpha=\\cos0{}^{\\circ}$\n$\\therefore\\alpha=0{}^{\\circ}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0030",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো জড় বস্তুর উপর A ও B বিন্দুতে যথাক্রমে 42N ও 24N মানের দুইটি অসদৃশ সমান্তরাল বল কার্যরত। যদি BA এর বর্ধিতাংশের উপর C বিন্দুতে তাদের লব্ধির ক্রিয়াবিন্দু কার্যরত হয়, তবে AC ও BC এর অনুপাত কোনটি?",
+   "options": {
+    "ক": "7:6",
+    "খ": "7:4",
+    "গ": "6:7",
+    "ঘ": "4:7"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0031",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "u ও v (u < v) বেগদ্বয়ের—\ni. বৃহত্তম লব্ধি = u+v\nii. ক্ষুদ্রতম লব্ধি = u–v\niii.তাদের মধ্যবর্তী কোণ $90{}^{\\circ}$ হলে লব্ধি = $\\sqrt{u^{2}+v^{2}}$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0032",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "3 একক দূরত্বে A ও B বিন্দুতে ক্রিয়ারত 6 এবং 3 একক মানের সমান্তরাল বলদ্বয়—\ni. সদৃশ হলে, লব্ধির মান 9 একক\nii. বিসদৃশ হলে, লব্ধির মান 3 একক\niii.সদৃশ এবং লব্ধি C বিন্দুতে ক্রিয়ারত হলে, AC = 1 একক\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0033",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "P এবং Q বল দুইটি পরস্পর বিপরীত দিকে ক্রিয়া করলে লব্ধি হয় 5N এবং একই দিকে ক্রিয়া করলে লব্ধি হয় 7N.\ni. P বলের মান 6N\nii. Q বলের মান 1N\niii.বল দুইটির মধ্যবর্তী কোণ যথাক্রমে $180{}^{\\circ}$ এবং $0{}^{\\circ}$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0034",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "[[img:data/media/hsc-hm2/mcq-c8-41.png]]\nR এর মান কত নিউটন?",
+   "options": {
+    "ক": "775",
+    "খ": "35",
+    "গ": "$5\\sqrt{37}$",
+    "ঘ": "$25$"
+   },
+   "answer": "গ",
+   "explanation": "P ও Q এর অন্তর্গত কোণ $60{}^{\\circ}$\n$\\therefore R=\\sqrt{P^{2}+Q^{2}+2PQ\\cos60{}^{\\circ}}$\n$=\\sqrt{(20)^{2}+(15)^{2}+2.20.15\\times\\frac{1}{2}}$\n$=\\sqrt{925}=5\\sqrt{37}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0035",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "[[img:data/media/hsc-hm2/mcq-c8-41.png]]\nOY বরাবর Q এর লম্বাংশ কত নিউটন?",
+   "options": {
+    "ক": "0",
+    "খ": "$\\frac{15}{2}$",
+    "গ": "$\\frac{15\\sqrt{3}}{2}$",
+    "ঘ": "$15$"
+   },
+   "answer": "গ",
+   "explanation": "OY বরাবর অর্থাৎ উল্লম্ব বরাবর Q এর লম্বাংশ = $P\\sin0{}^{\\circ}+\\alpha\\sin60{}^{\\circ} =0+15\\times\\frac{\\sqrt{3}}{2}=\\frac{15\\sqrt{3}}{2}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0036",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\sqrt{3},2$ এবং $1N$ ওজনের তিনটি সমবিন্দু বল সাম্যাবস্থায় আছে। প্রথম দুইটির অন্তর্ভুক্ত কোণ কত?",
+   "options": {
+    "ক": "$90{}^{\\circ}$",
+    "খ": "$120{}^{\\circ}$",
+    "গ": "$150{}^{\\circ}$",
+    "ঘ": "$60{}^{\\circ}$"
+   },
+   "answer": "গ",
+   "explanation": "$\\sqrt{3}$ ও 2 এর মধ্যবর্তী কোণ $\\theta$ এবং এদের লব্ধি 1.\n$1^{2}=(\\sqrt{3})^{2}+2^{2}+2\\sqrt{3}.2\\cos\\theta$\nবা, $-6=4\\sqrt{3}\\cos\\theta$\nবা, $\\cos\\theta=-\\frac{6}{4\\sqrt{3}}$\nবা, $\\cos\\theta=-\\frac{\\sqrt{3}}{2}$ $\\therefore\\theta=150{}^{\\circ}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0037",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ABC ত্রিভুজের অন্তঃকেন্দ্র I বিন্দুতে IA, IB, IC বরাবর P, Q, R বল তিনটি ক্রিয়ারত আছে। তারা ভারসাম্য সৃষ্টি করলে $\\angle AIB$=?",
+   "options": {
+    "ক": "$90{}^{\\circ}+\\frac{B}{2}$",
+    "খ": "$90{}^{\\circ}-\\frac{B}{2}$",
+    "গ": "$90{}^{\\circ}+\\frac{C}{2}$",
+    "ঘ": "$90{}^{\\circ}-\\frac{C}{2}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0038",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো বিন্দুতে ক্রিয়ারত P নিউটন ও 12 নিউটন বল দুইটির লব্ধি $3\\sqrt{7}$ নিউটন, যা P বলের দিকের সাথে $90{}^{\\circ}$ কোণ উৎপন্ন করে। P এর মান নিচের কোনটি?",
+   "options": {
+    "ক": "2N",
+    "খ": "6N",
+    "গ": "9N",
+    "ঘ": "14N"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0039",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$1,2,\\sqrt{3}$ মানের একটি বিন্দুগামী তিনটি বল সাম্যাবস্থায় থাকলে প্রথম বল দুইটির অন্তর্গত কোণ নিচের কোনটি?",
+   "options": {
+    "ক": "$0{}^{\\circ}$",
+    "খ": "$90{}^{\\circ}$",
+    "গ": "$120{}^{\\circ}$",
+    "ঘ": "$180{}^{\\circ}$"
+   },
+   "answer": "গ",
+   "explanation": "1 ও 2 এর অন্তর্ভুক্ত কোণ $\\alpha$ এবং লব্ধি $\\sqrt{3}$\nঅতএব, $\\left( \\sqrt{3}\\right) ^{2}=1^{2}+2^{2}+2.1.2\\cos\\alpha$\nবা, $3=5+4\\cos\\alpha$\nবা, $\\cos\\alpha=-\\frac{1}{2}$ $\\therefore\\alpha=120{}^{\\circ}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0040",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "28cm ব্যবধানে দুইটি বিন্দু A ও B তে 15 কেজি এবং 9 কেজি ওজনের দুইটি অসদৃশ সমান্তরাল বল কার্যরত আছে। বল দুইটির লব্ধির প্রয়োগ বিন্দু A বিন্দু থেকে কত দূরত্বে হবে?",
+   "options": {
+    "ক": "24cm",
+    "খ": "36cm",
+    "গ": "42cm",
+    "ঘ": "32cm"
+   },
+   "answer": "গ",
+   "explanation": "$P\\times AC=Q\\times BC$\nবা, $15\\times AC=9\\times BC$\nবা, $\\frac{BC}{15}=\\frac{AC}{9}=\\frac{BC-AC}{15-9}=\\frac{AB}{6}$\n$AC=\\frac{9\\times28}{6}$\n$\\therefore AC=42$ সে.মি.।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0041",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "P, P মানের সমবিন্দু দুইটি বলের লব্ধি P হলে, বল দুইটির অন্তর্গত কোণ কত?",
+   "options": {
+    "ক": "$120{}^{\\circ}$",
+    "খ": "$150{}^{\\circ}$",
+    "গ": "$180{}^{\\circ}$",
+    "ঘ": "$210{}^{\\circ}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0042",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\sqrt{5}$ এককের দুইটি সমান বল $120{}^{\\circ}$ কোণে একটি বিন্দুতে ক্রিয়া করে, এদের লব্ধির মান-",
+   "options": {
+    "ক": "$4\\sqrt{5}$",
+    "খ": "$3\\sqrt{5}$",
+    "গ": "$2\\sqrt{5}$",
+    "ঘ": "$\\sqrt{5}$"
+   },
+   "answer": "ঘ",
+   "explanation": "$R^{2}=(\\sqrt{5})^{2}+(\\sqrt{5})^{2}+2.\\sqrt{5}.\\sqrt{5}\\cos120{}^{\\circ}$\n$=5+5+10.\\left( -\\frac{1}{2}\\right) =10-5=5$ $\\therefore R=\\sqrt{5}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0043",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দুইটি সমান বলের ক্রিয়ারেখা পরস্পর লম্ব। এদের লব্ধি একটি বলের—",
+   "options": {
+    "ক": "অর্ধেক",
+    "খ": "দ্বিগুণ",
+    "গ": "$\\sqrt{2}$ গুণ",
+    "ঘ": "$\\frac{1}{\\sqrt{2}}$ গুণ"
+   },
+   "answer": "গ",
+   "explanation": "$R^{2}=p^{2}+p^{2}+2p^{2}\\cos90{}^{\\circ}=2p^{2}$\nবা, $R=p\\sqrt{2}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0044",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "এক বিন্দুতে ক্রিয়াশীল u ও v দুইটি বেগের লব্ধি w, যদি $u=v=w$ হয়, তবে বেগ দুইটির অন্তর্ভুক্ত কোণ কত?",
+   "options": {
+    "ক": "$30{}^{\\circ}$",
+    "খ": "$60{}^{\\circ}$",
+    "গ": "$190{}^{\\circ}$",
+    "ঘ": "$120{}^{\\circ}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0045",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "R মানের দুইটি সদৃশ সমান্তরাল বলের লব্ধি কোনটি?",
+   "options": {
+    "ক": "$R^{2}$",
+    "খ": "$2R$",
+    "গ": "$0$",
+    "ঘ": "$3R$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0046",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সমমানের দুইটি বলের লব্ধির বর্গ বলদ্বয়ের গুণফলের তিনগুণ হলে তাদের মধ্যবর্তী কোণ কত হবে?",
+   "options": {
+    "ক": "$30{}^{\\circ}$",
+    "খ": "$45{}^{\\circ}$",
+    "গ": "$60{}^{\\circ}$",
+    "ঘ": "$120{}^{\\circ}$"
+   },
+   "answer": "গ",
+   "explanation": "$R^{2}=3P^{2}$\nবা, $P^{2}+P^{2}+2P^{2}\\cos\\alpha=3P^{2}$\nবা, $2P^{2}\\cos\\alpha=P^{2}$\nবা, $\\cos\\alpha=\\frac{1}{2}$\nবা, $\\alpha=60{}^{\\circ}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0047",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "3, 5 ও 7 একক মানের তিনটি বেগ কোনো বস্তুকণার উপর ক্রিয়া করে তাকে স্থিতিশীল রাখলে প্রথম বেগ দুইটির মধ্যবর্তী কোণ নিচের কোনটি?",
+   "options": {
+    "ক": "$30{}^{\\circ}$",
+    "খ": "$60{}^{\\circ}$",
+    "গ": "$90{}^{\\circ}$",
+    "ঘ": "$120{}^{\\circ}$"
+   },
+   "answer": "খ",
+   "explanation": "মধ্যবর্তী কোণ $\\alpha$ হলে,\n$7^{2}=3^{2}+5^{2}+2.3.5\\cos\\alpha$\nবা, $49=34+30\\cos\\alpha$\nবা, $\\cos\\alpha=\\frac{1}{2}$ $\\therefore\\alpha=60{}^{\\circ}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0048",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "3N ও 5N মানের দুটি বল কোন বিন্দুতে পরস্পর বিপরীত দিকে ক্রিয়া করলে তাদের লব্ধির মান নিচের কোনটি?",
+   "options": {
+    "ক": "–2N",
+    "খ": "2N",
+    "গ": "4N",
+    "ঘ": "8N"
+   },
+   "answer": "খ",
+   "explanation": "লব্ধি বলের মান = P–Q = (5–3)N = 2N",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0049",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$90{}^{\\circ}$ কোণে ক্রিয়াশীল দুটি বলের লব্ধি 12N। এদের একটি অংশ অনুভূমিক দিকে 5N হলে অপরটি কত?",
+   "options": {
+    "ক": "7N",
+    "খ": "11N",
+    "গ": "13N",
+    "ঘ": "$\\sqrt{119}$N"
+   },
+   "answer": "ঘ",
+   "explanation": "$R^{2}=P^{2}+Q^{2}$\nবা, $12^{2}=5^{2}+Q^{2}$\nবা, $Q=\\sqrt{119}N$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0050",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "10N ও 8N মানের দুইটি বল এক বিন্দুতে পরস্পর বিপরীত দিকে ক্রিয়া করলে তাদের লব্ধির মান কোনটি?",
+   "options": {
+    "ক": "164N",
+    "খ": "18N",
+    "গ": "$\\sqrt{164}$N",
+    "ঘ": "2N"
+   },
+   "answer": "ঘ",
+   "explanation": "লব্ধি, $R=10N-8N=2N$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0051",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "6 kg-wt একটি লৌহদণ্ডের এক প্রান্তে 7 kg-wt একটি বস্তু ঝুলালে উক্ত প্রান্ত হতে 3m দূরে একটি বিন্দুতে ভারসাম্য সৃষ্টি হয়, দণ্ডটির দৈর্ঘ্য কত?",
+   "options": {
+    "ক": "7 মিটার",
+    "খ": "6 মিটার",
+    "গ": "5 মিটার",
+    "ঘ": "4 মিটার"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0052",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\sqrt{2}$ একক মানের দুইটি সমান বল $120{}^{\\circ}$ কোণে একটি বিন্দুতে ক্রিয়া করলে তাদের লব্ধির মান কত?",
+   "options": {
+    "ক": "$2\\sqrt{6}$",
+    "খ": "$\\sqrt{6}$",
+    "গ": "$2\\sqrt{2}$",
+    "ঘ": "$\\sqrt{2}$"
+   },
+   "answer": "ঘ",
+   "explanation": "$R^{2}=2+2+2.2\\cos120{}^{\\circ}$ $\\therefore R=\\sqrt{2}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0053",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো বিন্দুতে 3 পাউন্ড, 4 পাউন্ড এবং 5 পাউন্ড ওজনের তিনটি বল ক্রিয়া করে সাম্যাবস্থা সৃষ্টি করলে প্রথম দুটি বলের মধ্যবর্তী কোণ কত?",
+   "options": {
+    "ক": "$0{}^{\\circ}$",
+    "খ": "$45{}^{\\circ}$",
+    "গ": "$60{}^{\\circ}$",
+    "ঘ": "$90{}^{\\circ}$"
+   },
+   "answer": "ঘ",
+   "explanation": "3p, 4p বলদ্বয়ের লব্ধি 5p\n$5^{2}=3^{2}+4^{2}+2.3.4.\\cos\\alpha$\nবা, $0=24\\cos\\alpha$\nবা, $\\cos\\alpha=0$\n$\\therefore\\alpha=90{}^{\\circ}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0054",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "5N ও 6N মানের দুইটি বল এক বিন্দুতে পরস্পর $120{}^{\\circ}$ কোণে ক্রিয়ারত হলে এদের লব্ধির মান কোনটি?",
+   "options": {
+    "ক": "1 N",
+    "খ": "11 N",
+    "গ": "31 N",
+    "ঘ": "$\\sqrt{31}$N"
+   },
+   "answer": "ঘ",
+   "explanation": "এখানে, বলদ্বয় $P=5N,\\;\\;Q=6N$\nঅন্তর্গত কোণ, $\\alpha=120{}^{\\circ}$\nলব্ধি, $R=\\sqrt{P^{2}+Q^{2}+2PQ\\cos\\alpha}$\n$=\\sqrt{5^{2}+6^{2}+2.5.6\\cos120{}^{\\circ}}$\n$=\\sqrt{25+36+60.\\left( -\\frac{1}{2}\\right) }$\n$=\\sqrt{61-30}$\n$=\\sqrt{31}N$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0055",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তিনটি সমমানের বল ক্রিয়া করে একটি বস্তুকণাকে সাম্যাবস্থায় রাখে। বলগুলোর মধ্যবর্তী কোণ কত?",
+   "options": {
+    "ক": "$60{}^{\\circ}$",
+    "খ": "$120{}^{\\circ}$",
+    "গ": "$90{}^{\\circ}$",
+    "ঘ": "$150{}^{\\circ}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0056",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দুইটি সমান বল কোনো একটি কণার উপর ক্রিয়ারত। এদের লব্ধির বর্গ বল দুইটির গুণফলের তিনগুণের সমান হলে বল দুইটির অন্তর্গত কোণ কোনটি?",
+   "options": {
+    "ক": "$60{}^{\\circ}$",
+    "খ": "$120{}^{\\circ}$",
+    "গ": "$90{}^{\\circ}$",
+    "ঘ": "$\\cos^{-1}\\frac{7}{2}$"
+   },
+   "answer": "ক",
+   "explanation": "$3p^{2}=p^{2}+p^{2}+2p^{2}\\cos\\alpha$\nবা, $3p^{2}=2p^{2}+2p^{2}\\cos\\alpha$\nবা, $1+\\cos\\alpha=\\frac{3p^{2}}{2p^{2}}$\nবা, $1+\\cos\\alpha=\\frac{3}{2}$\nবা, $\\cos\\alpha=\\frac{1}{2}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0057",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বস্তুর উপর ক্রিয়াশীল 5N, 7N ও 8N বলত্রয় সাম্যাবস্থায় সৃষ্টি করলে 8N ও 5N বলদ্বয়ের মধ্যবর্তী কোণ—",
+   "options": {
+    "ক": "$\\cos^{-1}\\left( -\\frac{1}{8}\\right)$",
+    "খ": "$\\cos^{-1}\\left( -\\frac{11}{14}\\right)$",
+    "গ": "$\\cos^{-1}\\left( -\\frac{1}{2}\\right)$",
+    "ঘ": "$\\frac{\\pi}{2}$"
+   },
+   "answer": "গ",
+   "explanation": "ধরি, 8N ও 5N বলদ্বয়ের মধ্যবর্তী কোণ $\\alpha$.\nযেহেতু 5N, 7N ও 8N বলত্রয় সাম্যাবস্থার সৃষ্টি করে\nসেহেতু $7^{2}=8^{2}+5^{2}+2\\times8\\times5\\times\\cos\\alpha$\nবা, $49=64+25+80\\cos\\alpha$\nবা, $49=89+80\\cos\\alpha$\nবা, $80\\cos\\alpha=49-89$\nবা, $\\cos\\alpha=-\\frac{1}{2}$\nবা, $\\alpha=\\cos^{-1}\\left( -\\frac{1}{2}\\right)$\n$\\therefore8N$ ও $5N$ বলদ্বয়ের মধ্যবর্তী কোণ $\\cos^{-1}\\left( -\\frac{1}{2}\\right)$.",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0058",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "2P এবং P মানের দুইটি বল একটি বস্তুর উপর কার্যরত। যদি প্রথম বলকে দ্বিগুণ ও দ্বিতীয় বলকে 8 একক বৃদ্ধি করা হয়, তবে তাদের লব্ধির দিক অপরিবর্তিত থাকে। P এর মান কত?",
+   "options": {
+    "ক": "16",
+    "খ": "8",
+    "গ": "4",
+    "ঘ": "2"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0059",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "10N ও 4N মানের দুইটি সমমুখী সমান্তরাল বল AB=14cm সুষম দণ্ডের যথাক্রমে A ও B বিন্দুতে ক্রিয়ারত হলে লব্ধির অবস্থান কোনটি?",
+   "options": {
+    "ক": "A বিন্দু থেকে 4 cm দূরে",
+    "খ": "A বিন্দু থেকে 6 cm দূরে",
+    "গ": "B বিন্দু থেকে 4 cm দূরে",
+    "ঘ": "B বিন্দু থেকে 6 cm দূরে"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0060",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "5N ও 10N মানের দুইটি বল এক বিন্দুতে পরস্পর বিপরীত দিকে ক্রিয়া করে। তাদের লব্ধির মান কোনটি?",
+   "options": {
+    "ক": "5N",
+    "খ": "10N",
+    "গ": "15N",
+    "ঘ": "20N"
+   },
+   "answer": "ক",
+   "explanation": "লব্ধি = 10N – 5N = 5N",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0061",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "3N এবং 5N মানের বল দুইটি পরস্পর লম্ব। তাদের লব্ধি—",
+   "options": {
+    "ক": "$\\sqrt{30}N$",
+    "খ": "$\\sqrt{32}N$",
+    "গ": "$\\sqrt{33}N$",
+    "ঘ": "$\\sqrt{34}N$"
+   },
+   "answer": "ঘ",
+   "explanation": "এখানে, বলদ্বয়, $P=3N$ ও $Q=5N$\nমধ্যবর্তী কোণ, $\\alpha=90{}^{\\circ}$\nলব্ধি, $R=\\sqrt{P^{2}+Q^{2}+2PQ\\cos\\alpha}$\n$=\\sqrt{3^{2}+5^{2}+2.3.5\\cos90{}^{\\circ}}N$\n$=\\sqrt{9+25+0}N=\\sqrt{34}N$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0062",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দুইটি বল P, Q (P>Q) এর বৃহত্তম লব্ধি—",
+   "options": {
+    "ক": "$P-Q$",
+    "খ": "$P+Q$",
+    "গ": "$P^{2}+Q^{2}$",
+    "ঘ": "$P^{2}-Q^{2}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0063",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একই বিন্দুতে ক্রিয়ারত দুইটি বলের একটি অপরটির দ্বিগুণ এবং বলদ্বয়ের মধ্যবর্তী কোণ $120{}^{\\circ}$ হলে লব্ধির মান কত?",
+   "options": {
+    "ক": "$\\sqrt{3}P$",
+    "খ": "$\\sqrt{7}P$",
+    "গ": "$3P^{2}$",
+    "ঘ": "$7P^{2}$"
+   },
+   "answer": "ক",
+   "explanation": "মনে করি, বলদ্বয় P ও 2P\nবলদ্বয়ের মধ্যবর্তী কোণ, $\\alpha=120{}^{\\circ}$\n$\\therefore R=\\sqrt{P^{2}+(2P)^{2}+2.P.2P.\\cos120{}^{\\circ}}$\n$=\\sqrt{P^{2}+4P^{2}+4P^{2}.\\left( \\frac{-1}{2}\\right) }$\n$=\\sqrt{P^{2}+4P^{2}-2P^{2}}$\n$=\\sqrt{5P^{2}-2P^{2}}$\n$=\\sqrt{3P^{2}}=\\sqrt{3}P$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0064",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "O বিন্দুতে 6P, 9P মানের দুইটি বলের লব্ধি 8P. যদি কোনো ছেদক বলত্রয়ের ক্রিয়ারেখাকে যথাক্রমে C, D, E বিন্দুতে ছেদ করে তবে—",
+   "options": {
+    "ক": "$\\frac{6}{OD}+\\frac{9}{OC}=\\frac{8}{OE}$",
+    "খ": "$\\frac{6}{OE}+\\frac{9}{OD}=\\frac{8}{OC}$",
+    "গ": "$\\frac{6}{OC}+\\frac{9}{OD}=\\frac{8}{OE}$",
+    "ঘ": "কোনোটিই নয়"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0065",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$90{}^{\\circ}$ কোণে ক্রিয়াশীল দুইটি বলের লব্ধি 13N এবং এদের ক্ষুদ্রতর বলটি 5N হলে বৃহত্তম বলটি কত?",
+   "options": {
+    "ক": "10N",
+    "খ": "13N",
+    "গ": "14N",
+    "ঘ": "12N"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0066",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "3N সমমানের দুইটি বলের মধ্যবর্তী কোণ $60{}^{\\circ}$ হলে, বলদ্বয়ের লব্ধির মান কত নিউটন?",
+   "options": {
+    "ক": "$3$",
+    "খ": "$3\\sqrt{3}$",
+    "গ": "$\\sqrt{3}$",
+    "ঘ": "$6\\sqrt{3}$"
+   },
+   "answer": "খ",
+   "explanation": "লব্ধি, $R=\\sqrt{3^{2}+3^{2}+2.3.3.\\cos60{}^{\\circ}N}$\n$=\\sqrt{9+9+2.3.\\frac{1}{2}}N$\n$=\\sqrt{9+9+9}N$\n$=\\sqrt{27}N=3\\sqrt{3}N$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0067",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একই বিন্দুতে ক্রিয়াশীল তিনটি বল যদি পরিমাণে ও দিকে একটি ত্রিভুজের ক্রমানুসারে তিনটি বাহু দ্বারা প্রকাশ করা যায় তবে তিনটি বলের লব্ধির মান কত?",
+   "options": {
+    "ক": "$-1$",
+    "খ": "$0$",
+    "গ": "$1$",
+    "ঘ": "$\\infty$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0068",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দুটি সমান বলের লব্ধি বলদ্বয়ের গুণফলের বর্গমূল হলে, বলদ্বয়ের মধ্যবর্তী কোণ কত?",
+   "options": {
+    "ক": "$0{}^{\\circ}$",
+    "খ": "$30{}^{\\circ}$",
+    "গ": "$60{}^{\\circ}$",
+    "ঘ": "$120{}^{\\circ}$"
+   },
+   "answer": "ঘ",
+   "explanation": "মনে করি, বলদ্বয় P, P\nবলদ্বয়ের মধ্যবর্তী কোণ = $\\alpha$\n$\\therefore\\sqrt{P.P}=\\sqrt{P^{2}+P^{2}+2.P.P\\cos\\alpha}$\nবা, $\\sqrt{P^{2}}=\\sqrt{2P^{2}+2P^{2}\\cos\\alpha}$\nবা, $P^{2}=2P^{2}+2P^{2}\\cos\\alpha$\nবা, $2P^{2}\\cos\\alpha=P^{2}-2P^{2}$\nবা, $\\cos\\alpha=\\frac{-P^{2}}{2P^{2}}$\nবা, $\\cos\\alpha=\\frac{-1}{2}$\nবা, $\\alpha=\\cos^{-1}\\left( \\frac{-1}{2}\\right)$\n$\\therefore\\alpha=120{}^{\\circ}$\n∴বলদ্বয়ের মধ্যবর্তী কোণ $120{}^{\\circ}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0069",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তুমি দাঁড়িয়ে আছো, পাশের বিল্ডিং এর সাপেক্ষে তোমার অবস্থা কিরূপ?",
+   "options": {
+    "ক": "স্থির",
+    "খ": "গতিশীল",
+    "গ": "আপেক্ষিক",
+    "ঘ": "অস্থিতি"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0070",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো ত্রিভুজের বাহুত্রয়ের লম্বদ্বিখন্ডকত্রয়ের ছেদবিন্দুকে কী বলে?",
+   "options": {
+    "ক": "অন্তঃকেন্দ্র",
+    "খ": "পরিঃকেন্দ্র",
+    "গ": "ভরকেন্দ্র",
+    "ঘ": "লম্বকেন্দ্র"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0071",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একই বিন্দুতে ক্রিয়ারত দুইটি বল একটি অন্যটির দ্বিগুণ এবং তাদের অন্তর্গত কোণ $120{}^{\\circ}$ হলে লব্ধি বল ক্ষুদ্রতর বলের সঙ্গে কত ডিগ্রী কোণ উৎপন্ন করে?",
+   "options": {
+    "ক": "$30{}^{\\circ}$",
+    "খ": "$45{}^{\\circ}$",
+    "গ": "$90{}^{\\circ}$",
+    "ঘ": "$120{}^{\\circ}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0072",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বিন্দুতে পরস্পর $\\alpha$ কোণে ক্রিয়ারত বল P ও Q এর লব্ধি R। P = Q = R হলে $\\alpha$ এর মান কত?",
+   "options": {
+    "ক": "$60{}^{\\circ}$",
+    "খ": "$90{}^{\\circ}$",
+    "গ": "$120{}^{\\circ}$",
+    "ঘ": "$180{}^{\\circ}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0073",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো ত্রিভুজের মধ্যমাত্রয়ের ছেদ বিন্দুকে কী বলে?",
+   "options": {
+    "ক": "অন্তঃকেন্দ্র",
+    "খ": "পরিকেন্দ্র",
+    "গ": "লম্বকেন্দ্র",
+    "ঘ": "ভরকেন্দ্র"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0074",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দুটি বিপরীতমুখী সমান্তরাল বলের লব্ধি 10 dyne। লব্ধি তাদের একটি হতে 3 cm এবং অপরটি হতে 5 cm দূরে ক্রিয়া করে। বলদ্বয়ের মান কোনটি?",
+   "options": {
+    "ক": "25, 15",
+    "খ": "10, 25",
+    "গ": "15, 25",
+    "ঘ": "25, 10"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0075",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "3P এবং 2P বলদ্বয়ের লব্ধি R ১ম বল দ্বিগুণ করলে লব্ধির পরিমাণও দ্বিগুণ হয়। বলদ্বয়ের অন্তর্গত কোণ কত?",
+   "options": {
+    "ক": "$130{}^{\\circ}$",
+    "খ": "$120{}^{\\circ}$",
+    "গ": "$110{}^{\\circ}$",
+    "ঘ": "$100{}^{\\circ}$"
+   },
+   "answer": "খ",
+   "explanation": "মনে করি, বল দুইটির মধ্যকার কোণ $\\alpha$।\nবলের সামান্তরিক সূত্রানুসারে,\n$R^{2}=(3P)^{2}+(2P)^{2}+2.3P.2P.\\cos\\alpha$\n$\\therefore R^{2}=13P^{2}+12P^{2}\\cos\\alpha$ ... ... ...(1)\nপ্রশ্নমতে,\n$\\therefore(2R^{2})=(6P)^{2}+(2P)^{2}+2.6P.2P.\\cos\\alpha$\nবা, $4R^{2}=40P^{2}+24P^{2}\\cos\\alpha$\n$\\therefore R^{2}=10P^{2}+6P^{2}\\cos\\alpha$... ... ...(2)\nসমীকরণ (1)–(2) থেকে পাই, $0=3P^{2}+6P^{2}\\cos\\alpha$\nবা, $6P^{2}\\cos\\alpha=-3P^{2}$\nবা, $2\\cos\\alpha=-1$ [$3P^{2}$ দ্বারা ভাগ করে]\nবা, $\\cos\\alpha=-\\frac{1}{2}$\nবা, $\\cos\\alpha=\\cos120{}^{\\circ}$\n$\\therefore\\alpha=120{}^{\\circ}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0076",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ABC ত্রিভুজের ভরকেন্দ্র I বিন্দুতে IA, IB, IC বরাবর P, Q, R বল তিনটি ক্রিয়ারত আছে। তারা ভারসাম্য সৃষ্টি করলে $\\angle AIB$ এর মান কত?",
+   "options": {
+    "ক": "$90{}^{\\circ}+\\frac{B}{2}$",
+    "খ": "$90{}^{\\circ}-\\frac{B}{2}$",
+    "গ": "$90{}^{\\circ}-\\frac{C}{2}$",
+    "ঘ": "$90{}^{\\circ}+\\frac{C}{2}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0077",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো বিন্দুতে 1, 2 ও $\\sqrt{3}$ একক বলত্রয় ক্রিয়া করে সাম্যাবস্থায় আছে। প্রথম দুইটি বলের মধ্যবর্তী কোণ কোনটি?",
+   "options": {
+    "ক": "$60{}^{\\circ}$",
+    "খ": "$90{}^{\\circ}$",
+    "গ": "$120{}^{\\circ}$",
+    "ঘ": "$150{}^{\\circ}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0078",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "P এবং 2P সমবিন্দু দুইটি বলের প্রথমটিকে দ্বিগুণ করলে এবং দ্বিতীয়টির সাথে 8 একক বল বৃদ্ধি করলে এদের লব্ধির দিক অপরিবর্তিত থাকে। P এর মান কত একক?",
+   "options": {
+    "ক": "4",
+    "খ": "8",
+    "গ": "12",
+    "ঘ": "16"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0079",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দুটি বলের লব্ধির মান 4N যা ছোট বলটির উপর লম্বভাবে ক্রিয়া করে। ছোট বলটি 3N হলে বড় বলটি কত?",
+   "options": {
+    "ক": "5N",
+    "খ": "6N",
+    "গ": "7N",
+    "ঘ": "8N"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0080",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "P ও Q বলদ্বয়ের বৃহত্তম লব্ধি কোনটি?",
+   "options": {
+    "ক": "$\\sqrt{P^{2}+Q^{2}+2PQ\\cos\\alpha}$",
+    "খ": "$\\sqrt{P^{2}+Q^{2}}$",
+    "গ": "$P+Q$",
+    "ঘ": "$P-Q$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0081",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "6N ও 8N মানের দুইটি বল এক বিন্দুতে পরস্পর বিপরীত দিকে ক্রিয়া করলে এদের লব্ধির মান কোনটি?",
+   "options": {
+    "ক": "2N",
+    "খ": "5N",
+    "গ": "7N",
+    "ঘ": "14N"
+   },
+   "answer": "ক",
+   "explanation": "এখানে, বলদ্বয় $P_{1}=6N$ ও $P_{2}=8N$\nবলদ্বয় পরস্পর বিপরীত দিকে ক্রিয়া করে,\n$\\therefore$লব্ধি $R=P_{2}-P_{1}=8N-6N=2N$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0082",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "8N ও 3N মানের দুইটি বল এক বিন্দুতে $60{}^{\\circ}$ কোণে ক্রিয়া করলে বলদ্বয়ের লব্ধির মান কত নিউটন?",
+   "options": {
+    "ক": "$\\sqrt{55}$",
+    "খ": "$\\sqrt{66}$",
+    "গ": "$\\sqrt{77}$",
+    "ঘ": "$\\sqrt{97}$"
+   },
+   "answer": "ঘ",
+   "explanation": "লব্ধি, $R=\\sqrt{8^{2}+3^{2}+2.8.3.\\cos60{}^{\\circ}}N$\n$=\\sqrt{64+9+2.8.3.\\frac{1}{2}}N$\n$=\\sqrt{64+9+24}N$= $\\sqrt{97}N$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0083",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ভূমির সাথে $30{}^{\\circ}$ কোণে ক্রিয়ারত 10N বলের অনুভূমিক উপাংশের মান কত?",
+   "options": {
+    "ক": "$\\frac{5}{2}$",
+    "খ": "$\\frac{5}{\\sqrt{3}}$",
+    "গ": "$5\\sqrt{3}$",
+    "ঘ": "$10$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0084",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি স্কেলার রাশি?",
+   "options": {
+    "ক": "সরণ",
+    "খ": "বেগ",
+    "গ": "ত্বরণ",
+    "ঘ": "দূরত্ব"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0085",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "L, M, N বল তিনটি এক বিন্দুতে ক্রিয়াশীল থেকে ভারসাম্য সৃষ্টি করলে কোনটি সঠিক?",
+   "options": {
+    "ক": "$L+M=N$",
+    "খ": "$L=M+N$",
+    "গ": "$L+M+N=0$",
+    "ঘ": "$L+N=M$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0086",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো ত্রিভুজের ভরকেন্দ্র প্রত্যেক মধ্যমাকে কী অনুসারে বিভক্ত করে?",
+   "options": {
+    "ক": "1 : 2",
+    "খ": "2 : 1",
+    "গ": "1 : 3",
+    "ঘ": "2 : 3"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0087",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "F.P.S পদ্ধতিতে বলের একক কোনটি?",
+   "options": {
+    "ক": "নিউটন",
+    "খ": "ডাইন",
+    "গ": "পাউন্ডাল",
+    "ঘ": "কিলোগ্রাম"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0088",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দুই বা ততোধিক বলের ক্রিয়ারেখাগুলো সমান্তরাল হলে ঐ বলগুলোকে কী বলে?",
+   "options": {
+    "ক": "সমান্তরাল বল",
+    "খ": "সমান বল",
+    "গ": "সদৃশ বল",
+    "ঘ": "সদৃশ সমান্তরাল বল"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0089",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দুটি অসদৃশ সমান্তরাল বল পরস্পরের সাথে স্থান পরিবর্তন করলেও যদি লব্ধির অবস্থান অপরিবর্তিত থাকে তবে কোনটি হবে?",
+   "options": {
+    "ক": "$P>Q$",
+    "খ": "$P<Q$",
+    "গ": "$P=Q$",
+    "ঘ": "$P\\propto\\frac{1}{Q}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0090",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একই বিন্দুতে ক্রিয়ারত দুটি বলের বৃহত্তম লব্ধি 7N এবং বল দুটি লম্বভাবে ক্রিয়াশীল হলে লব্ধির মান 5N। বল দ্বারা ক্ষুদ্রতম লব্ধির মান—",
+   "options": {
+    "ক": "1N",
+    "খ": "2N",
+    "গ": "5N",
+    "ঘ": "7N"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0091",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি ত্রিভুজের বাহুগুলোর পরিমাপ যথাক্রমে 3, 4, 5 cm হলে ত্রিভুজটির বৃহত্তম কোণ কোনটি?",
+   "options": {
+    "ক": "$60{}^{\\circ}$",
+    "খ": "$90{}^{\\circ}$",
+    "গ": "$120{}^{\\circ}$",
+    "ঘ": "$180{}^{\\circ}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0092",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "12N ও Q N মানের দুইটি বলের লব্ধি $\\frac{Q}{2}$ বা 12N বলের উপর লম্ব। $Q$=?",
+   "options": {
+    "ক": "$9\\sqrt{2}N$",
+    "খ": "$8\\sqrt{2}N$",
+    "গ": "$9\\sqrt{3}N$",
+    "ঘ": "$8\\sqrt{3}N$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0093",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দুটি সমান বলদ্বয়ের লব্ধি বলদ্বয়ের সমান হলে বলদ্বয়ের মধ্যবর্তী কোণ কত?",
+   "options": {
+    "ক": "$0{}^{\\circ}$",
+    "খ": "$30{}^{\\circ}$",
+    "গ": "$60{}^{\\circ}$",
+    "ঘ": "$120{}^{\\circ}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0094",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "7N ও 8N মানের দুটি বল এক বিন্দুতে পরস্পর $60{}^{\\circ}$ কোণে ক্রিয়ারত হলে এদের লব্ধির মান কোনটি?",
+   "options": {
+    "ক": "1N",
+    "খ": "13N",
+    "গ": "15N",
+    "ঘ": "169N"
+   },
+   "answer": "খ",
+   "explanation": "এখানে, বলদ্বয় P = 7N ও Q = 8N এবং এদের অন্তর্ভুক্ত কোণ $\\alpha=60{}^{\\circ}$\n∴লব্ধি = $\\sqrt{P^{2}+Q^{2}+2PQ\\cos\\alpha}$\n$=\\sqrt{7^{2}+8^{2}+2.7.8\\cos60{}^{\\circ}}$\n$=\\sqrt{49+64+112.\\frac{1}{2}}$\n$=\\sqrt{49+64+56}=\\sqrt{169}$ = 13",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0095",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "5kg ওজনের একটি বস্তুকে দুইটি বল দ্বারা টেনে রাখা হয়েছে। একটি অনুভূমিক এবং অপরটি অনুভূমিকের সাথে $30{}^{\\circ}$ কোণ উৎপন্ন করলে বলদ্বয় কত কেজি ওজন?",
+   "options": {
+    "ক": "$5,2\\sqrt{3}$",
+    "খ": "$5,5\\sqrt{3}$",
+    "গ": "$10,\\;\\sqrt{3}$",
+    "ঘ": "$10,\\;5\\sqrt{3}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0096",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\alpha$ কোণে ক্রিয়াকৃত P ও Q বলদ্বয়ের লব্ধি R, P বলের সাথে $\\frac{\\alpha}{2}$ কোণ উৎপন্ন করবে কখন?",
+   "options": {
+    "ক": "$P<Q$",
+    "খ": "$P=Q$",
+    "গ": "$P>Q$",
+    "ঘ": "$P=Q=R$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0097",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "২টি বলের একই তলে অবস্থিত কোনো বিন্দুতে মোমেন্টের বীজগাণিতিক যোগফল ঐ বিন্দুতে তাদের লব্ধির মোমেন্টের—",
+   "options": {
+    "ক": "দ্বিগুণ",
+    "খ": "সমান",
+    "গ": "অর্ধেক",
+    "ঘ": "সমান্তরাল"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0098",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\sqrt{3}N,\\;\\;2N$ এবং $1N$ বল তিনটি সাম্যাবস্থায় আছে। প্রথম দুইটি বলের মধ্যবর্তী কোণ কত ডিগ্রী?",
+   "options": {
+    "ক": "$30{}^{\\circ}$",
+    "খ": "$60{}^{\\circ}$",
+    "গ": "$120{}^{\\circ}$",
+    "ঘ": "$150{}^{\\circ}$"
+   },
+   "answer": "ঘ",
+   "explanation": "$\\sqrt{3}N$ ও $2N$ বলের মধ্যবর্তী কোণ $\\alpha$ হলে,\n$1^{2}=(\\sqrt{3})^{2}+2^{2}+2.\\sqrt{3}.2\\cos\\alpha$\nবা, $1=3+4+4\\sqrt{3}\\cos\\alpha$\nবা, $4\\sqrt{3}\\cos\\alpha=1-7$\nবা, $\\cos\\alpha=\\frac{-6}{4\\sqrt{3}}$\nবা, $\\cos\\alpha=-\\frac{\\sqrt{3}}{2}$\nবা, $\\cos\\alpha=\\cos150{}^{\\circ}$\n$\\therefore\\alpha=150{}^{\\circ}$\n∴প্রথম দুইটি বলের মধ্যবর্তী কোণ $150{}^{\\circ}$।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0099",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সমমানের দুইটি বলের লব্ধির বর্গ বলদ্বয়ের গুণফলের তিনগুণ। এদের মধ্যবর্তী কোণ কত ডিগ্রী?",
+   "options": {
+    "ক": "$0{}^{\\circ}$",
+    "খ": "$45{}^{\\circ}$",
+    "গ": "$60{}^{\\circ}$",
+    "ঘ": "$90{}^{\\circ}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0100",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\sqrt{2}$ ও $-\\sqrt{2}$ মানের বলদ্বয় কোনো বিন্দুতে ক্রিয়ারত হলে এদের লব্ধি হবে—",
+   "options": {
+    "ক": "$0$",
+    "খ": "$2$",
+    "গ": "$2\\sqrt{2}$",
+    "ঘ": "$\\pm2\\sqrt{2}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0101",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ABC ত্রিভুজের কৌণিক বিন্দুগুলোতে $3,\\;\\;3,\\;\\;q$ মানের সদৃশ সমান্তরাল বল ক্রিয়া করে এবং এদের লব্ধি ভরকেন্দ্রগামী হলে $q$ এর মান হবে—",
+   "options": {
+    "ক": "2",
+    "খ": "3",
+    "গ": "6",
+    "ঘ": "12"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0102",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$P$ এবং $\\sqrt{3}P$ এককের সমবিন্দু দুইটি বলের লব্ধির মান P বলের দ্বিগুণ। P বলের মান কত?",
+   "options": {
+    "ক": "$5\\sqrt{2}$",
+    "খ": "$6\\sqrt{5}$",
+    "গ": "$1$",
+    "ঘ": "$15\\sqrt{2}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0103",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একই বিন্দুতে পরস্পর $\\alpha$ কোণে ক্রিয়ারত P ও Q বল দুইটির লব্ধি R এবং—\ni. $\\alpha=90{}^{\\circ}$ হলে $R=\\sqrt{2}P$\nii. $\\alpha=90{}^{\\circ}$ হলে P বলের সাথে লব্ধি বল $45{}^{\\circ}$ কোণ উৎপন্ন করে\niii.$P=Q=R$ হলে $\\alpha=120{}^{\\circ}$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0104",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "1, 9, 8N বলত্রয় কোনো বিন্দুতে ভারসাম্য থাকলে—\ni. ১ম বলদ্বয়ের মধ্যবর্তী $180{}^{\\circ}$\nii. ২য় বলদ্বয়ের মধ্যবর্তী কোণ $0{}^{\\circ}$\niii.১ম ও ৩য় বলের মধ্যবর্তী কোণ $0{}^{\\circ}$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0105",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$4ms^{-1}$ এবং $4ms^{-1}$ বেগে বিপরীত দিকে সমান্তরালে চলমান দুইটি বস্তুর ক্ষেত্রে—\ni. ১মটির সাপেক্ষে ২য়টির আপেক্ষিক বেগ $7ms^{-1}$\nii. ২য়টির সাপেক্ষে ১মটির আপেক্ষিক বেগ $7ms^{-1}$\niii.উভয় বেগের লব্ধি বেগ $7ms^{-1}$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0106",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একই বিন্দুতে পরস্পর $\\theta$ কোণে ক্রিয়ারত P ও Q মানের বলদ্বয়ের লব্ধির মান R—\ni. $\\theta=90{}^{\\circ}$ হলে, $R=\\sqrt{2}P$\nii. P = Q হলে, P মানের বলটি লব্ধির সাথে $45{}^{\\circ}$ কোণ উৎপন্ন করে\niii.$P=Q=R$ হলে $\\theta{}^{\\circ}=120{}^{\\circ}$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0107",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "4N ও 3N মানের দুইটি বল কোনো বিন্দুতে ক্রিয়াশীল থাকলে—\ni. লব্ধির বৃহত্তম মান 7N\nii. লব্ধির ক্ষুদ্রতম মান 1N\niii.যদি $\\alpha=90{}^{\\circ}$ হয় তবে লব্ধির মান 5N\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0108",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো বিন্দুতে ক্রিয়ারত F ও 2F মানের বলদ্বয়ের লব্ধি F বলের ক্রিয়ারেখার উপর লম্ব হলে—\ni. বলদ্বয়ের মধ্যবর্তী কোণ $120{}^{\\circ}$\nii. লব্ধির মান $\\sqrt{3}$F একক\niii.F বলের দিক বরাবর 2F বলের ধনাত্মক লম্বাংশ F\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0109",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "P মানের দুইটি বল কোনো বিন্দুতে পরস্পর—\ni. $60{}^{\\circ}$ কোণে ক্রিয়া করলে লব্ধি = $\\sqrt{3}P$\nii. $90{}^{\\circ}$ কোণে ক্রিয়া করলে লব্ধি = $\\sqrt{2}P$\niii.বিপরীত দিকে ক্রিয়া করলে লব্ধি = শূন্য\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0110",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "পরস্পর $60{}^{\\circ}$ কোণে ক্রিয়ারত দুইটি সমান বেগদ্বয়ের লব্ধি $3\\sqrt{3}$ হলে—\ni. সমান বেগদ্বয়ের প্রত্যেকটির মান 3 একক\nii. লব্ধি 3 একক বেগের সাথে $30{}^{\\circ}$ কোণ উৎপন্ন করে\niii.বেগদ্বয়ের সমষ্টি লব্ধি বেগের সমান\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0111",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "P ও Q সমান্তরাল বলের ক্ষেত্রে—\ni. সদৃশ হলে লব্ধির মান P+Q\nii. বিসদৃশ হলে লব্ধির মান $\\left| P-Q\\right|$\niii.লব্ধির দিক P ও Q এর সমান্তরাল হবে\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0112",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "পরস্পর $\\alpha$ কোণে এক বিন্দুতে ক্রিয়ারত $4N$ ও $3N$ মানের দুইটি বলের ক্ষেত্রে—\ni. বৃহত্তম লব্ধি 7N\nii. ক্ষুদ্রতম লব্ধি 1N\niii.$\\alpha=90{}^{\\circ}$ হলে লব্ধি 5N\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0113",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "P ও Q দুইটি বল। বল দুইটি পরস্পর বিপরীত দিকে ক্রিয়া করলে লব্ধি হয় 8N এবং একই দিকে ক্রিয়া করলে লব্ধি হয় 12N।\ni. P বলটির মান 10N\nii. Q বলটির মান 2N\niii.P = 4Q\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0114",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "P ও Q দুইটি বল একবিন্দুতে পরস্পর $\\alpha$ কোণে ক্রিয়ারত।\ni. বল দুইটি একই সরলরেখায় একই দিকে ক্রিয়া করলে লব্ধি বৃহত্তম হয়\nii. বল দুইটির অন্তর্ভুক্ত কোণ $\\alpha=\\pi$ হলে লব্ধি ক্ষুদ্রতম হয়\niii.$\\alpha=\\frac{\\pi}{2}$ হলে লব্ধি বলদ্বয়ের বর্গের সমষ্টির বর্গমূল হয়\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0115",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো বিন্দুতে 1N, 2N, $\\sqrt{3}$N বলত্রয় ক্রিয়া করে সাম্যাবস্থার সৃষ্টি করে। তাহলে—\ni. ১ম ও ২য় বলের মধ্যকার কোণ হবে $60{}^{\\circ}$\nii. ২য় ও ৩য় বলের মধ্যকার কোণ হবে $150{}^{\\circ}$\niii.১ম ও ৩য় বলের মধ্যকার কোণ হবে $90{}^{\\circ}$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "AB = 32 ও A, B বিন্দুতে যথাক্রমে 15, 9 একক ওজনের দুইটি বল ক্রিয়াশীল।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0116",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: AB = 32 ও A, B বিন্দুতে যথাক্রমে 15, 9 একক ওজনের দুইটি বল ক্রিয়াশীল।\nবলদ্বয় সদৃশ হলে লব্ধির প্রয়োগবিন্দু A হতে কত সে.মি. দূরে?",
+   "options": {
+    "ক": "30",
+    "খ": "24",
+    "গ": "16",
+    "ঘ": "12"
+   },
+   "answer": "ঘ",
+   "explanation": "P = 15. Q = 9, AB = 32\nধরি, P ও Q বলদ্বয়ের লব্ধি C বিন্দুতে ক্রিয়াশীল\nঅতএব, $15\\times AC=9\\times BC$\nবা, $\\frac{BC}{15}=\\frac{AC}{9}=\\frac{AB}{24}=\\frac{32}{24}$\n$\\therefore AC=\\frac{32\\times9}{24}=12$\n∴A হতে 12cm দূরে।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0117",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: AB = 32 ও A, B বিন্দুতে যথাক্রমে 15, 9 একক ওজনের দুইটি বল ক্রিয়াশীল।\nবলদ্বয় বিসদৃশ হলে লব্ধির প্রয়োগবিন্দু A হতে কত সে.মি. দূরে?",
+   "options": {
+    "ক": "48 cm বাইরে",
+    "খ": "48 cm ভিতরে",
+    "গ": "12 cm বাইরে",
+    "ঘ": "12 cm ভিতরে"
+   },
+   "answer": "ক",
+   "explanation": "P ও Q বিসদৃশ হতে হলে লব্ধি C বিন্দুতে ক্রিয়াশীল\nঅতএব, $P\\times AC=Q\\times BC$\nবা, $15\\times AC=9\\times BC$\nবা, $\\frac{BC}{15}=\\frac{AC}{9}=\\frac{AB}{6}$\n$\\therefore AC=\\frac{32\\times9}{6}=48$\nA হতে 48cm দূরে সরে যাবে।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

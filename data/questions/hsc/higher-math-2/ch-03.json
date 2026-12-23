@@ -2411,6 +2411,3706 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0001",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$-3-3i$ এর মুখ্য আর্গুমেন্ট কত?",
+   "options": {
+    "ক": "$\\frac{3\\pi}{4}$",
+    "খ": "$\\frac{\\pi}{4}$",
+    "গ": "$\\frac{-\\pi}{4}$",
+    "ঘ": "$\\frac{-3\\pi}{4}$"
+   },
+   "answer": "ঘ",
+   "explanation": "আর্গুমেন্ট, $\\theta=\\tan^{-1}\\left| \\frac{-3}{-3}\\right| =-\\left( \\pi-\\frac{\\pi}{4}\\right) =\\frac{-3\\pi}{4}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0002",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$z=2x+13y;$ x ও y বাস্তব সংখ্যা হলে $\\left| z\\right| =1$ দ্বারা কী নির্দেশিত হয়?",
+   "options": {
+    "ক": "বৃত্ত",
+    "খ": "উপবৃত্ত",
+    "গ": "পরাবৃত্ত",
+    "ঘ": "অধিবৃত্ত"
+   },
+   "answer": "খ",
+   "explanation": "$\\left| z\\right| =1$\nবা, $(2x)^{2}+(3y)^{2}=1^{2}$\nবা, $4x^{2}+9y^{2}=1$ যা উপবৃত্ত।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0003",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$z=-1+i$ হলে, $z$ এর আর্গুমেন্ট কত?",
+   "options": {
+    "ক": "$-\\frac{3\\pi}{4}$",
+    "খ": "$-\\frac{5\\pi}{4}$",
+    "গ": "$\\frac{\\pi}{4}$",
+    "ঘ": "$-\\frac{\\pi}{4}$"
+   },
+   "answer": "ক",
+   "explanation": "এখানে, $z=-1+i$\n∴$\\bar{z}=-1-i$\n∴$\\bar{z}$ এর আর্গুমেন্ট, $\\theta=-\\pi+\\tan^{-1}\\left| \\frac{-1}{-1}\\right|$\n$=-\\pi+\\frac{\\pi}{4}=-\\frac{3\\pi}{4}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0004",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(2i)^{-\\frac{1}{2}}+(-2i)^{-\\frac{1}{2}}$ এর মান কত?",
+   "options": {
+    "ক": "$\\frac{1}{2}$",
+    "খ": "$1$",
+    "গ": "$0$",
+    "ঘ": "$\\infty$"
+   },
+   "answer": "খ",
+   "explanation": "$\\frac{1}{\\sqrt{2i}}+\\frac{1}{\\sqrt{-2i}}=\\frac{1}{1+i}+\\frac{1}{1-i}$\n$=\\frac{1-i+1+i}{(1+i)(1-i)}=\\frac{2}{2}=1$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0005",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$z=x+iy$ হলে, $z\\bar{z}$ সমীকরণের জ্যামিতিক রূপ কোনটি?",
+   "options": {
+    "ক": "অধিবৃত্ত",
+    "খ": "বৃত্ত",
+    "গ": "উপবৃত্ত",
+    "ঘ": "পরাবৃত্ত"
+   },
+   "answer": "খ",
+   "explanation": "এখানে, $z\\bar{z}=1$\nবা, $(x+iy)\\left( \\overline{x+iy}\\right) =1$\nবা, $(x+iy)(x-iy)=1$\nবা, $x^{2}-(iy)^{2}=1$\nবা, $x^{2}+y^{2}=1$\nবা, $x^{2}+y^{2}=1$; যা বৃত্তের একটি সমীকরণ।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0006",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\omega$ এককের কাল্পনিক ঘনমূল হলে $(1-\\omega^{4})(1-\\omega^{8})(1-\\omega^{16})(1-\\omega^{14})$ এর মান হলো—",
+   "options": {
+    "ক": "–1",
+    "খ": "1",
+    "গ": "3",
+    "ঘ": "9"
+   },
+   "answer": "ঘ",
+   "explanation": "$(1-\\omega^{4})(1-\\omega^{8})(1-\\omega^{10})(1-\\omega^{14})$\n$=(1-\\omega^{3}.\\omega)\\{1-(\\omega^{2})^{2}.\\omega^{2}\\}\\{1-(\\omega^{3})^{3}\\}\\{1-(\\omega^{3})^{4}.\\omega^{2}\\}$\n=$(1-\\omega)(1-\\omega^{2})(1-\\omega)(1-\\omega^{2})$\n=$(1-\\omega)^{2}(1-\\omega^{2})^{2}$\n=$(1+\\omega^{2}-2\\omega)(1+\\omega^{4}-2\\omega^{2})$\n=$(-\\omega-2\\omega)(1+\\omega^{3}.\\omega-2\\omega^{2})$\n=$-3\\omega\\times(1+\\omega-2\\omega^{2})$\n=$-3\\omega(-\\omega-2\\omega^{2})$\n=$9\\omega^{3}=9.1=9$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0007",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$2\\sqrt{3}+2i$ জটিল সংখ্যার আর্গুমেন্ট—",
+   "options": {
+    "ক": "$\\frac{\\pi}{6}$",
+    "খ": "$\\frac{2\\pi}{3}$",
+    "গ": "$\\frac{\\pi}{3}$",
+    "ঘ": "$\\frac{\\pi}{4}$"
+   },
+   "answer": "ক",
+   "explanation": "$2\\sqrt{3}+2i$ এর আর্গুমেন্ট, $\\theta=\\tan^{-1}\\left| \\frac{2}{2\\sqrt{3}}\\right|$\n$=\\tan^{-1}\\frac{1}{\\sqrt{3}}=\\frac{\\pi}{6}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0008",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$z=x-2iy$ হলে $z\\bar{z}=7$ এর সঞ্চারপথ একটি—",
+   "options": {
+    "ক": "পরাবৃত্ত",
+    "খ": "উপবৃত্ত",
+    "গ": "বৃত্ত",
+    "ঘ": "অধিবৃত্ত"
+   },
+   "answer": "খ",
+   "explanation": "$(x+2iy)(x-2iy)=7$\nবা, $x^{2}+4y^{2}=7$ যা উপবৃত্ত।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0009",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$1+i$ জটিল সংখ্যার মডুলাস ও আর্গুমেন্ট কত?",
+   "options": {
+    "ক": "$2,\\;\\frac{\\pi}{4}$",
+    "খ": "$\\sqrt{2},\\;\\frac{\\pi}{4}$",
+    "গ": "$\\sqrt{2},\\;\\frac{\\pi}{2}$",
+    "ঘ": "$2,\\;\\frac{\\pi}{2}$"
+   },
+   "answer": "খ",
+   "explanation": "$1+i$ এর মডুলাস = $\\sqrt{1^{2}+i^{2}}=\\sqrt{2}$\nআর্গুমেন্ট, $\\theta=\\tan^{-1}\\left| \\frac{1}{1}\\right| =\\tan^{-1}1=\\frac{\\pi}{4}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0010",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$2i$ এর বর্গমূল কত?",
+   "options": {
+    "ক": "$1+i$",
+    "খ": "$-(1+i)$",
+    "গ": "$\\pm(1+i)$",
+    "ঘ": "$\\pm(1-i)$"
+   },
+   "answer": "গ",
+   "explanation": "$2i$ এর বর্গমূল = $\\sqrt{2i}$\n= $\\sqrt{1+2i-1}$\n= $\\sqrt{1^{2}+2.1.i+(i)^{2}}$\n= $\\sqrt{(1+i)^{2}}$\n= $\\pm(1+i)$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0011",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x=\\frac{-1+\\sqrt{-3}}{2}$ হলে, $x+\\frac{1}{x}$ এর মান কত?",
+   "options": {
+    "ক": "$-1$",
+    "খ": "$-\\sqrt{3}i$",
+    "গ": "$\\sqrt{3}i$",
+    "ঘ": "$1$"
+   },
+   "answer": "ক",
+   "explanation": "$x=\\omega$\n∴$\\omega+\\frac{1}{\\omega}=\\frac{\\omega^{2}+1}{\\omega}=\\frac{-\\omega}{\\omega}=-1$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0012",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি $\\frac{2+3i}{2-i}=A+iB$ এবং A ও B বাস্তব সংখ্যা হয়, তবে B কত?",
+   "options": {
+    "ক": "$\\frac{-8}{5}$",
+    "খ": "$\\frac{1}{5}$",
+    "গ": "$-\\frac{1}{5}$",
+    "ঘ": "$\\frac{8}{5}$"
+   },
+   "answer": "ঘ",
+   "explanation": "$\\frac{2+3i}{2-i}=\\frac{(2+3i)(2+i)}{(2+i)(2-i)}=\\frac{1+8i}{5}=\\frac{1}{5}+i\\frac{8}{5}$\n$\\therefore\\frac{1}{5}+i\\frac{8}{5}=A+iB$ হলে $B=\\frac{8}{5}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0013",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$-\\sqrt{3}+3i$ এর আর্গুমেন্ট কোনটি?",
+   "options": {
+    "ক": "$-\\frac{2\\pi}{3}$",
+    "খ": "$-\\frac{\\pi}{3}$",
+    "গ": "$\\frac{\\pi}{3}$",
+    "ঘ": "$\\frac{2\\pi}{3}$"
+   },
+   "answer": "ঘ",
+   "explanation": "$-\\sqrt{3}+3i$ এর আর্গুমেন্ট, $\\theta=\\pi-\\tan^{-1}\\left| \\frac{3}{-\\sqrt{3}}\\right|$\n$=\\pi-\\tan^{-1}\\sqrt{3}=\\pi-\\frac{\\pi}{3}=\\frac{2\\pi}{3}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0014",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$p=x+iy$ হলে, $\\left| p+2\\right| =3$ নির্দেশ করে—",
+   "options": {
+    "ক": "বৃত্ত",
+    "খ": "সরলরেখা",
+    "গ": "প্যারাবোলা",
+    "ঘ": "উপবৃত্ত"
+   },
+   "answer": "ক",
+   "explanation": "$\\left| p+2\\right| =3$\nবা, $\\left| x+iy+2\\right| =3$\nবা, $(x+2)^{2}+y^{2}=3$; যা একটি বৃত্তের সমীকরণ।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0015",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$11-60i$ এর বর্গমূল কত?",
+   "options": {
+    "ক": "$\\pm(5-6i)$",
+    "খ": "$\\pm(6+5i)$",
+    "গ": "$\\pm(6-5i)$",
+    "ঘ": "$\\pm(6i-5)$"
+   },
+   "answer": "গ",
+   "explanation": "option test: $(6-5i)^{2}=11-60i$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0016",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কাল্পনিক সংখ্যা 1 এবং $n\\in N$ এর জন্য $1^{4n}-1+1^{4n+1}-1$ এর মান কত?",
+   "options": {
+    "ক": "–i",
+    "খ": "i",
+    "গ": "0",
+    "ঘ": "1"
+   },
+   "answer": "গ",
+   "explanation": "$1^{4n}-1+1^{4n+1}-1$\n= $(i^{2})^{2n}-i+(i^{2})^{2n}.i-1$\n= $(-1)^{2n}-i+(-1)^{2n}.1-1$\n= $1-i+i-1=0$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0017",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\alpha=\\frac{-1+\\sqrt{3}i}{2}$ এবং এর অনুবন্ধী $\\bar{\\alpha}$ হলে কোনটি সত্য?",
+   "options": {
+    "ক": "$\\alpha\\bar{\\alpha}=\\alpha^{2}$",
+    "খ": "$\\alpha+\\bar{\\alpha}=2\\alpha$",
+    "গ": "$\\alpha+\\bar{\\alpha}=-1$",
+    "ঘ": "$\\bar{\\alpha}+\\alpha^{2}=-1$"
+   },
+   "answer": "গ",
+   "explanation": "$\\alpha=\\frac{-1+\\sqrt{3}i}{2}=-\\frac{1}{2}+\\frac{\\sqrt{3}}{2}i$\n$\\therefore\\alpha=-\\frac{1}{2}-\\frac{\\sqrt{3}}{2}i$\n$\\therefore\\alpha+\\bar{\\alpha}=-\\frac{1}{2}+\\frac{\\sqrt{3}}{2}i-\\frac{1}{2}-\\frac{\\sqrt{3}}{2}i$\n$=-\\frac{1}{2}-\\frac{1}{2} =\\frac{-1-1}{2}=-1$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0018",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "এককের কাল্পনিক ঘনমূল দুইটির গুণফল কত?",
+   "options": {
+    "ক": "$-1$",
+    "খ": "$-\\frac{1}{2}$",
+    "গ": "$\\frac{1}{2}$",
+    "ঘ": "$1$"
+   },
+   "answer": "ঘ",
+   "explanation": "এককের কাল্পনিক ঘনমূলদ্বয় $\\omega=\\frac{-1+\\sqrt{3}i}{2},\\omega^{2}=\\frac{-1-\\sqrt{3}i}{2}$\nমূলদ্বয়ের গুণফল, $\\omega^{2}=\\omega.\\omega^{2}=\\frac{-1+\\sqrt{3}i}{2}\\times\\frac{-1-\\sqrt{3}i}{2}$\n$=\\frac{(-1)^{2}-\\left( \\sqrt{3}i\\right) ^{2}}{4}=\\frac{1-3i^{2}}{4}=\\frac{1+3}{4}=1$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0019",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "1 এর আর্গুমেন্ট কত?",
+   "options": {
+    "ক": "0",
+    "খ": "$\\frac{\\pi}{2}$",
+    "গ": "$1$",
+    "ঘ": "$\\frac{\\pi}{4}$"
+   },
+   "answer": "খ",
+   "explanation": "জটিল রাশিটি, $r=i=0+i$\n∴আর্গুমেন্ট = $\\tan^{-1}\\left( \\frac{1}{0}\\right) =\\tan^{-1}\\left( \\tan\\frac{\\pi}{2}\\right) =\\frac{\\pi}{2}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0020",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$i$ এর বর্গমূলক কোনটি?",
+   "options": {
+    "ক": "$\\pm\\frac{1}{\\sqrt{2}}(1+i)$",
+    "খ": "$\\pm\\frac{1}{\\sqrt{2}}(1-i)$",
+    "গ": "$\\pm\\frac{1}{2}(1-i)$",
+    "ঘ": "$\\pm\\frac{1}{2}(1+i)$"
+   },
+   "answer": "ক",
+   "explanation": "$i$ এর বর্গমূল = $\\sqrt{i}=\\sqrt{\\frac{1}{2}(1^{2}+2.1.i+i^{2})}$\n$=\\sqrt{\\frac{1}{2}(1+i)^{2}}=\\pm\\frac{1}{\\sqrt{2}}(1+i)$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0021",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$i^{m}+i^{m+1}+i^{m+2}+i^{m+3}$=কত? $(m\\in Z)$",
+   "options": {
+    "ক": "$-1$",
+    "খ": "$-i$",
+    "গ": "$0$",
+    "ঘ": "$i$"
+   },
+   "answer": "গ",
+   "explanation": "$i^{m}+i^{m+1}+i^{m+2}+i^{m+3}$= $i^{m}(1+i+i^{2}+i^{3})$\n$=i^{m}(1+i-1-i)=0$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0022",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$-2-2i$ এর মুখ্য আর্গুমেন্ট কত?",
+   "options": {
+    "ক": "$-\\frac{3\\pi}{4}$",
+    "খ": "$-\\frac{\\pi}{4}$",
+    "গ": "$\\frac{\\pi}{4}$",
+    "ঘ": "$\\frac{3\\pi}{4}$"
+   },
+   "answer": "ক",
+   "explanation": "$-2-2i$ এর মুখ্য আর্গুমেন্ট\n$=-\\pi+\\tan^{-1}\\left( \\frac{2}{2}\\right) =-\\pi+\\tan^{-1}$\n$=-\\pi+\\frac{\\pi}{4}=-\\frac{3\\pi}{4}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0023",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$-1+i$ এর মুখ্য আর্গুমেন্ট কোনটি?",
+   "options": {
+    "ক": "$-\\frac{3\\pi}{4}$",
+    "খ": "$-\\frac{\\pi}{4}$",
+    "গ": "$\\frac{3\\pi}{4}$",
+    "ঘ": "$\\frac{5\\pi}{4}$"
+   },
+   "answer": "গ",
+   "explanation": "$-1+i$ এর মুখ্য আর্গুমেন্ট = $\\pi-\\tan^{-1}\\left( \\frac{1}{1}\\right) =\\pi-\\tan^{-1}$\n$=\\pi-\\frac{\\pi}{4}=\\frac{3\\pi}{4}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0024",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$1^{-70}+1$ এর মান কোনটি?",
+   "options": {
+    "ক": "0",
+    "খ": "2",
+    "গ": "1–i",
+    "ঘ": "1+i"
+   },
+   "answer": "ক",
+   "explanation": "$1^{-70}+1=\\frac{1}{i^{70}}+1$\n$=\\frac{1}{-1}+1=-1+1=0$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0025",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\omega$ এককের একটি কাল্পনিক ঘনমূল হলে, $\\omega^{92}+\\omega^{16}$ এর মান কত?",
+   "options": {
+    "ক": "$-1$",
+    "খ": "$-\\omega$",
+    "গ": "$-\\omega^{2}$",
+    "ঘ": "$2\\omega$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0026",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x=\\frac{1}{1+i}$ এর আর্গুমেন্ট কোনটি?",
+   "options": {
+    "ক": "$\\frac{-3\\pi}{4}$",
+    "খ": "$\\frac{-\\pi}{4}$",
+    "গ": "$\\frac{\\pi}{4}$",
+    "ঘ": "$\\frac{3\\pi}{4}$"
+   },
+   "answer": "খ",
+   "explanation": "$z=\\frac{1}{1+i}=\\frac{1-i}{(1+i)(1-i)}=\\frac{1-1}{1-i^{2}}$\n$=\\frac{1-1}{1+1}=\\frac{1}{2}-\\frac{1}{2}$\n∴আর্গুমেন্ট = $-\\tan^{-1}\\left( \\frac{\\frac{1}{2}}{\\frac{1}{2}}\\right) =-\\tan^{-1}(1)=-\\frac{\\pi}{4}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0027",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$i^{4n+3},\\;\\;n\\in N$ এর মান কত?",
+   "options": {
+    "ক": "$-1$",
+    "খ": "$1$",
+    "গ": "$-i$",
+    "ঘ": "$i$"
+   },
+   "answer": "গ",
+   "explanation": "$i^{4n}+3=i^{4n}.i^{3}=(i^{4})^{n}.i^{2}.i$\n$=1^{n}.(-1).i=-i$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0028",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$z=x+iy$; $x$ ও $y$ বাস্তব সংখ্যা হলে $\\left| x\\right| ^{2}=1$ দ্বারা কী নির্দেশিত হয়?",
+   "options": {
+    "ক": "উপবৃত্ত",
+    "খ": "বৃত্ত",
+    "গ": "পরাবৃত্ত",
+    "ঘ": "অধিবৃত্ত"
+   },
+   "answer": "খ",
+   "explanation": "এখানে, $z=x+iy$ এবং $\\left| z\\right| ^{2}=1$\nবা, $\\left| x+iy\\right| ^{2}=1$\nবা, $\\left( \\sqrt{x^{2}+y^{2}}\\right) ^{2}=1$\nবা, $x^{2}+y^{2}=1$; যা একটি বৃত্ত নির্দেশ করে।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0029",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$-\\sqrt{3}+1$ এর আর্গুমেন্ট কত?",
+   "options": {
+    "ক": "$\\frac{-\\pi}{6}$",
+    "খ": "$\\frac{-5\\pi}{6}$",
+    "গ": "$\\frac{\\pi}{6}$",
+    "ঘ": "$\\frac{5\\pi}{6}$"
+   },
+   "answer": "ঘ",
+   "explanation": "$-\\sqrt{3}+1$ এর আর্গুমেন্ট = $\\pi-\\tan^{-1}\\left( \\frac{1}{\\sqrt{3}}\\right)$\n$=\\pi-\\frac{\\pi}{6}-\\frac{5\\pi}{6}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0030",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$2x-i3y$ জটিল সংখ্যাটি কোন চতুর্ভাগে অবস্থিত?",
+   "options": {
+    "ক": "১ম চতুর্ভাগে",
+    "খ": "২য় চতুর্ভাগে",
+    "গ": "৩য় চতুর্ভাগে",
+    "ঘ": "৪র্থ চতুর্ভাগে"
+   },
+   "answer": "ঘ",
+   "explanation": "$2x-i3y$ জটিল সংখ্যাটির স্থানাঙ্ক $(2,-3)\\equiv(+,-)$; যা ৪র্থ চতুর্ভাগে অবস্থিত।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0031",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$z=-4-3i$ হলে $\\left| \\bar{z}\\right|$=?",
+   "options": {
+    "ক": "$\\sqrt{7}$",
+    "খ": "$5$",
+    "গ": "$7$",
+    "ঘ": "$25$"
+   },
+   "answer": "খ",
+   "explanation": "$z=-4-3i$\n∴$\\bar{z}=-4+3i$\nএবং $\\left| \\bar{z}\\right| =\\sqrt{(-4)^{2}+3^{2}}=\\sqrt{16+8}=\\sqrt{25}=5$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0032",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "এককের একটি জটিল ঘনমূল $\\omega$ হলে, $\\omega^{6n+3}$=?",
+   "options": {
+    "ক": "$-1$",
+    "খ": "$1$",
+    "গ": "$\\omega$",
+    "ঘ": "$\\omega^{2}$"
+   },
+   "answer": "খ",
+   "explanation": "$\\omega^{6n+3}=(\\omega^{2})^{2n}.\\omega^{3}=1.1=1$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0033",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{2-1}{2+1}=A+iB$ হলে $A$=?",
+   "options": {
+    "ক": "$1$",
+    "খ": "$\\frac{4}{5}$",
+    "গ": "$\\frac{3}{5}$",
+    "ঘ": "$-\\frac{4}{5}$"
+   },
+   "answer": "গ",
+   "explanation": "$A+iB=\\frac{2-i}{2+i}$\n$=\\frac{(2-i)(2-i)}{(2+i)(2-i)}$[লব ও হরকে হরের অনুবন্ধী রাশি দ্বারা গুণ করে]\n$=\\frac{(2-i)^{2}}{2^{2}-i^{2}}=\\frac{4-4i+i^{2}}{4+1}=\\frac{4-4i-i}{5}=\\frac{3}{5}=\\frac{4}{5}$\n∴$A=\\frac{3}{5}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0034",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{1}{\\omega^{2015}}+\\frac{1}{\\omega^{2016}}+\\frac{1}{\\omega^{2017}}$ এর মান কোনটি?",
+   "options": {
+    "ক": "$-2\\omega^{2}$",
+    "খ": "$-2\\omega$",
+    "গ": "$0$",
+    "ঘ": "$3$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0035",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "এককের জটিল ঘনমূল x ও y হলে—\ni. $x^{2}=y$\nii. $x^{2}+y^{2}=i^{2}$\niii. $x^{2}y^{2}=i^{4}$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0036",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$z=x+iy$ হলে—\ni. $z-\\bar{z}$ একটি কাল্পনিক সংখ্যা\nii. $z.\\bar{z}$ একটি বাস্তব সংখ্যা\niii.$z^{n}$ একটি বাস্তব সংখ্যা; যেখানে $n\\in N$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0037",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$i$ এর ঘনমূল তিনটির যোগফল—\ni. $0$\nii. $\\omega^{3}$\niii.$1+\\omega+\\omega^{2}$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0038",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "1 এর ঘনমূল তিনটির—\ni. যোগফল = 0\nii. গুণফল = 1\niii.জটিল মূল দুইটির একটি অপরিহার্য বর্গ\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0039",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "এককের জটিল ঘনমূল দুইটি a ও b হলে—\ni. $1+a+b=0$\nii. $ab=1$\niii.$b=a^{2}$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0040",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কাল্পনিক একক 1 এবং এককের জটিল ঘনমূল $\\omega$ হলে—\ni. $\\omega^{3}=-1$\nii. $i^{2}=-1$\niii.$\\omega+\\omega^{2}=-1$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0041",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$z=-1+i\\sqrt{3}$ হলে—\ni. $z^{9}=64$\nii. $z$ এর আর্গুমেন্ট $120{}^{\\circ}$\niii.$z$ এর বর্গমূল $\\pm\\frac{1}{\\sqrt{2}}\\left( 1-i\\sqrt{3}\\right)$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i",
+    "খ": "ii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0042",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $z=-2i$ একটি জটিল সংখ্যা।\n$\\bar{z}$ এর প্রতিরূপী বিন্দু কোনটি?",
+   "options": {
+    "ক": "$(-2,0)$",
+    "খ": "$(0,-2)$",
+    "গ": "$(2,0)$",
+    "ঘ": "$(0,2)$"
+   },
+   "answer": "ঘ",
+   "explanation": "$z=-2i$\n$\\therefore\\bar{z}=2i=(0,2)$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0043",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $z=-2i$ একটি জটিল সংখ্যা।\n$z$ এর মুখ্য আর্গুমেন্ট কত?",
+   "options": {
+    "ক": "$-\\pi$",
+    "খ": "$-\\frac{\\pi}{2}$",
+    "গ": "$\\frac{\\pi}{2}$",
+    "ঘ": "$\\pi$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0044",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$a+ib$ সংখ্যাটিতে $b=0$ হলে, সংখ্যাটি—",
+   "options": {
+    "ক": "বাস্তব",
+    "খ": "কাল্পনিক",
+    "গ": "অবাস্তব",
+    "ঘ": "জটিল"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0045",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$5+i0$ কী ধরনের সংখ্যা?",
+   "options": {
+    "ক": "বাস্তব",
+    "খ": "কাল্পনিক",
+    "গ": "অবাস্তব",
+    "ঘ": "জটিল"
+   },
+   "answer": "ক",
+   "explanation": "$5+i0=5$, বাস্তব সংখ্যা।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0046",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$i$ এর শক্তি যেকোনো ধনাত্মক বা ঋণাত্মক পূর্ণসংখ্যা হোক না কেন এর মান কয়টি মানের মধ্যে সীমাবদ্ধ থাকে?",
+   "options": {
+    "ক": "1",
+    "খ": "2",
+    "গ": "3",
+    "ঘ": "4"
+   },
+   "answer": "ঘ",
+   "explanation": "$i$ এর শক্তি যেকোনো ধনাত্মক বা ঋণাত্মক পূর্ণসংখ্যার জন্য এর মান $\\pm i,\\pm i$ এই চারটি মানের মধ্যে সীমাবদ্ধ থাকে।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0047",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\sqrt{-1}$ এর মান কী ধরনের সংখ্যা?",
+   "options": {
+    "ক": "কাল্পনিক",
+    "খ": "ঋণাত্মক",
+    "গ": "মৌলিক",
+    "ঘ": "যৌগিক"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0048",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$0+i3$ কী ধরনের সংখ্যা?",
+   "options": {
+    "ক": "বাস্তব",
+    "খ": "কাল্পনিক",
+    "গ": "জটিল",
+    "ঘ": "ঋণাত্মক"
+   },
+   "answer": "খ",
+   "explanation": "$0+i3=i3$, একটি কাল্পনিক সংখ্যা।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0049",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\sqrt{-a^{2}}$=কত?",
+   "options": {
+    "ক": "$-a$",
+    "খ": "$-i$",
+    "গ": "$-1$",
+    "ঘ": "$\\pm ai$"
+   },
+   "answer": "ঘ",
+   "explanation": "$\\sqrt{-a^{2}}=\\sqrt{-1.a^{2}}=\\sqrt{i^{2}.a^{2}}=\\pm ai$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0050",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$3+i3$ সংখ্যাটির কাল্পনিক অংশ নিচের কোনটি?",
+   "options": {
+    "ক": "$3$",
+    "খ": "$i3$",
+    "গ": "$i$",
+    "ঘ": "$ib$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0051",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$i^{8}+i^{24}$=কত?",
+   "options": {
+    "ক": "$1$",
+    "খ": "$2$",
+    "গ": "$i$",
+    "ঘ": "$-i$"
+   },
+   "answer": "খ",
+   "explanation": "$i^{8}+i^{24}=(i^{2})^{4}+(i^{2})^{12}=(-1)^{4}+(-1)^{12}$\n$=1+1=2$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0052",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$i^{3}$ এর মান কত?",
+   "options": {
+    "ক": "1",
+    "খ": "–1",
+    "গ": "$i$",
+    "ঘ": "$-i$"
+   },
+   "answer": "ঘ",
+   "explanation": "$i^{2}=-1,\\;\\;\\therefore i^{3}=i^{2},\\;\\;i=-1,\\;\\;i=-i$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0053",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$i^{5}$ এর মান নিচের কোনটি?",
+   "options": {
+    "ক": "$i$",
+    "খ": "$-i$",
+    "গ": "$-1$",
+    "ঘ": "$1$"
+   },
+   "answer": "ক",
+   "explanation": "$i^{2}=-1,\\therefore i^{5}=i^{2}.i=-1\\times-1\\times i=i$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0054",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো অঋণাত্মক সংখ্যার বর্গ কী ধরনের সংখ্যা?",
+   "options": {
+    "ক": "ধনাত্মক",
+    "খ": "ঋণাত্মক",
+    "গ": "জটিল",
+    "ঘ": "অবাস্তব"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0055",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\sqrt{i}$=?",
+   "options": {
+    "ক": "$\\pm\\frac{1}{\\sqrt{2}}(1-i)$",
+    "খ": "$\\pm\\frac{1}{\\sqrt{2}}(1+i)$",
+    "গ": "$\\pm\\frac{1}{2}(1+i)$",
+    "ঘ": "$\\pm\\frac{1}{2}(1-i)$"
+   },
+   "answer": "খ",
+   "explanation": "$i=\\frac{1}{2}(2i)=\\frac{1}{2}(1+2i+i^{2})=\\frac{1}{2}(1+i)^{2}$\n∴$\\sqrt{i}=\\pm\\frac{1}{\\sqrt{2}}(1+i)$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0056",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি $\\omega$ এককের একটি কাল্পনিক ঘনমূল হয় তবে $(1+\\omega^{4}-\\omega^{2})^{3}-(1-\\omega^{4}+\\omega^{2})^{3}$ এর মান কত?",
+   "options": {
+    "ক": "$-4$",
+    "খ": "$-8$",
+    "গ": "$16$",
+    "ঘ": "$0$"
+   },
+   "answer": "ঘ",
+   "explanation": "$(1+\\omega^{4}-\\omega^{2})^{3}-(1-\\omega^{4}+\\omega^{2})^{3}$\n= $(1+\\omega-\\omega^{2})^{3}-(1-\\omega+\\omega^{2})^{3}$\n= $(-\\omega^{2}-\\omega^{2})^{3}-(-\\omega-\\omega)^{3}$\n= $(-2\\omega^{2})^{3}-(-2\\omega)^{3}$\n= $-8\\omega^{6}+8\\omega^{3}=0$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0057",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$z=-\\sqrt{3}+i$ হলে $\\bar{Z}$ এর মুখ্য আর্গুমেন্ট কত?",
+   "options": {
+    "ক": "$-\\frac{5\\pi}{6}$",
+    "খ": "$-\\frac{2\\pi}{3}$",
+    "গ": "$-\\frac{\\pi}{6}$",
+    "ঘ": "$\\frac{7\\pi}{6}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0058",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$z=\\frac{1}{-1+\\sqrt{-3}}$ হলে $Z^{6}$=কত?",
+   "options": {
+    "ক": "$\\frac{1}{64}$",
+    "খ": "$\\frac{1}{8}$",
+    "গ": "$64$",
+    "ঘ": "$512$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0059",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$p=\\frac{1+\\sqrt{-1}}{\\sqrt{2}}$ হলে $p^{6}$ এর মান কত?",
+   "options": {
+    "ক": "$-i$",
+    "খ": "$i$",
+    "গ": "$1$",
+    "ঘ": "$-1$"
+   },
+   "answer": "ক",
+   "explanation": "$p=\\frac{1+i}{\\sqrt{2}}$\nবা, $p^{2}=\\frac{1-1+2i}{2}$\nবা, $p^{2}=i$\nবা, $(p^{2})^{3}=i^{3}$\n$\\therefore p^{6}=-i$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0060",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\omega^{n}+\\omega^{n+1}+\\omega^{n+2}$ এর মান কত যেখানে, $n\\in Z$.",
+   "options": {
+    "ক": "$0$",
+    "খ": "$\\omega$",
+    "গ": "$\\omega^{2}$",
+    "ঘ": "$1$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0061",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$z=x+iy$ হলে $z\\bar{z}=25$ সমীকরণটি কী নির্দেশ করে?",
+   "options": {
+    "ক": "বৃত্ত",
+    "খ": "পরাবৃত্ত",
+    "গ": "উপবৃত্ত",
+    "ঘ": "অধিবৃত্ত"
+   },
+   "answer": "ক",
+   "explanation": "$z\\bar{z}=25$\nবা, $(x+iy)(x-iy)=25$\n$\\therefore x^{2}+y^{2}=25$ যা একটি বৃত্তের সমীকরণ।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0062",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$-i-1$ এর মডুলাস ও আর্গুমেন্ট—",
+   "options": {
+    "ক": "$\\sqrt{2},\\frac{-3\\pi}{4}$",
+    "খ": "$\\sqrt{2},\\frac{3\\pi}{4}$",
+    "গ": "$-\\sqrt{2},\\frac{3\\pi}{4}$",
+    "ঘ": "$\\sqrt{2},-\\frac{3\\pi}{4}$"
+   },
+   "answer": "ক",
+   "explanation": "আর্গুমেন্ট, $\\theta=\\tan^{-1}1-\\pi=\\frac{\\pi}{4}-\\pi=-\\frac{3\\pi}{4}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0063",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "এককের একটি কাল্পনিক ঘনমূল $\\omega$ হলে, $\\omega^{40}+\\omega^{41}+\\omega^{42}$=?",
+   "options": {
+    "ক": "$0$",
+    "খ": "$1$",
+    "গ": "$\\omega$",
+    "ঘ": "$\\omega^{2}$"
+   },
+   "answer": "ক",
+   "explanation": "$\\omega^{40}+\\omega^{41}+\\omega^{42}$= $\\omega+\\omega^{2}+1=0$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0064",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{i}{1-\\frac{1}{i-\\frac{1}{i}}}=?$",
+   "options": {
+    "ক": "$1+i$",
+    "খ": "$1-i$",
+    "গ": "$-2$",
+    "ঘ": "$2$"
+   },
+   "answer": "ক",
+   "explanation": "$\\frac{i}{1-\\frac{1}{1-\\frac{1}{i}}}=\\frac{i}{1-\\frac{1}{1+i}}$\n= $\\frac{i}{\\frac{i}{1+i}}=\\frac{i(1+i)}{i}=1+i$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0065",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "এককের একটি কাল্পনিক ঘনমূল $\\omega$ হলে $\\omega^{9001}+\\omega^{9002}$ এর মান নিচের কোনটি?",
+   "options": {
+    "ক": "$\\omega$",
+    "খ": "$0$",
+    "গ": "$-1$",
+    "ঘ": "$1$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0066",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x=3+2i$ এবং $x$ ও $y$ দুইটি অনুবন্ধী জটিল সংখ্যা হলে $x^{2}+y^{2}$ এর মান নিচের কোনটি?",
+   "options": {
+    "ক": "5",
+    "খ": "10",
+    "গ": "13",
+    "ঘ": "26"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0067",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x+iy=3e^{-10}$ হলে, নিচের কোন সমীকরণটি সত্য?",
+   "options": {
+    "ক": "$x^{2}-y^{2}=3$",
+    "খ": "$x^{2}-y^{2}=9$",
+    "গ": "$x^{2}+y^{2}=3$",
+    "ঘ": "$x^{2}+y^{2}=9$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0068",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি $Z=\\frac{1}{1+i}$ এর আর্গুমেন্ট?",
+   "options": {
+    "ক": "$-\\frac{3\\pi}{4}$",
+    "খ": "$-\\frac{\\pi}{4}$",
+    "গ": "$\\frac{\\pi}{4}$",
+    "ঘ": "$\\frac{3\\pi}{4}$"
+   },
+   "answer": "খ",
+   "explanation": "$z=\\frac{1}{1+i}=\\frac{1-i}{2}=\\frac{1}{2}-\\frac{1}{2}i$\nআর্গুমেন্ট, $\\theta=-\\tan^{-1}\\frac{\\frac{1}{2}}{\\frac{1}{2}}=-\\frac{\\pi}{4}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0069",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$1-\\frac{1}{1-\\frac{1}{1+i}}$ এর মডুলাস ও আর্গুমেন্ট—",
+   "options": {
+    "ক": "$1,0$",
+    "খ": "$1,\\frac{\\pi}{2}$",
+    "গ": "$1,\\pi$",
+    "ঘ": "$1,2\\pi$"
+   },
+   "answer": "খ",
+   "explanation": "$1-\\frac{1}{1-\\frac{1}{1+i}}=1-\\frac{1}{\\frac{1+i-1}{1+i}}=1-\\frac{1}{\\frac{i}{1+i}}$\n= $1-\\frac{1+i}{i}=\\frac{i-1-i}{i}=-\\frac{1}{i}=\\frac{i^{2}}{i}=i$\n∴$\\theta=\\tan^{-1}\\frac{1}{0}=\\frac{\\pi}{2}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0070",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| 2x-1\\right| =\\left| z-2\\right|$ যেখানে $z=x+iy$ এর প্রাপ্ত সমীকরণ কোনটি?",
+   "options": {
+    "ক": "$x^{2}-y^{2}=1$",
+    "খ": "$x^{2}+2y^{2}=1$",
+    "গ": "$x^{2}+y^{2}=1$",
+    "ঘ": "$x^{2}+y^{2}=-1$"
+   },
+   "answer": "গ",
+   "explanation": "$z=x+iy$\nবা, $\\left| 2x+2yi-1\\right| =\\left| x+yi-2\\right|$\nবা, $\\left| (2x-1)+2yi\\right| =\\left| (x-2)+yi\\right|$\nবা, $(2x-1)^{2}+(2y)^{2}=(x-2)^{2}+y^{2}$\nবা, $4x^{2}-4x+1+4y^{2}=x^{2}-4x+4+y^{2}$\nবা, $3x^{2}+3y^{2}=3$\n∴$x^{2}+y^{2}=1$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0071",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\sqrt{i}+\\sqrt{-1}$ এর মান কত?",
+   "options": {
+    "ক": "$2$",
+    "খ": "$\\sqrt{2}$",
+    "গ": "$\\sqrt{3}$",
+    "ঘ": "$1$"
+   },
+   "answer": "খ",
+   "explanation": "$\\sqrt{i}+\\sqrt{-i}=\\frac{1}{\\sqrt{2}}(1+i)+\\frac{1}{\\sqrt{2}}(1-i)$\n$=\\frac{1}{\\sqrt{2}}(2)=\\sqrt{2}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0072",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$i^{-3}$ এর মান কত?",
+   "options": {
+    "ক": "$1$",
+    "খ": "$-1$",
+    "গ": "$-i$",
+    "ঘ": "$i$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0073",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\sqrt{-9}\\times\\sqrt{-4}$ এর মান কোনটি?",
+   "options": {
+    "ক": "$6$",
+    "খ": "$-6$",
+    "গ": "$\\pm6$",
+    "ঘ": "$6i$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0074",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "এককের একটি কাল্পনিক ঘনমূল $\\omega$ হলে, $\\omega^{6n+3}$=?",
+   "options": {
+    "ক": "$-1$",
+    "খ": "$1$",
+    "গ": "$\\omega$",
+    "ঘ": "$\\omega^{2}$"
+   },
+   "answer": "খ",
+   "explanation": "$\\omega^{6n+3}=\\omega^{3(n+1)}=(\\omega^{3})^{n+1}=1$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0075",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$z=\\frac{1}{-2+2i}$ এর আর্গুমেন্ট নিচের কোনটি?",
+   "options": {
+    "ক": "$-\\frac{\\pi}{4}$",
+    "খ": "$\\frac{\\pi}{4}$",
+    "গ": "$\\frac{3\\pi}{4}$",
+    "ঘ": "$-\\frac{3\\pi}{4}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0076",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$-8-6i$ এর বর্গমূল নিচের কোনটি?",
+   "options": {
+    "ক": "$1-3i$",
+    "খ": "$1+3i$",
+    "গ": "$\\pm(1-3i)$",
+    "ঘ": "$\\pm(1+3i)$"
+   },
+   "answer": "গ",
+   "explanation": "$-8-6i$ এর বর্গমূল =\n$\\sqrt{-8-6^{2}}=\\sqrt{-9-6i+1}$\n= $\\sqrt{1-6i+9i^{2}}=\\sqrt{(1)^{2}-2.1.3i+(3i)^{2}}$\n= $\\sqrt{(1-3i)^{2}}=\\pm(1-3i)$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0077",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{(1+i)^{n}}{(1-i)^{n-2}}$=?",
+   "options": {
+    "ক": "$-2i^{n+1}$",
+    "খ": "$-i^{n+1}$",
+    "গ": "$-2i^{n-1}$",
+    "ঘ": "$-2i^{n+3}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0078",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\alpha$ জটিল সংখ্যা এবং $\\alpha^{2}+\\alpha+1=0$ হলে, $\\alpha^{53}$=?",
+   "options": {
+    "ক": "$\\alpha$",
+    "খ": "$\\alpha^{2}$",
+    "গ": "$0$",
+    "ঘ": "$1$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0079",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "এককের কাল্পনিক ঘনমূল দুইটির গুণফল কত?",
+   "options": {
+    "ক": "$-1$",
+    "খ": "$-\\frac{1}{2}$",
+    "গ": "$\\frac{1}{2}$",
+    "ঘ": "$1$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0080",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$-2\\sqrt{3}+6i$ এর আর্গুমেন্ট কোথায়?",
+   "options": {
+    "ক": "$-\\frac{\\pi}{3}$",
+    "খ": "$\\frac{\\pi}{3}$",
+    "গ": "$\\frac{2\\pi}{3}$",
+    "ঘ": "$-\\frac{2\\pi}{3}$"
+   },
+   "answer": "গ",
+   "explanation": "আর্গুমেন্ট, $\\theta=\\pi-\\tan^{-1}\\frac{6}{2\\sqrt{3}}=\\pi-\\tan^{-1}\\sqrt{3}$\n= $\\pi-\\frac{\\pi}{3}=\\frac{2\\pi}{3}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0081",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| 2x+3\\right| =\\left| z+6\\right|$ বৃত্তের কেন্দ্র ও ব্যাসার্ধ কোনটি?",
+   "options": {
+    "ক": "$(1,1),3$",
+    "খ": "$(0,0),9$",
+    "গ": "$(1,1),9$",
+    "ঘ": "$(0,0),3$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0082",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$-1-i$ এর মুখ্য আর্গুমেন্ট কোনটি?",
+   "options": {
+    "ক": "$-135{}^{\\circ}$",
+    "খ": "$45{}^{\\circ}$",
+    "গ": "$135{}^{\\circ}$",
+    "ঘ": "$225{}^{\\circ}$"
+   },
+   "answer": "ক",
+   "explanation": "$-1-i$ এর মুখ্য আর্গুমেন্ট, $\\theta=\\tan^{-1}\\frac{-1}{-1}-\\pi=\\frac{\\pi}{4}-\\pi$\n= $135{}^{\\circ}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0083",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{i}{1-i}$ এর মডুলাস কোনটি?",
+   "options": {
+    "ক": "$\\sqrt{2}$",
+    "খ": "$\\frac{2}{\\sqrt{2}}$",
+    "গ": "$\\frac{\\sqrt{2}}{2}$",
+    "ঘ": "$\\frac{2\\sqrt{2}}{3}$"
+   },
+   "answer": "গ",
+   "explanation": "$\\frac{i}{1-i}=\\frac{i(1+i)}{1-i_{2}}=\\frac{i+i^{2}}{2}=\\frac{-1}{2}+\\frac{1}{2}i$\n∴মডুলাস = $\\sqrt{\\frac{1}{4}+\\frac{1}{4}}=\\frac{1}{\\sqrt{2}}=\\frac{\\sqrt{2}}{2}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0084",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\sqrt{-1}=i$ হলে কোনটি সত্য?",
+   "options": {
+    "ক": "$i^{4}+i^{2}=2$",
+    "খ": "$i+i^{4}+i^{3}=1$",
+    "গ": "$i^{4n}=-1,\\;\\;n\\in z$",
+    "ঘ": "$i^{2}-1=0$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0085",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "এককের জটিল ঘনমূল $\\omega$ হলে $(1-\\omega+\\omega^{2})^{3}+(1+\\omega-\\omega^{2})^{3}$ এর মান কত?",
+   "options": {
+    "ক": "$-9$",
+    "খ": "$9$",
+    "গ": "$16$",
+    "ঘ": "$-16$"
+   },
+   "answer": "ঘ",
+   "explanation": "$(-\\omega-\\omega)^{3}+(-\\omega^{2}-\\omega^{2})^{3}$\n= $(-2\\omega)^{3}+(-2\\omega^{2})^{3}$\n= $-8\\omega^{3}-8\\omega^{6}=-16$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0086",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$-3-5i$ জটিল সংখ্যাটি আর্গান্ড চিত্রে যে বিন্দুতে নির্দেশ করে সেই বিন্দুটির অবস্থান কোন চতুর্ভাগে অবস্থিত?",
+   "options": {
+    "ক": "প্রথম",
+    "খ": "দ্বিতীয়",
+    "গ": "তৃতীয়",
+    "ঘ": "চতুর্থ"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0087",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$z=-2+3i$ হলে $\\overline{\\overline{z}}$ = কত?",
+   "options": {
+    "ক": "$-2-3i$",
+    "খ": "$-2+3i$",
+    "গ": "$2+3i$",
+    "ঘ": "$2-3i$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0088",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$-2i$ এর বর্গমূল কোনটি?",
+   "options": {
+    "ক": "$\\pm(1-i)$",
+    "খ": "$\\pm(1+i)$",
+    "গ": "$\\pm(2-2i)$",
+    "ঘ": "$\\pm(2+2i)$"
+   },
+   "answer": "ক",
+   "explanation": "$-2i=1-2i+i^{2}$\n∴$\\sqrt{2}i=\\pm(1-i)$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0089",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$i^{17}$ এর মান কত?",
+   "options": {
+    "ক": "$-1$",
+    "খ": "$1$",
+    "গ": "$-i$",
+    "ঘ": "$i$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0090",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(1+\\omega)^{2}$ এর মান কোনটি?",
+   "options": {
+    "ক": "$-1$",
+    "খ": "$1$",
+    "গ": "$-\\omega$",
+    "ঘ": "$\\omega$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0091",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$-1-i\\sqrt{3}$ এর মডুলাস ও আর্গুমেন্ট—",
+   "options": {
+    "ক": "$4,-\\frac{\\pi}{3}$",
+    "খ": "$2,\\frac{4\\pi}{3}$",
+    "গ": "$4,\\;\\frac{2\\pi}{3}$",
+    "ঘ": "$4,\\;-\\frac{2\\pi}{3}$"
+   },
+   "answer": "খ",
+   "explanation": "$-1-i\\sqrt{3}$ এর মডুলাস, $r=\\sqrt{(-1)^{2}+(-\\sqrt{3})^{2}}$\n$=\\sqrt{1+3}=2$\nআর্গুমেন্ট, $\\theta=\\tan^{-1}\\left( \\frac{-\\sqrt{3}}{-1}\\right)$= $\\tan^{-1}\\sqrt{3}=\\frac{4\\pi}{3}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0092",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$-5+\\sqrt{-3}$ সংখ্যাটির অনুবন্ধী সংখ্যা কোনটি?",
+   "options": {
+    "ক": "$-5-\\sqrt{3}$",
+    "খ": "$-5-\\sqrt{-3}$",
+    "গ": "$5+\\sqrt{-3}$",
+    "ঘ": "$5-\\sqrt{-3}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0093",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$i^{2}=-1$ হলে $i+i^{2}+i^{3}+.......+i^{23}$=?",
+   "options": {
+    "ক": "$i$",
+    "খ": "$-i$",
+    "গ": "$1$",
+    "ঘ": "$-1$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0094",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "এককের একটি কাল্পনিক ঘনমূল $\\omega$ হলে, $\\omega^{3000}+\\omega^{3001}+\\omega^{3002}$ এর মান নিচের কোনটি?",
+   "options": {
+    "ক": "$0$",
+    "খ": "$1$",
+    "গ": "$\\omega$",
+    "ঘ": "$\\omega^{2}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0095",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$z=x+iy$ হলে $\\left| z+1\\right| =5$ সমীকরণটি কোনটি নির্দেশ করে?",
+   "options": {
+    "ক": "উপবৃত্ত",
+    "খ": "পরাবৃত্ত",
+    "গ": "অধিবৃত্ত",
+    "ঘ": "বৃত্ত"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0096",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(\\omega^{3n}+\\omega^{3n+1}+\\omega^{3n+2})^{5} (n\\in N)$ এর মান কত?",
+   "options": {
+    "ক": "$\\omega$",
+    "খ": "$\\omega^{2}$",
+    "গ": "$0$",
+    "ঘ": "$1$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0097",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$i=\\sqrt{-1}$ হলে, $i^{100}=$?",
+   "options": {
+    "ক": "$-i$",
+    "খ": "$i$",
+    "গ": "$-1$",
+    "ঘ": "$1$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0098",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$-8-6i$ এর বর্গমূল কোনটি?",
+   "options": {
+    "ক": "$\\pm(1-3i)$",
+    "খ": "$\\pm(3-6i)$",
+    "গ": "$\\pm(3-2i)$",
+    "ঘ": "$\\pm(2+2i)$"
+   },
+   "answer": "ক",
+   "explanation": "$-8-6i$ এর বর্গমূল = $\\sqrt{-8-6i}$\n=$\\sqrt{1-2.1.3i+(3i)^{2}}=\\sqrt{(1-3i)^{2}}$\n=$\\pm(1-3i)$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0099",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{(i+1)^{2}}{(i-1)^{4}}$ এর আর্গুমেন্ট কত?",
+   "options": {
+    "ক": "$\\pi$",
+    "খ": "$-\\pi$",
+    "গ": "$-\\frac{\\pi}{2}$",
+    "ঘ": "$\\frac{\\pi}{2}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0100",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "এককের একটি জটিল ঘনমূল $\\omega$ হলে $(1-\\omega+\\omega^{2})^{2}+(1+\\omega-\\omega^{2})$=?",
+   "options": {
+    "ক": "$-4$",
+    "খ": "$-3$",
+    "গ": "$-2$",
+    "ঘ": "$-1$"
+   },
+   "answer": "ক",
+   "explanation": "এখানে, এককের একটি জটিল ঘনমূল $\\omega$\n$(1-\\omega+\\omega^{2})^{2}+(1+\\omega-\\omega^{2})^{2}$\n= $(1+\\omega+\\omega^{2}-2\\omega)^{2}+(1+\\omega+\\omega^{2}-2\\omega^{2})^{2}$\n= $(0-2\\omega)^{2}+(0-2\\omega^{2})^{2}$\n= $4\\omega^{2}+4\\omega^{4}$\n= $4\\omega^{2}+4\\omega$\n= $4(\\omega^{2}+\\omega)$\n= $4(1+\\omega+\\omega^{2}-1)$\n= $4(0-1)=4.(-1)=-4$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0101",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$12+5i$ এর মডুলাস কত?",
+   "options": {
+    "ক": "$10$",
+    "খ": "$11$",
+    "গ": "$12$",
+    "ঘ": "$13$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0102",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$z=x+iy$ হলে $\\left| z-5\\right| =3$ দ্বারা নির্দেশিত সমীকরণ কী নির্দেশ করে?",
+   "options": {
+    "ক": "সরলরেখা",
+    "খ": "পরাবৃত্ত",
+    "গ": "উপবৃত্ত",
+    "ঘ": "বৃত্ত"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0103",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$i+i^{2}+i^{3}+i^{4}+.......+i^{25}$ এর মান কত?",
+   "options": {
+    "ক": "$-1$",
+    "খ": "$1$",
+    "গ": "$i$",
+    "ঘ": "$-i$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0104",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "এককের একটি জটিল ঘনমূল $\\omega$ হলে $(1+\\omega-\\omega^{2})^{3}-(1-\\omega+\\omega^{2})^{3}$ এর মান কোনটি?",
+   "options": {
+    "ক": "$\\omega$",
+    "খ": "$\\omega^{2}$",
+    "গ": "$1$",
+    "ঘ": "$0$"
+   },
+   "answer": "ঘ",
+   "explanation": "$(1+\\omega-\\omega^{2})^{3}-(1-\\omega+\\omega^{2})^{3}$\n= $(1+\\omega+\\omega^{2}-2\\omega^{2})^{3}-(1+\\omega+\\omega^{2}-2\\omega)^{3}$\n= $(0-2\\omega^{2})^{3}-(0-2\\omega)^{3}$\n= $-8\\omega^{4}+8\\omega^{3}=-8.(\\omega^{3})^{2}+8\\omega^{3}$\n= $-8.1^{2}+8.1=-8+8=0$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0105",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\sqrt{i}$ = কত?",
+   "options": {
+    "ক": "$\\frac{1}{\\sqrt{2}}(-1-i)$",
+    "খ": "$\\frac{1}{2}(-1-i)$",
+    "গ": "$\\frac{1}{\\sqrt{2}}(1-i)$",
+    "ঘ": "$\\frac{1}{2}(1-i)$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0106",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$-1-i$ এর মুখ্য আর্গুমেন্ট কত?",
+   "options": {
+    "ক": "$-135{}^{\\circ}$",
+    "খ": "$45{}^{\\circ}$",
+    "গ": "$135{}^{\\circ}$",
+    "ঘ": "$225{}^{\\circ}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0107",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$i^{15}+i^{-15}$ এর মান—",
+   "options": {
+    "ক": "$2i$",
+    "খ": "$-2i$",
+    "গ": "$0$",
+    "ঘ": "$i$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0108",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| x-iy\\right| =\\sqrt{3}$ দ্বারা নির্দেশিত সঞ্চারপথ কোনটি?",
+   "options": {
+    "ক": "বৃত্ত",
+    "খ": "পরাবৃত্ত",
+    "গ": "উপবৃত্ত",
+    "ঘ": "অধিবৃত্ত"
+   },
+   "answer": "ক",
+   "explanation": "এখানে, $\\left| x-iy\\right| =\\sqrt{3}$\nবা, $\\sqrt{x^{2}+(-y)^{2}}=\\sqrt{3}$\nবা, $\\sqrt{x^{2}+y^{2}}=\\sqrt{3}$\nবা, $x^{2}+y^{2}=3$\nযা একটি বৃত্ত নির্দেশ করে।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0109",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\sqrt{2}\\left( \\sqrt{i}+\\sqrt{-i}\\right)$=?",
+   "options": {
+    "ক": "$\\sqrt{2}$",
+    "খ": "$2$",
+    "গ": "$2\\sqrt{2}$",
+    "ঘ": "$4$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0110",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$a+ib=0$ বলতে কী বুঝায়?",
+   "options": {
+    "ক": "$a=0,\\;\\;b=0$",
+    "খ": "$a=0,\\;\\;b\\ne0$",
+    "গ": "$a\\ne0,\\;\\;b=0$",
+    "ঘ": "$a\\ne0,\\;\\;b\\ne0$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0111",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$a-ib=-1-i$ হলে $b$ এর মান কত?",
+   "options": {
+    "ক": "$-1$",
+    "খ": "$1$",
+    "গ": "$i$",
+    "ঘ": "$-i$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0112",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$4+3i$ এর অনুবন্ধী জটিল সংখ্যা নিচের কোনটি?",
+   "options": {
+    "ক": "$-3-4i$",
+    "খ": "$-4+3i$",
+    "গ": "$4-3i$",
+    "ঘ": "$3-4i$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0113",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\omega^{(3n-1)}$ এর মান কোনটি? যেখানে, $n\\in N$",
+   "options": {
+    "ক": "$\\omega$",
+    "খ": "$-\\omega$",
+    "গ": "$\\omega^{2}$",
+    "ঘ": "$-\\omega^{2}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0114",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(-i)^{21}$ এর মান কত?",
+   "options": {
+    "ক": "$1$",
+    "খ": "$-1$",
+    "গ": "$i$",
+    "ঘ": "$-i$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0115",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x=\\frac{1}{2}(-1+\\sqrt{-3}),\\;\\;y=\\frac{1}{2}(-1-\\sqrt{-3})$ হলে, $x^{3}+y^{3}$=?",
+   "options": {
+    "ক": "1",
+    "খ": "2",
+    "গ": "3",
+    "ঘ": "4"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0116",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$z\\bar{z}=6$ নির্দেশ করে—",
+   "options": {
+    "ক": "সরলরেখা",
+    "খ": "বৃত্ত",
+    "গ": "পরাবৃত্ত",
+    "ঘ": "অধিবৃত্ত"
+   },
+   "answer": "খ",
+   "explanation": "$z=x+iy$\n$\\therefore\\bar{z}=x-iy$\nএখানে, $(x+iy)(x-iy)=6$\nবা, $x^{2}+y^{2}=6$ যা একটি বৃত্ত নির্দেশ করে।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0117",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x=\\sqrt[3]{1}$ সমীকরণের মূল তিনটির গুণফল কত?",
+   "options": {
+    "ক": "–1",
+    "খ": "0",
+    "গ": "1",
+    "ঘ": "$1+i$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0118",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$-1-i$ জটিল সংখ্যার মুখ্য আর্গুমেন্ট কত?",
+   "options": {
+    "ক": "$-\\frac{3\\pi}{4}$",
+    "খ": "$\\frac{\\pi}{4}$",
+    "গ": "$\\frac{5\\pi}{4}$",
+    "ঘ": "$\\frac{-\\pi}{4}$"
+   },
+   "answer": "ক",
+   "explanation": "$-1-i$ আর্গুমেন্ট, $\\theta=\\tan^{-1}\\frac{-1}{-1}=\\tan^{-1}1=-\\frac{3\\pi}{4}$\n∴মুখ্য আর্গুমেন্ট $-\\frac{3\\pi}{4}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0119",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "এককের জটিল ঘনমূল দুটির গুণফল কত?",
+   "options": {
+    "ক": "0",
+    "খ": "1",
+    "গ": "2",
+    "ঘ": "–2"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0120",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "জটিল সংখ্যার বর্গমূল কী ধরনের সংখ্যা?",
+   "options": {
+    "ক": "কাল্পনিক",
+    "খ": "জটিল",
+    "গ": "মূলদ",
+    "ঘ": "অমূলদ"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0121",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$5-12i$ এর বর্গমূল কত?",
+   "options": {
+    "ক": "$\\pm(2+3i)$",
+    "খ": "$\\pm(2-3i)$",
+    "গ": "$\\pm(3+2i)$",
+    "ঘ": "$\\pm(3-2i)$"
+   },
+   "answer": "ঘ",
+   "explanation": "$5-12i$ এর বর্গমূল = $\\sqrt{5-12i}$\n= $\\sqrt{9-12i-4}$\n= $\\sqrt{3^{2}-2.3.2i+(2i)^{2}}$\n= $\\sqrt{(3-2i)^{2}}$\n= $\\pm(3-2i)$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0122",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি এককের একটি কাল্পনিক ঘনমূল $\\omega$ হয়, তাহলে $(1-2\\omega+\\omega^{2})(1+\\omega-2\\omega^{2})$ এর মান কত?",
+   "options": {
+    "ক": "$4$",
+    "খ": "$-4$",
+    "গ": "$9$",
+    "ঘ": "$-9$"
+   },
+   "answer": "গ",
+   "explanation": "$(1-2\\omega+\\omega^{2})(1+\\omega-2\\omega^{2})$\n= $(1+\\omega+\\omega^{2}-3\\omega)(1+\\omega+\\omega^{2}-3\\omega^{2})$\n= $(0-3\\omega)(0-3\\omega^{2})$\n= $9\\omega^{2}=9.1=9$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0123",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দুটি জটিল সংখ্যার গুণফল কী ধরনের সংখ্যা?",
+   "options": {
+    "ক": "জটিল",
+    "খ": "বাস্তব",
+    "গ": "অবাস্তব",
+    "ঘ": "অমূলদ"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0124",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$1+i$ এর মডুলাস কোনটি?",
+   "options": {
+    "ক": "$\\sqrt{2}$",
+    "খ": "$-\\sqrt{2}$",
+    "গ": "$1$",
+    "ঘ": "$2$"
+   },
+   "answer": "ক",
+   "explanation": "$1+n$ এর মডুলাস = $\\sqrt{1^{2}+1^{2}}=\\sqrt{1+1}=\\sqrt{2}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0125",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x=\\sqrt[3]{1}$ সমীকরণের মূল তিনটির গুণফল কত?",
+   "options": {
+    "ক": "$-1$",
+    "খ": "$0$",
+    "গ": "$1$",
+    "ঘ": "$i$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0126",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$z=i,\\;\\;z+\\bar{z}$= কত?",
+   "options": {
+    "ক": "$0$",
+    "খ": "$1$",
+    "গ": "$4$",
+    "ঘ": "$n+1$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0127",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| \\frac{x+iy}{x-iy}\\right|$ এর মান কত?",
+   "options": {
+    "ক": "$1$",
+    "খ": "$-1$",
+    "গ": "$-i$",
+    "ঘ": "$i$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0128",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\arg\\;\\;\\left( \\frac{z_{1}}{z_{2}}\\right)$=? এখানে $z_{1}$ এবং $z_{2}$ দুটি জটিল সংখ্যা—",
+   "options": {
+    "ক": "$\\arg\\;z_{1}+\\arg\\;z_{2}$",
+    "খ": "$\\arg\\;z_{1}-\\arg\\;z_{2}$",
+    "গ": "$\\arg\\;z_{1}\\div\\arg\\;z_{2}$",
+    "ঘ": "$\\arg\\;z_{1}\\times\\arg\\;z_{2}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0129",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\sqrt{-1}$ এর মান কত?",
+   "options": {
+    "ক": "$\\frac{1}{2}(1-i)$",
+    "খ": "$\\pm\\frac{1}{2}(1-i)$",
+    "গ": "$\\frac{1}{\\sqrt{2}}(1-i)$",
+    "ঘ": "$\\pm\\frac{1}{\\sqrt{2}}(1-i)$"
+   },
+   "answer": "ঘ",
+   "explanation": "$\\sqrt{-i}=\\frac{1}{\\sqrt{2}}\\sqrt{-2i}=\\frac{1}{\\sqrt{2}}\\sqrt{1-2i+i^{2}}$\n= $\\frac{1}{\\sqrt{2}}\\sqrt{(1-i)^{2}}=\\pm\\frac{1}{\\sqrt{2}}(1-i)$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0130",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| Z\\right| =x+iy$ এর পোলার আকার কোনটি?",
+   "options": {
+    "ক": "$\\cos\\theta+i\\;\\;\\sin\\theta$",
+    "খ": "$x\\;\\;\\cos\\theta+iy\\;\\;\\sin\\theta$",
+    "গ": "$r(x\\;\\;\\cos\\theta+y\\;\\;\\sin\\theta)$",
+    "ঘ": "$r(\\cos\\theta+i\\;\\;\\sin\\theta)$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0131",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$2-3i$ এর অনুবন্ধী জটিল সংখ্যা কোনটি?",
+   "options": {
+    "ক": "$2+3i$",
+    "খ": "$-2-3i$",
+    "গ": "$-2+3i$",
+    "ঘ": "$2i-3$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0132",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\sqrt{-9}\\times\\sqrt{-1}$ = কত?",
+   "options": {
+    "ক": "$3i$",
+    "খ": "$-3i$",
+    "গ": "$-3$",
+    "ঘ": "$\\pm3$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0133",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{5-i}{2-3i}$ এর আর্গুমেন্ট কত?",
+   "options": {
+    "ক": "$\\frac{\\pi}{4}$",
+    "খ": "$\\frac{\\pi}{2}$",
+    "গ": "$\\frac{\\pi}{3}$",
+    "ঘ": "$\\pi$"
+   },
+   "answer": "ক",
+   "explanation": "$\\frac{5-i}{2-3i}=\\frac{(5-i)(2+3i)}{(2-3i)(2+3i)}$\n= $\\frac{10+15i-2i+3}{2^{2}-(3i)^{2}}=\\frac{13+13i}{4+9}$\n= $\\frac{13(1+i)}{13}=1+i$\n∴আর্গুমেন্ট, $\\theta=\\tan^{-1}\\frac{1}{1}=\\tan^{-1}1=\\frac{\\pi}{4}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0134",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$Z=3-4i$ জটিল সংখ্যার মডুলাস কত?",
+   "options": {
+    "ক": "$3$",
+    "খ": "$4$",
+    "গ": "$-1$",
+    "ঘ": "$5$"
+   },
+   "answer": "ঘ",
+   "explanation": "এখানে, $Z=3-4i$\n∴$\\left| Z\\right| =\\sqrt{3^{2}+(-4)^{2}}=\\sqrt{25}=5$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0135",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনটি সঠিক?",
+   "options": {
+    "ক": "$\\omega^{33}=1$",
+    "খ": "$i^{100}=i$",
+    "গ": "$1+\\omega+\\omega^{2}=0$",
+    "ঘ": "$i^{100}=1$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0136",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$i^{2}=-1$ হলে $\\frac{i^{-1}-i}{2i^{-1}+i}$ এর মান কত?",
+   "options": {
+    "ক": "$-2i$",
+    "খ": "$2i$",
+    "গ": "$-2$",
+    "ঘ": "$2$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0137",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$1-i$ এর আর্গুমেন্ট কত?",
+   "options": {
+    "ক": "$-45{}^{\\circ}$",
+    "খ": "$90{}^{\\circ}$",
+    "গ": "$135{}^{\\circ}$",
+    "ঘ": "$180{}^{\\circ}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0138",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$i$ এর একটি ঘনমূল কত?",
+   "options": {
+    "ক": "$-1$",
+    "খ": "$0$",
+    "গ": "$-i$",
+    "ঘ": "$i$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0139",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$Z=3+2i$ হলে, $Z^{2}+\\bar{Z}^{2}$ এর মান কত?",
+   "options": {
+    "ক": "8",
+    "খ": "10",
+    "গ": "12",
+    "ঘ": "14"
+   },
+   "answer": "খ",
+   "explanation": "এখানে, $Z=3+2i$\n∴$\\bar{Z}=3-2i$\n$Z^{2}+\\bar{Z}^{2}=(3+2i)^{2}+(3-2i)^{2}$\n= $9+12i-4+9-12i-4$\n= $18-8=10$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0140",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\omega$ এককের একটি ঘনমূল হলে, $\\omega(1+\\omega-\\omega^{4})(1+\\omega^{4}-\\omega^{2})(\\omega^{4}+\\omega^{2}-1)$ এর মান কত?",
+   "options": {
+    "ক": "$-8$",
+    "খ": "$-4$",
+    "গ": "$4$",
+    "ঘ": "$8$"
+   },
+   "answer": "গ",
+   "explanation": "$\\omega(1+\\omega-\\omega^{4})(1+\\omega^{4}-\\omega^{2})(\\omega^{4}+\\omega^{2}-1)$\n= $\\omega(1+\\omega-\\omega^{3}.\\omega)(1+\\omega^{3}.\\omega-\\omega^{2})(\\omega^{3}.\\omega+\\omega^{2}-1)$\n= $\\omega(1+\\omega-\\omega)(1+\\omega-\\omega^{2})(\\omega+\\omega^{2}-1)$\n= $\\omega.1(-\\omega^{2}-\\omega^{2})(-1-1)$\n= $4\\omega^{3}=4$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0141",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "জটিল সংখ্যা $-3-4i$ এর অনুবন্ধী জটিল সংখ্যার প্রতিরূপী বিন্দু কোনটি?",
+   "options": {
+    "ক": "$(-3,-4)$",
+    "খ": "$(3,-4)$",
+    "গ": "$(3,4)$",
+    "ঘ": "$(-3,4)$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0142",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$1+\\sqrt{3}i$ এর মডুলাস কত?",
+   "options": {
+    "ক": "1",
+    "খ": "2",
+    "গ": "3",
+    "ঘ": "4"
+   },
+   "answer": "খ",
+   "explanation": "$1+\\sqrt{3}i$ এর মডুলাস = $\\sqrt{1^{2}+(\\sqrt{3})^{2}}=\\sqrt{1+3}$\n= $\\sqrt{1+3}=\\sqrt{4}=2$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0143",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$1+i$ এর বর্গমূল কোন সংখ্যা?",
+   "options": {
+    "ক": "জটিল",
+    "খ": "বাস্তব",
+    "গ": "কাল্পনিক",
+    "ঘ": "অমূলদ"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0144",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\sqrt{-28}$ কে $bi$ আকারে লিখ যেখানে, $b\\in R$",
+   "options": {
+    "ক": "$-28i$",
+    "খ": "$28i$",
+    "গ": "$0$",
+    "ঘ": "$2\\sqrt{7}i$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0145",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{1}{i}$ এর অনুবন্ধী জটিল সংখ্যা কোনটি?",
+   "options": {
+    "ক": "$i$",
+    "খ": "$-1$",
+    "গ": "$-i$",
+    "ঘ": "কোনোটিই নয়"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0146",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{i}{3+i}$ এর মডুলাস—",
+   "options": {
+    "ক": "$\\frac{3}{\\sqrt{10}}$",
+    "খ": "$\\frac{\\sqrt{10}}{10}$",
+    "গ": "$\\frac{2\\sqrt{2}}{10}$",
+    "ঘ": "$\\sqrt{10}$"
+   },
+   "answer": "খ",
+   "explanation": "$\\frac{i}{3+i}=\\frac{i(3-i)}{(3+i)(3-i)}=\\frac{1}{10}+\\frac{3}{10}i$\n∴মডুলাস = $\\sqrt{\\left( \\frac{1}{10}\\right) ^{2}+\\left( \\frac{3}{10}\\right) ^{2}}$\n= $\\sqrt{\\frac{1}{100}+\\frac{9}{100}}=\\sqrt{\\frac{1+9}{100}}$\n= $\\sqrt{\\frac{10}{100}}=\\frac{\\sqrt{10}}{10}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0147",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$z=-1-i$ হলে $\\bar{z}$ এর আর্গুমেন্ট—",
+   "options": {
+    "ক": "$-\\frac{\\pi}{4}$",
+    "খ": "$-\\frac{3\\pi}{4}$",
+    "গ": "$\\frac{\\pi}{4}$",
+    "ঘ": "$\\frac{3\\pi}{4}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0148",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "মডুলাস 2 এবং আর্গুমেন্ট $45{}^{\\circ}$ হলে জটিল সংখ্যাটি কত?",
+   "options": {
+    "ক": "$2(x+iy)$",
+    "খ": "$2(1+i)$",
+    "গ": "$\\frac{1}{\\sqrt{2}}+1\\frac{1}{\\sqrt{2}}$",
+    "ঘ": "$\\sqrt{2}(1+i)$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

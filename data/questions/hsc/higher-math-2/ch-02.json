@@ -2027,6 +2027,2531 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0001",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো ছাত্র 300 টাকা ব্যয় করে কয়েকটি খাতা x ও কলম y কিনতে চায়। প্রতিটি খাতার দাম 25 টাকা ও কলমের দাম 10 টাকা। 9টির বেশি খাতা ও কমপক্ষে 3টি কলম সে ক্রয় করবে। কোন প্রকারের কতগুলো জিনিস ক্রয় করলে সে সর্বোচ্চ সংখ্যক জিনিস ক্রয় করতে পারবে?",
+   "options": {
+    "ক": "$25x+10y\\le300, x>9, y\\ge3$",
+    "খ": "$25x+10y\\le300, x\\ge9, y\\ge3$",
+    "গ": "$25x+10y\\le300, x>9, y<3$",
+    "ঘ": "$25x+10y\\le300, x\\le9, y\\le3$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0002",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$2x+y\\le8,\\; 2x+3y\\le12,\\; x\\ge0,\\; y\\ge0$ শর্ত সাপেক্ষে $z=4x+3y$ এর সর্বোচ্চ মান কোনটি?",
+   "options": {
+    "ক": "12",
+    "খ": "16",
+    "গ": "17",
+    "ঘ": "18"
+   },
+   "answer": "ঘ",
+   "explanation": "$A(4,0), B(3,2), C(0,4)$\n$Z_{A}=4.4+0=16$\n$Z_{B}=4.3+3.2=18$\n$Z_{C}=4.0+3.4=12$\n$Z_{\\max}=18$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0003",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x+y\\le8,\\; x+2y\\le10,\\; x\\ge0,\\; y\\ge0$\nকোন আবদ্ধক্ষেত্রটি উপরের সকল শর্তকে সিদ্ধ করে?",
+   "options": {
+    "ক": "OAB",
+    "খ": "OCD",
+    "গ": "OAPD",
+    "ঘ": "OCPB"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0004",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$z=2x+7y, x+y\\le9, x+2y\\le12, x,y\\ge0; Z$ এর সর্বোচ্চ মান কত?",
+   "options": {
+    "ক": "0",
+    "খ": "18",
+    "গ": "33",
+    "ঘ": "42"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0005",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "[[img:data/media/hsc-hm2/mcq-a059590de1.png]]\nউপরের চিত্রে সমাধানের অনুকূল এলাকা হতে $z=7x+3y$ এর সর্বোচ্চ মান কোনটি?",
+   "options": {
+    "ক": "12",
+    "খ": "15",
+    "গ": "23",
+    "ঘ": "35"
+   },
+   "answer": "গ",
+   "explanation": "অনুকূল এলাকার বিন্দুত্রয় (0,4), (0,5), (2,3)\n(0,4) বিন্দুতে z এর মান = 0+12 = 12\n(0,5) বিন্দুতে z এর মান = 0+15 = 15\n(0,3) বিন্দুতে z এর মান = 14+9= 23; যা সর্বোচ্চ।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0006",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x<y$ এর লেখচিত্র কোনটি?",
+   "options": {
+    "ক": "[[img:data/media/hsc-hm2/mcq-0423b0fe6f.png]]",
+    "খ": "[[img:data/media/hsc-hm2/mcq-5b6110a07c.png]]",
+    "গ": "[[img:data/media/hsc-hm2/mcq-2ba58cff8f.png]]",
+    "ঘ": "[[img:data/media/hsc-hm2/mcq-48e9086813.png]]"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0007",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "অভীষ্ট ফাংশন: $z=x+2y$\nশর্ত: $2x+3y\\le6,\\; x\\ge0,\\; y\\ge0$\nনিচের কোনটি অভীষ্ট ফাংশনের সর্বোচ্চ মান?",
+   "options": {
+    "ক": "3",
+    "খ": "4",
+    "গ": "6",
+    "ঘ": "7"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0008",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যোগাশ্রয়ী প্রোগ্রাম সমস্যা গঠনে—\ni. সসীম সম্পদ থাকতে হবে\nii. সিদ্ধান্ত চলক থাকতে হবে\niii. সিদ্ধান্ত চলক ধনাত্মক হতে পারে না\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0009",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যোগাশ্রয়ী প্রোগ্রামের উদ্দেশ্য—\ni. উৎপাদনের কাঙ্ক্ষিত মান নির্ণয়\nii. প্রতিবন্ধকতা নির্ণয়\niii.সর্বোচ্চ মুনাফা অর্জন\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0010",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x+y\\le9, 3x+4y\\le30, x\\ge0, y\\ge0$ শর্তাধীনে—\ni. সমাধান এলাকার প্রান্তিক বিন্দুগুলি $(0,0), (9,0), \\left(0,\\frac{15}{2}\\right), (6,3)$\nii. $2x+5y$ এর সর্বোচ্চ মান = 27\niii.$x-2y$ এর সর্বনিম্ন মান = –15\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0011",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যোগাশ্রয়ী প্রোগ্রামে প্রয়োজন হয়—\ni. দ্বিঘাত সমীকরণ\nii. অঋণাত্মক চলক\niii.একঘাতবিশিষ্ট অসমতা\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0012",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যোগাশ্রয়ী প্রোগ্রাম সমস্যা গঠনে—\ni. সিদ্ধান্ত চলক অবশ্যই থাকতে হবে\nii. অসীম সম্পদ থাকতে হবে\niii.সীমাবদ্ধতা সমীকরণ আকারেও থাকতে পারে\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0013",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: [[img:data/media/hsc-hm2/mcq-a77d2f14f5.png]]\n$F=3x+4y$ হলে F এর সর্বোচ্চ মান কোনটি?",
+   "options": {
+    "ক": "21",
+    "খ": "23",
+    "গ": "28",
+    "ঘ": "30"
+   },
+   "answer": "খ",
+   "explanation": "F=3x+4y\n$F_{O}=0,\\; F_{A}=3.7+0=21$\n$F_{O}=3.5+4.2=23$\n$F_{E}=3.0+4.4=16$\n∴$F_{\\min}=23$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0014",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: [[img:data/media/hsc-hm2/mcq-a77d2f14f5.png]]\nউদ্দীপকে উল্লিখিত চিত্র সমাধান ক্ষেত্র কোনটি?",
+   "options": {
+    "ক": "OACD",
+    "খ": "OADE",
+    "গ": "OBCE",
+    "ঘ": "OACE"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0015",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: [[img:data/media/hsc-hm2/mcq-3bee807d41.png]]\nপ্রদত্ত চিত্রের আলোকে নিচের কোনটি অনুকূল এলাকা নির্দেশ করে?",
+   "options": {
+    "ক": "$5x+2y\\le30,\\; x\\ge2,\\; y\\ge5$",
+    "খ": "$5x+2y\\le30,\\; x\\ge2,\\; y\\le5$",
+    "গ": "$5x+2y>30,\\; x\\ge2,\\; y\\le5$",
+    "ঘ": "$5x+2y<30,\\; x\\le2,\\; y\\le5$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0016",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: [[img:data/media/hsc-hm2/mcq-3bee807d41.png]]\nপ্রদত্ত চিত্রের অনুকূল এলাকার $z=x+y$ এর সর্বোচ্চ মান কত?",
+   "options": {
+    "ক": "6",
+    "খ": "7",
+    "গ": "9",
+    "ঘ": "12"
+   },
+   "answer": "গ",
+   "explanation": "$A(2,0), B(6,0), C(4,5), D(2,5)$\n$Z_{A}=2,\\; Z_{B}=6,\\; Z_{C}=9,\\; Z_{D}=7$\n$Z_{\\max}=9$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0017",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: [[img:data/media/hsc-hm2/mcq-1faf956ea6.png]]\nAC রেখা সংশ্লিষ্ট অসমতা কোনটি?",
+   "options": {
+    "ক": "$x>1$",
+    "খ": "$x\\ge1$",
+    "গ": "$y\\ge-2$",
+    "ঘ": "$y>1$"
+   },
+   "answer": "খ",
+   "explanation": "এখানে, AC রেখাটি y অক্ষের সমান্তরাল এবং x এর মান ন্যূনতম। AC রেখা দ্বারা x অক্ষে 1 এবং 1 অপেক্ষা বড় মানসমূহ নির্দেশ করা হয়েছে। ∴অসমতা, $x\\ge1$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0018",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: [[img:data/media/hsc-hm2/mcq-1faf956ea6.png]]\nঅভীষ্ট এলাকায় $z=x-y$ এর সর্বনিম্ন মান কত?",
+   "options": {
+    "ক": "–2",
+    "খ": "0",
+    "গ": "1",
+    "ঘ": "2"
+   },
+   "answer": "খ",
+   "explanation": "x এর মান সর্বনিম্ন এবং y এর মান সর্বোচ্চ হলে, $z=x-y$ এর মান সর্বনিম্ন হবে। চিত্র হতে, সমাধান এলাকার মধ্যে C(1,1) বিন্দুতে z এর মান সর্বনিম্ন 1 এবং y এর মান সর্বোচ্চ 1. ∴অভীষ্ট এলাকায় z = x–y এর সর্বনিম্ন মান = 1–1 = 0",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0019",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: [[img:data/media/hsc-hm2/mcq-ef4ece6450.png]]\nছায়াঘেরা অংশটি কোনো যোগাশ্রয়ী প্রোগ্রামের সম্ভাব্য অঞ্চল হলে, শর্তাবলী কোনটি?",
+   "options": {
+    "ক": "$6x+5y\\ge30\\;;\\; x,y>0$",
+    "খ": "$6x+5y\\le30\\;;\\; x,y>0$",
+    "গ": "$6x+5y\\ge30\\;;\\; x,y>0$",
+    "ঘ": "$6x+5y\\le30\\;;\\; x,y\\ge0$"
+   },
+   "answer": "ঘ",
+   "explanation": "ছায়াঘেরা অংশটিতে অক্ষদ্বয়ের খণ্ডিতাংশ অক্ষদ্বয়কে যথাক্রমে (5,0) (0,6) বিন্দুতে ছেদ করায়, $\\frac{x}{a}+\\frac{y}{b}\\le1$\nবা, $\\frac{x}{5}+\\frac{y}{6}\\le1$\nবা, $6x+5y\\le30$ এবং $x,y\\ge0$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0020",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: [[img:data/media/hsc-hm2/mcq-ef4ece6450.png]]\nযোগাশ্রয়ী প্রোগ্রামের উদ্দেশ্য ফাংশন $z=2y-x$ হলে, $Z$ এর সর্বোচ্চ মান কত?",
+   "options": {
+    "ক": "10",
+    "খ": "12",
+    "গ": "16",
+    "ঘ": "17"
+   },
+   "answer": "খ",
+   "explanation": "এখানে, $z=2y-x$\n(0,0) বিন্দুতে z=2.0–0=0\n(5,0) বিন্দুতে z=2.0–5=–5\n(0,6) বিন্দুতে z=2.6–0=12\n∴(0,6) বিন্দুতে z এর সর্বোচ্চ মান=12",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0021",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $z=2x-y$, শর্ত $x+y\\le6,\\; x\\ge4, x,y\\ge0$\nউল্লিখিত শর্তাধীনে সমাধান অঞ্চলটি—",
+   "options": {
+    "ক": "আয়তাকার",
+    "খ": "বর্গাকার",
+    "গ": "ত্রিভুজাকার",
+    "ঘ": "ট্রাপিজিয়াম আকার"
+   },
+   "answer": "গ",
+   "explanation": "$x+y\\le6,\\; x\\ge4, x,y\\ge0$ অসমতাগুলোকে সমীকরণ আকারে প্রকাশ করলে, $x+y=6$..........(i) এর দুইটি বিন্দু (6, 0), (0, 6)\n$x=4$; যা $y$ অক্ষের সমান্তরাল ..........(ii)\nএবং $x=y=0$; সর্বদাই মূলবিন্দুগামী..........(iii)\n∴(1), (2), (3) দ্বারা লেখটির সমাধান এলাকা একটি ত্রিভুজক্ষেত্র।\n[[img:data/media/hsc-hm2/mcq-54a683c2b1.png]]",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0022",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $z=2x-y$, শর্ত $x+y\\le6,\\; x\\ge4, x,y\\ge0$\n$Z$ এর সর্বোচ্চ মান কোনটি?",
+   "options": {
+    "ক": "6",
+    "খ": "8",
+    "গ": "10",
+    "ঘ": "12"
+   },
+   "answer": "ঘ",
+   "explanation": "সমাধান এলাকার বিন্দুত্রয় (4,0), (6,0), (4,2) [(1) ও (2) হতে]\n(4,0) বিন্দুতে $Z$ এর মান = $8-0=8$\n(6,0) বিন্দুতে $Z$ এর মান = $12-0=12$\n(4,2) বিন্দুতে $Z$ এর মান = $8-2=6$\n∴$Z_{\\max}=12$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0023",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x+y\\le2,\\; x+4y\\le4, x>0, y>0$ শর্ত সাপেক্ষে $z=3x+6y$ এর সর্বনিম্ন মান কোনটি?",
+   "options": {
+    "ক": "8",
+    "খ": "10",
+    "গ": "12",
+    "ঘ": "18"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0024",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $3x+4y\\ge12,$ $4x+7y\\le28,$ $x-2y\\ge2$এবং $z=4x+y$ হলে—\nপ্রথম ও দ্বিতীয় অসমতা দ্বারা আবদ্ধ সম্ভাব্য ক্ষেত্র কোনটি?",
+   "options": {
+    "ক": "ষড়ভুজ",
+    "খ": "পঞ্চভুজ",
+    "গ": "চতুর্ভুজ",
+    "ঘ": "ত্রিভুজ"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0025",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $3x+4y\\ge12,$ $4x+7y\\le28,$ $x-2y\\ge2$এবং $z=4x+y$ হলে—\n২য় ও ৩য় অসমতা দ্বারা আবদ্ধ সম্ভাব্য ক্ষেত্রে $Z$-এর সর্বোচ্চ মান কোনটি?",
+   "options": {
+    "ক": "35",
+    "খ": "28",
+    "গ": "20",
+    "ঘ": "8"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0026",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$y\\le2x, y\\ge x, x\\le3, y\\le1, x,y\\ge0$\n[[img:data/media/hsc-hm2/mcq-5fd10a6881.png]]\nচিত্রের কোন আবদ্ধ ক্ষেত্রটি উপরের সকল শর্তকে সিদ্ধ করে?",
+   "options": {
+    "ক": "ABEC",
+    "খ": "OAC",
+    "গ": "OCFD",
+    "ঘ": "OBD"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0027",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x+y\\le5, x\\le2, y\\le4$ শর্তে $z=6x+2y$ এর সর্বোচ্চ মান—",
+   "options": {
+    "ক": "20",
+    "খ": "30",
+    "গ": "40",
+    "ঘ": "50"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0028",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যোগাশ্রয়ী প্রোগ্রাম গঠনের ধাপ কয়টি?",
+   "options": {
+    "ক": "2টি",
+    "খ": "3টি",
+    "গ": "4টি",
+    "ঘ": "5টি"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0029",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x+y\\le8, x+2y\\le10, x\\ge0, y\\ge0$\n[[img:data/media/hsc-hm2/mcq-93ddfb9ec5.png]]\nকোন আবদ্ধক্ষেত্রটি উপরের সকল শর্তকে সিদ্ধ করে?",
+   "options": {
+    "ক": "OAB",
+    "খ": "OCD",
+    "গ": "OAPD",
+    "ঘ": "OCPB"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0030",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$z=2x+7y,\\; x+y\\le9,\\; x+2y\\le12, x,y\\ge0;$ $Z$ এর সর্বোচ্চ মান কত?",
+   "options": {
+    "ক": "0",
+    "খ": "18",
+    "গ": "33",
+    "ঘ": "42"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0031",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোন সমীকরণটি যোগাশ্রয়ী প্রোগ্রামিং নয়?",
+   "options": {
+    "ক": "$2x+y\\ge3$",
+    "খ": "$x-3y\\le5$",
+    "গ": "$x\\ge0,\\; y\\ge0$",
+    "ঘ": "$x+y=0$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0032",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যোগাশ্রয়ী প্রোগ্রাম উদ্ভাবনকারী গণিতবিদ L.V. Kantorovich কোন দেশের নাগরিক?",
+   "options": {
+    "ক": "Australlia",
+    "খ": "USA",
+    "গ": "Russia",
+    "ঘ": "Denmark"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0033",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যোগাশ্রয়ী প্রোগ্রামের সিদ্ধান্ত চলক সর্বদা কিরূপ হয়?",
+   "options": {
+    "ক": "ধনাত্মক",
+    "খ": "অঋণাত্মক",
+    "গ": "শূন্য",
+    "ঘ": "শূন্য ও ঋণাত্মক"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0034",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x\\ge3$ এর লেখচিত্র কোনটি?",
+   "options": {
+    "ক": "[[img:data/media/hsc-hm2/mcq-0b200a8f0a.png]]",
+    "খ": "[[img:data/media/hsc-hm2/mcq-6341cf15c7.png]]",
+    "গ": "[[img:data/media/hsc-hm2/mcq-784349f238.png]]",
+    "ঘ": "[[img:data/media/hsc-hm2/mcq-c69a08692c.png]]"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0035",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যোগাশ্রয়ী প্রোগ্রামিং সমাধানের জন্য কোনটি সর্বদা সঠিক?",
+   "options": {
+    "ক": "$x\\ge0, y>0$",
+    "খ": "$x>0, y>0$",
+    "গ": "$x\\ge0, y\\ge0$",
+    "ঘ": "$x>0, y\\ge0$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0036",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি যোগাশ্রয়ী অসমতা প্রকাশ করে?",
+   "options": {
+    "ক": "$2x+3y=6$",
+    "খ": "$2x+y>6$",
+    "গ": "$x=6$",
+    "ঘ": "$x^{2}+y^{2}>16$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0037",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x+y\\le5, x-y\\ge3$ এবং $x,y\\ge0$ অসমতার ক্ষেত্রে কৌণিক বিন্দুগুলো নিচের কোনটি?",
+   "options": {
+    "ক": "(0, 5), (5, 0) ও (0, 3)",
+    "খ": "(3, 0), (5, 0) ও (4, 1)",
+    "গ": "(3, 0), (0, 5) ও (4, 1)",
+    "ঘ": "(4, 1), (0, 3) ও (0, 5)"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0038",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যোগাশ্রয়ী প্রোগ্রামের ধাপ কয়টি?",
+   "options": {
+    "ক": "4টি",
+    "খ": "3টি",
+    "গ": "2টি",
+    "ঘ": "1টি"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0039",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "শর্ত: $3x+2y\\ge6;\\; 2x+5y\\ge10;\\; x\\ge0;\\; y\\ge0$\nপ্রদত্ত শর্তানুসারে লেখচিত্রের সমাধান এলাকা কোনটি?",
+   "options": {
+    "ক": "[[img:data/media/hsc-hm2/mcq-c48583ec8a.png]]",
+    "খ": "[[img:data/media/hsc-hm2/mcq-08cf3de365.png]]",
+    "গ": "[[img:data/media/hsc-hm2/mcq-19c96e7ea3.png]]",
+    "ঘ": "[[img:data/media/hsc-hm2/mcq-952ac960d3.png]]"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0040",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যোগাশ্রয়ী প্রোগ্রাম কী?",
+   "options": {
+    "ক": "পরিকল্পনা পদ্ধতি",
+    "খ": "গাণিতিক সমাধান",
+    "গ": "উৎপাদন কৌশল",
+    "ঘ": "আধুনিক বৈজ্ঞানিক পদ্ধতি"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0041",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "অভীষ্ট ফাংশন $z=2x-y$, শর্ত: $x+y\\le5,\\; x+2y\\ge8,\\; x\\ge0,\\; y\\ge0$ হলে $Z$ এর সর্বনিম্ন মান কত?",
+   "options": {
+    "ক": "–5",
+    "খ": "–4",
+    "গ": "1",
+    "ঘ": "0"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0042",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "চিত্রে অনুকূল এলাকা কোনটি?\n[[img:data/media/hsc-hm2/mcq-0a66cb0a68.png]]",
+   "options": {
+    "ক": "OEGIB",
+    "খ": "ACGH",
+    "গ": "IGH",
+    "ঘ": "GEC"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0043",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x+y\\ge9$ এর সমাধান এলাকা অসমতাটির রৈখিক সমতার যে পাশে মূলবিন্দু আছে তার কোনদিকে?",
+   "options": {
+    "ক": "বিপরীত দিকে",
+    "খ": "বায়ে",
+    "গ": "উপরে",
+    "ঘ": "নিচে"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0044",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x+y\\le7,\\; 2x+5y\\le20$ দুইটি অসমতার ছেদ বিন্দু কোনটি?",
+   "options": {
+    "ক": "(2, 5)",
+    "খ": "(5, 2)",
+    "গ": "(7, 2)",
+    "ঘ": "(2, 9)"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0045",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যোগাশ্রয়ী প্রোগ্রামের সমাধান অঞ্চলের বিন্দুগুলি: A(2, 0), B(0, 1), C(2, 4) এবং z=2x+y হলে zmin=?",
+   "options": {
+    "ক": "–1",
+    "খ": "1",
+    "গ": "4",
+    "ঘ": "6"
+   },
+   "answer": "খ",
+   "explanation": "এখানে, $z=2x+y$\nA(2, 0) বিন্দুতে $z=2.2+0=4$\nB(0, 1) বিন্দুতে $z=2.0+1=1$\nC(2, 4) বিন্দুতে $z=2.2+4=4+4=8$\n∴$z_{\\min}=1$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0046",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি $x$= রেডিও এবং $y$= টেলিভিশন, তাহলে কোনটি সঠিক?",
+   "options": {
+    "ক": "$x>0,\\; y\\le0$",
+    "খ": "$x\\ge0,\\; y>0$",
+    "গ": "$x\\ge0,\\; y\\ge0$",
+    "ঘ": "$x<0,\\; y\\ge0$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0047",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$2x+y\\ge5,\\; 2x+5y\\ge10,\\; x+y\\le5,\\; x\\ge0$ ও $y\\ge0$ শর্তাবলী দ্বারা গঠিত সমাধানের অনুকূল এলাকার সীমাবদ্ধ নিচের কোনটি হবে?",
+   "options": {
+    "ক": "ত্রিভুজ",
+    "খ": "চতুর্ভুজ",
+    "গ": "ট্রাপিজিয়াম",
+    "ঘ": "পঞ্চভুজ"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0048",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x+y\\ge6,\\; 2x+y\\le8,\\; x\\ge0,\\; y\\ge0$ শর্ত সম্পর্কের সাপেক্ষে $z=6x+2y$ এর সর্বনিম্ন মান কোনটি?",
+   "options": {
+    "ক": "36",
+    "খ": "20",
+    "গ": "16",
+    "ঘ": "12"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0049",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$2x+2y\\ge4,\\; x\\le2,\\; y\\le2,\\; x,y\\ge0$ অসমতাগুলি দ্বারা আবদ্ধ এলাকার আকৃতি কীরূপ?",
+   "options": {
+    "ক": "ত্রিভুজ",
+    "খ": "চতুর্ভুজ",
+    "গ": "পঞ্চভুজ",
+    "ঘ": "রেখা"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0050",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x\\ge4,\\; y\\le5$ শর্ত সাপেক্ষে $z=x+y$ এর সর্বোচ্চ মান—",
+   "options": {
+    "ক": "0",
+    "খ": "4",
+    "গ": "5",
+    "ঘ": "9"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0051",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x+y\\le7,\\; 2x+5y\\le20, x,y\\ge0$ শর্তাবলী সাপেক্ষে $Z=3x+4y$ এর সর্বোচ্চ মান কত?",
+   "options": {
+    "ক": "15",
+    "খ": "16",
+    "গ": "23",
+    "ঘ": "25"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0052",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোন সমীকরণটি যোগাশ্রয়ী প্রোগ্রাম প্রকাশ করে না?",
+   "options": {
+    "ক": "$x+2y\\ge0$",
+    "খ": "$3x+5y\\le25$",
+    "গ": "$x,y\\ge0$",
+    "ঘ": "$x+y=0$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0053",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি যোগাশ্রয়ী প্রোগ্রামের সমাধান অঞ্চলের বিন্দুগুলি A(6,0), B(6,4), C(0,4) এবং $z=7x+4y$ হলে $Z_{\\max}$=?",
+   "options": {
+    "ক": "16",
+    "খ": "68",
+    "গ": "34",
+    "ঘ": "58"
+   },
+   "answer": "ঘ",
+   "explanation": "এখানে, $Z=7x+4y$\nA(6,0) বিন্দুতে $Z=7\\times6+4\\times0=42$\nB(6,4) বিন্দুতে $Z=7\\times6+4\\times4=42+16=58$\nC(0,4) বিন্দুতে $Z=7\\times6+4\\times4=42+16=58$\n∴$Z_{\\max}=58$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0054",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x+y=6,\\; x\\ge2,\\; y\\le3$ শর্তাধীনে $x-y$ এর সর্বোচ্চ মান কোনটি?",
+   "options": {
+    "ক": "0",
+    "খ": "2",
+    "গ": "3",
+    "ঘ": "6"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0055",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$Z=3x+y$ শর্তগুলি: $2x+y\\le8,\\; 2x+3y\\le12,\\; x,y\\ge0$ হলে $Z_{\\max}=?$",
+   "options": {
+    "ক": "8",
+    "খ": "10",
+    "গ": "12",
+    "ঘ": "14"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0056",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x+y\\le4,\\; y\\le4,\\; x,y\\ge0$ শর্তাধীনে $2y-5x$ এর সর্বনিম্ন মান কত?",
+   "options": {
+    "ক": "–28",
+    "খ": "–20",
+    "গ": "–6",
+    "ঘ": "0"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0057",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x\\ge0,\\; y\\ge0, x+y\\le5,\\; x+2y\\ge8$ শর্তানুসারে $Z=2x-y$ এর সর্বনিম্ন মান কত?",
+   "options": {
+    "ক": "1",
+    "খ": "–1",
+    "গ": "–4",
+    "ঘ": "–5"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0058",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x+y\\le9;\\; x+y\\ge7;\\; x\\le4;\\; x,y\\ge0$ শর্তমতে, $z=x-y$ এর সর্বনিম্ন মান কত?",
+   "options": {
+    "ক": "–1",
+    "খ": "1",
+    "গ": "–7",
+    "ঘ": "–9"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0059",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যোগাশ্রয়ী প্রোগ্রামের ক্ষেত্রে—\ni. মডেল তৈরি করেন L.V. Kantrovich\nii. সিদ্ধান্ত চলকগুলি অঋণাত্মক হতে হবে\niii.সর্বোচ্চ বিনিয়োগ করে সর্বোচ্চ মুনাফা অর্জনের উপায় নির্ণয় করা যায়\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0060",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "অভীষ্ট ফাংশনের মাধ্যমে পাওয়া যায়—\ni. সর্বোচ্চ মান\nii. সর্বনিম্ন মান\niii.সমাধান বিন্দু\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0061",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যোগাশ্রয়ী প্রোগ্রাম সমস্যায়—\ni. সিদ্ধান্ত চলক সর্বদা অঋণাত্মক\nii. সীমাবদ্ধতাগুলোকে রৈখিক সমীকরণ বা অসমতার মাধ্যমে প্রকাশ করা হয়\niii.অভীষ্ট ফাংশনের মান সর্বদা ধনাত্মক\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0062",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$z=x+y$ এর সম্ভাব্য সমাধান এলাকা $x\\le8,\\; y\\le4,\\; x,y\\ge0$ অসমতাগুলো দ্বারা আবদ্ধ হলে—\ni. সমাধানের অনুকূল এলাকার একটি বিন্দু (8, 4)\nii. সমাধানের অনুকূল এলাকা একটি আয়তক্ষেত্র\niii.$Z$ এর সর্বোচ্চ মান 8\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0063",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যোগাশ্রয়ী প্রোগ্রাম প্রয়োজন হয়—\ni. অঋণাত্মক চলক\nii. দ্বিঘাতিক অসমতা\niii.রৈখিক অসমতা\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0064",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যোগাশ্রয়ী প্রোগ্রাম এর সুবিধা হলো—\ni. ভবিষ্যৎ কালের ব্যবস্থাপকের উৎপাদনের জ্ঞান ও দক্ষতা বৃদ্ধি\nii. সকল প্রতিবন্ধকের সাথে পরিচিত হওয়া সম্ভব\niii.কাঙ্ক্ষিত পরিমাণ পণ্য উৎপাদন ও বিচরণের স্বল্প ব্যয় নিশ্চিত করে\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0065",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যোগাশ্রয়ী প্রোগ্রামে উদ্দেশ্য অপেক্ষক $Z$ এর সিদ্ধান্ত চলক $x,y$-এর ক্ষেত্রে—\ni. $Z$ হলো $x$ এবং $y$ এর ফাংশন\nii. $Z$ শুধুমাত্র সর্বোচ্চকরণ ধরনের হয়\niii.$x,y\\ge0$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i",
+    "খ": "ii",
+    "গ": "iii",
+    "ঘ": "i ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0066",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x+y\\le5,\\; x+2y\\ge8,\\; x,y\\ge0$ শর্তাধীনে—\ni. সমাধান এলাকার প্রান্তিক বিন্দুগুলো (2,3), (0,4), (0,5)\nii. $2x-y$ এর সর্বনিম্ন মান = $1$\niii.$2x-y$ এর সর্বোচ্চ মান = $1$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0067",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যোগাশ্রয়ী প্রোগ্রাম-এ $z=2y+3x$ —\ni. $Z$ কে অভীষ্ট ফাংশন বলে\nii. $x,y$ কে সিদ্ধান্ত চলক বলে\niii.$Z$ নিরূপণে $x,y$ এর ঋণাত্মক মান গ্রহণযোগ্য হবে\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0068",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "গণিত ছাড়াও আজকাল যোগাশ্রয়ী প্রোগ্রামের কদর বাড়ছে—\ni. পরিসংখ্যান\nii. অর্থনীতি\niii.রসায়নে\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0069",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যে কোনো যোগাশ্রয়ী প্রোগ্রামের সিদ্ধান্ত চলকের ক্ষেত্রে—\ni. $x\\ge0$\nii. $y\\ge0$\niii.$x\\ge0$ এবং $y\\le0$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0070",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: অভীষ্ট ফাংশন, $Z=2x-y$\nশর্ত: $x+y\\le6;\\; y\\le6;\\; x,y\\ge0$\nনিচের কোনটি সমাধান এলাকার কৌণিক বিন্দুর সেট?",
+   "options": {
+    "ক": "$\\{(0,6), (6,6), (6,0)\\}$",
+    "খ": "$\\{(0,0), (0,6), (6,0)\\}$",
+    "গ": "$\\{(0,0), (6,0), (6,6), (0,6)\\}$",
+    "ঘ": "$\\{(0,6), (6,0)\\}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0071",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: অভীষ্ট ফাংশন, $Z=2x-y$\nশর্ত: $x+y\\le6;\\; y\\le6;\\; x,y\\ge0$\n$Z$ এর সর্বোচ্চ মান—",
+   "options": {
+    "ক": "6",
+    "খ": "10",
+    "গ": "12",
+    "ঘ": "18"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0072",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: [[img:data/media/hsc-hm2/mcq-de95232979.png]]\n(i) নং কোন অসমতা নির্দেশ করে?",
+   "options": {
+    "ক": "$x+y\\le3$",
+    "খ": "$5x+3y\\ge15$",
+    "গ": "$5x+3y\\le15$",
+    "ঘ": "$2x+6y\\le12$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0073",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: [[img:data/media/hsc-hm2/mcq-de95232979.png]]\nপ্রদত্ত শর্তের সাপেক্ষে সমাধান অঞ্চল কোনটি?",
+   "options": {
+    "ক": "OACD",
+    "খ": "ABC",
+    "গ": "CDE",
+    "ঘ": "BCF"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0074",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: [[img:data/media/hsc-hm2/mcq-a6a789d00d.png]]\nAC রেখা সংশ্লিষ্ট অসমতা কোনটি?",
+   "options": {
+    "ক": "$x>1$",
+    "খ": "$y>1$",
+    "গ": "$x\\ge1$",
+    "ঘ": "$y\\ge-2$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0075",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: [[img:data/media/hsc-hm2/mcq-a6a789d00d.png]]\nঅভীষ্ট এলাকায় $z=x-y$ এর সর্বনিম্ন মান কত?",
+   "options": {
+    "ক": "–2",
+    "খ": "0",
+    "গ": "1",
+    "ঘ": "2"
+   },
+   "answer": "খ",
+   "explanation": "A(1,0) বিন্দুতে $z=1$\n$B(2,0)$ বিন্দুতে $z=2$\n$C(1,1)$ বিন্দুতে $z=0$\n$\\mathrm{Min}_{z}=0$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0076",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: শর্তসমূহ: $x+y\\ge6,\\; 2x+y\\le8,\\; x,y\\ge0$ এবং উদ্দেশ্য ফাংশন: $z=6x+2y$\nউদ্দেশ্য ফাংশনটির সর্বনিম্ন হওয়ার ক্ষেত্রে various point নিচের কোনগুলো?",
+   "options": {
+    "ক": "$(0,6), (0,8), (2,4)$",
+    "খ": "$(0,0), (4,0), (2,4), (0,6)$",
+    "গ": "$(4,0), (8,0), (2,4)$",
+    "ঘ": "$(0,0), (0,8), (0,6)$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0077",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: শর্তসমূহ: $x+y\\ge6,\\; 2x+y\\le8,\\; x,y\\ge0$ এবং উদ্দেশ্য ফাংশন: $z=6x+2y$\nউদ্দেশ্য ফাংশনটির সর্বনিম্ন মান নিচের কোনটি?",
+   "options": {
+    "ক": "36",
+    "খ": "20",
+    "গ": "16",
+    "ঘ": "12"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0078",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $Z=2x-y$\nশর্ত: $x+y\\le6,\\; x\\ge4,\\; x\\ge0,\\; y\\ge0$\n$Z_{\\max}=?$",
+   "options": {
+    "ক": "6",
+    "খ": "8",
+    "গ": "10",
+    "ঘ": "12"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0079",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $Z=2x-y$\nশর্ত: $x+y\\le6,\\; x\\ge4,\\; x\\ge0,\\; y\\ge0$\nসমাধানের সম্ভাব্য এলাকার ক্ষেত্রফল কত বর্গ একক?",
+   "options": {
+    "ক": "2",
+    "খ": "17",
+    "গ": "48",
+    "ঘ": "32"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0080",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $Z=2x-y$ এর সর্বোচ্চকরণ\nশর্ত: $x+y\\le6,\\; x\\ge4$ এবং $x,y\\ge0$\nনিচের কোনটি সম্ভাব্য প্রান্তিক বিন্দু?",
+   "options": {
+    "ক": "$(0,4)$",
+    "খ": "$(4,0)$",
+    "গ": "$(4,2)$",
+    "ঘ": "$(2,4)$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0081",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $Z=2x-y$ এর সর্বোচ্চকরণ\nশর্ত: $x+y\\le6,\\; x\\ge4$ এবং $x,y\\ge0$\n$Z$ এর সর্বোচ্চ মান কোনটি?",
+   "options": {
+    "ক": "6",
+    "খ": "8",
+    "গ": "10",
+    "ঘ": "12"
+   },
+   "answer": "ঘ",
+   "explanation": "$Z_{A}=2.4-0=8$\n$Z_{B}=2.6-0=12$\n$Z_{C}=2.4-2=6$\n$Z_{\\max}=12$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0082",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: অভীষ্ট ফাংশন $z=3x-y$\nশর্তসমূহ: $x+y\\le7, x\\ge2, y\\ge4$\n$Z$ এর সর্বোচ্চ মান কত?",
+   "options": {
+    "ক": "5",
+    "খ": "10",
+    "গ": "11",
+    "ঘ": "13"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0083",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: অভীষ্ট ফাংশন $z=3x-y$\nশর্তসমূহ: $x+y\\le7, x\\ge2, y\\ge4$\n$Z$ এর সর্বনিম্ন মান কত?",
+   "options": {
+    "ক": "4",
+    "খ": "2",
+    "গ": "1",
+    "ঘ": "–1"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0084",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: X ও Y প্রকারের খাদ্যের প্রতি কেজিতে প্রোটিন ও শ্বেতসারের পরিমাণ ও তার মূল্য দেওয়া হলো:\n$\\begin{array}{|c|c|c|c|} \\hline \\text{খাদ্যের নাম} & \\text{প্রতি কেজিতে প্রোটিন} & \\text{প্রতি কেজিতে শ্বেতসার} & \\text{প্রতি কেজির মূল্য} \\\\ \\hline \\text{X} & \\text{8} & \\text{10} & \\text{70 টাকা} \\\\ \\hline \\text{Y} & \\text{12} & \\text{6} & \\text{90 টাকা} \\\\ \\hline \\text{দৈনিক নূ্যনতম প্রয়োজন} & \\text{32} & \\text{22} & \\\\ \\hline \\end{array}$\nদৈনিক x কেজি X খাদ্য এবং y কেজি Y খাদ্য প্রয়োজন হলে—\nমোট খরচ x হলে, z কোনটি?",
+   "options": {
+    "ক": "$8x+12y$",
+    "খ": "$10x+6y$",
+    "গ": "$32x+22y$",
+    "ঘ": "$70x+90y$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0085",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: X ও Y প্রকারের খাদ্যের প্রতি কেজিতে প্রোটিন ও শ্বেতসারের পরিমাণ ও তার মূল্য দেওয়া হলো:\n$\\begin{array}{|c|c|c|c|} \\hline \\text{খাদ্যের নাম} & \\text{প্রতি কেজিতে প্রোটিন} & \\text{প্রতি কেজিতে শ্বেতসার} & \\text{প্রতি কেজির মূল্য} \\\\ \\hline \\text{X} & \\text{8} & \\text{10} & \\text{70 টাকা} \\\\ \\hline \\text{Y} & \\text{12} & \\text{6} & \\text{90 টাকা} \\\\ \\hline \\text{দৈনিক নূ্যনতম প্রয়োজন} & \\text{32} & \\text{22} & \\\\ \\hline \\end{array}$\nদৈনিক x কেজি X খাদ্য এবং y কেজি Y খাদ্য প্রয়োজন হলে—\nকোনটি এর সীমাবদ্ধতা?",
+   "options": {
+    "ক": "$10x+6y=22$",
+    "খ": "$8x+12y\\ge32$",
+    "গ": "$x\\le0,\\; y\\le0$",
+    "ঘ": "$8x+12y\\le32$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0086",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $2x-y-2\\ge0$\n$x\\le4$\n$x,\\; y\\ge0$\nউদ্দীপকের প্রথম অসমতাটি নিচের কোন লেখচিত্র নির্দেশ করে?",
+   "options": {
+    "ক": "[[img:data/media/hsc-hm2/mcq-c66dbd3bd3.png]]",
+    "খ": "[[img:data/media/hsc-hm2/mcq-23e352cd6c.png]]",
+    "গ": "[[img:data/media/hsc-hm2/mcq-b1bd6cac9e.png]]",
+    "ঘ": "[[img:data/media/hsc-hm2/mcq-d08627df8d.png]]"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0087",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $2x-y-2\\ge0$\n$x\\le4$\n$x,\\; y\\ge0$\n$F=3x+2y$ এর সর্বোচ্চ মান কোনটি?",
+   "options": {
+    "ক": "26",
+    "খ": "24",
+    "গ": "12",
+    "ঘ": "2"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0088",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $\\begin{array}{|c|c|c|c|} \\hline \\text{খাদ্যের নাম} & \\text{প্রোটিন} & \\text{শ্বেতসার} & \\text{প্রতি কেজির মূল্য} \\\\ \\hline \\text{A} & \\text{6} & \\text{9} & \\text{40} \\\\ \\hline \\text{B} & \\text{8} & \\text{6} & \\text{50} \\\\ \\hline \\text{দৈনিক নূ্যনতম প্রয়োজন} & \\text{24} & \\text{18} & \\text{-} \\\\ \\hline \\end{array}$\nসবচেয়ে কম খরচে দৈনন্দিন প্রয়োজন মিটানোর জন্য A ও B প্রকারের খাদ্য যথাক্রমে x ও y কেজি ক্রয় করা হলে—\nনিচের কোনটি অভীষ্ট ফাংশন?",
+   "options": {
+    "ক": "$4x+5y$",
+    "খ": "$x+y$",
+    "গ": "$40x+50y$",
+    "ঘ": "$24x+18y$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0089",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $\\begin{array}{|c|c|c|c|} \\hline \\text{খাদ্যের নাম} & \\text{প্রোটিন} & \\text{শ্বেতসার} & \\text{প্রতি কেজির মূল্য} \\\\ \\hline \\text{A} & \\text{6} & \\text{9} & \\text{40} \\\\ \\hline \\text{B} & \\text{8} & \\text{6} & \\text{50} \\\\ \\hline \\text{দৈনিক নূ্যনতম প্রয়োজন} & \\text{24} & \\text{18} & \\text{-} \\\\ \\hline \\end{array}$\nসবচেয়ে কম খরচে দৈনন্দিন প্রয়োজন মিটানোর জন্য A ও B প্রকারের খাদ্য যথাক্রমে x ও y কেজি ক্রয় করা হলে—\nপ্রোটিনের ক্ষেত্রে শর্ত কোনটি?",
+   "options": {
+    "ক": "$3x+4y\\le12$",
+    "খ": "$3x+4y\\ge12$",
+    "গ": "$3x+2y\\le6$",
+    "ঘ": "$3x+2y\\ge6$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0090",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: সর্বোচ্চকরণ $Z=4x+5y$\nশর্ত: $x+y\\le6,\\; 3x+5y\\le22,\\; x,y\\ge0$\n[[img:data/media/hsc-hm2/mcq-0a46d41ea2.png]]\nচিত্রে অনুকূল এলাকা নিচের কোনটি?",
+   "options": {
+    "ক": "BCE",
+    "খ": "OACD",
+    "গ": "OABC",
+    "ঘ": "OECD"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0091",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: সর্বোচ্চকরণ $Z=4x+5y$\nশর্ত: $x+y\\le6,\\; 3x+5y\\le22,\\; x,y\\ge0$\n[[img:data/media/hsc-hm2/mcq-0a46d41ea2.png]]\nz এর সর্বোচ্চ মান কোনটি?",
+   "options": {
+    "ক": "–26",
+    "খ": "20",
+    "গ": "26",
+    "ঘ": "25"
+   },
+   "answer": "গ",
+   "explanation": "$Z_{\\min}=2x+4y$, শর্ত: $x+y\\ge4,\\; 3x+y\\ge6,\\; x,y\\ge0$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0092",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: সর্বোচ্চকরণ $Z=4x+5y$\nশর্ত: $x+y\\le6,\\; 3x+5y\\le22,\\; x,y\\ge0$\n[[img:data/media/hsc-hm2/mcq-0a46d41ea2.png]]\nনিচের কোনটি সমাধান এলাকার বিন্দু—",
+   "options": {
+    "ক": "(2, 0)",
+    "খ": "(1, 3)",
+    "গ": "(3,1)",
+    "ঘ": "(0, 4)"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0093",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: সর্বোচ্চকরণ $Z=4x+5y$\nশর্ত: $x+y\\le6,\\; 3x+5y\\le22,\\; x,y\\ge0$\n[[img:data/media/hsc-hm2/mcq-0a46d41ea2.png]]\nঅভীষ্ট ফাংশন মান কোনটি?",
+   "options": {
+    "ক": "8",
+    "খ": "10",
+    "গ": "12",
+    "ঘ": "14"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0094",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "গবেষণার ফলে উদ্ভাবিত গাণিতিক মডেলকে কী বলে? (অনু. ১)",
+   "options": {
+    "ক": "প্রোগ্রামিং",
+    "খ": "যোগাশ্রয়ী প্রোগ্রাম",
+    "গ": "অসমতা",
+    "ঘ": "যোগাশ্রয়ী অসমতা"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0095",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "অসমতাগুলোকে কীভাবে তাদের লেখচিত্র অঙ্কনের মাধ্যমে সমাধান এলাকা চিহ্নিত করা হয়?",
+   "options": {
+    "ক": "ফাংশনে প্রকাশ করে",
+    "খ": "সমীকরণে প্রকাশ করে",
+    "গ": "সমাধান করে",
+    "ঘ": "সর্বোচ্চকরণ করে"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0096",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x+y\\le5,\\; x-y\\ge3$ এবং $x,y\\ge0$ অসমতার ক্ষেত্রে কৌণিক বিন্দুগুলো নিচের কোনটি? (অনু. ৩)",
+   "options": {
+    "ক": "(0, 5), (5, 0) ও (0, 3)",
+    "খ": "(3, 0), (5, 0) ও (4, 1)",
+    "গ": "(3, 0), (0, 5) ও (4, 1)",
+    "ঘ": "(4, 1), (0, 3) ও (0, 5)"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0097",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x+y\\ge9$ এর সমাধান এলাকা অসমতাটির রৈখিক সমতার যে পাশে মূলবিন্দু আছে তার কোনদিকে? (অনু. ৪)",
+   "options": {
+    "ক": "বিপরীত দিকে",
+    "খ": "বায়ে",
+    "গ": "উপরে",
+    "ঘ": "নিচে"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0098",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x\\ge4,\\; y\\le5$ শর্ত সাপেক্ষে $z=x+y$ এর সর্বোচ্চ মান—\n(অনু. ৫)",
+   "options": {
+    "ক": "0",
+    "খ": "4",
+    "গ": "5",
+    "ঘ": "9"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0099",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x+y\\le9;\\; x+y\\le7;\\; x\\le4;\\; x,y\\ge0$ শর্তমতে, $z=x-y$ এর সর্বনিম্ন মান কত? (অনু. ৬)",
+   "options": {
+    "ক": "–1",
+    "খ": "1",
+    "গ": "–7",
+    "ঘ": "–9"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0100",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x+y\\le5,\\; x+2y\\ge8,\\; x,y\\ge0$ শর্তাধীনে— (অনু. ৭)\ni. সমাধান এলাকার প্রান্তিক বিন্দুগুলো (2, 3), (0, 4), (0, 5)\nii. $2x-y$ এর সর্বনিম্ন মান = 1\niii. $2x-y$ এর সর্বোচ্চ মান = 1\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0101",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যে কোনো যোগাশ্রয়ী প্রোগ্রামের সিদ্ধান্ত চলকের ক্ষেত্রে—\n(অনু. ৮)\ni. $x\\ge0$\nii. $y\\ge0$\niii. $x\\ge0$ এবং $y\\le0$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

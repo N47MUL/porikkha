@@ -6016,6 +6016,931 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0113",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( x+y\\right) ^{10}$এর বিস্তৃতিতে ৭ম পদের সহগ কোনটি?",
+   "options": {
+    "ক": "$462$",
+    "খ": "$320$",
+    "গ": "$210$",
+    "ঘ": "$120$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0114",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( x+\\frac{1}{x^{2}}\\right) ^{9}$এর বিস্তৃতিতে কততম পদ $x$বর্জিত?",
+   "options": {
+    "ক": "$2$",
+    "খ": "$3$",
+    "গ": "$4$",
+    "ঘ": "$5$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0115",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( a+x\\right) ^{7}$এর বিস্তৃতিতে ৭ম পদের মান $84x^{6}$হলে$a$ এর মান কত?",
+   "options": {
+    "ক": "$\\sqrt{2}$",
+    "খ": "$2$",
+    "গ": "$2\\sqrt{2}$",
+    "ঘ": "$12$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0116",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( x^{2}-2+\\frac{1}{x^{2}}\\right) ^{5}$এর বিস্তৃতিতে কততম পদটি$x$ বর্জিত?",
+   "options": {
+    "ক": "$4$",
+    "খ": "$5$",
+    "গ": "$6$",
+    "ঘ": "$7$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0117",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( 1+x\\right) ^{10}$এর বিস্তৃতিতে ৭ম ও ৮ম পদদ্বয় পরস্পর সমান হলে$x$ এর মান কোনটি?",
+   "options": {
+    "ক": "$\\frac{3}{8}$",
+    "খ": "$\\frac{4}{7}$",
+    "গ": "$\\frac{7}{4}$",
+    "ঘ": "$\\frac{8}{3}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0118",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( 1+x\\right) ^{n}$এর বিস্তৃতিতে$\\left(r+1\\right)$ তম ও $\\left(r+2\\right)$তম পদের সংখ্যা সমান হলে$x$ এর মান কোনটি?",
+   "options": {
+    "ক": "$r+\\frac{1}{2}$",
+    "খ": "$r-\\frac{1}{2}$",
+    "গ": "$2r-1$",
+    "ঘ": "$2r+1$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0119",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( \\frac{2}{x^{2}}-3x\\right) ^{18}$ এর বিস্তৃতিতে ধ্রুব পদ কত তম?",
+   "options": {
+    "ক": "$9$",
+    "খ": "$10$",
+    "গ": "$12$",
+    "ঘ": "$13$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0120",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( \\frac{x}{y}+\\frac{y}{x}\\right) ^{17}$এর বিস্তৃতিতে কত তম পদে$\\left( \\frac{y}{x}\\right) ^{3}$ বিদ্যমান?",
+   "options": {
+    "ক": "$9$",
+    "খ": "$10$",
+    "গ": "$11$",
+    "ঘ": "$12$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0121",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( 1+x\\right) ^{-3}$এর বিস্তৃতিতে ৫ম পদের সহগ কোনটি?",
+   "options": {
+    "ক": "$-15$",
+    "খ": "$-10$",
+    "গ": "$10$",
+    "ঘ": "$15$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0122",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( 1+2x+3x^{2}+4x^{3}+............\\right)$ এর বিস্তৃতিতে $x^{r}$এর সহগ কত?",
+   "options": {
+    "ক": "$-r$",
+    "খ": "$-1$",
+    "গ": "$r$",
+    "ঘ": "$1$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0123",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{1-x}{1+x}$এর বিস্তৃতিতে এর সহগ কত?",
+   "options": {
+    "ক": "$-2$",
+    "খ": "$-1$",
+    "গ": "$0$",
+    "ঘ": "$2$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0124",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( a+x\\right) ^{2n}$এর বিস্তৃতিতে$n$ বিজোড় হলে কততম পদ মধ্যপদ হবে?",
+   "options": {
+    "ক": "$n-1$",
+    "খ": "$n+1$",
+    "গ": "$\\frac{2n+1}{2}$",
+    "ঘ": "$\\frac{2n+3}{2}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0125",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: একটি দ্বিপদী রাশি।\n৩য় পদের সহগ $105m^{13}$হলে$n$ এর মান কোনটি ?",
+   "options": {
+    "ক": "$-1$",
+    "খ": "$1$",
+    "গ": "$\\pm1$",
+    "ঘ": "$2$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0126",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: একটি দ্বিপদী রাশি।\n৮ম ও ৯ম পদ সমান হলে $x$এর মান কোনটি?",
+   "options": {
+    "ক": "$\\sqrt[5]{\\frac{m}{n}}$",
+    "খ": "$\\sqrt[5]{\\frac{-n}{m}}$",
+    "গ": "$\\sqrt[\\frac{1}{5}]{\\frac{m}{n}}$",
+    "ঘ": "$\\sqrt[\\frac{1}{5}]{\\frac{n}{m}}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0127",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( x+\\frac{1}{x}\\right) ^{5}$ বিস্তৃতিতে x এর সর্বোচ্চ ঘাতের সহগ কত ?",
+   "options": {
+    "ক": "4",
+    "খ": "3",
+    "গ": "2",
+    "ঘ": "1"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0128",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "গাণিতিক আরোহ বিধি প্রযোজ্য হয় সংখ্যার কোন সেটের জন্য ?",
+   "options": {
+    "ক": "স্বাভাবিক সংখ্যার সেটের জন্য",
+    "খ": "বাস্তব সংখ্যার সেটের জন্য",
+    "গ": "পূর্ণসংখ্যা সংখ্যার সেটের জন্য",
+    "ঘ": "মূলদ সংখ্যা সেটের জন্য"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0129",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "গাণিতিক আরোহ পদ্দতিতে ধাপ কয়টি ?",
+   "options": {
+    "ক": "2টি",
+    "খ": "3টি",
+    "গ": "4টি",
+    "ঘ": "1টি"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0130",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( 1+x\\right) ^{n}$ এর বিস্তারটি সসীম সংখ্যক পদ নিয়ে গঠিত হবে কখন?",
+   "options": {
+    "ক": "যখন n ঋনাত্মক পূর্ণসংখ্যা",
+    "খ": "যখন n মূলদ ভগ্নাংশ",
+    "গ": "যখন n ধনাত্মক পূর্ণসংখ্যা",
+    "ঘ": "যখন n বাস্তব সংখ্যা"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0131",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "প্যাসকেলের ত্রিভুজ অনুযায়ী $n=4$ হলে দ্বিপদী সহগগুলি হবে–",
+   "options": {
+    "ক": "1,3,3,1",
+    "খ": "1,5,10,10,5,1",
+    "গ": "1,2,1",
+    "ঘ": "1,4,6,4,1"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0132",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( a-x\\right) ^{15}$ এর বিস্তৃতিতে মধ্যপদ কোনটি/কোনগুলি ?",
+   "options": {
+    "ক": "৭ম এবং ৮ম",
+    "খ": "৭ম",
+    "গ": "৮ম",
+    "ঘ": "৬ষ্ঠ এবং ৭ম"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0133",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( 1+x\\right) ^{6}$ এর বিস্তৃতিতে পদসংখ্যা কয়টি ?",
+   "options": {
+    "ক": "5টি",
+    "খ": "6টি",
+    "গ": "7টি",
+    "ঘ": "অসংখ্যা"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0134",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( 1-x\\right) ^{8}$ এর বিস্তৃতিতে $x^{5}$ এর সহগ কত ?",
+   "options": {
+    "ক": "8",
+    "খ": "16",
+    "গ": "-8",
+    "ঘ": "-16"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0135",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{1+x}{1-x}$ এর বিস্তৃতিতে $x^{9}$ এর সহগ কত ?",
+   "options": {
+    "ক": "-1",
+    "খ": "3",
+    "গ": "1",
+    "ঘ": "4"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0136",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( x^{2}-2+\\frac{1}{x^{2}}\\right) ^{6}$ এর বিস্তৃতিতে $x$ বর্জিত পদের মান কত ?",
+   "options": {
+    "ক": "-924",
+    "খ": "924",
+    "গ": "732",
+    "ঘ": "940"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0137",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( x-\\frac{1}{x}\\right) ^{16}$ এর বিস্তৃতিতে মধ্যপদের মান কোনটি ?",
+   "options": {
+    "ক": "12850",
+    "খ": "12870",
+    "গ": "1366",
+    "ঘ": "1189"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0138",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( 1+\\frac{x}{2}\\right) ^{n}$ এর বিস্তৃতিতে $x^{7}$ ও $x^{8}$ এর সহগ পরস্পর সমান হলে, n এর মান কত ?",
+   "options": {
+    "ক": "55",
+    "খ": "65",
+    "গ": "23",
+    "ঘ": "50"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0139",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( a+x\\right) ^{5}$ এর বিস্তৃতিতে $x^{3}$ এর সহগ 340 হলে, a এর মান কত ?",
+   "options": {
+    "ক": "$\\pm4$",
+    "খ": "$\\pm8$",
+    "গ": "$\\pm5$",
+    "ঘ": "$\\pm2$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0140",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( x+\\frac{2}{x}\\right) ^{8}$ বিস্তৃতিতে মধ্যপদের মান কত ?",
+   "options": {
+    "ক": "1118",
+    "খ": "1120",
+    "গ": "1204",
+    "ঘ": "928"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0141",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{1+3x}{1-x^{2}}$ এর বিস্তৃতিতে $x^{5}$এর সহগ কত ?",
+   "options": {
+    "ক": "2",
+    "খ": "3",
+    "গ": "4",
+    "ঘ": "6"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0142",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( 2x+\\frac{1}{6x}\\right) ^{10}$ এর বিস্তৃতিতে $x$ বর্জিত পদের মান কত ?",
+   "options": {
+    "ক": "$\\frac{24}{25}$",
+    "খ": "$\\frac{28}{27}$",
+    "গ": "$\\frac{31}{32}$",
+    "ঘ": "$\\frac{27}{28}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0143",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দ্বিপদী উপপাদ্যের উদ্ভাবক–",
+   "options": {
+    "ক": "আর্কিমিডিস",
+    "খ": "নিউটন",
+    "গ": "টমাস এডিসন",
+    "ঘ": "আইনস্টাইন"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0144",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( \\frac{2}{3}x^{2}-\\frac{1}{3x}\\right) ^{9}$ এর বিস্তৃতিতে x বর্জিত পদ কোনটি?",
+   "options": {
+    "ক": "$\\frac{224}{3^{9}}$",
+    "খ": "$\\frac{678}{3^{9}}$",
+    "গ": "$\\frac{222}{3^{8}}$",
+    "ঘ": "$\\frac{224}{3^{8}}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0145",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $x^{2}+\\frac{2y}{x}$ একটি দ্বিপদী\nপ্রদত্ত দ্বিপদটির বিস্তৃতিতে $x^{8}$ এর সহগ কোনটি ?",
+   "options": {
+    "ক": "$3360y^{4}$",
+    "খ": "3350",
+    "গ": "3361",
+    "ঘ": "$3361y^{4}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0146",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $x^{2}+\\frac{2y}{x}$ একটি দ্বিপদী\nপ্রদত্ত দ্বিপদীটির মধ্যপদ কোনটি ?",
+   "options": {
+    "ক": "$8064x^{5}y^{5}$",
+    "খ": "8064",
+    "গ": "$8064x^{5}$",
+    "ঘ": "$8064y^{5}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0147",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "y বর্জিত পদ কোনটি ?",
+   "options": {
+    "ক": "3356",
+    "খ": "8064",
+    "গ": "3364",
+    "ঘ": "নেই"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0148",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "প্যাসকেলের ত্রিভূজেরত প্রত্যেক সারির প্রথম এবং শেষ সংখ্যা কত ?",
+   "options": {
+    "ক": "1,1",
+    "খ": "1,0",
+    "গ": "0,1",
+    "ঘ": "2,2"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-mcq-0149",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( 1-x\\right) ^{-4}$ এর বিস্তৃতিতে $x^{3}$ এর সহগ কত ?",
+   "options": {
+    "ক": "-20",
+    "খ": "4",
+    "গ": "20",
+    "ঘ": "3"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

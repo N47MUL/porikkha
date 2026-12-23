@@ -6399,6 +6399,1081 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0118",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "পরম বা অনপেক্ষ বিস্তার পরিমাপ কত প্রকার?",
+   "options": {
+    "ক": "$2$",
+    "খ": "$3$",
+    "গ": "$4$",
+    "ঘ": "$5$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0119",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$-5,0,5$সংখ্যা তিনটির গড় ব্যবধান কত?",
+   "options": {
+    "ক": "$3.33$",
+    "খ": "$3.5$",
+    "গ": "$4.33$",
+    "ঘ": "$4.5$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0120",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$3$এবং $9$সংখ্যা দুটির ভেদাঙ্ক কত?",
+   "options": {
+    "ক": "$3$",
+    "খ": "$6$",
+    "গ": "$8$",
+    "ঘ": "$9$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0121",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোন ক্ষেত্রে পরিসর ব্যবহৃত হয়?",
+   "options": {
+    "ক": "অর্থনৈতিক ও বাণিজ্যিক পূর্বাভাস",
+    "খ": "কালীন সারি বিশ্লেষণ",
+    "গ": "আবহাওয়ার পূর্বাভাসে",
+    "ঘ": "অনুমান যাচাইয়ে"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0122",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিম্নের কোনটি এককবিহীন সংখ্যা?",
+   "options": {
+    "ক": "অনপেক্ষ বিস্তার পরিমাপ",
+    "খ": "আপেক্ষিক বিস্তার পরিমাপ",
+    "গ": "কেন্দ্রীয় প্রবণতা",
+    "ঘ": "নির্ভরাঙ্ক"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0123",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নমুনায়নে সমসত্ত্বতা বিচারের জন্য নিম্নের কোন পরিমাপটি অপরিহার্য?",
+   "options": {
+    "ক": "পরিসর",
+    "খ": "গড় ব্যবধান",
+    "গ": "ভেদাঙ্ক",
+    "ঘ": "চতুর্থক ব্যবধান"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0124",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সম্ভাবনার মানের সীমা কত?",
+   "options": {
+    "ক": "$-\\infty$হতে$+\\infty$",
+    "খ": "$0$হতে$+\\infty$",
+    "গ": "$0$হতে$1$",
+    "ঘ": "$-1$হতে$+1$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0125",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিশ্চিত ঘটনার সম্ভাবনা কত?",
+   "options": {
+    "ক": "$0$",
+    "খ": "$0.5$",
+    "গ": "$1$",
+    "ঘ": "$2$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0126",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি নিরক্ষেপ ছক্কা নিক্ষেপে আসার সম্ভাবনা কত?",
+   "options": {
+    "ক": "$0$",
+    "খ": "$\\frac{1}{6}$",
+    "গ": "$\\frac{5}{6}$",
+    "ঘ": "$1$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0127",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দুটি ঘটসা স্বাধীন হলে নিচের কোনটি হতে পারবে না?",
+   "options": {
+    "ক": "অর্বজনশীল",
+    "খ": "বর্জনশীল",
+    "গ": "নিশ্চিত",
+    "ঘ": "অনিশ্চিত"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0128",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $22,30,40,45,55,60,66$\nতথ্য সারির চতুর্থক ব্যবধান কত?",
+   "options": {
+    "ক": "$15$",
+    "খ": "$30$",
+    "গ": "$45$",
+    "ঘ": "$60$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0129",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $22,30,40,45,55,60,66$\nতথ্যসারির চতুর্থক ব্যবধানঙ্ক কত?",
+   "options": {
+    "ক": "$16.67\\%$",
+    "খ": "$33.33\\%$",
+    "গ": "$46.67\\%$",
+    "ঘ": "$53.33\\%$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0130",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: একটি বাক্সে $4$টি সাদা ও $6$টি কালো বল আছে।\nএকটি বাক্স টি সাদা ও টি কালো বল আছে।",
+   "options": {
+    "ক": "$\\frac{2}{15}$",
+    "খ": "$\\frac{1}{3}$",
+    "গ": "$\\frac{8}{15}$",
+    "ঘ": "$\\frac{2}{3}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0131",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: একটি বাক্সে $4$টি সাদা ও $6$টি কালো বল আছে।\nবাক্স হতে দুইটি বল উত্তোলন করা হলে বল দুটি ভিন্ন রঙের হওয়ার সম্ভাবনা কত?",
+   "options": {
+    "ক": "$\\frac{2}{15}$",
+    "খ": "$\\frac{7}{15}$",
+    "গ": "$\\frac{8}{15}$",
+    "ঘ": "$\\frac{2}{5}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0132",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একজন লোকের $3$জোড়া কালো মোজা এবং $2$জোড়া বাদামী মোজা আছে। একদিন অন্ধকার তাড়াহুড়া করে লোকটি কাপড় পরল। সে প্রথমে একটি বাদামী মোজা পরার পর পরবর্তী মোজাও বাদামী হওয়ার সম্ভাবনা",
+   "options": {
+    "ক": "$\\frac{1}{3}$",
+    "খ": "$\\frac{2}{15}$",
+    "গ": "$\\frac{1}{10}$",
+    "ঘ": "$\\frac{3}{10}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0133",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি সুষম মুদ্রা এবং একটি ছক্কা একত্রে নিক্ষেপ করা হলো। একই সাথে মুদ্রাটির মাথা ও ছক্কাটির জোড় সংখ্যা আসার সম্ভাবনা",
+   "options": {
+    "ক": "$\\frac{1}{2}$",
+    "খ": "$\\frac{1}{3}$",
+    "গ": "$\\frac{1}{4}$",
+    "ঘ": "$\\frac{1}{5}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0134",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$1$থেকে$520$ পর্যন্ত সংখ্যাগুলি থেকে দৈবচয়নে একটি সংখ্যা চয়ন করা হলে সংখ্যাটি অযুগ্ম ঘনসংখ্যা হওয়ার সম্ভাবনা",
+   "options": {
+    "ক": "$\\frac{1}{65}$",
+    "খ": "$\\frac{2}{65}$",
+    "গ": "$\\frac{1}{64}$",
+    "ঘ": "$\\frac{1}{130}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0135",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একজন বিক্রেতা প্রত্যেক খরিদ্দারের নিকট শতকরা$70$ ভাগ সুযোগে দ্রব্য বিক্রি করে। পর্যায়ক্রমে খরিদ্দারের আচরণ পারস্পরিক প্রভাবমুক্ত। যদি $A$এবং $B$দুইজন খরিদ্দার দোকানে প্রবেশ করে তাহলে $A$অথবা $B$এর নিকট বিক্রেতার দ্রব্য বিক্রয়ের সম্ভাবনা কত?",
+   "options": {
+    "ক": "$0.50$",
+    "খ": "$0.72$",
+    "গ": "$0.91$",
+    "ঘ": "$0.93$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0136",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি মুদ্রা পরপর তিনবার টস করা হলে পর্যায়ক্রমে হেড এবং টেইল পাবার সম্ভাবনা",
+   "options": {
+    "ক": "$\\frac{1}{4}$",
+    "খ": "$\\frac{1}{2}$",
+    "গ": "$\\frac{1}{8}$",
+    "ঘ": "কোনটিই নয়"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0137",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "পুনরাবৃত্তির না করে $2,4,7,9,3,8$অঙ্কগুলি ব্যবহার করে দুই অঙ্কবিশিষ্ট একটি সংখ্যা বানানো হলে সংখ্যাটির জোড় হওয়ার সম্ভাবনা কত?",
+   "options": {
+    "ক": "$0.25$",
+    "খ": "$0.50$",
+    "গ": "$0.75$",
+    "ঘ": "$1$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0138",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একজন চাকুরী প্রার্থী তিনটি ভিন্ন ভিন্ন প্রতিষ্ঠানে চাকুরীর জন্য আবেদন করেন। জানুয়ারি মাসের তিনটি ভিন্ন ভিন্ন দিকে তার নির্বাচনী পরীক্ষাহবে এমন সম্ভাবনা কত?",
+   "options": {
+    "ক": "$1.0$",
+    "খ": "$0.992$",
+    "গ": "$0.905$",
+    "ঘ": "কোনটিই নয়"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0139",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$100$থেকে শুরু করে $999$পর্যন্ত সংখ্যাগুলির মধ্য থেকে একটি পূর্ণসংখ্যা নেওয়া হলো। সংখ্যাটির সবগুলি অঙ্ক বিজোড় হওয়ার সম্ভাবনা কত?",
+   "options": {
+    "ক": "$\\frac{25}{102}$",
+    "খ": "$\\frac{5}{36}$",
+    "গ": "$\\frac{5}{102}$",
+    "ঘ": "$\\frac{25}{36}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0140",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ইমন ও শারমিন দ্বাদশ শ্রেণিতে পড়ে। তারা তাদের গণিত বইয়ের যথাক্রমে$75\\%$ ও $80\\%$প্রশ্ন সমাধান করতে পারে। দৈবভাবে নেয়া একটি গণিতের প্রশ্ন ইমন অথবা শারমিনের পকেষ সমাধান করার সম্ভাবনা কত?",
+   "options": {
+    "ক": "$\\frac{1}{20}$",
+    "খ": "$\\frac{9}{20}$",
+    "গ": "$\\frac{11}{20}$",
+    "ঘ": "$\\frac{19}{20}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0141",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একই রকম$3$ টি বাক্স যথাক্রমে$2$ টি লাল ও$5$ টি কালো $3$টি লাল ও $5$টি সাদা এবং $5$টি লাল ও $7$টি কালো বল আছে। দৈবচয়নের মাধ্যমে একটি বক্স হতে একটি ব ল নেওয়া হলে সেটি কালো হবার সম্ভাবনা কত?",
+   "options": {
+    "ক": "$\\frac{31}{252}$",
+    "খ": "$\\frac{71}{252}$",
+    "গ": "$\\frac{97}{252}$",
+    "ঘ": "$\\frac{109}{252}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0142",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "এক প্যাকেট তাস হতে দৈবভাবে দুইটি টানা হলে তাসদ্বয় একই রংয়ের হওয়ার সম্ভাবনা কত ?",
+   "options": {
+    "ক": "0.49",
+    "খ": "0.55",
+    "গ": "0.75",
+    "ঘ": "1"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0143",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: একটি শ্রেণিতে কোনো পরীক্ষায় 7 জনের পরিসংখ্যানে প্রাপ্ত নম্বর হলো: 60, 62, 65, 70, 75, 80, 90.\nপ্রদত্ত উপাত্তের পরিসরাঙ্ক নির্ণয় কর।",
+   "options": {
+    "ক": "20%",
+    "খ": "30%",
+    "গ": "35%",
+    "ঘ": "40%"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0144",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: একটি শ্রেণিতে কোনো পরীক্ষায় 7 জনের পরিসংখ্যানে প্রাপ্ত নম্বর হলো: 60, 62, 65, 70, 75, 80, 90.\nচতুর্থক ব্যবধানাঙ্ক নির্ণয় কর।",
+   "options": {
+    "ক": "10.68%",
+    "খ": "12.68%",
+    "গ": "13%",
+    "ঘ": "14%"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0145",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: একটি শ্রেণিতে কোনো পরীক্ষায় 7 জনের পরিসংখ্যানে প্রাপ্ত নম্বর হলো: 60, 62, 65, 70, 75, 80, 90.\nগড় ব্যবধান নির্ণয় কর।",
+   "options": {
+    "ক": "6.53",
+    "খ": "7.35",
+    "গ": "8.53",
+    "ঘ": "9"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0146",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উপাত্ত সেট .. এর গড় ব্যবধান–",
+   "options": {
+    "ক": "2.6",
+    "খ": "3.6",
+    "গ": "2.8",
+    "ঘ": "3.8"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0147",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উপাত্তত সেট 2, - 17, - 5, 0, 9, 11 এর পরিমিত ব্যবধান ?",
+   "options": {
+    "ক": "0",
+    "খ": "9.31 (প্রায়)",
+    "গ": "14",
+    "ঘ": "86.7 (প্রায়)"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0148",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি $x_{1},x_{2}...........x_{7}$ উপাত্তসমূহের গড় - 6 এবং পরিমিত ব্যবধান 4.3 হয় তবে $x_{1}+3,x_{2}+3,.......x_{7}+3$ উপাত্তসমূহের গড় ও পরিমিত ব্যবধান হবে–",
+   "options": {
+    "ক": "গড় = -3, পরিমিত ব্যবধান = 4.3",
+    "খ": "গড় = - 3 পরিমিত ব্যবধান = 7.3",
+    "গ": "গড় = - 6 পরিমিত ব্যবধান = 4.3",
+    "ঘ": "গড় = - 6 পরিমিত ব্যবধান = 7.3"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0149",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উপাত্ত সেট $y+1,y+2,y+5,y+9,y+8$ এর পরিমিত ব্যবধান আসন্নভাবে–",
+   "options": {
+    "ক": "3.16",
+    "খ": "3.53",
+    "গ": "$y+3.16$",
+    "ঘ": "$y+3.53$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0150",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "2004 হতে 2012 সালত পর্যন্ত চ্যানেল আই এর দর্শক জরিপে সের অভিনেত্রী যারা হয়েছেন তখন তাদের বয়স ছিল 39, 33, 25, 24, 32, 34, 27 এবং 30 ভেদাঙ্ক ও পরিমিত ব্যবধান হবে–",
+   "options": {
+    "ক": "ভেদাঙ্ক = 20.0, পরিমিত ব্যবধান = 4.5",
+    "খ": "ভেদাঙ্ক = 18.0, পরিমিত ব্যবধান = 5.0",
+    "গ": "ভেদাঙ্ক = 21.5, পরিমিত ব্যবধান = 4.8",
+    "ঘ": "ভেদাঙ্ক = 22.3, পরিমিত ব্যবধান = 7.8"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0151",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি সম্ভাবনা হতে পারে না ?",
+   "options": {
+    "ক": "$\\frac{25}{100}$",
+    "খ": "1.25",
+    "গ": "1",
+    "ঘ": "0"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0152",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দুই অংকবিশিষ্ট একট সংখ্যা দৈবভাবে নির্বাচন করলে তা 3- এর গুণিতক এবং 5- এর গুণিতক না হবার সম্ভাবনা–",
+   "options": {
+    "ক": "$\\frac{4}{15}$",
+    "খ": "$\\frac{3}{60}$",
+    "গ": "$\\frac{1}{25}$",
+    "ঘ": "$\\frac{2}{15}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0153",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দৈবভাবে প্রথম 30টি স্বাভাবিক সংখ্যা হতে একটি সংখ্যা নির্বাচন করা হলো। সংখ্যাটির 3 বা 13 এর গুণিতক হবার সম্ভাবনা ?",
+   "options": {
+    "ক": "$\\frac{11}{30}$",
+    "খ": "$\\frac{4}{15}$",
+    "গ": "$\\frac{17}{30}$",
+    "ঘ": "$\\frac{2}{5}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0154",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "চারটি ছক্কা একত্রে নিক্ষেপ করা হলে সব কয়টিতে একই সংখ্যা পাবার সম্ভাবনা–",
+   "options": {
+    "ক": "$\\frac{1}{216}$",
+    "খ": "$\\frac{1}{120}$",
+    "গ": "$\\frac{1}{48}$",
+    "ঘ": "$\\frac{1}{41}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0155",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দৈবভাবে দুইটি ছক্কা নিক্ষেপ করা হলে দুইটি ছক্কার প্রাপ্ত সংখ্যার যোগফল 11 এর চেয়ে কম হয় এমন সম্ভাবনা–",
+   "options": {
+    "ক": "$\\frac{11}{12}$",
+    "খ": "$\\frac{5}{6}$",
+    "গ": "$\\frac{1}{6}$",
+    "ঘ": "$\\frac{1}{12}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0156",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "52 টি তাসের একটি প্যাকেট হতে একটি তাস তোলা হলো কার্ডটি টেক্কা হবার সম্ভাবনা–",
+   "options": {
+    "ক": "$\\frac{1}{13}$",
+    "খ": "$\\frac{1}{52}$",
+    "গ": "$\\frac{1}{26}$",
+    "ঘ": "$\\frac{3}{52}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0157",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি ছক্কা নিক্ষেপ করা হরে যে সংখ্যাটি উঠবে তা -2 এর চেয়ে বড় এবং জোড় হবার সম্ভাবনা কত ?",
+   "options": {
+    "ক": "$\\frac{1}{2}$",
+    "খ": "$\\frac{1}{3}$",
+    "গ": "$\\frac{2}{3}$",
+    "ঘ": "$\\frac{5}{6}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0158",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "মহিলা সমিতি মঞ্চে তিন ধরনের পপকর্ণ ছোট, মাধারি এবং বড়) তিন ধরনের স্বাদে ( বাটার ছাড়া, বাটারসহ, অতিরিক্ত বাটার দিয়ে) বিক্রয় করা হয়। কত উপায়ে পপকর্ণের একটি প্যাকেট কেনা যাবে ?",
+   "options": {
+    "ক": "1",
+    "খ": "3",
+    "গ": "9",
+    "ঘ": "27"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0159",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দুইটি ছক্কার নিক্ষেপে ছক্কা দুইটির পৃষ্ঠের সংখ্যার সমষ্টি হবার সম্ভাবনা–",
+   "options": {
+    "ক": "$\\frac{1}{6}$",
+    "খ": "$\\frac{1}{8}$",
+    "গ": "$\\frac{1}{9}$",
+    "ঘ": "$\\frac{1}{12}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0160",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তিনটি নিটোল মুদ্রা টস করা হলে বড় জোড় দুইটি হেড পাবার সম্ভাবনা –",
+   "options": {
+    "ক": "$\\frac{3}{4}$",
+    "খ": "$\\frac{1}{4}$",
+    "গ": "$\\frac{3}{8}$",
+    "ঘ": "$\\frac{7}{8}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

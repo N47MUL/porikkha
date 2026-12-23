@@ -5082,6 +5082,1056 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-hm2-07-mcq-0130",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বিপরীত ত্রিকোণমিতিক ফাংশন কোনটি?",
+   "options": {
+    "ক": "$x^{2}-6x+5=0$",
+    "খ": "$In(x+y)=a^{x}$",
+    "গ": "$\\tan^{-1}x=\\cot^{-1}\\frac{1}{x}$",
+    "ঘ": "$\\sin^{2}x+\\cos^{2}x=1$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-mcq-0131",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x=\\tan y$যখন$x\\ge0$ ফাংশনের মুখ্যমান কত?",
+   "options": {
+    "ক": "$0\\le\\tan^{-1}(x)<\\frac{\\pi}{2}$",
+    "খ": "$-\\frac{\\pi}{2}<\\tan^{-1}(x)<0$",
+    "গ": "$0<\\tan^{-1}(x)<\\frac{\\pi}{2}$",
+    "ঘ": "$-\\frac{\\pi}{2}\\le\\tan^{-1}(x)<0$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-mcq-0132",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\cot^{-1}x$=কত?",
+   "options": {
+    "ক": "$\\cot^{-1}\\frac{1}{x}$",
+    "খ": "$\\tan^{-1}\\frac{1}{x}$",
+    "গ": "$\\tan^{-1}x$",
+    "ঘ": "$2\\tan^{-1}\\frac{1}{x}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-mcq-0133",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\tan^{-1}x+\\tan^{-1}y+\\tan^{-1}z$ =কত?",
+   "options": {
+    "ক": "$\\tan^{-1}\\frac{x+y+z+xyz}{1+xy+yz+zx}$",
+    "খ": "$\\tan^{-1}\\frac{x+y+z-xyz}{1-xy-yz-zx}$",
+    "গ": "$\\tan^{-1}\\frac{x+y+z+xyz}{1-xy-yz-zx}$",
+    "ঘ": "$\\tan^{-1}\\frac{x+y+z-xyz}{1+xy+yz+zx}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-mcq-0134",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$y=\\cot^{-1}x$ফাংশনের ডোমেন কত?",
+   "options": {
+    "ক": "$\\left[ -1,1\\right]$",
+    "খ": "$\\left( 0,\\pi\\right)$",
+    "গ": "$\\left( -\\infty,\\infty\\right)$",
+    "ঘ": "$\\left[ 0,\\pi\\right]$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-mcq-0135",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\sin\\cot^{-1}\\tan\\cos^{-1}x$এর মান কত?",
+   "options": {
+    "ক": "$2x$",
+    "খ": "$x^{2}$",
+    "গ": "$x$",
+    "ঘ": "$\\frac{1}{x}x$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-mcq-0136",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$sion^{-1}x+\\sin^{-1}y=\\frac{\\pi}{2}$হলে নিচের কোনটি হবে?",
+   "options": {
+    "ক": "$x^{2}-y^{2}=1$",
+    "খ": "$x^{2}+y^{2}=\\frac{1}{2}$",
+    "গ": "$x^{2}-y^{2}=\\frac{1}{2}$",
+    "ঘ": "$x^{2}+y^{2}=1$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-mcq-0137",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\sec^{-1}+2\\cos ec^{-1}2$=কত?",
+   "options": {
+    "ক": "$\\frac{\\pi}{2}$",
+    "খ": "$\\pi$",
+    "গ": "$\\frac{2\\pi}{2}$",
+    "ঘ": "$2\\pi$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-mcq-0138",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\sec^{2}(\\tan^{-1}4)+\\tan^{2}(\\sec^{-1}3$)=কত?",
+   "options": {
+    "ক": "$15$",
+    "খ": "$20$",
+    "গ": "$25$",
+    "ঘ": "$27$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-mcq-0139",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\sin^{-1}(-\\cos x)+\\sin^{-1}(\\cos3x)$=কত?",
+   "options": {
+    "ক": "$-2x$",
+    "খ": "$-3x$",
+    "গ": "$2x$",
+    "ঘ": "$3x$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-mcq-0140",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\tan^{2}x+\\sec^{2}x=3$হলে সমীকরণটির সমাধান কত?",
+   "options": {
+    "ক": "$x=n\\pi\\pm\\frac{\\pi}{2}$",
+    "খ": "$x=n\\pi+\\frac{\\pi}{2}$",
+    "গ": "$x=n\\pi\\pm\\frac{\\pi}{4}$",
+    "ঘ": "$x=n\\pi+\\frac{\\pi}{4}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-mcq-0141",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\cos\\theta-\\sin\\theta=0$যখন $0^{0}<\\theta<90^{0}$হলে$\\theta$ এর মান কত?",
+   "options": {
+    "ক": "$0^{0}$",
+    "খ": "$30^{0}$",
+    "গ": "$45^{0}$",
+    "ঘ": "$60^{∘}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-mcq-0142",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$2\\cos x+1=0$হলে$x$ =কত?",
+   "options": {
+    "ক": "$2n\\pi+\\frac{2\\pi}{3}$",
+    "খ": "$2n\\pi\\pm\\frac{\\pi}{3}$",
+    "গ": "$2n\\pi\\pm\\frac{2\\pi}{\\begin{matrix}3 \\\\ \\end{matrix}}$",
+    "ঘ": "$\\left( 2n+1)\\frac{\\pi}{4}\\right)$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-mcq-0143",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $\\cos^{-1}\\frac{1}{\\sqrt{5}},\\frac{1}{2},\\sin^{-1}\\frac{3}{5}$এবং$\\tan^{-1}\\frac{1}{3}$ তিনটি বিপরীত ত্রিকোণমিতিক ফাংশন।\n৩য় ফাংশন $=\\frac{1}{2}\\sin^{-1}(?)$",
+   "options": {
+    "ক": "$\\frac{3}{5}$",
+    "খ": "$\\frac{5}{3}$",
+    "গ": "$\\frac{4}{5}$",
+    "ঘ": "$\\frac{8}{5}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-mcq-0144",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $\\cos^{-1}\\frac{1}{\\sqrt{5}},\\frac{1}{2},\\sin^{-1}\\frac{3}{5}$এবং$\\tan^{-1}\\frac{1}{3}$ তিনটি বিপরীত ত্রিকোণমিতিক ফাংশন।\n১ম ফাংশন-২য় ফাংশন+৩ ফাংশন =কত?",
+   "options": {
+    "ক": "১ম ফাংশন",
+    "খ": "২য় ফাংশন",
+    "গ": "৩য় ফাংশন",
+    "ঘ": "$\\frac{1}{2}$১ম ফাংশন"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-mcq-0145",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $\\tan x=\\sqrt{3;0<x<2\\pi}$\nপ্রদত্ত ত্রিকোণমিতিক সমীকরণের সাধারণ সমাধান কোনটি?",
+   "options": {
+    "ক": "$x=n\\pi+\\frac{\\pi}{3}$",
+    "খ": "$x=n\\pi-\\frac{\\pi}{3}$",
+    "গ": "$x=n\\pi\\pm\\frac{\\pi}{3}$",
+    "ঘ": "$x=-n\\pi+\\frac{\\pi}{3}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-mcq-0146",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $\\tan x=\\sqrt{3;0<x<2\\pi}$\nনিদির্ষ্ট সীমার মধ্যে সমাধান কত?",
+   "options": {
+    "ক": "$-\\frac{\\pi}{3}.-\\frac{4\\pi}{3}$",
+    "খ": "$-\\frac{\\pi}{3},\\frac{4\\pi}{3}$",
+    "গ": "$\\frac{\\pi}{3},\\frac{4\\pi}{3}$",
+    "ঘ": "$\\frac{\\pi}{3},\\frac{4\\pi}{3},\\frac{\\pi}{2}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-mcq-0147",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $\\cot^{-1}\\frac{1}{x}+\\cot^{-1}\\frac{1}{y}+\\cot^{-1}\\frac{1}{z}$একটি রাশি।\nশেষ দুটি পদের যোগফল কত?",
+   "options": {
+    "ক": "$\\tan^{-1}\\frac{x+y}{1-xy}$",
+    "খ": "$\\tan^{-1}\\frac{y+z}{1-yz}$",
+    "গ": "$\\tan^{-1}\\frac{x-y}{1+xy}$",
+    "ঘ": "$\\tan^{-1}\\frac{y-z}{1+yz}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-mcq-0148",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $\\cot^{-1}\\frac{1}{x}+\\cot^{-1}\\frac{1}{y}+\\cot^{-1}\\frac{1}{z}$একটি রাশি।\nতিনটি পদের যোগফল কত?",
+   "options": {
+    "ক": "$\\tan^{-1}\\frac{x+y+z-xyz}{1-yz-zx-xy}$",
+    "খ": "$\\tan^{-1}\\frac{x+y+z+xyz}{1-yz-zx-xy}$",
+    "গ": "$\\tan^{-1}\\frac{x+y+z+xyz}{1-xy-yz+zx}$",
+    "ঘ": "$\\tan^{-1}\\frac{-x-y-z+xyz}{1+xy+yz+zx}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-mcq-0149",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\cos ec^{2}\\left( \\tan^{-1}\\frac{1}{2}\\right) -\\sec^{2}\\left( \\cot^{-1}\\sqrt{3}\\right)$",
+   "options": {
+    "ক": "$\\frac{11}{3}$",
+    "খ": "$\\frac{13}{\\begin{matrix}3 \\\\ \\end{matrix}}$",
+    "গ": "$\\frac{35}{9}$",
+    "ঘ": "$\\frac{37}{9}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-mcq-0150",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\sec^{2}+(\\tan^{-1}4)+\\tan^{2}(\\sec^{-1}3)$এর সার বোরটি ?",
+   "options": {
+    "ক": "$7$",
+    "খ": "$9$",
+    "গ": "$25$",
+    "ঘ": "$27$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-mcq-0151",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি $\\sin^{-1}x+\\sin^{-1}y=\\frac{\\pi}{2}$ হলে, তাহলে $x^{2}+y^{2}$ এর মান কে ানটি?",
+   "options": {
+    "ক": "2",
+    "খ": "1",
+    "গ": "3",
+    "ঘ": "4"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-mcq-0152",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\theta$ এর আরেকটি মান নিচের কোনটি?",
+   "options": {
+    "ক": "$\\theta=\\tan^{-1}\\frac{x}{\\sqrt{1-x^{2}}}$",
+    "খ": "$\\tan^{-1}\\frac{\\sqrt{1-x^{2}}}{x}$",
+    "গ": "$\\theta=\\cos^{-1}\\frac{1}{\\sqrt{1-x^{2}}}$",
+    "ঘ": "$\\theta=\\cos^{-1}\\frac{1}{\\sqrt{1-x^{2}}}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-mcq-0153",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "প্রদত্ত সমীকরণে x এর মান $\\frac{1}{\\sqrt{2}}$ হলে, $\\sin^{-1}x$ এর সাধারণ মনে কোনটি?",
+   "options": {
+    "ক": "$\\theta=n\\pi+(-1)^{n}\\frac{\\pi}{4}$",
+    "খ": "$2n\\pi\\pm\\frac{\\pi}{4}$",
+    "গ": "$n\\pi\\pm\\frac{\\pi}{4}$",
+    "ঘ": "$2n\\pi\\pm\\frac{\\pi}{3}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-mcq-0154",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\cos2\\theta=\\frac{1}{\\sqrt{2}}$ হলে সমীকরণের সমাধান কোনটি?",
+   "options": {
+    "ক": "$2n\\pi\\pm\\frac{\\pi}{2}$",
+    "খ": "$n\\pi\\pm\\frac{\\pi}{4}$",
+    "গ": "$n\\pi\\pm\\frac{\\pi}{8}$",
+    "ঘ": "$2n\\pi\\pm\\frac{\\pi}{4}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-mcq-0155",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\sin\\theta=0$ হলে $\\theta$ এর মান কত?",
+   "options": {
+    "ক": "$n\\pi$",
+    "খ": "$2n\\pi$",
+    "গ": "$n\\pi+1$",
+    "ঘ": "$\\frac{n\\pi}{2}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-mcq-0156",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি $\\cos\\theta=1$ হলে, তবে $\\theta$ এর মান কত?",
+   "options": {
+    "ক": "$n\\pi$",
+    "খ": "$2n\\pi$",
+    "গ": "$(2n+1)\\pi$",
+    "ঘ": "$\\frac{n\\pi}{2}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-mcq-0157",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\sin\\theta+\\cos\\theta\\sqrt{2}$ এর ত্রিকোণমিতিক সমাধান কত?",
+   "options": {
+    "ক": "$n\\pi$",
+    "খ": "$2n\\pi$",
+    "গ": "$(2n+1)\\pi$",
+    "ঘ": "$(8n+1)\\frac{\\pi}{4};\\;n\\in Z$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-mcq-0158",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\sin^{-1}x$ এর সমান কোনটি?",
+   "options": {
+    "ক": "$(\\sin x)^{-1}$",
+    "খ": "$\\frac{1}{\\sin x}$",
+    "গ": "একটিও নয়",
+    "ঘ": "উভয়টি"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-mcq-0159",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\tan^{-1}x+\\tan^{-1}y=?$",
+   "options": {
+    "ক": "$\\tan^{-1}(x+y)$",
+    "খ": "$\\tan^{-1}\\frac{x+y}{1+xy}$",
+    "গ": "$\\tan^{-1}\\frac{x+y}{1-xy}$",
+    "ঘ": "একটিও নয়"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-mcq-0160",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$2\\tan^{-1}x=?$",
+   "options": {
+    "ক": "$\\sin^{-1}\\frac{2x}{1+x^{2}}$",
+    "খ": "$\\cos^{-1}\\frac{1-x^{2}}{1+x^{2}}$",
+    "গ": "$\\tan^{-1}\\frac{2x}{1-x^{2}}$",
+    "ঘ": "সব কয়টি"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-mcq-0161",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\sin\\theta=0$ হলে,",
+   "options": {
+    "ক": "$\\theta=n\\pi$",
+    "খ": "$\\theta=\\frac{1}{2}(2n+1)\\pi$",
+    "গ": "$\\theta=n\\pi+(-1)^{n}\\alpha,$",
+    "ঘ": "সব কয়টি"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-mcq-0162",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\cos\\theta=0$ হলে,",
+   "options": {
+    "ক": "$\\theta=n\\pi$",
+    "খ": "$\\theta=\\frac{1}{2}(2m+1)\\pi$",
+    "গ": "$\\theta=n\\pi+(-1)^{n}ε,$",
+    "ঘ": "সবকয়টি"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-mcq-0163",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\tan\\theta=0$ হলে,",
+   "options": {
+    "ক": "$\\theta=n\\pi$",
+    "খ": "$\\theta=\\frac{1}{2}(2n+1)\\pi$",
+    "গ": "$\\theta=n\\pi+(-1)^{n}\\alpha,$",
+    "ঘ": "সব কয়টি"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-mcq-0164",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\sin\\theta=\\sin\\alpha$ হলে,",
+   "options": {
+    "ক": "$\\theta=n\\pi$",
+    "খ": "$\\theta=\\frac{1}{2}(2m+1)\\pi$",
+    "গ": "$\\theta=n\\pi+(-1)^{n}\\alpha,$",
+    "ঘ": "$\\theta=n\\pi+\\alpha$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-mcq-0165",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\cos\\theta=\\cos\\alpha$ হলে,",
+   "options": {
+    "ক": "$\\theta=n\\pi$",
+    "খ": "$\\theta=2n\\pi\\pm\\alpha$",
+    "গ": "$\\theta=n\\pi+(-1)^{n}\\alpha$",
+    "ঘ": "$\\theta=nr+\\alpha$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-mcq-0166",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\tan\\theta=\\tan\\alpha$ হলে,",
+   "options": {
+    "ক": "$\\theta=n\\pi$",
+    "খ": "$\\theta=2n\\pi\\pm\\alpha$",
+    "গ": "$\\theta=n\\pi+(-1)^{n}\\alpha,$",
+    "ঘ": "$\\theta=n\\pi+\\alpha$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-mcq-0167",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\sin\\left[ \\cos^{-1}(-\\frac{1}{2})+\\tan^{-1}(\\frac{1}{\\sqrt{3}})\\right]$ এর মান হবে?",
+   "options": {
+    "ক": "1",
+    "খ": "$\\frac{1}{2}$",
+    "গ": "$\\frac{1}{\\sqrt{2}}$",
+    "ঘ": "$\\frac{\\sqrt{3}}{2}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-mcq-0168",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\tan^{-1}(\\frac{\\cos x-\\sin x}{cox+\\sin x})$ এর অন্তরকে সহগ হবে-",
+   "options": {
+    "ক": "1",
+    "খ": "-1",
+    "গ": "$\\frac{1}{2}$",
+    "ঘ": "$2$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-mcq-0169",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি $x=\\sin\\;\\;\\cos^{-1}y$ হয়, তবে $x^{2}+y^{2}$ এর মান সমান হবে-",
+   "options": {
+    "ক": "2",
+    "খ": "1",
+    "গ": "-1",
+    "ঘ": "0"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-mcq-0170",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি $\\sin^{-1}x+\\sin^{2}y=\\frac{\\pi}{2}$ হয়, তাহলে $(x^{2}+y^{2})$ এর মান হচ্ছে-",
+   "options": {
+    "ক": "4",
+    "খ": "3",
+    "গ": "2",
+    "ঘ": "1"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-mcq-0171",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি সমীকরণের সমাধান:\n$\\tan2\\theta\\;\\;\\tan\\theta=1,\\;0<\\theta<\\frac{\\pi}{2}$",
+   "options": {
+    "ক": "$30^{0}$",
+    "খ": "$60^{0}$",
+    "গ": "$0^{0}$",
+    "ঘ": "$45^{0}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

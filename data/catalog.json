@@ -812,6 +812,7 @@
           "name": "উচ্চতর গণিত ১ম পত্র",
           "pattern": "data/patterns/hsc-higher-math-1.json",
           "questionTypes": {
+            "mcq": "বহুনির্বাচনি",
             "cq": "সৃজনশীল"
           },
           "chapters": [

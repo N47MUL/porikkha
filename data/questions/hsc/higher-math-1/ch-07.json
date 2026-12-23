@@ -1959,6 +1959,2431 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0001",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "cos $\\left( \\frac{\\pi}{8} \\right)$এর মান–",
+   "options": {
+    "ক": "$\\frac{1}{2}\\sqrt{2 + \\sqrt{2}}$",
+    "খ": "$\\frac{1}{2}\\sqrt{2 - \\sqrt{2}}$",
+    "গ": "$\\frac{1}{\\sqrt{2}}\\sqrt{2 + \\sqrt{2}}$",
+    "ঘ": "$\\frac{1}{\\sqrt{2}}\\sqrt{2 - \\sqrt{2}}$"
+   },
+   "answer": "ক",
+   "explanation": "cos $\\left( \\frac{\\pi}{8} \\right)$ = $\\frac{1}{2}$ 2 cos $\\left( \\frac{\\pi}{8} \\right)$ =$\\frac{1}{2}$ $\\sqrt{2.2\\cos^{2}\\frac{\\pi}{8}}$= $\\frac{1}{2}$ $\\sqrt{2\\left( 1 + cos\\frac{\\pi}{4} \\right)}$ =$\\frac{1}{2}$ $\\sqrt{2 + \\sqrt{2}}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0002",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "cos 10° =p হলে sin 20°এর মান কোনটি ?",
+   "options": {
+    "ক": "2p-1",
+    "খ": "2p",
+    "গ": "2p$\\sqrt{p^{2} - 1}$",
+    "ঘ": "2p$\\sqrt{1 - p^{2}}$"
+   },
+   "answer": "ঘ",
+   "explanation": "sin 20° = 2 sin 10°.cos 10° = 2$\\sqrt{1 - \\ \\cos^{2}10{^\\circ}}$ cos 10° = 2p$\\sqrt{1 - p^{2}}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0003",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A+B+C = $\\frac{3\\pi}{2}$ হলে cosec(B+C)এর মান কোনটি?",
+   "options": {
+    "ক": "-secA",
+    "খ": "secA",
+    "গ": "-cosecA",
+    "ঘ": "cosecA"
+   },
+   "answer": "ক",
+   "explanation": "cosec (B+C) = cosec($\\frac{3\\pi}{2}$ – A)= - secA",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0004",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "secθ= $\\frac{13}{12}$ হলে tan ($\\frac{\\pi}{2}$ – θ)এর মান কোনটি?",
+   "options": {
+    "ক": "$\\frac{5}{12}$",
+    "খ": "$\\frac{5}{13}$",
+    "গ": "$\\frac{13}{5}$",
+    "ঘ": "$\\frac{12}{5}$"
+   },
+   "answer": "ঘ",
+   "explanation": "sec θ = $\\frac{13}{12}$ বা,$sec^{2}\\theta  =$ $\\frac{169}{144}$ বা, $sec^{2}\\theta  – 1 =$ $\\frac{169}{144}$ - 1 বা, $tan^{2}\\theta  =$ $\\frac{25}{144}$ বা, tanθ = $\\frac{5}{12}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0005",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{\\sin(\\alpha + \\beta) - sin(\\alpha - \\beta)}{\\cos(\\alpha - \\beta) - cos(\\alpha + \\beta)}$এর মান কত?",
+   "options": {
+    "ক": "cot $\\alpha$",
+    "খ": "cot$\\beta$",
+    "গ": "tan$\\ \\alpha$",
+    "ঘ": "tan$\\beta$"
+   },
+   "answer": "ক",
+   "explanation": "$\\frac{\\sin(\\alpha + \\beta) - sin(\\alpha - \\beta)}{\\cos(\\alpha - \\beta) - cos(\\alpha + \\beta)} = \\ \\frac{2\\cos{\\alpha\\ .sin\\beta}}{2\\sin{\\alpha\\sin\\beta}}$ = $\\frac{\\cos\\alpha}{son\\ \\alpha} = \\tan\\alpha$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0006",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "tanβ= $\\frac{\\ q}{p}$হলে2βএর মান কত?",
+   "options": {
+    "ক": "$\\frac{2pq}{p^{2} - q^{2}}$",
+    "খ": "$\\frac{2pq}{p^{2} + q^{2}}$",
+    "গ": "$\\frac{p^{2} - q^{2}}{p^{2} + q^{2}}$",
+    "ঘ": "$\\frac{p^{2} + q^{2}}{p^{2} - q^{2}}$"
+   },
+   "answer": "গ",
+   "explanation": "cos2β= $\\frac{\\ 1 - \\ \\tan^{2}\\beta}{1 + \\tan^{2}\\beta}$ = $\\frac{p^{2} - q^{2}}{p^{2} + q^{2}}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0007",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "2α+2β+2γ=π হলে cosec(α+γ)এর মান কত?",
+   "options": {
+    "ক": "-cosecβ",
+    "খ": "cosec β",
+    "গ": "–sec β",
+    "ঘ": "sec β"
+   },
+   "answer": "ঘ",
+   "explanation": "cosec (α+γ) = cosec($\\frac{\\pi}{2} -$β)=sec β",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0008",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "cot x= $\\frac{5}{4}$এবং π<x<$\\frac{3\\pi}{2}$হলে এর মান কত?",
+   "options": {
+    "ক": "$- \\frac{\\sqrt{41}}{4}$",
+    "খ": "$\\frac{\\sqrt{41}}{4}$",
+    "গ": "$- \\frac{4}{\\sqrt{41}}$",
+    "ঘ": "$\\frac{5}{\\sqrt{41}}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0009",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "cos (2nπ-30°) =কত?",
+   "options": {
+    "ক": "$- \\frac{\\sqrt{3}}{2}$",
+    "খ": "$\\frac{\\sqrt{3}}{2}$",
+    "গ": "$- \\frac{1}{2}$",
+    "ঘ": "$\\frac{1}{2}$"
+   },
+   "answer": "খ",
+   "explanation": "cos (2nπ-30°) = cos 30° = $\\frac{\\sqrt{3}}{2}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0010",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "sin A = $\\frac{1}{\\sqrt{2}}$ , sin B = $\\frac{1}{\\sqrt{2}}$হলে tan (A+B) = কত?",
+   "options": {
+    "ক": "$\\frac{1 - \\sqrt{2}}{1 + \\sqrt{2}}$",
+    "খ": "$\\frac{1 + \\sqrt{2}}{1 - \\sqrt{2}}$",
+    "গ": "$\\frac{\\sqrt{2} - 1}{\\sqrt{2} + 1}$",
+    "ঘ": "$\\frac{\\sqrt{2} + 1}{\\sqrt{2} - 1}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0011",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি cos θ = $\\frac{12}{13}$ এবং 0°< θ<$\\frac{\\pi}{2}$হলে, tan θ এর মান কত?",
+   "options": {
+    "ক": "$\\frac{25}{144}$",
+    "খ": "$\\frac{5}{12}$",
+    "গ": "$\\frac{13}{12}$",
+    "ঘ": "$\\frac{12}{5}$"
+   },
+   "answer": "খ",
+   "explanation": "cos θ = $\\frac{12}{13}$ ∴tan θ = $\\frac{5}{12}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0012",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{1 + \\tan{26{^\\circ}}}{1 - \\tan{26{^\\circ}}}$এর মান কত?",
+   "options": {
+    "ক": "tan 71°",
+    "খ": "tan 19°",
+    "গ": "cot 71°",
+    "ঘ": "cot 19°"
+   },
+   "answer": "ক",
+   "explanation": "$\\frac{1 + \\tan{26{^\\circ}}}{1 - \\tan{26{^\\circ}}} = \\ \\frac{\\tan{45{^\\circ}} + \\tan{26{^\\circ}}}{1 - \\tan{45{^\\circ}}\\tan{26{^\\circ}}}$ =tan(45°+26°) =tan 71°",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0013",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "tan 2θ – tan θএর মান কোনটি?",
+   "options": {
+    "ক": "cosec 2θ",
+    "খ": "tanθ.cosθ",
+    "গ": "sin 2θ",
+    "ঘ": "tanθ.sec 2θ"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0014",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "cosec θ =$\\frac{13}{5}$এবং$\\frac{\\pi}{2}$< θ<π হলে tan θএর মান–",
+   "options": {
+    "ক": "$- \\frac{12}{13}$",
+    "খ": "$- \\frac{5}{12}$",
+    "গ": "$\\frac{12}{13}$",
+    "ঘ": "$\\frac{13}{12}$"
+   },
+   "answer": "খ",
+   "explanation": "এখানে , cosec θ =$\\frac{13}{5}$\n$\\frac{\\pi}{2}$< θ<π ব্যবধিতে tan θ ঋণাত্মক। ∴ tan θ = $- \\frac{5}{12}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0015",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "cos$\\left( 7\\frac{1}{2} \\right)$°=?",
+   "options": {
+    "ক": "$\\sqrt{2 + \\sqrt{2 + \\sqrt{3}}}$",
+    "খ": "$\\frac{1}{2}\\sqrt{2 + \\sqrt{2 + \\sqrt{3}}}$",
+    "গ": "$\\frac{1}{2}\\sqrt{2 - \\sqrt{2 + \\sqrt{3}}}$",
+    "ঘ": "$\\sqrt{2 - \\sqrt{2 + \\sqrt{3}}}$"
+   },
+   "answer": "খ",
+   "explanation": "cos$\\left( 7\\frac{1}{2} \\right) ^{°} =$ $\\frac{1}{2}.2$ cos $\\frac{15{^\\circ}}{2}$ = $\\frac{1}{2}\\sqrt{2\\ x\\ 2\\ \\cos^{2}\\frac{15{^\\circ}}{2}}$ = $\\frac{1}{2}\\sqrt{2\\ (1 + \\ \\cos^{2}15{^\\circ})}$ =$\\frac{1}{2}\\sqrt{2 + \\sqrt{2\\ x\\ 2\\cos{15{^\\circ}}}}$ = $\\frac{1}{2}\\sqrt{2 + \\sqrt{2\\ (1 + \\cos{30{^\\circ})}}}$ =$\\frac{1}{2}\\sqrt{2 + \\sqrt{2 + 2.\\frac{\\sqrt{3}}{2}}}$ =$\\frac{1}{2}\\sqrt{2 + \\sqrt{2 + \\sqrt{3}}}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0016",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "sin 5° =p হলে sin 10°এর মান কোনটি?",
+   "options": {
+    "ক": "2p",
+    "খ": "2p$\\sqrt{p^{2} - 1}$",
+    "গ": "2$\\sqrt{{1 - p}^{2}}$",
+    "ঘ": "2p$\\sqrt{{1 - p}^{2}}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0017",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "∆ABC এ নিচের কোনটি সঠিক নয়?",
+   "options": {
+    "ক": "a=b cos B+ c cos C",
+    "খ": "a=b cos C + c cos B",
+    "গ": "b= c cosA + a cos C",
+    "ঘ": "$b^{2} = c^{2} + a^{2} - 2ca\\cos B$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0018",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{1 - \\tan^{2}(45{^\\circ} + x)}{1 + \\tan^{2}(45{^\\circ} + x)}$এর সমান কোনটি?",
+   "options": {
+    "ক": "cos 2x",
+    "খ": "- cos 2x",
+    "গ": "- sin 2x",
+    "ঘ": "sin 2x"
+   },
+   "answer": "গ",
+   "explanation": "$\\frac{1 - \\tan^{2}(45{^\\circ} + x)}{1 + \\tan^{2}(45{^\\circ} + x)}$ =cos 2$(45{^\\circ} + x)$ = cos (90°+2x) = - sin 2x",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0019",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A = 60°, B= 45° হলে cos(B-A)এর মান কোনটি ?",
+   "options": {
+    "ক": "$\\frac{2\\sqrt{2}}{\\sqrt{3} - 1}$",
+    "খ": "$\\frac{2\\sqrt{2}}{\\sqrt{3} + 1}$",
+    "গ": "$\\frac{\\sqrt{3} + 1}{2\\sqrt{2}}$",
+    "ঘ": "$\\frac{\\sqrt{3} - 1}{2\\sqrt{2}}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0020",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A+B+C = $\\frac{\\pi}{2}$ হলে sec (B+C) কোনটির সমান ?",
+   "options": {
+    "ক": "sec A",
+    "খ": "-sec A",
+    "গ": "–cosec A",
+    "ঘ": "cosec A"
+   },
+   "answer": "ঘ",
+   "explanation": "sec(B+C) = sec($\\frac{\\pi}{2}$ - A) = cosec A",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0021",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "sec (270° + θ) এর মান কোনটি?",
+   "options": {
+    "ক": "-cosecθ",
+    "খ": "-secθ",
+    "গ": "cosec θ",
+    "ঘ": "secθ"
+   },
+   "answer": "গ",
+   "explanation": "sec (270°+θ) = sec(3 x 90° + θ)= cosec θ",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0022",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "tanx এর রেঞ্জ কোনটি?",
+   "options": {
+    "ক": "(-1,1)",
+    "খ": "[-1,1]",
+    "গ": "(-∞,∞)",
+    "ঘ": "[-∞,∞]"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0023",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "cosec (-660°)এর মান–",
+   "options": {
+    "ক": "$- \\frac{2}{\\sqrt{3}}$",
+    "খ": "$- \\frac{\\sqrt{3}}{2}$",
+    "গ": "$\\frac{2}{\\sqrt{3}}$",
+    "ঘ": "$\\frac{\\sqrt{3}}{2}$"
+   },
+   "answer": "গ",
+   "explanation": "cosec(-660°) = -cosec(7 x 90°+30°)= sec 30° = $\\frac{2}{\\sqrt{3}}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0024",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$2 sin^{2}15°$ এর মান–",
+   "options": {
+    "ক": "$\\frac{2 - \\sqrt{3}}{2}$",
+    "খ": "$\\frac{2 + \\sqrt{3}}{2}$",
+    "গ": "$\\frac{\\sqrt{3} + 1}{2}$",
+    "ঘ": "$\\frac{\\sqrt{3} - 1}{2}$"
+   },
+   "answer": "ক",
+   "explanation": "$2 sin^{2}15° = 1- cos 30°=1- \\frac{\\sqrt{3}}{2}$ = $\\frac{2 - \\sqrt{3}}{2}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0025",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "∆ABC এ∠A =90° , ∠B=60°এবংc=3 cm হলে b এর দৈর্ঘ্য কত?",
+   "options": {
+    "ক": "6 cm",
+    "খ": "4 cm",
+    "গ": "3$\\sqrt{3}$ cm",
+    "ঘ": "2$\\sqrt{3}$cm"
+   },
+   "answer": "গ",
+   "explanation": "∆ABC এ∠A =90° , ∠B=60°এবংc=3 cm\n∠C = 180°-90°-60°=30°\n$\\frac{b}{\\sin{\\angle B}}$=$\\frac{c}{\\sin\\angle C}$ বা, $\\frac{b}{\\sin{60{^\\circ}}}$=$\\frac{3}{\\sin{30{^\\circ}}}$\n∴b= 3$\\sqrt{3}$ cm",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0026",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি সঠিক ?",
+   "options": {
+    "ক": "sin(-θ)=sinθ",
+    "খ": "cos(-θ)=cosθ",
+    "গ": "tan (-θ)=tanθ",
+    "ঘ": "cot(-θ)=cotθ"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0027",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ত্রিকোণমিতিক ফাংশনের ক্ষেত্রে– i.tan 2A=$\\frac{2\\tan A}{1 - \\tan^{2}A}$\nii. sin 2A= $\\frac{2\\tan A}{1 + \\tan^{2}A}$\niii. cos 2A=$\\frac{1 + \\tan^{2}A}{1 - \\tan^{2}AA}$\nনিচের কোনটি সঠিক ?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i , ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0028",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যেকোনো ত্রিভুজ এর ক্ষেত্রে – i.$\\frac{a}{\\sin A}$ = $\\frac{b}{\\sin B}$ = $\\frac{c}{\\sin C}$\nii.∆ = $\\frac{1}{2}$bc sin A\niii. c-a cos B= b cos A\nনিচের কোনটি সঠিক ?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i , ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0029",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "[[img:data/media/hsc-hm1/mcq-c7-29.png]]\nউদ্দীপক থেকে–\ni. tan θ = 2\nii.sin α = $\\frac{1}{\\sqrt{5}}$\niii.secα = $\\sqrt{5}$\nনিচের কোনটি সঠিক ?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "iও iii",
+    "ঘ": "i , ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0030",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A=40°ও B=50°হলে–\ni. cos 2A= sin 10°\nii.sin(A-B)=sin 10°\niii.cot(A+B) = tan 0°\nনিচের কোনটি ঠিক ?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "iও iii",
+    "ঘ": "i , ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0031",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{\\pi}{2}$<θ<$\\pi$ এবং sin θ=$\\frac{3}{5}$হলে–\ni. cos θ= $\\frac{2}{3}$\n$ii. tan^{2} \\theta  =$ $\\frac{9}{16}$\n$iii. sec^{2}\\theta .tan \\theta = \\frac{15}{16}$\nনিচের কোনটি সঠিক ?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "iও iii",
+    "ঘ": "i , ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0032",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "cos 2θ এর মান –\n$i. 1-2 sin^{2} \\theta $\nii. $\\frac{1 - \\tan^{2}\\theta}{\\sec^{2}\\theta}$\niii. $\\frac{1 + \\tan^{2}\\theta}{1 - \\tan^{2}\\theta}$\nনিচের কোনটি সঠিক ?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "iও iii",
+    "ঘ": "i , ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0033",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "tan θ= $\\sqrt{3}$হলে–\ni. sin 2θ = $\\frac{\\sqrt{3}}{2}$\nii. cos 2θ= $\\frac{1}{2}$\niii. tan 2θ= - $\\sqrt{3}$\nনিচের কোনটি সঠিক ?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i , ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0034",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ABC ত্রিভুজে BC=5,CA=4 এবং AB=5হলে–\ni.C=$\\frac{\\pi}{2}$\nii.∆ABCএরপরিসীমা 24\niii. ∆ABC এর ক্ষেত্রফল =6 বর্গ একক নিচের কোনটি সঠিক ?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i , ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0035",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: [[img:data/media/hsc-hm1/mcq-c7-37.png]]\nsin$\\frac{A}{2}$ = কত?",
+   "options": {
+    "ক": "$\\sqrt{\\frac{2}{5}}$",
+    "খ": "-$\\sqrt{\\frac{2}{5}}$",
+    "গ": "$\\frac{2}{5}$",
+    "ঘ": "$- \\ \\frac{2}{5}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0036",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: [[img:data/media/hsc-hm1/mcq-c7-37.png]]\n∆ABC এর ক্ষেত্রফল কত বর্গ সে.মি.?",
+   "options": {
+    "ক": "9$\\sqrt{6}$",
+    "খ": "7$\\sqrt{6}$",
+    "গ": "6$\\sqrt{6}$",
+    "ঘ": "5$\\sqrt{6}$"
+   },
+   "answer": "গ",
+   "explanation": "∆ABC এর ক্ষেত্রফল = $\\sqrt{s(s - a)(s - b)(s - c)}$ = $\\sqrt{9.2.3.4}$ = 6$\\sqrt{6}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0037",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $\\cot\\theta = \\frac{12}{5}$ এবং $\\pi < \\theta < \\frac{3\\pi}{2}$\nsinθ এর মান কত?",
+   "options": {
+    "ক": "$\\frac{5}{13}$",
+    "খ": "$\\frac{- 5}{13}$",
+    "গ": "$\\frac{12}{13}$",
+    "ঘ": "$\\frac{- 12}{13}$"
+   },
+   "answer": "খ",
+   "explanation": "cot θ =$\\frac{12}{5}$ ∴ sinθ = $\\frac{- 5}{13}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0038",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $\\cot\\theta = \\frac{12}{5}$ এবং $\\pi < \\theta < \\frac{3\\pi}{2}$\ntan 2θ এর মান কত?",
+   "options": {
+    "ক": "$\\frac{120}{119}$",
+    "খ": "$\\frac{120}{169}$",
+    "গ": "$\\frac{60}{119}$",
+    "ঘ": "$\\frac{60}{169}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0039",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: [[img:data/media/hsc-hm1/mcq-c7-41.png]]\nsin (B+C) এর মান কত?",
+   "options": {
+    "ক": "$- \\frac{1}{\\sqrt{2}}$",
+    "খ": "$\\frac{1}{\\sqrt{2}}$",
+    "গ": "$- \\sqrt{2}$",
+    "ঘ": "$\\sqrt{2}$"
+   },
+   "answer": "খ",
+   "explanation": "এখানে, C = 180°-(45°+75°)=60°\nsin (B+C) = sin (75°+60°)=sin(135°)=sin 45°=$\\frac{1}{\\sqrt{2}}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0040",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "θ যেকোনো একটি কোণ এবং n যেকোনো ধনাত্মক বা ঋণাত্মক অখন্ড সংখ্যা হলে, θকোণের সংযুক্ত কোণ নিচের কোনটি?",
+   "options": {
+    "ক": "n$\\frac{\\pi}{2} \\pm \\theta$",
+    "খ": "$\\frac{\\pi}{2} \\pm \\theta$",
+    "গ": "$\\frac{n}{2} \\pm \\theta$",
+    "ঘ": "n ε $\\theta$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0041",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি যৌগিক কোণের ত্রিকোণমিতিক অনুপাত?",
+   "options": {
+    "ক": "sin(A+B)",
+    "খ": "sin A",
+    "গ": "cosA",
+    "ঘ": "sin A cos A"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0042",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "30°এর সংযুক্ত কোণ নিচের কোনটি?",
+   "options": {
+    "ক": "1020°",
+    "খ": "2370°",
+    "গ": "1120°",
+    "ঘ": "1021°"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0043",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "60°এর সংযুক্ত কোণ নিচের কোনটি?",
+   "options": {
+    "ক": "2310°",
+    "খ": "-2370°",
+    "গ": "1575°",
+    "ঘ": "675°"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0044",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A এবং Bউভয়েই ধনাত্মক সূক্ষ্মকোণ হলে নিচের কোনটি ঠিক ?",
+   "options": {
+    "ক": "(A+B) >90°",
+    "খ": "A+B>180°",
+    "গ": "A+B > 180°",
+    "ঘ": "A+B<90°"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0045",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "[[img:data/media/hsc-hm1/mcq-c7-48.png]]\nচিত্রের আলোকে∠XOZ কত?",
+   "options": {
+    "ক": "A-B",
+    "খ": "A+B",
+    "গ": "B-A",
+    "ঘ": "A x B"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0046",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "∠XOZ=A,∠YOZ=B হলে ,∠XOY= কত?",
+   "options": {
+    "ক": "B-A",
+    "খ": "A+B",
+    "গ": "B-A",
+    "ঘ": "B x A"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0047",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A+B<90°হলে ,cos (A+B)=কত?",
+   "options": {
+    "ক": "cos A cos B",
+    "খ": "cos A+cos B",
+    "গ": "cos A sin B",
+    "ঘ": "cos A cos"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0048",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "cos 390°এর মান নিচের কোনটি ?",
+   "options": {
+    "ক": "0",
+    "খ": "$\\frac{\\sqrt{3}}{2}$",
+    "গ": "$\\frac{1}{2}$",
+    "ঘ": "$\\frac{1}{\\sqrt{2}}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0049",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "sin 675°এর মান নিচের কোনটি ?",
+   "options": {
+    "ক": "1",
+    "খ": "$\\frac{1}{\\sqrt{2}}$",
+    "গ": "-$\\ \\frac{1}{\\sqrt{2}}$",
+    "ঘ": "0"
+   },
+   "answer": "গ",
+   "explanation": "sin 675° =sin (7.$\\frac{\\pi}{2}$ + $\\frac{\\pi}{4}$)= - cos $\\frac{\\pi}{4}$ = -$\\ \\frac{1}{\\sqrt{2}}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0050",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "cosec 675°এর মান নিচের কোনটি?",
+   "options": {
+    "ক": "1",
+    "খ": "$\\frac{1}{\\sqrt{2}}$",
+    "গ": "$\\frac{\\sqrt{3}}{2}$",
+    "ঘ": "0"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0051",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "sin$\\left( - \\frac{11\\pi}{4} \\right)$এর মান কত?",
+   "options": {
+    "ক": "0",
+    "খ": "1",
+    "গ": "$\\frac{1}{\\sqrt{2}}$",
+    "ঘ": "- $\\frac{1}{\\sqrt{2}}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0052",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "tan 2040°এর মান নিচের কোনটি?",
+   "options": {
+    "ক": "-$\\sqrt{3}$",
+    "খ": "$\\frac{1}{\\sqrt{3}}$",
+    "গ": "$\\frac{1}{\\sqrt{2}}$",
+    "ঘ": "1"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0053",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "cot$\\frac{\\pi}{20}$ cot $\\frac{9\\pi}{20}$এর মান কত?",
+   "options": {
+    "ক": "1",
+    "খ": "2",
+    "গ": "$\\frac{1}{\\sqrt{3}}$",
+    "ঘ": "$\\sqrt{3}$"
+   },
+   "answer": "ক",
+   "explanation": "cot$\\frac{\\pi}{20}$ cot $\\frac{9\\pi}{20}$ = cot$\\frac{\\pi}{20}$ . cot ($\\frac{\\pi}{2} - \\frac{\\pi}{20})$ = cot$\\frac{\\pi}{20}$ . tan $\\frac{\\pi}{20}$ =1",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0054",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "cosec$(\\frac{16\\pi}{3})$এর মান কত?",
+   "options": {
+    "ক": "$\\frac{1}{\\sqrt{3}}$",
+    "খ": "$\\frac{\\sqrt{3}}{2}$",
+    "গ": "$- \\frac{1}{\\sqrt{3}}$",
+    "ঘ": "1"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0055",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "tan ($\\frac{17\\pi}{4}$)এর মান নিচের কোনটি?",
+   "options": {
+    "ক": "1",
+    "খ": "2",
+    "গ": "$\\frac{1}{\\sqrt{3}}$",
+    "ঘ": "$\\sqrt{3}$"
+   },
+   "answer": "ক",
+   "explanation": "tan ($\\frac{17\\pi}{4}$)= tan (4π+$\\frac{\\pi}{4}$) =tan$\\frac{\\pi}{4}$ =1",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0056",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A=30°,B=45°হলে sin(A+B)=?",
+   "options": {
+    "ক": "$\\frac{1}{2\\sqrt{2}}$(1+$\\sqrt{3}$)",
+    "খ": "$\\frac{1}{2\\sqrt{2}}$(1+$\\sqrt{2})$",
+    "গ": "$\\frac{1}{2\\sqrt{3}}$(1+$\\sqrt{2}$)",
+    "ঘ": "$\\frac{1}{2\\sqrt{2}}$(1-$\\sqrt{3}$)"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0057",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "tan 36° tan 9°+tan 36° +tan 9°=কত?",
+   "options": {
+    "ক": "1",
+    "খ": "$\\frac{1}{2}$",
+    "গ": "$\\frac{1}{\\sqrt{2}}$",
+    "ঘ": "$\\frac{\\sqrt{3}}{2}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0058",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "sin (A+$\\frac{\\pi}{4}$) এর মান নিচের কোনটি?",
+   "options": {
+    "ক": "$\\frac{1}{\\sqrt{2}}$sin A",
+    "খ": "$\\frac{1}{\\sqrt{2}}$cos A",
+    "গ": "$\\frac{1}{\\sqrt{2}}$(sin A+cos A)",
+    "ঘ": "sin A"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0059",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি যৌগিক কোণ প্রকাশকরে?",
+   "options": {
+    "ক": "A-B",
+    "খ": "A x B",
+    "গ": "A ÷ B",
+    "ঘ": "A:B"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0060",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A=45°,B=30° হলে sin(A-B)= কত?",
+   "options": {
+    "ক": "$\\frac{1}{2\\sqrt{2}}$($\\sqrt{3}$-1)",
+    "খ": "$\\frac{1}{2\\sqrt{2}}$($\\sqrt{3}$+1)",
+    "গ": "$\\frac{1}{\\sqrt{2}}$($\\sqrt{3}$-1)",
+    "ঘ": "$\\frac{1}{2\\sqrt{2}}$($\\sqrt{3}$+1)"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0061",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A=45°,B=30° হলে cos(A-B)= কত?",
+   "options": {
+    "ক": "$\\frac{1}{2\\sqrt{2}}$($\\sqrt{3}$+1)",
+    "খ": "$\\frac{1}{2\\sqrt{2}}$($\\sqrt{3}$-1)",
+    "গ": "$\\frac{1}{\\sqrt{2}}$($\\sqrt{3}$+1)",
+    "ঘ": "$\\frac{1}{\\sqrt{3}}$($\\sqrt{2}$+1)"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0062",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "n-এর মান শূন্য অথবা যেকোনো পূর্ণ সংখ্যা হলে cos{(2n+1)π+$\\frac{\\pi}{3}$} এর মান কত?",
+   "options": {
+    "ক": "0",
+    "খ": "1",
+    "গ": "$\\frac{1}{2}$",
+    "ঘ": "-$\\frac{1}{2}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0063",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "B=60°,C=90° হলে,sin(A+B)=?",
+   "options": {
+    "ক": "$\\frac{1}{2}$",
+    "খ": "$\\frac{1}{\\sqrt{2}}$",
+    "গ": "$\\frac{\\sqrt{3}}{2}$",
+    "ঘ": "1"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0064",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A=30°,B=45° হলে, cos (A+B)= কত?",
+   "options": {
+    "ক": "$\\frac{1}{2\\sqrt{2}}$($\\sqrt{3}$+1)",
+    "খ": "$\\frac{1}{2\\sqrt{2}}$($\\sqrt{3}$-1)",
+    "গ": "$\\frac{1}{2\\sqrt{3}}$($\\sqrt{2}$+1)",
+    "ঘ": "$\\frac{1}{2\\sqrt{3}}$($\\sqrt{2}$-1)"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0065",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "cos 75° এর মান নিচের কোনটি?",
+   "options": {
+    "ক": "$\\frac{1}{2\\sqrt{2}}$($\\sqrt{3}$-1)",
+    "খ": "$\\frac{1}{2\\sqrt{2}}$($\\sqrt{3}$+1)",
+    "গ": "$\\frac{1}{\\sqrt{3}}$",
+    "ঘ": "$\\frac{1}{2\\sqrt{3}}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0066",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "cos 15° এর মান নিচের কোনটি?",
+   "options": {
+    "ক": "$\\frac{1}{\\sqrt{2}}$",
+    "খ": "$\\frac{\\sqrt{3}}{2}$",
+    "গ": "$\\frac{1}{2\\sqrt{2}}$($\\sqrt{3}$+1)",
+    "ঘ": "$\\frac{1}{2\\sqrt{2}}$($\\sqrt{3}$-1)"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0067",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{\\cot{A\\ cotB + 1}}{cotB - cotA}$= কোনটি?",
+   "options": {
+    "ক": "cot (A+B)",
+    "খ": "cot(A-B)",
+    "গ": "tan (A+B)",
+    "ঘ": "tan(A-B)"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0068",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{\\cot{A\\ cotB - 1}}{cotB + cotA}$কোনটি?",
+   "options": {
+    "ক": "cot (A+B)",
+    "খ": "cot(A-B)",
+    "গ": "cot$\\frac{A}{B}$",
+    "ঘ": "cot (A x B)"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0069",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "cos(17°40’+12°20’) এর মান নিচের কোনটি?",
+   "options": {
+    "ক": "$\\frac{1}{\\sqrt{2}}$",
+    "খ": "$\\frac{\\sqrt{3}}{2}$",
+    "গ": "1",
+    "ঘ": "0"
+   },
+   "answer": "খ",
+   "explanation": "cos(17°40’+12°20’) =\ncos $\\left\\{ (17{^\\circ} + 12{^\\circ}) + \\left( \\frac{40 + 20}{60} \\right) \\right\\}$ =cos 30° = $\\frac{\\sqrt{3}}{2}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0070",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{\\sin{(2x - \\pi)}}{sinx\\ cosx}$ =কত?",
+   "options": {
+    "ক": "-2",
+    "খ": "-1",
+    "গ": "1",
+    "ঘ": "2"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0071",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "tan 105° এর মান নিচের কোনটি?",
+   "options": {
+    "ক": "2+$\\sqrt{3}$",
+    "খ": "–(2+$\\sqrt{3}$)",
+    "গ": "2 - $\\sqrt{3}$",
+    "ঘ": "-2 +$\\sqrt{3}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0072",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "cot A= $\\frac{5}{2}$ , tan B= $\\frac{3}{17}$হলে,cot (A+B) =কত?",
+   "options": {
+    "ক": "$\\frac{71}{41}$",
+    "খ": "$\\frac{75}{45}$",
+    "গ": "$\\frac{78}{48}$",
+    "ঘ": "$\\frac{79}{49}$"
+   },
+   "answer": "ঘ",
+   "explanation": "cot A= $\\frac{5}{2}$, tan B= $\\frac{3}{17}$ বা, cotB= $\\frac{17}{3}$\n∴ cot(A+B) = $\\frac{\\cot{A\\ .\\cot{B - 1}}}{\\cot{A + \\cot B}}$ =$\\frac{\\frac{5}{2}.\\frac{17}{3} - 1}{\\frac{5}{2} + \\frac{17}{3}}$=$\\frac{79}{49}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0073",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "sin 120° cos 360° - cos(60°)sin150°= কত?",
+   "options": {
+    "ক": "1",
+    "খ": "$\\frac{1}{2}$",
+    "গ": "$\\frac{1}{\\sqrt{2}}$",
+    "ঘ": "$\\frac{\\sqrt{3}}{2}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0074",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "tan (45° +A) tan (45°-A) এর মান কত?",
+   "options": {
+    "ক": "1",
+    "খ": "$\\frac{1}{2}$",
+    "গ": "$\\frac{1}{4}$",
+    "ঘ": "0"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0075",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "sin (18°24’ +11°36’) এর মান নিচের কোনটি?",
+   "options": {
+    "ক": "1",
+    "খ": "2",
+    "গ": "$\\frac{1}{2}$",
+    "ঘ": "$\\frac{1}{\\sqrt{2}}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0076",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{1 - tan15{^\\circ}}{1 + tan15{^\\circ}}$ =কত?",
+   "options": {
+    "ক": "$\\sqrt{2}$",
+    "খ": "$\\sqrt{3}$",
+    "গ": "$\\frac{1}{\\sqrt{2}}$",
+    "ঘ": "$\\frac{\\sqrt{3}}{2}$"
+   },
+   "answer": "খ",
+   "explanation": "$\\frac{1 - tan15{^\\circ}}{1 + tan15{^\\circ}}$ = $\\frac{\\tan{45{^\\circ}} - tan15{^\\circ}}{1 + \\tan{45{^\\circ}}.\\ \\ tan15{^\\circ}}$ =tan(45°+15°) =tan 60° = $\\sqrt{3}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0077",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "cos 10° cos 20° cos 40° cos 60° এর মান কত?",
+   "options": {
+    "ক": "$\\frac{1}{16}$",
+    "খ": "$\\frac{1}{12}$",
+    "গ": "$\\frac{1}{8}$",
+    "ঘ": "1"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0078",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "sin C + sin D এর সূত্র নিচের কোনটি?",
+   "options": {
+    "ক": "2 sin $\\frac{C + D}{2}$",
+    "খ": "2 cos $\\frac{C + D}{2}$",
+    "গ": "2 sin $\\frac{C + D}{2}$ cos $\\frac{C - D}{2}$",
+    "ঘ": "sin $\\frac{C + D}{2}$ + cos $\\frac{C - D}{2}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0079",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "sin (60°-θ)-sin(60°+θ ) +sin θ=কত?",
+   "options": {
+    "ক": "0",
+    "খ": "1",
+    "গ": "2",
+    "ঘ": "$\\frac{1}{\\sqrt{2}}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0080",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "θ= $\\frac{P}{3}$ হলে sin 3θ-sinθএর মান কত?",
+   "options": {
+    "ক": "$\\frac{\\sqrt{3}}{2}$",
+    "খ": "$- \\frac{\\sqrt{3}}{2}$",
+    "গ": "$\\frac{1}{\\sqrt{2}}$",
+    "ঘ": "$\\sqrt{2}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0081",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "cos 2A এর সমান নিচের কোনটি?",
+   "options": {
+    "ক": "2 sin A cos A",
+    "খ": "$cos^{2} A + sin^{2} A$",
+    "গ": "$cos^{2} A-sin^{2} A$",
+    "ঘ": "cos A cos A"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0082",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{2\\ tanA}{1 - \\tan^{2}A}$কত?",
+   "options": {
+    "ক": "2 tan A",
+    "খ": "tan 2A",
+    "গ": "$2 tan^{2} A$",
+    "ঘ": "$2 tan^{2} A -1$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0083",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "θ =$\\frac{\\pi}{2}$হলে sinθcosθ sin2θএর মান কত?",
+   "options": {
+    "ক": "0",
+    "খ": "1",
+    "গ": "2",
+    "ঘ": "$\\frac{1}{\\sqrt{2}}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0084",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "sin 55°+cos 55°=কত?",
+   "options": {
+    "ক": "cos 5°",
+    "খ": "2 cos 5°",
+    "গ": "$\\sqrt{2}$ cos 10°",
+    "ঘ": "$\\sqrt{2}$sin 10°"
+   },
+   "answer": "গ",
+   "explanation": "sin 55°+cos 55°= sin 55°+cos (90° - 35°) = sin 55°+sin 35° =2.sin 45°.cos10°= $\\sqrt{2}$ cos 10°",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0085",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "sin 18° +sin 72°এর মান নিচের কোনটি?",
+   "options": {
+    "ক": "$\\sqrt{2}$ cos 27°",
+    "খ": "cos 27°",
+    "গ": "$\\sqrt{2}$sin 27°",
+    "ঘ": "sin 27°"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0086",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "2cosθ cos 2θ - cosθকত?",
+   "options": {
+    "ক": "cos 4θ",
+    "খ": "cos 3θ",
+    "গ": "sin 4θ",
+    "ঘ": "sin 3θ"
+   },
+   "answer": "খ",
+   "explanation": "2cosθ cos 2θ – cosθ = cos(θ+2θ)+cos(2θ- θ)-cos θ) = cos 3θ",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0087",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "θ= $\\frac{p}{2}$হলে cos(2θ+θ)+cos(2θ-θ)এর মান কত?",
+   "options": {
+    "ক": "0",
+    "খ": "1",
+    "গ": "$\\frac{1}{\\sqrt{2}}$",
+    "ঘ": "$\\frac{\\sqrt{3}}{2}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0088",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "C=D=$\\frac{P}{4}$হলে cos C + cos D এর মান কোনটি?",
+   "options": {
+    "ক": "1",
+    "খ": "$\\sqrt{2}$",
+    "গ": "$\\frac{1}{\\sqrt{2}}$",
+    "ঘ": "$- \\frac{1}{\\sqrt{2}}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0089",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "sin 2A কেtan Aঅনুপাতে প্রকাশ নিচের কোনটি?",
+   "options": {
+    "ক": "$\\frac{2\\ tanA}{1 - \\tan^{2}A}$",
+    "খ": "$\\frac{2\\ tanA}{1 + \\tan^{2}A}$",
+    "গ": "$\\frac{tanA}{1 + \\tan^{2}A}$",
+    "ঘ": "$\\frac{tanA}{1 + \\tan^{2}A}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0090",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "cosec 2θ-cot 2θএর মান নিচের কোনটি?",
+   "options": {
+    "ক": "cotθ",
+    "খ": "tanθ",
+    "গ": "sinθ",
+    "ঘ": "cotθ"
+   },
+   "answer": "খ",
+   "explanation": "cosec 2θ-cot 2θ =$\\frac{1}{{sin\\ 2}\\theta}$ – $\\frac{\\cos{2\\theta}}{\\sin{2\\theta}}$ = $\\frac{1 - \\cos{2\\theta}}{\\sin{2\\theta}}$ = $\\frac{{2sin}^{2}\\theta}{2\\ sin\\theta\\cos\\theta}$ = tanθ",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0091",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "cotθ – cot 2θ=কত?",
+   "options": {
+    "ক": "sinθ",
+    "খ": "tanθ",
+    "গ": "cosec θ",
+    "ঘ": "cosθ"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0092",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{2sec2q}{1 + \\sec^{2}2q}$ = কত?",
+   "options": {
+    "ক": "cosθ",
+    "খ": "secθ",
+    "গ": "$sec^{2}\\theta $",
+    "ঘ": "$cos^{2}\\theta $"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0093",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{2\\sin^{2}2A}{sin4A}$এর মান কত?",
+   "options": {
+    "ক": "tan A",
+    "খ": "tan 2A",
+    "গ": "cot A",
+    "ঘ": "cot 2A"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0094",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{sin2q}{sinq}$কত?",
+   "options": {
+    "ক": "2 sinθ",
+    "খ": "2 cosθ",
+    "গ": "sinθ",
+    "ঘ": "2 cos 2θ"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0095",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{cos2q}{\\cos^{2}q}$ =কত?",
+   "options": {
+    "ক": "$1-tan^{2}\\theta $",
+    "খ": "$tan^{2}\\theta $",
+    "গ": "$1+tan^{2}\\theta $",
+    "ঘ": "$tan^{2}\\theta $"
+   },
+   "answer": "ক",
+   "explanation": "$\\frac{\\cos{2\\theta}}{\\cos^{2}\\theta}$ = $\\frac{\\sin^{2}\\theta - \\cos^{2}\\theta}{\\cos^{2}\\theta}$ $= 1-tan^{2}\\theta $",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0096",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{sin2A}{1 - cos2A}$ = কত?",
+   "options": {
+    "ক": "tan A",
+    "খ": "cot A",
+    "গ": "2 tan A",
+    "ঘ": "$2 cot^{2} A$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0097",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{1 - sin2A}{cos2A}$এর সরলফল নিচের কোনটি?",
+   "options": {
+    "ক": "sec 2A – tan 2A",
+    "খ": "$sec 2A+ tan^{2} A$",
+    "গ": "sec A + tan A",
+    "ঘ": "sec A – tan A"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

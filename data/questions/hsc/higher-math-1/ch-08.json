@@ -1986,6 +1986,2506 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0001",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "cos($\\frac{\\pi}{3}$+$\\frac{\\pi}{4}$) এর মান কোনটি?",
+   "options": {
+    "ক": "6$\\pi$",
+    "খ": "3$\\pi$",
+    "গ": "$\\frac{\\pi}{3}$",
+    "ঘ": "$\\frac{\\pi}{6}$"
+   },
+   "answer": "ক",
+   "explanation": "cos mx এর পর্যায়কাল = $\\frac{2\\pi}{m}$\ncos($\\frac{\\pi}{3}$+$\\frac{\\pi}{4}$) এর পর্যায়কাল =$\\frac{2\\pi}{\\frac{1}{3}}$=6$\\pi$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0002",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "sin 20 এর রেঞ্জ কোনটি?",
+   "options": {
+    "ক": "(-1,1)",
+    "খ": "[-2,2]",
+    "গ": "[-1.1]",
+    "ঘ": "(-2,2)"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0003",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "tan 2x এর পর্যায় কোনটি?",
+   "options": {
+    "ক": "$\\frac{\\pi}{2}$",
+    "খ": "$\\frac{3\\pi}{2}$",
+    "গ": "$\\pi$",
+    "ঘ": "2$\\pi$"
+   },
+   "answer": "ক",
+   "explanation": "tan mx এর পর্যায়কাল = $\\frac{\\pi}{m}$\ntan 2x এর পর্যায়কাল =$\\frac{\\pi}{2}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0004",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x) = $\\frac{1}{|x - 1|}$এর ডোমেন–",
+   "options": {
+    "ক": "(-∞.1)∪ (1,+∞)",
+    "খ": "(-∞,0) ∪ (0,∞)",
+    "গ": "(-∞,-1]",
+    "ঘ": "[1,+∞)"
+   },
+   "answer": "ক",
+   "explanation": "f(x) = $\\frac{1}{|x - 1|}$\nx-1≠0 বা, x≠1\nডোমেন = (-∞.1)∪ (1,+∞)",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0005",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "g(x) = $\\sqrt{225 - x^{2}}$ফাংশনটির রেঞ্জ কত?",
+   "options": {
+    "ক": "(0,15)",
+    "খ": "(0,∞)",
+    "গ": "[0,15]",
+    "ঘ": "[0,∞)"
+   },
+   "answer": "গ",
+   "explanation": "g(x) = $\\sqrt{225 - x^{2}}$ এর সর্বোচ্চ মান 15 ও সর্বনিম্ন মান= 0\nরেঞ্জ = [0,15]",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0006",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "sec$\\frac{x}{4}$এর মৌলিক পর্যায় কত?",
+   "options": {
+    "ক": "$\\frac{\\pi}{3}$",
+    "খ": "2$\\pi$",
+    "গ": "4$\\pi$",
+    "ঘ": "8$\\pi$"
+   },
+   "answer": "ঘ",
+   "explanation": "sec mx এর পর্যায়কাল = $\\frac{2\\pi}{m}$\nsec($\\frac{x}{4}$) এর পর্যায়কাল =$\\frac{2\\pi}{\\frac{1}{4}}$=8$\\pi$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0007",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "sin 2x এর পর্যায় কত?",
+   "options": {
+    "ক": "$\\frac{\\pi}{2}$",
+    "খ": "$\\pi$",
+    "গ": "2$\\pi$",
+    "ঘ": "4$\\pi$"
+   },
+   "answer": "খ",
+   "explanation": "sin mx এর পর্যায়কাল = $\\frac{2\\pi}{m}$\nsin 2x এর পর্যায়কাল =$\\frac{2\\pi}{2}$= $\\pi$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0008",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x) = x+3 হলে f(f(-3)) এর মান কত?",
+   "options": {
+    "ক": "-3",
+    "খ": "0",
+    "গ": "3",
+    "ঘ": "9"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0009",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "y=$\\sqrt{(x - 1)(x - 2)}$ফাংশনটির ডোমেন কত?",
+   "options": {
+    "ক": "x<1",
+    "খ": "x>2",
+    "গ": "1≤x≤2",
+    "ঘ": "R-(1,2)"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0010",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x) = $\\sqrt{4 - x^{2}}$এর ডোমেন কত?",
+   "options": {
+    "ক": "[0,2]",
+    "খ": "(0,2)",
+    "গ": "[-2,2]",
+    "ঘ": "(-2,2)"
+   },
+   "answer": "গ",
+   "explanation": "f(x) = $\\sqrt{4 - x^{2}}$\n$4-x^{2}≥0$ বা $x^{2}≤4$ বা -2≤x≤2\nডোমেন = [-2,2]",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0011",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x) = $x^{2}$হলে ,$f^{- 1}(169)$= কত?",
+   "options": {
+    "ক": "{13}",
+    "খ": "{-13,13}",
+    "গ": "(-13,13)",
+    "ঘ": "[-13,13]"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0012",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$g(x) = \\log _{e} (cos x)$ হলে$e^{2g(x)}$এর মান হবে–",
+   "options": {
+    "ক": "1+cos 2x",
+    "খ": "1-cos 2x",
+    "গ": "$\\frac{1}{2}$(1+cos 2x)",
+    "ঘ": "$\\frac{1}{2}$(1-cos 2x)"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0013",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "y=x+3 হলে$f^{- 1}( - 9)$এর মান কত?",
+   "options": {
+    "ক": "12",
+    "খ": "6",
+    "গ": "-6",
+    "ঘ": "-12"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0014",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x)= lnx হলে f(25) এর মান কোনটি?",
+   "options": {
+    "ক": "ln5",
+    "খ": "5ln$\\frac{1}{5}$",
+    "গ": "$\\frac{1}{5}$ln5",
+    "ঘ": "2 ln5"
+   },
+   "answer": "ঘ",
+   "explanation": "$f(x)= lnx ∴ f(25) = ln25 = ln 5^{2} = 2 ln5$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0015",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "sin 3x এর পর্যায় কত?",
+   "options": {
+    "ক": "$\\frac{2\\pi}{3}$",
+    "খ": "3$\\pi$",
+    "গ": "$\\frac{\\pi}{3}$",
+    "ঘ": "2$\\pi$"
+   },
+   "answer": "ক",
+   "explanation": "sin mx এর পর্যায়কাল = $\\frac{2\\pi}{m}$\nsin 3x এর পর্যায়কাল =$\\frac{2\\pi}{3}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0016",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f:ℝ→ ℝ এবং f(x)=$\\frac{3x + 2}{4x + 5}$ হলে$f^{- 1}(x)$ =?",
+   "options": {
+    "ক": "$\\frac{5x + 2}{4x + 3}$",
+    "খ": "$\\frac{- 5x + 2}{4x - 3}$",
+    "গ": "$\\frac{5x - 2}{4x + 3}$",
+    "ঘ": "$\\frac{5x - 2}{4x - 3}$"
+   },
+   "answer": "খ",
+   "explanation": "; মনে করি, y=$\\frac{3x + 2}{4x + 5}$\nবা, 4xy+5y=3x+2\nবা, 4xy-3x=2-5y\nবা, x=$\\frac{2 - 5y}{4y - 3}$\nবা, $f^{- 1}(x)$ = $\\frac{- 5x + 2}{4x - 3}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0017",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x)=$\\sqrt{x - 2}$ ফাংশনের ডোমেন কত?",
+   "options": {
+    "ক": "(-2,∞)",
+    "খ": "(2,∞)",
+    "গ": "[2,∞]",
+    "ঘ": "[2.∞)"
+   },
+   "answer": "ঘ",
+   "explanation": "f(x)=$\\sqrt{x - 2}$ ফাংশনের বাস্তব মান পাওয়া যাবে যদি x-2≥0 বা, x≥2 হয়ফাংশনের ডোমেন=\n[2.∞) ]",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0018",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x) = $\\frac{x - 4}{2x + 1}$এ ডোমেন কোনটি?",
+   "options": {
+    "ক": "ℝ-$\\left\\{ 4 \\right\\}$",
+    "খ": "ℝ-$\\left\\{ - \\frac{1}{2} \\right\\}$",
+    "গ": "ℝ-$\\left\\{ - 4 \\right\\}$",
+    "ঘ": "ℝ-$\\left\\{ \\frac{1}{2} \\right\\}$"
+   },
+   "answer": "খ",
+   "explanation": "f(x) = $\\frac{x - 4}{2x + 1}$ ফাংশনের বাস্তব মান পাওয়া যাবে যদি 2x+1>0 বা, x>$- \\frac{1}{2}$ হয়ফাংশনের ডোমেন=\nℝ-$\\left\\{ - \\frac{1}{2} \\right\\}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0019",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x)=$x^{2}$-5, -2≤ x ≤ 10\nt এর কোন মানের f(t-2) বৈধ হবে ?",
+   "options": {
+    "ক": "-4≤t≤8",
+    "খ": "-4<t≤8",
+    "গ": "0≤t≤10",
+    "ঘ": "0≤t≤12"
+   },
+   "answer": "ঘ",
+   "explanation": "(t-2) এর বৈধ মানের জন্য, -2 ≤t-2≤10\nবা, 0≤t≤12",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0020",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x) = $\\frac{4x - 13}{x - 5}$ফাংশনটির রেঞ্জ কত?",
+   "options": {
+    "ক": "ℝ",
+    "খ": "ℝ-{4}",
+    "গ": "ℝ-{5}",
+    "ঘ": "ℝ-$\\left\\{ \\frac{13}{4} \\right\\}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0021",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x) = $\\frac{1}{\\sqrt{8 - x}}$এর ডোমেন কোনটি?",
+   "options": {
+    "ক": "(-∞,8]",
+    "খ": "(-∞,8)",
+    "গ": "[8,∞)",
+    "ঘ": "(8,∞)"
+   },
+   "answer": "খ",
+   "explanation": "f(x) = $\\frac{1}{\\sqrt{8 - x}}$ ফাংশনের বাস্তব মান পাওয়া যাবে যদি 8-x>0 বা, x<8 হয়ফাংশনের ডোমেন=\n(-∞,8)",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0022",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোন ফাংশনটি এক-এক ও সার্বিক ?",
+   "options": {
+    "ক": "$f(x) = 2x^{2}$",
+    "খ": "f(x) = |x|",
+    "গ": "f(x) = cos x",
+    "ঘ": "f(x) = $\\frac{x + 2}{3}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0023",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x^{2} + y^{2} + 2gx + 2fy + c =$0 বৃত্তটি x অক্ষকে ছেদ করবেনা, যখন–",
+   "options": {
+    "ক": "$g^{2}>c$",
+    "খ": "$g^{2}<c$",
+    "গ": "$f^{2}> c$",
+    "ঘ": "$f^{2}<c$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0024",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x) = 2$e^{2x}$হলে f(ln2x) এর মান কোনটি?",
+   "options": {
+    "ক": "4x",
+    "খ": "$4x^{2}$",
+    "গ": "8x",
+    "ঘ": "$8x^{2}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0025",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "tan$\\frac{3x}{2}$এর মৌলিক পর্যায় কত?",
+   "options": {
+    "ক": "$\\frac{\\pi}{3}$",
+    "খ": "$\\frac{2\\pi}{3}$",
+    "গ": "$\\pi$",
+    "ঘ": "$\\frac{3\\pi}{2}$"
+   },
+   "answer": "খ",
+   "explanation": "tan mx এর পর্যায়কাল = $\\frac{\\pi}{m}$\ntan $\\frac{3x}{2}$ এর পর্যায়কাল =$\\frac{\\pi}{\\frac{3}{2}}$ =$\\frac{2\\pi}{3}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0026",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ফাংশন f(x)=$\\frac{\\sin^{- 1}(x - 3)}{\\sqrt{9 - x^{2}}}$ , ডোমেন হলো–",
+   "options": {
+    "ক": "[2,3]",
+    "খ": "[2,3)",
+    "গ": "[1,2]",
+    "ঘ": "[1,2)"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0027",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x^{2} + x^{2}y + xy^{2} = 0$একটি–",
+   "options": {
+    "ক": "ব্যক্ত ফাংশন",
+    "খ": "অব্যক্ত ফাংশন",
+    "গ": "পরামিতিক ফাংশন",
+    "ঘ": "সংযোজিত ফাংশন"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0028",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f:ℝ→ ℝ এবংf(x) =$x^{2}$+$3$ দ্বারা সংজ্ঞায়িত হলে $f^{- 1}(11)$ এর মান কোনটি ?",
+   "options": {
+    "ক": "2",
+    "খ": "2$\\sqrt{2}$",
+    "গ": "3",
+    "ঘ": "2$\\sqrt{3}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0029",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "y=cos xফাংশনের পর্যায়কাল নিচের কোনটি?",
+   "options": {
+    "ক": "$\\frac{\\pi}{2}$",
+    "খ": "$\\pi$",
+    "গ": "-$\\ \\pi$",
+    "ঘ": "2$\\pi$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0030",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x)=sin x\ni. ডোমেন=ℝ\nii. রেঞ্জ=[-1,1]\niii. লেখচিত্রy-অক্ষের সাপেক্ষে প্রতিসম নিচের কোনটি সঠিক ?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i , ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0031",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x) = $\\frac{x - 3}{x - 5}$একটি–\ni. এক-এক ফাংশন\nii. সার্বিক ফাংশন\niii.f(-5) অসংজ্ঞায়িত নিচের কোনটি সঠিক ?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i , ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0032",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x) = 3 cos x ফাংশনটির –\ni. রেঞ্জ , $R_{f}= [-3,3]$\nii.পর্যায়কাল 2$\\pi$\niii. লেখচিত্রy অক্ষের সাপেক্ষে প্রতিসম নিচের কোনটি সঠিক ?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i , ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0033",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "y= sin(nπ+$\\frac{\\pi}{6}$) এর ক্ষেত্রে–\ni.এটি পর্যায়বৃত্ত ফাংশন\nii. nজোড় হলে এর মান$\\frac{1}{2}$\niii.nবিজোড় হলে এর মান$- \\frac{1}{2}$\nনিচের কোনটি সঠিক ?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i , ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0034",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "i.সকল ফাংশনই অন্বয়\nii.সকল অন্বয়ই ফাংশন নয়\niii.g(x)=2x+1 একটি এক-এক ফাংশন নিচের কোনটি সঠিক ?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i , ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0035",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x) = cos 3xফাংশনটির –\ni.পর্যায়কাল, =$\\frac{2\\pi}{3}$\nii.রেঞ্জ [-3,3]\niii. লেখচিত্রy অক্ষের সাপেক্ষে প্রতিসম নিচের কোনটি সঠিক ?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i , ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0036",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি ফাংশনকে অনটু বা সার্বিক বলা হয় যদি– i. ডোমেন=রেঞ্জ\nii. ডোমেন= কোডোমেন\niii. কোডোমেন = রেঞ্জ নিচের কোনটি সঠিক ?",
+   "options": {
+    "ক": "i",
+    "খ": "ii",
+    "গ": "iii",
+    "ঘ": "i , ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0037",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $X,Y \\subset R$ এবং $f:X \\rightarrow Y$; যেখানে $f(x) = \\frac{2x - 3}{4x + 5}$\nf(x) এর রেঞ্জ কোনটি?",
+   "options": {
+    "ক": "R-{$- \\frac{1}{2}$}",
+    "খ": "R-{2}",
+    "গ": "R-{$\\frac{1}{2}$}",
+    "ঘ": "R-{$- \\frac{5}{4}$}"
+   },
+   "answer": "গ",
+   "explanation": "f(x) = $\\frac{2x - 3}{4x + 5}$ $; f^{-1}(x) =$ $\\frac{- 5x - 3}{4x - 2}$ ∴ f(x) এর রেঞ্জ = R-{$\\frac{1}{2}$}",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0038",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $X,Y \\subset R$ এবং $f:X \\rightarrow Y$; যেখানে $f(x) = \\frac{2x - 3}{4x + 5}$\n$\\lim_{x \\rightarrow \\alpha}{f(x)}$এর মান কত?",
+   "options": {
+    "ক": "$\\frac{1}{2}$",
+    "খ": "$\\frac{3}{5}$",
+    "গ": "$- \\frac{1}{2}$",
+    "ঘ": "$- \\frac{3}{5}$"
+   },
+   "answer": "ক",
+   "explanation": "$\\lim_{x \\rightarrow \\alpha}{f(x)}$ = $\\lim_{x \\rightarrow \\alpha}\\frac{2x - 3}{4x + 5} = \\ \\frac{2}{4} = \\frac{1}{2}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0039",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: f(x) = 3x-2, g(x) =2x+5\n(gof)(-2)=?",
+   "options": {
+    "ক": "-11",
+    "খ": "1",
+    "গ": "13",
+    "ঘ": "25"
+   },
+   "answer": "ক",
+   "explanation": "gof(-2) = g(3 x (-2) -2)=g(-8) = 2 x (-8) +5 = -11",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0040",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: f(x) = 3x-2, g(x) =2x+5\n$f^{- 1}(x)$ = ?",
+   "options": {
+    "ক": "$\\frac{1}{3}$I+2",
+    "খ": "$\\frac{1}{3}$ (x+2)",
+    "গ": "$\\frac{1}{3}$x-2",
+    "ঘ": "$\\frac{1}{3}$(x-2)"
+   },
+   "answer": "খ",
+   "explanation": "y=f(x) =3x-2\nবা,y=3x-2\nবা,x=(y+2)/3\n∴$f^{- 1}(x) = \\frac{1}{3}$ (x+2)",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0041",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $\\left\\{ \\begin{array}{r} 2x - 3,\\ x > 5 \\\\ x^{2} - 1,1 \\leq x \\leq 5 \\\\ 3x + 1,\\ x < 1 \\end{array} \\right.$\n$f\\left( 1 + sin\\frac{3\\pi}{2} \\right)$এর মান কোনটি?",
+   "options": {
+    "ক": "-3",
+    "খ": "-1",
+    "গ": "0",
+    "ঘ": "1"
+   },
+   "answer": "ঘ",
+   "explanation": "$f\\left( 1 + sin\\frac{3\\pi}{2} \\right)$ = f(1-1) =f(0) = 3 x 0 + 1=1",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0042",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $\\left\\{ \\begin{array}{r} 2x - 3,\\ x > 5 \\\\ x^{2} - 1,1 \\leq x \\leq 5 \\\\ 3x + 1,\\ x < 1 \\end{array} \\right.$\n$fof( - 1)$এর মান কোনটি?",
+   "options": {
+    "ক": "-7",
+    "খ": "-5",
+    "গ": "0",
+    "ঘ": "1"
+   },
+   "answer": "খ",
+   "explanation": "fof(-1) = f(3 x (-1) +1) =f(-2) = 3 x(-2) +1 = -5",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0043",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনটি পর্যায়ী ফাংশন ?",
+   "options": {
+    "ক": "f(x)=sin x",
+    "খ": "f(x) = tan x",
+    "গ": "f(x) =cos x",
+    "ঘ": "সবগুলো"
+   },
+   "answer": "ঘ",
+   "explanation": "কোনো সেটের প্রত্যেকটি উপাদানের ছবি ঐ একই উপাদান হলে তাকে অভেদ ফাংশন বলে।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0044",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি f(x)= হলেf(3) =?",
+   "options": {
+    "ক": "0",
+    "খ": "3",
+    "গ": "-3",
+    "ঘ": "∞"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0045",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনটি অভেদ ফাংশন ?",
+   "options": {
+    "ক": "f(x) =x",
+    "খ": "f(x)= 7",
+    "গ": "f(x)=x-1",
+    "ঘ": "$f(x) = x^{2}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0046",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি ফাংশনের বিপরীত ফাংশন কখন সম্ভব হবেযখন–",
+   "options": {
+    "ক": "এক এক হবে",
+    "খ": "সার্বিকহবে",
+    "গ": "এক-এক এবং সার্বিক",
+    "ঘ": "বহু-এক"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0047",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি ফাংশন সার্বিক হবে, যদি–",
+   "options": {
+    "ক": "ডোমেন = রেঞ্জ",
+    "খ": "ডোমেন=কোডোমেন",
+    "গ": "ডোমেন=রেঞ্জ২",
+    "ঘ": "কোডোমেন = রেঞ্জ"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0048",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x)=$\\sqrt{1 - x^{2}}$ফাংশনের ডোমেইন হলো–",
+   "options": {
+    "ক": "-1≤x≤1",
+    "খ": "-1≤x≤3",
+    "গ": "-1≤x≤0",
+    "ঘ": "0≤x≤1"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0049",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x)= $\\frac{x}{1 + x}$হলে f($\\frac{2}{3})$+ f($\\frac{3}{2})$=?",
+   "options": {
+    "ক": "$\\frac{3}{2}$",
+    "খ": "$\\frac{2}{3}$",
+    "গ": "3",
+    "ঘ": "2"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0050",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x)=$e^{x}$হলে, তার রেঞ্জ কত?",
+   "options": {
+    "ক": "{f(x) ϵ R,f(x)≠0}",
+    "খ": "$R^{-}$",
+    "গ": "$R^{+}$",
+    "ঘ": "f(x) ϵ R,f(x)≠0}"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0051",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x)=$\\frac{2x^{2} + 2x + 8}{5x + 7}$ফাংশনকে বলা হয়–",
+   "options": {
+    "ক": "সূচক",
+    "খ": "বীজগাণিতিক",
+    "গ": "বৃত্তীয়",
+    "ঘ": "অমূলদ"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0052",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি f(x)= $x^{2} + 3$এবং g(x)=$\\sqrt{x}$ হলে, f(g(x))=?",
+   "options": {
+    "ক": "x+3,x<0",
+    "খ": "x+3,x>0",
+    "গ": "$x^{2}+1$",
+    "ঘ": "$x^{2}+3x$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0053",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি f(x)= $\\sqrt{x - 1}$ হয়, তবে ফাংশনটির ডোমেইন কত?",
+   "options": {
+    "ক": "R",
+    "খ": "x≥1",
+    "গ": "R:x≥1",
+    "ঘ": "R:x≥-2"
+   },
+   "answer": "গ",
+   "explanation": "f(x)= $\\sqrt{x - 1}$ ফাংশনটি সংজ্ঞায়িত হবে যদি ও কেবল যদি x-1 ≥ 0 বা, x≥1 হয়। ফাংশনটির ডোমেইন = R:x≥1",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0054",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x)=3x+4 ফাংশন হলে এর বিপরীত ফাংশন কোনটি?",
+   "options": {
+    "ক": "$\\frac{1}{3x + 4}$",
+    "খ": "$\\frac{1}{3x}$",
+    "গ": "$\\frac{1}{3}$ (3x+4)",
+    "ঘ": "3(x-1)"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0055",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x)=lnx হলে $f^{- 1}(x)$=?",
+   "options": {
+    "ক": "$e^{-x}$",
+    "খ": "$\\frac{1}{e^{x}}$",
+    "গ": "$\\frac{1}{e^{- x}}$",
+    "ঘ": "$e^{x}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0056",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f:B→B;B=[-1,1], f(x)=sin xক্ষেত্রে কোনটি সত্য?",
+   "options": {
+    "ক": "বহু এক ফাংশন",
+    "খ": "এক এক ফাংশন",
+    "গ": "এক-এক ফাংশন নয়",
+    "ঘ": "সবগুলো"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0057",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "|x| = $f(x) = \\left\\{ \\begin{aligned} x:x \\geq 0 \\\\ x\\ : & x < 0 \\end{aligned} \\right.$ফাংশনটির $R_{f} =$?",
+   "options": {
+    "ক": "R",
+    "খ": "[0,∞)",
+    "গ": "(∞,0)",
+    "ঘ": "$R^{+}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0058",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদিA= {x:$x^{2}$- 5x+6} এবং B = {x:$x^{2}$-9,2x=4} হয়(A-B)তবে এর মান কত?",
+   "options": {
+    "ক": "{2}",
+    "খ": "{2,3}",
+    "গ": "{0}",
+    "ঘ": "{3}"
+   },
+   "answer": "খ",
+   "explanation": "$x^{2}-5x+6$ বা, $x^{2}-3x-2x+6$ বা, (x-3)(x-2)\n∴x=2 অথবা x=3, সুতরাং A= {2,3}\nআবার $x^{2}-9 =0$ বা, (x+3)(x-3) =0 ∴x=-3 অথবা x=3\nএখন 2x=4 বা, x= $\\frac{1}{2}$\nসুতরাং B= { }\nA-B= {2,3}-{ } = {2,3}",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0059",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f:N→N, f(x) = $x^{2}$ +2 এর ক্ষেত্রে কোনটি সত্য?",
+   "options": {
+    "ক": "কোনোটিই নয়",
+    "খ": "এক-এক নয়",
+    "গ": "এক এক",
+    "ঘ": "বহু এক"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0060",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x) = $e^{x}$ফাংশনটি কি ধরণের ফাংশন ?",
+   "options": {
+    "ক": "বীজগাণিতিক",
+    "খ": "বৃত্তীয়",
+    "গ": "সূচক",
+    "ঘ": "মূলদ"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0061",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "sin x এর পর্যায় কত?",
+   "options": {
+    "ক": "$\\pi$",
+    "খ": "2$\\pi$",
+    "গ": "$\\frac{\\pi}{2}$",
+    "ঘ": "$\\frac{\\pi}{4}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0062",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "cos x এর পর্যায় কত?",
+   "options": {
+    "ক": "$\\pi$",
+    "খ": "$\\frac{\\pi}{2}$",
+    "গ": "2$\\ \\pi$",
+    "ঘ": "$\\frac{\\pi}{4}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0063",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "tan x এর পর্যায় কত?",
+   "options": {
+    "ক": "$\\frac{\\pi}{4}$",
+    "খ": "2$\\pi$",
+    "গ": "$\\frac{\\pi}{6}$",
+    "ঘ": "$\\pi$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0064",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x) = sin x এর ডোমেইন কত?",
+   "options": {
+    "ক": "(-∞,∞)",
+    "খ": "(0, ∞)",
+    "গ": "[-1,1]",
+    "ঘ": "(-∞,0]"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0065",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x) = cos x এর রেঞ্জ কত?",
+   "options": {
+    "ক": "[0,1]",
+    "খ": "[-1,1]",
+    "গ": "[1,0]",
+    "ঘ": "[- ∞, ∞]"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0066",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x)=cosec x এর ডোমেন কত?",
+   "options": {
+    "ক": "R-{(2n+1)$\\frac{\\pi}{2}$}",
+    "খ": "R-{nπ:n∈N}",
+    "গ": "R-(-1,1)",
+    "ঘ": "R"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0067",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x) = cot x এর ডোমেন কত?",
+   "options": {
+    "ক": "R",
+    "খ": "$R-\\{n\\pi : n \\in N\\}$",
+    "গ": "$R-\\{\\frac{n\\pi}{2}\\}$",
+    "ঘ": "$R-\\{n\\pi\\}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0068",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x)=tan x এর ডোমেন কত?",
+   "options": {
+    "ক": "R-{(n-1)$\\frac{\\pi}{2}$}",
+    "খ": "R-{nπ:n∈N}",
+    "গ": "R-{(2n+1)$\\frac{\\pi}{2}$: n∈N}",
+    "ঘ": "R- {nπ}"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0069",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x)= $x^{2}$-5x +4 হলে f(-2)=?",
+   "options": {
+    "ক": "18",
+    "খ": "15",
+    "গ": "16",
+    "ঘ": "20"
+   },
+   "answer": "ক",
+   "explanation": "f(x)= 5$x^{2} -5x +4 ; f(-2) = (-2)^{2} -5 x (-2) +4 = 4+10+4=18$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0070",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x)=$\\sqrt{x}$ , g(x) = $x^{2}$ হলে g(x) x f(x)=?",
+   "options": {
+    "ক": "$x^{5/2}$",
+    "খ": "$x^{3/2}$",
+    "গ": "$x^{7/2}$",
+    "ঘ": "x"
+   },
+   "answer": "ক",
+   "explanation": "g(x) x f(x) = $\\sqrt{x}$ $x x^{2} =x^{1/2} x x^{2}=x ^{2+1/2} = x^{5/2}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0071",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x) = ${(1 - x)}^{- 1}$ হলেf(f(x))=?",
+   "options": {
+    "ক": "$\\frac{x}{x + 1}$",
+    "খ": "$\\frac{x + 1}{2x}$",
+    "গ": "$\\frac{x}{2(x + 1)}$",
+    "ঘ": "$\\frac{x - 1}{x}$"
+   },
+   "answer": "ঘ",
+   "explanation": "$f(f(x)) = f((1-x)^{-1}) = \\frac{1}{\\left( 1 - \\frac{1}{1 - x} \\right)}$ =$\\frac{1}{\\frac{1 - x - 1}{1 - x}}$ = $\\frac{1 - x}{- x}$ =$\\frac{x - 1}{x}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0072",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x)=$\\frac{x^{2} - 9}{x - 3}$ ফাংশনটির ডোমেন কত?",
+   "options": {
+    "ক": "R-{6}",
+    "খ": "R",
+    "গ": "R-{3}",
+    "ঘ": "$R^{+}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0073",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x) = $x^{2} - 2|x|$ফাংশন হলে f(-4)=?",
+   "options": {
+    "ক": "3",
+    "খ": "5",
+    "গ": "8",
+    "ঘ": "10"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0074",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(y) = $\\frac{1 + y^{2} + y^{3}}{y^{2}}$হলে এর সমান কোনটি?",
+   "options": {
+    "ক": "f$\\left( \\frac{1}{x} \\right)$",
+    "খ": "$f(x^{2})$",
+    "গ": "$f(x^{-2})$",
+    "ঘ": "$f(x^{3})$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0075",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x) = $x^{2}$হলে$\\frac{f(x - h) - f(x)}{h}$=?",
+   "options": {
+    "ক": "2x+h",
+    "খ": "$\\frac{2x}{h}$",
+    "গ": "2x-h",
+    "ঘ": "$\\frac{h}{2x}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0076",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x) = $x^{2}$এবংg(x) = $x^{3}$+1 ফাংশন হলে fog=?",
+   "options": {
+    "ক": "$x^{6} +1$",
+    "খ": "$x^{6}+2x^{3}$",
+    "গ": "$x^{6}+2x^{3}+1$",
+    "ঘ": "$x^{6}-2x^{3}+1$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0077",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x) = $x^{2}$এবংg(x) = $x^{3}$ + 1ফাংশনদ্বয়ের সংযোজিত ফাংশন gof = ?",
+   "options": {
+    "ক": "$x^{6} +1$",
+    "খ": "$x^{6}+2x^{3}-1$",
+    "গ": "$x^{6}+2x^{3}+1$",
+    "ঘ": "$x^{6}-1$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0078",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x) = $x^{3}$+ 7 হলে$f^{- 1}(x)$=?",
+   "options": {
+    "ক": "$\\sqrt[3]{x - 7}$",
+    "খ": "$\\frac{1}{3}$(x-7)",
+    "গ": "$(x-7)^{3}$",
+    "ঘ": "$\\frac{1}{\\sqrt{x - 7}}$"
+   },
+   "answer": "ক",
+   "explanation": "ধরি, $y = f(x) = x^{3}+7$\nবা,$y=x^{3}+7$\nবা,$y-7= x^{3}$\nবা,x= $\\sqrt[3]{y - 7}$ ;\n$∴f^{-1}(x) =$ $\\sqrt[3]{x - 7}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0079",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x) = $x^{2} + 1$হলে$f^{- 1}\\lbrack 10,26\\rbrack$ =?",
+   "options": {
+    "ক": "[-5,-3] ∪ [5,10]",
+    "খ": "[-5,-3] ∪ [3,5]",
+    "গ": "[±5, ±6]",
+    "ঘ": "অবাস্তব"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0080",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x) = $x^{2}$+1 হলে$f^{- 1}\\lbrack 5,37\\rbrack$=?",
+   "options": {
+    "ক": "[-6,-2] ∪ [2,6]",
+    "খ": "[±5, ±6]",
+    "গ": "অবাস্তব",
+    "ঘ": "[±4, ±8]"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0081",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x)=$x^{2}$এর রেঞ্জ কত?",
+   "options": {
+    "ক": "$R^{-}$",
+    "খ": "$R^{+}$",
+    "গ": "R-{1}",
+    "ঘ": "R-{2,-4}"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0082",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x) = $\\frac{x^{2} - 9}{x - 3}$ ফাংশনটির রেঞ্জ কত?",
+   "options": {
+    "ক": "R-{2}",
+    "খ": "R",
+    "গ": "R- {-3}",
+    "ঘ": "R-{6}"
+   },
+   "answer": "ঘ",
+   "explanation": "x=3 এর জন্য f(x) সংজ্ঞায়িত নয়।\n$\\frac{x^{2} - 9}{x - 3}$ = $\\frac{(x - 3)(x + 3)}{(x - 3)}$\nx =3 হলে f(x) = 3+3=6\nফাংশনটির কোনো ছবি 6 হতে পারে না।অতএব , ফাংশনটির রেঞ্জ =\nR-{6}",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0083",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x) = $\\frac{6x}{(x - 4)(x + 2)}$ফাংশনের ডোমেন কত?",
+   "options": {
+    "ক": "R",
+    "খ": "$R^{-}$",
+    "গ": "R-{-2,4}",
+    "ঘ": "R- {2,-4}"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0084",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x)=ln(sin x) এবং φ(x)=ln (cos x)হলে, $e^{2f(x)} + e^{2\\varphi(x)}$=?",
+   "options": {
+    "ক": "– 1",
+    "খ": "$e^{x}$",
+    "গ": "1",
+    "ঘ": "2"
+   },
+   "answer": "গ",
+   "explanation": "$e ^{2f(x)} + e ^{2φ(x)} = e ^{2ln(sin x)} + e ^{2ln(cos x)}=sin^{2}x + cos^{2}x =1$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0085",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x)=a.$\\frac{x - b}{a - b}$ + b.$\\frac{x - a}{b - a}$ হয়,তবে f(a)+ f(b)=?",
+   "options": {
+    "ক": "f($\\frac{a}{b}$)",
+    "খ": "f(ab)",
+    "গ": "f(a+b)",
+    "ঘ": "f(a-b)"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0086",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x) = $\\sqrt{2x + 3}$ফাংশনটির ডোমেন কত?",
+   "options": {
+    "ক": "f(x) ≥0",
+    "খ": "x ≥ $- \\frac{3}{2}$",
+    "গ": "$R_{+}$",
+    "ঘ": "R"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0087",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x)=$\\sqrt{a^{2} - x^{2}}$ ফাংশনটির ডোমেন কত?",
+   "options": {
+    "ক": "-a≤x ≤a",
+    "খ": "0≤f(x) ≤a",
+    "গ": "0≤f(x) ≥ a",
+    "ঘ": "- $\\frac{a}{2}$≤x ≤$\\frac{a}{2}$"
+   },
+   "answer": "ক",
+   "explanation": "ফাংশনটি সংজ্ঞায়িত হবে যদি $a^{2}-x^{2}≥ 0$ বা, $x^{2}≤a^{2}∴x≤±a$\nফাংশনটির ডোমেন = -a≤x ≤a",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0088",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x)=1+$x^{2}$ফাংশনটির রেঞ্জ কত?",
+   "options": {
+    "ক": "f(x)≤1",
+    "খ": "f(x)≥4",
+    "গ": "0≤f(x) ≤1",
+    "ঘ": "f(x) ≤ 4"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0089",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x)=$\\frac{x - 1}{2x + 3}$ফাংশনটির রেঞ্জ কত?",
+   "options": {
+    "ক": "R- {- $\\frac{1}{2}$}",
+    "খ": "R-{$\\frac{1}{2}$}",
+    "গ": "R- {- $\\frac{3}{2}$}",
+    "ঘ": "R-{2}"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0090",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x) = $\\frac{x - 1}{2x + 3}$ফাংশনটির f(1)=?",
+   "options": {
+    "ক": "0",
+    "খ": "1",
+    "গ": "2",
+    "ঘ": "3"
+   },
+   "answer": "ক",
+   "explanation": "f(1) = $\\frac{1 - 1}{2\\ x\\ 1 + 3}$ = 0",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0091",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x) = $\\frac{x^{n} - a^{n}}{x - a}$ফাংশন যার রেঞ্জ$= R – {na^{n-1}};$ যেখানেn (ন্যূনতম)=?",
+   "options": {
+    "ক": "-1",
+    "খ": "0",
+    "গ": "1",
+    "ঘ": "2"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0092",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ফাংশন সার্বিক হওয়ার শর্ত কি?",
+   "options": {
+    "ক": "রেঞ্জ ≠কোডোমেন",
+    "খ": "রেঞ্জ = কোডোমেন / ৩",
+    "গ": "রেঞ্জ / কোডোমেন = ২",
+    "ঘ": "রেঞ্জ = কোডোমেন"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0093",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x)= $\\frac{ax + b}{cx + d}$ হলে$f^{- 1}(x)$ = ?",
+   "options": {
+    "ক": "$\\frac{dx + b}{cx - a}$",
+    "খ": "$\\frac{dx - b}{cx + a}$",
+    "গ": "$\\frac{- dx - b}{cx - a}$",
+    "ঘ": "$\\frac{- dx + b}{cx - a}$"
+   },
+   "answer": "ঘ",
+   "explanation": "ধরি, y= $\\frac{ax + b}{cx + d}$\nবা, cxy+dy=ax+b\nবা, cxy –ax = b-dy\nবা, x= $\\frac{b - dy}{cy - a}$ ;\n$f^{- 1}(x)$ =$\\frac{- dx + b}{cx - a}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0094",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x) = $\\frac{3x + 5}{2x + 7}$হলে$f^{- 1}(x)$=?",
+   "options": {
+    "ক": "$\\frac{7x + 5}{2x + 3}$",
+    "খ": "$\\frac{- 7x + 5}{2x - 3}$",
+    "গ": "$\\frac{- 7x - 5}{2x + 3}$",
+    "ঘ": "$\\frac{- 7x + 5}{2x + 3}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0095",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x) = 2x-3 হলে ,$f^{- 1}(x)$=?",
+   "options": {
+    "ক": "$\\frac{x - 3}{2}$",
+    "খ": "$\\frac{x - 3}{3}$",
+    "গ": "$\\frac{x + 3}{2}$",
+    "ঘ": "$\\frac{x + 3}{3}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0096",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x) = $\\frac{x - 2}{x - 3}$হলে$f^{- 1}(x)$=?",
+   "options": {
+    "ক": "$\\frac{3x - 2}{x - 3}$",
+    "খ": "$\\frac{3x + 2}{x - 1}$",
+    "গ": "$\\frac{3x - 2}{x + 1}$",
+    "ঘ": "$\\frac{3x + 2}{x + 1}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0097",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x) = sinx, g(x) = $x^{2}$হলে, f(g($\\frac{\\sqrt{\\pi}}{2}$))=?",
+   "options": {
+    "ক": "$\\frac{1}{\\sqrt{2}}$",
+    "খ": "$\\frac{\\sqrt{3}}{2}$",
+    "গ": "$\\frac{1}{2}$",
+    "ঘ": "1"
+   },
+   "answer": "ক",
+   "explanation": "f(g($\\frac{\\sqrt{\\pi}}{2}$))=f(${(\\frac{\\sqrt{\\pi}}{2})}^{2})$ =f($\\frac{\\pi}{2}$)=1",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0098",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x)=$x^{2} + 4$, g(x) = 2x -1 হলে, g(f(x))=?",
+   "options": {
+    "ক": "2$x^{2}$-7",
+    "খ": "2$x^{2}$+7",
+    "গ": "7$x^{2}$+2",
+    "ঘ": "9$x^{2}$+2"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0099",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x)=$\\frac{4x - 7}{2x - 4}$হলে, $f^{- 1}(x)$=?",
+   "options": {
+    "ক": "f(x)",
+    "খ": "f($\\frac{1}{x}$)",
+    "গ": "f($x^{2}$)",
+    "ঘ": "f($x^{3}$)"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0100",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "2 cos $\\frac{\\theta}{2}$ফাংশনের মৌলিক পর্যায় কত?",
+   "options": {
+    "ক": "$\\frac{2\\pi}{2}$",
+    "খ": "6$\\pi$",
+    "গ": "$\\pi$",
+    "ঘ": "4$\\pi$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

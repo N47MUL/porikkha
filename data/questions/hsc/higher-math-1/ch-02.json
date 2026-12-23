@@ -1324,6 +1324,2506 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0001",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\widehat{i}$+$\\widehat{j}$-$\\widehat{k}$,$\\widehat{i}$-$\\widehat{j}$+$\\widehat{k}$এবং -$\\widehat{i}$+$\\widehat{j}$-a$\\widehat{k}$ ভেক্টর তিনটি একই সমতলে অবস্থিত হলে ধ্রুবক a এর মান কত?",
+   "options": {
+    "ক": "-2",
+    "খ": "-1",
+    "গ": "0",
+    "ঘ": "2"
+   },
+   "answer": "খ",
+   "explanation": "ভেক্টর তিনটি একই সমতলে অবস্থিত হওয়ার শর্ত $\\left| \\begin{matrix} 1 & 1 & - 1 \\\\ 1 & - 1 & 1 \\\\ - 1 & 1 & a \\end{matrix} \\right|$ = 0\nবা,1(– a – 1) -1(a+1)-1(1-1)=0\nবা, - a -1 –a – 1 -0 =0\nবা, -a – 1 –a – 1 -0 =0 বা, - 2a -2=0 ;a=-1",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0002",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি $\\overrightarrow{A}$=$2\\widehat{i}$+$4\\widehat{j}$+$5\\widehat{k}$ এবং $\\overrightarrow{B}$=$\\widehat{i}$-$\\widehat{\\lambda j}$+$10\\widehat{k}$ ভেক্টরদ্বয় পরস্পর লম্ব হয় তবে $\\lambda$ এর মান কত?",
+   "options": {
+    "ক": "-13",
+    "খ": "-12",
+    "গ": "12",
+    "ঘ": "13"
+   },
+   "answer": "ঘ",
+   "explanation": "$\\overrightarrow{A}$. $\\overrightarrow{B}$ = 0 বা, 2.1-4f+5.10=0 বা, 4f-52=0 বা, f=13",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0003",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\overrightarrow{a}$=$2\\widehat{i}$+$4\\widehat{j}$+$5\\widehat{k}$ ভেক্টরটি দ্বারা x-অক্ষের সাথে উৎপন্ন কোণের পরিমাণ -",
+   "options": {
+    "ক": "-$\\cos^{- 1}\\frac{5}{\\sqrt{38}}$",
+    "খ": "$\\cos^{- 1}\\frac{5}{\\sqrt{38}}$",
+    "গ": "$\\cos^{- 1}\\frac{2}{\\sqrt{38}}$",
+    "ঘ": "$\\cos^{- 1}\\frac{3}{\\sqrt{38}}$"
+   },
+   "answer": "খ",
+   "explanation": "$x\\widehat{i}$+$y\\widehat{j}$+$z\\widehat{k}$ ভেক্টরটি x অক্ষের সাথে উৎপন্ন কোণ= $\\cos^{- 1}\\frac{z}{\\sqrt{x^{2} + y^{2} + z^{2}}}$\n$\\overrightarrow{a}$=$2\\widehat{i}$+$4\\widehat{j}$+$5\\widehat{k}$দ্বারা x- অক্ষের সাথে উৎপন্ন কোণ =$\\cos^{- 1}\\frac{5}{\\sqrt{2^{2} + 4^{2} + 5^{2}}}$= $\\cos^{- 1}\\frac{5}{\\sqrt{38}}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0004",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\overrightarrow{P}$=$3\\widehat{i}$+$2\\widehat{j}$-$2\\widehat{k}$ এবং $\\overrightarrow{Q}$=-$\\widehat{i}$-$\\widehat{j}$-$6\\widehat{k}$হলে, $\\overrightarrow{P}$ ও $\\overrightarrow{Q}$এর লব্ধি ভেক্টর কোনটি ?",
+   "options": {
+    "ক": "- $\\ 2\\widehat{i}$+$3\\widehat{j}$+$4\\widehat{k}$",
+    "খ": "$\\ 2\\widehat{i}$+$3\\widehat{j}$-$8\\widehat{k}$",
+    "গ": "$\\ 4\\widehat{i}$+$\\widehat{j}$+$4\\widehat{k}$",
+    "ঘ": "$\\ 4\\widehat{i}$+$\\widehat{j}$-$4\\widehat{k}$"
+   },
+   "answer": "খ",
+   "explanation": "$\\overrightarrow{P}$ও$\\overrightarrow{Q}$ এর লব্ধি = $\\overrightarrow{P}$+$\\overrightarrow{Q}$=$3\\widehat{i}$+$2\\widehat{j}$-$2\\widehat{k}$=-$\\widehat{i}$-$\\widehat{j}$-$6\\widehat{k}$=$2\\widehat{i}$+$3\\widehat{j}$-$8\\widehat{k}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0005",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\widehat{i}$+$\\widehat{\\lambda j}$+$2\\widehat{k}$ এবং $2\\widehat{i}$-$\\widehat{j}$+$10\\widehat{k}$ ভেক্টরদ্বয় পরস্পর লম্ব হলে, $\\lambda$ এর মান কোনটি ?",
+   "options": {
+    "ক": "-6",
+    "খ": "-2",
+    "গ": "0",
+    "ঘ": "2"
+   },
+   "answer": "ঘ",
+   "explanation": "1.2+$\\lambda$ - 4 =0 বা,$\\ \\lambda = 2$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0006",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\overrightarrow{P}$ = $\\sqrt{2}\\widehat{i}$ + α$\\widehat{j}$এবং$\\overrightarrow{Q}$ = $\\widehat{i}$ + $\\sqrt{2}\\widehat{j}$ ভেক্টরদ্বয় পরস্পর সমান্তরাল হলে, এর মান কত হবে ?",
+   "options": {
+    "ক": "-2",
+    "খ": "-1",
+    "গ": "$\\sqrt{2}$",
+    "ঘ": "2"
+   },
+   "answer": "ঘ",
+   "explanation": "$\\overrightarrow{P}$ = $\\sqrt{2}\\widehat{i}$ + α$\\widehat{j}$এবং$\\overrightarrow{Q}$ = $\\widehat{i}$ + $\\sqrt{2}\\widehat{j}$ $\\overrightarrow{P}$ ||$\\overrightarrow{Q}$ হলে $\\frac{\\sqrt{2}}{1} = \\frac{\\alpha}{\\sqrt{2}}$বা,$\\ \\alpha = 2$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0007",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "Q(2,3,-1) এবং P(4,-3,2) হলে, |$\\overrightarrow{PQ}$|=কত?",
+   "options": {
+    "ক": "5",
+    "খ": "6",
+    "গ": "7",
+    "ঘ": "10"
+   },
+   "answer": "গ",
+   "explanation": "|$\\overrightarrow{PQ}$|=$\\sqrt{{(2 - 4)}^{2} + {(3 + 3)}^{2} + {( - 1 - 2)}^{2}}$=$\\sqrt{4 + 36 + 9} = 7$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0008",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$3\\widehat{i}$+$2\\widehat{j}$-$a\\widehat{k}$ এবং $4\\widehat{i}$-$3\\widehat{j}$+$\\widehat{k}$ ভেক্টরদ্বয় পরস্পর লম্ব হলে, এর মান কত?",
+   "options": {
+    "ক": "-6",
+    "খ": "1",
+    "গ": "6",
+    "ঘ": "12"
+   },
+   "answer": "ক",
+   "explanation": "3.4+2.(-3)+(-a).1=0 বা, 12-6+a=0 বা, a=-6",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0009",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\underline{a}$=$\\widehat{i}$+$2\\widehat{j}$-$\\widehat{k}$এবং $\\underline{b}$=-$\\widehat{i}$+$\\widehat{j}$-$\\lambda\\widehat{k}$ভেক্টরদ্বয় পরস্পর লম্ব হলে, এর মান নিচের কোনটি?",
+   "options": {
+    "ক": "-3",
+    "খ": "-1",
+    "গ": "1",
+    "ঘ": "3"
+   },
+   "answer": "খ",
+   "explanation": "$\\underline{a}.\\underline{b} = 0$\nবা, 1.1+2.1 + (-$\\lambda$).(-1) =0 বা,$- 1 + 2 - \\lambda = 0$ বা, $\\lambda = 1$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0010",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\underline{A}$=2$\\widehat{i}$+$\\widehat{j}$+$\\widehat{k}$,$\\underline{B}$=$\\widehat{i}$-$\\widehat{j}$+2$\\widehat{k}$ হলে $\\underline{A}$ এর উপর $\\underline{B}$ লম্ব অভিক্ষেপ কত?",
+   "options": {
+    "ক": "$\\sqrt{\\frac{3}{2}}$",
+    "খ": "$\\frac{3}{2}$",
+    "গ": "$\\frac{1}{\\sqrt{6}}$",
+    "ঘ": "$\\sqrt{6}$"
+   },
+   "answer": "ক",
+   "explanation": "$\\underline{A}$ এর উপর $\\underline{B}$ লম্ব অভিক্ষেপ Bcosθ =$\\frac{\\overrightarrow{A}.\\overrightarrow{B}}{|A|}$ = $\\frac{\\left( 2\\widehat{i} + \\widehat{j} + \\widehat{k} \\right).(\\widehat{i} - \\widehat{j} + 2\\widehat{k}\\ )}{\\sqrt{2^{2} + 1 + 1}}$=$\\frac{2 - 1 + 2}{\\sqrt{4 + 1 + 1}}$= $\\frac{3}{\\sqrt{6}}$=$\\sqrt{\\frac{3}{2}}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0011",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "-2$\\widehat{i}$+$2\\widehat{j}$-$\\widehat{k}$ ভেক্টরটি y-অক্ষের সাথে যে কোণ উৎপন্ন করে তার মান–",
+   "options": {
+    "ক": "${cos}^{- 1}\\left( - \\frac{2}{3} \\right)$",
+    "খ": "$\\cos^{- 1}\\left( - \\frac{1}{3} \\right)$",
+    "গ": "$\\cos^{- 1}(\\frac{2}{3})$",
+    "ঘ": "$\\cos^{- 1}( - 1)$"
+   },
+   "answer": "গ",
+   "explanation": "y-অক্ষ বরাবর একক ভেক্টর $\\widehat{j}$ হলে, ধরি, -2$\\widehat{i}$+$2\\widehat{j}$-$\\widehat{k}$ ভেক্টরটি y-অক্ষের সাথে θ কোণ উৎপন্ন করে। θ =$\\cos^{- 1}\\frac{\\left( - 2\\widehat{i} + 2\\widehat{j} - \\widehat{k}\\ \\right).\\widehat{j}}{\\sqrt{{( - 2)}^{2} + 2^{1} + 1^{2}}}$= $\\cos^{- 1}$ $\\left( \\frac{2}{\\sqrt{4 + 4 + 1}} \\right)$ = $\\cos^{- 1}(\\frac{2}{3})$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0012",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\overrightarrow{A}$=$2\\widehat{i}$-$\\widehat{j}$-$\\widehat{k}$ভেক্টরের ওপর$\\overrightarrow{B}$=$\\widehat{i}$+$2\\widehat{j}$+$\\widehat{k}$ ভেক্টরের অভিক্ষেপ কত?",
+   "options": {
+    "ক": "- $\\frac{1}{6}$",
+    "খ": "$\\frac{1}{\\sqrt{6}}$",
+    "গ": "$\\frac{1}{6}$",
+    "ঘ": "$\\ - \\frac{1}{\\sqrt{6}}$"
+   },
+   "answer": "ঘ",
+   "explanation": "$\\overrightarrow{A}$এর উপর $\\overrightarrow{B}$এর লম্ব অভিক্ষেপ Bcosθ =$\\frac{\\overrightarrow{A}.\\overrightarrow{B}}{|A|}$ = $\\frac{\\left( 2\\widehat{i} - \\widehat{j} - \\widehat{k} \\right).(\\widehat{i} + 2\\widehat{j} + \\widehat{k}\\ )}{\\sqrt{2^{2} + 4^{2} + 1^{2}}}$=$\\frac{2 - 2 + 1}{\\sqrt{6}}$= $\\frac{1}{\\sqrt{6}}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0013",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\overrightarrow{a}$=$2\\widehat{i}$+$4\\widehat{j}$-$\\widehat{k}$ভেক্টরের দিক বরাবর $\\overrightarrow{b}$=$\\widehat{i}$+$\\widehat{j}$+$3\\widehat{k}$ এর অংশক কত?",
+   "options": {
+    "ক": "$\\frac{3}{21}\\widehat{a}$",
+    "খ": "-$\\frac{3}{21}\\widehat{a}$",
+    "গ": "-$\\frac{3}{\\sqrt{21}}\\widehat{a}$",
+    "ঘ": "$\\frac{3}{\\sqrt{21}}\\widehat{a}$"
+   },
+   "answer": "ঘ",
+   "explanation": "$\\overrightarrow{a}$ ভেক্টরের দিক বরাবর $\\overrightarrow{b}$ এর অংশক = $\\frac{|\\overrightarrow{a}.\\overrightarrow{b}|}{|\\overrightarrow{a}|}\\widehat{a}$=$\\frac{\\left( 2\\widehat{i} + 4\\widehat{j} - \\widehat{k} \\right).(\\widehat{i} + \\widehat{j} + 3\\widehat{k}\\ )}{\\sqrt{2^{2} + 4^{2} + {( - 1)}^{2}}}\\widehat{a}$ = $\\frac{2 + 4 - 3}{\\sqrt{4 + 16 + 1}}$ $\\widehat{a}$= $\\frac{3}{\\sqrt{21}}\\widehat{a}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0014",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "-2$\\widehat{i}$+$2\\widehat{j}$-$\\widehat{k}$ ভেক্টরটি Z-অক্ষের সাথে যে কোণ উৎপন্ন করে তার মান–",
+   "options": {
+    "ক": "$\\cos^{- 1}\\left( - \\frac{2}{3} \\right)$",
+    "খ": "$\\cos^{- 1}\\left( - \\frac{2}{9} \\right)$",
+    "গ": "$\\cos^{- 1}(\\frac{2}{3})$",
+    "ঘ": "$\\cos^{- 1}( - \\frac{2}{\\sqrt{3}})$"
+   },
+   "answer": "গ",
+   "explanation": "Z-অক্ষের সাথে উৎপন্ন কোণ θ =$\\cos^{- 1}\\frac{\\left( - 2\\widehat{i} + 2\\widehat{j} - \\widehat{k} \\right).\\widehat{k}}{\\sqrt{{( - 2)}^{2} + 2^{1} + {( - 1)}^{2}}}$ =$\\cos^{- 1}$ $\\frac{2}{\\sqrt{4 + 4 + 1}}$=$\\cos^{- 1}\\frac{2}{\\sqrt{9}}$=$\\cos^{- 1}(\\frac{2}{3})$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0015",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\overrightarrow{a}$=$\\widehat{i}$+$\\widehat{k}$,$\\overrightarrow{b}$=$3\\widehat{j}$-$2\\widehat{k}$ হলে $\\overrightarrow{a}$.$\\overrightarrow{b}$ এর মান কত ?",
+   "options": {
+    "ক": "-$2$",
+    "খ": "$\\ 2$",
+    "গ": "$\\ 4$",
+    "ঘ": "$\\ 8$"
+   },
+   "answer": "ক",
+   "explanation": "$\\overrightarrow{a}$.$\\overrightarrow{b}$=($\\widehat{i}$+$\\widehat{k}$).($\\ 3\\widehat{j}$-$2\\widehat{k}$)= 0+0-2=-2",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0016",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\overrightarrow{a}$=$\\frac{1}{2}\\widehat{i}$+$\\frac{1}{3}\\widehat{j}$+$\\widehat{k}$ এর মান কোনটি ?",
+   "options": {
+    "ক": "$\\frac{7}{6}$",
+    "খ": "$\\frac{49}{36}$",
+    "গ": "$\\frac{11}{6}$",
+    "ঘ": "$\\sqrt{\\frac{11}{6}}$"
+   },
+   "answer": "ক",
+   "explanation": "$\\frac{1}{2}\\widehat{i}$+$\\frac{1}{3}\\widehat{j}$+$\\widehat{k}$ এর মান =$\\sqrt{{(\\frac{1}{2})}^{2} + {(\\frac{1}{3})}^{2} + 1^{2}}$=$\\sqrt{\\frac{1}{4} + \\frac{1}{9} + 1}$=$\\sqrt{\\frac{9 + 4 + 36}{36}}$=$\\frac{7}{6}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0017",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\widehat{i}$-$\\widehat{j}$+$\\widehat{k}$ বরাবর একক ভেক্টর কোনটি ?",
+   "options": {
+    "ক": "$\\frac{\\widehat{i} + \\widehat{j} + \\widehat{k}}{\\sqrt{3}}$",
+    "খ": "$\\frac{\\widehat{i} - \\widehat{j} + \\widehat{k}}{3}$",
+    "গ": "$\\widehat{i}$-$\\widehat{j}$+$\\widehat{k}$",
+    "ঘ": "$\\frac{\\widehat{i} - \\widehat{j} + \\widehat{k}}{\\sqrt{3}}$"
+   },
+   "answer": "ঘ",
+   "explanation": "$\\widehat{i}$-$\\widehat{j}$+$\\widehat{k}$ বরাবর একক ভেক্টর = $\\frac{\\widehat{i} - \\widehat{j} + \\widehat{k}}{\\sqrt{1 + 1 + 1}}$=$\\frac{\\widehat{i} - \\widehat{j} + \\widehat{k}}{\\sqrt{3}}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0018",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\overrightarrow{A}$ও $\\overrightarrow{B}$ উভয়ের উপর লম্ব ভেক্টর কোনটি ?",
+   "options": {
+    "ক": "$\\overrightarrow{A} + \\overrightarrow{B}$",
+    "খ": "$\\frac{\\overrightarrow{A} + \\overrightarrow{B}}{|\\overrightarrow{A} + \\overrightarrow{B}|}$",
+    "গ": "$\\overrightarrow{A}\\ x\\ \\overrightarrow{B}$",
+    "ঘ": "$\\frac{\\overrightarrow{A}\\ x\\ \\overrightarrow{B}}{|\\overrightarrow{A}\\ x\\ \\overrightarrow{B}|}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0019",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\underline{a}$=2$\\widehat{i}$+$\\widehat{j}$+$\\widehat{k}$ এবং $\\underline{b}$=$\\widehat{i}$-$\\widehat{j}$+2$\\widehat{k}$ হলে $\\underline{b}$এর উপর $\\underline{a}$ এর অভিক্ষেপ কত ?",
+   "options": {
+    "ক": "$\\frac{8}{3}$",
+    "খ": "$\\frac{8}{7}$",
+    "গ": "$\\frac{20}{3}$",
+    "ঘ": "$\\frac{20}{7}$"
+   },
+   "answer": "খ",
+   "explanation": "$\\underline{b}$এর উপর $\\underline{a}$ এর অভিক্ষেপ =$\\frac{\\underline{a.\\underline{b}}}{|\\underline{b}|}$=$\\frac{\\left( 2\\widehat{i} + \\widehat{j} + \\widehat{k} \\right).(\\widehat{i} - \\widehat{j} + 2\\widehat{k})}{\\sqrt{2^{2} + 1^{2} + 1^{2}}}$=$\\frac{1 - 6 + 12}{\\sqrt{4 + 9 + 36}}$ = $\\frac{8}{7}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0020",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\overrightarrow{A}$=$\\widehat{i}$-$\\widehat{j}$+$\\widehat{k}$এবং $\\overrightarrow{B}$=-$3\\widehat{i}$+$2\\widehat{j}$+$\\widehat{k}$ হলে তাদের অন্তর্গত কোণ কোনটি ?",
+   "options": {
+    "ক": "$\\cos^{- 1}\\left( - \\frac{6}{\\sqrt{42}} \\right)$",
+    "খ": "$\\cos^{- 1}\\left( \\frac{6}{\\sqrt{42}} \\right)$",
+    "গ": "$\\cos^{- 1}\\left( \\frac{4}{\\sqrt{42}} \\right)$",
+    "ঘ": "$\\cos^{- 1}\\left( - \\frac{4}{\\sqrt{42}} \\right)$"
+   },
+   "answer": "ঘ",
+   "explanation": "$\\overrightarrow{A}$ ও $\\overrightarrow{B}$ এর অন্তর্গত কোণ =$\\cos^{- 1}\\frac{\\overrightarrow{A}\\ .\\ \\overrightarrow{B}}{AB}$=$\\cos^{- 1}\\left( \\frac{- 3 - 2 + 1}{\\sqrt{3}x\\sqrt{14}} \\right)$ = $\\cos^{- 1}\\left( - \\frac{4}{\\sqrt{42}} \\right)$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0021",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "a এর মান কত হলে 2$\\widehat{i}$-$3\\widehat{j}$+$a\\widehat{k}$, 3$\\widehat{i}$+$4\\widehat{j}$+$3\\widehat{k}$ পরস্পর লম্ব হবে?",
+   "options": {
+    "ক": "-6",
+    "খ": "2",
+    "গ": "-2",
+    "ঘ": "6"
+   },
+   "answer": "ক",
+   "explanation": "ভেক্টরদ্বয় পরস্পর লম্ব হবে যদি,(2$\\widehat{i}$-$3\\widehat{j}$+$a\\widehat{k}$).( 3$\\widehat{i}$+$4\\widehat{j}$+$3\\widehat{k}$) = 0\nবা, 6+12+3a=0\nবা, a=-6",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0022",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\overrightarrow{OA}$=$\\underline{a}$ ,$\\overrightarrow{OB}$=$\\underline{b}$ হলে $\\overrightarrow{BA}$ কত?",
+   "options": {
+    "ক": "$\\underline{a}$ - $\\underline{b}$",
+    "খ": "$\\underline{a}$ + $\\underline{b}$",
+    "গ": "$\\underline{b}$ + $\\underline{a}$",
+    "ঘ": "$\\underline{b}$ - $\\underline{a}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0023",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\overrightarrow{A}$=$\\widehat{i}$+$2\\widehat{j}$-$3\\widehat{k}$ , $\\overrightarrow{B}$=$3\\widehat{i}$-$\\widehat{j}$+$2\\widehat{k}$ হলে $\\overrightarrow{A}$+$\\overrightarrow{B}$ও $\\overrightarrow{A}$-$\\overrightarrow{B}$এর মধ্যবর্তী কোণ –",
+   "options": {
+    "ক": "$60^{{^\\circ}}$",
+    "খ": "$90^{{^\\circ}}$",
+    "গ": "$30^{{^\\circ}}$",
+    "ঘ": "$120^{{^\\circ}}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0024",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি সামান্তরিকের দুইটি সন্নিহিত বাহু $\\overrightarrow{P}$ ও $\\overrightarrow{Q}$ হলে উহার প্রধান কর্ণের দৈর্ঘ্য কত?",
+   "options": {
+    "ক": "|$\\overrightarrow{P}$ + $\\overrightarrow{Q}$|",
+    "খ": "$\\frac{1}{2}$|$\\overrightarrow{P}$ + $\\overrightarrow{Q}$|",
+    "গ": "|$\\overrightarrow{P}$ x $\\overrightarrow{Q}$|",
+    "ঘ": "$\\frac{1}{2}$|$\\overrightarrow{P}$ x $\\overrightarrow{Q}$|"
+   },
+   "answer": "ক",
+   "explanation": "আমরা জানি, সামান্তরিকের সামান্তরিককে সমান ক্ষেত্রফলবিশিষ্ট দুইটি ক্ষেত্রে বিভক্ত করে। সুতরাং, সামান্তরিকের প্রধান কর্ণ সামান্তরিকের প্রধান কর্ণ সামান্তরিকে অন্তর্গত ত্রিভুজের বাহুদ্বয়ের লব্ধির মান হবে ।প্রধান কর্ণের দৈর্ঘ্য =\n|$\\overrightarrow{P}$ + $\\overrightarrow{Q}$|",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0025",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "($\\widehat{j}x\\ \\widehat{i}).\\widehat{k}$=কত?",
+   "options": {
+    "ক": "-1",
+    "খ": "0",
+    "গ": "1",
+    "ঘ": "k"
+   },
+   "answer": "ক",
+   "explanation": "($\\widehat{j}x\\ \\widehat{i}).\\widehat{k}$=-$\\widehat{k}.\\widehat{k}$=-1",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0026",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\overline{a}$ = $\\widehat{i}$ + $\\widehat{j}$এবং $\\overline{b}$ = $\\widehat{j}$ + $\\widehat{k\\ }$হলে|$\\overline{a}$ x $\\overline{b}$| –",
+   "options": {
+    "ক": "1",
+    "খ": "$\\sqrt{- 1}$",
+    "গ": "$\\sqrt{3}$",
+    "ঘ": "$\\sqrt{- 3}$"
+   },
+   "answer": "গ",
+   "explanation": "$\\overline{a}$ x $\\overline{b}$= ($\\widehat{i}$ + $\\widehat{j}$)$\\ x$ (= $\\widehat{j}$ + $\\widehat{k\\ }$) = $\\widehat{i}(1 - 0)$-$\\ \\widehat{j}$(1-0)+$\\ \\widehat{k}$(1-0)=$\\ \\widehat{i} - \\widehat{j} + \\widehat{k}$ ; |$\\overline{a}$ x $\\overline{b}$|=$\\sqrt{1^{2} + {( - 1)}^{2} + 1^{2}}$= $\\sqrt{3}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0027",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\widehat{k}$.($\\widehat{i}\\ x\\ \\widehat{k})$এর মান কত ?",
+   "options": {
+    "ক": "-1",
+    "খ": "0",
+    "গ": "1",
+    "ঘ": "$\\widehat{k}$"
+   },
+   "answer": "খ",
+   "explanation": "$\\widehat{k}$.($\\widehat{i}\\ x\\ \\widehat{k})$ = $\\widehat{k}( - \\widehat{j})$=0",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0028",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$2\\widehat{i}$+$3\\widehat{j}$-$6\\widehat{k}$ভেক্টরটির সাথে y অক্ষরেখার উৎপন্ন কোণের মান কোনটি ?",
+   "options": {
+    "ক": "$\\cos^{- 1}\\left( \\frac{2}{7} \\right)$",
+    "খ": "$\\cos^{- 1}\\left( - \\frac{2}{7} \\right)$",
+    "গ": "$\\cos^{- 1}(\\frac{3}{7})$",
+    "ঘ": "$\\cos^{- 1}( - \\frac{6}{7})$"
+   },
+   "answer": "গ",
+   "explanation": "ভেক্টরটির মান = $\\sqrt{2^{2} + 3^{2} + {( - 6)}^{2}}$ = $\\sqrt{4 + 9 + 36}$=$\\sqrt{49}$=7\nভেক্টরটির সাথে y অক্ষরেখার উৎপন্ন কোণ = $\\cos^{- 1}(\\frac{3}{7})$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0029",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "m এর মান কত হলে$\\overrightarrow{P}$=$4\\widehat{i}$+$m\\widehat{j}$এবং $\\overrightarrow{Q}$=$6\\widehat{i}$-$4\\widehat{j}$+$3\\widehat{k}$ ভেক্টর দুইটি পরস্পর লম্ব হবে ?",
+   "options": {
+    "ক": "4",
+    "খ": "6",
+    "গ": "8",
+    "ঘ": "-6"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0030",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\overrightarrow{a}$=$2\\widehat{i}$-$3\\widehat{j}$+$5\\widehat{k}$ভেক্টর এর মান –",
+   "options": {
+    "ক": "$\\sqrt{38}$",
+    "খ": "1",
+    "গ": "-1",
+    "ঘ": "$\\sqrt{20}$"
+   },
+   "answer": "ক",
+   "explanation": "$\\overrightarrow{|a}|$= $\\sqrt{2^{2} + {( - 3)}^{2} + 5^{2}}$=$\\sqrt{4 + 9 + 25}$=$\\sqrt{38}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0031",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\overrightarrow{A}$=$\\widehat{i}$-$\\widehat{j}$+$\\widehat{k}$এবং $\\overrightarrow{B}$=$3\\widehat{i}$-$2\\widehat{j}$+$3\\widehat{k}$দুইটি ভেক্টর হলে–\ni. $\\overrightarrow{A}$ভেক্টরের মান$\\sqrt{3}$\nii. $\\overrightarrow{A}$ভেক্টরের উপর $\\overrightarrow{B}$ ভেক্টরের অভিক্ষেপ $\\frac{8}{\\sqrt{3}}$\niii. ভেক্টর দুইটির অন্তর্গত কোণ$\\cos^{- 1}(\\frac{8}{\\sqrt{66}})$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "iও ii",
+    "খ": "iও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i , ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0032",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "(-4,3,0) বিন্দুর অবস্থান ভেক্টর $\\overrightarrow{r}$ হলে–\ni. $\\vec{r}=-4\\hat{i}+3\\hat{j}$\nii. ।$\\overrightarrow{r}$।=5\niii.$\\overrightarrow{r}$,z অক্ষের উপর লম্ব নিচের কোনটি সঠিক ?",
+   "options": {
+    "ক": "iও ii",
+    "খ": "iও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i , ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "$\\overrightarrow{r}$।= $\\sqrt{{( - 4)}^{2} + {(3)}^{2}}$=$\\sqrt{25}$=5",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0033",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "P(1,3,4) ও Q(2,-3,5) হলে–\ni. Q বিন্দুর অবস্থান ভেক্টর$2\\widehat{i}$-$3\\widehat{j}$+$5\\widehat{k}$\nii. $\\overrightarrow{OP}$এর একক ভেক্টর$\\frac{1}{\\sqrt{26}}(\\widehat{i}$+$3\\widehat{j}$+$4\\widehat{k})$\niii.$\\overrightarrow{OP}$বরাবর $\\overrightarrow{OQ}$এর অভিক্ষেপ=$\\frac{1}{2\\ }$\nনিচের কোনটি সঠিক ?",
+   "options": {
+    "ক": "iও ii",
+    "খ": "iও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i , ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0034",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\overline{a}$=$a_{1}\\widehat{i}$ + $a_{2}\\widehat{i}$ + $a_{3}\\widehat{k}$এর একক ভেক্টরের জন্য–\ni. $\\widehat{a}$=$\\frac{\\overline{a}}{|\\overline{a}|}$\nii. $\\widehat{a}$=1\niii. $|\\overline{a}| \\neq$ 0\nনিচের কোনটি সঠিক ?",
+   "options": {
+    "ক": "iও ii",
+    "খ": "iও iii",
+    "গ": "i",
+    "ঘ": "ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0035",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\overrightarrow{A}$ও$\\overrightarrow{B}$ দুইটি ভেক্টরের ক্ষেত্রে–\ni. $\\overrightarrow{A}$ + $\\overrightarrow{B}$ = $\\overrightarrow{B}$ + $\\overrightarrow{A}$\nii. $\\overrightarrow{A}$ . $\\overrightarrow{B}$ = $\\overrightarrow{B}$ . $\\overrightarrow{A}$\niii.$\\overrightarrow{A}$x$\\overrightarrow{B}$ = $\\overrightarrow{B}$ x $\\overrightarrow{A}$\nনিচের কোনটি সঠিক ?",
+   "options": {
+    "ক": "iও ii",
+    "খ": "iও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i , ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "i. ভেক্টর যোগের ক্ষেত্রে বিনিময় সূত্র প্রযোজ্য\nii. স্কেলার গুণনের ক্ষেত্রে বিনিময় সূত্র প্রযোজ্য\niii. ভেক্টরের ভেক্টর গুণনের ক্ষেত্রে বিনিময় সূত্র প্রযোজ্য",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0036",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $\\overrightarrow{A}$=$\\widehat{i}$-$\\widehat{j}$+$\\widehat{k}$ এবং $\\overrightarrow{B}$ = $\\widehat{i}$+$2\\widehat{j}$-$\\widehat{k}$\n$\\overrightarrow{B}$x$\\overrightarrow{A}$ নিচের কোনটি ?",
+   "options": {
+    "ক": "$\\widehat{i}$-$2\\widehat{j}$-$3\\widehat{k}$",
+    "খ": "$\\ 3\\widehat{i}$-$2\\widehat{j}$+$3\\widehat{k}$",
+    "গ": "-$\\widehat{i}$+$2\\widehat{j}$+$3\\widehat{k}$",
+    "ঘ": "-$\\widehat{i}$-$2\\widehat{j}$-+$3\\widehat{k}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0037",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $\\overrightarrow{A}$=$\\widehat{i}$-$\\widehat{j}$+$\\widehat{k}$ এবং $\\overrightarrow{B}$ = $\\widehat{i}$+$2\\widehat{j}$-$\\widehat{k}$\n$\\overrightarrow{AB}$ নিচের কোনটি?",
+   "options": {
+    "ক": "$\\sqrt{5}$",
+    "খ": "$\\sqrt{9}$",
+    "গ": "$\\sqrt{13}$",
+    "ঘ": "$\\sqrt{17}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0038",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $\\overline{a}$ = $\\widehat{i}$+ $2\\widehat{j}$ ,$\\overline{b}$ =-$\\widehat{i}$ +$3\\widehat{j}$ + $\\widehat{k\\ }$ভেক্টর দুইটি কোনো সামান্তরিকের দুটি সন্নিহিত বাহু নির্দেশ করে ।\nসামান্তরিকের ক্ষেত্রফল কত বর্গ একক?",
+   "options": {
+    "ক": "30",
+    "খ": "15",
+    "গ": "$\\frac{1}{2}\\sqrt{30}$",
+    "ঘ": "$\\sqrt{30}$"
+   },
+   "answer": "ঘ",
+   "explanation": "$\\left| \\begin{matrix} \\widehat{i} & \\widehat{j} & \\widehat{k} \\\\ 1 & 2 & 0 \\\\ - 1 & 3 & 1 \\end{matrix} \\right|$ = $\\widehat{i}(2 - 0) - \\widehat{j}(1 - 0) + \\widehat{k}(3 + 2)$ = 2$\\widehat{i}$-$\\widehat{j}$ + 5$\\widehat{k}$\nক্ষেত্রফল=$\\sqrt{4 + 1 + 25}$=$\\sqrt{30}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0039",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $\\overline{a}$ = $\\widehat{i}$+ $2\\widehat{j}$ ,$\\overline{b}$ =-$\\widehat{i}$ +$3\\widehat{j}$ + $\\widehat{k\\ }$ভেক্টর দুইটি কোনো সামান্তরিকের দুটি সন্নিহিত বাহু নির্দেশ করে ।\nসামান্তরিকের কর্ণের সমান্তরাল একক ভেক্টর কোনটি ?",
+   "options": {
+    "ক": "$\\frac{1}{26}$($5\\widehat{j}$ + $\\widehat{k\\ }$)",
+    "খ": "$\\frac{1}{\\sqrt{26}}$($5\\widehat{j}$ + $\\widehat{k\\ }$)",
+    "গ": "$\\frac{1}{\\sqrt{3}}$($\\widehat{i}$ + 2$\\widehat{j\\ }$)",
+    "ঘ": "$\\frac{1}{\\sqrt{11}}$(-$\\widehat{i} + 3\\widehat{j}$ + $\\widehat{k\\ }$)"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0040",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো রেখাংশ যে অসীম দৈর্ঘ্যের রেখার অংশ তাহলো রেখাংশটির–",
+   "options": {
+    "ক": "দৈর্ঘ্য",
+    "খ": "ধারক রেখা",
+    "গ": "মান",
+    "ঘ": "অবস্থান"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0041",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যা পরিমাপ করা যায় তাকে কী বলে?",
+   "options": {
+    "ক": "অপদার্থ",
+    "খ": "ধাতু",
+    "গ": "রাশি",
+    "ঘ": "মাত্রা"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0042",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যে সকল ভৌত রাশির শুধু মান আছে তাদেরকে বলা হয়–",
+   "options": {
+    "ক": "দিকরাশি",
+    "খ": "ভেক্টররাশি",
+    "গ": "স্কেলাররাশি",
+    "ঘ": "পূর্ণ রাশি"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0043",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি স্কেলার রাশি?",
+   "options": {
+    "ক": "তড়িৎ তীব্রতা",
+    "খ": "ওজন",
+    "গ": "তাপমাত্রা",
+    "ঘ": "মন্দন"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0044",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ভেক্টর যোগের লব্ধ ফলকে বলা হয়–",
+   "options": {
+    "ক": "সমষ্টি",
+    "খ": "যোগফল",
+    "গ": "লব্ধি",
+    "ঘ": "প্রাপ্তি"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0045",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "অপ্রকৃত ভেক্টর হলো–",
+   "options": {
+    "ক": "একক ভেক্টর",
+    "খ": "মূল ভেক্টর",
+    "গ": "বিপরীত ভেক্টর",
+    "ঘ": "সদৃশ ভেক্টর"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0046",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "প্রসঙ্গ কাঠামোর মূল বিন্দুর সাপেক্ষে যে ভেক্টর দিয়ে কোনো বিন্দুর অবস্থান নির্দেশ করা হয় তাকে বলাহয়–",
+   "options": {
+    "ক": "প্রসঙ্গ ভেক্টর",
+    "খ": "মূল ভেক্টর",
+    "গ": "অবস্থান ভেক্টর",
+    "ঘ": "কাঠামো ভেক্টর"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0047",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{\\overrightarrow{A}}{|\\overrightarrow{A}|}$=?",
+   "options": {
+    "ক": "1",
+    "খ": "$\\widehat{A}$",
+    "গ": "$\\overrightarrow{O}$",
+    "ঘ": "$\\sqrt{A}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0048",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনটি একক ভেক্টর নির্দেশ করে?",
+   "options": {
+    "ক": "$\\overline{A}$",
+    "খ": "$\\underline{B}$",
+    "গ": "$\\widehat{C}$",
+    "ঘ": "D"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0049",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটির সাহায্যে লব্ধির সম্পূর্ণ সঠিক মান পাওয়া সম্ভব ?",
+   "options": {
+    "ক": "সাধারণ নিয়ম",
+    "খ": "ত্রিভুজ সূত্র",
+    "গ": "বহুভুজসূত্র",
+    "ঘ": "সামান্তরিক সূত্র"
+   },
+   "answer": "ঘ",
+   "explanation": "সামান্তরিক সূত্রের সাহায্যেএকটি লব্ধির মান ও দিক নির্ণয় করা যায়",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0050",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনটি ভেক্টর রাশি?",
+   "options": {
+    "ক": "জড়তারভ্রামক",
+    "খ": "ভর",
+    "গ": "কৌণিকত্বরণ",
+    "ঘ": "কাজ"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0051",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনটি ভেক্টরের মান নির্দেশ করে ?",
+   "options": {
+    "ক": "$\\widehat{P}$",
+    "খ": "$\\ |\\overrightarrow{P}|$",
+    "গ": "$\\underline{P}$",
+    "ঘ": "P"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0052",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ত্রিমাত্রিক কার্তেসীয় স্থানাঙ্ক ব্যবস্থায় ধনাত্মক Z অক্ষ বরাবর একক ভেক্টর কোনটি?",
+   "options": {
+    "ক": "$\\widehat{i}$",
+    "খ": "$\\widehat{j}$",
+    "গ": "$\\widehat{k}$",
+    "ঘ": "$\\widehat{z}$"
+   },
+   "answer": "গ",
+   "explanation": "ত্রিমাত্রিক কার্তেসীয় স্থানাঙ্ক ব্যবস্থায় ধনাত্মক X,Y,Z অক্ষ বরাবর একক ভেক্টরসমূহ $\\widehat{i},\\ \\widehat{j},\\widehat{k}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0053",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি ভেক্টর সংযোগ সূত্র?",
+   "options": {
+    "ক": "$\\overrightarrow{P}$ + $\\overrightarrow{Q}$ = $\\overrightarrow{Q}$ + $\\overrightarrow{P}$",
+    "খ": "m($\\overrightarrow{P}$ + $\\overrightarrow{Q})$ = m$\\overrightarrow{P}$+ m$\\overrightarrow{Q}$",
+    "গ": "($\\overrightarrow{P}$ + $\\overrightarrow{Q}) + \\overrightarrow{R}$ =$\\overrightarrow{P}$+ ($\\overrightarrow{Q}$ + $\\overrightarrow{R}$)",
+    "ঘ": "($\\overrightarrow{P}$ + $\\overrightarrow{Q}$)=-($\\overrightarrow{Q}$ + $\\overrightarrow{P}$)"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0054",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি ভেক্টর যোগের বণ্টন সূত্রের প্রকাশ?",
+   "options": {
+    "ক": "$\\overrightarrow{P}$ + $\\overrightarrow{Q}$ = $\\overrightarrow{Q}$ + $\\overrightarrow{P}$",
+    "খ": "($\\overrightarrow{P}$ + $\\overrightarrow{Q}) + \\overrightarrow{R}$ =$\\overrightarrow{P}$+ ($\\overrightarrow{Q}$ + $\\overrightarrow{R}$)",
+    "গ": "$\\overrightarrow{m}$ ($\\overrightarrow{P}$ + $\\overrightarrow{Q})$ = $\\overrightarrow{m}\\overrightarrow{P}$+ $\\overrightarrow{m}\\overrightarrow{Q}$",
+    "ঘ": "m($\\overrightarrow{P}$ + $\\overrightarrow{Q})$ = m$\\overrightarrow{P}$+ m$\\overrightarrow{Q}$"
+   },
+   "answer": "ঘ",
+   "explanation": "বণ্টনসূত্রের ক্ষেত্রে আমরা জানি, m($\\overrightarrow{P}$ + $\\overrightarrow{Q})$ = m$\\overrightarrow{P}$+ m$\\overrightarrow{Q}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0055",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A ও B দুইটি বিন্দুর অবস্থান ভেক্টর যথাক্রমে a ও b হলে এর মধ্যবিন্দুর অবস্থান ভেক্টর হবে–",
+   "options": {
+    "ক": "ab",
+    "খ": "a+b",
+    "গ": "$\\frac{ab}{2}$",
+    "ঘ": "$\\frac{a + b}{2}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0056",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ভেক্টর গুণন কত প্রকার?",
+   "options": {
+    "ক": "২",
+    "খ": "৩",
+    "গ": "৪",
+    "ঘ": "৫"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0057",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\overrightarrow{A}$ও$\\overrightarrow{B}$এর মধ্যবর্তী কোণ $0^{{^\\circ}}$ হলে কোনটি সঠিক ?",
+   "options": {
+    "ক": "$\\overrightarrow{A}$ . $\\overrightarrow{B}$ =AB",
+    "খ": "$\\overrightarrow{A}$ . $\\overrightarrow{B}$ = $\\frac{1}{2}AB$",
+    "গ": "$\\overrightarrow{A}$ . $\\overrightarrow{B}$=0",
+    "ঘ": "$\\overrightarrow{A}$ . $\\overrightarrow{B}$=2AB"
+   },
+   "answer": "ক",
+   "explanation": "আমরা জানি, $\\overrightarrow{A}$ . $\\overrightarrow{B}$=AB cos θ ; θ =0 হলে $\\overrightarrow{A}$ . $\\overrightarrow{B}$=AB cos 0=AB",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0058",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\overrightarrow{A}$=$9\\widehat{i}$+$\\widehat{j}$-$6\\widehat{k}$ এবং $\\overrightarrow{B}$=$4\\widehat{i}$-$6\\widehat{j}$+$5\\widehat{k}$ হলে এদের ডট গুণন কত হবে ?",
+   "options": {
+    "ক": "9",
+    "খ": "10.86",
+    "গ": "8.77",
+    "ঘ": "0"
+   },
+   "answer": "ঘ",
+   "explanation": "$\\overrightarrow{A}$ . $\\overrightarrow{B}$= 9.4-1.6-6.5=36-6-30=0",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0059",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি $\\overrightarrow{P}$=$2\\widehat{i}$+$4\\widehat{j}$-$5\\widehat{k}$ এবং $\\overrightarrow{Q}$=$\\widehat{i}$+$2\\widehat{j}$+$3\\widehat{k}$ হয় তবে এদের মধ্যবর্তী কোণ–",
+   "options": {
+    "ক": "${78.51}^{{^\\circ}}$",
+    "খ": "${105.25}^{{^\\circ}}$",
+    "গ": "${11.49}^{{^\\circ}}$",
+    "ঘ": "101.49°"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0060",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ভেক্টরকে স্কেলার দ্বারা গুণ করলে গুণফল হবে–",
+   "options": {
+    "ক": "ভেক্টর",
+    "খ": "স্কেলার",
+    "গ": "শূন্য",
+    "ঘ": "কখনও স্কেলার কখনও ভেক্টর"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0061",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দুইটি ভেক্টরের স্কেলার/ডট গুণফলশূন্য হলে, ভেক্টরদ্বয়ের মধ্যবর্তী কোণ কত হবে?",
+   "options": {
+    "ক": "$0^{{^\\circ}}$",
+    "খ": "$90^{{^\\circ}}$",
+    "গ": "$60^{{^\\circ}}$",
+    "ঘ": "$30^{{^\\circ}}$"
+   },
+   "answer": "খ",
+   "explanation": "দুটি ভেক্টরের স্কেলার/ডট গুণফল শূন্য হয় তখনই যখন α = $90^{{^\\circ}}$ অর্থাৎ, cos α = 0 হয়",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0062",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনটি সঠিক ?",
+   "options": {
+    "ক": "$\\overrightarrow{A}$ x $\\overrightarrow{B}$ =AB sin$\\theta$",
+    "খ": "$\\ \\theta$=$\\cos^{- 1}\\frac{|\\overrightarrow{A}\\ x\\ \\overrightarrow{B}|}{AB}$",
+    "গ": "$\\ \\theta$=$\\sin^{- 1}\\frac{|\\overrightarrow{A}\\ x\\ \\overrightarrow{B}|}{AB}$",
+    "ঘ": "$\\ \\theta$=$\\cos^{- 1}\\frac{\\overrightarrow{A}\\ x\\ \\overrightarrow{B}}{AB}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0063",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\widehat{i}$.$\\widehat{j}$=?",
+   "options": {
+    "ক": "$\\widehat{j}$ . $\\widehat{j}$",
+    "খ": "$\\widehat{j}$ x $\\widehat{j}$",
+    "গ": "$\\widehat{i}$ x $\\widehat{j}$",
+    "ঘ": "$\\widehat{j}$ x $\\widehat{i}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0064",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\overrightarrow{A}$ও$\\overrightarrow{B}$ ভেক্টরের অন্তর্ভুক্ত কোণ$\\theta$ হলে–",
+   "options": {
+    "ক": "$\\theta$=AB",
+    "খ": "$\\ \\theta$=$\\frac{\\overrightarrow{A}.\\overrightarrow{B}}{AB}$",
+    "গ": "$\\ \\theta$=cos $\\frac{\\overrightarrow{A}.\\overrightarrow{B}}{AB}$",
+    "ঘ": "$\\ \\theta$=$\\cos^{- 1}\\frac{\\overrightarrow{A}.\\ \\overrightarrow{B}}{AB}$"
+   },
+   "answer": "ঘ",
+   "explanation": "$\\overrightarrow{A}$ও$\\overrightarrow{B}$ ভেক্টরের অন্তর্ভুক্ত কোণ$\\theta$ হলে, $\\overrightarrow{A}$.$\\overrightarrow{B}$=AB cos $\\theta$ ; $\\theta$=$\\cos^{- 1}\\frac{\\overrightarrow{A}.\\ \\overrightarrow{B}}{AB}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0065",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি $\\overrightarrow{F}$ = $8\\widehat{i}$-$2\\widehat{j}$ এবং $\\overrightarrow{r}$ = $6\\widehat{i}$+ $8\\widehat{j}$হয় তাহলে$\\overrightarrow{F}$.$\\overrightarrow{r}$হবে–",
+   "options": {
+    "ক": "48",
+    "খ": "32",
+    "গ": "8",
+    "ঘ": "6"
+   },
+   "answer": "খ",
+   "explanation": "$\\overrightarrow{F}$ = $8\\widehat{i}$-$2\\widehat{j}$ এবং $\\overrightarrow{r}$ = $6\\widehat{i}$+ $8\\widehat{j}$\n$\\overrightarrow{F}$ . $\\overrightarrow{r}$ = 8.6-2.8=48-16=32",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0066",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\overrightarrow{A}$ = $2\\widehat{i}$+$3\\widehat{j}$-$5\\widehat{k}$এবং$\\overrightarrow{B}$ = $x\\widehat{i}$+$2\\widehat{j}$-$10\\widehat{k}$ ভেক্টর দুটি পরস্পরের উপর লম্ব হলে xএর মান কত?",
+   "options": {
+    "ক": "22",
+    "খ": "21",
+    "গ": "8",
+    "ঘ": "6"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0067",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\overrightarrow{A}$ = $2\\widehat{i}$-$3\\widehat{j}$+$3\\widehat{k}$এবং $\\overrightarrow{B}$ = $4\\widehat{i}$+$5\\widehat{j}$-$3\\widehat{k}$কোনো সামান্তরিকের দুইটি সন্নিহিত বাহু হলে ঐ সামান্তরিকের ক্ষেত্রফল কত বর্গ একক হবে?",
+   "options": {
+    "ক": "$\\sqrt{211}$",
+    "খ": "$\\ 2\\sqrt{211}$",
+    "গ": "$\\ 3\\sqrt{211}$",
+    "ঘ": "$\\ 4\\sqrt{211}$"
+   },
+   "answer": "খ",
+   "explanation": "$\\overrightarrow{A}$ = $2\\widehat{i}$-$3\\widehat{j}$+$3\\widehat{k}$এবং $\\overrightarrow{B}$ = $4\\widehat{i}$+$5\\widehat{j}$-$3\\widehat{k}$\n$\\overrightarrow{A}x\\overrightarrow{B}$ = $\\left| \\begin{matrix} \\widehat{i} & \\widehat{j} & \\widehat{k} \\\\ 2 & - 3 & 3 \\\\ 4 & 5 & - 3 \\end{matrix} \\right|$ = $\\widehat{i}$(9-15)-$\\ \\widehat{j}$ (-6-12)+$\\ \\widehat{k}$ ( 10+12)=-6$\\widehat{i}$ +18$\\widehat{j}$+22$\\widehat{k}$ ;\n$\\overrightarrow{|A}x\\overrightarrow{B}|$ = $\\sqrt{{( - 6)}^{2} + 18^{2} + 22^{2}}$ = 2$\\sqrt{211}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0068",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\overrightarrow{A}$ = $3\\widehat{i}$-$2\\widehat{j}$+$6\\widehat{k}$ভেক্টর রাশিটির মান কত?",
+   "options": {
+    "ক": "7",
+    "খ": "11",
+    "গ": "49",
+    "ঘ": "$\\sqrt{7}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0069",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\overrightarrow{p}$ = $5\\widehat{i}$+$2\\widehat{j}$-$3\\widehat{k}$হলে$\\overrightarrow{F}$এর সমান্তরাল একক ভেক্টর কত?",
+   "options": {
+    "ক": "$\\frac{5}{\\sqrt{38}}\\widehat{i}$+$\\frac{2}{\\sqrt{38}}\\widehat{j}$-$\\frac{3}{\\sqrt{38}}\\widehat{k}$",
+    "খ": "$\\frac{5}{38}\\widehat{i}$ + $\\frac{2}{38}\\widehat{j}$ - $\\frac{3}{38}\\widehat{k}$",
+    "গ": "-$\\frac{5}{\\sqrt{38}}\\widehat{i}$ - $\\frac{2}{\\sqrt{38}}\\widehat{j}$ + $\\frac{3}{\\sqrt{38}}\\widehat{k}$",
+    "ঘ": "- $\\frac{5}{38}\\widehat{i}$ - $\\frac{2}{38}\\widehat{j}$ + $\\frac{3}{38}\\widehat{k}$"
+   },
+   "answer": "ক",
+   "explanation": "$|\\overrightarrow{p}|$ = $\\sqrt{5^{2} + 2^{2} + 3^{2}}$ = $\\sqrt{38}$\n$\\frac{\\overrightarrow{p}}{|\\overrightarrow{p}|}$=$\\frac{5}{\\sqrt{38}}\\widehat{i}$+$\\frac{2}{\\sqrt{38}}\\widehat{j}$-$\\frac{3}{\\sqrt{38}}\\widehat{k}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0070",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\widehat{i}$ x $\\widehat{j}$=?",
+   "options": {
+    "ক": "k",
+    "খ": "-k",
+    "গ": "$\\widehat{i}$",
+    "ঘ": "0"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0071",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দুটি সমান বলের লব্ধির বর্গ তাদের গুণফলের 3 গুণ মধ্যবর্তী কোণ হবে–",
+   "options": {
+    "ক": "$0^{{^\\circ}}$",
+    "খ": "$30^{{^\\circ}}$",
+    "গ": "$60^{{^\\circ}}$",
+    "ঘ": "$120^{{^\\circ}}$"
+   },
+   "answer": "গ",
+   "explanation": "দুটি সমান বল A , লব্ধি R, মধ্যবর্তী কোণ θ হলে,বা,\n$R^{2}=A^{2}+A^{2}+2A^{2} cos \\theta $\nবা,$3 A^{2} = 2 A^{2} + 2A^{2} cos \\theta $\nবা,$A^{2} = 2A^{2}cos \\theta $\nবা,θ= 60°",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0072",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দুটি ভেক্টর$\\overrightarrow{A}$ = $3\\widehat{i}$+$6\\widehat{j}$-$3\\widehat{k}$এবং$\\overrightarrow{B}$ = $6\\widehat{i}$+$x\\widehat{j}$-$10\\widehat{k}$ দেওয়া আছে। x এর মান কত হলে$\\overrightarrow{A}$ও $\\overrightarrow{B}$পরস্পর সমান্তরাল হবে ?",
+   "options": {
+    "ক": "10",
+    "খ": "12",
+    "গ": "$\\sqrt{12}$",
+    "ঘ": "$\\sqrt{10}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0073",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\overrightarrow{P}$ = $2\\widehat{i}$-$3\\widehat{j}$+$\\widehat{k}$এর উপর$\\overrightarrow{Q}$ = $6\\widehat{j}$+$5\\widehat{k}$ এর লম্ব অভিক্ষেপের মান–",
+   "options": {
+    "ক": "$\\frac{7}{\\sqrt{14}}$",
+    "খ": "$\\frac{\\sqrt{38}}{14}$",
+    "গ": "$\\sqrt{14}$",
+    "ঘ": "- $\\frac{7}{\\sqrt{14}}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0074",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি$\\overrightarrow{A}$ = $\\widehat{i}$+$2\\widehat{j}$-$3\\widehat{k}$ এবং $\\overrightarrow{B}$ = $3\\widehat{i}$-$\\widehat{j}$+$2\\widehat{k}$হয়, তাহলে$\\overrightarrow{A}$ + $\\overrightarrow{B}$এবং$\\overrightarrow{A}$ - $\\overrightarrow{B}$মধ্যবর্তী কোণ হবে–",
+   "options": {
+    "ক": "$60^{{^\\circ}}$",
+    "খ": "$30^{{^\\circ}}$",
+    "গ": "$90^{{^\\circ}}$",
+    "ঘ": "$120^{{^\\circ}}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0075",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি$\\overrightarrow{P}$=$4\\widehat{i}$ - $4\\widehat{j}$-$\\widehat{k}$ এবং $\\overrightarrow{Q}$=$2\\widehat{i}$-$4\\widehat{j}$-$\\widehat{k}$ ভেক্টরদ্বয় একটি সামান্তরিকের দুইটি সন্নিহিত বাহু নির্দেশ করে তবে তার ক্ষেত্রফল হবে–",
+   "options": {
+    "ক": "$\\sqrt{32}$বর্গ একক",
+    "খ": "81 বর্গ একক",
+    "গ": "$\\sqrt{164}$বর্গ একক",
+    "ঘ": "$\\sqrt{98}$বর্গ একক"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0076",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\overrightarrow{P}$=$\\widehat{i}$ + $2\\widehat{j}$-$2\\widehat{k}$ এবং $\\overrightarrow{Q}$=$3\\widehat{i}$-$2\\widehat{j}$-$2\\sqrt{3}\\widehat{k}$ভেক্টর দুইটি একটি বিন্দুতে পরস্পর লম্বভাবে ক্রিয়াশীল। এদের লব্ধি ভেক্টরের দিক ($\\overrightarrow{P}$এর সাপেক্ষে) কত?",
+   "options": {
+    "ক": "$20^{{^\\circ}}$",
+    "খ": "$59^{{^\\circ}}$",
+    "গ": "$70^{{^\\circ}}$",
+    "ঘ": "$90^{{^\\circ}}$"
+   },
+   "answer": "খ",
+   "explanation": "$\\theta =tan^{-1} \\frac{|\\overrightarrow{Q}|}{|\\overrightarrow{P}|}$ $= tan^{-1} \\frac{\\sqrt{9 + 4 + 12}}{\\sqrt{1 + 4 + 4}}$ = 59°",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0077",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\widehat{k}$x$\\widehat{k}$ একক ভেক্টরের ভেক্টর গুণফল কোনটি ?",
+   "options": {
+    "ক": "$\\widehat{k}$x $\\widehat{k}$ =1",
+    "খ": "$\\widehat{k}$x $\\widehat{k}$ =$\\widehat{j}$",
+    "গ": "$\\widehat{k}$x $\\widehat{k}$ = 0",
+    "ঘ": "$\\widehat{k}$x $\\widehat{k}$ =$\\widehat{i}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0078",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\overrightarrow{A}$=$2\\widehat{i}$ - $3\\widehat{j}$-$4\\widehat{k}$ হলে $\\overrightarrow{A}$ এর বিপরীত ভেক্টর কত হবে ?",
+   "options": {
+    "ক": "- $2\\widehat{i}$ +$4\\widehat{k}$ - $3\\widehat{j}$",
+    "খ": "-$2\\widehat{i}$ - $3\\widehat{j}$-$4\\widehat{k}$",
+    "গ": "$2\\widehat{i}$ + $3\\widehat{j}$-$4\\widehat{k}$",
+    "ঘ": "-$2\\widehat{i}$ +$4\\widehat{k}$ - $3\\widehat{j}$"
+   },
+   "answer": "গ",
+   "explanation": "$\\overrightarrow{A}$=$2\\widehat{i}$ - $3\\widehat{j}$-$4\\widehat{k}$; -$\\overrightarrow{A}$=-($2\\widehat{i}$ - $3\\widehat{j}$-$4\\widehat{k}$)= )$2\\widehat{i}$ + $3\\widehat{j}$-$4\\widehat{k}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0079",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "আয়ত একক ভেক্টরের ক্ষেত্রে নিচের কোনটি সঠিক ?",
+   "options": {
+    "ক": "$\\widehat{i}$.$\\widehat{i}$=1",
+    "খ": "$\\widehat{j}$.$\\widehat{j}$=0",
+    "গ": "$\\widehat{k}$.$\\widehat{i}$=0",
+    "ঘ": "$\\widehat{j}$x $\\widehat{k}$=0"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0080",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\overrightarrow{A}$ও $\\overrightarrow{B}$ভেক্টরের ক্ষেত্রে নিচের কোনটি সঠিক ?",
+   "options": {
+    "ক": "$\\overrightarrow{A}$ . $\\overrightarrow{B}$ ≠ $\\overrightarrow{B}$. $\\overrightarrow{A}$",
+    "খ": "$\\overrightarrow{A}$ x $\\overrightarrow{B}$ ≠ $\\overrightarrow{B}$ x $\\overrightarrow{A}$",
+    "গ": "$\\overrightarrow{A}$ x $\\overrightarrow{B}$ = $\\overrightarrow{B}$ x $\\overrightarrow{A}$",
+    "ঘ": "$\\overrightarrow{A}$ + $\\overrightarrow{B}$ ≠ $\\overrightarrow{B}$ + $\\overrightarrow{A}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0081",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\widehat{j}$এবং$\\widehat{k}$ একক ভেক্টরদ্বয়ের মধ্যবর্তী কোণ কত ?",
+   "options": {
+    "ক": "$0^{{^\\circ}}$",
+    "খ": "$60^{{^\\circ}}$",
+    "গ": "$90^{{^\\circ}}$",
+    "ঘ": "$120^{{^\\circ}}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0082",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "|$\\overrightarrow{A}$| = 8 , |$\\overrightarrow{B}$| = 4 এবং এদের মধ্যবর্তী কোণ $30^{{^\\circ}}$হলে $\\overrightarrow{A}$ এবং $\\overrightarrow{B}$ যে ত্রিভুজের দুটি বাহ ুনির্দেশ করে তার ক্ষেত্রফল কত?",
+   "options": {
+    "ক": "2",
+    "খ": "4",
+    "গ": "8",
+    "ঘ": "32"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0083",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\overrightarrow{A}$= $\\overrightarrow{A_{x}}$ + $\\overrightarrow{A_{y}}$হলে, $\\overrightarrow{A}$এর মান কত?",
+   "options": {
+    "ক": "$\\sqrt{A_{x} + A_{y}}$",
+    "খ": "$\\sqrt{{A_{x}}^{2} + {A_{y}}^{2}}$",
+    "গ": "$\\sqrt{A_{x} - A_{y}}$",
+    "ঘ": "$\\sqrt{{A_{x}}^{2} - {A_{y}}^{2}}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0084",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\widehat{i}$ এবং$\\ \\widehat{j}$ দুইটি ভেক্টরের ভেক্টর গুণফল কোনটি ?",
+   "options": {
+    "ক": "$\\widehat{i}$ x $\\widehat{j}$ = $\\widehat{j}$ x $\\widehat{i}$",
+    "খ": "$\\widehat{i}$ x $\\widehat{j}$ = $\\widehat{k}$",
+    "গ": "$\\widehat{i}$ x $\\widehat{j}$ = - $\\widehat{k}$",
+    "ঘ": "$\\widehat{i}$ x $\\widehat{j}$ = 0"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0085",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\overrightarrow{P}$=$3\\widehat{i}$ + $6\\widehat{j}$-$2\\widehat{k}$ হলে $\\overrightarrow{P}$এর সমান্তরাল একক ভেক্টর কোনটি ?",
+   "options": {
+    "ক": "$\\frac{3}{7}\\widehat{i}$+$\\frac{6}{7}\\widehat{j}$+$\\frac{2}{7}\\widehat{k}$",
+    "খ": "$\\frac{3}{7}\\widehat{i}$+$\\frac{6}{7}\\widehat{j}$ - $\\frac{2}{7}\\widehat{k}$",
+    "গ": "$\\frac{3}{7}\\widehat{i}$ - $\\frac{6}{7}\\widehat{j}$+$\\frac{2}{7}\\widehat{k}$",
+    "ঘ": "$\\frac{3}{7}\\widehat{i}$-$\\frac{6}{7}\\widehat{j}$-$\\frac{2}{7}\\widehat{k}$"
+   },
+   "answer": "খ",
+   "explanation": "$\\overrightarrow{P}$=$3\\widehat{i}$ + $6\\widehat{j}$-$2\\widehat{k}$ এর মান $|\\overrightarrow{P}|$ =$\\sqrt{3^{2} + 6^{2} + 2^{2}}$ =7\n$\\overrightarrow{P}$এর সমান্তরাল একক ভেক্টর = $\\frac{3}{7}\\widehat{i}$+$\\frac{6}{7}\\widehat{j}$ - $\\frac{2}{7}\\widehat{k}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0086",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\overrightarrow{P}$x$\\overrightarrow{Q}$বরাবর একক ভেক্টর $\\overrightarrow{\\eta}$ এর মান কোনটি ?",
+   "options": {
+    "ক": "$\\frac{|\\overrightarrow{P}\\ x\\ \\overrightarrow{Q}|}{\\overrightarrow{P}\\ x\\ \\overrightarrow{Q}}$",
+    "খ": "$\\frac{|\\overrightarrow{P}\\ x\\ \\overrightarrow{Q}}{\\overrightarrow{P}\\ .\\ \\ \\overrightarrow{Q}}$",
+    "গ": "$\\frac{\\overrightarrow{P}\\ x\\ \\overrightarrow{Q}}{|\\overrightarrow{P}\\ x\\ \\overrightarrow{Q}|}$",
+    "ঘ": "$\\frac{|\\overrightarrow{P}\\ .\\ \\ \\overrightarrow{Q}|}{\\overrightarrow{|P}\\ x\\ \\overrightarrow{Q}|}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0087",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি $\\overrightarrow{AB}$ = $2\\widehat{i}$ + $\\widehat{j}$ , $\\overrightarrow{AC}$ = $3\\widehat{i}$ + $\\widehat{j}$ + $5\\widehat{k}$হয়, তবেAB ও AC কে সন্নিহিত বাহু ধরে অঙ্কিত সামান্তরিকের ক্ষেত্রফল হবে–",
+   "options": {
+    "ক": "8$\\sqrt{5}$",
+    "খ": "5$\\sqrt{6}$",
+    "গ": "3$\\sqrt{14}$",
+    "ঘ": "6$\\sqrt{5}$"
+   },
+   "answer": "গ",
+   "explanation": "$\\overrightarrow{AB}$ =$2\\widehat{i}$ + $\\widehat{j}$ ;$\\ \\overrightarrow{AC}$ = $3\\widehat{i}$ + $\\widehat{j}$ + $5\\widehat{k}$\n$\\overrightarrow{AB}\\ x\\ \\overrightarrow{AC}$ =$\\left| \\begin{matrix} \\widehat{i} & \\widehat{j} & \\widehat{k} \\\\ 2 & 1 & 0 \\\\ 3 & 1 & 5 \\end{matrix} \\right|$ =$\\widehat{i}$(5-0) - $\\widehat{j}$ (10-0) +$\\widehat{k}(2 - 3)$ =5$\\widehat{i}$ -10$\\widehat{j}$ -1$\\widehat{k}$\n$\\left| \\overrightarrow{AB}\\ x\\ \\overrightarrow{AC} \\right|$ = $\\sqrt{25 + 100 + 1}$= 3$\\sqrt{14}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0088",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\overrightarrow{P}$=$2\\widehat{i}$ + $3\\widehat{j}$-$4\\widehat{k}$ , $\\overrightarrow{Q}$=$\\widehat{i}$ - $2\\widehat{j}$+$3\\widehat{k}$হলে, তবে তাদের ভেক্টর গুণফলের মান কত?",
+   "options": {
+    "ক": "$\\sqrt{150}$",
+    "খ": "$\\sqrt{29}$",
+    "গ": "$\\sqrt{14}$",
+    "ঘ": "$\\ - 16$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0089",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\overrightarrow{A}$=$2\\widehat{i}$ + $3\\widehat{j}$+$4\\widehat{k}$ এবং $\\overrightarrow{B}$=$\\widehat{i}$+$\\widehat{j}$+$2\\widehat{k}$ হলে $\\overrightarrow{A}$ বরাবর $\\overrightarrow{B}$এর উপাংশ হবে–",
+   "options": {
+    "ক": "$\\frac{13}{\\sqrt{29}}\\overrightarrow{a}$",
+    "খ": "$\\frac{13}{\\sqrt{29}}\\overrightarrow{b}$",
+    "গ": "$\\frac{13}{\\sqrt{6}}\\widehat{a}$",
+    "ঘ": "$\\frac{13}{\\sqrt{6}}\\widehat{b}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0090",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\overrightarrow{B}$=-$2\\widehat{i}$+$2\\widehat{j}$-$\\widehat{k}$ হলে $\\overrightarrow{B}$ এর সমান্তরাল একক ভেক্টর কোনটি ?",
+   "options": {
+    "ক": "-$\\frac{2}{3}\\widehat{i}$+$\\frac{2}{3}\\widehat{j}$-$\\frac{1}{3}\\widehat{k}$",
+    "খ": "-$\\frac{2}{3}\\widehat{i}$-$\\frac{2}{3}\\widehat{j}$-$\\frac{1}{3}\\widehat{k}$",
+    "গ": "$\\frac{2}{3}\\widehat{i}$+$\\frac{2}{3}\\widehat{j}$+$\\frac{1}{3}\\widehat{k}$",
+    "ঘ": "$\\frac{2}{3}\\widehat{i}$-$\\frac{2}{3}\\widehat{j}$+$\\frac{1}{3}\\widehat{k}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0091",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\overrightarrow{A}$.($\\overrightarrow{B}$ x $\\overrightarrow{C}$) =0 হলে $\\overrightarrow{A}$,$\\overrightarrow{B}$ও$\\overrightarrow{C}$ এর মধ্যে সম্পর্ক কী হবে ?",
+   "options": {
+    "ক": "সমরৈখিক",
+    "খ": "পরস্পর লম্ব",
+    "গ": "সমতলীয়",
+    "ঘ": "সমজাতীয়"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0092",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\widehat{i}$ + $\\widehat{j}$ভেক্টরের একক ভেক্টর হলো –",
+   "options": {
+    "ক": "$\\widehat{k}$",
+    "খ": "$\\widehat{i}$+ $\\widehat{j}$",
+    "গ": "$\\frac{\\widehat{i} + \\ \\widehat{j}}{\\sqrt{2}}$",
+    "ঘ": "$\\frac{\\widehat{i} + \\ \\widehat{j}}{2}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0093",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\overrightarrow{A}$=$4\\widehat{i}$ - $5\\widehat{j}$+$3\\widehat{k}$ও$\\overrightarrow{B}$=$3\\widehat{i}$ - $2\\widehat{j}$+$\\widehat{k}$ কোনো সামান্তরিকের দুই কর্ণ নির্দেশ করলে ঐ সামান্তরিকের ক্ষেত্রফল কত বর্গ একক হবে?",
+   "options": {
+    "ক": "$\\frac{2\\sqrt{3}}{2}$",
+    "খ": "$\\frac{3\\sqrt{3}}{2}$",
+    "গ": "$\\frac{5\\sqrt{3}}{2}$",
+    "ঘ": "$\\frac{7\\sqrt{3}}{2}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0094",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\overrightarrow{A}$=$2\\widehat{i}$ + $3\\widehat{j}$-$5\\widehat{k}$ এবং $\\overrightarrow{B}$=$4\\widehat{i}$+$y\\widehat{j}$+$\\widehat{k}$ভেক্টরদ্বয় পরস্পর লম্ব হলে yএর মান –",
+   "options": {
+    "ক": "3",
+    "খ": "-3",
+    "গ": "-14",
+    "ঘ": "14"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0095",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\overrightarrow{A}$=$2\\widehat{i}$ - $3\\widehat{j}$+$2\\widehat{k}$ভেক্টর এর সমান্তরাল একক ভেক্টর –",
+   "options": {
+    "ক": "$\\frac{2}{9}\\widehat{i}$+$\\frac{1}{9}\\widehat{j}$-$\\frac{2}{9}\\widehat{k}$",
+    "খ": "$\\frac{2}{3}\\widehat{i}$+$\\frac{1}{3}\\widehat{j}$+$\\frac{2}{3}\\widehat{k}$",
+    "গ": "$\\frac{2}{5}\\widehat{i}$+$\\frac{1}{5}\\widehat{j}$-$\\frac{2}{5}\\widehat{k}$",
+    "ঘ": "কোনোটিই নয়"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0096",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\overrightarrow{P}$=$4\\widehat{i}$ - $4\\widehat{j}$ + $\\widehat{k}$ এবং $\\overrightarrow{Q}$=$2\\widehat{i}$-$2\\widehat{j}$-$\\widehat{k}$ভেক্টর দ্বারা একটি সামান্তরিকের দুটি সন্নিহিত বাহু নির্দেশ করলে তার ক্ষেত্রফল –",
+   "options": {
+    "ক": "6.49 একক",
+    "খ": "7.49 একক",
+    "গ": "8.49 একক",
+    "ঘ": "9.9 একক"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0097",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "X,Y,Zঅক্ষবরাবর ভেক্টররাশি$\\overrightarrow{A}$এরউপাংশযথাক্রমে 2,3,4হলেX অক্ষের সাথে $\\overrightarrow{A}$এর কৌণিকব্যবধান কত ?",
+   "options": {
+    "ক": "$\\cos^{- 1}\\left( \\frac{2}{\\sqrt{29}} \\right)$",
+    "খ": "$\\cos^{- 1}\\left( \\frac{2}{\\sqrt{30}} \\right)$",
+    "গ": "$\\cos^{- 1}\\left( \\frac{2}{\\sqrt{31}} \\right)$",
+    "ঘ": "$\\cos^{- 1}\\left( \\frac{2}{\\sqrt{32}} \\right)$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0098",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$m$এর মান কত হলে$\\overrightarrow{A}$=$\\widehat{i}$ - $3\\widehat{j}$-$3\\widehat{k}$ এবং $\\overrightarrow{B}$=$2m\\widehat{i}$+$6\\widehat{j}$-$10\\widehat{k}$ ভেক্টরদ্বয়ের পরস্পর লম্ব হবে ?",
+   "options": {
+    "ক": "-6",
+    "খ": "6",
+    "গ": "-12",
+    "ঘ": "12"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0099",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দ্বিমাত্রিক কার্তেসীয় স্থানাঙ্ক ব্যবস্থায় $\\overrightarrow{A}$এর সামান্তরাল একক ভেক্টর–",
+   "options": {
+    "ক": "$\\widehat{a}$ = $\\frac{A_{x}\\widehat{i} + A_{y}\\widehat{j}}{{A_{x}}^{2} + {A_{y}}^{2}}$",
+    "খ": "$\\widehat{a}$ = $\\frac{A_{x}\\widehat{i} + A_{y}\\widehat{j}}{A_{x} + A_{y}}$",
+    "গ": "$\\widehat{a}$ = $\\frac{A_{x}\\widehat{i} + A_{y}\\widehat{j}}{\\sqrt{{A_{x}}^{2} + {A_{y}}^{2}}}$",
+    "ঘ": "$\\widehat{a}$ = $\\frac{A_{x}\\widehat{i} + A_{y}\\widehat{j}}{\\sqrt{A_{x} + A_{y}}}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0100",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোন ভেক্টরটি$\\overrightarrow{A}$=$4\\widehat{i}$ + $3\\widehat{j}$এর উপর লম্ব ?",
+   "options": {
+    "ক": "$6\\widehat{i}$",
+    "খ": "$\\ 3\\widehat{j}$",
+    "গ": "$\\ 7\\widehat{k}$",
+    "ঘ": "$\\ 4\\widehat{i}$ - $3\\widehat{j}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

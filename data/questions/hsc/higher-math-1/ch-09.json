@@ -2303,6 +2303,2481 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0001",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{d}{dx}(10x)$=?",
+   "options": {
+    "ক": "$10^{x}\\log _{e}10$",
+    "খ": "$x 10^{x-1}$",
+    "গ": "$10^{x}\\log _{10}^{e}$",
+    "ঘ": "$x 10^{x+1}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0002",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\lim_{x \\rightarrow 0}\\frac{\\sin{2x}}{x\\cos x}$এর মান–",
+   "options": {
+    "ক": "3",
+    "খ": "2",
+    "গ": "$\\frac{2}{3}$",
+    "ঘ": "$\\frac{1}{2}$"
+   },
+   "answer": "খ",
+   "explanation": "$\\lim_{x \\rightarrow 0}\\frac{\\sin{2x}}{x\\cos x}$ = $\\lim_{x \\rightarrow 0}$ $\\frac{\\sin{2x}}{2x}.2\\ .\\frac{1}{\\cos x}$ = 2",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0003",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "cos 3x এর n-তম অন্তরজ সহগ –",
+   "options": {
+    "ক": "$3^{n}\\sin(\\frac{n\\pi}{2}+3x)$",
+    "খ": "$3^{n}\\cos 3x$",
+    "গ": "$3^{n}\\sin 3x$",
+    "ঘ": "$3^{n}\\cos(\\frac{n\\pi}{2}+3x)$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0004",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "y= $\\tan^{- 1}\\frac{1 + x}{1 - x}$ হলে $\\frac{dy}{dx}$=?",
+   "options": {
+    "ক": "$\\frac{1}{1 + x^{2}}$",
+    "খ": "-$\\frac{1}{1 + x^{2}}$",
+    "গ": "$\\frac{1}{x + 1}$",
+    "ঘ": "$- \\frac{1}{x + 1}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0005",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\lim_{x \\rightarrow 0}\\frac{\\sin{2x}{^\\circ}}{x}$এর মান কোনটি?",
+   "options": {
+    "ক": "$\\frac{\\pi}{180}$",
+    "খ": "$\\frac{\\pi}{90}$",
+    "গ": "$\\frac{\\pi}{2}$",
+    "ঘ": "$\\frac{90}{\\pi}$"
+   },
+   "answer": "খ",
+   "explanation": "$\\lim_{x \\rightarrow 0}\\frac{\\sin{2x}{^\\circ}}{x}$ = $\\lim_{x \\rightarrow 0}\\frac{\\sin\\frac{\\pi x}{90}}{x}$=$\\frac{\\pi}{90}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0006",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{d}{dx}(\\log_{10}x)$এর মান কোনটি?",
+   "options": {
+    "ক": "$\\frac{1}{x}$",
+    "খ": "$\\frac{1}{x}$ $\\log _{10}e$",
+    "গ": "$\\frac{1}{x}$ $\\log _{e}10$",
+    "ঘ": "$\\log _{10} e$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0007",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "‘b’এর মান কত হলে y=bx(1-bx) বক্ররেখার মূলবিন্দুতে স্পর্শকটি x অক্ষের ধনাত্মক দিকের সাথে 60° কোণ উৎপন্ন করে?",
+   "options": {
+    "ক": "$- \\sqrt{3}$",
+    "খ": "$- \\frac{1}{\\sqrt{3}}$",
+    "গ": "$\\frac{1}{\\sqrt{3}}$",
+    "ঘ": "$\\sqrt{3}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0008",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "y= $\\frac{1}{x}$ হলে $y_{2}$ এর মান –",
+   "options": {
+    "ক": "$x^{-3}$",
+    "খ": "$x^{3}$",
+    "গ": "$2x^{-3}$",
+    "ঘ": "$2x^{3}$"
+   },
+   "answer": "গ",
+   "explanation": "y= $\\frac{1}{x}$বা,$y=x^{-1}$\nবা,$y_{1} = -1.x^{-2}$\nবা,$y_{2} = 2x^{-3}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0009",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\lim_{x \\rightarrow 2}\\frac{x^{3} - 8}{x^{2} - 4}$এর মান কোনটি?",
+   "options": {
+    "ক": "-4",
+    "খ": "0",
+    "গ": "1",
+    "ঘ": "3"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0010",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "y = sin $\\sqrt{x}$ হলে $\\frac{dy}{dx}$ এর মান কোনটি?",
+   "options": {
+    "ক": "$\\frac{\\cos\\sqrt{x}}{2\\sqrt{x}}$",
+    "খ": "$\\frac{\\sin\\sqrt{x}}{2\\sqrt{x}}$",
+    "গ": "$\\frac{\\cos\\sqrt{x}}{\\sqrt{x}}$",
+    "ঘ": "$\\frac{\\sin\\sqrt{x}}{\\sqrt{x}}$"
+   },
+   "answer": "ক",
+   "explanation": "y = sin $\\sqrt{x}$\n$\\frac{dy}{dx}$ = cos $\\sqrt{x}$ .$\\frac{1}{2\\sqrt{x}}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0011",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{d}{dx}\\left( \\cos\\frac{1}{x} \\right)$এর মান কোনটি?",
+   "options": {
+    "ক": "-sin$\\left( \\frac{1}{x} \\right)$",
+    "খ": "sin$\\left( \\frac{1}{x} \\right)$",
+    "গ": "$-x^{-2}sin \\left( \\frac{1}{x} \\right)$",
+    "ঘ": "$x^{-2} sin \\left( \\frac{1}{x} \\right)$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0012",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "y =n $e^{- nx}$ হলে, $y_{3}$ কোনটি?",
+   "options": {
+    "ক": "$–n^{4}e^{-nx}$",
+    "খ": "$–n^{3}e^{-nx}$",
+    "গ": "$n^{4}e^{-nx}$",
+    "ঘ": "$ne^{-nx}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0013",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি অসীম লিমিট ?",
+   "options": {
+    "ক": "$\\lim_{x \\rightarrow 0}\\frac{2}{5x^{2}}$",
+    "খ": "$\\lim_{x \\rightarrow 0}e^{- 3x}$",
+    "গ": "$\\lim_{x \\rightarrow \\infty}\\frac{1}{4^{x}}$",
+    "ঘ": "$\\lim_{x \\rightarrow \\infty}\\frac{3}{5^{x}}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0014",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$y =2x^{2}$ বক্ররেখার(-1,-2) বিন্দুতে স্পর্শকের ঢাল কোনটি?",
+   "options": {
+    "ক": "-4",
+    "খ": "-2",
+    "গ": "2",
+    "ঘ": "4"
+   },
+   "answer": "ক",
+   "explanation": "$y =2x^{2} ;$ $\\frac{dy}{dx}$ =4x\n(-1,-2) বিন্দুতে $\\frac{dy}{dx}$ = -4",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0015",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\lim_{x \\rightarrow 0}\\frac{\\sin{4x}}{\\tan{7x\\ }}$এর মান কত?",
+   "options": {
+    "ক": "0",
+    "খ": "$\\frac{4}{7}$",
+    "গ": "$\\frac{7}{4}$",
+    "ঘ": "∞"
+   },
+   "answer": "খ",
+   "explanation": "$\\lim_{x \\rightarrow 0}$ = $\\frac{\\sin{4x}}{\\tan{7x\\ }}$ =$\\frac{4}{7}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0016",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "y = $e^{\\sqrt{x}}$, হলে $\\frac{dy}{dx}$ =কত?",
+   "options": {
+    "ক": "2$e^{\\sqrt{x}}$",
+    "খ": "$\\frac{1}{2\\sqrt{x}}e^{\\sqrt{x}}$",
+    "গ": "$\\frac{1}{2\\sqrt{x}}$",
+    "ঘ": "$\\frac{2\\sqrt{x}}{e^{\\sqrt{x}}}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0017",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\lim_{x \\rightarrow 0}\\frac{\\sin{mx}}{x}$ = কত?",
+   "options": {
+    "ক": "0",
+    "খ": "∞",
+    "গ": "m",
+    "ঘ": "$\\frac{1}{m}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0018",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "y=$\\frac{1}{x}$হলে $y_{3} =$ কত?",
+   "options": {
+    "ক": "$- \\frac{6}{x^{4}}$",
+    "খ": "$\\frac{6}{x^{4}}$",
+    "গ": "6$x^{4}$",
+    "ঘ": "-6$x^{4}$"
+   },
+   "answer": "ক",
+   "explanation": "y= $\\frac{1}{x}$বা,$y=x^{-1}$\nবা,$y_{1} = -1.x^{-2}$\nবা,$y_{2} = 2x^{-3}$\nবা,$y_{3} = -6x^{-4}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0019",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$y =2x^{2}+3x+5$ বক্ররেখার (0,1) বিন্দুতে অভিলম্বের ঢাল কত?",
+   "options": {
+    "ক": "-3",
+    "খ": "$- \\frac{1}{3}$",
+    "গ": "$\\frac{1}{3}$",
+    "ঘ": "3"
+   },
+   "answer": "খ",
+   "explanation": "$y= 2x^{2}+3x+5$\nবা,$y_{1} =4x+3$\n(0,1) বিন্দুতে $y_{1} = 3$\n∴ অভিলম্বের ঢাল = $- \\frac{1}{3}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0020",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\lim_{x \\rightarrow 0}\\frac{\\sin{nx}}{x}$এর মান কোনটি?",
+   "options": {
+    "ক": "a",
+    "খ": "0",
+    "গ": "1",
+    "ঘ": "$\\frac{1}{a}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0021",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি f(x) = sin x হয় তবে $f^{- 1}(x)$এর অন্তরজ কোনটি?",
+   "options": {
+    "ক": "$\\frac{1}{2\\sqrt{1 - x^{2}}}$",
+    "খ": "$\\frac{- 1}{2\\sqrt{1 - x^{2}}}$",
+    "গ": "$\\frac{x}{\\sqrt{1 - x^{2}}}$",
+    "ঘ": "$\\frac{- x}{\\sqrt{1 - x^{2}}}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0022",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "y= $\\frac{1}{x^{2}}$ হলে (-1,0)বিন্দুতে $y_{1}$এর মান কত?",
+   "options": {
+    "ক": "2",
+    "খ": "1",
+    "গ": "-1",
+    "ঘ": "-2"
+   },
+   "answer": "ক",
+   "explanation": "y= $\\frac{1}{x^{- 2}}$বা,$y=x^{-2}$\nবা,$y_{1} = -2.x^{-3}$\n(-1,0) বিন্দুতে $y_{1}$এর মান = 2",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0023",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$f(x) = x-x^{2}$ফাংশনটির কোন বিন্দুতে অঙ্কিত স্পর্শক x অক্ষের সমান্তরাল?",
+   "options": {
+    "ক": "$\\left( \\frac{1}{2},\\frac{3}{4} \\right)$",
+    "খ": "$\\left( \\frac{1}{2},\\frac{1}{4} \\right)$",
+    "গ": "$\\left( - \\frac{1}{2}, - \\frac{1}{4} \\right)$",
+    "ঘ": "$\\left( - \\frac{1}{2}, - \\frac{3}{4} \\right)$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0024",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x) = ln(ln 2x)) হলে , f’(x) = কত?",
+   "options": {
+    "ক": "$\\frac{1}{\\ln{2x}}$",
+    "খ": "$\\frac{1}{2x}$",
+    "গ": "$\\frac{1}{{x\\ ln}{2x}}$",
+    "ঘ": "$\\frac{1}{{2x\\ ln}{2x}}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0025",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "y=$\\tan^{- 1}\\frac{6x}{1 - 9x^{2}}$হলে ,$\\frac{dy}{dx}$এর মান কোনটি?",
+   "options": {
+    "ক": "$\\frac{6}{1 + 36x^{2}}$",
+    "খ": "$\\frac{6}{1 + 3x^{2}}$",
+    "গ": "$\\frac{2}{1 + 9x^{2}}$",
+    "ঘ": "$\\frac{6}{1 + 9x^{2}}$"
+   },
+   "answer": "ঘ",
+   "explanation": "y=$\\tan^{- 1}\\frac{6x}{1 - 9x^{2}}$ = $\\tan^{- 1}\\frac{2.3x}{1 - (3{x)}^{2}} =tan^{-1}(3x)$\n$\\frac{dy}{dx}$ = 2. $\\frac{1}{1 + 9x^{2}}$ .3=$\\frac{6}{1 + 9x^{2}}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0026",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$y=4e^{x} + e^{-x}$এর লঘুমান কত?",
+   "options": {
+    "ক": "-4",
+    "খ": "3",
+    "গ": "3",
+    "ঘ": "5"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0027",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$y = x^{3}+2x+6$ বক্ররেখার (0,6) বিন্দুতে অভিলম্বের সমীকরণ কোনটি?",
+   "options": {
+    "ক": "2x-y+6=0",
+    "খ": "2x+y+6=0",
+    "গ": "x-2y+12=0",
+    "ঘ": "x+2y-12=0"
+   },
+   "answer": "ঘ",
+   "explanation": "$y = x^{3}+2x+6 ;$ $\\frac{dy}{dx}$ $= 3x^{2}+2;$\n(0,6) বিন্দুতে, $\\frac{dy}{dx}$ = 2 ;\nঅভিলম্ব : y-6 = $- \\frac{1}{2}$ (x-0) বা, x+2y-12=0",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0028",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\lim_{x \\rightarrow \\infty}\\frac{5^{x} - 5^{- x}}{5^{x} + 5^{- x}}$এর মান কোনটি?",
+   "options": {
+    "ক": "-5",
+    "খ": "-2",
+    "গ": "1",
+    "ঘ": "5"
+   },
+   "answer": "গ",
+   "explanation": "$\\lim_{x \\rightarrow \\infty}\\frac{5^{x} - 5^{- x}}{5^{x} + 5^{- x}}$ = $\\lim_{x \\rightarrow \\infty}$ $\\frac{5^{x}\\left( 1 - \\frac{5^{- x}}{5^{x}} \\right)}{5^{x}\\left( 1 + \\frac{5^{- x}}{5^{x}} \\right)}$ =$\\lim_{x \\rightarrow \\infty}$ $\\frac{\\left( 1 - \\frac{5^{- x}}{5^{x}} \\right)}{\\left( 1 + \\frac{5^{- x}}{5^{x}} \\right)}$ = $\\frac{1 - 0}{1 + 0}$ = 1",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0029",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$y = e^{-x}$ হলে,$y_{5}$ কোনটি?",
+   "options": {
+    "ক": "$-e^{x}$",
+    "খ": "$e^{-x}$",
+    "গ": "$-5 e^{-x}$",
+    "ঘ": "$5e^{-x}$"
+   },
+   "answer": "ক",
+   "explanation": "$y = e^{-x}$ এর n তম অন্তরজ $y_{n} =$ ${( - 1)}^{n}.$ $e^{-x}$\nn=5 হলে $y_{5} =$ ${( - 1)}^{5}.$ $e^{-x} = -e^{x}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0030",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{d}{dx}(\\cos\\sqrt{x})$এর মান কোনটি?",
+   "options": {
+    "ক": "-sin$\\sqrt{x}$",
+    "খ": "$- \\frac{\\sin\\sqrt{x}}{2\\sqrt{x}}$",
+    "গ": "$- \\frac{\\sin\\sqrt{x}}{\\sqrt{x}}$",
+    "ঘ": "$\\frac{\\sin\\sqrt{x}}{2\\sqrt{x}}$"
+   },
+   "answer": "খ",
+   "explanation": "y = cos $\\sqrt{x}$\n$\\frac{dy}{dx}$ = - sin $\\sqrt{x}$ .$\\frac{1}{2\\sqrt{x}}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0031",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "y = $e^{\\sqrt{x}}$হলে,$y_{1}$ কত?",
+   "options": {
+    "ক": "$e^{\\sqrt{x}}$",
+    "খ": "2$\\sqrt{x}e^{\\sqrt{x}}$",
+    "গ": "$\\frac{e^{\\sqrt{x}}}{2\\sqrt{x}}$",
+    "ঘ": "$\\frac{\\sqrt{x}e^{\\sqrt{x}}}{2}$"
+   },
+   "answer": "গ",
+   "explanation": "y = $e^{\\sqrt{x}}$ $y_{1} =$ $e^{\\sqrt{x}}$ . $\\frac{d}{dx}$($\\sqrt{x}$)=$\\ \\frac{e^{\\sqrt{x}}}{2\\sqrt{x}}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0032",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\lim_{x \\rightarrow \\infty}\\frac{2x^{2}}{3x^{2} - 4}$এর মান কত?",
+   "options": {
+    "ক": "$- \\frac{1}{4}$",
+    "খ": "0",
+    "গ": "$\\frac{2}{3}$",
+    "ঘ": "1"
+   },
+   "answer": "গ",
+   "explanation": "$\\lim_{x \\rightarrow \\infty}$ $\\frac{2x^{2}}{3x^{2} - 4}$ =$\\lim_{x \\rightarrow \\infty}$ $\\frac{2}{3 - \\frac{4}{x^{2}}}$ = $\\frac{2}{3 - \\frac{4}{\\infty}}$ =$\\frac{2}{3 - 0}$=$\\frac{2}{3}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0033",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "xএর কোন মানের জন্য f(x) = $\\frac{1}{3}$ $x^{3}-$ $\\frac{5}{2} x^{2} + 6x-1$এর চরম মান পাওয়া যাবে?",
+   "options": {
+    "ক": "-2,-3",
+    "খ": "-2,3",
+    "গ": "2,-3",
+    "ঘ": "2,3"
+   },
+   "answer": "ঘ",
+   "explanation": "f(x) = $\\frac{1}{3}$ $x^{3}-$ $\\frac{5}{2} x^{2} + 6x-1$\n$∴f’(x)=x^{2}-5x +6$\nচরম মানের জন্য, f’(x)= 0 বা, $x^{2}-5x +6 = 0$\nবা, $x^{2}-3x-2x+6=0$ বা, (x-2)(x-3) =0\n∴x=2 অথবা,x=3",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0034",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{d}{dx}(a^{10})$এর মান কোনটি?",
+   "options": {
+    "ক": "$a^{10} ln a$",
+    "খ": "$10 a^{9}$",
+    "গ": "$a^{10}$",
+    "ঘ": "0"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0035",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "xএর সাপেক্ষে$e^{\\sin^{2}x}$ এর অন্তরজ কোনটি?",
+   "options": {
+    "ক": "$e^{\\sin^{2}x}$. sin 2x",
+    "খ": "2 $e^{\\sin^{2}x}$.sin x",
+    "গ": "-$e^{\\sin^{2}x}$ . sin 2x",
+    "ঘ": "$e^{\\sin^{2}x}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0036",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{d}{dx}(5^{x})$ = কত?",
+   "options": {
+    "ক": "$x5^{x-1}$",
+    "খ": "$5^{x} ln5^{x}$",
+    "গ": "$5^{x} ln 5$",
+    "ঘ": "$x ln 5^{x}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0037",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x) = sin x ফাংশনটি নিচের কোন বিন্দুতে ক্রমবর্ধমান ?",
+   "options": {
+    "ক": "x=$\\frac{\\pi}{4}$",
+    "খ": "x=$\\frac{\\pi}{2}$",
+    "গ": "$\\pi$",
+    "ঘ": "$\\frac{5\\pi}{4}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0038",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x) = sin 2x হলে–\ni. $\\lim_{x \\rightarrow 0}\\frac{f(x)}{2x}$ =1\nii. f(x) = 2 cos 2x\niii. f(x)dx = cos 2x +c\nনিচের কোনটি সঠিক ?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i , ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "$\\lim_{x \\rightarrow 0}\\frac{f(x)}{2x}$ =$\\lim_{x \\rightarrow 0}$ $\\frac{\\sin{2x}}{2x}$ = 1\nf(x) = 2sinx.cosx",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0039",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x) ফাংশন x=a বিন্দুতে অবিচ্ছিন্ন হলে–\ni. f(x) সংজ্ঞায়িত হয়\nii. $\\lim_{x \\rightarrow a}{f(x)}$বিদ্যমান থাকে\niii. $\\lim_{x \\rightarrow a}{f(x)} = f(a)$হয় নিচের কোনটি সঠিক ?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i , ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0040",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: f(x) = cos x\n$\\lim_{x \\rightarrow 0}\\frac{f\\left( \\frac{\\pi}{3} - 3x \\right)}{3x}$ = কত?",
+   "options": {
+    "ক": "-1",
+    "খ": "0",
+    "গ": "1",
+    "ঘ": "∞"
+   },
+   "answer": "গ",
+   "explanation": "f(x) = cos x; f($\\frac{\\pi}{3} - 3x$) = cos($\\frac{\\pi}{2} - 3x$) =sin 3x; $\\lim_{x \\rightarrow 0}\\frac{f\\left( \\frac{\\pi}{3} - 3x \\right)}{3x}$ = $\\lim_{x \\rightarrow 0}$ $\\frac{\\sin{3x}}{3x}$ =1",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0041",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: f(x) = cos x\nf’’($\\frac{\\pi}{3}$)=কত?",
+   "options": {
+    "ক": "$- \\frac{\\sqrt{3}}{2}$",
+    "খ": "$- \\frac{1}{2}$",
+    "গ": "$\\frac{1}{2}$",
+    "ঘ": "$\\frac{\\sqrt{3}}{2}$"
+   },
+   "answer": "ঘ",
+   "explanation": "f(x) = cos x;f’(x) = -sin x;f”(x) =-cos x;\n∴f”($\\ \\frac{\\pi}{3}$) = - cos $\\frac{\\pi}{3}$ = $\\frac{\\sqrt{3}}{2}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0042",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{d}{dx} \\log _{2}x$এর মান কত?",
+   "options": {
+    "ক": "$\\frac{1}{x}$",
+    "খ": "$2^{x}$",
+    "গ": "$\\frac{1}{2\\ lnx}$",
+    "ঘ": "$\\frac{1}{x\\ ln2}$"
+   },
+   "answer": "ঘ",
+   "explanation": "$\\frac{d}{dx} \\log _{2}x =$ $\\frac{1}{x}$ $\\log _{2} e =$ $\\frac{1}{x\\ ln2}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0043",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\lim_{x \\rightarrow \\infty}\\frac{3^{x + 1} - 3^{- x}}{4.3^{x} + \\ 3^{- x}}$এর মান কত?",
+   "options": {
+    "ক": "$\\frac{1}{4}$",
+    "খ": "$\\frac{3}{4}$",
+    "গ": "1",
+    "ঘ": "∞"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0044",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি অসীম লিমিট?",
+   "options": {
+    "ক": "$\\lim_{x \\rightarrow 0}\\frac{1}{x^{3}}$",
+    "খ": "$\\lim_{x \\rightarrow \\infty}\\frac{1}{x^{3}}$",
+    "গ": "$\\lim_{x \\rightarrow 0} e^{x}$",
+    "ঘ": "$\\lim_{x \\rightarrow 0}$ $e^{-x}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0045",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{d}{dx}\\left( \\frac{\\sqrt{1 + sin2x}}{sinx + cosx)} \\right)$=?",
+   "options": {
+    "ক": "1",
+    "খ": "0",
+    "গ": "2 sin 2x",
+    "ঘ": "2 cos 2x"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0046",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{d^{n}}{{dx}^{n}}\\left( x^{n} \\right)$এর মান কোনটি?",
+   "options": {
+    "ক": "n!",
+    "খ": "x",
+    "গ": "1",
+    "ঘ": "0"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0047",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$y=x^{2} –x +1$ বক্ররেখার (2,3) বিন্দুতে অঙ্কিত অভিলম্বের ঢাল কত?",
+   "options": {
+    "ক": "3",
+    "খ": "-3",
+    "গ": "$\\frac{1}{3}$",
+    "ঘ": "$- \\frac{1}{3}$"
+   },
+   "answer": "ঘ",
+   "explanation": "$y=x^{2} –x +1$\n$\\frac{dy}{dx}$ =2x-1\n(2,3) বিন্দুতে $\\frac{dy}{dx}$ =2 x 2 – 1 =3\nঅভিলম্বের ঢাল = $- \\frac{1}{3}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0048",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\lim_{x \\rightarrow \\infty}\\frac{4 + 3x{- x}^{2}}{{7 + 2x + 3x}^{2}}$এর সঠিক মান কোনটি?",
+   "options": {
+    "ক": "$\\frac{4}{7}$",
+    "খ": "$\\frac{3}{2}$",
+    "গ": "$- \\frac{1}{3}$",
+    "ঘ": "$\\frac{1}{3}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0049",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\sqrt{(5 - x)(x + 3)}$রাশিমালায় x এর ডোমেন কোনটি?",
+   "options": {
+    "ক": "-5≤x<3",
+    "খ": "-3≤ x < 5",
+    "গ": "-3≤x≤5",
+    "ঘ": "-3 < x < 5"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0050",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যে প্রতীক কোন গাণিতিক প্রক্রিয়ায় একই মানে অবস্থান করে তাকে বলা হয়–",
+   "options": {
+    "ক": "চলক",
+    "খ": "ধ্রুবক",
+    "গ": "পরম মান",
+    "ঘ": "ফাংশন"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0051",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটিf(x)ফাংশনের লিমিট?",
+   "options": {
+    "ক": "$\\lim_{x \\rightarrow 0}$ f(x)=1",
+    "খ": "$\\lim_{x \\rightarrow 0}$ g(x) =1",
+    "গ": "$\\lim_{y \\rightarrow 0}$f(x)=1",
+    "ঘ": "$\\lim_{y \\rightarrow 0}$ f(y) =1"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0052",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\lim_{x \\rightarrow 0}\\frac{\\sin x}{x}$ =কত?",
+   "options": {
+    "ক": "0",
+    "খ": "1",
+    "গ": "∞",
+    "ঘ": "-1"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0053",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "|x-a|<δযেখানেδএকটি–",
+   "options": {
+    "ক": "ক্ষুদ্রতম সংখ্যা",
+    "খ": "ঋণাত্মক ক্ষুদ্র সংখ্যা",
+    "গ": "ধনাত্মক ক্ষুদ্র সংখ্যা",
+    "ঘ": "ধনাত্মক সংখ্যা"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0054",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\lim_{x \\rightarrow a + 0}f(x) = 1$দ্বারা বোঝানো হয়–",
+   "options": {
+    "ক": "বামসীমা",
+    "খ": "ডানসীমা",
+    "গ": "সীমা",
+    "ঘ": "ঋণাত্মক সীমা"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0055",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\lim_{x \\rightarrow a - 0}f(x) = 1$দ্বারা কী বোঝানো হয়?",
+   "options": {
+    "ক": "ডানসীমা",
+    "খ": "বামসীমা",
+    "গ": "একদিকবর্তী লিমিট",
+    "ঘ": "ধনাত্মক সংখ্যা"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0056",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\lim_{x \\rightarrow 0}\\frac{e^{x} - 4}{x}$=?",
+   "options": {
+    "ক": "0",
+    "খ": "∞",
+    "গ": "1",
+    "ঘ": "-1"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0057",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোন শর্তানুযায়ী|f(x)-1|<∈হবে ?",
+   "options": {
+    "ক": "$\\lim_{x \\rightarrow a}$ f(x) =1",
+    "খ": "M<x<-M, Mধনাত্মক বড় সংখ্যা",
+    "গ": "$\\lim_{x \\rightarrow 0}$ f(x)=+ ∞",
+    "ঘ": "-M<x<M,Mধনাত্মক সংখ্যা"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0058",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\lim_{x \\rightarrow 2}\\frac{x^{2} - 4}{x - 2}$ = কত?",
+   "options": {
+    "ক": "54",
+    "খ": "3",
+    "গ": "44",
+    "ঘ": "4"
+   },
+   "answer": "ঘ",
+   "explanation": "$\\lim_{x \\rightarrow 2}\\frac{x^{2} - 4}{x - 2}$ = $\\lim_{x \\rightarrow 2}\\frac{(x + 2)(x - 2)}{x - 2}$ = $\\lim_{x \\rightarrow 2}$ (x+2)= 4",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0059",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\lim_{x \\rightarrow 0}\\ xf(x)$=কত?",
+   "options": {
+    "ক": "20",
+    "খ": "0",
+    "গ": "10",
+    "ঘ": "∞"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0060",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\lim_{x \\rightarrow 0}\\frac{x^{n} - a^{n}}{x - a}$ =কত?",
+   "options": {
+    "ক": "$a^{n-1}$",
+    "খ": "$na^{n-1}$",
+    "গ": "$xa^{n-1}$",
+    "ঘ": "1"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0061",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "y=f(x) হলে x এর সাপেক্ষে f(x) এর অন্তরক কোনটি হবে ?",
+   "options": {
+    "ক": "$\\frac{dx}{dx}$",
+    "খ": "$\\left( \\frac{dx}{dy} \\right)$",
+    "গ": "$\\frac{dy}{dx}$",
+    "ঘ": "$\\left( \\frac{dy}{dx} \\right)$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0062",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\lim_{x \\rightarrow 2}\\frac{x^{2} + 2x - 8}{x - 2}$ = কত?",
+   "options": {
+    "ক": "2",
+    "খ": "6",
+    "গ": "$\\frac{1}{5}$",
+    "ঘ": "4"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0063",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\lim_{x \\rightarrow - 2}\\frac{x^{3} + 8}{x + 2}$ = কত?",
+   "options": {
+    "ক": "12",
+    "খ": "21",
+    "গ": "2",
+    "ঘ": "22"
+   },
+   "answer": "ক",
+   "explanation": "$\\lim_{x \\rightarrow - 2}\\frac{x^{3} + 8}{x + 2}$ =$\\lim_{x \\rightarrow - 2}$ $\\frac{{(x + 2)(x}^{2} - 2x + 4)}{x + 2}$ = $\\lim_{x \\rightarrow - 2}{(x}^{2} - 2x + 4)$ =12",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0064",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\lim_{x \\rightarrow 0}\\frac{\\tan{x\\ - \\sin x}}{x^{3}}$ = কত?",
+   "options": {
+    "ক": "1",
+    "খ": "4",
+    "গ": "$\\frac{1}{2}$",
+    "ঘ": "0"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0065",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো বিন্দুতে দুইটি অবিচ্ছিন্ন ফাংশনের অন্তর কি হবে ?",
+   "options": {
+    "ক": "অবিচ্ছিন্ন",
+    "খ": "সসীম",
+    "গ": "বিচ্ছিন্ন",
+    "ঘ": "অসীম"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0066",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "x=a বিন্দুতে f(x)এর মান কত?",
+   "options": {
+    "ক": "g(a)",
+    "খ": "f(x)",
+    "গ": "g(x)",
+    "ঘ": "f(a)"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0067",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\lim_{x \\rightarrow a} + f(x) = \\ \\lim_{x \\rightarrow a} - f(x)$ = $f(a)$হলে$f(x)$ ফাংশনটি কী হবে?",
+   "options": {
+    "ক": "বিচ্ছিন্ন",
+    "খ": "অবিচ্ছিন্ন",
+    "গ": "অসীম",
+    "ঘ": "সসীম"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0068",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\lim_{x \\rightarrow 0}\\frac{1}{x^{2}}$ = কত?",
+   "options": {
+    "ক": "0",
+    "খ": "∞",
+    "গ": "-∞",
+    "ঘ": "1"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0069",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "অন্তরক কী?",
+   "options": {
+    "ক": "বিশেষ লিমিট",
+    "খ": "লিমিট",
+    "গ": "ফাংশন",
+    "ঘ": "সমীকরণ"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0070",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\lim_{x \\rightarrow - \\infty}\\frac{3x - 2}{9x + 7}$ = কত?",
+   "options": {
+    "ক": "$\\frac{9}{2}$",
+    "খ": "$\\frac{1}{3}$",
+    "গ": "3",
+    "ঘ": "$\\frac{2}{9}$"
+   },
+   "answer": "খ",
+   "explanation": "$\\lim_{x \\rightarrow - \\infty}\\frac{3x - 2}{9x + 7}$ = $\\lim_{x \\rightarrow - \\infty}\\frac{3 - \\frac{2}{x}}{9 + \\frac{7}{x}}$ =$\\frac{3 - 0}{9 - 0}$ =$\\frac{1}{3}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0071",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\lim_{\\delta x \\rightarrow - 0}\\frac{\\delta y}{\\delta x}$দ্বারা কী বোঝায়?",
+   "options": {
+    "ক": "0",
+    "খ": "$\\frac{\\delta y}{\\delta x}$",
+    "গ": "$\\frac{dy}{dx}$",
+    "ঘ": "$\\frac{\\delta x}{\\delta y}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0072",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "মূলনিয়মে কোনো ফাংশনের অন্তরক নির্ণয় করার নিয়ম কয়টি?",
+   "options": {
+    "ক": "2টি",
+    "খ": "5টি",
+    "গ": "4টি",
+    "ঘ": "3টি"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0073",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "মূলনিয়মে x এর পরিবর্তে নিচের কোনটি হবে?",
+   "options": {
+    "ক": "x-h",
+    "খ": "h+x",
+    "গ": "h-x",
+    "ঘ": "–(x+h)"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0074",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{d}{dx}(x^{n})$= কত?",
+   "options": {
+    "ক": "$xn^{x-1}$",
+    "খ": "$nx^{n-1}$",
+    "গ": "$nx^{n-1}$",
+    "ঘ": "$xn^{1-n}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0075",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{d}{dx}(x)$= কত?",
+   "options": {
+    "ক": "0",
+    "খ": "1",
+    "গ": "x",
+    "ঘ": "$x^{2}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0076",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{d}{dx}(x^{7})$= কত?",
+   "options": {
+    "ক": "$6x^{7}$",
+    "খ": "$7x^{5}$",
+    "গ": "$7x^{7}$",
+    "ঘ": "$7x^{6}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0077",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{d}{dy}(\\sqrt[3]{y})$= কত?",
+   "options": {
+    "ক": "$y^{\\frac{1}{3} - 1}$",
+    "খ": "$\\frac{1}{2}y^{\\frac{1}{3} - 1}$",
+    "গ": "$\\frac{1}{3\\sqrt[3]{y^{2}}}$",
+    "ঘ": "$\\frac{1}{3}y^{- \\frac{2}{3}}$"
+   },
+   "answer": "গ",
+   "explanation": "$\\frac{d}{dy}(\\sqrt[3]{y})$ = $\\frac{1}{3}$ $y^{1/3-1} =$ $\\frac{1}{3\\sqrt[3]{y^{2}}}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0078",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\lim_{\\theta \\rightarrow 0}\\frac{\\sin\\theta}{\\theta}$ = কত?",
+   "options": {
+    "ক": "0",
+    "খ": "$\\frac{0}{0}$",
+    "গ": "1",
+    "ঘ": "∞"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0079",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{d}{dx}(x^{- \\ \\frac{1}{2}})$= কত?",
+   "options": {
+    "ক": "$\\frac{1}{2}x^{- \\frac{3}{2}}$",
+    "খ": "- $\\frac{1}{2}x^{\\frac{3}{2}}$",
+    "গ": "$\\frac{1}{2}x^{- \\frac{3}{2}}$",
+    "ঘ": "$- \\frac{1}{2\\sqrt{x^{3}}}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0080",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$e^{x}$ = কত?",
+   "options": {
+    "ক": "1+x-$\\frac{x^{2}}{2!}$+.....",
+    "খ": "1- x+$\\frac{x^{2}}{2!}$ - ……",
+    "গ": "1+x-$\\frac{x^{2}}{2!}$+…..",
+    "ঘ": "0"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0081",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{d}{dx}(e^{x})$= কত?",
+   "options": {
+    "ক": "1",
+    "খ": "$e^{x}$",
+    "গ": "$e^{0}$",
+    "ঘ": "e"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0082",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{d}{dx}(lnx)$= কত?",
+   "options": {
+    "ক": "x",
+    "খ": "1",
+    "গ": "$\\frac{1}{x}$",
+    "ঘ": "0"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0083",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{d}{dx}(5x^{3})$= কত?",
+   "options": {
+    "ক": "$5x^{2}$",
+    "খ": "$15x^{2}$",
+    "গ": "$-15x^{2}$",
+    "ঘ": "$3x^{2}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0084",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{d}{dx}(\\frac{2}{3}x^{9})$= কত?",
+   "options": {
+    "ক": "$9x^{8}$",
+    "খ": "$6x^{8}$",
+    "গ": "$3x^{8}$",
+    "ঘ": "$2x^{8}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0085",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{d}{dx}(4x^{- 5})$= কত?",
+   "options": {
+    "ক": "$20 x^{- 4}$",
+    "খ": "$20 x^{6}$",
+    "গ": "$-20x^{-6}$",
+    "ঘ": "$4x^{5}$"
+   },
+   "answer": "গ",
+   "explanation": "$\\frac{d}{dx}(4x^{- 5})$ $= 4 x (-5) x^{-5-1} = -20x^{-6}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0086",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{d}{dx}(\\frac{1}{x^{2}})$= কত?",
+   "options": {
+    "ক": "$2x^{-3}$",
+    "খ": "$-2x^{-3}$",
+    "গ": "$-2x^{3}$",
+    "ঘ": "$3x^{2}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0087",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{d}{dx}(\\frac{6}{x^{4}})$= কত?",
+   "options": {
+    "ক": "$24x^{-5}$",
+    "খ": "$-24 x^{5}$",
+    "গ": "$-24x^{-5}$",
+    "ঘ": "$24x^{-4}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0088",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{d}{dx}(x^{\\frac{3}{4}})$= কত?",
+   "options": {
+    "ক": "$\\frac{1}{4}x^{\\frac{1}{- 4}}$",
+    "খ": "3$x^{- \\frac{1}{4}}$",
+    "গ": "$x^{- \\frac{1}{4}}\\frac{3}{4}$",
+    "ঘ": "$\\frac{3}{4}x^{- \\frac{1}{4}}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0089",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{d}{dx}(3x^{- \\ \\frac{2}{3}})$= কত?",
+   "options": {
+    "ক": "2$x^{\\frac{5}{3}}$",
+    "খ": "-2$x^{\\frac{5}{3}}$",
+    "গ": "2$x^{- \\ \\frac{5}{3}}$",
+    "ঘ": "-5$x^{\\frac{2}{3}}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0090",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{d}{dx}(\\sqrt[3]{x^{2}})$= কত?",
+   "options": {
+    "ক": "$\\frac{3}{2}x^{\\frac{1}{2}}$",
+    "খ": "$x^{- \\frac{1}{2}}\\frac{2}{3}$",
+    "গ": "$\\frac{1}{3}x^{- \\frac{1}{3}}$",
+    "ঘ": "$\\frac{2}{3}x^{\\frac{1}{3}}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0091",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{d}{dx}\\left( \\sqrt{x^{- 3}} \\right)$= কত?",
+   "options": {
+    "ক": "$\\frac{3}{2}x^{\\frac{5}{2}}$",
+    "খ": "$- \\frac{3}{2}x^{\\frac{5}{2}}$",
+    "গ": "$- \\frac{3}{2}x^{- \\frac{5}{2}}$",
+    "ঘ": "$\\frac{3}{2}x^{- \\frac{5}{2}}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0092",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{d}{dx}{(x + \\frac{1}{x})}^{2}$= কত?",
+   "options": {
+    "ক": "2x+$\\frac{2}{x^{2}}$",
+    "খ": "2x+$\\frac{2}{x^{3}}$",
+    "গ": "2x-$\\frac{2}{x^{3}}$",
+    "ঘ": "x-$\\frac{1}{x^{3}}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0093",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "y=3x+5 এর ঢাল কত?",
+   "options": {
+    "ক": "5",
+    "খ": "3",
+    "গ": "1",
+    "ঘ": "2"
+   },
+   "answer": "খ",
+   "explanation": "y=3x+5 সমীকরণকে y=mx+5 এর সাথে তুলনা করে পাই ,m = 3",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0094",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$y = 4x^{3}+3x^{2}-6x+1$বক্ররেখার কোন বিন্দুতে স্পর্শক x অক্ষের সমান্তরাল।",
+   "options": {
+    "ক": "(1,6)",
+    "খ": "(1-6)",
+    "গ": "(-1,9)",
+    "ঘ": "(-1,6)"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0095",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "y=f(x) ফাংশনের প্রথম ক্রমের অন্তরজ নিচের কোনটি?",
+   "options": {
+    "ক": "y’’",
+    "খ": "$y_{2}$",
+    "গ": "$\\frac{dy}{dx}$",
+    "ঘ": "x’"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0096",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "y=f(x)ফাংশনের n তম অন্তরজ নিচের কোনটি?",
+   "options": {
+    "ক": "$y^{n}$",
+    "খ": "$\\frac{dy^{n}}{d^{n}x}$",
+    "গ": "f’’(x)",
+    "ঘ": "$\\frac{dy}{dx}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0097",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{d}{dx}\\left( \\sin^{- 1}x \\right)$ = কত?",
+   "options": {
+    "ক": "$\\frac{1}{\\sqrt{x^{2} - 1}}$",
+    "খ": "$\\frac{1}{\\sqrt{{1 + x}^{2}}}$",
+    "গ": "$\\sqrt{{1 - x}^{2}}$",
+    "ঘ": "$\\frac{1}{\\sqrt{{1 - x}^{2}}}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0098",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{d}{dx}\\left( \\sec^{- 1}x \\right)$ = কত?",
+   "options": {
+    "ক": "$\\frac{1}{\\sqrt{x^{2} - 1}}$",
+    "খ": "$\\frac{1}{x\\sqrt{x^{2} - 1}}$",
+    "গ": "$\\frac{1}{x\\sqrt{{1 - x}^{2}}}$",
+    "ঘ": "$\\frac{1}{x^{2}\\sqrt{x - 1}}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0099",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$y=x^{2}-2x$ ফাংশনের f’’(x) =কত?",
+   "options": {
+    "ক": "0",
+    "খ": "2",
+    "গ": "2x-2",
+    "ঘ": "1"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

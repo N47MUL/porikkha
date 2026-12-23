@@ -1659,6 +1659,2481 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0001",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A=$\\begin{bmatrix} 2 & - 1 \\\\ 5 & - 3 \\end{bmatrix}$হলে নিচের কোনটির মান$A^{- 1}$ ?",
+   "options": {
+    "ক": "$\\begin{bmatrix} - 3 & 1 \\\\ 5 & 2 \\end{bmatrix}$",
+    "খ": "$\\begin{bmatrix} - 3 & - 1 \\\\ - 5 & - 2 \\end{bmatrix}$",
+    "গ": "$\\begin{bmatrix} 3 & - 1 \\\\ 5 & - 2 \\end{bmatrix}$",
+    "ঘ": "$\\begin{bmatrix} - 3 & 1 \\\\ - 5 & - 2 \\end{bmatrix}$"
+   },
+   "answer": "গ",
+   "explanation": "$\\begin{bmatrix} a & b \\\\ c & d \\end{bmatrix}$ এর Inverse = $\\frac{1}{ad - bc}\\begin{bmatrix} d & - b \\\\ - c & a \\end{bmatrix}$\nA=$\\begin{bmatrix} 2 & - 1 \\\\ 5 & - 3 \\end{bmatrix}$ এর Inverse = $\\frac{1}{- 6 + 5}\\begin{bmatrix} - 3 & 1 \\\\ - 5 & 2 \\end{bmatrix}$ = $\\begin{bmatrix} 3 & - 1 \\\\ 5 & - 2 \\end{bmatrix}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0002",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A ম্যাট্রিক্সের ক্রমp x n এবং B ম্যাট্রিক্সের ক্রম n x m হলে AB x Bম্যাট্রিক্সের ক্রম কোনটি ?",
+   "options": {
+    "ক": "p x m",
+    "খ": "n x p",
+    "গ": "m x n",
+    "ঘ": "m x p"
+   },
+   "answer": "ক",
+   "explanation": "(p x n) . (n x m) = p x m",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0003",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A=$\\begin{bmatrix} 2 & 0 & 0 \\\\ 0 & 3 & 0 \\\\ 0 & 0 & 4 \\end{bmatrix}$এর $A^{- 1}$কোনটি ?",
+   "options": {
+    "ক": "$\\frac{1}{\\begin{bmatrix} 2 & 0 & 0 \\\\ 0 & 3 & 0 \\\\ 0 & 0 & 4 \\end{bmatrix}}$",
+    "খ": "$\\frac{1}{24}\\begin{bmatrix} 2 & 0 & 0 \\\\ 0 & 3 & 0 \\\\ 0 & 0 & 4 \\end{bmatrix}$",
+    "গ": "24$\\begin{bmatrix} 2 & 0 & 0 \\\\ 0 & 3 & 0 \\\\ 0 & 0 & 4 \\end{bmatrix}$",
+    "ঘ": "$\\begin{bmatrix} \\frac{1}{2} & 0 & 0 \\\\ 0 & \\frac{1}{3} & 0 \\\\ 0 & 0 & \\frac{1}{4} \\end{bmatrix}$"
+   },
+   "answer": "ঘ",
+   "explanation": "$\\begin{bmatrix} x & 0 & 0 \\\\ 0 & y & 0 \\\\ 0 & 0 & z \\end{bmatrix}$ ম্যাট্রিক্সের বিপরীত ম্যাট্রিক্স হচ্ছে = $\\begin{bmatrix} \\frac{1}{x} & 0 & 0 \\\\ 0 & \\frac{1}{y} & 0 \\\\ 0 & 0 & \\frac{1}{z} \\end{bmatrix}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0004",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A=$\\begin{bmatrix} 2 & 3 \\\\ 4 & 1 \\end{bmatrix}$ হলে Adj A=?",
+   "options": {
+    "ক": "$\\begin{bmatrix} 1 & 3 \\\\ 4 & 2 \\end{bmatrix}$",
+    "খ": "$\\begin{bmatrix} 2 & 4 \\\\ 3 & 1 \\end{bmatrix}$",
+    "গ": "$\\begin{bmatrix} 1 & - 3 \\\\ - 4 & 2 \\end{bmatrix}$",
+    "ঘ": "$\\begin{bmatrix} - 1 & 3 \\\\ 4 & - 2 \\end{bmatrix}$"
+   },
+   "answer": "গ",
+   "explanation": "A=$\\begin{bmatrix} a & b \\\\ c & d \\end{bmatrix}$ হলে Adj A = $\\begin{bmatrix} d & - b \\\\ - c & a \\end{bmatrix}$\n$\\therefore$ $\\begin{bmatrix} 2 & 3 \\\\ 4 & 1 \\end{bmatrix}$ এর Adj = $\\begin{bmatrix} 1 & - 3 \\\\ - 4 & 2 \\end{bmatrix}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0005",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "P=$\\lbrack\\begin{matrix} 1 & 2 & 3 \\end{matrix}\\rbrack$ও Q=$\\begin{bmatrix} 0 \\\\ 1 \\\\ 2 \\end{bmatrix}$হলে, PQ্এর মান ?",
+   "options": {
+    "ক": "$\\ \\lbrack 8\\rbrack$",
+    "খ": "$\\lbrack 1476\\rbrack$",
+    "গ": "$\\begin{bmatrix} 0 \\\\ 2 \\\\ 6 \\end{bmatrix}$",
+    "ঘ": "$\\begin{matrix} \\lbrack 0 & 2 & 6 \\end{matrix}\\rbrack$"
+   },
+   "answer": "ক",
+   "explanation": "PQ = =$\\lbrack\\begin{matrix} 1 & 2 & 3 \\end{matrix}\\rbrack$ . $\\begin{bmatrix} 0 \\\\ 1 \\\\ 2 \\end{bmatrix}$ = [0+2+6]=8",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0006",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| \\begin{matrix} 1 & 1 & 3 \\\\ 0 & - 1 & x \\\\ 1 & - 3 & 3 \\end{matrix} \\right|$নির্ণায়কটির(1,2) তম অনুরাশি -3 হলে, x এর মান–",
+   "options": {
+    "ক": "-12",
+    "খ": "-3",
+    "গ": "3",
+    "ঘ": "12"
+   },
+   "answer": "গ",
+   "explanation": "(1,2) তম অনুরাশি = $\\left| \\begin{matrix} 0 & x \\\\ 1 & 3 \\end{matrix} \\right|$ = 0-x\n-x= -3 বা x=3",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0007",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "P=$\\left\\lbrack \\begin{matrix} 1 & 2 & 3 \\\\ 2 & 3 & 4 \\end{matrix}\\begin{matrix} 4 \\\\ 5 \\end{matrix} \\right\\rbrack$ এবং Q=$\\left\\lbrack \\begin{array}{r} 1 \\\\ 2 \\\\ 3 \\\\ 4 \\end{array} \\right\\rbrack$হলে নিচের কোনটির মান ?",
+   "options": {
+    "ক": "1 x 2",
+    "খ": "2 x 1",
+    "গ": "4 x 1",
+    "ঘ": "4 x 4"
+   },
+   "answer": "খ",
+   "explanation": "P এর মাত্রা = (2 x 4)\nQ ‘’ ‘’ = (4 x 1)\n$\\therefore$ (2 x 4) . (4 x 1) হতে (2 x 1)",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0008",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "B=$\\begin{bmatrix} 2 & - 7 \\\\ 1 & - 4 \\end{bmatrix}$হলে, $B^{- 1}$ কোনটি ?",
+   "options": {
+    "ক": "$\\begin{bmatrix} - 4 & 7 \\\\ - 1 & 2 \\end{bmatrix}$",
+    "খ": "$\\begin{bmatrix} 4 & - 7 \\\\ 1 & - 2 \\end{bmatrix}$",
+    "গ": "$\\begin{bmatrix} 4 & - 1 \\\\ 7 & - 2 \\end{bmatrix}$",
+    "ঘ": "$\\begin{bmatrix} 2 & - 1 \\\\ 7 & - 4 \\end{bmatrix}$"
+   },
+   "answer": "খ",
+   "explanation": "$\\begin{bmatrix} a & b \\\\ c & d \\end{bmatrix}$ এর Inverse = $\\frac{1}{ad - bc}\\begin{bmatrix} d & - b \\\\ - c & a \\end{bmatrix}$\n$\\therefore$ $\\begin{bmatrix} 2 & - 7 \\\\ 1 & - 4 \\end{bmatrix}$ ’’ ’’ = $\\frac{1}{- 8 + 7}$ $\\begin{bmatrix} - 4 & 7 \\\\ - 1 & 2 \\end{bmatrix}$= $\\begin{bmatrix} 4 & - 7 \\\\ 1 & - 2 \\end{bmatrix}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0009",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "Aএবং B ম্যাট্রিক্সের ক্রম যথাক্রমে 4 x 5 এবং 5 x 4 হলে AB ম্যাট্রিক্সের ক্রম–",
+   "options": {
+    "ক": "5 x 5",
+    "খ": "4 x 4",
+    "গ": "5 x 5",
+    "ঘ": "4 x 4"
+   },
+   "answer": "ঘ",
+   "explanation": "A ম্যাট্রিক্সের ক্রম m x n এবং B ম্যাট্রিক্সের ক্রম n x p হলে ম্যাট্রিক্সের ক্রম হবে m x p",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0010",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\begin{bmatrix} 2 & 0 & 1 \\\\ 0 & 2 & 0 \\\\ 1 & 0 & 2 \\end{bmatrix}$একটি –",
+   "options": {
+    "ক": "কর্ণ ম্যাট্রিক্স",
+    "খ": "প্রতিসম ম্যাট্রিক্স",
+    "গ": "স্কেলার ম্যাট্রিক্স",
+    "ঘ": "ব্যতিক্রমী ম্যাট্রিক্স"
+   },
+   "answer": "খ",
+   "explanation": "A = A’ হলে A ম্যাট্রিক্সটি প্রতিসম ম্যাট্রিক্স হয়। এখানে, $\\begin{bmatrix} 2 & 0 & 1 \\\\ 0 & 2 & 0 \\\\ 1 & 0 & 2 \\end{bmatrix}$ = $\\begin{bmatrix} 2 & 0 & 1 \\\\ 0 & 2 & 0 \\\\ 1 & 0 & 2 \\end{bmatrix}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0011",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A,Bএবং C ম্যাট্রিক্সগুলির মাত্রা যথাক্রমে 4 x 3,3 x 4 এবং7 x 4 হলে (B+$A^{T}$).$C^{T}$ম্যাট্রিক্সের মাত্রা কত ?",
+   "options": {
+    "ক": "3 x 4",
+    "খ": "3 x 7",
+    "গ": "4 x 3",
+    "ঘ": "4 x 7"
+   },
+   "answer": "খ",
+   "explanation": "এর মাত্রা = (3 x 4) (\n3 x 4). (4 x 7)গুণফলের মাত্রা = 3 x 7",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0012",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A+B = $\\begin{bmatrix} 2 & - 3 \\\\ 4 & - 1 \\end{bmatrix}$ এবং A-B = $\\begin{bmatrix} 4 & 5 \\\\ - 2 & 7 \\end{bmatrix}$ হলে নিচের কোনটি B ম্যাট্রিক্স?",
+   "options": {
+    "ক": "$\\begin{bmatrix} - 1 & - 4 \\\\ 3 & - 4 \\end{bmatrix}$",
+    "খ": "$\\begin{bmatrix} - 1 & 1 \\\\ - 2 & 7 \\end{bmatrix}$",
+    "গ": "$\\begin{bmatrix} 6 & 2 \\\\ 2 & 6 \\end{bmatrix}$",
+    "ঘ": "$\\begin{bmatrix} 3 & 1 \\\\ 1 & 3 \\end{bmatrix}$"
+   },
+   "answer": "ক",
+   "explanation": "(A+B) – (A-B) = $\\begin{bmatrix} 2 & - 3 \\\\ 4 & - 1 \\end{bmatrix}$ - $\\begin{bmatrix} 4 & 5 \\\\ - 2 & 7 \\end{bmatrix}$\n=$\\begin{bmatrix} 2 - 4 & - 3 - 5 \\\\ 4 + 2 & - 1 - 7 \\end{bmatrix}$ = $\\begin{bmatrix} - 2 & - 8 \\\\ 6 & - 8 \\end{bmatrix}$\nB= $\\frac{1}{2}\\begin{bmatrix} - 2 & - 8 \\\\ 6 & - 8 \\end{bmatrix}$ = $\\begin{bmatrix} - 1 & - 4 \\\\ 3 & - 4 \\end{bmatrix}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0013",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "K এর মান কত হলে$\\begin{bmatrix} 3 & 6 \\\\ 5 & k \\end{bmatrix}$ ম্যাট্রিক্সটি ব্যতিক্রমী হবে ?",
+   "options": {
+    "ক": "-10",
+    "খ": "0",
+    "গ": "3",
+    "ঘ": "10"
+   },
+   "answer": "ঘ",
+   "explanation": "ম্যাট্রিক্সটি ব্যতিক্রমী হলে , $\\begin{bmatrix} 3 & 6 \\\\ 5 & k \\end{bmatrix}$ = 0\nবা, 3k -30 = 0 বা,3k=30; k =10",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0014",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "2$\\left| \\begin{matrix} 2 & 5 & x \\\\ 3 & 6 & y \\\\ 4 & 7 & z \\end{matrix} \\right|$নির্ণায়কের সমান কোনটি ?",
+   "options": {
+    "ক": "$\\left| \\begin{matrix} 4 & 10 & 2x \\\\ 6 & 12 & 2y \\\\ 8 & 14 & z \\end{matrix} \\right|$",
+    "খ": "$\\left| \\begin{matrix} 4 & 10 & 2x \\\\ 6 & 12 & 2y \\\\ 8 & 14 & 2z \\end{matrix} \\right|$",
+    "গ": "$\\left| \\begin{matrix} 4 & 7 & x + 2 \\\\ 6 & 8 & y + 2 \\\\ 8 & 9 & z + 2 \\end{matrix} \\right|$",
+    "ঘ": "$\\left| \\begin{matrix} 2 & 10 & x \\\\ 3 & 12 & y \\\\ 4 & 14 & z \\end{matrix} \\right|$"
+   },
+   "answer": "ঘ",
+   "explanation": "2$\\left| \\begin{matrix} 2 & 5 & x \\\\ 3 & 6 & y \\\\ 4 & 7 & z \\end{matrix} \\right|$= $\\left| \\begin{matrix} 2 & 2.5 & 2.x \\\\ 3 & 2.6 & 2.y \\\\ 4 & 2.7 & 2.z \\end{matrix} \\right|$= $\\left| \\begin{matrix} 2 & 10 & x \\\\ 3 & 12 & y \\\\ 4 & 14 & z \\end{matrix} \\right|$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0015",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| \\begin{matrix} 2 & - 4 & 6 \\\\ 3 & x & - 5 \\\\ 5 & - 10 & 9 \\end{matrix} \\right|$ = 0 হলে, x মান কোনটি ?",
+   "options": {
+    "ক": "-4",
+    "খ": "-6",
+    "গ": "5",
+    "ঘ": "6"
+   },
+   "answer": "খ",
+   "explanation": "x=-6 হলে ১ম কলাম ও ২য় কলাম সমান হবে। তাই x=-6",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0016",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\begin{bmatrix} p + 1 & 6 \\\\ 4 & 8 \\end{bmatrix}$ম্যাট্রিক্সটি ব্যতিক্রমী হলে , pএর মান –",
+   "options": {
+    "ক": "-8",
+    "খ": "-4",
+    "গ": "4",
+    "ঘ": "6"
+   },
+   "answer": "খ",
+   "explanation": "$\\begin{bmatrix} p + 1 & 6 \\\\ 4 & 8 \\end{bmatrix}$ ম্যাট্রিক্সটি ব্যতিক্রমী হলে $\\begin{bmatrix} p + 1 & 6 \\\\ 4 & 8 \\end{bmatrix} = 0$ বা, -8p-8-24=0 বা, -8p = 32 ; p=4",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0017",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A=$\\left| \\begin{matrix} 2 & 3 & - 1 \\\\ 5 & 6 & 0 \\\\ - 2 & 1 & 4 \\end{matrix} \\right|$নির্ণায়কটির (2,3)তম সহগুণক কোনটি ?",
+   "options": {
+    "ক": "-8",
+    "খ": "-3",
+    "গ": "8",
+    "ঘ": "17"
+   },
+   "answer": "ক",
+   "explanation": "(2,3)তম সহগুণক $= (-1) ^{2+3}$ $\\left| \\begin{matrix} 2 & 3 \\\\ - 2 & 1 \\end{matrix} \\right|$ = -(2+6) =-8",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0018",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A ম্যাট্রিক্সের ক্রম 2 x 4 এবং B ম্যাট্রিক্সের ক্রম 4 x 3 হলে , ABএর ক্রম কোনটি ?",
+   "options": {
+    "ক": "2 x 4",
+    "খ": "2 x 3",
+    "গ": "3 x 2",
+    "ঘ": "4 x 4"
+   },
+   "answer": "খ",
+   "explanation": "A ম্যাট্রিক্সের ক্রম 2 x 4 এবং B ম্যাট্রিক্সের ক্রম 4 x 3 | (2 x 4) . (4 x 3) = (2 x 3)",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0019",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| \\begin{matrix} 5 & 0 & 1 \\\\ - 3 & 2 & 3 \\\\ 6 & 7 & - 1 \\end{matrix} \\right|$নির্ণায়কে (2,1)তম ভিন্ন সহগুণক কত?",
+   "options": {
+    "ক": "-7",
+    "খ": "-3",
+    "গ": "3",
+    "ঘ": "7"
+   },
+   "answer": "ঘ",
+   "explanation": "(2,3)তম ভুক্তির সহগুণক = -$\\left| \\begin{matrix} 0 & 1 \\\\ 7 & - 1 \\end{matrix} \\right|$ $^{= -(}0 – 7) = 7$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0020",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A=$\\begin{bmatrix} 3 & 5 & 1 \\\\ 4 & 0 & 2 \\\\ 1 & 6 & 4 \\end{bmatrix}$হলে A-2I=?",
+   "options": {
+    "ক": "$\\begin{bmatrix} 5 & 5 & 1 \\\\ 4 & 2 & 2 \\\\ 1 & 6 & 6 \\end{bmatrix}$",
+    "খ": "$\\begin{bmatrix} 1 & 5 & 1 \\\\ 4 & - 2 & 2 \\\\ 1 & 6 & 2 \\end{bmatrix}$",
+    "গ": "$\\begin{bmatrix} 1 & 3 & - 1 \\\\ 4 & 0 & 2 \\\\ 1 & 6 & 4 \\end{bmatrix}$",
+    "ঘ": "$\\begin{bmatrix} 1 & 3 & - 1 \\\\ 2 & - 2 & 0 \\\\ - 1 & 4 & 2 \\end{bmatrix}$"
+   },
+   "answer": "খ",
+   "explanation": "A-2I = $\\begin{bmatrix} 3 & 5 & 1 \\\\ 4 & 0 & 2 \\\\ 1 & 6 & 4 \\end{bmatrix}$ - 2$\\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{bmatrix}$ = $\\begin{bmatrix} 3 - 2 & 5 - 0 & 1 - 0 \\\\ 4 - 0 & 0 - 2 & 2 - 0 \\\\ 1 - 0 & 6 - 0 & 4 - 2 \\end{bmatrix}$ = $\\begin{bmatrix} 1 & 5 & 1 \\\\ 4 & - 2 & 2 \\\\ 1 & 6 & 2 \\end{bmatrix}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0021",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A=$\\begin{bmatrix} 3 & 1 \\\\ 2 & 0 \\end{bmatrix}$ , B=$\\left\\lbrack \\begin{array}{r} 6 \\\\ 4 \\end{array} \\right\\rbrack$ ,X=$\\left\\lbrack \\begin{array}{r} x \\\\ y \\end{array} \\right\\rbrack$এবং AX=B হলে (x,y)= কত ?",
+   "options": {
+    "ক": "(2,0)",
+    "খ": "(2,2)",
+    "গ": "(2,4)",
+    "ঘ": "(4,-3)"
+   },
+   "answer": "ক",
+   "explanation": "A X = B বা, $\\begin{bmatrix} 3 & 1 \\\\ 2 & 0 \\end{bmatrix}\\left\\lbrack \\begin{array}{r} x \\\\ y \\end{array} \\right\\rbrack = \\ \\left\\lbrack \\begin{array}{r} 6 \\\\ 4 \\end{array} \\right\\rbrack$ বা, $\\left\\lbrack \\begin{array}{r} 2x + y \\\\ 2x + 0 \\end{array} \\right\\rbrack$ = $\\left\\lbrack \\begin{array}{r} 6 \\\\ 4 \\end{array} \\right\\rbrack$ বা, 2x=4; x=2 আবার 3x + y = 6 ; 3.2+y=0; y=0 ; (x,y) = (2,0)",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0022",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "P এর কোন মানের জন্য $\\left| \\begin{matrix} 1 & 2 & 3 \\\\ 1 & 2 & p \\\\ 3 & 4 & 0 \\end{matrix} \\right|$নির্ণায়কের মান শূন্য হবে?",
+   "options": {
+    "ক": "$\\frac{- 3}{5}$",
+    "খ": "$\\frac{3}{5}$",
+    "গ": "-3",
+    "ঘ": "3"
+   },
+   "answer": "ঘ",
+   "explanation": "অপশন চারটি থেকে P এর পরিবর্তে $3$ বসালেই প্রদত্ত ১ম ও ২য় সারি একই হয়। সুতরাং প্রদত্ত নির্ণায়কের মান শূন্য হবে।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0023",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| \\begin{array}{r} 0\\ \\ \\ \\ \\ \\ \\ \\ 1 \\\\ 2\\ \\ \\ - 1 \\end{array} \\right|$এর মান কোনটি ?",
+   "options": {
+    "ক": "-3",
+    "খ": "-2",
+    "গ": "2",
+    "ঘ": "3"
+   },
+   "answer": "খ",
+   "explanation": "$\\left| \\begin{array}{r} 0\\ \\ \\ \\ \\ \\ \\ \\ 1 \\\\ 2\\ \\ \\ - 1 \\end{array} \\right|$= 0 x (-1)=2 x 1 = 0 -2 =-2",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0024",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A=$\\begin{bmatrix} s & 0 \\\\ 0 & s \\end{bmatrix}$,$\\forall s\\ \\epsilon\\mathbb{\\ R\\ }$এবং$\\ s \\neq 0$ হলে $A^{- 1}$কোনটি ?",
+   "options": {
+    "ক": "$\\begin{bmatrix} \\frac{1}{s} & 0 \\\\ 0 & s \\end{bmatrix}$",
+    "খ": "$\\begin{bmatrix} \\frac{1}{s} & 0 \\\\ 0 & \\frac{1}{s} \\end{bmatrix}$",
+    "গ": "$\\begin{bmatrix} - \\frac{1}{s} & 0 \\\\ 0 & - \\frac{1}{s} \\end{bmatrix}$",
+    "ঘ": "$\\begin{bmatrix} \\frac{- 1}{s} & 0 \\\\ 0 & - s \\end{bmatrix}$"
+   },
+   "answer": "খ",
+   "explanation": "A=$\\begin{bmatrix} s & 0 \\\\ 0 & s \\end{bmatrix}$ = $\\begin{bmatrix} a & b \\\\ c & d \\end{bmatrix}$ (ধরি)\n$∴A^{-1}$ $\\frac{\\begin{bmatrix} d & - b \\\\ - c & a \\end{bmatrix}\\ }{|A|}$ = $\\frac{\\begin{bmatrix} s & - 0 \\\\ - 0 & s \\end{bmatrix}}{\\begin{bmatrix} s & 0 \\\\ 0 & s \\end{bmatrix}}$ = $\\frac{\\begin{bmatrix} s & 0 \\\\ 0 & s \\end{bmatrix}}{s^{2}}$ = $\\begin{bmatrix} \\frac{1}{s} & 0 \\\\ 0 & \\frac{1}{s} \\end{bmatrix}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0025",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A=$\\begin{bmatrix} 8 & - 5 \\\\ 6 & 4 \\end{bmatrix}$হলে $A^{- 1}$=কত?",
+   "options": {
+    "ক": "-$\\frac{1}{2}\\begin{bmatrix} 4 & 5 \\\\ 6 & 8 \\end{bmatrix}$",
+    "খ": "$\\frac{1}{2}\\begin{bmatrix} 4 & 5 \\\\ 6 & 8 \\end{bmatrix}$",
+    "গ": "$\\frac{1}{2}\\begin{bmatrix} 8 & 5 \\\\ 6 & 4 \\end{bmatrix}$",
+    "ঘ": "$\\frac{1}{2}\\begin{bmatrix} 4 & - 6 \\\\ - 5 & 8 \\end{bmatrix}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0026",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$a$ এর মান কত হলে$\\begin{bmatrix} - 4 & 0 & - 2 \\\\ 0 & 5 & a \\\\ - 2 & 4 & 0 \\end{bmatrix}$ ম্যাট্রিক্সটি প্রতিসম হবে?",
+   "options": {
+    "ক": "-4",
+    "খ": "-2",
+    "গ": "0",
+    "ঘ": "4"
+   },
+   "answer": "ঘ",
+   "explanation": "ধরি, ম্যাট্রিক্স A = $\\begin{bmatrix} - 4 & 0 & - 2 \\\\ 0 & 5 & a \\\\ - 2 & 4 & 0 \\end{bmatrix}$\nA ম্যাট্রিক্সটি প্রতিসম হবে যদি $A = A^{t}$ হয়| বা, $\\begin{bmatrix} - 4 & 0 & - 2 \\\\ 0 & 5 & a \\\\ - 2 & 4 & 0 \\end{bmatrix}$ = ${\\begin{bmatrix} - 4 & 0 & - 2 \\\\ 0 & 5 & a \\\\ - 2 & 4 & 0 \\end{bmatrix}\\ }^{t}$\nবা, $\\begin{bmatrix} - 4 & 0 & - 2 \\\\ 0 & 5 & a \\\\ - 2 & 4 & 0 \\end{bmatrix}$ = $\\begin{bmatrix} - 4 & 0 & - 2 \\\\ 0 & 5 & a \\\\ - 2 & 4 & 0 \\end{bmatrix}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0027",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোন নির্ণায়কের মান শূন্য?",
+   "options": {
+    "ক": "$\\left| \\begin{matrix} 1 & 0 & 2 \\\\ 2 & 0 & 1 \\\\ 1 & 3 & 0 \\end{matrix} \\right|$",
+    "খ": "$\\left| \\begin{matrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{matrix} \\right|$",
+    "গ": "$\\left| \\begin{matrix} 4 & 0 & 8 \\\\ 2 & 3 & 4 \\\\ 1 & 5 & 2 \\end{matrix} \\right|$",
+    "ঘ": "$\\left| \\begin{matrix} 0 & 0 & 1 \\\\ 1 & 2 & 3 \\\\ 0 & 6 & 0 \\end{matrix} \\right|$"
+   },
+   "answer": "গ",
+   "explanation": "অপশন (গ) হতে,\n$\\left| \\begin{matrix} 4 & 0 & 8 \\\\ 2 & 3 & 4 \\\\ 1 & 5 & 2 \\end{matrix} \\right|$ = $2\\left| \\begin{matrix} 4 & 0 & 8 \\\\ 2 & 3 & 4 \\\\ 1 & 5 & 2 \\end{matrix} \\right| [c_{1}^{’} = c_{1} + c_{2.,} c_{3}^{’} = c_{2} + c_{3} = 2 x 0 [$১ম ও ২য় কলাম অনুরূপ] = 0 ]",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0028",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A ও B দুটো3 x 3 ক্রমের ম্যাট্রিক্স হলে|A-B|=0এর সমর্থক–",
+   "options": {
+    "ক": "$A = \\ 0_{mat}$বাB=$0_{mat}$",
+    "খ": "|A|=0 বা |B|=0",
+    "গ": "|A|=0 বা|B|=0",
+    "ঘ": "A=$0_{mat}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0029",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A=$\\begin{bmatrix} 2 & 1 \\\\ 4 & 3 \\end{bmatrix}$এর বিপরীত ম্যাট্রিক্স কোনটি ?",
+   "options": {
+    "ক": "$\\begin{bmatrix} 3 & - 4 \\\\ - 1 & 2 \\end{bmatrix}$",
+    "খ": "$\\frac{1}{2}\\begin{bmatrix} 3 & - 1 \\\\ - 4 & 2 \\end{bmatrix}$",
+    "গ": "$\\frac{1}{2}\\begin{bmatrix} 3 & - 4 \\\\ - 1 & 2 \\end{bmatrix}$",
+    "ঘ": "$\\ - \\frac{1}{2}\\begin{bmatrix} 3 & - 4 \\\\ - 1 & 2 \\end{bmatrix}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0030",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| \\begin{matrix} p & 2 & q + r \\\\ q & 2 & r + p \\\\ r & 2 & p + q \\end{matrix} \\right|$নির্ণায়কটির মান কত?",
+   "options": {
+    "ক": "0",
+    "খ": "1",
+    "গ": "pqr",
+    "ঘ": "p+q+r+1"
+   },
+   "answer": "ক",
+   "explanation": "$\\left| \\begin{matrix} p & 2 & q + r \\\\ q & 2 & r + p \\\\ r & 2 & p + q \\end{matrix} \\right|$ = 2 $\\left| \\begin{matrix} p & 1 & q + r \\\\ q & 1 & r + p \\\\ r & 1 & p + q \\end{matrix} \\right|$ = 2 (p+q+r) $\\left| \\begin{matrix} 1 & 1 & q + r \\\\ 1 & 1 & r + p \\\\ 1 & 1 & p + q \\end{matrix} \\right|$ = 2 (p+q+r) x 0 = 0",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0031",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কর্ণ ম্যাট্রিক্সের ক্ষেত্রে- i. $a_{ij}\\ \\neq 0,i = j$ ,\ni i.$a_{ij} = 0\\ ,i > j$\ni i i.$a_{ij} = 0\\ ,i < j$\nনিচের কোনটি সঠিক ?",
+   "options": {
+    "ক": "iও ii",
+    "খ": "iওiii",
+    "গ": "ii ওiii",
+    "ঘ": "i ,ii ওiii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0032",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| \\begin{matrix} 3 & 2 & 42 \\\\ 0 & 3 & 6 \\\\ 1 & 3 & 0 \\end{matrix} \\right|$নির্ণায়কটির–\ni. মান0\nii. (2,3) তম ভুক্তির অনুরাশি 5\niii. (2,1) তম ভুক্তির অনুরাশি 0\nনিচের কোনটি সঠিক ?",
+   "options": {
+    "ক": "iও ii",
+    "খ": "ii ওiii",
+    "গ": "iওiii",
+    "ঘ": "i ,ii ওiii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0033",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\begin{bmatrix} 2 & - 4 \\\\ - 4 & - 8 \\end{bmatrix}$একটি–\ni. বর্গ ম্যাট্রিক্স\nii. ব্যতিক্রমী ম্যাট্রিক্স\niii.প্রতিসম ম্যাট্রিক্স নিচের কোনটি সঠিক ?",
+   "options": {
+    "ক": "iও ii",
+    "খ": "ii ওiii",
+    "গ": "iওiii",
+    "ঘ": "i ,ii ওiii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0034",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\begin{bmatrix} 4 & 0 & 0 \\\\ 0 & 4 & 0 \\\\ 0 & 0 & 4 \\end{bmatrix}$একটি–\ni. বর্গ ম্যাট্রিক্স\nii. কর্ণ ম্যাট্রিক্স\niii. স্কেলার ম্যাট্রিক্স নিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "iও ii",
+    "খ": "iওiii",
+    "গ": "ii ওiii",
+    "ঘ": "i ,ii ওiii"
+   },
+   "answer": "ঘ",
+   "explanation": "i. ম্যাট্রিক্সটির সারি ও কলাম সংখ্যা সমান হওয়ায় এটি একটি বর্গ ম্যাট্রিক্স ;\nii . ম্যাট্রিক্সটির প্রধান কর্ণের ভুক্তিগুলো অশূন্য হওয়ায় এটি একটি কর্ণ ম্যাট্রিক্স ;\niii. ম্যাট্রিক্সটির প্রধান কর্ণের ভুক্তিগুলো সমান হওয়ায় এটি একটি কর্ণ ম্যাট্রিক্স",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0035",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\begin{bmatrix} 5 & 0 & 0 \\\\ 0 & 5 & 0 \\\\ 0 & 0 & 5 \\end{bmatrix}$একটি–\ni. বর্গ ম্যাট্রিক্স\nii. অভেদক ম্যাট্রিক্স\niii. স্কেলার ম্যাট্রিক্স নিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "iও ii",
+    "খ": "iওiii",
+    "গ": "ii ওiii",
+    "ঘ": "i ,ii ওiii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0036",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A=$\\begin{bmatrix} \\alpha & 0 \\\\ 0 & \\alpha \\end{bmatrix}$,$\\forall\\alpha\\ \\epsilon\\mathbb{\\ N}$একটি–\ni. বর্গ ম্যাট্রিক্স\nii. অব্যতিক্রমী ম্যাট্রিক্স\niii. স্কেলার ম্যাট্রিক্স নিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "iও ii",
+    "খ": "iওiii",
+    "গ": "i",
+    "ঘ": "i ,ii ওiii"
+   },
+   "answer": "ঘ",
+   "explanation": "i. ম্যাট্রিক্সটির সারি ও কলাম সংখ্যা সমান হওয়ায় এটি একটি বর্গ ম্যাট্রিক্স;\nii. |A|= $\\begin{bmatrix} \\alpha & 0 \\\\ 0 & \\alpha \\end{bmatrix}$ = $\\alpha ^{2} -0 =$ $\\alpha ^{2} ≠ 0$ একটি অব্যতিক্রমী ;\niii. ম্যাট্রিক্সটির মুখ্য কর্ণের ভুক্তিগুলো সমান হওয়ায় এটি একটি কর্ণ ম্যাট্রিক্স।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0037",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & 2 & 0 \\\\ 0 & 0 & 3 \\end{bmatrix}$একটি–\ni. বর্গ ম্যাট্রিক্স\nii . স্কেলার ম্যাট্রিক্স\niii. কর্ণ ম্যাট্রিক্স নিচের কোনটি সঠিক ?",
+   "options": {
+    "ক": "iও ii",
+    "খ": "iওiii",
+    "গ": "ii ওiii",
+    "ঘ": "i ,ii ওiii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0038",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A=$\\begin{bmatrix} 2 & 3 \\\\ 5 & 4 \\end{bmatrix}$হলে–\ni. |A|এর মান-7\nii. (1,2) তম ভুক্তির অনুরাশি 5\niii. (2,1) তম ভুক্তির অনুরাশি 3\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "iও ii",
+    "খ": "iওiii",
+    "গ": "ii ওiii",
+    "ঘ": "i ,ii ওiii"
+   },
+   "answer": "খ",
+   "explanation": "i. A=$\\begin{bmatrix} 2 & 3 \\\\ 5 & 4 \\end{bmatrix}$ = 8 – 8 =0\nii. (1,2) তম ভুক্তির অনুরাশি 5\niii.(2,1) তম ভুক্তির অনুরাশি 3",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0039",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "i. প্রত্যেক অব্যতিক্রমী ম্যাট্রিক্সের বিপরীত ম্যাট্রিক্স বিদ্যমান\nii. Aও B বর্গাকার অব্যতিক্রমী ম্যাট্রিক্স হলে,${(AB)}^{- 1}$ = $B^{- 1}A^{- 1}$\ni i i. কোনো নির্ণায়কের অনুরূপ সারি এবং কলাম সমূহ পরস্পর অবস্থান বিনিময় করলে নির্ণায়কের মানের পরিবর্তন হয় নিচের কোনটি সঠিক ?",
+   "options": {
+    "ক": "iও ii",
+    "খ": "iওiii",
+    "গ": "ii ওiii",
+    "ঘ": "i ,ii ওiii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0040",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: A=$\\begin{bmatrix} 3 & - 2 \\\\ 2 & 2 \\end{bmatrix}$D=$\\begin{bmatrix} x & 0 & 0 \\\\ 2 & 4 & 1 \\\\ 3 & - 2 & 0 \\end{bmatrix}$\n$A^{- 1} =$ ?",
+   "options": {
+    "ক": "$\\frac{1}{10}\\begin{bmatrix} 2 & 2 \\\\ - 2 & 3 \\end{bmatrix}$",
+    "খ": "$\\frac{1}{10}\\begin{bmatrix} 2 & - 2 \\\\ 2 & \\ \\ 3 \\end{bmatrix}$",
+    "গ": "$\\frac{1}{10}\\begin{bmatrix} 3 & 2 \\\\ - 2 & 2 \\end{bmatrix}$",
+    "ঘ": "$\\begin{bmatrix} - 2 & 3 \\\\ 2 & 2 \\end{bmatrix}$"
+   },
+   "answer": "ঘ",
+   "explanation": "।A। = ।D। ,বা,\n6+4 =",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0041",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $A = \\begin{pmatrix} 3 & 0 & 0 \\\\ 0 & 4 & 0 \\\\ 0 & 0 & 5 \\end{pmatrix}$\n$A$ একটি-\ni. প্রতিসম ম্যাট্রিক্স\nii . স্কেলার ম্যাট্রিক্স\niii. কর্ণ ম্যাট্রিক্স নিচের কোনটি সঠিক ?",
+   "options": {
+    "ক": "iও ii",
+    "খ": "iওiii",
+    "গ": "ii ওiii",
+    "ঘ": "i ,ii ওiii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0042",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $A = \\begin{pmatrix} 3 & 0 & 0 \\\\ 0 & 4 & 0 \\\\ 0 & 0 & 5 \\end{pmatrix}$\nনিচের কোনটি $A^{- 1}$ ?",
+   "options": {
+    "ক": "$\\frac{1}{\\begin{pmatrix} 3 & 0 & 0 \\\\ 0 & 4 & 0 \\\\ 0 & 0 & 5 \\end{pmatrix}}$",
+    "খ": "$\\frac{1}{60}\\begin{pmatrix} 3 & 0 & 0 \\\\ 0 & 4 & 0 \\\\ 0 & 0 & 5 \\end{pmatrix}$",
+    "গ": "60$\\begin{pmatrix} 3 & 0 & 0 \\\\ 0 & 4 & 0 \\\\ 0 & 0 & 5 \\end{pmatrix}$",
+    "ঘ": "$\\begin{pmatrix} \\frac{1}{3} & 0 & 0 \\\\ 0 & \\frac{1}{4} & 0 \\\\ 0 & 0 & \\frac{1}{5} \\end{pmatrix}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0043",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\begin{pmatrix} b_{11} & b_{12} \\\\ b_{21} & b_{22} \\\\ b_{31} & b_{32} \\end{pmatrix}$ম্যাট্রিক্সটির আকার–",
+   "options": {
+    "ক": "2 x 2",
+    "খ": "2 x 3",
+    "গ": "3 x 2",
+    "ঘ": "11 x 32"
+   },
+   "answer": "গ",
+   "explanation": "$\\begin{pmatrix} b_{11} & b_{12} \\\\ b_{21} & b_{22} \\\\ b_{31} & b_{32} \\end{pmatrix}$ ম্যাট্রিক্সের সারি সংখ্যা 3 এবং কলাম সংখ্যা 2। অতএব, ম্যাট্রিক্সটির আকার 3 x 2।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0044",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো ম্যাট্রিক্সের সারি সংখ্যা $4$এবং কলাম সংখ্যা $5$হলে, তার আকার বা মাত্রা কত হবে ?",
+   "options": {
+    "ক": "4 - 5",
+    "খ": "4 x 5",
+    "গ": "$\\frac{4}{5}$",
+    "ঘ": "$\\frac{5}{4}$"
+   },
+   "answer": "খ",
+   "explanation": "আমরা জানি, কোনো ম্যাট্রিক্সের সারি সংখ্যা mএবং কলাম সংখ্যা n হলে, তার আকার বা মাত্রা হবে m x n",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0045",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\begin{pmatrix} a_{11} & a_{12} & a_{13} \\\\ a_{21} & a_{22} & a_{23} \\end{pmatrix}$ম্যাট্রিক্সের আকার কত?",
+   "options": {
+    "ক": "2 x 3",
+    "খ": "11 x 21",
+    "গ": "11 x 23",
+    "ঘ": "a x a"
+   },
+   "answer": "ক",
+   "explanation": "$\\begin{pmatrix} a_{11} & a_{12} & a_{13} \\\\ a_{21} & a_{22} & a_{23} \\end{pmatrix}$ ম্যাট্রিক্সের সারি সংখ্যা 2 এবং কলাম সংখ্যা 3। অতএব, ম্যাট্রিক্সটির আকার 2 x 3।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0046",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\begin{pmatrix} 5 & 10 & 0 \\\\ 0 & 5 & 6 \\end{pmatrix}$ম্যাট্রিক্সের আকার কত?",
+   "options": {
+    "ক": "1 x 2",
+    "খ": "2 x 3",
+    "গ": "1 x 6",
+    "ঘ": "6 x 15"
+   },
+   "answer": "খ",
+   "explanation": "$\\begin{pmatrix} 5 & 10 & 0 \\\\ 0 & 5 & 6 \\end{pmatrix}$ ম্যাট্রিক্সের সারি সংখ্যা 2 এবং কলাম সংখ্যা 3। অতএব, ম্যাট্রিক্সটির আকার 2 x 3।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0047",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\begin{pmatrix} 5 & 7 \\\\ 4 & 6 \\\\ 9 & 11 \\end{pmatrix}$ম্যাট্রিক্সটি কত ক্রমের?",
+   "options": {
+    "ক": "1 x 2",
+    "খ": "2 x 3",
+    "গ": "3 x 2",
+    "ঘ": "5 x 11"
+   },
+   "answer": "গ",
+   "explanation": "$\\begin{pmatrix} 5 & 7 \\\\ 4 & 6 \\\\ 9 & 11 \\end{pmatrix}$ম্যাট্রিক্সের সারি সংখ্যা 3 এবং কলাম সংখ্যা 2। অতএব, ম্যাট্রিক্সটির 3 x 2 ক্রমের।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0048",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি 2 x 2 ক্রমের ম্যাট্রিক্স?",
+   "options": {
+    "ক": "$\\left( \\begin{array}{r} 2 \\\\ 2 \\end{array} \\right)$",
+    "খ": "$(2\\ \\ \\ \\ 2)$",
+    "গ": "$\\begin{pmatrix} 9 & 8 \\\\ 5 & 14 \\end{pmatrix}$",
+    "ঘ": "$\\begin{pmatrix} 5 & 10 & 0 \\\\ 0 & 5 & 6 \\end{pmatrix}$"
+   },
+   "answer": "গ",
+   "explanation": "এখানে কেবলমাত্র $\\begin{pmatrix} 9 & 8 \\\\ 5 & 14 \\end{pmatrix}$ম্যাট্রিক্সটির সারি সংখ্যা 2 এবং কলাম সংখ্যা 2। অতএব ম্যাট্রিক্সটির 2 x 2 ক্রমের।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0049",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি 2 x 3 ক্রমের ম্যাট্রিক্স?",
+   "options": {
+    "ক": "$\\left( \\begin{array}{r} 2 \\\\ 3 \\end{array} \\right)$",
+    "খ": "$\\left( \\begin{array}{r} 3 \\\\ 2 \\end{array} \\right)$",
+    "গ": "$\\begin{pmatrix} 4 & 5 & 6 \\\\ 10 & 11 & 15 \\end{pmatrix}$",
+    "ঘ": "$\\begin{pmatrix} 4 & 10 \\\\ 5 & 11 \\\\ 6 & 15 \\end{pmatrix}$"
+   },
+   "answer": "গ",
+   "explanation": "এখানে কেবলমাত্র $\\begin{pmatrix} 4 & 5 & 6 \\\\ 10 & 11 & 15 \\end{pmatrix}$ম্যাট্রিক্সটির সারি সংখ্যা 2 এবং কলাম সংখ্যা 3। অতএব ম্যাট্রিক্সটির 2 x 3 ক্রমের।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0050",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি 3 x 2 ক্রমের ম্যাট্রিক্স?",
+   "options": {
+    "ক": "$\\begin{pmatrix} 3 & 5 \\\\ 6 & 4 \\end{pmatrix}$",
+    "খ": "$\\begin{pmatrix} 2 & 5 \\\\ 9 & 10 \\end{pmatrix}$",
+    "গ": "$\\begin{pmatrix} 10 & 6 \\\\ 5 & 10 \\\\ 2 & 6 \\end{pmatrix}$",
+    "ঘ": "$\\begin{pmatrix} 5 & 10 & 2 \\\\ 0 & 5 & 6 \\\\ 6 & 2 & 4 \\end{pmatrix}$"
+   },
+   "answer": "গ",
+   "explanation": "এখানে কেবলমাত্র $\\begin{pmatrix} 10 & 6 \\\\ 5 & 10 \\\\ 2 & 6 \\end{pmatrix}$ ম্যাট্রিক্সটির সারি সংখ্যা 3 এবং কলাম সংখ্যা 2। অতএব ম্যাট্রিক্সটির 3 x 2 ক্রমের।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0051",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি সারি ম্যাট্রিক্স?",
+   "options": {
+    "ক": "(2 4 6)",
+    "খ": "$\\left( \\begin{array}{r} 2 \\\\ 4 \\\\ 6 \\end{array} \\right)$",
+    "গ": "$\\begin{bmatrix} 2 & 4 \\\\ 4 & 6 \\end{bmatrix}$",
+    "ঘ": "$\\begin{pmatrix} 2 & 4 & 6 \\\\ 6 & 4 & 3 \\end{pmatrix}$"
+   },
+   "answer": "ক",
+   "explanation": "আমরা জানি , যে ম্যাট্রিক্সের কেবল একটি সারি বিদ্যমান থাকে, তাকে সারি ম্যাট্রিক্স বলে। এখানে শুধু (2 4 6) ম্যাট্রিক্সটিতে কেবল একটি সারি আছে। তাই (2 4 6) ম্যাট্রিক্সটি সারি ম্যাট্রিক্স।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0052",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "(2 8 5)ম্যাট্রিক্সটি কত ক্রমের?",
+   "options": {
+    "ক": "1 x 1 ক্রমের",
+    "খ": "3 x 1 ক্রমের",
+    "গ": "1 x 3 ক্রমের",
+    "ঘ": "2 x 5 ক্রমের"
+   },
+   "answer": "গ",
+   "explanation": "(2 8 5)ম্যাট্রিক্সের সারি সংখ্যা 1 এবং কলাম সংখ্যা 3। অতএব, ম্যাট্রিক্সটির 1 x 3 ক্রমের।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0053",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোন ম্যাট্রিক্সের প্রধান কর্ণের সকল ভুক্তি সমান?",
+   "options": {
+    "ক": "কলাম ম্যাট্রিক্স",
+    "খ": "সারি ম্যাট্রিক্স",
+    "গ": "আয়ত ম্যাট্রিক্স",
+    "ঘ": "স্কেলার ম্যাট্রিক্স"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0054",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি 1 x 4 ক্রমের ম্যাট্রিক্স?",
+   "options": {
+    "ক": "(1 4)",
+    "খ": "(4 1)",
+    "গ": "$\\left( \\begin{array}{r} 1 \\\\ 2 \\\\ 3 \\\\ 4 \\end{array} \\right)$",
+    "ঘ": "(1 2 3 4)"
+   },
+   "answer": "ঘ",
+   "explanation": "এখানে কেবলমাত্র (1 2 3 4)ম্যাট্রিক্সটির সারি সংখ্যা 1 এবং কলাম সংখ্যা 4। অতএব ম্যাট্রিক্সটির 1 x 4 ক্রমের।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0055",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যে ম্যাট্রিক্সের কেবল একটি কলাম বিদ্যমান থাকে,তাকে কী বলে ?",
+   "options": {
+    "ক": "সারি ম্যাট্রিক্স",
+    "খ": "কলাম ম্যাট্রিক্স",
+    "গ": "বর্গ ম্যাট্রিক্স",
+    "ঘ": "শূন্য ম্যাট্রিক্স"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0056",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি কলাম ম্যাট্রিক্স ?",
+   "options": {
+    "ক": "$\\begin{pmatrix} 2 \\\\ 6 \\\\ 8 \\end{pmatrix}$",
+    "খ": "(2 6 8)",
+    "গ": "$\\begin{pmatrix} 2 & 4 \\\\ 6 & 8 \\end{pmatrix}$",
+    "ঘ": "$\\begin{pmatrix} 6 & 4 & 8 \\\\ 8 & 4 & 6 \\end{pmatrix}$"
+   },
+   "answer": "ক",
+   "explanation": "আমরা জানি , যে ম্যাট্রিক্সের কেবল একটি কলাম বিদ্যমান থাকে, তাকে কলাম ম্যাট্রিক্স বলে। এখানে শুধু $\\begin{pmatrix} 2 \\\\ 6 \\\\ 8 \\end{pmatrix}$ম্যাট্রিক্সটিতে কেবল একটি কলাম আছে। তাই $\\begin{pmatrix} 2 \\\\ 6 \\\\ 8 \\end{pmatrix}$ ম্যাট্রিক্সটি কলাম ম্যাট্রিক্স।",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0057",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি 1 x 3 ক্রমের ম্যাট্রিক্স?",
+   "options": {
+    "ক": "(1 5 3)",
+    "খ": "$\\begin{pmatrix} 1 & 2 & 3 \\\\ 4 & 5 & 6 \\end{pmatrix}$",
+    "গ": "$\\begin{pmatrix} 1 \\\\ 5 \\\\ 3 \\end{pmatrix}$",
+    "ঘ": "$\\begin{pmatrix} 1 & 2 \\\\ 5 & 4 \\\\ 3 & 6 \\end{pmatrix}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0058",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যে ম্যাট্রিক্সের সারি ও কলাম সংখ্যা অসমান , সে ম্যাট্রিক্সকে কী বলে?",
+   "options": {
+    "ক": "বর্গ ম্যাট্রিক্স",
+    "খ": "কর্ণ ম্যাট্রিক্স",
+    "গ": "শূন্য ম্যাট্রিক্স",
+    "ঘ": "আয়ত ম্যাট্রিক্স"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0059",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যে ম্যাট্রিক্সের প্রত্যেকটি ভুক্তি শূন্য তাকে কী বলে?",
+   "options": {
+    "ক": "কর্ণ ম্যাট্রিক্স",
+    "খ": "বর্গ ম্যাট্রিক্স",
+    "গ": "আয়ত ম্যাট্রিক্স",
+    "ঘ": "শূন্য ম্যাট্রিক্স"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0060",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি বর্গ ম্যাট্রিক্স?",
+   "options": {
+    "ক": "(2 4)",
+    "খ": "$\\begin{pmatrix} 3 \\\\ 9 \\end{pmatrix}$",
+    "গ": "$\\begin{pmatrix} 1 & 3 \\\\ 5 & 9 \\end{pmatrix}$",
+    "ঘ": "$\\begin{pmatrix} 2 & 4 & 6 \\\\ 6 & 3 & 5 \\end{pmatrix}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0061",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি বর্গ ম্যাট্রিক্স ?",
+   "options": {
+    "ক": "(1 8)",
+    "খ": "$\\begin{pmatrix} 2 & 6 & 8 \\\\ 4 & 9 & 2 \\end{pmatrix}$",
+    "গ": "$\\begin{pmatrix} 2 & 4 \\\\ 5 & 8 \\\\ 1 & 2 \\end{pmatrix}$",
+    "ঘ": "$\\begin{pmatrix} 1 & 2 & 3 \\\\ 0 & 5 & 6 \\\\ 1 & 6 & 2 \\end{pmatrix}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0062",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি 3 x 3 ক্রমের কর্ণ ম্যাট্রিক্স?,",
+   "options": {
+    "ক": "$\\begin{pmatrix} 2 & 0 & 0 \\\\ 0 & 5 & 0 \\\\ 0 & 0 & 7 \\end{pmatrix}$",
+    "খ": "$\\begin{pmatrix} 0 & 2 & 5 \\\\ 1 & 0 & 2 \\\\ 2 & 5 & 0 \\end{pmatrix}$",
+    "গ": "$\\begin{pmatrix} 1 & 2 & 3 \\\\ 0 & 5 & 6 \\\\ 1 & 6 & 2 \\end{pmatrix}$",
+    "ঘ": "$\\begin{pmatrix} 3 & 0 \\\\ 0 & 3 \\end{pmatrix}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0063",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\begin{pmatrix} 2 & 0 & 0 \\\\ 0 & 2 & 0 \\\\ 0 & 0 & 2 \\end{pmatrix}$ম্যাট্রিক্সটি কত ক্রমের স্কেলার ম্যাট্রিক্স?",
+   "options": {
+    "ক": "2 x 2 ক্রমের",
+    "খ": "2 x 0 ক্রমের",
+    "গ": "0 x 2 ক্রমের",
+    "ঘ": "3 x 3 ক্রমের"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0064",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "m x nক্রমের ম্যাট্রিক্স বর্গ হবে যদি –",
+   "options": {
+    "ক": "m = n হয়",
+    "খ": "m ≠ n হয়",
+    "গ": "m $>$ n হয়",
+    "ঘ": "m $<$n হয়"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0065",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি স্কেলার ম্যাট্রিক্স ?",
+   "options": {
+    "ক": "$\\begin{pmatrix} 5 & 0 & 0 \\\\ 0 & 5 & 0 \\\\ 0 & 0 & 5 \\end{pmatrix}$",
+    "খ": "$\\begin{pmatrix} 0 & 5 & 5 \\\\ 5 & 0 & 5 \\\\ 5 & 5 & 0 \\end{pmatrix}$",
+    "গ": "$\\begin{pmatrix} 3 & 2 & 1 \\\\ 1 & 2 & 3 \\\\ 1 & 5 & 6 \\end{pmatrix}$",
+    "ঘ": "$\\begin{pmatrix} 2 & 0 & 0 \\\\ 0 & 3 & 0 \\\\ 1 & 0 & 0 \\end{pmatrix}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0066",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি কর্ণ ম্যাট্রিক্স?",
+   "options": {
+    "ক": "$\\begin{pmatrix} 2 & 0 & 0 \\\\ 5 & 5 & 0 \\\\ 0 & 2 & 1 \\end{pmatrix}$",
+    "খ": "$\\begin{pmatrix} 0 & 0 & 2 \\\\ 0 & 2 & 0 \\\\ 2 & 3 & 1 \\end{pmatrix}$",
+    "গ": "$\\begin{pmatrix} 0 & 1 & 2 \\\\ 1 & 0 & 2 \\\\ 3 & 0 & 5 \\end{pmatrix}$",
+    "ঘ": "$\\begin{pmatrix} 3 & 0 & 0 \\\\ 0 & 2 & 0 \\\\ 0 & 0 & 5 \\end{pmatrix}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0067",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "অভেদক ম্যাট্রিক্স বা একক ম্যাট্রিক্সের প্রধান কর্ণের সকল ভুক্তি কত ?",
+   "options": {
+    "ক": "$\\ 0$",
+    "খ": "$\\ 1$",
+    "গ": "$\\ 2$",
+    "ঘ": "$\\ 100$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0068",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$ম্যাট্রিক্সটি কোন ধরণের ম্যাট্রিক্স ?",
+   "options": {
+    "ক": "1 x 1 ক্রমের আয়ত ম্যাট্রিক্স",
+    "খ": "1 x 1 ক্রমের কলাম ম্যাট্রিক্স",
+    "গ": "3 x 3 ক্রমের সারি ম্যাট্রিক্স",
+    "ঘ": "3 x 3 ক্রমের একক ম্যাট্রিক্স"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0069",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি 2 x 2 ক্রমের একক ম্যাট্রিক্স?",
+   "options": {
+    "ক": "$\\begin{pmatrix} 2 & 2 \\\\ 2 & 2 \\end{pmatrix}$",
+    "খ": "$\\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix}$",
+    "গ": "$\\begin{pmatrix} 1 & 1 \\\\ 1 & 1 \\end{pmatrix}$",
+    "ঘ": "$\\begin{pmatrix} 1 & 2 \\\\ 1 & 2 \\end{pmatrix}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0070",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ম্যাট্রিক্সের ট্রান্সপোজ ম্যাট্রিক্সকে নিচের কোনটি দ্বারা প্রকাশ করা হয় ?",
+   "options": {
+    "ক": "$A^{2}$",
+    "খ": "$- A -$",
+    "গ": "$A^{T}$",
+    "ঘ": "$T^{A}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0071",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বর্গ ম্যাট্রিক্স $A$ কে প্রতিসম ম্যাট্রিক্স বলা হবে যদি –",
+   "options": {
+    "ক": "$A^{2} =$I হয়",
+    "খ": "$A^{T}$ =A হয়",
+    "গ": "$A^{2}$=A হয়",
+    "ঘ": "$A^{3} = A$হয়"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0072",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বর্গ ম্যাট্রিক্স A কে বিপ্রতিসম ম্যাট্রিক্স বলা হবে যদি–",
+   "options": {
+    "ক": "$A^{2} = A$হয়",
+    "খ": "$A^{T}$ =-A হয়",
+    "গ": "${A^{T} = A}^{2}$হয়",
+    "ঘ": "${A = A}^{2}$হয়"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0073",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "X একটি বর্গ ম্যাট্রিক্স এবং $X^{t} = - X$ হলে ,ম্যাট্রিক্সটি কোন ধরণের হবে?",
+   "options": {
+    "ক": "সারি ম্যাট্রিক্স",
+    "খ": "কলাম ম্যাট্রিক্স",
+    "গ": "প্রতিসম ম্যাট্রিক্স",
+    "ঘ": "বিপ্রতিসম ম্যাট্রিক্স"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0074",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A=$\\begin{pmatrix} a_{1} & a_{2} & a_{3} \\\\ b_{1} & b_{2} & b_{3} \\\\ c_{1} & c_{2} & c_{3} \\end{pmatrix}$হলে, $A^{T}$নিচের কোনটি ?",
+   "options": {
+    "ক": "$\\begin{pmatrix} a_{1} & a_{2} & a_{3} \\\\ b_{1} & b_{2} & b_{3} \\\\ c_{1} & c_{2} & c_{3} \\end{pmatrix}$",
+    "খ": "$\\begin{pmatrix} a_{1} & b_{1} & c_{1} \\\\ a_{2} & b_{2} & c_{2} \\\\ a_{3} & b_{3} & c_{3} \\end{pmatrix}$",
+    "গ": "$\\begin{pmatrix} a_{1} & 0 & 0 \\\\ 0 & b_{2} & 0 \\\\ 0 & 0 & c_{3} \\end{pmatrix}$",
+    "ঘ": "$\\begin{pmatrix} a_{1} & a_{2}b_{2} & a_{3} \\\\ b_{1} & b_{2}c_{2} & b_{3} \\\\ c_{1} & c_{2}a_{2} & c_{3} \\end{pmatrix}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0075",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি প্রতিসম ম্যাট্রিক্স ?",
+   "options": {
+    "ক": "$\\begin{pmatrix} 1 & 2 \\\\ 2 & 1 \\end{pmatrix}$",
+    "খ": "$\\begin{pmatrix} 1 & - 2 \\\\ 2 & 1 \\end{pmatrix}$",
+    "গ": "$\\begin{pmatrix} 0 & 1 \\\\ - 1 & 0 \\end{pmatrix}$",
+    "ঘ": "$\\begin{pmatrix} 2 & 3 \\\\ 4 & 5 \\end{pmatrix}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0076",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি বিপ্রতিসম ম্যাট্রিক্স?",
+   "options": {
+    "ক": "$\\begin{pmatrix} 0 & 2 \\\\ 2 & 0 \\end{pmatrix}$",
+    "খ": "$\\begin{pmatrix} 0 & 2 \\\\ - 2 & 0 \\end{pmatrix}$",
+    "গ": "$\\begin{pmatrix} 0 & 1 \\\\ - 1 & 0 \\end{pmatrix}$",
+    "ঘ": "$\\begin{pmatrix} 2 & 3 \\\\ 4 & 5 \\end{pmatrix}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0077",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি $\\begin{pmatrix} 1 & 3 & 5 \\\\ 2 & 4 & 6 \\\\ 7 & 8 & 9 \\end{pmatrix}$ ম্যাট্রিক্সের উপ-ম্যাট্রিক্স?",
+   "options": {
+    "ক": "$\\begin{pmatrix} 1 & 11 \\\\ 2 & 11 \\end{pmatrix}$",
+    "খ": "$\\begin{pmatrix} 2 & 4 \\\\ 7 & 8 \\end{pmatrix}$",
+    "গ": "$\\begin{pmatrix} 1 & 5 \\\\ 10 & 6 \\end{pmatrix}$",
+    "ঘ": "$\\begin{pmatrix} 3 & 8 \\\\ 8 & 9 \\end{pmatrix}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0078",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি উর্ধ্ব ত্রিভুজাকার ম্যাট্রিক্স?",
+   "options": {
+    "ক": "$\\begin{pmatrix} 1 & 2 & 4 \\\\ 0 & 0 & 0 \\\\ 0 & 5 & 0 \\end{pmatrix}$",
+    "খ": "$\\begin{pmatrix} 1 & 2 & 4 \\\\ 0 & 5 & 2 \\\\ 0 & 0 & 5 \\end{pmatrix}$",
+    "গ": "$\\begin{pmatrix} 1 & 2 & 4 \\\\ 0 & 1 & 0 \\\\ 0 & 2 & 0 \\end{pmatrix}$",
+    "ঘ": "$\\begin{pmatrix} 1 & 0 & 0 \\\\ 2 & 5 & 0 \\\\ 4 & 0 & 5 \\end{pmatrix}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0079",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( \\begin{array}{r} 1\\ \\ \\ \\ 0\\ \\ \\ \\ 0\\ \\ \\ \\ 0 \\\\ 5\\ \\ \\ \\ 6\\ \\ \\ \\ 0\\ \\ \\ \\ 0 \\\\ 3\\ \\ \\ \\ \\ 2\\ \\ \\ \\ 1\\ \\ \\ \\ 0 \\\\ 9\\ \\ \\ \\ \\ 5\\ \\ \\ \\ 7\\ \\ \\ \\ 2 \\end{array} \\right)$ম্যাট্রিক্সটি কোন ধরণের ম্যাট্রিক্স?",
+   "options": {
+    "ক": "আয়তাকার ম্যাট্রিক্স",
+    "খ": "একক ম্যাট্রিক্স",
+    "গ": "উর্ধ্ব ত্রিভুজাকার ম্যাট্রিক্স",
+    "ঘ": "নিম্ন ত্রিভুজাকার ম্যাট্রিক্স"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0080",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "X=$\\begin{pmatrix} 6 & 8 & 10 \\\\ 4 & 5 & 12 \\\\ 1 & 2 & 4 \\end{pmatrix}$এবং B=$\\begin{pmatrix} 6 & 8 & 10 \\\\ 4 & 5 & 12 \\\\ 1 & 2 & 4 \\end{pmatrix}$ম্যাট্রিক্সদ্বয় কত ক্রমের ?",
+   "options": {
+    "ক": "1 x 1 ক্রমের",
+    "খ": "2 x 2 ক্রমের",
+    "গ": "3 x 3 ক্রমের",
+    "ঘ": "2 x 3 ক্রমের"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0081",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো বর্গাকার ম্যাট্রিক্স কে হারমিসিয়ান ম্যাট্রিক্স বলা হয় যদি–",
+   "options": {
+    "ক": "$A^{2}$= A",
+    "খ": "$A^{T}$ =A",
+    "গ": "${(\\overline{A})}^{T}$=A",
+    "ঘ": "${(\\overline{A})}^{2}$=A"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0082",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "B একটি বর্গাকার ম্যাট্রিক্স এবং$B^{T}$= -B হলে, B কোন ম্যাট্রিক্স হবে?",
+   "options": {
+    "ক": "হারমিসিয়ান ম্যাট্রিক্স",
+    "খ": "স্কিউ হারমিসিয়ান ম্যাট্রিক্স",
+    "গ": "আয়ত ম্যাট্রিক্স",
+    "ঘ": "কর্ণ ম্যাট্রিক্স"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0083",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি E=$\\begin{pmatrix} 2 & 4 \\\\ 5 & y \\end{pmatrix}$ এবং F=$\\begin{pmatrix} 2 & 4 \\\\ 5 & 7 \\end{pmatrix}$ হয়, তবে$\\ y$=কত হলে, E= F হবে?",
+   "options": {
+    "ক": "$\\ 2$",
+    "খ": "$\\ 5$",
+    "গ": "$\\ 7$",
+    "ঘ": "3"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0084",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "B=$\\begin{pmatrix} 6 & 8 & 9 \\\\ 5 & 0 & 2 \\\\ 0 & 0 & 5 \\end{pmatrix}$এবং C=$\\begin{pmatrix} 6 & 8 & 9 \\\\ 5 & 0 & 2 \\\\ 0 & 0 & 5 \\end{pmatrix}$হলে, নিচের কোনটি সঠিক ?",
+   "options": {
+    "ক": "B=C",
+    "খ": "B$< C$",
+    "গ": "B$> C$",
+    "ঘ": "B$\\neq$C"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0085",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি E=$\\begin{pmatrix} 5 & 6 \\\\ 2 & 3 \\end{pmatrix}$ এবং F=$\\begin{pmatrix} 0 & 3 \\\\ 2 & 5 \\end{pmatrix}$হলে , E ও F এর যোগফল কত ক্রমের ম্যাট্রিক্স হবে?",
+   "options": {
+    "ক": "2 x 2 ক্রমের",
+    "খ": "3 x 3 ক্রমের",
+    "গ": "2 x 4 ক্রমের",
+    "ঘ": "4 x 4 ক্রমের"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0086",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A এবং B ম্যাট্রিক্সদ্বয় 4 x 4 ক্রমের হলে, A+ B ম্যাট্রিক্স কত ক্রমের হবে?",
+   "options": {
+    "ক": "2 x 2 ক্রমের",
+    "খ": "1 x 2 ক্রমের",
+    "গ": "4 x 4 ক্রমের",
+    "ঘ": "8 x 8 ক্রমের"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0087",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "E ও F ম্যাট্রিক্সদ্বয় 2 x 3 ক্রমের হলে, F-E ম্যাট্রিক্স কত ক্রমের হবে?",
+   "options": {
+    "ক": "2 x 3 ক্রমের",
+    "খ": "3 x 2 ক্রমের",
+    "গ": "1 x 2 ক্রমের",
+    "ঘ": "4 x 6 ক্রমের"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0088",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A=$\\begin{pmatrix} 1 & 2 & 4 \\\\ 6 & 7 & 8 \\end{pmatrix}$এবং B=$\\begin{pmatrix} 6 & 5 & 4 \\\\ 0 & 2 & 8 \\end{pmatrix}$ হলে, ম্যাট্রিক্সটি কত ক্রমের হবে ?",
+   "options": {
+    "ক": "1 x 1 ক্রমের",
+    "খ": "2 x 2 ক্রমের",
+    "গ": "2 x 3 ক্রমের",
+    "ঘ": "4 x 6 ক্রমের"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0089",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A ও C ম্যাট্রিক্সদ্বয় একই ক্রমের হলে, নিচের কোনটি সঠিক ?",
+   "options": {
+    "ক": "A+C=C+A",
+    "খ": "A-C=C-A",
+    "গ": "$A^{2} = C$",
+    "ঘ": "$C^{2} = A$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0090",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A= $\\begin{pmatrix} 2 & 4 & 8 \\\\ 6 & 8 & 9 \\end{pmatrix}$এবং B=$\\begin{pmatrix} 5 & 2 & 1 \\\\ 0 & 1 & 0 \\end{pmatrix}$ হলে, A+B =কত?",
+   "options": {
+    "ক": "$\\begin{pmatrix} 7 & 6 & 9 \\\\ 0 & 1 & 0 \\end{pmatrix}$",
+    "খ": "$\\begin{pmatrix} 2 & 4 & 8 \\\\ 6 & 9 & 9 \\end{pmatrix}$",
+    "গ": "$\\begin{pmatrix} 7 & 6 & 9 \\\\ 6 & 9 & 9 \\end{pmatrix}$",
+    "ঘ": "$\\begin{pmatrix} 0 & 1 & 0 \\\\ 5 & 3 & 6 \\end{pmatrix}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0091",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A= $\\begin{pmatrix} 2 & 4 & 8 \\\\ 6 & 8 & 9 \\end{pmatrix}$এবং B=$\\begin{pmatrix} 5 & 2 & 1 \\\\ 0 & 1 & 0 \\end{pmatrix}$হলে, B+ A ম্যাট্রিক্সটি কত ক্রমের হবে?",
+   "options": {
+    "ক": "2 x 2 ক্রমের",
+    "খ": "3 x 2 ক্রমের",
+    "গ": "2 x 3 ক্রমের",
+    "ঘ": "4 x 6 ক্রমের"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0092",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "C=$\\begin{pmatrix} 2 \\\\ 5 \\\\ 10 \\end{pmatrix}$এবং D=$\\begin{pmatrix} 5 \\\\ 5 \\\\ 12 \\end{pmatrix}$ হলে C-D =কত?",
+   "options": {
+    "ক": "$\\begin{pmatrix} 3 \\\\ 0 \\\\ 2 \\end{pmatrix}$",
+    "খ": "$\\begin{pmatrix} - 3 \\\\ 0 \\\\ - 2 \\end{pmatrix}$",
+    "গ": "$\\begin{pmatrix} 7 \\\\ 10 \\\\ 22 \\end{pmatrix}$",
+    "ঘ": "$\\begin{pmatrix} 3 \\\\ 10 \\\\ 2 \\end{pmatrix}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0093",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "E=$\\begin{pmatrix} 6 & 8 & 2 \\\\ 5 & 3 & 10 \\\\ 1 & 3 & 5 \\end{pmatrix}$হলে 3E =কত?",
+   "options": {
+    "ক": "$\\begin{pmatrix} 9 & 11 & 5 \\\\ 8 & 6 & 13 \\\\ 3 & 9 & 15 \\end{pmatrix}$",
+    "খ": "$\\begin{pmatrix} 2 & 5 & - 1 \\\\ 2 & 0 & 7 \\\\ - 2 & 0 & 2 \\end{pmatrix}$",
+    "গ": "$\\begin{pmatrix} 2 & \\frac{8}{3} & \\frac{2}{3} \\\\ \\frac{5}{3} & 1 & \\frac{10}{3} \\\\ 1 & 1 & \\frac{5}{3} \\end{pmatrix}$",
+    "ঘ": "$\\begin{pmatrix} 18 & 24 & 6 \\\\ 15 & 9 & 30 \\\\ 3 & 9 & 15 \\end{pmatrix}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0094",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\begin{pmatrix} 2 & 3 & 4 \\\\ 5 & 6 & 9 \\end{pmatrix}$এবং $\\begin{pmatrix} 1 & 2 & 3 \\\\ 5 & 8 & 9 \\\\ 4 & 5 & 6 \\end{pmatrix}$ম্যাট্রিক্সদ্বয়ের গুণফল কত ক্রমের ?",
+   "options": {
+    "ক": "2 x 2 ক্রমের",
+    "খ": "2 x 3 ক্রমের",
+    "গ": "2 x 6 ক্রমের",
+    "ঘ": "3x 3 ক্রমের"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0095",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "C=$\\begin{pmatrix} 2 & 6 \\\\ 4 & 8 \\\\ 10 & 12 \\end{pmatrix}$হলে, 2Cএর মান নিচের কোনটি ?",
+   "options": {
+    "ক": "$\\begin{pmatrix} 1 & 3 \\\\ 2 & 4 \\\\ 5 & 6 \\end{pmatrix}$",
+    "খ": "$\\begin{pmatrix} 4 & 12 \\\\ 8 & 16 \\\\ 20 & 24 \\end{pmatrix}$",
+    "গ": "$\\begin{pmatrix} 4 & 8 & 20 \\\\ 12 & 16 & 24 \\end{pmatrix}$",
+    "ঘ": "$\\begin{pmatrix} 4 & 8 \\\\ 6 & 10 \\\\ 12 & 14 \\end{pmatrix}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0096",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "Aও B ম্যাট্রিক্সদ্বয় একই ক্রমের হলে, নিচের কোনটি সঠিক",
+   "options": {
+    "ক": "A-B =A",
+    "খ": "$A^{2}$= B",
+    "গ": "A=$B^{2}$",
+    "ঘ": "A+B=B+A"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0097",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "B ম্যাট্রিক্স 3 x 5 ক্রমের ম্যাট্রিক্স এবং C ম্যাট্রিক্স 5 x 4 ক্রমের ম্যাট্রিক্স হলে ,B x C ম্যাট্রিক্স কত ক্রমের হবে ?",
+   "options": {
+    "ক": "3 x 5 ক্রমের",
+    "খ": "5 x 4 ক্রমের",
+    "গ": "3 x 4 ক্রমের",
+    "ঘ": "8 x 9 ক্রমের"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0098",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| \\begin{matrix} 2 & 4 \\\\ 6 & 5 \\end{matrix} \\right|$নির্ণায়কটি কত মাত্রার ?",
+   "options": {
+    "ক": "প্রথম মাত্রার",
+    "খ": "দ্বিতীয় মাত্রার",
+    "গ": "তৃতীয় মাত্রার",
+    "ঘ": "চতুর্থ মাত্রার"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0099",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো নির্ণায়কের প্রধান কর্ণের ভুক্তি সমূহের গুণফলকে কী বলে?",
+   "options": {
+    "ক": "কলাম পদ",
+    "খ": "সারি পদ",
+    "গ": "মুখ্য পদ",
+    "ঘ": "একক পদ"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

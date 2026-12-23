@@ -2301,6 +2301,2456 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0001",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{0}^{1}\\frac{2x}{1 + x^{2}}\\ dx$এর মান–",
+   "options": {
+    "ক": "0",
+    "খ": "1",
+    "গ": "ln 3",
+    "ঘ": "ln 2"
+   },
+   "answer": "ঘ",
+   "explanation": "$\\int_{0}^{1}\\frac{2x}{1 + x^{2}}\\ dx$ = ${\\lbrack ln\\lbrack 1 + x2\\rbrack\\rbrack}_{0}^{1}$ = ln2 –ln1= ln2",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0002",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$∫ e^{x} (cos x –sin x) dx =$ ?",
+   "options": {
+    "ক": "$e^{x} sin x+c$",
+    "খ": "$e^{x} cos x +c$",
+    "গ": "$-e^{x} cos x+c$",
+    "ঘ": "$-e^{x} sin x+c$"
+   },
+   "answer": "খ",
+   "explanation": "$∫ e^{x} {f(x) +f’(x)}dx = e^{x}f(x)$\nএখানে, f(x) = cosx ; f’(x) = -sinx ;\n$e^{x}f(x) = e^{x} cos x +c$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0003",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{0}^{1}e^{- x}dx$এর মান কোনটি?",
+   "options": {
+    "ক": "$\\frac{1}{e} -$1",
+    "খ": "$- \\frac{1}{e} -$1",
+    "গ": "$- \\frac{1}{e}$",
+    "ঘ": "$- \\frac{1}{e} +$1"
+   },
+   "answer": "ঘ",
+   "explanation": "$\\int_{0}^{1}e^{- x}dx$ = ${\\lbrack{- e}^{- x}\\rbrack}_{0}^{1}$ $= (-e^{-1}+e^{-0}) = - \\frac{1}{e} +$1",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0004",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "∫ $\\frac{dx}{1 - cosx}$ = কত?",
+   "options": {
+    "ক": "–cot $\\frac{x}{2}$",
+    "খ": "cot $\\frac{x}{2}$",
+    "গ": "$\\frac{1}{4}$ cot $\\frac{x}{2}$",
+    "ঘ": "$- \\frac{1}{4}$ cot $\\frac{x}{2}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0005",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "I =∫ $\\frac{\\cos x}{\\sqrt{\\sin x}}dx$হলে, Iএর মান কোনটি?",
+   "options": {
+    "ক": "-2$\\sqrt{\\cos x}$ + c",
+    "খ": "2$\\sqrt{\\sin x}$ + c",
+    "গ": "2$\\sqrt{\\cos x}$ + c",
+    "ঘ": "-2$\\sqrt{\\sin x}$ + c"
+   },
+   "answer": "খ",
+   "explanation": "I =∫ $\\frac{\\cos x}{\\sqrt{\\sin x}}dx$ = ∫ $\\frac{dz}{\\sqrt{z}}$ =2$\\sqrt{z}$ +c =2$\\sqrt{\\sin x}$ +c ;\nz=sin x\ndz= cos x dx",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0006",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "∫ $\\frac{dx}{x\\sqrt{x^{2} - 1}}dx$ = f(x) +c হলে f(x) এর মান–",
+   "options": {
+    "ক": "$cos ^{-1}x$",
+    "খ": "$sec^{-1}x$",
+    "গ": "$sin^{-1}x$",
+    "ঘ": "$cosec^{-1} x$"
+   },
+   "answer": "খ",
+   "explanation": "∫ $\\frac{dx}{x\\sqrt{x^{2} - 1}}dx$ $= sec^{-1}x+c ∴ f(x) = sec^{-1}x$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0007",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{0}^{\\frac{\\pi}{2}}{2\\ } sin^{2}x dx =$ ?",
+   "options": {
+    "ক": "$\\frac{\\pi}{2} - \\frac{1}{2}$",
+    "খ": "$\\frac{\\pi}{2}$",
+    "গ": "1",
+    "ঘ": "2"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0008",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "∫ sin(5-$\\frac{x}{10}$) dx = f(x) +c হলে f(x) এর মান কত?",
+   "options": {
+    "ক": "-10 cos (5$- \\frac{x}{10}$)",
+    "খ": "10 cos(5$- \\frac{x}{10}$)",
+    "গ": "$- \\frac{1}{10}$cos (5$- \\frac{x}{10}$)",
+    "ঘ": "$\\frac{1}{10}$cos (5$- \\frac{x}{10}$)"
+   },
+   "answer": "খ",
+   "explanation": "∫ sin(5-$\\frac{x}{10}$) dx = $\\frac{- cos(5 - \\frac{x}{10})\\ }{- \\frac{1}{10}}$ = 10 cos (5-$\\frac{x}{10}$)",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0009",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{0}^{1}e^{5x + 3}\\ dx$ এর মান কত?",
+   "options": {
+    "ক": "$e^{8} – e^{3}$",
+    "খ": "$(e^{3} – e^{8})$",
+    "গ": "$\\frac{1}{5}$ $(e^{8} – e^{3})$",
+    "ঘ": "$- \\frac{1}{5}$ $(e^{8} – e^{3})$"
+   },
+   "answer": "গ",
+   "explanation": "$\\int_{0}^{1}e^{5x + 3}\\ dx$ $= e^{3}$ $\\int_{0}^{1}{e^{5x}dx}$ = $\\frac{e^{3}}{5}$ ${\\lbrack e^{5x}\\rbrack}_{0}^{1}$ = $\\frac{1}{5}$ $(e^{8} – e^{3})$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0010",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$∫ sin^{4}x cos x dx = f(x) +c$ যেখানে c একটি ধ্রুবক হলে f(x)=?",
+   "options": {
+    "ক": "$\\frac{1}{5}$ $cos^{5}x$",
+    "খ": "$\\frac{1}{5}$ $sin^{5}x$",
+    "গ": "$\\frac{- \\sin^{5}x{\\ \\ cos}^{5}x}{10}$",
+    "ঘ": "$- \\frac{1}{5}$ $cos^{5}x$"
+   },
+   "answer": "খ",
+   "explanation": "$∫ sin^{4}x cos x dx = ∫ sin^{4}x d(sin x) =$ $\\frac{1}{5}$ $sin^{5}x + c$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0011",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "∫ x$e^{x^{2}}$dx =?",
+   "options": {
+    "ক": "2$e^{x^{2}}$",
+    "খ": "$e^{x^{2}}$+c",
+    "গ": "x$e^{x^{2}}$+c",
+    "ঘ": "$\\frac{1}{2}e^{x^{2}}$"
+   },
+   "answer": "ঘ",
+   "explanation": "∫ x$e^{x^{2}}$dx = $\\frac{1}{2}$ ∫ $e^{x^{2}}dx$ $^{=} \\frac{1}{2}e^{x^{2}}$+ c",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0012",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{0}^{1}\\frac{\\cos^{- 1}xdx}{\\sqrt{1 - x^{2}}}$এর মান কত?",
+   "options": {
+    "ক": "$\\frac{\\pi^{2}}{8}$",
+    "খ": "$\\frac{\\pi}{2}$",
+    "গ": "$\\frac{\\pi}{8}$",
+    "ঘ": "$\\frac{\\pi}{4}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0013",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "∫ $\\sqrt{9 - x^{2}}dx$ = কত?",
+   "options": {
+    "ক": "$\\frac{x}{2}\\sqrt{9 - x^{2}} + \\frac{9}{2}\\sin^{- 1}\\frac{x}{3}$ + c",
+    "খ": "$\\frac{x}{2}\\sqrt{9 - x^{2}} - \\frac{9}{2}\\sin^{- 1}\\frac{x}{3}$ + c",
+    "গ": "$\\frac{x}{2}\\sqrt{9 - x^{2}} + \\frac{3}{2}\\sin^{- 1}\\frac{x}{3}$ + c",
+    "ঘ": "$\\frac{x}{2}\\sqrt{9 - x^{2}} - \\frac{3}{2}\\sin^{- 1}\\frac{x}{3}$ + c"
+   },
+   "answer": "ক",
+   "explanation": "∫ $\\sqrt{9 - x^{2}}dx$ = ∫ $\\sqrt{3^{2} - x^{2}}dx$ = $\\frac{x}{2}$ $\\sqrt{9 - x^{2}}$+ $\\frac{9}{2}\\sin^{- 1}\\frac{x}{3}$ + c",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0014",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "∫ $\\frac{sin2x}{\\cos^{2}2x}dx$ = কত?",
+   "options": {
+    "ক": "$\\frac{1}{2}$sec 2x +c",
+    "খ": "2 sec 2x +c",
+    "গ": "$\\frac{1}{2}$cosec 2x+c",
+    "ঘ": "2 cosec 2x + c"
+   },
+   "answer": "ক",
+   "explanation": "∫ $\\frac{sin2x}{\\cos^{2}2x}dx$ = ∫ sec 2x . tan 2x dx = $\\frac{1}{2}$sec 2x +c",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0015",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "∫ $\\frac{lnx}{x}dx$এর মান কোনটি?",
+   "options": {
+    "ক": "$2 (lnx)^{2}+c$",
+    "খ": "$\\frac{1}{2}$ $(lnx)^{2}+c$",
+    "গ": "lnx +c",
+    "ঘ": "2 lnx +c"
+   },
+   "answer": "খ",
+   "explanation": "∫ $\\frac{lnx}{x}dx$ = ∫zdz = $\\frac{z^{2}}{2}$+ c=$\\frac{1}{2}$ $(lnx)^{2}+c$\nz= lnx ; dz = $\\frac{1}{x}$dx",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0016",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{1}^{\\sqrt{e}}{x\\ lnxdx}$ = কত?",
+   "options": {
+    "ক": "– $\\frac{1}{4}$",
+    "খ": "$\\frac{e}{2}$ – $\\frac{1}{4}$",
+    "গ": "$\\frac{e}{2}$ + $\\frac{1}{4}$",
+    "ঘ": "$\\frac{1}{4}$"
+   },
+   "answer": "ঘ",
+   "explanation": "$\\int_{1}^{\\sqrt{e}}{x\\ lnx}dx$=$\\ lnx$ ∫ xdx - ∫ {$\\frac{1}{x} - \\frac{2}{x^{2}}\\}\\ dx$ = $\\frac{x^{2}}{2}$ ln x - $\\frac{x^{2}}{4}$ ;\n$\\int_{1}^{\\sqrt{e}}{x\\ lnx}dx$= ${\\lbrack\\frac{x^{2}}{2}\\ ln\\ x\\ - \\ \\frac{x^{2}}{4}\\rbrack}_{1}^{\\sqrt{e}}$ =$\\frac{1}{4}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0017",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "∫$\\frac{dx}{1 + \\cos x}$ = g(x) +c হলে g(x) এর মান–",
+   "options": {
+    "ক": "sec $\\frac{x}{2}$",
+    "খ": "$sec^{2} \\frac{x}{2}$",
+    "গ": "tan $\\frac{x}{2}$",
+    "ঘ": "2 cos x"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0018",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "I =$\\int_{1}^{e}\\frac{dx}{x(1 + lnx)}$হলে I এর মান–",
+   "options": {
+    "ক": "e",
+    "খ": "e+1",
+    "গ": "ln e – 1",
+    "ঘ": "ln 2"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0019",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "∫ sin x∘ dx = কত?",
+   "options": {
+    "ক": "cos x∘ +c",
+    "খ": "–cos x∘ + c",
+    "গ": "$- \\frac{180}{\\pi}$ cos x∘ + c",
+    "ঘ": "$\\frac{180}{\\pi}$ cos x∘ + c"
+   },
+   "answer": "গ",
+   "explanation": "∫ sin x∘ dx = ∫ sin $\\frac{\\pi x}{180}$ dx = $\\frac{\\cos\\frac{\\pi x}{180}}{- \\frac{\\pi}{180}}$ + c= $- \\frac{180}{\\pi}$ cos x∘ + c",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0020",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{2}^{3}\\frac{x\\ dx}{x^{2} - 1}$এর মান কত?",
+   "options": {
+    "ক": "ln $\\frac{8}{3}$",
+    "খ": "$\\frac{1}{2}$ ln$\\frac{8}{3}$",
+    "গ": "$\\frac{1}{2}$ ln 24",
+    "ঘ": "ln 24"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0021",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x) ধ্রুবক না হলে, ∫ $\\frac{f^{'}(x)}{f(x)}$এর সমান কোনটি?",
+   "options": {
+    "ক": "f’(x) +c",
+    "খ": "f(x) +c",
+    "গ": "ln|x| + c",
+    "ঘ": "ln |f(x)| + c"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0022",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{0}^{\\frac{\\pi}{2}}{\\sin xdx}$ এর মান নিচের কোনটি?",
+   "options": {
+    "ক": "-1",
+    "খ": "0",
+    "গ": "1",
+    "ঘ": "2"
+   },
+   "answer": "গ",
+   "explanation": "$\\int_{0}^{\\frac{\\pi}{2}}{\\sin xdx}$ = ${\\lbrack - cosx\\rbrack}_{0}^{\\frac{\\pi}{2}}$ = 0+1=1",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0023",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$f(x) = sin 2x, g(x) = sin^{2}x$\nx এর প্রেক্ষিতে $\\frac{f(x)}{g(x)}$ এর অনির্দিষ্ট যোগজ কোনটি?",
+   "options": {
+    "ক": "2 ln |1+ cos 2x|+c",
+    "খ": "2 ln |1 – cos 2x|+c",
+    "গ": "ln |1+ cos 2x|+c",
+    "ঘ": "2 ln |1 – cos 2x|+c"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0024",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "∫ $\\frac{dx}{\\sqrt{36 - \\ x^{2}}}dx =$কত?",
+   "options": {
+    "ক": "$sin^{-1}x +C$",
+    "খ": "$sin^{-1} \\frac{x}{6}$ +C",
+    "গ": "$\\frac{1}{6} sin^{-1}x+C$",
+    "ঘ": "$\\frac{1}{6}$ $sin^{-1} \\frac{x}{6}$ +C"
+   },
+   "answer": "খ",
+   "explanation": "∫ $\\frac{dx}{\\sqrt{36 - \\ x^{2}}}dx$ =∫ $\\frac{dx}{\\sqrt{6^{2} - \\ x^{2}}}dx$ $= sin^{-1} \\frac{x}{6}$ +C",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0025",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$∫ e^{-7x} dx =$ কত?",
+   "options": {
+    "ক": "$- \\frac{1}{7}$ $e^{-7x} +C$",
+    "খ": "$\\frac{1}{7}$ $e^{-7x} +C$",
+    "গ": "$-7 e^{-7x} +C$",
+    "ঘ": "$7 e^{-7x} +C$"
+   },
+   "answer": "ক",
+   "explanation": "$∫ e^{-7x} dx =$ $- \\frac{1}{7}$ $e^{-7x} + c$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0026",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{x^{2}}{16}$ + $\\frac{y^{2}}{9}$=1 উপবৃত্তের ক্ষেত্রফল কোনটি?",
+   "options": {
+    "ক": "4 π",
+    "খ": "9 π",
+    "গ": "12 π",
+    "ঘ": "16 π"
+   },
+   "answer": "গ",
+   "explanation": "$\\frac{x^{2}}{16}$ + $\\frac{y^{2}}{9}$=1 ; $\\frac{x^{2}}{4^{2}}$ + $\\frac{y^{2}}{3^{2}}$=1;\nক্ষেত্রফল = π . 4.3=12 π",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0027",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "∫ cosec x dx এর মান কোনটি?",
+   "options": {
+    "ক": "ln |sin x| + C",
+    "খ": "ln|sec x| + C",
+    "গ": "ln|tan$\\frac{x}{2}$| + C",
+    "ঘ": "ln |tan$\\left( \\frac{\\pi}{4} + \\ \\frac{x}{2} \\right)$|"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0028",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "∫ lnx dx= ?",
+   "options": {
+    "ক": "$\\frac{1}{x}$",
+    "খ": "x ln x -x",
+    "গ": "x ln x +x",
+    "ঘ": "$\\frac{1}{x^{2}}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0029",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{0}^{1}\\frac{3\\ dx}{1 + x^{2}}$ = ?",
+   "options": {
+    "ক": "$\\frac{3\\pi}{4}$",
+    "খ": "$- \\frac{3\\pi}{4}$",
+    "গ": "$\\frac{\\pi}{4}$",
+    "ঘ": "$- \\frac{\\pi}{4}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0030",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "∫ $\\frac{e^{\\theta}\\ d\\theta}{1 + e^{\\theta}}$ = ?",
+   "options": {
+    "ক": "ln (1+$e^{\\theta}$)",
+    "খ": "1+$e^{\\theta}$+C",
+    "গ": "ln$e^{\\theta}$+C",
+    "ঘ": "$\\theta$ + C"
+   },
+   "answer": "ক",
+   "explanation": "∫ $\\frac{e^{\\theta}\\ d\\theta}{1 + e^{\\theta}}$ = ln (1+$e^{\\theta}$) + c",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0031",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$4x^{2} + 25y^{2} =100$ উপবৃত্তের দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল কোনটি?",
+   "options": {
+    "ক": "4 π বর্গ একক",
+    "খ": "25 π বর্গ একক",
+    "গ": "10 π বর্গ একক",
+    "ঘ": "100 π বর্গ একক"
+   },
+   "answer": "গ",
+   "explanation": "$4x^{2} + 25y^{2} =100;$\n$\\frac{x^{2}}{25}$ + $\\frac{y^{2}}{4}$=1 ; $\\frac{x^{2}}{5^{2}}$ + $\\frac{y^{2}}{2^{2}}$=1;\nক্ষেত্রফল = π . 5 . 2 =10 π",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0032",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f(x) =4x হলে–\ni. ∫ $\\frac{dx}{f(x)}$ = $\\frac{1}{4}$lnx+c\n$ii. ∫ e^{f(x)} =$ $\\frac{1}{4}$ $e^{4x} +c$\niii.$\\int_{0}^{1}{f(x)}$ = 8\nনিচের কোনটি সঠিক ?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i , ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "∫ $\\frac{dx}{f(x)}$ =∫ $\\frac{dx}{4x}$ = $\\frac{1}{4}$lnx+c;\n$∫ e^{f(x)} = ∫ e^{4x} =$ $\\frac{1}{4}$ $e^{4x} +c$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0033",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "i.$\\frac{d}{dx} (\\log _{a}x =$ $\\frac{1}{x} \\log _{a}e$\n$ii.∫ sec^{2} \\frac{1}{2}$x dx = $\\frac{1}{2}$ tan $\\frac{1}{2}$x + c\niii.$\\int_{0}^{1}\\frac{dx}{x}$ =ln $\\frac{b}{a}$\nনিচের কোনটি সঠিক ?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i , ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "$ii.∫ sec^{2} \\frac{1}{2}$x dx = $\\frac{\\tan\\frac{1}{2}x}{\\frac{1}{2}}$ = $\\frac{1}{2}$ tan $\\frac{1}{2}$x + c",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0034",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $f(x) = x^{2}$, g(x) = 2x\n∫ g(x) dx = কত?",
+   "options": {
+    "ক": "x+c",
+    "খ": "$2x^{2}+ c$",
+    "গ": "2x + c",
+    "ঘ": "$x^{2} + c$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0035",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $f(x) = x^{2}$, g(x) = 2x\n$\\int_{0}^{1}{e^{x}\\left\\{ f(x) + (x) \\right\\} dx}$ = কত?",
+   "options": {
+    "ক": "e",
+    "খ": "-e",
+    "গ": "2e",
+    "ঘ": "-2e"
+   },
+   "answer": "ক",
+   "explanation": "$\\int_{0}^{1}{e^{x}\\left\\{ f(x) + (x) \\right\\} dx}$ = ${\\lbrack e^{x}x^{2}\\rbrack}_{0}^{1}$ = e",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0036",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: f(x) = ln 2x\nf(x) বক্ররেখার x = 2 বিন্দুতে স্পর্শকের ঢাল কোনটি ?",
+   "options": {
+    "ক": "$\\frac{1}{4}$",
+    "খ": "$\\frac{1}{2}$",
+    "গ": "2",
+    "ঘ": "4"
+   },
+   "answer": "খ",
+   "explanation": "f(x) = ln 2x; f’(x) = $\\frac{1}{x}$ ;\nx = 2 বিন্দুতে স্পর্শকের ঢাল $\\frac{1}{2}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0037",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: f(x) = ln 2x\n∫ f(x) dx এর মান কোনটি?",
+   "options": {
+    "ক": "$\\frac{1}{2x}$ + C",
+    "খ": "$\\frac{1}{x}$ +C",
+    "গ": "x ln 2x + x +C",
+    "ঘ": "x ln 2x – x + C"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0038",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "∫ tan x dx = কত?",
+   "options": {
+    "ক": "ln tanx +C",
+    "খ": "ln sec x +C",
+    "গ": "ln cos x + C",
+    "ঘ": "cot x + c"
+   },
+   "answer": "খ",
+   "explanation": "∫ tan x dx = ln|sec x|+c",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0039",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$∫sec^{2}x dx =$কত?",
+   "options": {
+    "ক": "sec x+C",
+    "খ": "$\\frac{1}{1 + \\tan^{2}x}$ + C",
+    "গ": "tan x +C",
+    "ঘ": "$1 + \\tan^{2}x$ + C"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0040",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "∫ sec x tan x dx নিচের কোনটি?",
+   "options": {
+    "ক": "sec x + C",
+    "খ": "tan x + C",
+    "গ": "$\\frac{1}{\\tan x}$ + C",
+    "ঘ": "tan x + C"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0041",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "∫$\\frac{dx}{a^{2} + x^{2}}$নিচের কোনটি?",
+   "options": {
+    "ক": "$tan^{-1} \\frac{x}{a}$ + C",
+    "খ": "$\\frac{1}{a}$ $tan^{-1} \\frac{x}{a}$ + C",
+    "গ": "$a tan^{-1} \\frac{x}{a}$ + C",
+    "ঘ": "2a tanx + C"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0042",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "∫$\\frac{dx}{a^{2} - x^{2}}$এর মান কত?",
+   "options": {
+    "ক": "$\\frac{1}{a}$ $tan^{-1} \\frac{x}{a}$ + C",
+    "খ": "$\\frac{1}{2a}$ ln $\\frac{a + x}{a - x}$ + C",
+    "গ": "$\\frac{1}{2a}ln\\ \\frac{a - x}{a + x}$ + C",
+    "ঘ": "ln $\\frac{a + x}{a - x}$ + C"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0043",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "∫$\\frac{dx}{x^{2} - a^{2}}$এর মান কত?",
+   "options": {
+    "ক": "$\\frac{1}{2a}ln\\ \\frac{x - a}{x + a}$ + C",
+    "খ": "$\\frac{1}{2a}$ ln $\\frac{a + x}{a - x}$ +C",
+    "গ": "$\\frac{1}{a}$ $tan^{-1} \\frac{x}{a}$",
+    "ঘ": "$ln\\ \\frac{x - a}{x + a}$"
+   },
+   "answer": "ক",
+   "explanation": "∫$\\frac{dx}{x^{2} - a^{2}}$ = $\\frac{1}{2a}ln\\ \\frac{x - a}{x + a}$ + C",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0044",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "∫ $\\frac{dx}{\\sqrt{x^{2} - a^{2}}}$এর মান কত?",
+   "options": {
+    "ক": "ln $\\sqrt{x^{2} + a^{2}} + x$+ C",
+    "খ": ") ln (x+$\\sqrt{x^{2} - a^{2}}$) +C",
+    "গ": "ln $\\left( \\frac{x}{a} \\right)$ + C",
+    "ঘ": "ln ($\\sqrt{x^{2} - a^{2}}$)"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0045",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$∫ e^{ax}sin bx dx$এর মান কত?",
+   "options": {
+    "ক": "$\\frac{e^{ax}}{a^{2} + b^{2}}$( a cos bx – b cos ax) +C",
+    "খ": "$e ^{ax}( a cos bx + b cos ax)$",
+    "গ": "$\\frac{e^{ax}}{a^{2} + b^{2}}$",
+    "ঘ": "$\\frac{e\\ ax}{bcos\\ x}$ + c"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0046",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "∫ $\\frac{dx}{{4x}^{2} - 9}$= কত?",
+   "options": {
+    "ক": "$\\frac{1}{6}$ ln $\\frac{2x - 3}{2x + 3}$ + c",
+    "খ": "$\\frac{1}{12}$ ln $\\frac{2x - 3}{2x + 3}$+ c",
+    "গ": "$\\frac{1}{3}$ ln $\\frac{2x - 3}{2x + 3}$",
+    "ঘ": "$\\frac{1}{4}$ ln $\\frac{2x - 3}{2x + 3}$ + C"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0047",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "∫ $\\frac{dx}{9 - 4x^{2}}$এর মান কোনটি ?",
+   "options": {
+    "ক": "ln $\\frac{3x + 2x}{3 - 2x}$ + c",
+    "খ": "$\\frac{1}{4}$ ln $\\frac{3x + 2x}{3 - 2x}$ + c",
+    "গ": "$\\frac{1}{12}$ ln $\\frac{3x + 2x}{3 - 2x}$+c",
+    "ঘ": "$\\frac{1}{24}$ ln $\\frac{3x + 2x}{3 - 2x}$ + c"
+   },
+   "answer": "গ",
+   "explanation": "∫ $\\frac{dx}{9 - 4x^{2}}$ = $\\frac{1}{4}$∫ $\\frac{dx}{{(\\frac{3}{2})}^{2} - x^{2}}$ = $\\frac{1}{12}$ ln $\\frac{3x + 2x}{3 - 2x}$+c",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0048",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "∫ $\\left( \\sqrt{x^{2} + a^{2}} \\right)dx$এর মান কত?",
+   "options": {
+    "ক": "$\\frac{x\\sqrt{x^{2} + a^{2}}}{2}$+$\\frac{a^{2}}{2}$ln(x+$\\sqrt{x^{2} + a^{2}}$)+c",
+    "খ": "ln(x+$\\sqrt{x^{2} - a^{2}}$) + c",
+    "গ": "$sin^{-1}x$",
+    "ঘ": "ln $\\sqrt{a^{2} + x^{2}}$ + c"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0049",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "∫$\\sqrt{x^{2} - a^{2}}$dxএর মান কত?",
+   "options": {
+    "ক": "$\\frac{x\\sqrt{x^{2} + a^{2}}}{2}$+$\\frac{a^{2}}{2}$ln(x+$\\sqrt{x^{2} + a^{2}}$)+c",
+    "খ": "$\\frac{x\\sqrt{x^{2} - a^{2}}}{2} - \\frac{a^{2}}{2}$ln(x+$\\sqrt{x^{2} - a^{2}}$)+c",
+    "গ": "ln(x+$\\sqrt{x^{2} - a^{2}}$)",
+    "ঘ": "ln $\\sqrt{x^{2} - a^{2}}$ + c"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0050",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$∫ e^{ax}[af(x)+f’(x)] dx$ এর মান কত?",
+   "options": {
+    "ক": "$\\frac{e^{ax}}{a}$ + f(x) +c",
+    "খ": "$e^{ax} f(x) + c$",
+    "গ": "$\\frac{e^{ax}(f(x))}{a}$+c",
+    "ঘ": "$a e^{ax}f(x) +c$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0051",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$∫ e^{ax}cos bx dx$ এর মান কত?",
+   "options": {
+    "ক": "$\\frac{e^{ax}}{a^{2} + b^{2}}$+ c",
+    "খ": "$e^{ax} (a cos bx + b cos ax)$",
+    "গ": "$\\frac{e^{ax}}{a^{2} + b^{2}}$(a cos bx + b cos ax)",
+    "ঘ": "$- \\frac{e^{x}}{a\\sin{bx}}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0052",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "∫$\\frac{dx}{\\sqrt{9 - 4x^{2}}}$এর মান কত?",
+   "options": {
+    "ক": "$sin^{-1}( \\frac{2x}{3}$) + c",
+    "খ": "$\\frac{1}{3} sin^{-1}( \\frac{2x}{3}$) + c",
+    "গ": "$\\frac{1}{2} sin^{-1}( \\frac{2x}{3}$) + c",
+    "ঘ": "$\\frac{1}{4} sin^{-1}( \\frac{2x}{3}$) + c"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0053",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "∫$\\sqrt{4x^{2} + 9}\\ dx$এর মান কত?",
+   "options": {
+    "ক": "$\\frac{1}{2}\\ \\lbrack\\frac{2x\\sqrt{4x^{2} - 9}}{2}$+$\\frac{9}{2}$ln(2x + $\\sqrt{4x^{2} + 9}\\ \\rbrack$+c",
+    "খ": "$\\frac{1}{2}\\ \\lbrack\\frac{2x\\sqrt{4x^{2} - 9}}{2}$-$\\frac{9}{2}$ln(2x + $\\sqrt{4x^{2} + 9}\\ \\rbrack$+c",
+    "গ": "ln (2x -$\\sqrt{4x^{2} + 9}$)",
+    "ঘ": "$2\\ ln(2x - \\sqrt{4x^{2} + 9}$)"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0054",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "∫$\\sqrt{4x^{2} - 9}\\ dx$এর মান কত?",
+   "options": {
+    "ক": "$\\frac{1}{2}\\ \\lbrack\\frac{2x\\sqrt{4x^{2} - 9}}{2}$+$\\frac{9}{2}$ln(2x + $\\sqrt{4x^{2} - 9}\\ \\rbrack$+c",
+    "খ": "$\\frac{1}{2}\\ \\lbrack\\frac{2x\\sqrt{4x^{2} + 9}}{2}$-$\\frac{9}{2}$ln(2x + $\\sqrt{4x^{2} - 9}\\ \\rbrack$+c",
+    "গ": "ln (2x -$\\sqrt{4x^{2} + 9}$)",
+    "ঘ": "$2\\ ln(4x - \\sqrt{4x^{2} + 9}$)"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0055",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{0}^{\\frac{\\pi}{2}}\\frac{dx}{1 + \\cos x}$এর মান কত?",
+   "options": {
+    "ক": "0",
+    "খ": "-1",
+    "গ": "1",
+    "ঘ": "$\\frac{1}{2}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0056",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{0}^{\\frac{\\pi}{4}}\\frac{1 - \\cos{2\\theta}}{1 + \\cos{2\\theta}}\\ d\\theta$এর মান নিচের কোনটি ?",
+   "options": {
+    "ক": "1",
+    "খ": "1$- \\frac{\\pi}{4}$",
+    "গ": "$\\frac{\\pi}{4}$",
+    "ঘ": "π"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0057",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{0}^{\\frac{\\pi}{2}}{\\cos^{3}x\\ dx}$ = কত?",
+   "options": {
+    "ক": "$\\frac{1}{3}$",
+    "খ": "$\\frac{3}{2}$",
+    "গ": "$\\frac{1}{2}$",
+    "ঘ": "$\\frac{2}{3}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0058",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{1}^{0}\\frac{2x\\ dx}{1 + x^{2}}$ = কত?",
+   "options": {
+    "ক": "ln 2",
+    "খ": "ln 10",
+    "গ": "ln 5",
+    "ঘ": "ln 50"
+   },
+   "answer": "ক",
+   "explanation": "$\\int_{1}^{0}\\frac{2x\\ dx}{1 + x^{2}}$ $; 1+x^{2}=z;dz =2x dx;$\n$\\int_{5}^{10}\\frac{dz}{z}$ = ${\\lbrack lnz\\rbrack}_{5}^{10}$ = ln 2",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0059",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{0}^{\\frac{\\pi}{2}}{\\ cos\\ 2x\\cos{3x}dx}$ = কত?",
+   "options": {
+    "ক": "$\\frac{5}{3}$",
+    "খ": "$\\frac{1}{3}$",
+    "গ": "$\\frac{1}{5}$",
+    "ঘ": "$\\frac{3}{5}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0060",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{1}^{0}\\frac{dx}{x{(x + \\ln x)}^{2}}$ = কত?",
+   "options": {
+    "ক": "2",
+    "খ": "$\\frac{1}{3}$",
+    "গ": "$\\frac{1}{4}$",
+    "ঘ": "$\\frac{1}{2}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0061",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{0}^{1}{xe^{x}dx}$ = কত?",
+   "options": {
+    "ক": "2",
+    "খ": "1",
+    "গ": "$\\frac{1}{2}$",
+    "ঘ": "-1"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0062",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{0}^{1}{xe^{x^{2}}dx}$ = কত?",
+   "options": {
+    "ক": "$\\frac{1}{2}$(e – 1 )",
+    "খ": "$\\frac{e}{2}$",
+    "গ": "$\\frac{e}{2}$ – 2",
+    "ঘ": "$\\frac{e}{2}$ + 2"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0063",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{0}^{\\frac{\\pi}{2}}{\\ sin\\ x\\sin{2x}dx}$ = এর মান কত?",
+   "options": {
+    "ক": "$\\frac{3}{2}$",
+    "খ": "$\\frac{2}{3}$",
+    "গ": "$\\frac{1}{3}$",
+    "ঘ": "$\\frac{1}{2}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0064",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{0}^{\\frac{\\pi}{4}}{\\ (\\tan^{3}x + \\tan x)dx}$ = এর মান কত?",
+   "options": {
+    "ক": "2",
+    "খ": "$\\frac{1}{2}$",
+    "গ": "3",
+    "ঘ": "$\\frac{1}{3}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0065",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{0}^{\\frac{\\pi}{4}}{\\tan^{2}x\\ \\sec^{2}xdx}$ = কত?",
+   "options": {
+    "ক": "3",
+    "খ": "2",
+    "গ": "$\\frac{1}{4}$",
+    "ঘ": "$\\frac{1}{3}$"
+   },
+   "answer": "ঘ",
+   "explanation": "$tan x =z;dz =sec^{2}x dx ;$\n$\\int_{0}^{\\frac{\\pi}{4}}{\\tan^{2}x\\ \\sec^{2}xdx}$ = $\\int_{0}^{1}z^{2}dz$ = $\\frac{1}{3}{\\lbrack z^{3}\\rbrack}_{0}^{1}$ =$\\frac{1}{3}$",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0066",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{0}^{\\frac{\\pi}{4}}{4\\ \\tan^{3}x\\ \\sec^{2}xdx}$ = কত?",
+   "options": {
+    "ক": "1",
+    "খ": "2",
+    "গ": "3",
+    "ঘ": "4"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0067",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{0}^{1}{x^{3}\\sqrt{1 + 3x^{4}}}dx$ = কত?",
+   "options": {
+    "ক": "$\\frac{18}{7}$",
+    "খ": "$\\frac{7}{18}$",
+    "গ": "$\\frac{1}{7}$",
+    "ঘ": "$\\frac{1}{18}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0068",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{- \\frac{\\pi}{2}}^{\\frac{\\pi}{2}}{\\frac{1 + \\sec x}{\\sec x}dx}$এর মান কত?",
+   "options": {
+    "ক": "$\\pi$+2",
+    "খ": "$\\pi$",
+    "গ": "$\\pi$ – 2",
+    "ঘ": "$\\frac{\\pi}{2}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0069",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{0}^{\\frac{\\pi}{2}}{\\cos^{2}x\\ dx}$এর মান কত?",
+   "options": {
+    "ক": "$\\pi$",
+    "খ": "$\\frac{\\pi}{3}$",
+    "গ": "$\\frac{\\pi}{6}$",
+    "ঘ": "$\\frac{\\pi}{4}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0070",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{0}^{1}\\frac{{(\\cos^{- 1}x)}^{3}dx}{\\sqrt{1 - x^{2}}}$এর মান কত?",
+   "options": {
+    "ক": "$\\frac{\\pi^{3}}{64}$",
+    "খ": "$\\frac{\\pi^{4}}{64}$",
+    "গ": "$\\frac{\\pi}{16}$",
+    "ঘ": "$\\frac{\\pi}{4}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0071",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{0}^{1}\\frac{dx}{e^{x} + e^{- x}}$এর মান কত?",
+   "options": {
+    "ক": "$tan^{-1}e -$ $\\frac{\\pi}{4}$",
+    "খ": "$tan^{-1}e$",
+    "গ": "$- \\frac{\\pi}{4}$",
+    "ঘ": "$\\frac{\\pi}{16}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0072",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{1}^{3}\\frac{cos(lnx)dx}{x}$এর মান কোনটি?",
+   "options": {
+    "ক": "sin 3",
+    "খ": "ln 3",
+    "গ": "sin (ln 2)",
+    "ঘ": "sin (ln 3)"
+   },
+   "answer": "ঘ",
+   "explanation": "lnx =z ;dz = $\\frac{dx}{x}$ ;\n$\\int_{1}^{3}\\frac{cos(lnx)dx}{x}$ = $\\int_{1}^{3}{cos(z)dz}$ = ${\\lbrack\\sin\\left\\lbrack ln(z) \\right\\rbrack\\rbrack}_{1}^{3}$ = sin (ln 3)",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0073",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{0}^{\\frac{\\pi}{2}}\\frac{\\cos{x\\ }dx}{1 + \\sin^{2}x}$ = কত?",
+   "options": {
+    "ক": "$\\frac{\\pi}{3}$",
+    "খ": "2$\\pi$",
+    "গ": "$\\frac{\\pi}{4}$",
+    "ঘ": "$\\frac{\\pi}{6}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0074",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{0}^{\\frac{\\pi}{4}}\\frac{dx}{1 + \\sin x}$এর মান কত?",
+   "options": {
+    "ক": "2 e $\\sqrt{2}$",
+    "খ": "2 – $\\sqrt{2}$",
+    "গ": "$\\frac{2}{\\sqrt{2}}$",
+    "ঘ": "$\\frac{1}{2}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0075",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{0}^{1}\\frac{\\tan^{- 1}xdx}{1 + x^{2}}$ = কত?",
+   "options": {
+    "ক": "$\\frac{\\pi^{3}}{64}$",
+    "খ": "$\\frac{\\pi^{3}}{192}$",
+    "গ": "$\\frac{\\pi^{3}}{16}$",
+    "ঘ": "$\\frac{\\pi}{4}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0076",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{0}^{1}\\frac{\\sin^{- 1}xdx}{\\sqrt{1 - x^{2}}}$ = কত?",
+   "options": {
+    "ক": "$\\frac{\\pi^{2}}{4}$",
+    "খ": "$\\frac{\\pi^{2}}{3}$",
+    "গ": "$\\frac{\\pi^{2}}{8}$",
+    "ঘ": "$\\frac{\\pi^{2}}{48}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0077",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{0}^{\\frac{\\pi}{2}}{{\\cos^{2}\\ x}{\\ dx}}$এর মান কত?",
+   "options": {
+    "ক": "2$\\ \\pi$",
+    "খ": "$\\frac{\\pi}{2}$",
+    "গ": "$\\frac{\\pi}{3}$",
+    "ঘ": "$\\frac{\\pi}{4}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0078",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{0}^{\\frac{\\pi}{2}}{\\cos{4x\\ dx}}$এর মান কোনটি?",
+   "options": {
+    "ক": "1",
+    "খ": "-1",
+    "গ": "2",
+    "ঘ": "0"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0079",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{0}^{\\frac{\\pi}{2}}\\frac{\\cos{x\\ }dx}{{9 - sin}^{2}x}$ = কত?",
+   "options": {
+    "ক": "ln 2",
+    "খ": "$\\frac{1}{6}$ln(2)",
+    "গ": "$\\frac{1}{5}$",
+    "ঘ": "$\\frac{1}{6}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0080",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{0}^{\\pi}{\\cos^{3}x}\\ dx$ = কত?",
+   "options": {
+    "ক": "0",
+    "খ": "1",
+    "গ": "-1",
+    "ঘ": "2"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0081",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{- 2}^{5}\\frac{7xdx}{x^{2} + 3}$এর মান কত?",
+   "options": {
+    "ক": "$\\sqrt{7}$",
+    "খ": "7$\\sqrt{7}$",
+    "গ": "$\\frac{1}{\\sqrt{7}}$",
+    "ঘ": "$\\frac{1}{7}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0082",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{0}^{2}\\frac{xdx}{\\sqrt{9 - 2x^{2}}}$ = কত?",
+   "options": {
+    "ক": "1",
+    "খ": "-1",
+    "গ": "2",
+    "ঘ": "-2"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0083",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{0}^{3}\\frac{dx}{\\sqrt{3x - x^{2}}}$এর মান কোনটি?",
+   "options": {
+    "ক": "$\\frac{\\pi}{2}$",
+    "খ": "$\\ \\pi$",
+    "গ": "$\\frac{\\pi}{3}$",
+    "ঘ": "$\\frac{\\pi}{4}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0084",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{0}^{\\frac{\\pi}{2}}{\\sin^{2}x\\ dx}$ = কত?",
+   "options": {
+    "ক": "$\\pi$",
+    "খ": "2$\\ \\pi$",
+    "গ": "$\\frac{\\pi}{3}$",
+    "ঘ": "$\\frac{\\pi}{2}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0085",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{0}^{\\frac{\\pi}{2}}{\\cos^{3}x}\\sqrt[3]{sinx}\\ dx$এর মান কত?",
+   "options": {
+    "ক": "$\\frac{9}{19}$",
+    "খ": "$\\frac{9}{20}$",
+    "গ": "$\\frac{9}{22}$",
+    "ঘ": "$\\frac{9}{13}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0086",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{0}^{\\frac{\\pi}{2}}{\\left( a\\ \\sin^{2}x + b\\ \\cos^{2}x \\right)dx}$এর মান কোনটি?",
+   "options": {
+    "ক": "$\\frac{\\pi}{4}$(a+b)",
+    "খ": "$\\frac{\\pi}{4}$ab",
+    "গ": "$\\frac{\\pi}{4}\\left( \\frac{a}{b} \\right)$",
+    "ঘ": "$\\frac{\\pi}{4}a - b$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0087",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{0}^{1}\\frac{dx}{\\sqrt{4 - 3x^{2}}}$= কত?",
+   "options": {
+    "ক": "$\\frac{1}{3\\sqrt{3}}$",
+    "খ": "$\\frac{\\pi}{3}$",
+    "গ": "$\\frac{\\pi}{\\sqrt{3}}$",
+    "ঘ": "$\\frac{\\pi}{3\\sqrt{3}}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0088",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{0}^{\\frac{\\pi}{2}}{(sin\\ \\theta + \\cos\\theta)}\\ d\\theta$ = কত?",
+   "options": {
+    "ক": "1",
+    "খ": "2",
+    "গ": "-1",
+    "ঘ": "-2"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0089",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{1}^{4}{\\ln{x\\ dx}}$এর মান কত?",
+   "options": {
+    "ক": "4 ln 4 -3",
+    "খ": "4 ln 4 +3",
+    "গ": "4 ln 4",
+    "ঘ": "4 ln 3"
+   },
+   "answer": "ক",
+   "explanation": "$\\int_{1}^{4}{\\ln{x\\ dx}}$ = ${\\lbrack x(lnx - 1)\\rbrack}_{1}^{4}$ = 4(ln4-1)-1(ln1-1)= 4 ln 4 -3",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0090",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{2}^{5}\\frac{dx}{x^{2} - 4x + 13}$এর মান কত?",
+   "options": {
+    "ক": "$\\frac{\\pi}{4}$",
+    "খ": "$\\frac{\\pi}{3}$",
+    "গ": "$\\frac{\\pi}{12}$",
+    "ঘ": "$\\frac{\\pi}{6}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0091",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{0}^{\\frac{\\pi}{4}}\\frac{dx}{1 - \\cos{2x}}$এর মান–",
+   "options": {
+    "ক": "অনির্ণেয়",
+    "খ": "অসংজ্ঞায়িত",
+    "গ": "$\\frac{1}{2}$",
+    "ঘ": "1"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0092",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{0}^{\\frac{\\pi}{2}}\\frac{\\cos{t\\ dt}}{\\sqrt{9 - \\sin^{2}\\ t}}$ = কত?",
+   "options": {
+    "ক": "$sin^{-1}(3)$",
+    "খ": "$sin^{-1}(2)$",
+    "গ": "$sin^{-1} \\left( \\frac{2}{7} \\right)$",
+    "ঘ": "$sin^{-1} \\left( \\frac{1}{3} \\right)$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0093",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{0}^{5}\\sqrt{25 - x^{2}}\\ dx$ = কত?",
+   "options": {
+    "ক": "$\\frac{\\pi}{4}$",
+    "খ": "$\\frac{25\\pi}{4}$",
+    "গ": "$\\frac{25\\pi}{7}$",
+    "ঘ": "$\\frac{\\pi}{7}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0094",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{0}^{\\pi}\\sqrt[3]{1 - cosx}\\ dx$এর মান কত?",
+   "options": {
+    "ক": "2$\\sqrt{6}$",
+    "খ": "6$\\sqrt{2}$",
+    "গ": "$\\frac{\\sqrt{2}}{7}$",
+    "ঘ": "$\\frac{1}{7}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0095",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{0}^{\\frac{\\pi}{2}}{\\sin^{3}x\\ dx}$এর মান কত?",
+   "options": {
+    "ক": "$\\frac{2}{3}$",
+    "খ": "$\\frac{3}{2}$",
+    "গ": "$\\frac{1}{3}$",
+    "ঘ": "$\\frac{1}{2}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0096",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{0}^{\\pi}{{3\\sqrt{1 - cosx}\\ sin}{x\\ dx}}$এর মান কত?",
+   "options": {
+    "ক": "2$\\sqrt{3}$",
+    "খ": "2$\\sqrt{2}$",
+    "গ": "4$\\sqrt{2}$",
+    "ঘ": "$\\frac{\\sqrt{3}}{2}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0097",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\int_{0}^{\\frac{\\pi}{4}}{\\sin^{3}x\\cos x}\\ dx$এর মান কত?",
+   "options": {
+    "ক": "$\\frac{1}{2}$",
+    "খ": "$\\frac{1}{16}$",
+    "গ": "$\\frac{2}{3}$",
+    "ঘ": "$\\frac{3}{2}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-mcq-0098",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x^{2}+y^{2} = 4$ বৃত্তের ক্ষেত্রফল–",
+   "options": {
+    "ক": "2 $\\pi$বর্গ একক",
+    "খ": "4 $\\pi$বর্গ একক",
+    "গ": "3 $\\pi$বর্গ একক",
+    "ঘ": "6$\\pi$বর্গ একক"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

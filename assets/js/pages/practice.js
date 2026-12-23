@@ -232,7 +232,7 @@
     } else if (kind === 'cq') {
       body = `<div class="stim q-passage">${P.blockHTML(q.stimulus)}</div>` +
         (q.parts || []).map((p) => `<div class="q-cq-part"><b class="q-part-lbl">${P.esc(p.label)}.</b><div class="q-part-txt">${P.blockHTML(p)}</div></div>`).join('');
-      const partsAns = (q.parts || []).map((p) => p.modelAnswer ? `<div style="margin:6px 0"><b>${P.esc(p.label)}.</b> ${formatCleanText(p.modelAnswer)}</div>` : '').join('');
+      const partsAns = (q.parts || []).map((p) => p.modelAnswer ? `<div style="margin:6px 0"><b>${P.esc(p.label)}.</b> ${formatCleanText(p.modelAnswer)}${P.answerTablesHTML(p)}</div>` : '').join('');
       ansHTML = `<div class="notice good prac-ans ${openCls}"><b>${P.T('আদর্শ উত্তর', 'Model Answer')}:</b>${partsAns || ' ' + P.T('দেওয়া নেই', 'Not provided')}</div>`;
     } else {
       body = `<div class="q-passage-wrap">${formatRichBlock(q)}</div>`;

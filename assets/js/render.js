@@ -11,6 +11,7 @@
     return s.replace(/\n/g, '<br>');
   };
   P.tableHTML = (t) => `<table class="q-table"><thead><tr>${(t.head || []).map((h) => `<th>${P.math(h)}</th>`).join('')}</tr></thead><tbody>${(t.rows || []).map((r) => `<tr>${r.map((c) => `<td>${P.math(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+  P.answerTablesHTML = (o) => (o.answerTables || []).map(P.tableHTML).join(''); // shown only with answers
   P.imgHTML = (list) => (list || []).map((src) => `<img class="q-img" src="${P.esc(P.base + src)}" alt="${P.T('চিত্র', 'figure')}">`).join('');
   // block of text + tables + images
   P.blockHTML = (o) => (o ? `<div>${P.math(o.text)}</div>${(o.tables || []).map(P.tableHTML).join('')}${P.imgHTML(o.images)}` : '');

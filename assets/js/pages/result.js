@@ -128,7 +128,7 @@
       return h + '</div>';
     }).join('');
   }
-  const ans = (o) => (o.modelAnswer ? `<div class="notice good"><b>${P.T('আদর্শ উত্তর', 'Model answer')}:</b> ${P.math(o.modelAnswer)}${o.rubric ? `<br><b>${P.T('নম্বর-নির্দেশনা', 'Marking guide')}:</b> ${P.math(o.rubric)}` : ''}</div>` : `<div class="notice warn">${P.T('আদর্শ উত্তর দেওয়া নেই।', 'No model answer provided.')}</div>`);
+  const ans = (o) => (o.modelAnswer ? `<div class="notice good"><b>${P.T('আদর্শ উত্তর', 'Model answer')}:</b> ${P.math(o.modelAnswer)}${P.answerTablesHTML(o)}${o.rubric ? `<br><b>${P.T('নম্বর-নির্দেশনা', 'Marking guide')}:</b> ${P.math(o.rubric)}` : ''}</div>` : `<div class="notice warn">${P.T('আদর্শ উত্তর দেওয়া নেই।', 'No model answer provided.')}</div>`);
 
   root.addEventListener('click', async (e) => {
     const b = e.target.closest('button'); if (!b) return;

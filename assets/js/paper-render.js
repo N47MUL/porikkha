@@ -30,9 +30,9 @@
     return h + '</div>';
   }
   function keyBlock(o) {
-    const has = o.modelAnswer || o.rubric || o.explanation;
+    const has = o.modelAnswer || o.rubric || o.explanation || o.answerTables;
     if (!has) return `<div class="p-ans muted">${P.T('(উত্তর দেওয়া নেই)', '(no answer provided)')}</div>`;
-    return `<div class="p-ans">${o.modelAnswer ? `<div><b>${P.T('আদর্শ উত্তর', 'Model answer')}:</b> ${P.math(o.modelAnswer)}</div>` : ''}${o.rubric ? `<div><b>${P.T('নম্বর-নির্দেশনা', 'Marking guide')}:</b> ${P.math(o.rubric)}</div>` : ''}${o.explanation ? `<div><b>${P.T('ব্যাখ্যা', 'Explanation')}:</b> ${P.math(o.explanation)}</div>` : ''}</div>`;
+    return `<div class="p-ans">${o.modelAnswer ? `<div><b>${P.T('আদর্শ উত্তর', 'Model answer')}:</b> ${P.math(o.modelAnswer)}</div>` : ''}${P.answerTablesHTML(o)}${o.rubric ? `<div><b>${P.T('নম্বর-নির্দেশনা', 'Marking guide')}:</b> ${P.math(o.rubric)}</div>` : ''}${o.explanation ? `<div><b>${P.T('ব্যাখ্যা', 'Explanation')}:</b> ${P.math(o.explanation)}</div>` : ''}</div>`;
   }
   P.paperHTML = function (paper, data, opts) {
     opts = opts || {}; const key = !!opts.key, model = P.paperModel(paper, data), total = P.paperMarks(paper, data);

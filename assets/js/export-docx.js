@@ -43,8 +43,9 @@
       return new D.Table({ rows, indent: { size: indent, type: D.WidthType.DXA }, width: { size: W - indent, type: D.WidthType.DXA } });
     };
     const ansBlock = (o, indent) => {
-      if (!(o.modelAnswer || o.rubric || o.explanation)) { out.push(P_([run(P.T('(উত্তর দেওয়া নেই)', '(no answer provided)'), { italics: true })], { indent: { left: indent } })); return; }
+      if (!(o.modelAnswer || o.rubric || o.explanation || o.answerTables)) { out.push(P_([run(P.T('(উত্তর দেওয়া নেই)', '(no answer provided)'), { italics: true })], { indent: { left: indent } })); return; }
       if (o.modelAnswer) out.push(P_([run(P.T('আদর্শ উত্তর: ', 'Model answer: '), { bold: true }), ...lines(o.modelAnswer)], { indent: { left: indent } }));
+      for (const t of o.answerTables || []) out.push(tableOf(t, indent));
       if (o.rubric) out.push(P_([run(P.T('নম্বর-নির্দেশনা: ', 'Marking guide: '), { bold: true }), ...lines(o.rubric)], { indent: { left: indent } }));
       if (o.explanation) out.push(P_([run(P.T('ব্যাখ্যা: ', 'Explanation: '), { bold: true }), ...lines(o.explanation)], { indent: { left: indent } }));
     };

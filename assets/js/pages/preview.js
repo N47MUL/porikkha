@@ -23,7 +23,9 @@
   root.addEventListener('click', async (e) => {
     const b = e.target.closest('button'); if (!b) return;
     if (b.dataset.view) { view = b.dataset.view; draw(); }
-    else if (b.id === 'print') { document.title = (paper.title || 'question-paper') + (view === 'key' ? '-answer-key' : ''); window.print(); }
+    else if (b.id === 'print') { document.title = (paper.title || 'question-paper') + (view === 'key' ? '-answer-key' : ''); b.disabled = true; // wait for figures on slow connections, so none print blank
+      await Promise.race([Promise.all(Array.from(document.querySelectorAll('#paperbox img'), (i) => i.decode().catch(() => {}))), new Promise((r) => setTimeout(r, 15000))]);
+      b.disabled = false; window.print(); }
     else if (b.id === 'docx') { b.disabled = true; try { await P.downloadDocx(paper, data, { key: view === 'key' }); } catch (err) { P.toast('DOCX error: ' + err.message); } b.disabled = false; }
     else if (b.id === 'online') {
       if (!(+paper.duration > 0)) { P.$('#onl').innerHTML = `<div class="notice bad">${P.T('অনলাইন পরীক্ষার জন্য সময় (মিনিট) দিতে হবে — সম্পাদনা পাতায় সময় বসাও।', 'Online exams need a time in minutes — set it on the edit page.')}</div>`; return; }

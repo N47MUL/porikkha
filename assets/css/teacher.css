@@ -7,3 +7,8 @@
 .bar i{display:block;height:100%;transition:width .3s var(--ease)}
 .bar .e{background:#16a34a}.bar .m{background:#f59e0b}.bar .h{background:#dc2626}.bar .u{background:#94a3b8}
 .mini{width:76px;display:inline-block;padding:5px 8px}
+
+/* small figures and tables in the question bank list */
+.qline .q-img{max-height:140px;width:auto;margin:6px 0}
+.qline .q-table{font-size:.85em;margin:6px 0}
+.qline .q-table th,.qline .q-table td{padding:3px 8px}

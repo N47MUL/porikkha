@@ -66,9 +66,9 @@
     const keep = window.scrollY; root.innerHTML = h; window.scrollTo(0, keep);
   }
   function previewHTML(r) {
-    if (r.kind === 'mcq') return `${P.math(r.q.text)}<div class="small muted">${P.optionKeys(r.q).map((k) => `(${P.esc(k)}) ${P.math(r.q.options[k])}`).join(' &nbsp; ')}${r.q.answer ? ' &nbsp; <b>✔ ' + P.esc(r.q.answer) + '</b>' : ''}</div>`;
-    if (r.kind === 'cq') return r.part ? `<div class="stim small">${P.math(r.q.stimulus.text)}</div><b>${P.esc(r.part.label)}.</b> ${P.math(r.part.text)}` : `<div class="stim small">${P.math(r.q.stimulus.text)}</div>${r.q.parts.map((p) => `<div><b>${P.esc(p.label)}.</b> ${P.math(p.text)} <span class="badge">${P.fmt(p.marks)}</span></div>`).join('')}`;
-    return P.math(r.q.text);
+    if (r.kind === 'cq') { const stim = `<div class="stim small">${P.blockHTML(r.q.stimulus)}</div>`; return r.part ? `${stim}<b>${P.esc(r.part.label)}.</b> ${P.blockHTML(r.part)}` : `${stim}${r.q.parts.map((p) => `<div><b>${P.esc(p.label)}.</b> <span class="badge">${P.fmt(p.marks)}</span>${P.blockHTML(p)}</div>`).join('')}`; }
+    if (r.kind === 'mcq') return `${P.blockHTML(r.q)}<div class="small muted">${P.optionKeys(r.q).map((k) => `(${P.esc(k)}) ${P.math(r.q.options[k])}`).join(' &nbsp; ')}${r.q.answer ? ' &nbsp; <b>✔ ' + P.esc(r.q.answer) + '</b>' : ''}</div>`;
+    return P.blockHTML(r.q);
   }
 
   function addUnit(uid) {

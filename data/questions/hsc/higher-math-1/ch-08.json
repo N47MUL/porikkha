@@ -319,7 +319,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "অস্তিত্ব যাচাইপূর্বক $g^{- 1}\\ (x)$ নির্ণয় কর।",
-     "modelAnswer": "এখানে, A, B ⊂$\\mathbb{R}$, B = $\\mathbb{R}$ - $\\left\\{ \\frac{1}{3} \\right\\}$, g : A$\\rightarrow$ B, g(x) = $\\frac{x - 5}{3x + 1\\ }$\nx$1x_{2}$ $\\epsilon\\mathbb{R}$\ng(x$1$) = g ($x_{2}$) হলে , $\\frac{x_{1}-5}{3x_{1}+1}$= $\\frac{x_{2}-5}{3x_{2}+1}$\nবা,$3x_{1}x_{2} + x_{1} - 15x_{2} - 5 = 3x_{1}x_{2} - \\ 15x_{1} + x_{2} - 5$\nবা,$3x_{1}x_{2} + x_{1}$ - $3x_{1}x_{2} + \\ 15x_{1}$ = $x_{2} - 5$+$15x_{2} + 5$\nবা,16 $x_{1}$ = 16 $x_{2}$\nবা,$x_{1}$ = $\\frac{16\\ x_{2}}{16}$\nবা,$x_{1}$ = $x_{2}$\n$\\therefore$g(x) একটি এক-এক ফাংশন।\nআবার, ধরি, y =g(x) = $\\frac{x - 5}{3x + 1\\ }$\ny = $\\frac{x - 5}{3x + 1\\ }$\nবা,3xy + y = x –5\nবা,3xy – x = -y – 5\nবা,x ( 3y -1) = - y -5\nবা,x = $\\frac{-y-5}{3y-1}$= $\\frac{-(y+5)}{-(1+3y)}=\\frac{y+5}{1-3y}$\ng $()$ = $\\frac{\\frac{y + 5}{1 - 3y} - 5}{3.\\frac{y + 5}{1 - 3y} + 1}$ = $\\frac{\\frac{y + 5 - 5 + 15y}{1 - 3y}}{\\frac{3y + 15 + 1 - 3y}{1 - 3y}}$ = $\\frac{\\frac{16y}{1 - 3y}}{\\frac{16}{1 - 3y}}$\n= g $()$ = y\n$\\therefore\\ g(x)$একটি সার্বিক ফাংশন।\nসুতরাং $g^{- 1}(x)$নির্ণয়যোগ্য ।\nআবার, y = g(x)\nবা,$g^{- 1}(y)$ = x\nএখন, x = $\\frac{y+5}{1-3y}$\nবা,$g^{- 1}(y)$ = $\\frac{y+5}{1-3y}$\nবা,$g^{- 1}(x)$= $\\frac{x+5}{1-3x}$\nনির্ণেয় $g^{- 1}(x)$= $\\frac{x+5}{1-3x}$."
+     "modelAnswer": "এখানে, A, B ⊂$\\mathbb{R}$, B = $\\mathbb{R}$ - $\\left\\{ \\frac{1}{3} \\right\\}$, g : A$\\rightarrow$ B, g(x) = $\\frac{x - 5}{3x + 1\\ }$\nx$1x_{2}$ $\\epsilon\\mathbb{R}$\ng(x$1$) = g ($x_{2}$) হলে , $\\frac{x_{1}-5}{3x_{1}+1}$= $\\frac{x_{2}-5}{3x_{2}+1}$\nবা,$3x_{1}x_{2} + x_{1} - 15x_{2} - 5 = 3x_{1}x_{2} - \\ 15x_{1} + x_{2} - 5$\nবা,$3x_{1}x_{2} + x_{1}$ - $3x_{1}x_{2} + \\ 15x_{1}$ = $x_{2} - 5$+$15x_{2} + 5$\nবা,16 $x_{1}$ = 16 $x_{2}$\nবা,$x_{1}$ = $\\frac{16\\ x_{2}}{16}$\nবা,$x_{1}$ = $x_{2}$\n$\\therefore$g(x) একটি এক-এক ফাংশন।\nআবার, ধরি, y =g(x) = $\\frac{x - 5}{3x + 1\\ }$\ny = $\\frac{x - 5}{3x + 1\\ }$\nবা,3xy + y = x –5\nবা,3xy – x = -y – 5\nবা,x ( 3y -1) = - y -5\nবা,x = $\\frac{-y-5}{3y-1}$= $\\frac{-(y+5)}{-(1+3y)}=\\frac{y+5}{1-3y}$\ng $(\\frac{y+5}{1-3y} )$ = $\\frac{\\frac{y + 5}{1 - 3y} - 5}{3.\\frac{y + 5}{1 - 3y} + 1}$ = $\\frac{\\frac{y + 5 - 5 + 15y}{1 - 3y}}{\\frac{3y + 15 + 1 - 3y}{1 - 3y}}$ = $\\frac{\\frac{16y}{1 - 3y}}{\\frac{16}{1 - 3y}}$\n= g $(\\frac{y+5}{1-3y} )$ = y\n$\\therefore\\ g(x)$একটি সার্বিক ফাংশন।\nসুতরাং $g^{- 1}(x)$নির্ণয়যোগ্য ।\nআবার, y = g(x)\nবা,$g^{- 1}(y)$ = x\nএখন, x = $\\frac{y+5}{1-3y}$\nবা,$g^{- 1}(y)$ = $\\frac{y+5}{1-3y}$\nবা,$g^{- 1}(x)$= $\\frac{x+5}{1-3x}$\nনির্ণেয় $g^{- 1}(x)$= $\\frac{x+5}{1-3x}$."
     }
    ],
    "source": "দিনাজপুর বোর্ড ২০১৭",
@@ -554,7 +554,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "$\\frac{f\\left( \\frac{1}{x} \\right) + 1}{f\\left( \\frac{1}{x} \\right) - 1}$নির্ণয় কর।",
-     "modelAnswer": "দেওয়া আছে, $f^{- 1}(x)$ =$\\frac{4x-7}{2x-4}$\n$\\therefore$\nপ্রদত্ত রাশি =$\\frac{f\\left(\\frac{1}{x}\\right)+1}{f\\left(\\frac{1}{x}\\right)-1}$\n=$\\frac{\\frac{4-7x}{2-4x}+1}{\\frac{4-7x}{2-4x}-1}=\\frac{4-7x+2-4x}{4-7x-2+4x}=\\frac{6-11x}{2-3x}$\nনির্র্ণেয় মান :$\\frac{6-11x}{2-3x}$"
+     "modelAnswer": "দেওয়া আছে, $f^{- 1}(x)$ =$\\frac{4x-7}{2x-4}$\n$\\therefore\\ \\ \\ \\ f\\left(\\frac{1}{x}\\right)=\\frac{\\frac{4}{x}-7}{\\frac{2}{x}-4}=\\frac{\\frac{4-7x}{x}}{\\frac{2-4x}{x}}=\\frac{4-7x}{2-4x} $\nপ্রদত্ত রাশি =$\\frac{f\\left(\\frac{1}{x}\\right)+1}{f\\left(\\frac{1}{x}\\right)-1}$\n=$\\frac{\\frac{4-7x}{2-4x}+1}{\\frac{4-7x}{2-4x}-1}=\\frac{4-7x+2-4x}{4-7x-2+4x}=\\frac{6-11x}{2-3x}$\nনির্র্ণেয় মান :$\\frac{6-11x}{2-3x}$"
     }
    ],
    "source": "অতিরিক্ত প্রশ্ন",
@@ -619,7 +619,7 @@
    "difficultySource": null,
    "marks": 10,
    "stimulus": {
-    "text": "$f:R \\rightarrow R,$ যেখানে $f(x)$= $x^{2} - 2$এবং g : R$\\rightarrow$R ; যেখানে$g$(x)=$x^{2} + 1$",
+    "text": "$f:R \\rightarrow R,$ যেখানে $f(x)$= $x^{2} - 2|x| $এবং g : R$\\rightarrow$R ; যেখানে$g$(x)=$x^{2} + 1$",
     "images": []
    },
    "parts": [
@@ -639,7 +639,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "(go$f)( - 4)$এবং($fog)( - 2)$নির্ণয় কর।",
-     "modelAnswer": "দেওয়া আছে, $f(x)$= $x^{2} - 2;f:R \\rightarrow R$\n$f$ (x)=$x^{2} + 1;$g : R $\\rightarrow$R\n(go$f)(x)$ = g{$\\ f$(x)}\n= g($x^{2} - 2(x)$)\n= {$x^{2} - 2\\}$ $^{2}$+ 1\n= $x^{4} + 4x^{2} + \\ 4|x|$+1\n(go$f)(x)$ = (-4)${}^{4}-4(-4)^{2}+|-4|+|4|-|4|^{2}+1$\n= 256- 4 – 1 6 $\\times$4 + 4 $\\times$ 16 + 1= 65\n($fog)(x)$ = $f(g(x))$ = f($x^{2} + \\ 1\\ )$\n= ($x^{2}$+1)$2$ $-$2$\\left| x^{2} + 1 \\right|$\n=$x^{4}+2x^{2}+1-2\\left|x^{2}+1\\right|$\n($fog)( - 2)$ = (-2)${}^{4}+2(-2)^{2}+1-2\\left|(-2)^{2}+1\\right|$\n= 16 + 8 + 1 – 2 . 5 = 15."
+     "modelAnswer": "দেওয়া আছে, $f(x)$= $x^{2} - 2|x| ;f:R \\rightarrow R$\n$f$ (x)=$x^{2} + 1;$g : R $\\rightarrow$R\n(go$f)(x)$ = g{$\\ f$(x)}\n= g($x^{2} - 2(x)$)\n= {$x^{2} - 2|x| \\}$ $^{2}$+ 1\n= $x^{4} + 4x^{2}|x|  + \\ 4|x|2 $+1\n(go$f)(x)$ = (-4)${}^{4}-4(-4)^{2}+|-4|+|4|-|4|^{2}+1$\n= 256- 4 – 1 6 $\\times$4 + 4 $\\times$ 16 + 1= 65\n($fog)(x)$ = $f(g(x))$ = f($x^{2} + \\ 1\\ )$\n= ($x^{2}$+1)$2$ $-$2$\\left| x^{2} + 1 \\right|$\n=$x^{4}+2x^{2}+1-2\\left|x^{2}+1\\right|$\n($fog)( - 2)$ = (-2)${}^{4}+2(-2)^{2}+1-2\\left|(-2)^{2}+1\\right|$\n= 16 + 8 + 1 – 2 . 5 = 15."
     },
     {
      "id": "hsc-hm1-08-cq-0013-ga",
@@ -677,7 +677,7 @@
      "marks": 2,
      "difficulty": "unrated",
      "text": "দেখাও যে, ফাংশনটি এক - এক ।",
-     "modelAnswer": "দেওয়া আছে, $f(x)$ = $\\frac{x - 3\\ }{\\begin{array}{r} 2x + 1\\  \\\\ \\end{array}}$\n$f(x)$ = $\\frac{x - 3\\ }{\\begin{array}{r} 2x + 1\\  \\\\ \\end{array}}$ এবং $f(x_{2})=\\frac{x_{2}-3}{2x_{2}+1}$\nফাংশনটি এক-এক এর জন্য ধরি,\n$f(x)$ = $f(x_{2})$\nবা,$\\frac{x - 3\\ }{\\begin{array}{r} 2x + 1\\  \\\\ \\end{array}}$ =$\\frac{x_{2}-3}{2x_{2}+1}$\nবা, $2x_{1}x_{2}-6x_{2}+x_{1}-3=2x_{1}x_{2}-6x_{1}+x_{2}-3$\nবা,7$x_{1}$= 7$x_{2}$\nবা,$x_{1}$ = $x_{2}$\n$\\therefore$ ফাংশনটি এক - এক ।"
+     "modelAnswer": "দেওয়া আছে, $f(x)$ = $\\frac{x - 3\\ }{\\begin{array}{r} 2x + 1\\  \\\\ \\end{array}}$\n$f(x1 )$ = $\\frac{x1  - 3\\ }{\\begin{array}{r} 2x1  + 1\\  \\\\ \\end{array}}$ এবং $f(x_{2})=\\frac{x_{2}-3}{2x_{2}+1}$\nফাংশনটি এক-এক এর জন্য ধরি,\n$f(x1 )$ = $f(x_{2})$\nবা,$\\frac{x1  - 3\\ }{\\begin{array}{r} 2x1  + 1\\  \\\\ \\end{array}}$ =$\\frac{x_{2}-3}{2x_{2}+1}$\nবা, $2x_{1}x_{2}-6x_{2}+x_{1}-3=2x_{1}x_{2}-6x_{1}+x_{2}-3$\nবা,7$x_{1}$= 7$x_{2}$\nবা,$x_{1}$ = $x_{2}$\n$\\therefore$ ফাংশনটি এক - এক ।"
     },
     {
      "id": "hsc-hm1-08-cq-0014-kha",
@@ -733,7 +733,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "দেখাও যে, $e^{2\\varnothing(a)} - e^{2f(a)} = \\ e^{\\varnothing(2a)}$",
-     "modelAnswer": "দেওয়া আছে, $f(x) = \\ln{(sinx)}$\n$\\varnothing$(x) = ln(cos x )\nh(x) = $x^{2} + 1$\n$\\varnothing$(a) = ln(cos a )\n$\\varnothing$(২a) = ln(cos 2a )\n$f(a) = \\ln{(sina)}$\nবামপক্ষ = $e^{2\\varnothing(a)} - e^{2f(a)}$\n=$e^{2\\ ln(cosa)} - e^{2ln(sina)}$\n=$e^{ln(cosa)} - e^{ln(sina)}$\n= $\\cos a$ - $\\sin a$\n= cos 2a = $e^{ln(\\cos{2a})}$\n= $e^{\\varnothing(2a)}$= ডানকক্ষ\n$\\therefore e^{2\\varnothing(a)} - e^{2f(a)} = \\ e^{\\varnothing(2a)}$ (দেখানো হলো)"
+     "modelAnswer": "দেওয়া আছে, $f(x) = \\ln{(sinx)}$\n$\\varnothing$(x) = ln(cos x )\nh(x) = $x^{2} + 1$\n$\\varnothing$(a) = ln(cos a )\n$\\varnothing$(২a) = ln(cos 2a )\n$f(a) = \\ln{(sina)}$\nবামপক্ষ = $e^{2\\varnothing(a)} - e^{2f(a)}$\n=$e^{2\\ ln(cosa)} - e^{2ln(sina)}$\n=$e^{ln(cos2 a)} - e^{ln(sin2 a)}$\n= $\\cos 2 a$ - $\\sin 2 a$\n= cos 2a = $e^{ln(\\cos{2a})}$\n= $e^{\\varnothing(2a)}$= ডানকক্ষ\n$\\therefore e^{2\\varnothing(a)} - e^{2f(a)} = \\ e^{\\varnothing(2a)}$ (দেখানো হলো)"
     },
     {
      "id": "hsc-hm1-08-cq-0015-ga",
@@ -968,7 +968,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "দেখাও যে, $\\varphi$(0) + 2$\\varphi$(1) +$\\varphi$(2) = $\\frac{\\pi}{2}$",
-     "modelAnswer": "$\\varphi$(0) = $\\cot^{- 1}$(1+0+0) = $\\cot^{- 1}$ (1) = $\\frac{\\pi}{4}$\n$\\varphi$(1) = $\\cot^{- 1}$(1+1+1) = $\\cot^{- 1}$(3)\n$\\varphi$(2) = $\\cot^{- 1}$(1+2+4) = $\\cot^{- 1}$(7)\nবামপক্ষ= $\\varphi$(0) + 2$\\varphi$(1) +$\\varphi$(2)\n= $\\frac{\\pi}{4}$ + 2$\\cot^{- 1}$(3) + $\\cot^{- 1}$(7)\n= $\\frac{\\pi}{4}$ + 2$\\tan^{- 1}$($\\frac{1}{3}$) + $\\tan^{- 1}$($\\frac{1}{7}$)\n= $\\frac{\\pi}{4}$+$\\tan^{- 1}\\frac{2 \\times \\frac{1}{3}}{1 - \\left( \\frac{1}{3} \\right)^{2}} + \\ \\tan^{- 1}$($\\frac{1}{7}$)\n=$\\frac{\\pi}{4}$+ $\\tan^{- 1}\\frac{\\frac{2}{3}}{1 - \\frac{1}{9}} + \\ \\tan^{- 1}$($\\frac{1}{7}$)\n=$\\frac{\\pi}{4}$+ $\\tan^{- 1}\\frac{\\frac{2}{3}}{1 - \\frac{8}{9}} + \\ \\tan^{- 1}$($\\frac{1}{7}$)\n=$\\frac{\\pi}{4}$+ $\\tan^{- 1}\\left( \\frac{3}{4} \\right) + \\ \\tan^{- 1}\\left( \\frac{1}{7} \\right)$\n= $\\frac{\\pi}{4}$+ $\\tan^{- 1}$\n=$\\frac{\\pi}{4}$+ $\\tan^{- 1}$ $\\frac{\\frac{21+4}{28}}{1-\\frac{3}{28}}$= $\\frac{\\pi}{4}$+ $\\tan^{- 1}$\n= $\\frac{\\pi}{4}$+ $\\tan^{- 1}$ (1) = $\\frac{\\pi}{4}$ + $\\frac{\\pi}{4}$ = $\\frac{\\pi}{2} =$ডানপক্ষ\n$\\therefore$ $\\varphi$(0) + 2$\\varphi$(1) +$\\varphi$(2) = $\\frac{\\pi}{2}$(দেখানো হলো)"
+     "modelAnswer": "$\\varphi$(0) = $\\cot^{- 1}$(1+0+0) = $\\cot^{- 1}$ (1) = $\\frac{\\pi}{4}$\n$\\varphi$(1) = $\\cot^{- 1}$(1+1+1) = $\\cot^{- 1}$(3)\n$\\varphi$(2) = $\\cot^{- 1}$(1+2+4) = $\\cot^{- 1}$(7)\nবামপক্ষ= $\\varphi$(0) + 2$\\varphi$(1) +$\\varphi$(2)\n= $\\frac{\\pi}{4}$ + 2$\\cot^{- 1}$(3) + $\\cot^{- 1}$(7)\n= $\\frac{\\pi}{4}$ + 2$\\tan^{- 1}$($\\frac{1}{3}$) + $\\tan^{- 1}$($\\frac{1}{7}$)\n= $\\frac{\\pi}{4}$+$\\tan^{- 1}\\frac{2 \\times \\frac{1}{3}}{1 - \\left( \\frac{1}{3} \\right)^{2}} + \\ \\tan^{- 1}$($\\frac{1}{7}$)\n=$\\frac{\\pi}{4}$+ $\\tan^{- 1}\\frac{\\frac{2}{3}}{1 - \\frac{1}{9}} + \\ \\tan^{- 1}$($\\frac{1}{7}$)\n=$\\frac{\\pi}{4}$+ $\\tan^{- 1}\\frac{\\frac{2}{3}}{1 - \\frac{8}{9}} + \\ \\tan^{- 1}$($\\frac{1}{7}$)\n=$\\frac{\\pi}{4}$+ $\\tan^{- 1}\\left( \\frac{3}{4} \\right) + \\ \\tan^{- 1}\\left( \\frac{1}{7} \\right)$\n= $\\frac{\\pi}{4}$+ $\\tan^{- 1}\\frac{\\frac{3}{4}+\\frac{1}{7}}{1-\\frac{3}{4}\\times\\frac{1}{7}} $\n=$\\frac{\\pi}{4}$+ $\\tan^{- 1}$ $\\frac{\\frac{21+4}{28}}{1-\\frac{3}{28}}$= $\\frac{\\pi}{4}$+ $\\tan^{- 1}\\frac{\\frac{25}{28}}{\\frac{25}{28}} $\n= $\\frac{\\pi}{4}$+ $\\tan^{- 1}$ (1) = $\\frac{\\pi}{4}$ + $\\frac{\\pi}{4}$ = $\\frac{\\pi}{2} =$ডানপক্ষ\n$\\therefore$ $\\varphi$(0) + 2$\\varphi$(1) +$\\varphi$(2) = $\\frac{\\pi}{2}$(দেখানো হলো)"
     },
     {
      "id": "hsc-hm1-08-cq-0020-ga",
@@ -1415,7 +1415,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "f(x) ফাংশনটি এক-এক কি-না ব্যাখ্যা কর।",
-     "modelAnswer": "দেওয়া আছে, f(x) = 2x + 1\nx$1x_{2}$ $\\epsilon$ R\n$f(x)$ = $f(x2)$\nবা,2$x_{1}$ + 1 = 2$x_{2}$ + 1\nবা,2$x_{1}$ = 2$x_{2}$ + 1 – 1\nবা,2$x_{1}$ = 2$x_{2}$\nবা,$x_{1}$ = $x_{2}$\nযেহেতু $f(x)$ = $f(x2)$হলে$x_{1}$ = $x_{2}$\n$\\therefore$f(x) ফাংশনটি এক-এক।"
+     "modelAnswer": "দেওয়া আছে, f(x) = 2x + 1\nx$1x_{2}$ $\\epsilon$ R\n$f(x1 )$ = $f(x2)$\nবা,2$x_{1}$ + 1 = 2$x_{2}$ + 1\nবা,2$x_{1}$ = 2$x_{2}$ + 1 – 1\nবা,2$x_{1}$ = 2$x_{2}$\nবা,$x_{1}$ = $x_{2}$\nযেহেতু $f(x1 )$ = $f(x2)$হলে$x_{1}$ = $x_{2}$\n$\\therefore$f(x) ফাংশনটি এক-এক।"
     }
    ],
    "source": "অতিরিক্ত প্রশ্ন",

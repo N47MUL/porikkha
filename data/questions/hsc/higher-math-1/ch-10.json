@@ -119,7 +119,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "উদ্দীপকের পরাবৃত্ত ও সরলরেখা দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল নির্ণয় কর।",
-     "modelAnswer": "দেওয়া আছে, $y^{2} = 6x\\ldots\\ldots..(1)$\nএবং $y = x\\ldots\\ldots\\ldots(2)$\n$(1)$নং এ $y = x$বসিয়ে\n$x^{2} = 6x$বা ,$x^{2} - 6x = 0$\nবা ,$x(x - 6) = 0$\n$\\therefore\\ x = 0,x = 6$\nএখানে, ${y_{1}}^{2} = 6x$ এবং $y_{2} = x$\nবা, $y_{1} = \\pm \\sqrt{6x}$ এবং $x$অক্ষের\nউপরে$y_{1}$ধনাতক।\nআবদ্ধ ক্ষেত্রের ক্ষেত্রফল\n${= \\int_{0}^{6}\\,\\left( y_{1} - y_{2} \\right)dx = \\int_{0}^{6}\\,(\\sqrt{6}x - x)dx }{= \\int_{0}^{6}\\,(\\sqrt{6} \\cdot \\sqrt{x} - x)dx = \\int_{0}^{6}\\,\\left( \\sqrt{6} \\cdot x^{\\frac{1}{2}} - x \\right)dx }{= \\left\\lbrack \\sqrt{6} \\cdot \\frac{x^{\\frac{3}{2}}}{\\frac{3}{2}} - \\frac{x^{2}}{2} \\right\\rbrack_{0}^{6} = \\left( \\frac{2\\sqrt{6}}{3} \\cdot 6^{\\frac{3}{2}} - \\frac{36}{2} \\right) - 0 }$ $= \\frac{2\\sqrt{6}}{2} \\cdot 6\\sqrt{6} - 18 = 24 - 18 = 6$বর্গ একক\nইা নির্ণেয় আবদ্ধ ক্ষেত্রের ক্ষেত্রফল $6$বর্গ একক।"
+     "modelAnswer": "দেওয়া আছে, $y^{2} = 6x\\ldots\\ldots..(1)$\n[[img:data/media/hsc-hm1/ch10-image2.png]]\nএবং $y = x\\ldots\\ldots\\ldots(2)$\n$(1)$নং এ $y = x$বসিয়ে\n$x^{2} = 6x$বা ,$x^{2} - 6x = 0$\nবা ,$x(x - 6) = 0$\n$\\therefore\\ x = 0,x = 6$\nএখানে, ${y_{1}}^{2} = 6x$ এবং $y_{2} = x$\nবা, $y_{1} = \\pm \\sqrt{6x}$ এবং $x$অক্ষের\nউপরে$y_{1}$ধনাতক।\nআবদ্ধ ক্ষেত্রের ক্ষেত্রফল\n${= \\int_{0}^{6}\\,\\left( y_{1} - y_{2} \\right)dx = \\int_{0}^{6}\\,(\\sqrt{6}x - x)dx }{= \\int_{0}^{6}\\,(\\sqrt{6} \\cdot \\sqrt{x} - x)dx = \\int_{0}^{6}\\,\\left( \\sqrt{6} \\cdot x^{\\frac{1}{2}} - x \\right)dx }{= \\left\\lbrack \\sqrt{6} \\cdot \\frac{x^{\\frac{3}{2}}}{\\frac{3}{2}} - \\frac{x^{2}}{2} \\right\\rbrack_{0}^{6} = \\left( \\frac{2\\sqrt{6}}{3} \\cdot 6^{\\frac{3}{2}} - \\frac{36}{2} \\right) - 0 }$ $= \\frac{2\\sqrt{6}}{2} \\cdot 6\\sqrt{6} - 18 = 24 - 18 = 6$বর্গ একক\nইা নির্ণেয় আবদ্ধ ক্ষেত্রের ক্ষেত্রফল $6$বর্গ একক।"
     }
    ],
    "source": "রাজশাহী বোর্ড ২০১৯",
@@ -157,7 +157,23 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "$\\mathbf{(i)}$এ বর্ণিত বৃত্তের $x$ অক্ষের উপরের অংশের ক্ষেত্রফল সমাকলন পদ্ধতিতে নির্ণয় কর।",
-     "modelAnswer": "দেওয়া আছে, $x^{2} + y^{2} = 36\\ldots\\ldots.(i)$\nবা, $y^{2} = 36 - x^{2}$\nবা, $y = \\sqrt{36 - x^{2}}$\n[[img:data/media/hsc-hm1/ch10-image3.png]]\nআবদ্ধ ক্ষেত্রের ক্ষেত্রফল $= \\int_{0}^{6}ydx$\n$= \\int_{0}^{6}\\sqrt{36 - x^{2}}dx$\n$= 2\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{36 - 36\\sin^{2}\\theta} \\cdot 6cos\\theta d\\theta$\n$= 2\\int_{0}^{\\frac{\\pi}{2}}\\, 6 \\cdot 6\\sqrt{1 - \\sin^{2}\\theta} \\cdot cos\\theta d\\theta$\n$= 2\\int_{0}^{\\frac{\\pi}{2}}\\, 6 \\cdot 6\\sqrt{1 - \\sin^{2}\\theta} \\cdot cos\\theta d\\theta$\n$36\\left\\lbrack \\theta + \\frac{sin2\\theta}{2} \\right\\rbrack_{0}^{\\frac{\\pi}{2}} = 36\\lbrack\\theta + sin\\theta \\cdot cos\\theta\\rbrack_{0}^{\\frac{\\pi}{2}}$\n$36\\left\\lbrack \\left( \\frac{\\pi}{2} + 0 \\right) - (0 + 0) \\right\\rbrack = 18\\pi$ বর্গ একক\nনির্ণেয় $x$ অক্ষের উপরের অংশের ক্ষেত্রফল $18\\pi$ বর্গ একক।"
+     "modelAnswer": "দেওয়া আছে, $x^{2} + y^{2} = 36\\ldots\\ldots.(i)$\nবা, $y^{2} = 36 - x^{2}$\nবা, $y = \\sqrt{36 - x^{2}}$\n[[img:data/media/hsc-hm1/ch10-image3.png]]\nx=6 sin$\\theta$\ndx= 6cos$\\theta$d$\\theta$\nআবদ্ধ ক্ষেত্রের ক্ষেত্রফল $= \\int_{0}^{6}ydx$\n$= \\int_{0}^{6}\\sqrt{36 - x^{2}}dx$\n$= 2\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{36 - 36\\sin^{2}\\theta} \\cdot 6cos\\theta d\\theta$\n$= 2\\int_{0}^{\\frac{\\pi}{2}}\\, 6 \\cdot 6\\sqrt{1 - \\sin^{2}\\theta} \\cdot cos\\theta d\\theta$\n$= 2\\int_{0}^{\\frac{\\pi}{2}}\\, 6 \\cdot 6\\sqrt{1 - \\sin^{2}\\theta} \\cdot cos\\theta d\\theta$\n$36\\left\\lbrack \\theta + \\frac{sin2\\theta}{2} \\right\\rbrack_{0}^{\\frac{\\pi}{2}} = 36\\lbrack\\theta + sin\\theta \\cdot cos\\theta\\rbrack_{0}^{\\frac{\\pi}{2}}$\n$36\\left\\lbrack \\left( \\frac{\\pi}{2} + 0 \\right) - (0 + 0) \\right\\rbrack = 18\\pi$ বর্গ একক\nনির্ণেয় $x$ অক্ষের উপরের অংশের ক্ষেত্রফল $18\\pi$ বর্গ একক।",
+     "answerTables": [
+      {
+       "head": [
+        "x",
+        "0",
+        "6"
+       ],
+       "rows": [
+        [
+         "$\\theta$",
+         "0",
+         "$\\frac{\\pi}{2}$"
+        ]
+       ]
+      }
+     ]
     },
     {
      "id": "hsc-hm1-10-cq-0003-ga",
@@ -229,7 +245,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "দৃশ্যকল্প-২ এ উল্লেখিত ফাংশনটি দ্বারা $x$অক্ষের সাথে আবদ্ধ একটি চাপের ক্ষেত্রফল নির্ণয় কর।",
-     "modelAnswer": "দেওয়া আছে, $y = cos\\ x$\nএকটি চাপ দ্বারা $x$অক্ষের সাথে আবদ্ধ অংশের ক্ষেত্রফল\n$= 2\\int_{0}^{\\frac{\\pi}{2}}\\, ydx = 2\\int_{0}^{\\frac{\\pi}{2}}\\, cosxdx$ $= 2 \\cdot \\lbrack sinx\\rbrack_{0}^{\\frac{\\pi}{2}}$\n${= 2\\left\\lbrack sin\\frac{\\pi}{2} - sin0 \\right\\rbrack }{= 2(1 - 0)}$\n$= 2$ বর্গ একক\nনির্ণেয় আবদ্ধ চাপের ক্ষেত্রফল$2$ বর্গ একক"
+     "modelAnswer": "দেওয়া আছে, $y = cos\\ x$\nএকটি চাপ দ্বারা $x$অক্ষের সাথে আবদ্ধ অংশের ক্ষেত্রফল\n[[img:data/media/hsc-hm1/ch10-image4.png]]\n$= 2\\int_{0}^{\\frac{\\pi}{2}}\\, ydx = 2\\int_{0}^{\\frac{\\pi}{2}}\\, cosxdx$ $= 2 \\cdot \\lbrack sinx\\rbrack_{0}^{\\frac{\\pi}{2}}$\n${= 2\\left\\lbrack sin\\frac{\\pi}{2} - sin0 \\right\\rbrack }{= 2(1 - 0)}$\n$= 2$ বর্গ একক\nনির্ণেয় আবদ্ধ চাপের ক্ষেত্রফল$2$ বর্গ একক"
     }
    ],
    "source": "কুমিল্লা বোর্ড ২০১৯",
@@ -314,7 +330,23 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "$\\left. \\ \\int_{0}^{\\frac{\\pi}{2}}\\,\\{ g(x)\\}^{5}\\{\\sqrt{1 - \\{ g(x)}\\}^{2} \\right\\}^{4}dx$ এর মান নির্ণয় কর।",
-     "modelAnswer": "দেওয়া আছে, $g(x) = sinx$ ${\\left. \\ \\therefore\\int_{0}^{\\frac{\\pi}{2}}\\,\\{ g(x)\\}^{5}\\{\\sqrt{1 - \\{ g(x)}\\}^{2} \\right\\}^{4}dx}{= \\int_{0}^{\\frac{\\pi}{2}}\\,\\sin^{5}x\\left\\{ \\sqrt{1 - \\sin^{2}x} \\right\\}^{4}dx}$\n${= \\int_{0}^{\\frac{\\pi}{2}}\\,\\sin^{5}x\\left\\{ \\sqrt{\\cos^{2}x} \\right\\}^{4} \\cdot dx}{= \\int_{0}^{\\frac{\\pi}{2}}\\,\\sin^{5}x\\cos^{4}xdx}$\n$= \\int_{0}^{\\frac{\\pi}{2}}\\,\\sin^{4}x\\cos^{4}x \\cdot sinxdx$\n$= \\int_{0}^{\\frac{\\pi}{2}}\\,\\left( 1 - \\cos^{2}x \\right)^{2}\\cos^{4}xsinxdx$\n${= - \\int_{0}^{1}\\,\\left( 1 - z^{2} \\right)^{2}z^{4}dz}{= \\int_{0}^{1}\\,\\left( 1 - z^{2} \\right)^{2}z^{4}dz}{= \\int_{0}^{1}\\,\\left( 1 - 2z^{2} + z^{4} \\right)z^{4}dz}$\n$= \\int_{0}^{1}\\,\\left( z^{4} - 2z^{6} + z^{8} \\right)dz$\n$= \\left\\lbrack \\frac{z}{5} \\right\\rbrack_{0}^{1} - 2\\left\\lbrack \\frac{z}{7} \\right\\rbrack_{0}^{7} + \\left\\lbrack \\frac{z}{9} \\right\\rbrack_{0}^{9}$\n$= \\frac{1}{5} - 2 \\times \\frac{1}{7} + \\frac{1}{9} = \\frac{8}{315}$\nনির্ণেয় মান $\\frac{8}{315}$"
+     "modelAnswer": "দেওয়া আছে, $g(x) = sinx$ ${\\left. \\ \\therefore\\int_{0}^{\\frac{\\pi}{2}}\\,\\{ g(x)\\}^{5}\\{\\sqrt{1 - \\{ g(x)}\\}^{2} \\right\\}^{4}dx}{= \\int_{0}^{\\frac{\\pi}{2}}\\,\\sin^{5}x\\left\\{ \\sqrt{1 - \\sin^{2}x} \\right\\}^{4}dx}$\nধরি, $z = \\cos z$\n$\\therefore dz = - sinx\\ dx$\n${= \\int_{0}^{\\frac{\\pi}{2}}\\,\\sin^{5}x\\left\\{ \\sqrt{\\cos^{2}x} \\right\\}^{4} \\cdot dx}{= \\int_{0}^{\\frac{\\pi}{2}}\\,\\sin^{5}x\\cos^{4}xdx}$\n$= \\int_{0}^{\\frac{\\pi}{2}}\\,\\sin^{4}x\\cos^{4}x \\cdot sinxdx$\n$= \\int_{0}^{\\frac{\\pi}{2}}\\,\\left( 1 - \\cos^{2}x \\right)^{2}\\cos^{4}xsinxdx$\n${= - \\int_{0}^{1}\\,\\left( 1 - z^{2} \\right)^{2}z^{4}dz}{= \\int_{0}^{1}\\,\\left( 1 - z^{2} \\right)^{2}z^{4}dz}{= \\int_{0}^{1}\\,\\left( 1 - 2z^{2} + z^{4} \\right)z^{4}dz}$\n$= \\int_{0}^{1}\\,\\left( z^{4} - 2z^{6} + z^{8} \\right)dz$\n$= \\left\\lbrack \\frac{z}{5} \\right\\rbrack_{0}^{1} - 2\\left\\lbrack \\frac{z}{7} \\right\\rbrack_{0}^{7} + \\left\\lbrack \\frac{z}{9} \\right\\rbrack_{0}^{9}$\n$= \\frac{1}{5} - 2 \\times \\frac{1}{7} + \\frac{1}{9} = \\frac{8}{315}$\nনির্ণেয় মান $\\frac{8}{315}$",
+     "answerTables": [
+      {
+       "head": [
+        "$x$",
+        "$0$",
+        "$\\frac{\\pi}{2}$"
+       ],
+       "rows": [
+        [
+         "$z$",
+         "$1$",
+         "$0$"
+        ]
+       ]
+      }
+     ]
     },
     {
      "id": "hsc-hm1-10-cq-0006-ga",
@@ -323,7 +355,23 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "$f(x,y) = 0$ বক্ররেখা এবং $x = 2$ সরলরেখা দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল নির্ণয় কর।",
-     "modelAnswer": "দেওয়া আছে, $f(x,y) = x^{2} + y^{2} - 16$\nআবার, $f(x,y) = 0$\nবা, $x^{2} + y^{2} - 16 = 0$\nবা, $x^{2} + y^{2} = 16$\nবা, $x^{2} + y^{2} = 4^{2}$ যা বৃত্তের সমীকরণ এবং এর ব্যাসার্ধ $4$একক\nসরলরেখার সমীকরণ, $x = 2$\nঅর্থাৎ $x = 2,\\ x = 4,\\ x$অক্ষ এবং\n$y = \\sqrt{16 - x^{2}}$ দ্বারা আবদ্ধ ক্ষুদ্রতর অংশের ক্ষেত্রফল\n$= 2\\int_{2}^{4}\\, ydx = 2\\int_{2}^{4}\\,\\sqrt{16 - x^{2}}dx$\n$= 2\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{2}}\\,\\sqrt{16 - 16\\sin^{2}\\theta} \\cdot 4\\cos\\theta d\\theta$\n$= 2\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{2}}\\, 4\\sqrt{1 - \\sin^{2}\\theta}:4cos\\theta d\\theta$\n$= 32\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{2}}\\,\\cos\\theta \\cdot cos\\theta d\\theta$[[img:data/media/hsc-hm1/ch10-image5.png]]\n$= 32\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{2}}\\,\\cos^{2}\\theta d\\theta$\n$= 16\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{2}}\\, 2\\cos^{2}\\theta d\\theta$\n$= 16\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{2}}\\,(1 + cos2\\theta)d\\theta$\n$= 16\\left\\lbrack \\theta + \\frac{sin2\\theta}{2} \\right\\rbrack_{\\frac{\\pi}{6}}^{\\pi}$\n=$16\\left\\lbrack \\frac{\\pi}{2} - \\frac{\\pi}{6} \\right\\rbrack + 8\\left( 0 - \\frac{\\sqrt{3}}{2} \\right)$\n$= 16 \\times \\frac{\\pi}{3} - 4\\sqrt{3} = \\frac{4}{3}(4\\pi - 3\\sqrt{3})$বর্গ একক\nআবার, $x = 2\\ y = \\sqrt{16 - x^{2}}$দ্বারা আবদ্ধ বৃহত্তর অংশের ক্ষেত্রফল\n$= \\left\\lbrack \\pi \\times 4^{2} - \\left\\{ \\frac{4}{3}(4\\pi - 3\\sqrt{3}) \\right\\} \\right\\rbrack$ বর্গ একক\n$= \\left( 16\\pi - \\frac{16\\pi}{3} + 4\\sqrt{3} \\right)$ বর্গ একক\n$= \\frac{32\\pi}{3} + 4\\sqrt{3}$ বর্গ একক\nডনয়া নির্ণেয় ক্ষুদ্রতর অংশের ক্ষেত্রফল $\\frac{4}{3}(4\\pi - 3\\sqrt{3})$বর্গ একক এবং বৃহত্তর অংশের ক্ষেত্রফল $\\frac{32\\pi}{3} + 4\\sqrt{3}$ বর্গ একক।"
+     "modelAnswer": "দেওয়া আছে, $f(x,y) = x^{2} + y^{2} - 16$\nআবার, $f(x,y) = 0$\nবা, $x^{2} + y^{2} - 16 = 0$\nবা, $x^{2} + y^{2} = 16$\nবা, $x^{2} + y^{2} = 4^{2}$ যা বৃত্তের সমীকরণ এবং এর ব্যাসার্ধ $4$একক\nসরলরেখার সমীকরণ, $x = 2$\nঅর্থাৎ $x = 2,\\ x = 4,\\ x$অক্ষ এবং\n$y = \\sqrt{16 - x^{2}}$ দ্বারা আবদ্ধ ক্ষুদ্রতর অংশের ক্ষেত্রফল\n$= 2\\int_{2}^{4}\\, ydx = 2\\int_{2}^{4}\\,\\sqrt{16 - x^{2}}dx$\n$= 2\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{2}}\\,\\sqrt{16 - 16\\sin^{2}\\theta} \\cdot 4\\cos\\theta d\\theta$\n$= 2\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{2}}\\, 4\\sqrt{1 - \\sin^{2}\\theta}:4cos\\theta d\\theta$\n$= 32\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{2}}\\,\\cos\\theta \\cdot cos\\theta d\\theta$[[img:data/media/hsc-hm1/ch10-image5.png]]\n$= 32\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{2}}\\,\\cos^{2}\\theta d\\theta$\n$= 16\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{2}}\\, 2\\cos^{2}\\theta d\\theta$\n$= 16\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{2}}\\,(1 + cos2\\theta)d\\theta$\n$= 16\\left\\lbrack \\theta + \\frac{sin2\\theta}{2} \\right\\rbrack_{\\frac{\\pi}{6}}^{\\pi}$\n=$16\\left\\lbrack \\frac{\\pi}{2} - \\frac{\\pi}{6} \\right\\rbrack + 8\\left( 0 - \\frac{\\sqrt{3}}{2} \\right)$\nধরি, $x = 4\\sin\\theta$\n$\\therefore dx = 4cos\\theta\\ d\\theta$\n$= 16 \\times \\frac{\\pi}{3} - 4\\sqrt{3} = \\frac{4}{3}(4\\pi - 3\\sqrt{3})$বর্গ একক\nআবার, $x = 2\\ y = \\sqrt{16 - x^{2}}$দ্বারা আবদ্ধ বৃহত্তর অংশের ক্ষেত্রফল\n$= \\left\\lbrack \\pi \\times 4^{2} - \\left\\{ \\frac{4}{3}(4\\pi - 3\\sqrt{3}) \\right\\} \\right\\rbrack$ বর্গ একক\n$= \\left( 16\\pi - \\frac{16\\pi}{3} + 4\\sqrt{3} \\right)$ বর্গ একক\n$= \\frac{32\\pi}{3} + 4\\sqrt{3}$ বর্গ একক\nডনয়া নির্ণেয় ক্ষুদ্রতর অংশের ক্ষেত্রফল $\\frac{4}{3}(4\\pi - 3\\sqrt{3})$বর্গ একক এবং বৃহত্তর অংশের ক্ষেত্রফল $\\frac{32\\pi}{3} + 4\\sqrt{3}$ বর্গ একক।",
+     "answerTables": [
+      {
+       "head": [
+        "$x$",
+        "$2$",
+        "$4$"
+       ],
+       "rows": [
+        [
+         "$\\theta$",
+         "$\\frac{\\pi}{6}$",
+         "$\\frac{\\pi}{2}$"
+        ]
+       ]
+      }
+     ]
     }
    ],
    "source": "সিলেট বোর্ড ২০১৯",
@@ -370,7 +418,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "$\\left( \\mathbf{i} \\right)$নং ও $\\mathbf{(ii)}$বক্ররেখাদ্বয়ের সাধারণ অংশের ক্ষেত্রফল নির্ণয়য় কর।",
-     "modelAnswer": "দেওয়া আছে, $y = 2x\\ldots\\ldots(i)$\nএবং $x^{2} + y^{2} = 8x\\ldots\\ldots(ii)$\n$(i)$ও$(ii)$হতে পাই,\n$x^{2} + (2x)^{2} = 8x$\nবা, $x^{2} + 4x^{2} = 8x$\nবা, $5x^{2} - 8x = 0$\nবা, $x(5x - 8) = 0$\n$\\therefore x = 0,x = \\frac{8}{5}$\n$(i)$ও$(ii)$ দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল\n$= \\int_{0}^{\\frac{8}{5}}\\,\\left( y_{1} - y_{2} \\right)dx$\n$= \\int_{0}^{\\frac{8}{5}}\\,\\left( \\sqrt{8x - x^{2}} - 2x \\right)dx$\n${= \\int_{0}^{\\frac{8}{5}}\\,\\left( \\sqrt{4^{2} - (x - 4)^{2}} - 2x \\right)dx}{= \\left\\lbrack \\frac{(x - 4)\\sqrt{4^{2} - (x - 4)^{2}}}{2} + \\frac{4^{2}}{2}\\sin^{- 1}\\frac{x - 4}{4} - 2 \\times \\frac{x^{2}}{2} \\right\\rbrack_{0}^{\\frac{8}{5}}}{= \\frac{\\left( \\frac{8}{5} - 4 \\right)\\sqrt{16 - \\frac{144}{25}}}{2} + 8\\sin^{- 1}\\frac{\\frac{8}{5} - 4}{4} - \\frac{64}{25} + 8 \\times \\frac{\\pi}{2}}{= \\frac{\\frac{- 12}{5} \\times \\frac{16}{5}}{2} + 8\\sin^{- 1}\\left( - \\frac{3}{5} \\right) - \\frac{64}{25} + 4\\pi}{= 4\\pi - \\frac{32}{5} - 8\\sin^{- 1}\\frac{3}{5}}$\nনির্ণেয় ক্ষেত্রফল $4\\pi - \\frac{32}{5} - 8\\sin^{- 1}\\frac{3}{5}$ বর্গ একক।"
+     "modelAnswer": "দেওয়া আছে, $y = 2x\\ldots\\ldots(i)$\nএবং $x^{2} + y^{2} = 8x\\ldots\\ldots(ii)$\n$(i)$ও$(ii)$হতে পাই,\n$x^{2} + (2x)^{2} = 8x$\nবা, $x^{2} + 4x^{2} = 8x$\nবা, $5x^{2} - 8x = 0$\nবা, $x(5x - 8) = 0$\n$\\therefore x = 0,x = \\frac{8}{5}$\n[[img:data/media/hsc-hm1/ch10-image6.png]]\n$(i)$ও$(ii)$ দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল\n$= \\int_{0}^{\\frac{8}{5}}\\,\\left( y_{1} - y_{2} \\right)dx$\n$= \\int_{0}^{\\frac{8}{5}}\\,\\left( \\sqrt{8x - x^{2}} - 2x \\right)dx$\n${= \\int_{0}^{\\frac{8}{5}}\\,\\left( \\sqrt{4^{2} - (x - 4)^{2}} - 2x \\right)dx}{= \\left\\lbrack \\frac{(x - 4)\\sqrt{4^{2} - (x - 4)^{2}}}{2} + \\frac{4^{2}}{2}\\sin^{- 1}\\frac{x - 4}{4} - 2 \\times \\frac{x^{2}}{2} \\right\\rbrack_{0}^{\\frac{8}{5}}}{= \\frac{\\left( \\frac{8}{5} - 4 \\right)\\sqrt{16 - \\frac{144}{25}}}{2} + 8\\sin^{- 1}\\frac{\\frac{8}{5} - 4}{4} - \\frac{64}{25} + 8 \\times \\frac{\\pi}{2}}{= \\frac{\\frac{- 12}{5} \\times \\frac{16}{5}}{2} + 8\\sin^{- 1}\\left( - \\frac{3}{5} \\right) - \\frac{64}{25} + 4\\pi}{= 4\\pi - \\frac{32}{5} - 8\\sin^{- 1}\\frac{3}{5}}$\nনির্ণেয় ক্ষেত্রফল $4\\pi - \\frac{32}{5} - 8\\sin^{- 1}\\frac{3}{5}$ বর্গ একক।"
     }
    ],
    "source": "বরিশাল বোর্ড ২০১৯",
@@ -433,7 +481,23 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "সমাকলনের সাহায্যে $f(x,y) = 0$ দ্বারা $x$ অক্ষেও উপরিভাগে আবদ্ধ ক্ষেত্রের ক্ষেত্রফল নির্ণয় কর।",
-     "modelAnswer": "দেওয়া আছে, $f(x,y) = 16x^{2} + 25y^{2} - 400$\nআবার, $f(x,y) = 0$\nবা, $16x^{2} + 25y^{2} - 400 = 0$\nবা, $\\frac{x^{2}}{25} + \\frac{y^{2}}{16} = 1$\nবা, $y^{2} = 16(1 - \\frac{x^{2}}{25})$\n$\\therefore y = 4\\sqrt{1 - \\frac{x^{2}}{25}}$ [(-) বাদ দিয়ে, $AOB$ অংশ নিয়ে]\n$x$-অক্ষের উপরিভাগে আবদ্ধক্ষেত্রের ক্ষেত্রফল\n$= 2\\int_{0}^{5}\\, ydx$\n${= 2\\int_{0}^{5}\\, 4\\sqrt{\\frac{25 - x^{2}}{25}}dx}{= \\frac{8}{5}\\int_{0}^{5}\\,\\sqrt{25 - x^{2}}dx}$\n${= \\frac{8}{5}\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{25\\left( 1 - \\sin^{2}\\theta \\right)}5cos\\theta d\\theta }{= 40\\int_{0}^{\\frac{\\pi}{2}}\\,\\cos^{2}\\theta d\\theta = 20\\int_{0}^{\\frac{\\pi}{2}}\\, 2\\cos^{2}\\theta d\\theta }{= 20\\left\\{ (1 + cos2\\theta)d\\theta = 20\\left\\lbrack \\theta + \\frac{sin2\\theta}{2} \\right\\rbrack_{0}^{\\frac{\\pi}{2}} \\right.\\ }$ $= 20\\left\\lbrack \\frac{\\pi}{2} + 0 - 0 \\right\\rbrack = 10\\pi$বর্গ একক\nনির্ণেয় ক্ষেত্রফল $10\\pi$বর্গ একক।"
+     "modelAnswer": "দেওয়া আছে, $f(x,y) = 16x^{2} + 25y^{2} - 400$\nআবার, $f(x,y) = 0$\nবা, $16x^{2} + 25y^{2} - 400 = 0$\n[[img:data/media/hsc-hm1/ch10-image7.png]]\nবা, $\\frac{x^{2}}{25} + \\frac{y^{2}}{16} = 1$\nবা, $y^{2} = 16(1 - \\frac{x^{2}}{25})$\n$\\therefore y = 4\\sqrt{1 - \\frac{x^{2}}{25}}$ [(-) বাদ দিয়ে, $AOB$ অংশ নিয়ে]\n$x$-অক্ষের উপরিভাগে আবদ্ধক্ষেত্রের ক্ষেত্রফল\n$= 2\\int_{0}^{5}\\, ydx$\n${= 2\\int_{0}^{5}\\, 4\\sqrt{\\frac{25 - x^{2}}{25}}dx}{= \\frac{8}{5}\\int_{0}^{5}\\,\\sqrt{25 - x^{2}}dx}$\nধরি, $x = 5\\sin\\theta$\n$\\therefore dx = 5cos\\theta\\ d\\theta$\n${= \\frac{8}{5}\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{25\\left( 1 - \\sin^{2}\\theta \\right)}5cos\\theta d\\theta }{= 40\\int_{0}^{\\frac{\\pi}{2}}\\,\\cos^{2}\\theta d\\theta = 20\\int_{0}^{\\frac{\\pi}{2}}\\, 2\\cos^{2}\\theta d\\theta }{= 20\\left\\{ (1 + cos2\\theta)d\\theta = 20\\left\\lbrack \\theta + \\frac{sin2\\theta}{2} \\right\\rbrack_{0}^{\\frac{\\pi}{2}} \\right.\\ }$ $= 20\\left\\lbrack \\frac{\\pi}{2} + 0 - 0 \\right\\rbrack = 10\\pi$বর্গ একক\nনির্ণেয় ক্ষেত্রফল $10\\pi$বর্গ একক।",
+     "answerTables": [
+      {
+       "head": [
+        "$x$",
+        "$0$",
+        "$4$"
+       ],
+       "rows": [
+        [
+         "$\\theta$",
+         "$0$",
+         "$\\frac{\\pi}{2}$"
+        ]
+       ]
+      }
+     ]
     }
    ],
    "source": "দিনাজপুর বোর্ড ২০১৯",
@@ -1189,7 +1253,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "$- 1$ থেকে $1$সীমার মধ্যে $\\int g(x)$ এর মান নির্ণয় কর।",
-     "modelAnswer": "দেওয়া আছে, $g(x) = x^{2}\\sqrt{4 - x^{2}}$\n$- 1$ থেকে $1$সীমার মধ্যে\n${\\int_{- 1}^{1}\\, g(x)dx = \\int_{- 1}^{1}\\, x^{2}\\sqrt{4 - x^{2}}dx}{= \\int_{- \\frac{\\pi}{6}}^{\\frac{\\pi}{6}}\\,(2\\sin{\\theta)^{2}\\sqrt{4 - (2sin\\theta)^{2}}}.2cos\\theta d\\theta}$\n$= \\int_{- \\frac{\\pi}{6}}^{\\frac{\\pi}{6}}{8\\sin^{2}\\theta \\cdot cos\\theta\\sqrt{4 - 4\\sin^{2}\\theta}d\\theta}$\n$= \\int_{- \\frac{\\pi}{6}}^{\\frac{\\pi}{6}}{8\\sin^{2}\\theta \\cdot \\cos\\theta.2\\sqrt{1 - \\sin^{2}}d\\theta}$\n$= \\int_{- \\frac{\\pi}{6}}^{\\frac{\\pi}{6}}{16\\sin^{2}\\theta cos\\theta \\cdot cos\\theta d\\theta}$\n$= \\int_{- \\frac{\\pi}{6}}^{\\frac{\\pi}{6}}{16\\sin^{2}\\theta\\cos^{2}\\theta d\\theta}$\n$= \\int_{- \\frac{\\pi}{6}}^{\\frac{\\pi}{6}}{\\,(2sin\\theta cos\\theta)^{2}d\\theta}$\n$= \\int_{- \\frac{\\pi}{6}}^{\\frac{\\pi}{6}}{\\sin^{2}2\\theta d\\theta}$\n$= \\int_{- \\frac{\\pi}{6}}^{\\frac{\\pi}{6}}{\\sin^{2}2\\theta d\\theta}$\n${= 2{\\left\\lbrack \\theta - \\frac{sin4\\theta}{4} \\right\\rbrack^{\\frac{\\pi}{6}}}_{- \\frac{\\pi}{6}}}{= 2\\left\\lbrack \\frac{\\pi}{6} - \\frac{1}{4}sin\\frac{2\\pi}{3} + \\frac{\\pi}{6} + \\frac{1}{4}sin\\left( - \\frac{2\\pi}{3} \\right) \\right\\rbrack}{= 2\\left\\lbrack \\frac{\\pi}{3} - \\frac{1}{4} \\cdot \\frac{\\sqrt{3}}{2} - \\frac{1}{4} \\cdot \\frac{\\sqrt{3}}{2} \\right\\rbrack}{= 2\\left\\lbrack \\frac{\\pi}{3} - \\frac{2\\sqrt{3}}{8} \\right\\rbrack}{= \\frac{2\\pi}{3} - \\frac{\\sqrt{3}}{2}}$\nনির্ণেয় মান : $\\frac{2\\pi}{3} - \\frac{\\sqrt{3}}{2}$"
+     "modelAnswer": "দেওয়া আছে, $g(x) = x^{2}\\sqrt{4 - x^{2}}$\n$- 1$ থেকে $1$সীমার মধ্যে\n${\\int_{- 1}^{1}\\, g(x)dx = \\int_{- 1}^{1}\\, x^{2}\\sqrt{4 - x^{2}}dx}{= \\int_{- \\frac{\\pi}{6}}^{\\frac{\\pi}{6}}\\,(2\\sin{\\theta)^{2}\\sqrt{4 - (2sin\\theta)^{2}}}.2cos\\theta d\\theta}$\nধরি, $x = 2\\sin\\theta$\n$\\therefore dx = 2cos\\theta\\ d\\theta$\n$x = - 1$হলে, $\\theta = - \\frac{\\pi}{6}$\n$x = 1$হলে, $\\theta = \\frac{\\pi}{6}$\n$= \\int_{- \\frac{\\pi}{6}}^{\\frac{\\pi}{6}}{8\\sin^{2}\\theta \\cdot cos\\theta\\sqrt{4 - 4\\sin^{2}\\theta}d\\theta}$\n$= \\int_{- \\frac{\\pi}{6}}^{\\frac{\\pi}{6}}{8\\sin^{2}\\theta \\cdot \\cos\\theta.2\\sqrt{1 - \\sin^{2}}d\\theta}$\n$= \\int_{- \\frac{\\pi}{6}}^{\\frac{\\pi}{6}}{16\\sin^{2}\\theta cos\\theta \\cdot cos\\theta d\\theta}$\n$= \\int_{- \\frac{\\pi}{6}}^{\\frac{\\pi}{6}}{16\\sin^{2}\\theta\\cos^{2}\\theta d\\theta}$\n$= \\int_{- \\frac{\\pi}{6}}^{\\frac{\\pi}{6}}{\\,(2sin\\theta cos\\theta)^{2}d\\theta}$\n$= \\int_{- \\frac{\\pi}{6}}^{\\frac{\\pi}{6}}{\\sin^{2}2\\theta d\\theta}$\n$= \\int_{- \\frac{\\pi}{6}}^{\\frac{\\pi}{6}}{\\sin^{2}2\\theta d\\theta}$\n${= 2{\\left\\lbrack \\theta - \\frac{sin4\\theta}{4} \\right\\rbrack^{\\frac{\\pi}{6}}}_{- \\frac{\\pi}{6}}}{= 2\\left\\lbrack \\frac{\\pi}{6} - \\frac{1}{4}sin\\frac{2\\pi}{3} + \\frac{\\pi}{6} + \\frac{1}{4}sin\\left( - \\frac{2\\pi}{3} \\right) \\right\\rbrack}{= 2\\left\\lbrack \\frac{\\pi}{3} - \\frac{1}{4} \\cdot \\frac{\\sqrt{3}}{2} - \\frac{1}{4} \\cdot \\frac{\\sqrt{3}}{2} \\right\\rbrack}{= 2\\left\\lbrack \\frac{\\pi}{3} - \\frac{2\\sqrt{3}}{8} \\right\\rbrack}{= \\frac{2\\pi}{3} - \\frac{\\sqrt{3}}{2}}$\nনির্ণেয় মান : $\\frac{2\\pi}{3} - \\frac{\\sqrt{3}}{2}$"
     }
    ],
    "source": "অতিরিক্ত প্রশ্ন",
@@ -1283,7 +1347,23 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "$h(x)$ দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল নির্ণয় কর।",
-     "modelAnswer": "দেওয়া আছে, $h(x) = \\frac{x^{2}}{a^{2}} + \\frac{y^{2}}{b^{2}} = 1$\nএখানে, $\\frac{x^{2}}{a^{2}} + \\frac{y^{2}}{b^{2}} = 1$ বক্ররেখা, $x$-অক্ষ এবং দ্বারা আবদ্ধ ক্ষেত্র হচ্ছে প্রদত্ত উপবৃত্তের মোট\n[[img:data/media/hsc-hm1/ch10-image16.png]]\nক্ষেত্রফল এক-চতুর্থাংশ। প্রদত্ত সমীকরণ হতে,\n$y^{2} = b^{2}\\left( 1 - \\frac{x^{2}}{a^{2}} \\right)$\n$\\therefore y = b\\sqrt{1 - \\frac{x^{2}}{a^{2}}}$\nউপবৃত্তের কেন্দ্রবিন্দু $(0,0)$ এবং $A^{'}A = 2a$\n$\\therefore OA = a$\n$\\therefore$ প্রথম চতুর্ভাগের ক্ষেত্রফল\n${= \\int_{0}^{2}\\, ydx = \\int_{0}^{a}\\, b\\sqrt{1 - \\frac{x^{2}}{a^{2}}dx}}{= \\frac{b}{a}\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{a^{2} - x^{2}}dx}{= \\frac{b}{a}\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{a^{2} - a^{2}\\sin^{2}\\theta} \\cdot acos\\theta d\\theta}{= ab\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{1 - \\sin^{2}\\theta} \\cdot cos\\theta d\\theta}{= \\frac{ab}{2}\\int_{0}^{\\frac{\\pi}{2}}\\, 2\\cos^{2}\\theta d\\theta}$\n${= \\frac{ab}{2}\\int_{0}^{\\frac{\\pi}{2}}\\,(1 + cos2\\theta)d\\theta = \\frac{ab}{2}\\left\\lbrack \\theta + \\frac{sin2\\theta}{2} \\right\\rbrack_{0}^{\\frac{\\pi}{2}}}{= \\frac{ab}{2}\\left\\lbrack \\frac{\\pi}{2} + \\frac{sin\\pi}{2} - 0 - 0 \\right\\rbrack = \\frac{\\pi ab}{4} + 0 = \\frac{\\pi ab}{4}}$\n$\\therefore$ সমগ্র উপবৃত্তের ক্ষেত্রফল $= 4 \\times \\frac{\\pi ab}{4} = \\pi ab$\nনির্ণেয় ক্ষেত্রফল $\\pi ab$ বর্গ একক।"
+     "modelAnswer": "দেওয়া আছে, $h(x) = \\frac{x^{2}}{a^{2}} + \\frac{y^{2}}{b^{2}} = 1$\nএখানে, $\\frac{x^{2}}{a^{2}} + \\frac{y^{2}}{b^{2}} = 1$ বক্ররেখা, $x$-অক্ষ এবং দ্বারা আবদ্ধ ক্ষেত্র হচ্ছে প্রদত্ত উপবৃত্তের মোট\n[[img:data/media/hsc-hm1/ch10-image16.png]]\nক্ষেত্রফল এক-চতুর্থাংশ। প্রদত্ত সমীকরণ হতে,\n$y^{2} = b^{2}\\left( 1 - \\frac{x^{2}}{a^{2}} \\right)$\n$\\therefore y = b\\sqrt{1 - \\frac{x^{2}}{a^{2}}}$\nউপবৃত্তের কেন্দ্রবিন্দু $(0,0)$ এবং $A^{'}A = 2a$\n$\\therefore OA = a$\nx=a sin$\\theta$ ধরি,\n$\\therefore dx = a\\cos\\theta d\\theta$\n$\\therefore$ প্রথম চতুর্ভাগের ক্ষেত্রফল\n${= \\int_{0}^{2}\\, ydx = \\int_{0}^{a}\\, b\\sqrt{1 - \\frac{x^{2}}{a^{2}}dx}}{= \\frac{b}{a}\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{a^{2} - x^{2}}dx}{= \\frac{b}{a}\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{a^{2} - a^{2}\\sin^{2}\\theta} \\cdot acos\\theta d\\theta}{= ab\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{1 - \\sin^{2}\\theta} \\cdot cos\\theta d\\theta}{= \\frac{ab}{2}\\int_{0}^{\\frac{\\pi}{2}}\\, 2\\cos^{2}\\theta d\\theta}$\n${= \\frac{ab}{2}\\int_{0}^{\\frac{\\pi}{2}}\\,(1 + cos2\\theta)d\\theta = \\frac{ab}{2}\\left\\lbrack \\theta + \\frac{sin2\\theta}{2} \\right\\rbrack_{0}^{\\frac{\\pi}{2}}}{= \\frac{ab}{2}\\left\\lbrack \\frac{\\pi}{2} + \\frac{sin\\pi}{2} - 0 - 0 \\right\\rbrack = \\frac{\\pi ab}{4} + 0 = \\frac{\\pi ab}{4}}$\n$\\therefore$ সমগ্র উপবৃত্তের ক্ষেত্রফল $= 4 \\times \\frac{\\pi ab}{4} = \\pi ab$\nনির্ণেয় ক্ষেত্রফল $\\pi ab$ বর্গ একক।",
+     "answerTables": [
+      {
+       "head": [
+        "$x$",
+        "$0$",
+        "$a$"
+       ],
+       "rows": [
+        [
+         "$\\theta$",
+         "$0$",
+         "$\\frac{\\pi}{2}$"
+        ]
+       ]
+      }
+     ]
     }
    ],
    "source": "অতিরিক্ত প্রশ্ন",
@@ -1678,7 +1758,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "উদ্দীপকের বৃত্তটির ক্ষেত্রফল নির্ণয় কর।",
-     "modelAnswer": "প্রদত্ত বৃত্তের সমীকরণ,\n$x^{2} + y^{2} = 25$\nবা, $y^{2} = 25 - x^{2}$ [[img:data/media/hsc-hm1/ch10-image20.png]]\nবা, $y = \\sqrt{25 - x^{2}}$\nবৃত্তের ক্ষেত্রফল $= 4 \\times \\lbrack y = \\sqrt{25 - x^{2}},\\ \\ x$ অক্ষ এবং কোটি $x = 0$ ও কোটি $x = 5$ দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল ]\n$= 4\\int_{0}^{5}\\, ydx$\n${= 4\\int_{0}^{5}\\,\\sqrt{25 - x^{2}}dx }{= 4\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{25 - 25\\sin^{2}\\theta}.5cos\\theta d\\theta }{= 4\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{25\\left( 1 - \\sin^{2}\\theta \\right)}.5cos\\theta d\\theta }{= 4\\int_{0}^{\\frac{\\pi}{2}}\\, 5\\cos\\theta.5cos\\theta d\\theta }{= 50\\int_{0}^{\\frac{\\pi}{2}}\\, 2\\cos^{2}\\theta d\\theta}$\n${= 50\\int_{0}^{\\frac{\\pi}{2}}\\,(1 + cos2\\theta)d\\theta}{= 50\\left\\lbrack \\theta + \\frac{1}{2}sin2\\theta \\right\\rbrack_{0}^{\\frac{\\pi}{2}}}{= 50\\left\\lbrack \\frac{\\pi}{2} + 0 - 0 - 0 \\right\\rbrack}{= 50 \\times \\frac{\\pi}{2} = 25\\pi}$\nনির্ণেয় বৃত্তের ক্ষেত্রফল $25\\pi$ বর্গ একক।"
+     "modelAnswer": "প্রদত্ত বৃত্তের সমীকরণ,\n$x^{2} + y^{2} = 25$\nবা, $y^{2} = 25 - x^{2}$ [[img:data/media/hsc-hm1/ch10-image20.png]]\nবা, $y = \\sqrt{25 - x^{2}}$\nবৃত্তের ক্ষেত্রফল $= 4 \\times \\lbrack y = \\sqrt{25 - x^{2}},\\ \\ x$ অক্ষ এবং কোটি $x = 0$ ও কোটি $x = 5$ দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল ]\nধরি, $x = 5\\sin\\theta$\n$\\therefore dx = 5\\cos\\theta d\\theta$\n$x = 0$ হলে $\\theta = 0$\n$x = 5$ হলে $\\theta = \\frac{\\pi}{2}$\n$= 4\\int_{0}^{5}\\, ydx$\n${= 4\\int_{0}^{5}\\,\\sqrt{25 - x^{2}}dx }{= 4\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{25 - 25\\sin^{2}\\theta}.5cos\\theta d\\theta }{= 4\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{25\\left( 1 - \\sin^{2}\\theta \\right)}.5cos\\theta d\\theta }{= 4\\int_{0}^{\\frac{\\pi}{2}}\\, 5\\cos\\theta.5cos\\theta d\\theta }{= 50\\int_{0}^{\\frac{\\pi}{2}}\\, 2\\cos^{2}\\theta d\\theta}$\n${= 50\\int_{0}^{\\frac{\\pi}{2}}\\,(1 + cos2\\theta)d\\theta}{= 50\\left\\lbrack \\theta + \\frac{1}{2}sin2\\theta \\right\\rbrack_{0}^{\\frac{\\pi}{2}}}{= 50\\left\\lbrack \\frac{\\pi}{2} + 0 - 0 - 0 \\right\\rbrack}{= 50 \\times \\frac{\\pi}{2} = 25\\pi}$\nনির্ণেয় বৃত্তের ক্ষেত্রফল $25\\pi$ বর্গ একক।"
     }
    ],
    "source": "অতিরিক্ত প্রশ্ন",
@@ -1772,7 +1852,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "যোগজীকরণের সাহায্যে বৃত্তটির ক্ষেত্রফল নির্ণয় কর।",
-     "modelAnswer": "প্রদত্ত বৃত্তের সমীকরণ,\n$x^{2} + y^{2} = 25$\nবা, $y^{2} = 25 - x^{2}$ [[img:data/media/hsc-hm1/ch10-image20.png]]\nবা, $y = \\sqrt{25 - x^{2}}$\nবৃত্তের ক্ষেত্রফল $= 4 \\times \\lbrack y = \\sqrt{25 - x^{2}},\\ \\ x$ অক্ষ এবং কোটি $x = 0$ ও কোটি $x = 5$ দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল ]\n$= 4\\int_{0}^{5}\\, ydx$\n${= 4\\int_{0}^{5}\\,\\sqrt{25 - x^{2}}dx }{= 4\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{25 - 25\\sin^{2}\\theta}.5cos\\theta d\\theta }{= 4\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{25\\left( 1 - \\sin^{2}\\theta \\right)}.5cos\\theta d\\theta }{= 4\\int_{0}^{\\frac{\\pi}{2}}\\, 5\\cos\\theta.5cos\\theta d\\theta }{= 50\\int_{0}^{\\frac{\\pi}{2}}\\, 2\\cos^{2}\\theta d\\theta}$\n${= 50\\int_{0}^{\\frac{\\pi}{2}}\\,(1 + cos2\\theta)d\\theta}{= 50\\left\\lbrack \\theta + \\frac{1}{2}sin2\\theta \\right\\rbrack_{0}^{\\frac{\\pi}{2}}}{= 50\\left\\lbrack \\frac{\\pi}{2} + 0 - 0 - 0 \\right\\rbrack}{= 50 \\times \\frac{\\pi}{2} = 25\\pi}$\nনির্ণেয় বৃত্তের ক্ষেত্রফল $25\\pi$ বর্গ একক।"
+     "modelAnswer": "প্রদত্ত বৃত্তের সমীকরণ,\n$x^{2} + y^{2} = 25$\nবা, $y^{2} = 25 - x^{2}$ [[img:data/media/hsc-hm1/ch10-image20.png]]\nবা, $y = \\sqrt{25 - x^{2}}$\nবৃত্তের ক্ষেত্রফল $= 4 \\times \\lbrack y = \\sqrt{25 - x^{2}},\\ \\ x$ অক্ষ এবং কোটি $x = 0$ ও কোটি $x = 5$ দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল ]\nধরি, $x = 5\\sin\\theta$\n$\\therefore dx = 5\\cos\\theta d\\theta$\n$x = 0$ হলে $\\theta = 0$\n$x = 5$ হলে $\\theta = \\frac{\\pi}{2}$\n$= 4\\int_{0}^{5}\\, ydx$\n${= 4\\int_{0}^{5}\\,\\sqrt{25 - x^{2}}dx }{= 4\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{25 - 25\\sin^{2}\\theta}.5cos\\theta d\\theta }{= 4\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{25\\left( 1 - \\sin^{2}\\theta \\right)}.5cos\\theta d\\theta }{= 4\\int_{0}^{\\frac{\\pi}{2}}\\, 5\\cos\\theta.5cos\\theta d\\theta }{= 50\\int_{0}^{\\frac{\\pi}{2}}\\, 2\\cos^{2}\\theta d\\theta}$\n${= 50\\int_{0}^{\\frac{\\pi}{2}}\\,(1 + cos2\\theta)d\\theta}{= 50\\left\\lbrack \\theta + \\frac{1}{2}sin2\\theta \\right\\rbrack_{0}^{\\frac{\\pi}{2}}}{= 50\\left\\lbrack \\frac{\\pi}{2} + 0 - 0 - 0 \\right\\rbrack}{= 50 \\times \\frac{\\pi}{2} = 25\\pi}$\nনির্ণেয় বৃত্তের ক্ষেত্রফল $25\\pi$ বর্গ একক।"
     }
    ],
    "source": "অতিরিক্ত প্রশ্ন",
@@ -2017,7 +2097,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "যোগজীকরণের সাহায্যে বৃত্তটির ক্ষেত্রফল নির্ণয় কর।",
-     "modelAnswer": "এখানে, বৃত্তের কেন্দ্র $O(0,0)$\nএবং ব্যাসার্ধ, $r = a$ একক [[img:data/media/hsc-hm1/ch10-image23.png]]\n$\\therefore$ বৃত্তের সমীকরণ,\n$x^{2} + y^{2} = a^{2}$\nবা, $y^{2} = a^{2} - x^{2}$\nবা, $y = \\sqrt{a^{2} - x^{2}}$\nবৃত্তের ক্ষেত্রফল $= 4 \\times \\lbrack y = \\sqrt{25 - x^{2}},\\ \\ x$ অক্ষ এবং কোটি $x = 0$ ও কোটি $x = 5$ দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল ]\n${= 4\\int_{0}^{a}\\, ydx }{= 4\\int_{0}^{a}\\,\\sqrt{a^{2} - x^{2}}dx}$\n${= 4\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{a^{2} - a^{2}\\sin^{2}\\theta} \\cdot acos\\theta d\\theta }{= 4\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{a^{2}\\left( 1 - \\sin^{2}\\theta \\right)} \\cdot acos\\theta d\\theta }{= 4\\int_{0}^{\\frac{\\pi}{2}}\\,\\int\\sqrt{a^{2}\\cos^{2}\\theta} \\cdot acos\\theta d\\theta }{= 4\\int_{0}^{\\frac{\\pi}{2}}\\, acos\\theta \\cdot acos\\theta d\\theta}$\n${= 4\\int_{0}^{\\frac{\\pi}{2}}\\, a^{2}\\cos^{2}\\theta d\\theta = 2a^{2}\\int_{0}^{\\frac{\\pi}{2}}\\, 2\\cos^{2}\\theta d\\theta }{= 2a^{2}\\int_{0}^{\\frac{\\pi}{2}}\\,(1 + cos2\\theta)d\\theta = 2a^{2}\\left\\lbrack \\theta + \\frac{sin2\\theta}{2} \\right\\rbrack_{0}^{\\frac{\\pi}{2}} }{= 2a^{2}\\left\\lbrack \\frac{\\pi}{2} + \\frac{sin\\pi}{2} - 0 - \\frac{sin0}{2} \\right\\rbrack = 2a^{2}\\left\\lbrack \\frac{\\pi}{2} + 0 - 0 \\right\\rbrack = \\pi a^{2}}$\nনির্ণেয় বৃত্তের ক্ষেত্রফল $\\pi a^{2}$বর্গ একক।"
+     "modelAnswer": "এখানে, বৃত্তের কেন্দ্র $O(0,0)$\nএবং ব্যাসার্ধ, $r = a$ একক [[img:data/media/hsc-hm1/ch10-image23.png]]\n$\\therefore$ বৃত্তের সমীকরণ,\n$x^{2} + y^{2} = a^{2}$\nবা, $y^{2} = a^{2} - x^{2}$\nবা, $y = \\sqrt{a^{2} - x^{2}}$\nবৃত্তের ক্ষেত্রফল $= 4 \\times \\lbrack y = \\sqrt{25 - x^{2}},\\ \\ x$ অক্ষ এবং কোটি $x = 0$ ও কোটি $x = 5$ দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল ]\nধরি, $x = a\\sin\\theta$\n$\\therefore dx = a\\cos\\theta d\\theta$\n$x = 0$ হলে $\\theta = 0$\n$x =$a হলে $\\theta = \\frac{\\pi}{2}$\n${= 4\\int_{0}^{a}\\, ydx }{= 4\\int_{0}^{a}\\,\\sqrt{a^{2} - x^{2}}dx}$\n${= 4\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{a^{2} - a^{2}\\sin^{2}\\theta} \\cdot acos\\theta d\\theta }{= 4\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{a^{2}\\left( 1 - \\sin^{2}\\theta \\right)} \\cdot acos\\theta d\\theta }{= 4\\int_{0}^{\\frac{\\pi}{2}}\\,\\int\\sqrt{a^{2}\\cos^{2}\\theta} \\cdot acos\\theta d\\theta }{= 4\\int_{0}^{\\frac{\\pi}{2}}\\, acos\\theta \\cdot acos\\theta d\\theta}$\n${= 4\\int_{0}^{\\frac{\\pi}{2}}\\, a^{2}\\cos^{2}\\theta d\\theta = 2a^{2}\\int_{0}^{\\frac{\\pi}{2}}\\, 2\\cos^{2}\\theta d\\theta }{= 2a^{2}\\int_{0}^{\\frac{\\pi}{2}}\\,(1 + cos2\\theta)d\\theta = 2a^{2}\\left\\lbrack \\theta + \\frac{sin2\\theta}{2} \\right\\rbrack_{0}^{\\frac{\\pi}{2}} }{= 2a^{2}\\left\\lbrack \\frac{\\pi}{2} + \\frac{sin\\pi}{2} - 0 - \\frac{sin0}{2} \\right\\rbrack = 2a^{2}\\left\\lbrack \\frac{\\pi}{2} + 0 - 0 \\right\\rbrack = \\pi a^{2}}$\nনির্ণেয় বৃত্তের ক্ষেত্রফল $\\pi a^{2}$বর্গ একক।\n[[img:data/media/hsc-hm1/ch10-image24.png]]"
     },
     {
      "id": "hsc-hm1-10-cq-0039-ga",
@@ -2026,7 +2106,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "উপবৃত্তির দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল কত বর্গ একক ?",
-     "modelAnswer": "প্রদত্ত উপবৃত্তের সমীকরণ\n$9x^{2} + 4y^{2} = 36$\nবা, $4y^{2} = 36 - 9x^{2}$\nবা, $4y^{2} = 9(4 - x^{2})$\n$\\therefore y = \\frac{3}{2}\\sqrt{4 - x^{2}}$\nচিত্র হতে, উপবৃত্তের ক্ষেত্রফল $OAB$ এর ক্ষেত্রফলের চারগুণ।\nএ অংশটি $x = 0,x = 2$ অক্ষ এবং প্রদত্ত উপবৃত্তি দ্বারা বেষ্টিত।\n$\\therefore$ প্রথম চতুর্ভাগে অবস্ি্থত $OAB$ অংশের ক্ষেত্রফল\n${= \\int_{0}^{2}\\, ydx }{= \\int_{0}^{2}\\,\\frac{3}{2}\\sqrt{4 - x^{2}} \\cdot dx}{= \\frac{3}{2}\\int_{0}^{\\frac{\\pi}{2}}\\, 2 \\cdot 2\\cos^{2}\\theta d\\theta }{= 3\\int_{0}^{\\frac{\\pi}{2}}\\, 2\\cos^{2}\\theta d\\theta}$\n${= 3\\int_{0}^{\\frac{\\pi}{2}}\\,(1 + cos2\\theta)d\\theta }{= 3\\left\\lbrack - \\theta + \\frac{sin2\\theta}{2} \\right\\rbrack_{0}^{\\frac{\\pi}{2}} }{= 3\\left( \\frac{\\pi}{2} + \\frac{sin\\pi}{2} - 0 - 0 \\right) = \\frac{3\\pi}{2}}$\n$\\therefore$ উপবৃত্তির ক্ষেত্রফল $= 4.\\frac{3\\pi}{2} = 6\\pi$ বর্গ একক।"
+     "modelAnswer": "প্রদত্ত উপবৃত্তের সমীকরণ\n$9x^{2} + 4y^{2} = 36$\nবা, $4y^{2} = 36 - 9x^{2}$\nবা, $4y^{2} = 9(4 - x^{2})$\n$\\therefore y = \\frac{3}{2}\\sqrt{4 - x^{2}}$\nচিত্র হতে, উপবৃত্তের ক্ষেত্রফল $OAB$ এর ক্ষেত্রফলের চারগুণ।\nমনে করি,\n$x = 2\\sin\\theta$\n$\\therefore dx = 2\\cos{d\\theta}$\nআবার, $\\sqrt{4 - x^{2}} = 2\\cos\\theta$\nযখন $x = 0,$\nএ অংশটি $x = 0,x = 2$ অক্ষ এবং প্রদত্ত উপবৃত্তি দ্বারা বেষ্টিত।\n$\\therefore$ প্রথম চতুর্ভাগে অবস্ি্থত $OAB$ অংশের ক্ষেত্রফল\n${= \\int_{0}^{2}\\, ydx }{= \\int_{0}^{2}\\,\\frac{3}{2}\\sqrt{4 - x^{2}} \\cdot dx}{= \\frac{3}{2}\\int_{0}^{\\frac{\\pi}{2}}\\, 2 \\cdot 2\\cos^{2}\\theta d\\theta }{= 3\\int_{0}^{\\frac{\\pi}{2}}\\, 2\\cos^{2}\\theta d\\theta}$\n${= 3\\int_{0}^{\\frac{\\pi}{2}}\\,(1 + cos2\\theta)d\\theta }{= 3\\left\\lbrack - \\theta + \\frac{sin2\\theta}{2} \\right\\rbrack_{0}^{\\frac{\\pi}{2}} }{= 3\\left( \\frac{\\pi}{2} + \\frac{sin\\pi}{2} - 0 - 0 \\right) = \\frac{3\\pi}{2}}$\n$\\therefore$ উপবৃত্তির ক্ষেত্রফল $= 4.\\frac{3\\pi}{2} = 6\\pi$ বর্গ একক।"
     }
    ],
    "source": "অতিরিক্ত প্রশ্ন",
@@ -2073,7 +2153,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "$g(x,y) = 1$ বক্রররেখাটির ক্ষেত্রফল নির্ণয় কর।",
-     "modelAnswer": "দেওয়া আছে, $g(x,y) = \\frac{x^{2}}{a^{2}} + \\frac{y^{2}}{b^{2}} = 1$\nএখানে, $\\frac{x^{2}}{a^{2}} + \\frac{y^{2}}{b^{2}} = 1$ বক্ররেখা, $x$-অক্ষ এবং $x = 0$ ও $x = a$ দ্বারা আবদ্ধ খেতর হচ্ছে প্রদত্ত উপবৃত্তের মোট\n[[img:data/media/hsc-hm1/ch10-image25.png]]\nক্ষেত্রফলের এক-চতুর্থাংশ। প্রদত্ত সমীকরণ হতে,\n$y^{2} = b^{2}\\left( 1 - \\frac{x^{2}}{a^{2}} \\right)$\n$\\therefore y = b\\sqrt{1 - \\frac{x^{2}}{a^{2}}}$\nউপবৃত্তের কেন্দ্রবিন্দু $(0,0)$ এবং $A^{'}A = 2a.$\n$\\therefore OA = a$\n$\\therefore$ প্রথম চতুর্ভাগের ক্ষেত্রফল\n${= \\int_{0}^{2}\\, ydx = \\int_{0}^{a}\\, b\\sqrt{1 - \\frac{x^{2}}{a^{2}}}dx}{= \\frac{b}{a}\\int_{0}^{2}\\,\\sqrt{a^{2} - x^{2}}dx}$\n$= \\frac{b}{a}\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{a^{2} - a^{2}\\sin^{2}\\theta} \\cdot acos\\theta d\\theta$\n${= \\frac{b}{2}\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{a^{2} - a^{2}\\sin^{2}\\theta} \\cdot acos\\theta d\\theta }{= ab\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{1 - \\sin^{2}\\theta} \\cdot cos\\theta d\\theta = \\frac{ab}{2}\\int_{0}^{\\frac{\\pi}{2}}\\, 2\\cos^{2}\\theta d\\theta }{= \\frac{ab}{2}\\int_{0}^{\\frac{\\pi}{2}}\\,(1 + cos2\\theta)d\\theta = \\frac{ab}{2}\\left\\lbrack \\theta + \\frac{sin2\\theta}{2} \\right\\rbrack_{0}^{\\frac{\\pi}{2}} }{= \\frac{ab}{2}\\left\\lbrack \\frac{\\pi}{2} + \\frac{sin\\pi}{2} - 0 - 0 \\right\\rbrack = \\frac{\\pi ab}{4} + 0 = \\frac{\\pi ab}{4}}$\n$\\therefore$ সমগ্র উপবৃত্তের ক্ষেত্রফল $= 4 \\times \\frac{\\pi ab}{4} = \\pi ab$\nনির্ণেয় ক্ষেত্রফল $\\pi ab$ বর্গ একক।"
+     "modelAnswer": "দেওয়া আছে, $g(x,y) = \\frac{x^{2}}{a^{2}} + \\frac{y^{2}}{b^{2}} = 1$\nএখানে, $\\frac{x^{2}}{a^{2}} + \\frac{y^{2}}{b^{2}} = 1$ বক্ররেখা, $x$-অক্ষ এবং $x = 0$ ও $x = a$ দ্বারা আবদ্ধ খেতর হচ্ছে প্রদত্ত উপবৃত্তের মোট\n[[img:data/media/hsc-hm1/ch10-image25.png]]\nক্ষেত্রফলের এক-চতুর্থাংশ। প্রদত্ত সমীকরণ হতে,\nধরি, $x = a\\sin\\theta$\n$\\therefore dx = a\\cos\\theta d\\theta$\n$x = 0$ হলে $\\theta = 0$\n$x =$a হলে $\\theta = \\frac{\\pi}{2}$\n$y^{2} = b^{2}\\left( 1 - \\frac{x^{2}}{a^{2}} \\right)$\n$\\therefore y = b\\sqrt{1 - \\frac{x^{2}}{a^{2}}}$\nউপবৃত্তের কেন্দ্রবিন্দু $(0,0)$ এবং $A^{'}A = 2a.$\n$\\therefore OA = a$\n$\\therefore$ প্রথম চতুর্ভাগের ক্ষেত্রফল\n${= \\int_{0}^{2}\\, ydx = \\int_{0}^{a}\\, b\\sqrt{1 - \\frac{x^{2}}{a^{2}}}dx}{= \\frac{b}{a}\\int_{0}^{2}\\,\\sqrt{a^{2} - x^{2}}dx}$\n$= \\frac{b}{a}\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{a^{2} - a^{2}\\sin^{2}\\theta} \\cdot acos\\theta d\\theta$\n${= \\frac{b}{2}\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{a^{2} - a^{2}\\sin^{2}\\theta} \\cdot acos\\theta d\\theta }{= ab\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{1 - \\sin^{2}\\theta} \\cdot cos\\theta d\\theta = \\frac{ab}{2}\\int_{0}^{\\frac{\\pi}{2}}\\, 2\\cos^{2}\\theta d\\theta }{= \\frac{ab}{2}\\int_{0}^{\\frac{\\pi}{2}}\\,(1 + cos2\\theta)d\\theta = \\frac{ab}{2}\\left\\lbrack \\theta + \\frac{sin2\\theta}{2} \\right\\rbrack_{0}^{\\frac{\\pi}{2}} }{= \\frac{ab}{2}\\left\\lbrack \\frac{\\pi}{2} + \\frac{sin\\pi}{2} - 0 - 0 \\right\\rbrack = \\frac{\\pi ab}{4} + 0 = \\frac{\\pi ab}{4}}$\n$\\therefore$ সমগ্র উপবৃত্তের ক্ষেত্রফল $= 4 \\times \\frac{\\pi ab}{4} = \\pi ab$\nনির্ণেয় ক্ষেত্রফল $\\pi ab$ বর্গ একক।"
     }
    ],
    "source": "অতিরিক্ত প্রশ্ন",
@@ -2111,7 +2191,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "$\\int f_{1}(x)\\sqrt{4 - f_{1}(x)}dx$ এর মান নির্ণয় কর।",
-     "modelAnswer": "দেওয়া আছে, $f_{1}(x) = x$\n$\\int f_{1}(x)\\sqrt{4 - f_{1}(x)}dx$\n${= \\int x\\sqrt{4 - x}dx }{= \\int\\left( 4 - z^{2} \\right) \\cdot z \\cdot ( - 2zdz) }{= \\int\\left( 2z^{4} - 8z^{2} \\right)dz = \\frac{2}{5}z^{5} - \\frac{8}{3}z^{3} + c}{= \\frac{2}{5}(\\sqrt{4 - x})^{5} - \\frac{8}{3}(\\sqrt{4 - x})^{3} + c}$\n$= \\frac{2}{5}(4 - x)^{\\frac{5}{2}} - \\frac{8}{3}(4 - x)^{\\frac{3}{2}} + c$\nনির্ণেয় যোজিতফল : $\\frac{2}{5}(4 - x)^{\\frac{5}{2}} - \\frac{8}{3}(4 - x)^{\\frac{3}{2}} + c$"
+     "modelAnswer": "দেওয়া আছে, $f_{1}(x) = x$\nধরি, $4 - x = z^{2}$\nবা, $x = 4 - z^{2}$\n$\\therefore dx = - 2z\\ dz$\n$\\int f_{1}(x)\\sqrt{4 - f_{1}(x)}dx$\n${= \\int x\\sqrt{4 - x}dx }{= \\int\\left( 4 - z^{2} \\right) \\cdot z \\cdot ( - 2zdz) }{= \\int\\left( 2z^{4} - 8z^{2} \\right)dz = \\frac{2}{5}z^{5} - \\frac{8}{3}z^{3} + c}{= \\frac{2}{5}(\\sqrt{4 - x})^{5} - \\frac{8}{3}(\\sqrt{4 - x})^{3} + c}$\n$= \\frac{2}{5}(4 - x)^{\\frac{5}{2}} - \\frac{8}{3}(4 - x)^{\\frac{3}{2}} + c$\nনির্ণেয় যোজিতফল : $\\frac{2}{5}(4 - x)^{\\frac{5}{2}} - \\frac{8}{3}(4 - x)^{\\frac{3}{2}} + c$"
     },
     {
      "id": "hsc-hm1-10-cq-0041-ga",
@@ -2120,7 +2200,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "উদ্দীপকে উল্লেখিত বৃত্তটির ক্ষেত্রফল নির্ণয় কর।",
-     "modelAnswer": "প্রদত্ত বৃত্তের সমীকরণ,\n$x^{2} + y^{2} = 25$\nবা, $y^{2} = 25 - x^{2}$ [[img:data/media/hsc-hm1/ch10-image26.png]]\nবা, $y = \\sqrt{25 - x^{2}}$\nবৃত্তের ক্ষেত্রফল $= 4 \\times \\lbrack y = \\sqrt{25 - x^{2}},\\ \\ x$ অক্ষ এবং কোটি $x = 0$ ও কোটি $x = 5$ দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল ]\n$= 4\\int_{0}^{5}\\, ydx$\n${= 4\\int_{0}^{5}\\,\\sqrt{25 - x^{2}}dx }{= 4\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{25 - 25\\sin^{2}\\theta}.5cos\\theta d\\theta }{= 4\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{25\\left( 1 - \\sin^{2}\\theta \\right)}.5cos\\theta d\\theta }{= 4\\int_{0}^{\\frac{\\pi}{2}}\\, 5\\cos\\theta.5cos\\theta d\\theta }{= 50\\int_{0}^{\\frac{\\pi}{2}}\\, 2\\cos^{2}\\theta d\\theta}$\n${= 50\\int_{0}^{\\frac{\\pi}{2}}\\,(1 + cos2\\theta)d\\theta}{= 50\\left\\lbrack \\theta + \\frac{1}{2}sin2\\theta \\right\\rbrack_{0}^{\\frac{\\pi}{2}}}{= 50\\left\\lbrack \\frac{\\pi}{2} + 0 - 0 - 0 \\right\\rbrack}{= 50 \\times \\frac{\\pi}{2} = 25\\pi}$\nনির্ণেয় বৃত্তের ক্ষেত্রফল $25\\pi$ বর্গ একক।"
+     "modelAnswer": "প্রদত্ত বৃত্তের সমীকরণ,\n$x^{2} + y^{2} = 25$\nবা, $y^{2} = 25 - x^{2}$ [[img:data/media/hsc-hm1/ch10-image26.png]]\nবা, $y = \\sqrt{25 - x^{2}}$\nবৃত্তের ক্ষেত্রফল $= 4 \\times \\lbrack y = \\sqrt{25 - x^{2}},\\ \\ x$ অক্ষ এবং কোটি $x = 0$ ও কোটি $x = 5$ দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল ]\nধরি, $x = 5\\sin\\theta$\n$\\therefore dx = 5\\cos\\theta d\\theta$\n$x = 0$ হলে $\\theta = 0$\n$x = 5$ হলে $\\theta = \\frac{\\pi}{2}$\n$= 4\\int_{0}^{5}\\, ydx$\n${= 4\\int_{0}^{5}\\,\\sqrt{25 - x^{2}}dx }{= 4\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{25 - 25\\sin^{2}\\theta}.5cos\\theta d\\theta }{= 4\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{25\\left( 1 - \\sin^{2}\\theta \\right)}.5cos\\theta d\\theta }{= 4\\int_{0}^{\\frac{\\pi}{2}}\\, 5\\cos\\theta.5cos\\theta d\\theta }{= 50\\int_{0}^{\\frac{\\pi}{2}}\\, 2\\cos^{2}\\theta d\\theta}$\n${= 50\\int_{0}^{\\frac{\\pi}{2}}\\,(1 + cos2\\theta)d\\theta}{= 50\\left\\lbrack \\theta + \\frac{1}{2}sin2\\theta \\right\\rbrack_{0}^{\\frac{\\pi}{2}}}{= 50\\left\\lbrack \\frac{\\pi}{2} + 0 - 0 - 0 \\right\\rbrack}{= 50 \\times \\frac{\\pi}{2} = 25\\pi}$\nনির্ণেয় বৃত্তের ক্ষেত্রফল $25\\pi$ বর্গ একক।"
     }
    ],
    "source": "অতিরিক্ত প্রশ্ন",
@@ -2167,7 +2247,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "২য় উদ্দীপকের আলকে মান নির্ণয় কর।",
-     "modelAnswer": "${\\int_{}^{}}_{0}^{\\ln 2}\\,\\frac{e^{x}}{1 + e^{x}}dx$\n${= {\\int_{}^{}}_{0}^{3}\\,\\frac{dz}{z} }{= \\lbrack lnz\\rbrack_{2}^{3}}$\n$= ln3 - ln2 = ln\\frac{3}{2}$\nনির্ণেয় মান : $\\ln\\frac{3}{2}.$"
+     "modelAnswer": "${\\int_{}^{}}_{0}^{\\ln 2}\\,\\frac{e^{x}}{1 + e^{x}}dx$\n${= {\\int_{}^{}}_{0}^{3}\\,\\frac{dz}{z} }{= \\lbrack lnz\\rbrack_{2}^{3}}$\nধরি, $1 + e^{x} = z$\n$\\therefore\\ e^{x}dx = z$\n$x = 0$ হলে, $z = 2$\n$x = \\ln 2$ হলে, $z = 3$\n$= ln3 - ln2 = ln\\frac{3}{2}$\nনির্ণেয় মান : $\\ln\\frac{3}{2}.$"
     }
    ],
    "source": "অতিরিক্ত প্রশ্ন",

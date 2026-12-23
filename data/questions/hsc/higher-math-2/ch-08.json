@@ -1,0 +1,961 @@
+{
+ "chapter": "ch-08",
+ "questions": [
+  {
+   "id": "hsc-hm2-08-cq-0001",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১ : $\\mathbf{P}$ ও $\\mathbf{Q}$ দুইটি সদৃশ সমান্তরাল বল। $\\mathbf{P}$ বলটির ক্রিয়ারেখা সমান্তরাল রেখে তার ক্রিয়াবিন্দুকে $\\mathbf{x}$ দূরত্বে সরানো হলো।\nদৃশ্যকল্প-২ : $\\mathbf{P}$ ও $\\mathbf{Q(P}\\mathbf{>}Q)$ বল দুইট পরস্পর $\\mathbf{\\alpha}$ কোণে ক্রিয়ারত। এদের অবস্থান বিনিময় করলে লব্ধি $\\mathbf{\\theta}$ কোণে ঘুরে যায়।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-08-cq-0001-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$8N$ ও $6N$ মাণের দুইটি বল পরস্পর $120{^\\circ}$ কোণে ক্রিয়া করলে তাদের লব্ধি নির্ণয় কর।",
+     "modelAnswer": "ধরি, $P = 8N$\n$Q = 6N$\n$\\alpha = 120{^\\circ}$\nলব্ধি $R$ হলে, $R^{2} = P^{2} + Q^{2} + 2PQ\\cos\\alpha$\n$= 8^{2} + 6^{2} + 28.6.\\cos{120{^\\circ}}$\n$= 100 + 96.\\frac{- 1}{2}$\n$= 100 - 48$\nবা, $R^{2} = 52$\n$\\therefore$ $R = \\sqrt{52}N$"
+    },
+    {
+     "id": "hsc-hm2-08-cq-0001-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-১ হতে প্রমাণ কর যে, বল দুইটর লব্ধি $\\frac{Px}{P + Q}$ দূরত্বে সরে যায়।",
+     "modelAnswer": "একটি অনড় বস্তু $AB$ এর $A$ ও $B$ বিন্দুতে $P$ ও $Q$ দুইটি সদৃশ সমান্তরাল বল কার্যরত। এদের লব্ধির ক্রিয়াবিন্দু $C$\n$\\therefore$ $P.AC = Q.BC$\nবা, $P.AC = Q(AB - AC)$\nবা, $\\frac{P}{Q} = \\frac{AB - AC}{AC}$\nবা, $AC = \\frac{Q}{P + Q}AB\\ \\ldots\\ldots\\ldots\\ldots\\ldots\\ldots(1)$ [যোজন করে]\nআবার, $P$ বিন্দুর ক্রিয়ারেখাকে সমান্তরাল রেখে $P$ এর ক্রিয়াবিন্দুকে $x$ দূরে $A'$ বিন্দুতে সরালে ধরি লব্ধি $C$ থেকে $D$ বিন্দুতে সরে যায়।\n$\\therefore$ $P.A^{'}D = Q.BD$\nবা,$P.A^{'}D = Q(AB - AD)$\nবা, $P\\left( {AA}^{'} + AD \\right) = Q.AB - Q.AD$\nবা, $P.x + P.AD = Q.AB - Q.AD = Q.(AB - AD)$\nবা, $(P + Q)AD = Q.AB - Px$\nবা, $AD = \\frac{Q.AB - Px}{P + Q}\\ \\ldots\\ldots\\ldots\\ldots\\ldots\\ldots(2)$\nএখন, $CD = AC - AD = \\frac{Q}{P + Q}AB - \\frac{Q.AB}{P + Q} + \\frac{Px}{P + Q} = \\frac{Px}{P + Q}$\nঅতএব, লব্ধির সরণ $\\frac{Px}{P + Q}$\n$\\therefore$ লব্ধি $\\frac{Px}{P + Q}$ দূরত্বে সরে যাবে। (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm2-08-cq-0001-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-২ হতে প্রমাণ কর যে, $\\tan\\frac{\\theta}{2} = \\frac{P - Q}{P + Q}\\tan\\frac{\\alpha}{2}$",
+     "modelAnswer": "[[img:data/media/hsc-hm2/ch08-image1.jpg]]\nধরি, $P$ ও $Q(P > Q$ বলদ্বয়ের লব্ধি $= R$\nধরি, $OD,\\ \\angle AOB$ এর সমদ্বিখন্ডক। $OD$ ও $R$ এর মধ্যবর্তী কোণ $= \\beta$.\nলব্ধি $R,\\ P$ এর সাথে $\\left( \\frac{\\alpha}{2} - \\beta \\right)$ কোণে ক্রিয়ারত।\n$P$ ও $Q$ বলদ্বয় অবস্থান বিনিময় করলে আমরা পাই,\n$\\theta = \\alpha - \\left( \\frac{\\alpha}{2} - \\beta \\right) - \\left( \\frac{\\alpha}{2} - \\beta \\right) = 2\\beta$\nবা, $\\beta = \\frac{\\theta}{2}$\n১ম ক্ষেত্রে : $OD$ বরাবর লম্বাংশ নিয়ে পাই,\n$R\\cos\\beta = P\\cos\\frac{\\alpha}{2} + Q\\cos\\frac{\\alpha}{2} = (P + Q)\\cos\\frac{\\alpha}{2}\\ldots\\ldots\\ldots.(1)$\n২য় ক্ষেত্রে : $OD$ বরাবর লম্বাংশ নিয়ে পাই, $R\\sin\\beta = \\sin\\frac{\\alpha}{2} + Q\\sin\\left( - \\frac{\\alpha}{2} \\right) = (P - Q)\\sin\\frac{\\alpha}{2}\\ldots\\ldots\\ldots.(2)$\nসমীকরণ $(2) \\div (1)$ করে পাই,\nবা, $\\tan\\beta = \\frac{P = Q}{P + Q}\\tan\\frac{\\alpha}{2}$\n$\\therefore$ $\\tan\\theta = \\frac{P = Q}{P + Q}\\tan\\frac{\\alpha}{2}$ (প্রমাণিত)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-cq-0002",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১ : কোনো বিন্দুতে $\\mathbf{2\\ }\\mathbf{P}$ এবং $\\mathbf{Q}$ মানের দুইটি বল ক্রিয়ারত আছে।\nদৃশ্যকল্প-২ : $\\mathbf{5\\ N}$ ও $\\mathbf{3\\ N}$ মানের বিপরীতমুখী দুইট সমান্তরাল বল যথাক্রমে $\\mathbf{A}$ ও $\\mathbf{B}$ বিন্দুতে ক্রিয়াশীল, যেকানে, 10 সে. মি.।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-08-cq-0002-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কোনো বিন্দুতে পরস্পর $120{^\\circ}$ কোণে ক্রিয়ারত একই মানের\nদুইটি বলের লব্ধি $4\\ N$ হলে, বলদ্বয় নির্ণয় কর।",
+     "modelAnswer": "ধরি, বলদ্বয় $P$ ও $P$ যাদেও মধ্যবর্তী কোণ, $\\alpha = 120{^\\circ}$ এবং লব্ধি $R = 4\\ N$\n$\\therefore$ $R^{2} = P^{2} + P^{2} + 2P.P\\cos\\alpha$\nবা, $R^{2} = 2P^{2} + 2P^{2}\\cos\\alpha$\nবা, $4^{2} = 2P^{2} + 2P^{2}\\cos{120{^\\circ}}$\nবা, $16 = 2P^{2} - 2P^{2}.\\frac{1}{2}$\nবা, $16 = 2P^{2} - P^{2}$\nবা, $P^{2} = 16$\nবা, $P = 4N$\n$\\therefore$ বলদ্বয় $4N,\\ 4N$"
+    },
+    {
+     "id": "hsc-hm2-08-cq-0002-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-১ এ যদি $Q = 3\\ P$ হয় এবং ১ম বলটিকে দ্বিগুণ ও ২য় বলটির মান 6 একক করে বৃদ্ধি পায় তবে লব্ধির দিক অপরিবর্তিত থাকে। $Q$ এর মান নির্ণয় কর।",
+     "modelAnswer": "মনে করি, $O$ বিন্দুতে কার্যরত যথাক্রমে $OA$ ও $OB$ দ্বারা সূচিত $P$ ও $Q$ বলদ্বয়ের লব্ধি $POACB$ সামান্তরিকের কর্ণ $OC$ দ্বারা সূচিত।\nআবার, $OE$ ও $OF$ দ্বারা সূচিত যথাক্রমে $2P$ ও $Q + 6$ বল দিুটির লব্ধি\n$OEDF$ সামান্তরিকের কর্ণ $OD$ দ্বারা সূচিত হবে যা $OC$ বরাবর\nক্রিয়াশীল।\n[[img:data/media/hsc-hm2/ch08-image2.jpg]]\n$\\mathrm{\\Delta}OAC$ এবং $\\mathrm{\\Delta}OED$ সদৃশকোনী।\n$\\therefore$ $\\frac{OA}{AC} = \\frac{OE}{ED}$\nবা, $\\frac{P}{Q} = \\frac{2P}{Q + 6}$\nবা, $\\frac{P}{3P} = \\frac{2P}{3P + 6}$ [ ⸪ $Q = 2P$ ]\nবা, $\\frac{1}{3} = \\frac{2P}{3P + 6}$\nবা, $6P = 3P + 6$\nবা, $3P = 6$\nবা, $P = 2$\n$\\therefore$ $Q = 3P = 3 \\times 2 = 6N$\nনির্ণেয় মান : $Q = 6N.$"
+    },
+    {
+     "id": "hsc-hm2-08-cq-0002-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-২ এ, প্রত্যেক বলের মান যদি $3\\ N$ করে বৃদ্ধি করা হয়, তবে লব্ধির ক্রিয়াবিন্দু কত দূরত্বে সরে যাবে?",
+     "modelAnswer": "[[img:data/media/hsc-hm2/ch08-image3.jpg]]\n১ম ক্ষেত্রে, $A$ বিন্দুতে $P$ বল $B$ বিন্দুতে $Q$ বল এবং তাদের লব্ধি $C$ বিন্দুতে।\n$\\therefore$ $P.AC = Q.BC$\nবা, $\\frac{BC}{AC} = \\frac{P}{Q}$\nবা, $\\frac{BC - AC}{AC} = \\frac{P - Q}{Q}$ [বিয়োজন করে]\nবা, $\\frac{AB}{AC} = \\frac{P - Q}{Q}$\nবা, $AC = \\frac{Q.AB}{P - Q}$\n২য় ক্ষেত্রে, $R$ পরিমাণ বল বৃদ্ধি করলে $A$ বিন্দুতে $P + R$ এবং $B$ বিন্দুতে $Q + R$ বলের লব্ধি $D$ বিন্দুতে।\n$\\therefore$ $(P + R).AD = (Q + R).BD$\nবা, $\\frac{BD}{AD} = \\frac{P + Q}{Q + R}$\nবা, $\\frac{BD - AD}{AD} = \\frac{P + R - Q - R}{Q + R}$ [বিয়োজন]\nবা, $\\frac{AB}{AD} = \\frac{P - Q}{Q + R}$\nবা, $AD = \\frac{(Q + R).AB}{P - Q}$\nলব্ধির সরণ, $CD = AD - AC$\n$= \\frac{(Q + R).AB}{P - Q} - \\frac{Q.AB}{P - Q}$ $\\frac{Q.AB + R.AB - Q.AB}{P - Q} = \\frac{R.AB}{P - Q}$\nএখানে, $P = 5N,\\ Q = 3N,\\ R = 3N$\nএবং $AB = 10$ সে. মি.\n$\\therefore$ লব্ধির সরণ, $CD = \\frac{3 \\times 10}{5 - 3}$\n$= \\frac{3 \\times 10}{2}3 \\times 5 = 15$ সে. মি.\n$\\therefore$ লব্ধির ক্রিয়া বিন্দু 15 সে. মি. দূরত্বে সেও যাবে।"
+    }
+   ],
+   "source": "রা. বো. ’১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-cq-0003",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{P}$ ও $\\mathbf{Q}$ দুইটি বল যেখানে $\\mathbf{P}\\mathbf{>}Q$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-08-cq-0003-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "যদি $P,\\ Q,\\ R$ বলত্রয় সাম্যাবস্থায় থাকে এবং $\\sqrt{2}P = \\sqrt{2}Q = R$ হয়, তবে $P,\\ Q$ এবং $R,\\ \\lbrack$ এর মধ্যবর্তী কোণ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে,\n$P,\\ Q,\\ R$ বলত্রয় সাম্যবস্থা সৃষ্টি করে এবং $\\sqrt{2}P = \\sqrt{2}Q = R$\n$\\therefore$ $\\sqrt{2}P = \\sqrt{2}Q$ এবং $\\sqrt{2}P = R$\nবা, $P = Q$ বা, $R = \\sqrt{2}P$\n$P,\\ Q$ এর লব্ধি $R$ এবং $P$ ও $Q$ এর মধ্যবর্তী কোণ $\\alpha$ হলে, $P^{2} + Q^{2} + 2PQ\\cos\\alpha = R^{2}$\nবা,$P^{2} + P^{2} + 2.P.P\\cos\\alpha = \\left( \\sqrt{2}P \\right)^{2}$ [⸪ $P = Q$ ]\nবা, $2P^{2} + 2P^{2} + 2P^{2}.\\cos\\alpha = 2P^{2}$\nবা, $2P^{2}.\\cos\\alpha = 0$\nবা, $\\cos\\alpha = 0$\nবা, $\\alpha = 90{^\\circ}$\n$R$ ও $P$ এর লব্ধি $Q$ এবং $R$ ও $P$ এর মধ্যবর্তী কোণ $\\beta$ হলে,\n$R^{2} + P^{2} + 2R.P\\cos\\beta = Q^{2}$\nবা, $2P^{2} + P^{2} + 2\\sqrt{2}P.P\\cos\\beta = P^{2}$\nবা, $2\\sqrt{2}P^{2}\\cos\\beta = - 2P^{2}$\nবা, $\\sqrt{2}\\cos\\beta = - 1$\nবা, $\\cos\\beta = \\frac{- 1}{\\sqrt{2}}$\nবা, $\\cos\\beta = \\cos(180{^\\circ} - 45{^\\circ})$\nবা, $\\beta = 135{^\\circ}$\n$\\therefore$ $R$ ও $P$ এর মধ্যবর্তী কোন $90{^\\circ}$\nএবং $R$ ও $P$ এর মধ্যবর্তী কোন $135{^\\circ}$"
+    },
+    {
+     "id": "hsc-hm2-08-cq-0003-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "যদি উদ্দীপকে উল্লিখিত বলগুলো সমবিন্দুগামী হয় এবং উহাদেও লব্ধি অন্তর্ভুক্ত কোণেকে সমত্রিখন্ডিত করে তবে বল দুইটির মধ্যবর্তী কোণ ও লব্ধি নির্ণয় কর।",
+     "modelAnswer": "এখানে, প্রদত্ত বলদ্বয় $P$ ও $Q$ যেখানে $P > Q$\nমনে করি, বলদ্বয়ের অন্তর্গত কোন $= 3\\alpha$\nতাহলে, লব্ধি $R$ বল $P$ এর সাথে $\\alpha$ কোণ\nউৎপন্ন করে।\n[[img:data/media/hsc-hm2/ch08-image4.jpg]]\n$R$ বরাবর বলগুলোর লম্বাংশ নিয়ে পাই,\n$R\\cos{0{^\\circ}} = Q\\cos{2\\alpha} + P\\cos{( - \\alpha)}$\n$\\therefore R = Q\\left( 2\\cos^{2}\\alpha - 1 \\right) + P\\cos\\alpha$ ...... .. ... ... (1)\nএবং $R\\sin{0{^\\circ}} = Q\\sin{2\\alpha} + P\\sin{( - \\alpha)}$\nবা, $0 = Q\\left( 2\\sin\\alpha\\cos\\alpha \\right) - P\\sin\\alpha$\nবা, $2Q\\cos\\alpha - P = 0$\nবা, $\\cos\\alpha = \\frac{P}{2Q}$\n$\\therefore$ $\\alpha = \\cos^{- 1}\\frac{P}{2Q}$\nবা, $3\\alpha = 3\\cos^{- 1}\\frac{P}{2Q}$\nসমীকরণ (1) হতে পাই,\n$R = 2Q\\left( \\frac{P^{2}}{4Q^{2}} \\right) - Q + P\\left( \\frac{P}{2Q} \\right)$\n$\\frac{P^{2}}{2Q^{2}} - Q + \\frac{P^{2}}{2Q^{2}} = \\frac{P^{2}}{Q} - Q = \\frac{P^{2} - Q^{2}}{Q}$\n$\\therefore$ বল দুইটির অন্তর্গত কোণ $3\\cos^{- 1}\\frac{P}{2Q}$ এর লব্ধির মান $\\frac{P^{2} - Q^{2}}{Q}$"
+    },
+    {
+     "id": "hsc-hm2-08-cq-0003-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে উল্লিখিত বলদ্বয়ের বৃহত্তম ও ক্ষুদ্রমত লব্ধি যথাক্রমে $F$ ও $G$ হয় এবং উহারা পরস্পর একটি বিন্দুতে $\\alpha$ কোণে ক্রিয়াশীর হয় তবে বল দুইটির লব্ধিকে $F,\\ G$ ও $\\frac{\\alpha}{2}$ এর মাধ্যমে প্রকাশ কর।",
+     "modelAnswer": "ধরি, বলদ্বয় $P$ ও $Q$; $(P > Q)$\nশর্তমতে, $F = P + Q$... ... ... ... (1)\nএবং $G = P - Q$... ... ... ... (2)\nআমরা পাই,\n$R^{2} = P^{2} + Q^{2} + 2PQ\\cos\\alpha$\n$= \\frac{1}{2}\\left\\{ 2(P^{2} + Q^{2}) + 4PQ\\cos\\alpha \\right\\}$\n$= \\frac{1}{2}\\left\\{ \\left( P^{2} + Q^{2} \\right) + (P^{2} - Q^{2}) \\right\\} + \\frac{1}{2}\\left\\{ \\left( P^{2} + Q^{2} \\right) - (P^{2} - Q^{2}) \\right\\}\\cos\\alpha$\n$\\left\\lbrack 2\\left( a^{2} + b^{2} \\right) = (a + b)^{2} + (a - b)^{2} \\right\\rbrack\\lbrack 4ab = (a + b)^{2} - (a - b)^{2}\\rbrack$\n$= \\frac{1}{2}\\left( F^{2} + G^{2} \\right) + \\frac{1}{2}(F^{2} - G^{2})\\cos\\alpha$\n$= \\frac{1}{2}F^{2}.2\\cos^{2}\\frac{\\alpha}{2} + \\frac{1}{2}G^{2}.2\\sin^{2}\\frac{\\alpha}{2}$\n$= F^{2}\\cos^{2}\\frac{\\alpha}{2} + G^{2}\\sin^{2}\\frac{\\alpha}{2}$\n$\\therefore$ লব্ধি, $R = \\sqrt{F^{2}\\cos^{2}\\frac{\\alpha}{2} + G^{2}\\sin^{2}\\frac{\\alpha}{2}}$\nইহাই $F,\\ G$ ও $\\frac{\\alpha}{2}$ এর মাধ্যমে প্রকাশিত রূপ।"
+    }
+   ],
+   "source": "য. বো. ’১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-cq-0004",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "প্রতিটি চিত্রে $A$ ও $B$ বিন্দুতে হাল্কা মসৃণ দড়ির দুই প্রান্ত বঁাধা যার ভেতর দিয়ে বিভিন্ন ওজন অবাধে গড়িয়ে চলতে পারে।",
+    "images": [
+     "data/media/hsc-hm2/ch08-image5.jpg"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-08-cq-0004-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "১নং চিত্রের ক্ষেত্রে দড়ির ভেতর দিয়ে একটি ওজন অবাধে ছেড়ে দিলে সেটি কোথায় কীভাবে ঝুলবে চিত্র অঙ্কনপূর্বক দেখাও।",
+     "modelAnswer": "১নং চিত্রে দড়ির ভেতর দিয়ে\n[[img:data/media/hsc-hm2/ch08-image6.jpg]]\n$W$ ওজন অবাধে ছেড়ে দিলে সেটি $A$\nএর দিকে ঝুকে থাকবে।"
+    },
+    {
+     "id": "hsc-hm2-08-cq-0004-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "২নং চিত্রের ক্ষেত্রে $W$ ওজন সাম্যাবস্থায় থাকলে $W$ এর মান কত নিউচন নির্ণয় কর।",
+     "modelAnswer": "এখানে, $AC = BC$ হওয়ায় $\\angle ABC = \\angle BAC = 75{^\\circ}$\n$\\therefore\\angle ACB = 180{^\\circ} - (75{^\\circ} \\times 2) = 30{^\\circ}$\n$CD\\bot AB$ হলে, $\\angle ACD = \\angle BCD = 15{^\\circ}$\nএখানে, বলত্রয় সাম্যাবস্থায় আছে।\n[[img:data/media/hsc-hm2/ch08-image7.jpg]]\nলামির উপপাদ্য অনুযায়ী,\n$\\frac{W}{\\sin{\\angle ACB}} = \\frac{10.36}{\\sin{\\angle ACL}}$\nবা, $\\frac{W}{\\sin{30{^\\circ}}} = \\frac{10.36}{\\sin{(180{^\\circ} - 15{^\\circ})}}$\nবা, $\\frac{W}{\\frac{1}{2}} = \\frac{10.36}{\\sin{165{^\\circ}}}$\n$\\therefore$ $W = 20.01\\ N$\nনির্ণেয় মান : $W = 20.01\\ N$"
+    },
+    {
+     "id": "hsc-hm2-08-cq-0004-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "৩নং চিত্রে $C$ বিন্দুতে $20kg$ ভরকে সাম্যাবস্থায় ঝুলানোর জন্য $T_{1}$ এবং $T_{2}$ এর মান কত হওয়া প্রয়োজন তা নিউজন এককে নির্ণয় কর।",
+     "modelAnswer": "$CA$ বরাবর বলের পরিমাণ $10N$\n$CL$ বরাবর বলের পরিমাণ $(20 \\times 9.8)N = 196N$\n$C$ বিন্দুতে যে বরাবর $T_{2}$ বল প্রয়োগ করা হয়েছে সে বরাবর বলের লম্বাংশ সূত্র প্রয়োগ করে পাই,\n$T_{2}\\cos{0{^\\circ}} + 196\\cos{90{^\\circ}} + T_{1}\\cos{(90{^\\circ} + (180{^\\circ} - 45{^\\circ})\\}} + 10\\cos{270{^\\circ}} = 0$\nবা, $T_{2} + 0 + T_{1}\\cos{225{^\\circ}} + 0 = 0$\nবা, $T_{2} - \\frac{T_{1}}{\\sqrt{2}} = 0$\n$\\therefore$ $T_{2} = \\frac{T_{1}}{\\sqrt{2}}$... ... ... ... ... ... (1)\nআবার,\n$T_{2}\\sin{0{^\\circ}} + 196\\sin{90{^\\circ}} + T_{1}\\sin{\\{ 90{^\\circ} + (180{^\\circ} - 45{^\\circ})\\}} + 10\\sin{270{^\\circ}} = 0$\nবা, $0 + 196 \\times 1 + T_{1}\\sin{225{^\\circ}} - 10 = 0$\nবা, $186 = \\frac{T_{1}}{\\sqrt{2}} = 0$\n$\\therefore$ $T_{1} = 186\\sqrt{2}$\n(1) থেকে পাই, $T_{2} = \\frac{186\\sqrt{2}}{\\sqrt{2}} = 186$\nনির্ণেয় মান : $T_{1} = 186\\sqrt{2}N,\\ T_{2} = 186N.$"
+    }
+   ],
+   "source": "কু. বো. ’১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-cq-0005",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১ : $\\mathbf{16N}$ ও $\\mathbf{12N}$ দুইটি সমমুখী সমান্তরাল বল একটি কঠিন বস্তুর উপর যথাক্রমে $\\mathbf{L}$ ও $\\mathbf{M}$ বিন্দুতে ক্রিয়ারত আছে।\nদৃশ্যকল্প-২ :",
+    "images": [
+     "data/media/hsc-hm2/ch08-image8.jpg"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-08-cq-0005-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কোনো বিন্দুতে $1.2$ এবং $\\sqrt{3}$ একক বলত্রয় ক্রিয়া করে সাম্যাবস্থা সৃষ্টি করে। বলগুলোর মধ্যবর্তী কোণ নির্ণয় কর।",
+     "modelAnswer": "$1,\\ 2,\\ \\sqrt{3}$ একক বলত্রয় ভারসাম্য সৃষ্টি করে।\n$1,\\ 2,$ একক বলদ্বয়ের লব্ধি $\\sqrt{3}$ একক\n$\\therefore$ $1 + 2 + 2.1.2\\cos\\alpha = \\left( \\sqrt{3} \\right)^{2}$\nবা, $5 + 4\\cos\\alpha = 3$\nবা, $4\\cos\\alpha = - 2$\nবা, $\\cos\\alpha = \\frac{- 1}{2}$\nবা, $\\cos\\alpha = \\cos{120{^\\circ}}$\nবা, $\\alpha = 120{^\\circ}$\n[[img:data/media/hsc-hm2/ch08-image9.jpg]]\nআবার, = একক বলদ্বয়ের লব্ধি 1 একক।\n$\\therefore$ $2^{2} + \\left( \\sqrt{3} \\right)^{2} + 2.2.\\sqrt{3}\\cos\\beta = 1$\nবা, $2 + 4\\sqrt{3}\\cos\\beta = 1$\nবা, $4\\sqrt{3}\\cos\\beta = - 6$\nবা, $\\cos\\beta = \\frac{- 6}{4\\sqrt{3}}$\nবা, $\\cos\\beta = \\frac{- \\sqrt{3}}{2}$\nবা, $\\cos\\beta = \\cos{150{^\\circ}}$\nবা, $\\beta = 150{^\\circ}$\n$\\therefore$ $\\gamma = 360{^\\circ} - 120{^\\circ} - 150{^\\circ} = 90{^\\circ}$\n$\\therefore$ বলগুলোর মধ্যবর্তী কোণগুলো হলো : $120{^\\circ},\\ 150{^\\circ},\\ 90{^\\circ}$"
+    },
+    {
+     "id": "hsc-hm2-08-cq-0005-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-২ এ $F_{1} \\propto \\cos P,\\ F_{2} \\propto \\cos Q$ এবং $F_{1}.F_{2}$ এর লব্ধি $F$ হলে দেখাও যে, $R - \\theta = \\frac{1}{2})R + Q - P)$",
+     "modelAnswer": "দেওয়া আছে,\n$F_{1} \\propto \\cos P$\nবা, $F_{1} = k\\cos P$\nএবং $F_{2} \\propto \\cos Q$\nবা, $F_{2} = k\\cos Q$\n[[img:data/media/hsc-hm2/ch08-image10.jpg]]\n$F_{1}$ ও $F_{2}$ এর লব্ধি $F$ হলে,\n$\\therefore F^{2} = {F_{1}}^{2} + {F_{2}}^{2} + 2F_{1}.F_{2}.\\cos R$\n$= k^{2}\\cos^{2}P + k^{2}\\cos^{2}Q + 2.k\\cos P.k\\cos Q.k\\cos R$\n$= k^{2}(\\cos^{2}P + \\cos^{2}Q + 2\\cos P.\\cos Q.\\cos R)$\nবা, $F^{2}$ $= k^{2}\\sin^{2}R$ [⸪ $\\cos^{2}P + \\cos^{2}Q + \\cos^{2}R + 2\\cos P.\\cos Q.\\cos R = 1$ ]\nবা, $F$ $= k\\sin R$\n$F_{1}$ ও $F_{2}$ এর মধ্যবর্তী কোণ $\\theta$\n$\\therefore$ $F_{1}$ ও $F_{2}$ এর মধ্যবর্তী কোণ $R - \\theta$\nত্রিভুজের $sine$ সূত্রানুসারে,\n$\\frac{F_{1}}{\\sin{(R - \\theta)}} = \\frac{F}{\\sin R}$\nবা, $\\frac{k\\cos P}{\\sin{(R - \\theta)}} = \\frac{k\\sin R}{\\sin R}$\nবা, $\\frac{\\cos P}{\\sin{(R - \\theta)}} = 1$\nবা, $\\sin{(R - \\theta)} = \\cos P$\nবা, $\\sin{(R - \\theta)} = \\sin\\left( \\frac{\\pi}{2} - P) \\right)$\nবা, $(R - \\theta) = \\frac{\\pi}{2} - P = \\frac{P + Q + R}{2} - P = \\frac{P + Q + R - 2P}{2} = \\frac{Q + R - P}{2}$\n$\\therefore$ $(R - \\theta) = \\frac{1}{2}(R + Q - P).$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-08-cq-0005-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-১ হতে বলদ্বয় অবস্থান বিনিময় করলে $LM$ বরাবর তাদের লব্ধির সরণ নির্ণয় কর।",
+     "modelAnswer": "[[img:data/media/hsc-hm2/ch08-image11.jpg]]\n$L$ বিন্দুতে $16N$ বল এবং $M$ বিন্দুতে $12N$ বলের লব্ধি $N$ বিন্দুতে,\n$\\therefore$ $16.LN = 12MN$\nবা, $\\frac{MN}{LN} = \\frac{16}{12}$\nবা, $\\frac{MN + LN}{LN} = \\frac{16 + 12}{12}$\nবা, $\\frac{ML}{LN} = \\frac{7}{3}$\nবা, $LN = \\frac{3ML}{7}$\nআবার, $L$ বিন্দুতে $12N$ এবং $M$ বিন্দুতে $16N$ বলের লব্ধি $P$ বিন্দুতে\n$\\therefore$ $12PL = 16PM$\nবা, $\\frac{PM}{PL} = \\frac{12}{16}$\nবা, $\\frac{PM + PL}{PL} = \\frac{12 + 16}{16}$\nবা, $\\frac{LM}{PL} = \\frac{28}{16}$\nবা, $\\frac{LM}{PL} = \\frac{7}{4}$\nবা, $PL = \\frac{4LM}{7}$\nলব্ধির সরণ $= PL - LM$\n$= \\frac{4LM}{7} - \\frac{3LM}{7} = \\frac{LM}{7}$\n$\\therefore$ লব্ধি $LM$ বরাবর $\\frac{1}{7}LM$ একক দূরে সরে যাবে।"
+    }
+   ],
+   "source": "চ. বো. ’১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-cq-0006",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$O$ হলো বৃত্তটির কেন্দ্র।",
+    "images": [
+     "data/media/hsc-hm2/ch08-image12.jpg"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-08-cq-0006-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$S$ মানের দুইটি সমান বল পরস্পর $120{^\\circ}$ কোণে ক্রিয়ারত হলে,\nএদের লব্ধির মান নির্ণয় কর।",
+     "modelAnswer": "এখানে, সমান বলদ্বয় $S$ যাদেও অন্তর্গত কোণ $120{^\\circ}$\n$\\therefore$ বলদ্বয়ের লব্ধির মান $= \\sqrt{S^{2} + S^{2} + 2.S.S.\\cos{120{^\\circ}}}$\n$= \\sqrt{2S^{2} + 2S^{2}\\left( - \\frac{1}{2} \\right)} = \\sqrt{2S^{2} - S^{2}} = \\sqrt{S^{2}} = S$\nনির্ণেয় লব্ধির মান $S$"
+    },
+    {
+     "id": "hsc-hm2-08-cq-0006-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$X,\\ Y,\\ Z$ বলত্রয় সাম্যাবস্থায় থাকলে দেখাও যে, $X,\\ Y,\\ Z$\n$Z = a\\cos A:b\\cos B:c\\cos C$",
+     "modelAnswer": "এখানে, $OA,\\ OB,\\ OC$ বরাবর ক্রিয়ারত\nবলত্রয় যথাক্রমে $X,\\ Y,\\ Z$ সাম্যাবস্থায় আছে।\n[[img:data/media/hsc-hm2/ch08-image12.jpg]]\nলামির উপপাদ্য অনুযায়ী,\n$\\frac{X}{\\sin{BOC}} = \\frac{Y}{\\sin{AOC}} = \\frac{Y}{\\sin{AOB}}$\nবা, $\\frac{X}{\\sin{2A}} = \\frac{Y}{\\sin{2B}} = \\frac{Y}{\\sin{2C}}$ কেন্দ্রস্থ কোণ বৃত্তস্থ কোণের দ্বিগুণ]\nবা, $\\frac{X}{2\\sin A\\cos A} = \\frac{Y}{2\\sin B\\cos B} = \\frac{Y}{2\\sin C\\cos C}$\nবা, $\\frac{X}{\\frac{a}{k}\\cos A} = \\frac{Y}{\\frac{b}{k}\\cos B} = \\frac{Y}{\\frac{c}{k}\\cos C}$\n[$\\ \\mathrm{\\Delta}ABC$ এ $\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C} = K$ (ধরি)\nবা, $\\frac{X}{a\\cos A} = \\frac{Y}{b\\cos B} = \\frac{Y}{c\\cos C}$\n$\\therefore$ $X:Y:Z = a\\cos A:b\\cos B:c\\cos C$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-08-cq-0006-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "যদি $X,\\ Y,\\ Z$ মানের বলত্রয় যথাক্রমে $A,\\ B,\\ C$ বিন্দুতে সদৃশ সমান্তরালভাবে ক্রিয়া করে, তবে এদের লব্ধি $O$ বিন্দুগামী হয় দেখাও যে,\n$X{cosec}{2A} = Y{cosec}{2B} = Z{cosec}{2C}.$",
+     "modelAnswer": "[[img:data/media/hsc-hm2/ch08-image13.jpg]]\n$ABC$ ত্রিভুজের পরিকেন্দ্র $A$ঙ। $A$ এবং $O$ যোগ করি\nযেন তা $BC$ রেখার উপর $D$ বিন্দু পর্যন্ত বর্ধিত হয়।\nযেহেতু $X,\\ Y,\\ Z$ সদৃশ সমান্তরাল বল তিনটির লব্ধি $O$\nবিন্দুগামী এবং বল $X,\\ A$ বিন্দুগামী। সেহেতু $B$ ও $C$\nবিন্দুগামী ক্রিয়াশীল $Y$ ও $Z$ বলের লব্ধি $Y + Z$\nঅবশ্যই $D$ বিন্দুগামী হবে।\n$\\therefore$ $Y.BD = Z.CD$\nবা, $\\frac{Y}{Z} = \\frac{CD}{BD}$ ... ... ... ... ... ... (1)\n$\\mathrm{\\Delta}COD$ এ $\\frac{CD}{\\sin{\\angle COD}} = \\frac{OC}{\\sin{\\angle CDO}}$\nবা, $\\frac{CD}{\\sin{\\angle COD}} = \\frac{OC}{\\sin{(\\pi - \\angle BDO)}}$ ... ... ... ... ... (2) [ ⸪ $\\angle BDO + \\angle CDO = \\pi\\rbrack$\nবা, $\\frac{CD}{\\sin{\\angle COD}} = \\frac{OC}{\\sin{\\angle BDO}}$ ... ... ... ... ... ... (2) [ ⸪ $OB = OC$ ]\n$\\therefore$ $\\angle BOD$ এ $\\frac{CD}{\\sin{\\angle BOD}} = \\frac{OB}{\\sin{\\angle BDO}}$ .. ... ... ... (3)\n(2) ও (3) হতে পাই,\n$\\frac{CD}{\\sin{\\angle BOD}} = \\frac{CD}{\\sin{\\angle COD}}$\nবা, $\\frac{CD}{BD} = \\frac{\\sin{\\angle COD}}{\\sin{\\angle BOD}}$\nবা, $\\frac{CD}{BD} = \\frac{\\sin{(\\pi - \\angle AOC)}}{\\sin{(\\pi - \\angle A0B)}}$\n$= \\frac{\\sin{\\angle AOC}}{\\sin{\\angle A0B}}$\n$= \\frac{\\sin{2B}}{\\sin{2C}}$ [কেন্দ্রস্থ কোণ বৃত্তস্থ কোণের দ্বিগুণ]\n$= \\frac{\\frac{1}{{cosec}{2B}}}{\\frac{1}{{cosec}{2C}}}$\n$= \\frac{{cosec}{2C}}{{cosec}{2B}}$ ... ... ... ... ... (4)\nসমীকরণ (১) ও (৪) হতে পাই,\n$\\frac{y}{z} = \\frac{{cosec}{2C}}{{cosec}{2B}}$\n$\\therefore$ $Y{cosec}{2B} = Z{cosec}{2C}$... ... ... ... ... (5)\nঅনুরূপভাবে, $Z{cosec}{2C} = X{cosec}{2A}$ ... ... ... ... ... ... (6)\nএখন, সমীকরণ (5) ও (6) হতে পাই,\n$X{cosec}{2A} = Y{cosec}{2B} = Z{cosec}{2C}$ (দেখানো হলো)"
+    }
+   ],
+   "source": "সি. বো. ’১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-cq-0007",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১ :\nদৃশ্যকল্প-২ ; $\\mathbf{P}$ ও $\\mathbf{Q}$ দুইটি সদৃশ সমান্তরাল বলের সাথে একই সমতলে $\\mathbf{r}$ দূরত্বে $\\mathbf{X}$ মানের দুইটি বিসদৃশ সমান্তরাল বল ক্রিয়ারত।",
+    "images": [
+     "data/media/hsc-hm2/ch08-image14.jpg"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-08-cq-0007-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": ", লামির সূত্রটি বর্ণনা কর।",
+     "modelAnswer": "লামির উপপাদ্যটি হলো- তিনটি সমবিন্দু সমতলীয় বল সাম্যাবস্থায় থাকলে, এদের প্রতিটির মান অপর দুইটির অন্তর্ভুক্ত কোণের সাইনের সমানুপাতিক হবে।\n[[img:data/media/hsc-hm2/ch08-image15.jpg]]\nধরি, $O$ বিন্দুতে $OX,\\ OY$ ও $OZ$ বরাবর কার্যরত তিনটি বল যথাক্রমে $\\overrightarrow{P},\\ \\ \\overrightarrow{Q}$ ও $\\overrightarrow{R}$ সাম্যাবস্থায় আছে।\nঅতএব, $\\frac{P}{\\sin(P˄R)} = \\frac{Q}{\\sin(R˄P)} = \\frac{R}{\\sin(P˄Q)}$"
+    },
+    {
+     "id": "hsc-hm2-08-cq-0007-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-১ হতে যদি $R = \\frac{2}{3}Q$ হয়, তবে $P$ ও $Q$ বলের অনুপাত নির্ণয় কর।",
+     "modelAnswer": "এখানে, বলদ্বয় $P$ ও $Q$ এবং এদের লব্ধি বল $R$\n$P$ ও $R$ এর অন্তর্গত কোণ $90{^\\circ}$ এবং $R = \\frac{2}{3}Q$\nতাহলে, $\\tan{90{^\\circ}} = \\frac{Q\\sin\\alpha}{P + Q\\cos\\alpha}$\nবা, $\\frac{1}{0} = \\frac{Q\\sin\\alpha}{P + Q\\cos\\alpha}$\nবা, $Q\\cos\\alpha = - P$\n$\\therefore$ $\\cos\\alpha = - \\frac{P}{Q}$\nআবার, $R^{2} = P^{2} + Q^{2} + 2PQ\\cos\\alpha$\nবা, $\\left( \\frac{2}{3}Q \\right)^{2} = P^{2} + Q^{2} + 2PQ\\left( - \\frac{P}{Q} \\right)$\nবা, $\\frac{4}{9}Q^{2} = P^{2} + Q^{2} - P^{2}$\nবা, $P^{2} = Q^{2} - \\frac{4Q^{2}}{9} = \\frac{5Q^{2}}{9}$\nবা, $\\frac{P^{2}}{Q^{2}} = \\frac{5}{9}$\nবা, $\\frac{P}{Q} = \\frac{\\sqrt{5}}{3}$\n$\\therefore$ $P:Q = \\sqrt{5}:3$"
+    },
+    {
+     "id": "hsc-hm2-08-cq-0007-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-২ হতে দেখাও যে, এদের লব্ধি $\\frac{rX}{P + Q}$ দূরত্বে সরে যাবে।",
+     "modelAnswer": "[[img:data/media/hsc-hm2/ch08-image16.jpg]]\nধরি, $P$ ও $Q$ বল দণনঁ $A$ ও $B$ বিন্দুতে ক্রিয়ারত এবং সমান ও অসদৃশ ও সমান্তরাল $X$ ও $X$ বল দুইটিকে $S$ ও $Y$ বিন্দুতে প্রয়োগ করা হয়েছে। $S$ বিন্দুতে ক্রিয়ারত $X$ বল $P$ ও $Q$ এর সদৃশ।\n$\\therefore$ $SY = r$\nধরি, $P$ ও $Q$ বলের লব্ধি $(P + Q),\\ C$ বিন্দুগামী $X,\\ X$ বল প্রয়োগ করার পর $C$ ও $S$ বিন্দুদ্বয় ক্রিয়াশীল $(P + Q)$ ও $X$ বল দুইটির লব্ধি $P + Q + X$ এবং এটি $D$ বিন্দুতে ক্রিয়া করবে।\n$\\therefore$ $(P + Q).DC = X.SD$\nবা, $\\frac{P + Q}{SD} = \\frac{X}{DC}$\nবা, $\\frac{P + Q}{X} = \\frac{SD}{DC}$\nবা, $\\frac{P + Q + X\\ }{X} = \\frac{SD + DC}{DC}$ [যোজন করে]\nবা, $\\frac{X\\ }{DC} = \\frac{P + Q + X}{SD + DC}$\nবা, $\\frac{P + Q\\ }{SD} = \\frac{P + Q + X}{SD + DC}$\nবা, $\\frac{P + Q\\ }{SD} = \\frac{P + Q + X}{SC}$ [⸪ $SC = SD + DC$ ]\n$\\therefore$ $SC = \\frac{P + Q + X}{P + Q}SD$ ... ... ... ... ... ... (i)\nআবার, $D$ ও $Y$ বিন্দুদ্বয় ক্রিয়াশীল $(P + Q + X)$ ও $X$ অসদৃশ বল দুইটির লব্ধি $P + Q$ এবং ধরি এটি $G$ বিন্দুগামী।\n$\\therefore$ $(P + Q + X).DG = X.YG$\nবা, $\\frac{P + Q + X}{YG} = \\frac{X}{DG}$\nবা, $\\frac{P + Q + X}{YG} = \\frac{P + Q + X - X}{YG - DG}$ [⸪ $DY = YG + DG$ ]\nবা, $\\frac{P + Q + X}{YG} = \\frac{P + Q}{DY}$\n$\\therefore$ $YG = \\frac{P + Q + X}{P + Q}DY$... ... ... ... ... ... (2)\nএখন স্পষ্টতই দেখা যায় যে, লব্ধি = দূরত্বে স্থানান্তরিত হয়েছে।\n$\\therefore$ $CG = YG - YC$\nবা, $CG = \\frac{P + Q + X}{P + Q}DY - (SY - SC)$ [⸪$YC = SY - SC$ ]\nবা, $CG = \\frac{P + Q + X}{P + Q}DY - SY + SC$\nবা, $CG = DY\\frac{P + Q + X}{P + Q}(SD + DY) - SY$ [(i) নং হতে ]\nবা, $CG = \\frac{P + Q + X}{P + Q}(SD + DY) - SY$\nবা, $CG = \\frac{P + Q + X}{P + Q}SY - SY$ [⸪$SY = SD + DY$ ]\nবা, $CG = \\left( \\frac{P + Q + X}{P + Q} - 1 \\right)SY$\nবা, $CG = \\frac{P + Q + X - P - Q}{P + Q}SY$\n$\\therefore$ $CG = \\frac{Xr}{P + Q}$ [⸪ $SY = r$ ]\nঅর্থাৎ লব্ধি $\\frac{rX}{P + Q}$ দূরত্বে সরে যাবে। (দেখানো হলো)"
+    }
+   ],
+   "source": "ব. বো. ’১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-cq-0008",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১ :\nদৃশ্যকল্প-২ : 17 সে. মি. দীর্ঘ একটি সুতার প্রান্তদ্বয় একই অনুভূমিক রেখায় 13 সে.মি. দূরে অবস্থিত দুইটি বিন্দুতে আবদ্ধ আছে।\nসুতাটির এক প্রান্ত হতে 5 সে.মি. দূরে তার সাথে 3 কেজি ওজনের একটি বস্তু সংযুক্ত করা হলো।",
+    "images": [
+     "data/media/hsc-hm2/ch08-image17.jpg"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-08-cq-0008-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$P$ ও $Q$ বলদ্বয় সমান হলে, $R$ বল $\\alpha$ বে সমদ্বিখন্ডিত করে- প্রমাণ কর।",
+     "modelAnswer": "$P$ ও $Q$ এর মধ্যবর্তী কোন $\\alpha$\nএবং $P$ ও $r$ এর মধ্যবর্তী কোন $\\theta$ হলে,\n[[img:data/media/hsc-hm2/ch08-image18.jpg]]\nআমরা জানি,\n$\\tan\\theta\\ \\ \\  = \\frac{Q\\sin\\alpha}{P + Q\\cos\\alpha}$\n$= \\frac{P\\sin\\alpha}{P + P\\cos\\alpha}$ [⸪ $P = Q$ ]\n$= \\frac{\\sin\\alpha}{1 + \\cos\\alpha} = \\frac{2\\sin\\frac{\\alpha}{2}.\\cos\\frac{\\alpha}{2}}{2\\cos^{2}\\frac{\\alpha}{2}} = \\frac{\\sin\\frac{\\alpha}{2}}{\\cos\\frac{\\alpha}{2}}$\nবা, $\\tan\\theta\\ \\  = \\tan\\frac{\\alpha}{2}$\nবা, $\\theta = \\frac{\\alpha}{2}$\nঅর্থাৎ $R$ বল $\\alpha$ কে সমদ্বিখন্ডিত করে। (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm2-08-cq-0008-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$R = 15N$ এবং $P$ ও $Q$ বলদ্বয়ের বৃহত্তম লব্ধি $25N$ হলে, বলদ্বয় নির্ণয় কর।",
+     "modelAnswer": "$P$ ও $Q$ এর সধ্যবর্তী কোণ $\\alpha$\nদেওয়া আছে, $P + Q = 25$... ... ... ... (i)\n[[img:data/media/hsc-hm2/ch08-image19.jpg]]\nএবং $R = 15$\nএখানে, $\\tan{90{^\\circ}} = \\frac{Q\\sin\\alpha}{P + Q\\cos\\alpha}$\nবা, $\\frac{1}{0} = \\frac{Q\\sin\\alpha}{P + Q\\cos\\alpha}$\nবা, $P + Q\\cos\\alpha = 0$\n$\\therefore$ $\\cos\\alpha = \\frac{- P}{Q}$\nএবং $R^{2} = P^{2} + Q^{2} + 2PQ\\cos\\alpha$\nবা, $15^{2} = P^{2} + Q^{2} + 2PQ\\left( \\frac{- P}{Q} \\right)$\nবা, $225 = P^{2} + Q^{2} - 2P^{2}$\nবা, $Q^{2} - P^{2} = 225$\nবা, $(Q + P)(Q - P) = 225$\nবা, $25(Q - P) = 225$ [$(i)$ নং হতে]\n$\\therefore$ $Q - P = 9$ ... ... ...$\\ (ii)$\n$(i) + (ii)$ হতে, $2Q = 34$\n$\\therefore$ $Q = 17$\n$(i) - (ii)$ হতে, $2P = 16$\n$\\therefore$ $P = 8$\nনির্ণেয় বলদ্বয় : $17N$ ও $8N.$"
+    },
+    {
+     "id": "hsc-hm2-08-cq-0008-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-২ অনুয়ায়ী সুতাটির প্রত্যেক অংশের টান নির্ণয় কর।",
+     "modelAnswer": "[[img:data/media/hsc-hm2/ch08-image20.jpg]]\n$A$ ও $B$ প্রান্তে 17 সে. মি. দৈর্ঘ্যেও সুতা বাধা আছে।\n$C$ বিন্দুতে 3 কেজি ওজন ঝুলানো আছে।\n$AB = 13$ সে. মি., $AC = 5$ সে. মি.,\n$BC = 17 - 5 = 12$ সে. মি.\nধরি, $CA$ অংশের টান $T_{1}$ এবং $CB$ অংশের টান $T_{2}$\n$\\therefore$ বলত্রয় ভারসাম্য সৃষ্টি করে।\nলামির সূত্রানুসারে, $\\frac{T_{1}}{\\sin(90{^\\circ} + B)} = \\frac{T_{2}}{\\sin(90{^\\circ} + A)} = \\frac{3kg}{\\sin C}$\nবা, $\\frac{T_{1}}{\\sin A} = \\frac{T_{2}}{\\sin B} = \\frac{3kg}{\\sin C}$ [⸪ $\\sin{90{^\\circ}} = 1$ সমকোণী ত্রিভুজে $C = 90{^\\circ}$ ]\n$\\therefore$ $T_{1} = 3kg \\times \\sin B$ [⸪ $\\sin{90{^\\circ}} = 1$ ]\n$= 3kg \\times \\frac{5}{13} = \\frac{15kg}{13}$\n$T_{2} = 3kg \\times \\sin A$\n$= 3kg \\times \\frac{12}{13} = \\frac{36kg}{13}$\n$\\therefore$ টানদ্বয় $\\frac{15}{13}$ কেজি ওজন এবং $\\frac{36}{13}$ কেজি ওজন।"
+    }
+   ],
+   "source": "দি. বো. ’১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-cq-0009",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$P,\\ Q,\\ R$ বলত্রয় সমমুখী সমান্তরালভাবে ক্রিয়ারত।",
+    "images": [
+     "data/media/hsc-hm2/ch08-image21.jpg"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-08-cq-0009-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$60{^\\circ}$ কোণে ক্রিয়ারত দুইটি সমান বলের লব্ধি কত?",
+     "modelAnswer": "মনে করি, $p$ একক মানের দুইটি সমান বল $O$ বিন্দুতে পরস্পর $60{^\\circ}$ কোণে ক্রিয়ারত। এই বলদ্বয়ের লব্ধি $R$ একক হলে বলের সামান্তরিক সূত্রানুসারে আমরা পাই,\n[[img:data/media/hsc-hm2/ch08-image22.jpg]]\n$R^{2} = p^{2} + p^{2} + 2.p.p\\ \\cos{60{^\\circ}}$\nবা, $R = \\sqrt{2p^{2} + 2p^{2}.\\frac{1}{2}}$\n$= \\sqrt{2p^{2} + p^{2}} = \\sqrt{3p^{2}} = \\sqrt{3}p$ একক\nনির্ণেয় লব্ধি : $\\sqrt{3}p$ একক।"
+    },
+    {
+     "id": "hsc-hm2-08-cq-0009-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "বলত্রয়ের লব্ধি $\\mathrm{\\Delta}ABC$ এর অন্তঃকেন্দ্রগামী হলে,\nদেখাও যে, $P:Q:R = \\sin{A:\\sin{B:\\sin C}}$",
+     "modelAnswer": "$ABC$ ত্রিভুজের $A,\\ B,\\ C$ বিন্দুতে যথাক্রমে\n[[img:data/media/hsc-hm2/ch08-image23.jpg]]\n$P,\\ Q,\\ R$ মানের তিনটি সমমুখী সমান্তরাল বল ক্রিয়ারত\nআছে। $A,\\ B,\\ C$ কোণগুলোর অন্তর্দ্বিখন্ডক তিনটি\nপরস্পর $I$ বিন্দুতে ছেদ করেছে। তাহলে, $I$ হলো\n$ABC$ ত্রিভুজের অন্তঃকেন্দ্র।\nএখন, $B$ ও $C$ বিন্দুতে ক্রিয়ারত $Q$ ও $R$ বলের লব্ধি $(Q + R)$ বলটি $BC$ রেখাস্থ $D$ বিন্দুতে ক্রিয়া করবে।\nআবার, বল তিনটির লব্ধি অন্তঃকেন্দ্র $I$ বিন্দুগামী।\nসুতরাং, $I$ বিন্দু $AD$ রেখার উপর অবস্থান করবে।\n[[img:data/media/hsc-hm2/ch08-image24.jpg]]\nঅর্থাৎ, $AD$ রেখা $A$ কোণকে সমদ্বিখন্ডিত করবে।\n$\\therefore$ $\\frac{BD}{CD} = \\frac{AB}{AC}$... ... ... ... (1)\nকিন্তু লব্ধি $D$ বিন্দুগামী হওয়ায়, $Q.BD = R.CD$\nবা, $\\frac{BD}{CD} = \\frac{R}{Q}$ ... ... ... ... (2)\n(1) ও (2) নং হতে পাই, $\\frac{R}{Q} = \\frac{AB}{AC}$\nবা, $\\frac{Q}{AC} = \\frac{R}{AB}$\nঅনুরূপভাবে প্রমাণ করা যায় যে, $\\frac{P}{BC} = \\frac{Q}{AC}$\n$\\therefore$ $\\frac{P}{BC} = \\frac{Q}{AC} = \\frac{R}{AB}$\nবা, $\\frac{P}{a} = \\frac{Q}{b} = \\frac{R}{c}$ ... ... ... ... (3)\nআবার, $\\mathrm{\\Delta}ABC$ হতে সাইন সূত্রের সাহায্যে পাই,\n$\\frac{a}{\\sin A} = \\frac{B}{\\sin B} = \\frac{C}{\\sin C}$ ... ... ... ... (4)\n(3) ও (4) নং হতে পাই,\n$\\frac{P}{\\sin A} = \\frac{Q}{\\sin B} = \\frac{R}{\\sin C}$\n$\\therefore$ $P:Q:R = \\sin{A:\\sin{B:\\sin C}}$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-08-cq-0009-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "বলত্রয়ের লব্ধি $\\mathrm{\\Delta}ABC$ এর ভরকেন্দ্রগামী হলে $P,\\ Q$\nএবং $R$ বলের মধ্যে সম্পর্ক স্থাপন কর।",
+     "modelAnswer": "মনে করি, $ABC$ ত্রিভুজের $A,\\ B,\\ C$ তিনটি কৌণিক বিন্দুতে $P,\\ Q,\\ R$\nসমমুখী সমান্তরাল বলগুলি ক্রিয়াশীল। এদের লব্ধি এই\nত্রিভুজের ভরকেন্দ্রে ক্রিয়ারত। যেহেতু $A$ বিন্দুতে $P$ বল\nএবং $G$ বিন্দুতে লব্ধি বল $R + P + Q$ ক্রিয়াশীল সুতরাং $B$ ও $C$ বিন্দুতে\nক্রিয়ারত $Q$ ও $R$ সমান্তরাল বলদ্বয়ের লব্ধি $BC$ ও $AGD$ এর ছেদ বিন্দু $D$ তে ক্রিয়া করবে।\n$\\therefore$ $Q.BD = R.CD$ ... ... ... ... (1)\nযেহেতু $AD$ মধ্যমা\n$\\therefore$ $BD = CD$ ... ... ... ... (2)\n(1) নং সমীকরণকে (2) নং সমীকরণ দ্বারা ভাগ করে পাই,\n$\\therefore$ $Q = R$ ... ... ... ... (3)\nঅনুরূপভাবে প্রমাণ করা যায় যে, $P = Q$ ... ... ... ... (4)\n$\\therefore$ (3) ও (4) নং সমীকরণ হতে পাই, $P = Q = R$\nএটিই $P,\\ Q$ এবং $R$ বলের মধ্যে নির্ণেয় সম্পর্ক।"
+    }
+   ],
+   "source": "ঢা. বো., য. বো., সি. বো., দি. বো. ’১৮",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-cq-0010",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১ : $\\mathbf{W}$ ওজনের একটি কাঁঠাল $\\mathbf{\\alpha}$ কোণে হেলানো ডালে ঝুলছিলো।\nদৃশ্যকল্প-২ : 8 মিটার দীর্ঘ ও 42 কেজি ওজনের $\\mathbf{AB}$ একটি তক্তা দুইটি খুঁটির উপর আনুভূমিকভাবে স্থাপিত একটি খুঁটি $\\mathbf{A}$ প্রান্তে, অপরটি $\\mathbf{B}$ প্রান্ত হতে 2 মিটার ভিতরে অবস্থিত।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-08-cq-0010-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "বলের লম্বাংশের উপপাদ্যটি প্রমাণ কর।",
+     "modelAnswer": "বর্ণনা : কোনো বিন্দুতে ক্রিয়ারত দুইটি বলের কোনো নির্দিষ্ট দিকের লম্বাংশের বীজগাণিতিক সমষ্টি ঐ একই দিকে বলদ্বয়ের লব্দির লম্বাংশের সমান।\n[[img:data/media/hsc-hm2/ch08-image25.jpg]]\nপ্রমাণ :মনে করি, $O$ বিন্দুতে ক্রিয়ারত $P$ ও $Q$ বল দুইটি যথাক্রমে $OA$ এবং $OB$ দ্বারা সূচিত। তাহলে $OACB$ সামান্তরিকের কর্ণ $OC$ দ্বারা উক্ত বলদ্বয়ের লব্ধি $R$ সূচিত হবে।\nধরি, $OX$ রেখাটি নির্দিষ্ট দিক নির্দেশ করে, অর্থাৎ $OX$ বরাবর লম্বাংশ নির্ণয় করতে হবে।\n$A,\\ B$ ও $C$ বিন্দু থেকে $OX$ বা $OX'$ (২য় চিত্র) এর উপর যথাক্রমে $AL,\\ BM$ ও $CN$ লম্ব অঙ্কন করি। তাহলে $OX$ বরাবর $P,\\ Q$ এবং $R$ বলের লম্বাংশ যথাক্রমে $OL,\\ OM$ এবং $ON$ হবে।\nপ্রমাণ করতে হবে যে, $OL + OM = ON$\nএখন, $A$ হতে $CN$ এর উপর $AE$ লম্ব অঙ্কন করি।\n$\\mathrm{\\Delta}ACE$ ও $\\mathrm{\\Delta}OBM$ সর্বসম। কারণ $\\mathrm{\\Delta}OBM$ ও $\\mathrm{\\Delta}ACE$ সমকোণী ত্রিভুজদ্বয়ের মধ্যে $OB = AC$ সামান্তরিকের বিপরীতবাহু বলে, অনুরূপ কোণ $\\angle BOM = \\angle CAE$.\n$\\therefore$ $OM = AE = LN$\n১ম চিত্রে, $OX$ বরাবর সকল লম্বাংশগুলিই ধনাত্মক কিন্তু ২য় চিত্রে, $Q$ এর লম্বাংশ ঋণাত্মক যা ’$- OM$’ এর সমান।\nসুতরাং ১ম চিত্রানুসারে, $OX$ বরাবর $P$ ও $Q$ বলের লম্বাংশের বীজগাণিতিক সমষ্টি $= OL + OM = OL + LN = ON,$ যা $OX$ বরাবর লব্ধি $R$ এর লম্বাংশ\n২য় চিত্রানুসারে, $OX$ বরাবর $P$ ও $Q$ বলের লম্বাংশের বীজগাণিতিক সমষ্টি $= OL - OM = OL - LN = ON,$, যা $OX$ বরাবর লব্ধি $R$ এর লম্বাংশ। অতএব, কোনো নির্দিষ্ট দিকে দুইটি বলের লম্বাংশের বীজগাণিতিক সমষ্টি ঐ একই দিকে তাদের লব্ধির লম্বাংশের সমান।"
+    },
+    {
+     "id": "hsc-hm2-08-cq-0010-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-১ হতে হেলানো তলের ভূমি ও দৈর্ঘে্যও সমান্তরালে ক্রিয়ারত $F_{1}$ এবং $F_{2}$ বল দুইট পৃথকভাবে কাঁঠালটিকে তলের উপর স্থির রাখে। প্রমাণ কর যে,\n$W = \\frac{F_{1}F_{2}}{\\sqrt{{F_{1}}^{2} - {F_{2}}^{2}}},$ যখন $F_{1} > F_{2}$",
+     "modelAnswer": "১ম চিত্রে, $\\alpha$ কোনে হেলানো ডাল $AB$ এর উপর $C$ বিন্দুতে $W$ ওজনের কাঁঠালকে ভূমির সমান্তরালে ক্রিয়ারত $F_{1}$ বল স্থির\nঅবস্থায় রাখে। হেলানো ডালটির উপর কাঁঠালটির চাপ $R_{1}$ ধরা হলে বল $R_{1},\\ F_{1},\\ W$ ভারসাম্য সৃষ্টি করবে।\n$R_{1}$ চাপ $AB$ এর সাথে লম্বিক দিকে হবে।\nলামির সূত্রানুযায়ী, $\\frac{R_{1}}{\\sin{90{^\\circ}}} = \\frac{F_{1}}{\\sin{(90{^\\circ} + 90{^\\circ}} - \\alpha)} = \\frac{W}{\\sin{(90{^\\circ}} - \\alpha)}$\nবা, $\\frac{R_{1}}{1} = \\frac{F_{1}}{\\sin\\alpha} = \\frac{W}{\\cos\\alpha}$\n$\\therefore$ $F_{1} = \\frac{W\\sin\\alpha}{\\cos\\alpha}$\nবা, $\\frac{\\sin\\alpha}{\\cos\\alpha} = \\frac{W^{2}}{{F_{1}}^{2}}$... ... ... ... (1)\n২য় চিত্রে, হেলানো ডালটির দৈর্ঘ্যেও দিকে $F_{2}$\nবল ঝুলন্ত $W$ ওজনের কাঁঠালটিকে হেলানো\nডালটির উপর স্থির অবস্থায় থাকে।\nএ কাঁঠালটির চাপ $R_{2}$ ধরলে $R_{2},\\ F_{2},\\ W$ বল\nতিনটি ভারসাম্য সৃষ্টি করবে এবং $R_{2}$\nচাপ হেলানো তলের সাথে লম্বিক দিকে\nক্রিয়াশীল থাকবে।\nলামির সূত্রানুযায়ী,\n$\\frac{R_{2}}{\\sin(90{^\\circ} + \\alpha)} = \\frac{F_{2}}{\\sin(90{^\\circ} + 90{^\\circ} - \\alpha)} = \\frac{W}{\\sin{90{^\\circ}}}$\nবা, $\\frac{R_{2}}{\\cos\\alpha} = \\frac{F_{2}}{\\sin\\alpha} = \\frac{W}{I}$\n$\\therefore$ $F_{2} = W\\sin\\alpha$\nবা, $\\frac{F_{2}}{\\sin\\alpha} = W$\nবা, $\\frac{W}{F_{2}} = {cosec}\\alpha$\nবা, $\\frac{W^{2}}{{F_{2}}^{2}} = {cosec}^{2}\\alpha$... ... ... ... (2)\n(2) হতে (1) নং বিয়োগ করে পাই,\nবা, $\\frac{W^{2}}{{F_{2}}^{2}} - \\frac{W^{2}}{{F_{1}}^{2}} = {cosec}^{2}\\alpha - \\cot^{2}\\alpha$\nবা, $W^{2}\\left( \\frac{1}{{F_{2}}^{2}} - \\frac{1}{{F_{1}}^{2}} \\right) = 1$\nবা, $\\frac{1}{W^{2}} = \\frac{1}{{F_{2}}^{2}} - \\frac{1}{{F_{1}}^{2}}$\nবা, $\\frac{1}{W^{2}} = \\frac{{F_{1}}^{2} - {F_{2}}^{2}}{{F_{1}}^{2}{F_{2}}^{2}}$\n$\\therefore$ $W = \\frac{F_{1}F_{2}}{\\sqrt{{F_{1}}^{2} - {F_{2}}^{2}}}$ (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm2-08-cq-0010-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-২ হতে 55 কেজি ওজনের একটি বালক তক্তাটিকে না\nউঠিয়ে $B$ প্রান্তের দিকে কত দূর যেতে পারবে?",
+     "modelAnswer": "মনে করি, 42 কেজি ওজনের $AB$ সমরূপ তক্তার ওজন এর মধ্যবিন্দু $O$ তে ক্রিয়া করে। একটি খুঁটি $A$ বিন্দুতে এবং অপর খুঁটি বিন্দু থেকে 2 মিটার ভিতেও $C$ বিন্দুতে অবস্থিত।\n$AB = 8$ মিটার,\n$AO = BO = \\frac{8}{2} = 4$ মিটার\n$BC = 2$ মিটার\n$OC = OB - BC = 4 - 2 = 2$ মিটার\n$AC = AO + OC = 4 + 2 = 6$ মিটার\nবালকটির ওজন 55 কেজি, যা $B'$ প্রান্ততে ক্রিয়াশীল।\nধরি, বালকটি $C$ বিন্দু থেকে $B$ প্রান্তের দিকে অগ্রসর হয়ে $x$ দূরত্ব অতিক্রম করে তক্তাটি না উঠিয়ে $B'$ বিন্দুতে পৌছাতে সক্ষম হয়।\nতক্তাটি সুস্থিত থাকবে যদি ওজনদ্বয়ের লব্ধি $C$ বিন্দুতে ক্রিয়া করে।\n[[img:data/media/hsc-hm2/ch08-image26.jpg]]\n$42.OC = 55.B'C$\nবা, $B^{'}C = \\frac{42 \\times 2}{55}$\n$\\therefore$ $x = 1.53$ মিটার (প্রায়)\n$\\therefore$ বালকটি তক্তাটিকে না উঠিয়ে $C$ বিন্দু থেকে $B$ প্রান্তের দিকে প্রায় $1.53$ মিটার যেতে পারব।\nঅথবা, বালকটি তক্তাটিকে না উঠিয়ে $A$ বিন্দু থেকে $B$ প্রান্তের দিকে $(6 + 1.53) = 7.53$ মিটার যেতে পারবে।"
+    }
+   ],
+   "source": "রা. বো., কু. বো., চ. বো., ব. বো. ’১৮",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-cq-0011",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{A}$ এবং $\\mathbf{B}$ বিন্দুতে $\\mathbf{P}$ এবং $\\mathbf{Q}$ দুইটি সমান্তরাল বল ক্রিয়া করছে।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-08-cq-0011-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সাম্যাবস্থায় বলের লামির সূত্রটি বর্ণনা কর।",
+     "modelAnswer": "লামির উপপাদ্যটি হলো-তিনটি সমবিন্দু\nসমতলীয় বল সাম্যাবস্থায় থাকলে, এদের প্রতিটির\nমান অপর দুইটির অন্তর্ভুক্ত কোণের সাইনের\nসমানুপাতিক হবে।\n[[img:data/media/hsc-hm2/ch08-image27.jpg]]\nধরি, $O$ বিন্দুতে $OX,\\ OY$ ও $OZ$ বরাবর কার্যরত\nতিনটি বল\nযথাক্রমে $\\overrightarrow{P},\\ \\ \\overrightarrow{Q}$ ও $\\overrightarrow{R}$ সাম্যাবস্থায় আছে।\nঅতএব, $\\frac{P}{\\sin(Q˄R)} = \\frac{Q}{\\sin(R˄P)} = \\frac{R}{\\sin(P˄Q)}$"
+    },
+    {
+     "id": "hsc-hm2-08-cq-0011-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $P$ এবং $Q$ দুইট সদৃশ সমান্তরাল বলের $Q$ কে $\\frac{P^{2}}{Q}$ তে পরিবর্তন করে। $P$ এর সাথে স্থান পরিবর্তন করলে এদের লব্ধির অবস্থান একই থাকে।",
+     "modelAnswer": "সৃজনশীল প্রশ্ন ২৩(গ)নং এর সমাধান দ্রষ্টব্য।"
+    },
+    {
+     "id": "hsc-hm2-08-cq-0011-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$P$ এবং $Q(P > Q)$ দুইটি বিসদৃশ সমান্তরাল বলদ্বয়কে সমপরিমাণে বৃদ্ধি করা হলে, দেখাও যে, নতুন লব্ধির ক্রিয়াবিন্দু $P$ বল থেকে আরও দূরে সরে যাবে।",
+     "modelAnswer": "সৃজনশীল প্রশ্ন ২৪(গ)নং এর সমাধান দ্রষ্টব্য।"
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ১",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-cq-0012",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রে, $u$ ও $v$ এর মধ্যবর্তী কোণ $\\alpha$ এবং $u > v.$",
+    "images": [
+     "data/media/hsc-hm2/ch08-image28.jpg"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-08-cq-0012-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$u = v$ হলে দেখাও যে, $\\theta = \\frac{\\alpha}{2}$",
+     "modelAnswer": "এখানে, $\\overrightarrow{OA} = u,\\ \\ \\overrightarrow{OB} = V$ এর $\\overrightarrow{OC} = w$\n$\\angle AOB = \\alpha,\\ \\angle AOC = \\theta\\ CD\\bot OD.$\n$\\angle CAD = \\angle ADB = \\alpha$\nএবং $u = v$\n${Cos}{\\angle CAD} = \\frac{AD}{AC}$\nবা, $\\cos\\alpha = \\frac{AD}{V}$\nবা, $AD = v\\cos\\alpha$\nবা, $AD = u\\cos\\alpha$\n$\\sin{\\angle CAD} = \\frac{CD}{AC}$\nবা, $\\sin\\alpha = \\frac{CD}{V}$\nবা, $CD = v\\sin\\alpha$\nবা, $CD = u\\sin\\alpha$\nআবার, $\\tan{\\angle COD} = \\frac{CD}{OD}$\nবা, $\\tan\\theta = \\frac{u\\sin\\alpha}{OA + AD}$\nবা, $\\tan\\theta = \\frac{u\\sin\\alpha}{u + u\\cos\\alpha}$\nবা, $\\tan\\theta = \\frac{u\\sin\\alpha}{u(1 + \\cos\\alpha)}$\nবা, $\\tan\\theta = \\frac{\\sin\\alpha}{1 + \\cos\\alpha}$\nবা, $\\tan\\theta = \\frac{2\\sin\\frac{\\alpha}{2}\\cos\\frac{\\alpha}{2}}{2\\cos\\frac{\\alpha}{2}}$\nবা, $\\tan\\theta = \\frac{\\sin\\frac{\\alpha}{2}}{\\cos\\frac{\\alpha}{2}}$\nবা, $\\tan\\theta = \\tan\\frac{\\alpha}{2}$\n$\\therefore$ $\\theta = \\frac{\\alpha}{2}$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-08-cq-0012-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$u$ এর দিক বরাবর $w$ এর লম্বাংশের পরিমাণ $v$ হলে\nপ্রমাণ কর যে, $\\alpha = \\cos^{- 1}\\left( \\frac{v - u}{v} \\right) = 2\\sin^{- 1}\\sqrt{\\frac{u}{2v}}.$",
+     "modelAnswer": "এখানে, $u = \\overrightarrow{OA},\\ \\ v = \\overrightarrow{OB}$ এবং $w = \\overrightarrow{OC}$\n$OA$ তথা OX রেখা বরাবর ঁ$u$ ও $v$ বলের লম্বাংশকের সমষ্টি $= u\\cos{0{^\\circ}} + v\\cos\\alpha = u + v\\cos\\alpha$\n$OX$ রেখা বরাবর $w$ বলের লম্বাংশক$= v$ (প্রদত্ত শর্ত অনযায়ী)\n[[img:data/media/hsc-hm2/ch08-image29.jpg]]\nযেকোনো সরলরেখা বরাবর লব্ধির লম্বাংশক এবং অংশক বলগুলির লম্বাংশকের সমষ্টি পরস্পর সমান, তাই\n$u + v\\cos\\alpha = v$\nবা, $v\\cos\\alpha = v - u$\nবা, $\\cos\\alpha = \\frac{v - u}{v}$\n$\\therefore$ $\\alpha = \\cos^{- 1}\\frac{v - u}{v}$\nআবার, $v = u + v\\cos\\alpha$\nবা, $u = v - v\\cos\\alpha$\nবা, $u = v(1 - \\cos\\alpha)$\nবা, $u = v.2\\sin^{2}\\frac{\\alpha}{2}$\nবা, $\\sin^{2}\\frac{\\alpha}{2} = \\frac{u}{2v}$\nবা, $\\sin\\frac{\\alpha}{2} = \\sqrt{\\frac{u}{2v}}$\nবা, $\\frac{\\alpha}{2} = \\sin^{- 1}\\sqrt{\\frac{u}{2v}}$\n$\\therefore$ $\\alpha = 2\\sin^{- 1}\\sqrt{\\frac{u}{2v}}$\nসুতরাং উদ্দীপকে বর্ণিত বল দুইটির মধ্যবর্তী কোণ\n$\\alpha = \\cos^{- 1}\\frac{v - u}{\\alpha} = 2\\sin^{- 1}\\sqrt{\\frac{u}{2v}}$ (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm2-08-cq-0012-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$u + v = n(u - v)$ এবং $w = \\frac{v + u}{2}$ হলে দেখাও যে, $\\cos\\alpha = \\frac{n^{2} + 2}{2(1 - n^{2})}$",
+     "modelAnswer": "এখানে, $w^{2} = u^{2} + v^{2} + 2uv\\cos\\alpha$\n$u + v = n(n - v)$\nএবং $w = \\frac{u + v}{2}$ হলে, $\\left( \\frac{v + u}{2} \\right)^{2} = u^{2} + v^{2} + 2uv\\cos\\alpha$\nবা, $\\left( \\frac{v + u}{2} \\right)^{2} = (u + v)^{2} + (u - v)^{2} + \\{(u + v)^{2} - (u - v)^{2}\\}\\cos\\alpha$\nবা, $\\frac{\\left\\{ n(u - v) \\right\\}^{2}}{2} = \\{ n(u - v)^{2} + (u - v)^{2} + \\lbrack\\left\\{ n(u - v) \\right\\}^{2} - (u - v)^{2}\\rbrack\\ \\cos\\alpha$\nবা, $\\frac{n^{2}(u - v)^{2}}{2} = n^{2}(u - v)^{2} + (u - v)^{2} + \\{ n^{2}(u - v)^{2} - (u - v)^{2}\\}\\cos\\alpha$\nবা, $\\frac{n^{2}(u - v)^{2}}{2} = (u - v)^{2}\\left( n^{2} + 1 \\right) + (u - v)^{2}\\left( n^{2} - 1 \\right)\\cos\\alpha$\nবা, $\\frac{n^{2}}{2} = n^{2} + 1 + \\left( n^{2} - 1 \\right)\\cos\\alpha$\nবা, $- \\left( n^{2} - 1 \\right)\\cos\\alpha = n^{2} + 1 - \\frac{n^{2}}{2}$\nবা, $\\left( 1 - n^{2} \\right)\\cos\\alpha = \\frac{2n^{2} + 2 - n^{2}}{2}$\nবা, $\\left( 1 - n^{2} \\right)\\cos\\alpha = \\frac{n^{2} + 2}{2}$\n$\\therefore$ $\\cos\\alpha = \\frac{n^{2} + 2}{2\\left( 1 - n^{2} \\right)}$ (দেখানো হলো)"
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ২",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-cq-0013",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{P}$ ও $\\mathbf{Q}$ মানের দুইটি বল কোনো বিন্দুতে এমনভাবে ক্রিয়াশীল যে তাদের লব্ধি তাদের অন্তর্গত কোণকে এক-তৃতীয়াংশে বিভক্ত করে।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-08-cq-0013-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "বলের সামান্তরিকের সূত্রটি লিখ।",
+     "modelAnswer": "বলের সামান্তরিক সূত্রটি হলো- একই বিন্দুতে ক্রিয়াশীর দুইটি বলের মান, দিক ও অভিমুখ যদি কোন সামান্তরিকের দুইটি সন্নিহিত বাহু দ্বারা নির্দেশিত হয়, তবে ঐ বিন্দু দিয়ে অঙ্কিত কর্ণই বল দুইটির লব্ধির মান, দিক ও অভিমুখ নির্দেশ করবে।"
+    },
+    {
+     "id": "hsc-hm2-08-cq-0013-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক অনুসারে দেখাও যে, বল দুইটির অন্তর্গত\nকোন $3\\cos^{- 1}\\frac{P}{2Q}$ এবং লব্ধির মান $\\frac{P^{2} - Q^{2}}{Q}.P > Q$",
+     "modelAnswer": "মনে করি, বলদ্বয়ের অন্তর্গত কোণ$= 3\\alpha$ । তাহলে, লব্ধি $R$, বল $P$ এর সাথে $\\alpha$ কোণ উৎপন্ন করে।\n$R$ বরাবর বলগুলোর লম্বাংশ নিয়ে পাই,\n$R\\cos{0{^\\circ}} = Q\\cos{2\\alpha} + P\\cos\\alpha$ ... ... ... ... (1)\n$\\therefore$ $R = Q\\left( 2\\cos^{2}\\alpha - 1 \\right) + P\\cos( - \\alpha)$\nএবং $R\\sin{0{^\\circ}} = Q\\sin{2\\alpha} - P\\sin( - \\alpha)$\nবা, $0 = Q\\left( 2\\sin\\alpha\\cos\\alpha \\right) - P\\sin\\alpha$\nবা, $2Q\\cos\\alpha - P = 0$\nবা, $\\cos\\alpha = \\frac{P}{2Q}$ $\\therefore$ $\\alpha = \\cos^{- 1}\\frac{P}{2Q}$\nবা, $3\\alpha = 3\\cos^{- 1}\\frac{P}{2Q}$\nসমীকরণ (1) হতে পাই, $R = 2Q\\left( \\frac{P^{2}}{4Q^{2}} \\right) - Q + P\\left( \\frac{P}{2Q} \\right)$\n$= \\frac{P^{2}}{2Q} = Q + \\frac{P^{2}}{2Q} = \\frac{P^{2}}{Q} - Q = \\frac{P^{2} - Q^{2}}{Q}$\n$\\therefore$ বল দুইটির অন্তর্গত কোণ $3\\cos^{- 1}\\frac{P}{2Q}$ এবং লব্ধির মান $\\frac{P^{2} - Q^{2}}{Q}$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-08-cq-0013-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "যদি $P + Q$ ও $P - Q$ বল দুইটি $2\\alpha$ কোণে ক্রিয়াশীল হয় এবং এদের লব্ধি এদের অন্তর্গত কোণের সমদ্বিঘন্ডক রেখার সাথে $\\theta$ কোণ উৎপন্ন করে। তবে দেখাও যে, $P\\tan\\theta = Q\\tan\\alpha.$",
+     "modelAnswer": "[[img:data/media/hsc-hm2/ch08-image30.jpg]]\nমনে করি, $ABDC$ সামান্তরিকের $AB$ ও $AC$ দ্বারা $P + Q$ এবং $P - Q$ বলদ্বয় ক্রিয়াশীর এবং তাদের লব্ধি ঐ সামান্তরিকের কর্ণ $AD$ দ্বারা সূচিত হল। মনে করি, $AE$ রেখা $BAC$ কোণের সমদ্বিখন্ডক।\n$\\therefore$ $\\angle BAD = \\alpha - \\theta$\nএবং $\\angle ADB = \\angle CAD = \\alpha + \\theta$\nএখন, $\\mathrm{\\Delta}BAD$ হতে পাই,\n$\\frac{AB}{\\sin{ADB}} = \\frac{BD}{\\sin{BAD}}$ [বলের সাইন সূত্র]\nবা, $\\frac{P + Q}{\\sin{(\\alpha + \\theta)}} = \\frac{P - Q}{\\sin{(\\alpha - \\theta)}}$\nবা, $\\frac{P + Q}{P - Q} = \\frac{\\sin{(\\alpha + \\theta)}}{\\sin{(\\alpha - \\theta)}}$\nবা, $\\frac{P + Q + P - Q}{P + Q - P + Q} = \\frac{\\sin{(\\alpha + \\theta) + \\sin{(\\alpha - \\theta)}}}{\\sin{(\\alpha + \\theta)} - \\sin{(\\alpha - \\theta)}}$ [যোজন-বিয়োজন করে]\nবা, $\\frac{2P}{2Q} = \\frac{2\\sin\\alpha\\cos\\theta}{2\\cos\\alpha\\sin\\theta}$\nবা, $\\frac{P}{Q} = \\tan\\alpha\\cot\\theta$\nবা, $\\frac{P}{Q} = \\frac{\\tan\\alpha}{\\tan\\theta}$\n$\\therefore P\\tan\\theta = Q\\tan\\alpha$ (দেখানো হলো)"
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ৩",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-cq-0014",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি হেলানো সমতলের ভূমি ও দৈর্ঘ্যের সমান্তরালে ক্রিয়াশীল $\\mathbf{P}$ ও $\\mathbf{Q}$ মানের পৃথক দুইটি বল প্রত্যেক আলাদাভাবে $\\mathbf{W}$ ওজনের একটি বস্তুকে স্থির রাখতে পারে।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-08-cq-0014-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "বলের ত্রিভুজ সূত্রটি লিখ।",
+     "modelAnswer": "বলের ত্রিভুজ সূত্রটি হলো- যদি এক বিন্দুতে দুইটি বলের মান এবং দিক কোনো ত্রিভুজের একই ক্রমে গৃহীত দুইটি বাহু দ্বারা সূচিত এবং দিক ত্রিভুজের বিপরীতক্রমে গৃহীত বাহু দ্বারা সূচিত হবে। অর্থাৎ লব্ধি $\\overrightarrow{OC} = \\overrightarrow{OA} = \\overrightarrow{AC}$"
+    },
+    {
+     "id": "hsc-hm2-08-cq-0014-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $W = \\frac{PQ}{\\sqrt{P^{2} - Q^{2}}};P > Q.$",
+     "modelAnswer": "$\\alpha$ কোণে আনত তলের উপর = ও = বলদ্বয় যথাক্রমে ভূমির সমান্তরালে ও দৈর্ঘ্য বরাবর ক্রিয়া করে। তলস্থিত $W$ ওজনের একটি বস্তুকে পৃথকভাবে, $P$ ও $Q$ সুস্থিত রাখে। ধরি, তলের প্রতিক্রিয়া $R$ ও $R'$; যা তলের উপর লম্ব বরাবর ক্রিয়া করে, যেহেতু তল মসৃণ।\nসুতরাং লামির উপপাদ্য অনুসারে পাই,\nপ্রথম ক্ষেত্রে : $\\frac{P}{\\sin(180{^\\circ} - \\alpha)} = \\frac{W}{\\sin(90{^\\circ} + \\alpha)} = \\frac{R}{\\sin{90{^\\circ}}}$\nবা, $\\frac{P}{\\sin\\alpha} = \\frac{W}{\\sin\\alpha} = \\frac{R}{1}$\n$\\therefore$ $\\frac{P}{\\sin\\alpha} = \\frac{W}{\\cos\\alpha}$\nবা, $P = W\\tan\\alpha$ ... ... ... ... (1)\nদ্বিতীয় ক্ষেত্রে : $\\frac{Q}{\\sin(180{^\\circ} - \\alpha)} = \\frac{W}{\\sin{90{^\\circ}}} = \\frac{R'}{\\sin{(90{^\\circ} + \\alpha)}}$\nবা, $\\frac{Q}{\\sin\\alpha} = \\frac{W}{1} = \\frac{R'}{\\cos\\alpha}$\n$\\therefore$ $\\frac{Q}{\\sin\\alpha} = W$\nবা, $Q = W\\sin\\alpha$ ... ... ... ... (2)\n[[img:data/media/hsc-hm2/ch08-image31.jpg]]\n$\\therefore$ $\\frac{1}{Q^{2}} - \\frac{1}{P^{2}} = \\frac{1}{W^{2}\\sin^{2}\\alpha} - \\frac{1}{W^{2}\\tan^{2}\\alpha}$\nবা, $\\frac{1}{W^{2}}\\left( {cosec}^{2}\\alpha - \\cot^{2}\\alpha \\right) = \\frac{P^{2} - Q^{2}}{P^{2}Q^{2}}$\nবা, $\\frac{1}{W^{2}} = \\frac{P^{2} - Q^{2}}{P^{2}Q^{2}}$\n$\\therefore$ $W = \\frac{PQ}{\\sqrt{P^{2} - Q^{2}}}$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-08-cq-0014-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$W$ ওজনকে অপসারণ করে $R$ মানের একটি বল যুক্ত করলে $P,\\ Q,\\ R$ ভারসাম্য সৃষ্টি করে, যদি $P$ ও $Q$ এর অন্তর্গত কোণ $P$ ও $R$ এর অন্তর্গত কোণের দ্বিগুণ হয়। প্রমাণ কর যে, $R^{2} = Q(Q - P)$",
+     "modelAnswer": "ধরি, $P,\\ Q,\\ R$ বল তিনটি $O$ বিন্দুতে ভারসাম্য\nসৃষ্টি করছে। $P$ ও $R$ এর অন্তর্ভুক্ত কোণ $\\theta$ হলে\n$P$ ও ছ এর অন্তর্ভুক্ত কোণ $2\\theta,\\ Q$\n্ও $R$ অন্তর্গত কোণ $= 360{^\\circ} - 3\\theta$\n$P,\\ Q,\\ R$ বলত্রয়ের জন্য লামির উপপাদ্য প্রয়োগ করে পাই,\nবা, $\\frac{P}{\\sin(360{^\\circ} - 3\\theta)} = \\frac{Q}{\\sin\\theta} = \\frac{R}{\\sin{2\\theta}}$\nবা, $\\frac{P}{- \\sin{3\\theta}} = \\frac{Q}{\\sin\\theta} = \\frac{R}{\\sin{2\\theta}}$\nবা, $\\frac{P}{- (3\\sin\\theta - 4\\sin^{3}\\theta)} = \\frac{Q}{\\sin\\theta} = \\frac{R}{{2sin}\\theta\\cos\\theta}$\nবা, $\\frac{P}{4\\sin^{2}\\theta - 3)} = \\frac{Q}{1} = \\frac{R}{2\\cos\\theta}$\nবা, $\\frac{P}{1 - 4\\cos^{2}\\theta} = \\frac{Q}{1} = \\frac{R}{2\\cos\\theta}$\n$\\therefore$ $R = 2Q\\cos\\theta$ ... ... ... ... (3)\n$R = \\frac{2P\\cos\\theta}{1 - 4\\cos^{2}\\theta}$ ... ... ... ... (4)\n(3) ও (4) নং সমীকরণ গুণ করে পাই,\n$R^{2} = \\frac{4P\\cos^{2}\\theta}{1 - 4\\cos^{2}\\theta}$\nবা, $R^{2} = 4PQ\\cos^{2}\\theta + 4R^{2}\\cos^{2}\\theta$\nবা, $R^{2} = 4\\cos^{2}{\\theta\\left( PQ + R^{2} \\right)}$\nবা, $R^{2} = \\frac{R^{2}}{Q^{2}}\\left( PQ + R^{2} \\right);$ (1) দ্বারা\nবা, $Q^{2} = PQ + R^{2}$\nবা, $R^{2} = Q^{2} - PQ$\n$\\therefore$ $R^{2} = Q(Q - P)$ (প্রমাণিত)"
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ৪",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-cq-0015",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{P}$ ও $\\mathbf{Q}$ দুইটি সমমুখী সমান্তরাল বল। $\\mathbf{P}$ বলটির ক্রিয়ারেখা সমান্তরাল রেখার ক্রিয়াবিন্দুকে $\\mathbf{x}$ দূরত্বে সরানো হলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-08-cq-0015-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$P$ ও $Q$ এর লব্ধির অবস্থান চিত্রে দেখাও এবং প্রয়োজনীয় শর্ত উপস্থাপন কর।",
+     "modelAnswer": "[[img:data/media/hsc-hm2/ch08-image33.jpg]]\n[[img:data/media/hsc-hm2/ch08-image32.jpg]]\nক. একটি অনড় বস্তু\n$AB$ এর $A$ ও $B$ বিন্দুতে\n$P$ ও $Q$ দুইটি সমমুখী সমান্ততরাল\nবল কার্যরত। এদের লব্ধির\nক্রিয়াবিন্দু $C$ ।\n$\\therefore$ লব্ধি বলের মান, $R = P + Q$ এবং ক্রিয়ারেখা $P.AC = \\theta.BC$"
+    },
+    {
+     "id": "hsc-hm2-08-cq-0015-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক অনুসােও দেখাও যে, লব্ধি $\\frac{Px}{P + Q}$ দূরে সরে যাবে।",
+     "modelAnswer": "একটি অনড় বস্তু $AB$ এর $A$ ও $B$ বিন্দুতে $P$ ও $Q$ দুইটি সমমুখী সমান্তরাল বল কার্যরত। এদের লব্ধির ক্রিয়াবিন্দু $C$।\n$\\therefore$ $P.AC = Q.BC$\nবা, $P.AC = Q(AB - AC)$\nবা, $\\frac{P}{Q} = \\frac{AB - AC}{AC}$\nবা, $\\frac{P + Q}{Q} = \\frac{AB - AC + AC}{AC}$ [যোজন করে]\nবা, $\\frac{P + Q}{Q} = \\frac{AB}{AC}$\nবা, $AC = \\frac{Q}{P + Q}AB$ ... ... ... ... (1) [যোজন করে]\nআবার, $P$ বিন্দুর ক্রিয়ারেখাকে সমান্তরাল রেখে $P$ এর ক্রিয়াবিন্দুকে $x$ দূরে $A'$ বিন্দুতে সরালে ধরি লব্ধি $C$ থেকে $D$ বিন্দুতে সরে যায়।\n$\\therefore$ $P.A^{'}D = Q.BD$\nবা, $P.A^{'}D = Q(AB - AD)$\nবা, $P\\left( {AA}^{'} + AD \\right) = Q.AB - Q.AD$\nবা, $P.x + P.AD = Q.AB - Q.AD = Q(AB - AD)$\nবা, $(P + Q)AD = Q.AB - Px$\nবা, $AD = \\frac{Q.AB - Px}{P + Q}$... ... ... ... (2)\nএখন, $CD = AC - AD = \\frac{Q}{P + Q}AB - \\frac{Q.AB}{P + Q} + \\frac{Px}{P + Q} = \\frac{Px}{P + Q}$\nঅতএব, লব্ধির সরণ $\\frac{Px}{P + Q}$\nঅর্থাৎ লব্ধি $\\frac{Px}{P + Q}$ দূরে সরে যায়। (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-08-cq-0015-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$Q$ কে $\\frac{P^{2}}{Q}$ তে পরিবর্তন করে $P$ এর সাথে স্থান বিনিময় করলে লব্ধির অবস্থানের পরিবর্তন হবে কি-না, যুক্তি দেখাও।",
+     "modelAnswer": "$Q$ কে $\\frac{P^{2}}{Q}$ তে পরিবর্তন করে $P$ এর সাথে বিনিময় করলে লব্ধির অবস্থানের পরিবর্তন হবে না।\nযুক্তি : মনে করি, $AB$ একটি অনড় বস্তুর $A$ ও $B$ বিন্দুতে দুটি সমমুখী সমান্তরাল বল কার্যরত। এদের লব্ধি $P + Q,\\ C$ বিন্দুতে ক্রিয়াশীল।\n$\\therefore P.AC = Q.BC$... ... ... ... (3)\nআবার $Q$ কে $\\frac{P^{2}}{Q}$ এ পরিবর্তন করে $P$ এর সাথে স্থান বিনিময় করলে\nধরি লব্ধি $D$ বিন্দুতে ক্রিয়াশীল।\nঅতএব, আমরা পাই, $\\frac{P^{2}}{Q}.AD = P.BD$... ... ... ... (4)\nদেখাতে হবে যে, $A$ ও $D$ একই বিন্দু।\nসমীকরণ (3) হতে, $P.AC = Q(AB - AC)$\nবা, $AC = \\frac{Q}{P + Q}AB$ ... ... ... ... (5)\nসমীকরণ (4) হতে, $P.AD = Q.BD$\nবা, $P.AD = Q(AB - AD)$\nবা, $AD = \\frac{Q}{P + Q}AB$ ... ... ... ... (6)\nসমীকরণ (5) ও (4) হতে পা্ই, $AC = AD$\nসুতরাং $C$ ও $D$ একই বিন্দু। অর্থাৎ উভয়ক্ষেত্রে লব্ধির ক্রিয়াবিন্দু একই।"
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ৫",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-cq-0016",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দুইটি অসমান, অসদৃশ সমান্তরাল বল কোনো জড় বস্তুও উপর নির্দিষ্ট বিন্দুতে ক্রিয়ারত। বল দুইটির মান একই পরিমাণ বাড়ানো হলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-08-cq-0016-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "চিত্র এঁকে লব্ধির অবস্থান ও লব্ধির মানের রাশিমালা লিখ।",
+     "modelAnswer": "এখানে, $P$ ও $Q$ অসদৃশ সমান্তরাল বলদ্বয় যথাক্রমে $A$ ও $B$ বিন্দুতে ক্রিয়াশীল। $G$ বিন্দুতে এদের লব্ধি $R$ ক্রিয়া করে $OGL$ বরাবর। তাহলে লব্ধির মান, $R = P - Q$\nলব্ধির অবস্থান, $P \\times AG = Q \\times BG$"
+    },
+    {
+     "id": "hsc-hm2-08-cq-0016-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দুইটি সদৃশ সমান্তরাল বলের লব্ধির মান ও ক্রিয়াবিন্দু নির্ণয়\nকর",
+     "modelAnswer": "দুইটি সদৃশ অসমান সমান্তরাল বলের লব্ধি নির্ণয়\nমনে করি, $P$ ও $Q$ দুইটি সদৃশ অসমান\nসমান্তরাল বল কোন অনড় বস্তুর $A$ ও $B$ বিন্দুতে ক্রিয়া করে। নির্দিষ্ট\nএককের পরিমাপে এদেরকে যথাক্রমে $AM$ ও $BH$ দ্বারা সূচিত করা হল।\n$ABDM$ ও $BHGA$ সামান্তরিক দুইটি পূর্ণ করি।\nএদের কর্ণ $AD$ ও $BG$ পরস্পর$O$ তে ছেদ করে। $O$ বিন্দু দিয়ে বলের ক্রিয়ারেখার সমান্তরাল করে $CO$ রেখা টানি, যা $AB$ কে $A$ বিন্দুতে ছেদ করে।\nএখন $A$ ও $A$ তে কার্যরত বলদ্বয়ের লব্ধি\n$\\overrightarrow{AM} + \\overrightarrow{BH} = \\overrightarrow{AM} + \\overrightarrow{AB} + (\\overrightarrow{BH} + \\overrightarrow{BA})$ [ $\\overrightarrow{AB} + \\overrightarrow{BA} = 0$ ]\n$= \\overrightarrow{AD} + \\overrightarrow{BG} = \\left( \\overrightarrow{AO} + \\overrightarrow{OD} \\right) + (\\overrightarrow{OB} + \\overrightarrow{OG})$\n$= \\overrightarrow{AO} + \\overrightarrow{OG} + \\left( \\overrightarrow{BO} + \\overrightarrow{OD} \\right) = \\overrightarrow{AG} + \\overrightarrow{BD}$\nএখন $AO,\\ BO,\\ OD$ ও $OG$ ভেক্টর চারটি $O$ বিন্দুগামী বলে এদের লব্ধি $O$ বিন্দুগামী হবে। আবার, $BD$ ও $AG$ বল দুইটির মান যথাক্রমে $P$ ও $Q$; এরা $BD$ ও $AG$ -এর সমান্তরালে $O$ বিন্দুতে $CO$ বরাবর ক্রিয়াশীল। এরা একই রেখা বরাবর একই দিকে ক্রিয়াশীল বলে এদের সমষ্টির সমান হবে। সুতরাং এদের লব্ধির মান $R$ হলে, $R = P + Q$ যা বস্তুর উপরে অবস্থিত $C$ বিন্দুতে $CO$ বরাবর ক্রিয়াশীল।\n$C$ বিন্দুর অবস্থান নির্ণয় : $\\mathrm{\\Delta}ABD$ ও $\\mathrm{\\Delta}ACO$ সদৃশ। কাজেই,\n$\\frac{AB}{AC} = \\frac{BD}{CO} = \\frac{AM}{CO} = \\frac{P}{CO}$\n$\\therefore$ $P.AC = AB.CO$... ... ... ... (1)\nঅনুরূপভাবে, $\\mathrm{\\Delta}ABG$ ও $\\mathrm{\\Delta}CBO$ সদৃশ। কাজেই\n$\\frac{AB}{BC} = \\frac{AG}{CO} = \\frac{BH}{CO} = \\frac{Q}{CO}$\n$\\therefore$ $Q.BC = AB.CO$... ... ... ... (2)\nসমীকরণ (1) নং ও (2) নং হতে পাই,\n$P.AC = Q.BC$\n$\\therefore$ $\\frac{P}{BC} = \\frac{Q}{AC}$\nসুতরাং লব্ধির ক্রিয়াবিন্দু $C,\\ AB$ -কে এর প্রান্তীয় বলদ্বয়ের ব্যস্ত অনুপাতে অন্তঃবিভক্ত করে।"
+    },
+    {
+     "id": "hsc-hm2-08-cq-0016-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, লব্ধির ক্রিয়ারেখা বৃহত্তর বল হতে দূরে সরে যায়।",
+     "modelAnswer": "ধরি, $A$ ও $B$ বিন্দুতে দুইটি অসদৃশ সমান্তুরাল বল $P$ ও $Q$ ক্রিয়াশীল।\nএদের লব্ধি $C$ বিন্দুতে ক্রিয়ারত হলে,\n$P.AC = Q.BD$\nবা, $P.AC = Q.(AB + AC)$\n$\\therefore$ $(P - Q)AC = Q.AB$... ... ... ... (1)\nউভয়ের মান $S$ পরিমাণ বৃদ্ধি করা হলে, মনে করি এদের লব্ধি $D$ বিন্দুতে ক্রিয়ারত হয়।\n$(P + S)AD = (Q + S)BD$\nবা, $(P + S)AD = (Q + S)(AB + AD)$\nবা, $(P + S)AD = (Q + S)AD + (Q + S)AB$\nবা, $(P + S)AD - (Q + S)AD = (Q + S)AB$\nবা, $AD\\left\\{ (P + S) - (Q + S) \\right\\} = (Q + S)AB$\n$\\therefore$ $(P - Q)AD = (Q + S)AB$... ... ... ... (2)\n(2) নং কে (1) নং সমীকরণ দ্বারা ভাগ করে পাই,\n$\\frac{AD}{AC} = \\frac{Q + S}{Q}$\nবা, $\\frac{AD}{AC} = 1 + \\frac{S}{Q}$\nবা, $AD = AC + \\left( \\frac{S}{Q} \\right)AC$\n$\\therefore$ $AD > AC$ [ $S,\\ Q$ এবং $AC$ প্রত্যেকেই ধনাত্মক]\nঅর্থাৎ লব্ধির ক্রিয়াবিন্দু $A$ বিন্দু থেকে দূরে সরে যায়। (দেখানো হলো)"
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ৬",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-cq-0017",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{ABC}$ ত্রিভুজের অন্তঃকেন্দ্র $\\mathbf{I}$ হতে $\\mathbf{IA,\\ IB,\\ IC}$ বরাবর $\\mathbf{P,\\ Q,\\ R}$ বল তিনটি ক্রিয়ারত থেকে সাম্যাবস্থায় সৃষ্টি করে।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-08-cq-0017-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "লম্বাংশ ও অংশকের তফাৎ কী?",
+     "modelAnswer": "লম্বাংশ ও অংশকের তফাৎ বা পার্থক্য :\n$(i)$ লম্বাংশ হলো অংশকের একটি বিশেষ অবস্থা কিন্তু অংশক লম্বাংশের বিশেষ অবস্থা নয়।\n$(ii)$ সকল লম্বাংশই অংশক কিন্তু সকল অংশক লম্বাংশ নয়।"
+    },
+    {
+     "id": "hsc-hm2-08-cq-0017-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $P:Q:R = \\cos\\frac{A}{2}:\\cos\\frac{B}{2}:\\cos\\frac{C}{2}$",
+     "modelAnswer": "[[img:data/media/hsc-hm2/ch08-image34.jpg]]\n$ABC$ ত্রিভুজের অন্তঃকেন্দ্র $I$ ।\n$IA,\\ IB,\\ IC$ রেখাত্রয় যথাক্রমে $A,\\ B,\\ C$ কোণকে\nসমদ্বিখন্ডিত করেছে।\n$IA,\\ IB,\\ IC$ বরাবর $P,\\ Q,\\ R$ বলত্রয় ভারসাম্যে আছে।\nলামির সূত্রানুসারে পাই,\n$\\frac{P}{\\sin{BIC}} = \\frac{Q}{\\sin{CIA}} = \\frac{R}{\\sin{AIB}}$\nএখন, $\\angle BIC = \\pi - \\frac{B}{2} - \\frac{C}{2} = \\pi - \\left( \\frac{B}{2} + \\frac{C}{2} \\right)$\n$= \\pi - \\left( \\frac{\\pi}{2} - \\frac{A}{2} \\right) = \\frac{\\pi}{2} + \\frac{A}{2}$\n$\\therefore A + B + C = \\pi$\nবা, $\\frac{B}{2} + \\frac{C}{2} = \\frac{\\pi}{2} - \\frac{A}{2}$\nএকইভাবে, $\\angle CIA = \\frac{\\pi}{2} + \\frac{B}{2}$ এবং $\\angle AIB = \\frac{\\pi}{2} + \\frac{C}{2}$\n$\\therefore$ $\\frac{P}{\\sin\\left( \\frac{\\pi}{2} + \\frac{A}{2} \\right)} = \\frac{Q}{\\sin\\left( \\frac{\\pi}{2} + \\frac{B}{2} \\right)} = \\frac{R}{\\sin\\left( \\frac{\\pi}{2} + \\frac{C}{2} \\right)}$\nবা, $\\frac{P}{\\cos\\frac{A}{2}} = \\frac{Q}{\\cos\\frac{B}{2}} = \\frac{R}{\\cos\\frac{C}{2}}$\n$\\therefore$ $P:Q:R = \\cos\\frac{A}{2}:\\cos\\frac{B}{2}:\\cos\\frac{C}{2}$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-08-cq-0017-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "যদি বল তিনটি $A,\\ B,\\ C$ কৌণিক বিন্দুত্রয় হতে বিপরীত বাহুর লম্ব বরাবর ক্রিয়াশীর হয় তাহলে $P:Q:R = a:b:c$ এর সত্যতা যাচাই কর।",
+     "modelAnswer": "[[img:data/media/hsc-hm2/ch08-image35.jpg]]\n$\\mathrm{\\Delta}ABC$ এর $BC,\\ CA,\\ AB$ এর উপর অঙ্কিত লম্ব তিনটি $AD,\\ BE,\\ CF$ বরাবর তিনটি বল $P,\\ Q,\\ R$ ক্রিয়ারত আছে। যেহেতু বল তিনটি ভারসাম্যে আছে সেহেতু বল তিনটির লব্ধি শূন্য হবে।\nএখন, লম্ব তিনটি $O$ বিন্দুতে মিলিত হলে,\nলামির সূত্রানুসারে পাই,\n$\\frac{P}{\\sin{EOF}} = \\frac{Q}{\\sin{DOF}} = \\frac{R}{\\sin{DOE}}$... ... ... ... (1)\nচতুর্ভূজ $AEOF$ হতে,\n$\\angle AEO = 90{^\\circ},\\ \\ \\angle AFO = 90{^\\circ}$\n$\\therefore$ $\\angle EOF + A = 180{^\\circ}$\nএখানে, $A = \\angle BAC$\n$AEOF$ চতুর্ভূজের চারটি কোণের যোগফল $= 360{^\\circ}$\n$\\therefore\\angle EOF = 180{^\\circ} - A$ হলে, $\\angle FOD = 180{^\\circ} - B$\nএবং $\\angle DOE = 180{^\\circ} - C$ হবে।\nগমীকরণ (1) নং হতে পাই,\n$\\frac{P}{\\sin(180{^\\circ} - A)} = \\frac{Q}{\\sin{(180{^\\circ} - B)}} = \\frac{R}{\\sin{(180{^\\circ} - C)}}$\nবা, $\\frac{P}{\\sin A} = \\frac{Q}{\\sin B} = \\frac{R}{\\sin C}$... ... ... ... (2)\n$\\mathrm{\\Delta}ABC$ হতে পাই, $\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C}$\nধরি, $\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C} = K$\n$\\therefore$ $\\sin A = \\frac{a}{K},\\ \\ \\sin B = \\frac{b}{K},\\ \\ \\sin C = \\frac{c}{K}$... . ... (3)\nএখন, $BC = a,\\ \\ CA = b,$ এবং $AB = c$ ধরে\nগমীকরণ (2) ও (3) হতে পাই,\n$\\frac{P}{\\frac{a}{K}} = \\frac{Q}{\\frac{b}{K}} = \\frac{R}{\\frac{c}{K}}$\nবা, $\\frac{P}{a} = \\frac{Q}{b} = \\frac{R}{c}$\n$\\therefore$ $P:Q:R = a:b:c$ (সত্যতা যাচাই হলো)"
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-cq-0018",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{\\mathrm{\\Delta}ABC}$ এর $\\mathbf{A,\\ B,\\ C}$ কৌণিক বিন্দুতে যথাক্রমে $\\mathbf{P,\\ Q,\\ R}$ মানের তিনটি সমমুখী সমান্তরাল বল ক্রিয়ারত।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-08-cq-0018-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "লামির উপপাদ্যটি লিখ।",
+     "modelAnswer": "লামির উপপাদ্যটি হলো- তিনটি সমবিন্দু সমতলীয় বল সাম্যাবস্থায় থাকলে, এদের প্রতিটির মান অপর দুইটির অন্তর্ভুক্ত কোনের সাইনের সমানুপাতিক হবে।\n[[img:data/media/hsc-hm2/ch08-image36.jpg]]\nধরি, $O$ বিন্দুতে $OX,\\ OY$ ও $OZ$ বরাবর কার্যরত তিনটি বল\nযথাক্রমে $P,\\ Q$ ও $R$ সাম্যাবস্থায় আছে।\nঅতএব, $\\frac{P}{\\sin(R˄P)} = \\frac{Q}{\\sin(Q˄R)} = \\frac{R}{\\sin(P˄Q)}$"
+    },
+    {
+     "id": "hsc-hm2-08-cq-0018-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "বল তিনটির লব্ধি লম্ব কেন্দ্রগামী হলে দেখাও যে, $P\\cot A = Q\\cot B = R\\cot C$",
+     "modelAnswer": "মনে করি, $ABC$ ত্রিভুজের লম্ববিন্দু $O$\n$A,\\ B,\\ C$ বিন্দুতে যথাক্রমে $P,\\ Q,\\ R$ সমমুখী সমান্তরাল বলত্রয় কার্যরত। $P$ বলটি $A$ বিন্দুগামী এবং বলত্রয়ের লব্ধি $O$ বিন্দুগামী বলে $B$ ও $C$ বিন্দুতে ক্রিয়াশীল বলদ্বয় $Q$ ও $R$ এর লব্ধি $AD$ ও $BC$ এর সাধারণ বিন্দু $D$ তে ক্রিয়াশীল হবে।\n$\\therefore$ $Q.BD = R.CD$\nবা, $\\frac{Q}{R} = \\frac{CD}{BD}$\nবা, $\\frac{Q}{R} = \\frac{\\frac{CD}{AD}}{\\frac{BD}{AD}} = \\frac{\\cot C}{\\cot B}$\nবা, $\\frac{Q}{R} = \\frac{\\tan B}{\\tan C}$... ... ... ... (1)\nএকইভাবে $P$ ও $R$ বলের লব্ধি $E$ বিন্দুতে ক্রিয়াশীল হবে।\n$\\therefore$ $\\frac{P}{R} = \\frac{\\tan A}{\\tan C}$... ... ... ... (2)\n(1) ও (2) হতে পাই, $\\frac{P}{\\tan A} = \\frac{Q}{\\tan B} = \\frac{R}{\\tan C}$\n$\\therefore$ $P\\cot A = Q\\cot B = R\\cot C$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-08-cq-0018-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "বল তিনটির লব্ধি ভরকেন্দ্রগামী হলে বল তিনটি পরস্পর সমান হবে কি-না? গাণিতিকভাবে বিশ্লেষণ কর।",
+     "modelAnswer": "মনে করি, ABC ত্রিভুজের ভরকেন্দ্র G| P, Q, R বলত্রয় যথাক্রমে ABC ত্রিভুজের A, B, C বিন্দুতে ক্রিয়া করে। যেহেতু বলয়ের লন্ধি G বিন্দুগামী এবং P বল A বিন্দুতে ক্রিয়া করে, অতএব, B ও C বিন্দুতে ক্রিয়াশীল বলদ্বয় Q ও R এর লন্ধিকে AD ও BC রেখার উপর ক্রিয়া করতে হবে।\nকাজেই রেখা দুটির সাধারণ বিন্দু D তে Q ও R বলের লব্বি ক্রিয়া করবে।\nQ. BD = R. CD বা, Q = R; কারণ BD = CD\nআবার D বিন্দুতে Q + R এবং A বিন্দুতে ক্রিয়ারত P বলের লব্বি G বিন্দু দিয়ে যায়।\n: (Q+ R)GD = P. AG বা, 2Q. GD = P. AG\nবা, $\\frac{2Q}{p} = \\frac{AG}{GD}$\nবা, $\\frac{2Q}{p} = \\frac{2}{1}$; কারণ $\\frac{AG}{GD} = \\frac{2}{1}$\nবা, Q= P\n.:. P = Q = R সুতরাং P, Q, R বল তিনটির লব্বি ভরকেন্দ্রগামী হলে বল তিনটি পরস্পর সমান হবে।"
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ৮",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-cq-0019",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-08-cq-0019-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কোন বিন্দুতে ক্রিয়ারত P, Q বলদ্বয়ের লব্ধি তাদের সমষ্টির এক-তৃতীয়াংশ হলে প্রমাণ কর যে, বলদ্বয়ের অন্তর্গত কোণ a = $\\cos^{- 1}$ $\\frac{PQ - 4(P^{2}\\  + \\ Q^{2})}{9PQ}$ |",
+     "modelAnswer": "প্রশ্নমতে, $\\left( \\frac{P + 2}{3} \\right)^{2}$== $p^{2}$+$Q^{2}$+2PQ cos a\nবা, cos a = $\\frac{{(P\\  + \\ Q)\\ }^{2}\\  - 9(P^{2} + Q^{2})}{18PQ} = \\frac{2pQ - 8\\left( p^{2} + Q^{2} \\right)}{18\\ PQ}$\n$\\therefore\\ a\\  = \\ \\cos^{- 1}\\ \\frac{PQ - 4(p^{2} + Q^{2})}{9pQ}$"
+    },
+    {
+     "id": "hsc-hm2-08-cq-0019-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে উল্লেখিত সমবিন্দুগামী বলগুলো ত্রিভুজ ABC এর অন্তঃকেন্দ্র 0 তে সাম্যাবস্থার সৃষ্টি করলে প্রমাণ কর যে, P:Q: R = cos$\\frac{A}{2}$ :cos:$\\frac{B}{2}$ cos$\\frac{C}{2}$",
+     "modelAnswer": ".\n[[img:data/media/hsc-hm2/ch08-image37.png]]\nABC ত্রিভুজের অন্ত ঃ কেন্দ্র O। OA, OB, OC রেখাএয় যথাক্রমে, A,B,C কোণকে সমদ্বিখন্ডিত করেছে।\nOA, OB, OC বরাবর P, Q, R বলত্রয় ভারসাম্য আছে।\nলামির সূত্রানুসারে পাই,\n$\\frac{P}{sin\\ BOC\\ }$ = $\\frac{\\ Q\\ \\ }{sin\\ COA}$ = $\\frac{\\ R.}{\\ sin\\ AOB}$\nএখন, $\\angle$B0C =$\\pi$-$\\ \\frac{b}{2} - \\frac{c}{2}$=$\\ \\ \\pi$-$\\ \\left( \\frac{B}{2} + \\frac{C}{2} \\right)$\n= $\\ \\pi - \\frac{\\pi}{2} - \\frac{A}{2}$\n$\\ \\ \\ \\therefore A + B + C = \\pi$\n=$\\frac{\\pi}{2} + \\frac{A}{2}$\nবা,$\\frac{B}{2} + \\frac{C}{2} = \\frac{\\pi}{2} = \\frac{A}{2}$\n$\\therefore\\frac{P}{\\sin\\left( \\frac{\\pi}{2} + \\frac{A}{2} \\right)} = \\frac{Q}{\\sin\\left( \\frac{\\pi}{2} + \\frac{B}{2} \\right)} = \\frac{R}{\\sin\\left( \\frac{\\pi}{2} + \\frac{C}{2} \\right)}$\nবা, $\\frac{\\mathbf{P}}{\\mathbf{\\cos}\\frac{\\mathbf{A}}{\\mathbf{2}}}\\mathbf{=}\\frac{\\mathbf{Q}}{\\mathbf{\\cos}\\frac{\\mathbf{B}}{\\mathbf{2}}}\\mathbf{=}\\frac{\\mathbf{R}}{\\mathbf{\\cos}\\frac{\\mathbf{C}}{\\mathbf{2}}}$\n$\\therefore$ $P\\ :\\ Q\\ :\\ R\\  = \\ cos\\frac{A}{2}\\ :\\ cos\\ \\frac{B}{2}\\ :cos\\ \\frac{C}{2}$ (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm2-08-cq-0019-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে উল্লেখিত সদৃশ্য সমান্তরাল বলগুলোর লন্ধি ত্রিভুজ ABC এর পরিকেন্দ্র 0 তে ক্রিয়াশীল হলে প্রমাণ কর যে, $\\mathcal{l}$: m : n = sin 2A : sin 2B : sin 2C.",
+     "modelAnswer": "ধরি, ABC ত্রিভুজের পরিকেন্দ্র O। A এবং O যোগ করি যেন BC রেখার উপর D বিন্দু পর্যন্ত বর্ধিত হয়।\nযেহেতু, $\\mathcal{l}$ m, n সদৃশ সমান্তরাল বল তিনটির লব্ধি O বিন্দুগামী এবং বল $\\mathcal{\\ l}$ , A বিন্দুগামী। সেহেতু B ও C বিন্দুগামী ক্রিয়াশীল m ও n. বলের লব্বি (m + n) অবশ্যই BC রেখা ও বর্ধিত AO রখার ছেদবিন্দু D বিন্দুগামী হবে।\n.:. m. BD = n. CD\nবা,$\\mathbf{\\ .}\\frac{\\mathbf{m}}{\\mathbf{n}}\\mathbf{\\ }$= $\\frac{\\ CD}{BD}$ =$\\ \\frac{CD/sin\\ \\angle COD\\ }{OD/sin\\ \\angle OCD}$\nবা, $\\frac{m}{n} = \\frac{CD/OD\\ }{BD/oD} = \\frac{BD/sin\\ \\angle BOD}{OD/sin\\angle oBD}$\nবা, $\\frac{m}{n} = \\frac{sin\\angle COD/Sin\\angle OCD}{sin\\angle BOD/Sin\\angle OBD}$\nবা, $\\frac{m}{n} = \\frac{sin\\  < COD}{sin\\angle BOD}$ [$\\therefore OC = OB\\angle OCD = \\angle OBD\\rbrack$\nবা,$\\ \\frac{m}{n} = \\frac{sin\\{\\pi - < AOC\\}}{sin\\{\\pi - < AOB\\}}$\nবা, $\\frac{\\mathbf{m}}{\\mathbf{n}}\\mathbf{\\ }$= $\\frac{\\sin < AOC}{\\sin < AOB}$ [$\\therefore < AOC = 2B < A)B = 2C\\rbrack$\nবা, $\\frac{m}{n} = \\ \\frac{sin2B}{sin2C}$\nঅর্থাৎ একই বৃত্তচাপের উপর কেন্দ্রস্থ কোণ = 2 (পরিধিস্থ কোণ)\nm : n = sin 2B : sin 2C\nঅনুরূপে $\\mathcal{l}$ : m = sin 2A : sin 2A : sin2b\n$\\mathcal{l:}$ m $\\mathcal{l}$ n = sin 2A $:$ sin 2B $:$ sin 2C. (প্রমাণিত)"
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-cq-0020",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-hm2/ch08-image38.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-08-cq-0020-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "বলের ত্রিভুজ সূত্রটি লিখ।",
+     "modelAnswer": "বলের ত্রিভুজ সূত্রটি হলো- যদি । এক বিন্দুতে দুইটি বলের মান এবং\nদিক কোনো ত্রিভুজের একই ক্রমে গৃহীত দুইটি বাহু দ্বারা সূচিত করা যায়, তাহলে এদের লব্বির মান এবং দিক ত্রিভুজের বিপরীতক্রমে গৃহীত । তৃতীয় বাহু দ্বারা সূচিত হবে।\nঅর্থাৎ লব্দি $\\overrightarrow{OC} = \\overrightarrow{OA} + \\ \\overrightarrow{AC}.$\n[[img:data/media/hsc-hm2/ch08-image39.png]]\nমনে করি, ABC ত্রিভুজের BA ও BC বাহুদ্বয় বরাবর যথাক্রমে Q = k cos এবং P = cos C বলদ্বয় ক্রিয়ারত। তাদের অন্তর্গত কোণ B ধরি, লন্ধি R এবং তা BA এর সাথে $\\theta$ কোণ উৎপন্ন করে।\nতাহলে $R^{2}$=$\\ k^{2}$ ($\\cos^{2}$ A + $\\cos^{2}$ C + 2 cos A cos B cos C)\n= $k^{2}$(1 - $\\cos^{2}$ B) [AABC এর A + B + C = 180° হলো ]\n${COS}^{2}$A + $\\cos^{2}$B + $\\cos^{2}$C + 2 cos A cos B cos C=1]\n=$k^{2}\\ \\sin^{2}\\ B$\n$\\therefore\\ R\\  = \\ \\ \\ k\\ sin\\ \\ B$\nএবং লব্ধি বল sin B এর সমানুপাতিক ।\nআবার, tan$\\theta = \\frac{k\\ \\ cos\\ C\\ \\ \\ sinB}{k\\ \\ \\ \\ cosA + k\\ cosB\\ \\ cos\\ C}$\n$= \\ \\frac{\\cos{C\\sin B}}{\\cos\\left\\{ \\pi - (B + C) \\right\\} + \\cos{B\\cos C}}$\n$= \\frac{cos\\ C\\ sin\\ B}{- cos\\ \\{ - \\pi\\ (B + C)\\}\\  + \\ cos\\ B\\ cos\\ C}$ =$\\ \\frac{\\cos{Csin\\ B}}{\\sin{B\\ sinC}}$\n$\\therefore\\ \\lbrack cos\\ (A + B) = cosA\\ cos\\ B - sinAsin\\ B\\rbrack$\n= cot C = tan ( $\\frac{\\pi}{2} -$c)\n= tan ($\\frac{A\\  + \\ B + C}{2}$-c) $\\lbrack\\ \\therefore A\\  + \\ B + C = \\ \\pi\\rbrack$\n= tan ($\\frac{B\\  + \\ A - C}{2}$),\n$\\therefore\\theta =$($\\frac{B\\  + \\ A - C}{2}$),\nঅতএব, লঙ্খি BA রেখা রেখার সাথে $\\frac{1}{2}$(B + A - C) কোণ উৎপন্ন করে।"
+    },
+    {
+     "id": "hsc-hm2-08-cq-0020-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "P ও Q বলদ্বয় যথাক্রমে cos C ও cos A এর সমানুপাতিক। প্রমাণ কর যে, ইহাদের লব্বি R, sin B এর সমানুপাতিক এবং লব্ধির ক্রিয়ারেখা BA এর সাথে ; $\\frac{1}{2}$(B+ A -C) কোণ উৎপন্ন করে।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-08-cq-0020-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\mathrm{\\Delta}DEF$ এর পরিকেন্দ্র O | DO বরাবর ক্রিয়াশীল R বলটির E ও F বিন্দুগামী সমান্তরাল অংশকদ্বয়ের অনুপাত sin 2E : sin 2F.",
+     "modelAnswer": "মনে করি, DEF ত্রিভুজের পরিকেন্দ্র 0. R বলটি DO বরাবর ক্রিয়ারত। ধরি, বর্ধিত DO রেখা EF কে M বিন্দুতে ছেদ করে এবং\n[[img:data/media/hsc-hm2/ch08-image40.png]]\nM বিন্দুতে বলের সরানো নীতি অনুযায়ী বিবেচনা করা যায়,\nমনে করি, E ও F বিন্দুতে বলটির সমান্তরাল অংশকদ্বয় $R_{2}\\ \\ R_{i}$.\n$R_{1}$ FM = $R_{2}$ . EM\nবা ,$\\ \\ \\frac{R_{1}}{R_{2}} = \\frac{EM}{FM}\\ldots\\ldots\\ldots\\ldots\\ldots\\ldots$(1)\nএখন, OEM ত্রিভুজে $\\frac{EM}{OM} =$ $\\frac{\\sin}{\\sin}$ $< \\frac{FOM}{OFM}\\ldots\\ldots\\ldots\\ldots\\ldots$(2)\nআবার, OFM ত্রিভুজে$\\ \\frac{\\ FM\\ }{OM} = \\frac{\\sin}{SIN} <$ $\\frac{FOM}{OFM}\\ldots\\ldots\\ldots\\ldots\\ldots..$(3)\nযেহতেু OE = OF যেহেতু $<$OEM =-$<$OFM\nসমীকরণ (3) নং কে (2) নং দ্বারা ভাগ করে পাই,\n$\\frac{FM}{EM} = \\frac{\\ s\\ n\\ i}{SIN} <$ $\\frac{FOM|}{EOM}$\nবা , $\\frac{R_{1}}{R_{2}} =$ $\\frac{SIN < FOM}{SIN < EOM}$ [(i) নং হতে]।\nবা, $\\frac{R_{1}}{R_{2}}\\frac{SIN(\\pi - < DOF)}{SIN(\\pi - < DOE)}$\nবা, $\\frac{R1}{R2}\\frac{|\\ \\sin\\ (\\ DOF)|}{< DOE}$\n$\\therefore$ $\\frac{R1}{R2} = \\frac{SIN2E}{\\sin{2F}}$\n$\\therefore$ R1;R1=sin 2E;sin2F\nঅতএব, E ও F বিন্দুগামী সমান্তরাল অংশকদ্বয়ের অনুপাত sin 2E : sin 2F."
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ১০",
+   "review": {
+    "status": "ok"
+   }
+  }
+ ]
+}

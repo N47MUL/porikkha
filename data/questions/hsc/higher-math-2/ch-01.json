@@ -1,0 +1,2545 @@
+{
+ "chapter": "ch-01",
+ "questions": [
+  {
+   "id": "hsc-hm2-01-cq-0001",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "উদ্দীপক : মনে কর, $\\mathbf{g}\\left( \\mathbf{x} \\right)\\mathbf{= 2x - 1,\\ x \\in R}$ একটি রাশি এবং $\\mathbf{A = \\{ a:a\\  \\in}$ পূর্ণসংখ্যা এবং $\\mathbf{|g}\\left( \\mathbf{a} \\right)\\mathbf{|} < 4\\}$ ও $\\mathbf{B = \\{ t:t \\in}$ স্বাভাবিক সংখ্যা এবং $\\mathbf{2} < t < 4\\}$ দুইটি সেট।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0001-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$- 3 < g(x) < 7$ কে পরমমান চিহ্নের সাহায্যে প্রকাশ কর। ২২",
+     "modelAnswer": "দেওয়া আছে,\n$g(x) = 2x - 1,\\ x \\in R$\nএখন, $- 3 < g(x) < 7$\nবা, $- 3 < 2x - 1 < 7$\nএখানে, $\\frac{- 3 + 7}{2} = \\frac{4}{2} = 2$\nঅসমতা চিহ্নের পাশে (-2) যোগ করে পাই,\n$- 3 - 2 < 2x - 1 - 2 < 7 - 2$\nবা, $- 5 < 2x - 3 < 5$\n⸫ $|2x - 3| < 5$\n⸫ পরমমান চিহ্নের সাহায্যে প্রকাশিত আকার : $|2x - 3| < 5$"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0001-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\left| g(x) + 2iy \\right| = t$ দ্বারা নির্দেশিত সঞ্চারপথের কেন্দ্র ও ব্যাসার্ধ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে,\n$g(x) = 2x - 1,\\ x \\in \\mathbb{R}$\n$B = \\{ t:t \\in$ স্বাভাবিক সংখ্যা এবং $2 < t < 4\\} = \\{ 3\\}$\nঅর্থাৎ, t = 3 হবে।\nএখন, $\\left| g(x) + 2iy \\right| = t$\nবা, $\\left| (2x - 1) + 2iy \\right| = 3$\nবা, $\\sqrt{{(2x - 1)}^{2} + {2y}^{2}} = 3$\nবা, $4x^{2} - 4x + 1 + 4y^{2} = 9$ [বর্গ করে]\nবা, $4x^{2} + 4y^{2} - 4x = 9 - 1$\nবা, $x^{2} + y^{2} - x = 2$\nবা, $\\left\\{ {(x)}^{2} - 2.x.\\frac{1}{2} + \\left( \\frac{1}{2} \\right)^{2} \\right\\} + y^{2} = 2 + \\frac{1}{4}$\nবা,$\\left( x - \\frac{1}{2} \\right)^{2} + y^{2} = \\frac{9}{4}$\nবা,$\\left( x - \\frac{1}{2} \\right)^{2} + {(y - 0)}^{2} = \\left( \\frac{3}{2} \\right)^{2}$; যা বৃত্তের সমীকরণ নির্দেশ করে।\n⸫ বৃত্তের কেন্দ্র $\\left( \\frac{1}{2},0 \\right)$\nএবং ব্যাসার্ধ = $\\frac{3}{2}$ একক।"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0001-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$A$ সেটটির সুপ্রিমাম এবং ইনফিমাম বের কর।",
+     "modelAnswer": "দেওয়া আছে,\n$g(x) = 2x - 1,\\ x \\in \\mathbb{R}$\n⸫ $g(a) = 2a - 1$\n$A = \\{ a:a \\in$ পূর্ণসংখ্যা এবং $\\left| g(a) \\right| < 4\\}$\n$= \\{ a:a \\in$ পূর্ণসংখ্যা এবং $|2a - 1| < 4\\}$\n$= \\{ a:a \\in$ পূর্ণসংখ্যা এবং $- 4 < 2a - 1 < 4\\}$\n$= \\{ a:a \\in$ পূর্ণসংখ্যা এবং $- 4 + 1 < 2a - 1 + 1 < 4 + 1\\}$\n$= \\{ a:a \\in$ পূর্ণসংখ্যা এবং $- 3 < 2a < 5\\}$\n$= \\{ a:a \\in$ পূর্ণসংখ্যা এবং $- \\frac{3}{2} < a < \\frac{5}{2}\\}$\n$= \\{ a:a \\in$ পূর্ণসংখ্যা এবং $- 1 < a < 2\\}\\lbrack - \\frac{3}{2} < - 1$ এবং $2 < \\frac{5}{2}\\ \\rbrack$\n⸫ A সেটটির সুপ্রিমাম = 2\nএবং ইনফিমাম = -1."
+    }
+   ],
+   "source": "কু.বো.’১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0002",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{= x - 1;}$ যেখানে $\\mathbf{x \\in R}$.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0002-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$- 2 < 2 - f(x) < 8$ অসমতাকে পরমমান চিহ্নের সাহায্যে প্রকাশ কর।",
+     "modelAnswer": "দেওয়া আছে,\n$f(x) = x - 1$\nএখানে, $- 2 < 2 - f(x) < 8$\nবা, $- 2 < 2 - (x - 1) < 8$\nবা, $- 2 < 2 - x + 1 < 8$\nবা, $- 2 < 3 - x < 8$\nপ্রান্তীয় রাশিদ্বয়ের গাণিতিক গড় এর ঋণাত্মক মান = $- \\frac{2 + 8}{2}$\n=$- \\frac{6}{2}$\n=$- 3$\nঅসমতাটির প্রত্যেক পক্ষে $- 3$ যোগ করে পাই,\n$- 2 + ( - 3) < 3 - x + ( - 3) < 8 + ( - 3)$\nবা, $- 5 < - x < 5$\nবা, $5 > x > - 5$[(-1) দ্বারা গুণ করে]\nবা, $- 5 < x < 5$\nবা, $|x| < 5$\n⸫ পরমমান চিহ্নের সাহায্যে প্রকাশিত আকার :\n$|x| < 5$."
+    },
+    {
+     "id": "hsc-hm2-01-cq-0002-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f(x) < \\frac{1}{10}$ হলে, দেখাও যে, $\\left| f(x).f(x + 2) \\right| < \\frac{21}{100}.$",
+     "modelAnswer": "দেওয়া আছে,\n$f(x) = x - 1;$ যেখানে $x \\in R$\n⸫ $f(x + 2) = x + 2 - 1 = x + 1$\nএখানে, $\\left| f(x) \\right| < \\frac{1}{10}$\nবা, $|x - 1|\\mathbf{<}\\frac{1}{10}$.................(1)\nবা, $|x - 1|\\mathbf{+}|2|\\mathbf{<}\\frac{1}{10}\\mathbf{+ |}2\\mathbf{|}$\nবা, $|x - 1 + 2| \\leq |x - 1| + |2| < \\frac{1}{10} + 2$\nবা, $|x + 1| < \\frac{1 + 20}{10}$\nবা, $|x + 1| < \\frac{21}{10}$...............(2)\nএখন (1) ও (2) নং গুণ করে পাই,\n$|x - 1||x + 1| < \\frac{1}{10}.\\frac{21}{10}$\nবা, $\\left| (x - 1)(x + 1) \\right| < \\frac{21}{100}$\n⸫ $\\left| f(x).f(x + 2) \\right| < \\frac{21}{100}$. (দেখানো হলো)\n[বি.দ্র : প্রশ্নে $f(x) < \\frac{1}{10}$ এর পরিবর্তে $\\left| f(x) \\right| < \\frac{1}{10}$ হবে]"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0002-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$|3f(x) - 1| < 2$ অসমতাকে সমাধান কর এবং সমাধান সেট সংখ্যারেখায় দেখাও।",
+     "modelAnswer": "দেওয়া আছে,\n$f(x) = x - 1$\nএখানে, $\\left| 3f(x) - 1 \\right| < 2$\nবা, $\\left| 3.(x - 1) - 1 \\right| < 2$\nবা, $|3x - 3 - 1| < 2$\nবা, $|3x - 4| < 2$\nবা, $- 2 < 3x - 4 < 2$\nবা, $- 2 + 4 < 3x - 4 + 4 < 2 + 4$[4 যোগ করে]\nবা, $2 < 3x < 6$\nবা, $\\frac{2}{3} < \\frac{3x}{3} < \\frac{6}{3}$[3 দ্বারা ভাগ করে]\nবা, $\\frac{2}{3} < x < 2$\nনির্ণেয় সম্ধ্ন : $\\frac{2}{3} < x < 2$\nসমাধান সেট, $S = \\{ x \\in R:\\frac{2}{3} < x < 2\\}$\nসংখ্যারেখায় সমাধান সেট :\n[[img:data/media/hsc-hm2/ch01-image1.png]]"
+    }
+   ],
+   "source": "ঢা. বো. ’১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0003",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১ : $\\mathbf{L =}\\left\\{ \\mathbf{x}\\mathbf{\\in R:}\\mathbf{2}\\mathbf{x}^{\\mathbf{2}}\\mathbf{+ 5x} < 0 \\right\\}\\mathbf{.}$\nদৃশ্যকল্প-২ :$\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{=}\\mathbf{x}^{\\mathbf{2}}\\mathbf{- x}$.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0003-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সমাধান কর : $|2x - 7| > 5.$",
+     "modelAnswer": "এখানে, $|2x - 7| > 5$\n(2x – 7) অঋণাত্মক হলে,\n$2x - 7 > 5$\nবা, $2x - 7 + 7 > 5 + 7$\nবা, $2x > 12$\nবা, $x > \\frac{12}{2}$\nবা, $x > 6$\nআবার, (2x – 7) ঋণাত্মক হলে,\n$- (2x - 7) > 5$\nবা, $2x - 7 < - 5$[(-1) দ্বারা গুণ করে]\nবা, $2x - 7 + 7 < 5 + 7$\nবা, $2x < 2$\nবা, $x < \\frac{2}{2}$\nবা, $x < 1$\nনির্ণেয় সমাধান : $x < 1$ অথবা $x > 6$."
+    },
+    {
+     "id": "hsc-hm2-01-cq-0003-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$L$ এর সমাধান সেটের অসমতাটিকে পরমমান চিহ্নের সাহায্যে প্রকাশ কর।",
+     "modelAnswer": "দেওয়া আছে,\n$L = \\{ x \\in R:2x^{2} + 5x < 0\\}$\nL এর সমাধান সেটের অসমতা, $2x^{2} + 5x < 0$\nবা, $x(2x + 5) < 0$\nঅসমতাটি সত্য হবে যদি $- \\frac{5}{2} < x < 0$ হয়\nএর প্রান্তীয় রাশিদ্বয়ের গাণিতিক গড় এর ঋণাত্মক মান =$- \\frac{- \\frac{5}{2} + 0}{2}$\n=$\\frac{5}{4}$\nপ্রাপ্ত অসমতাটির প্রত্যেক পক্ষে $\\frac{5}{4}$ যোগ করে পাই,\n$- \\frac{5}{2} + \\frac{5}{4} < x + \\frac{5}{4} < 0 + \\frac{5}{4}$\nবা, $\\frac{- 10 + 5}{4} < \\frac{4x + 5}{4} < \\frac{5}{4}$\nবা, $- \\frac{5}{4} < \\frac{4x + 5}{4} < \\frac{5}{4}$\nবা, $- 5 < 4x + 5 < 5$\nবা, $|4x + 5| < 5$[⸪$- a < y < a$বা, $|y| < a$]\n⸫ পরমমান চিহ্নের সাহায্যে প্রকাশিত আকার :\n$|4x + 5| < 5$."
+    },
+    {
+     "id": "hsc-hm2-01-cq-0003-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "সংখ্যারেখার সাহায্যে $f(x) \\leq 0$এর সমাধান কর।",
+     "modelAnswer": "দেওয়া আছে,\n$f(x) = x^{2} - x$\nএখানে, $f(x) \\leq 0$\nবা, $x^{2} - x \\leq 0$\nবা, $x(x - 1) \\leq 0$\n[[img:data/media/hsc-hm2/ch01-image2.png]]\nচিত্র হতে দেখা যায়,\n$x(x - 1) \\leq 0$; যখন $x \\in \\lbrack 0,1\\rbrack$\nনির্ণেয় সমাধান : $0 \\leq x \\leq 1$."
+    }
+   ],
+   "source": "য.বো.’১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0004",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{= x}$ একটি ফাংশন, যেখানে $\\mathbf{x}\\mathbf{\\in R}$.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0004-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$0 < 2x - 1 < 4$ কে পরম মান চিহ্নে প্রকাশ কর।",
+     "modelAnswer": "$0 < 2x - 1 < 4$\nপ্রান্তীয় রাশিদ্বয়ের গাণিতিক গড়ের ঋণাত্মক মান = $- \\frac{0 + 4}{2}$\n= -2\nঅসমতাটির প্রত্যেক পক্ষে -2 যোগ করে পাই,\n$0 + ( - 2) < 2x - 1 + ( - 2) < 4 + ( - 2)$\nবা, $- 2 < 2x - 1 - 2 < 4 - 2$\nবা, $- 2 < 2x - 3 < 2$\nবা, $|2x - 3| < 2$\n⸫ পরমমান চিহ্নের সাহায্যে প্রকাশিত আকার : $|2x - 3| < 2$."
+    },
+    {
+     "id": "hsc-hm2-01-cq-0004-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের আলোকে $a,\\ b \\in \\mathbb{R}$ হলে প্রমাণ কর যে, $\\left| f(a) + f(b) \\right| \\leq |a| + |b|.$",
+     "modelAnswer": "দেওয়া আছে,\n$f(x) = x$; যেখানে $x \\in R$\n⸫ $f(a) = a$\nএবং $f(b) = b$\nআমরা জানি, $|ab| \\geq ab;a,b \\in \\mathbb{R}$\nবা, $2|ab| \\geq 2ab$[2 দ্বারা গুণ করে]\nবা, $a^{2} + b^{2} + 2|ab| \\geq a^{2} + b^{2} + 2ab$[উভয়পক্ষে $a^{2} + b^{2}$ যোগ করে]\nবা, ${|a|}^{2} + 2|a||b| + {|b|}^{2} \\geq {(a + b)}^{2}$[⸪${|a|}^{2} = a^{2}$এবং ${|b|}^{2} = b^{2}$]\nবা, ${(|a| + |b|)}^{2} \\geq {|a + b|}^{2}$[⸪${|a + b|}^{2} = {(a + b)}^{2}$]\nবা, $|a| + |b| \\geq |a + b|$\nবা, $|a + b| \\leq |a| + |b|$\n⸫ $\\left| f(a) + f(b) \\right| \\leq |a| + |b|$. (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0004-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$|f(2x) - 1| < \\frac{1}{9}$হলে উদ্দীপকের আলোকে দেখাও যে, $\\left| 4f\\left( x^{2} \\right) - 1 \\right| < \\frac{19}{81}.$",
+     "modelAnswer": "দেওয়া আছে,\n$f(x) = x;$ যেখানে $x \\in R$\n⸫ $f(2x) = 2x$এবং $f\\left( x^{2} \\right) = x^{2}$\nএখানে, $\\left| f(2x) - 1 \\right| < \\frac{1}{9}$\nবা, $|2x - 1| < \\frac{1}{9}$................(1) [⸪$f(2x) = 2x$]\n(i)নং এর উভয়পাশে $|2|$ যোগ করে পাই,\n$|2x - 1| + |2| < \\frac{1}{9} + |2|$\nবা, $|2x - 1 + 2| \\leq |2x + 1| + |2| < \\frac{1}{9} + 2$[⸪$|a + b| \\leq |a| + |b|$]\nবা, $|2x + 1| < \\frac{1 + 18}{9}$\nবা, $|2x + 1| < \\frac{19}{9}$.............(2)\n(1) ও (2)নং গুণ করে পাই,\n$|2x - 1||2x + 1| < \\frac{1}{9}.\\frac{19}{9}$\nবা, $\\left| (2x)^{2} - 1 \\right| < \\frac{19}{81}$\nবা, $\\left| 4x^{2} - 1 \\right| < \\frac{19}{81}$\n⸫ $\\left| 4f\\left( x^{2} \\right) - 1 \\right| < \\frac{19}{81}$[⸪$f\\left( x^{2} \\right) = x^{2}$] (দেখানো হলো)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0005",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{= x + 2}$ ও $\\mathbf{g}\\left( \\mathbf{x} \\right)\\mathbf{= x - 2}$ দুইটি ফাংশন।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0005-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$2 < |f(x)| < 3$ অসমতাটি পরমমান চিহ্ন ব্যতীত প্রকাশ কর।",
+     "modelAnswer": "দেওয়া আছে,\n$f(x) = x + 2$\nএখানে, $2\\left| f(x) \\right| < 3$\nবা, $\\left| f(x) \\right| < \\frac{3}{2}$\nবা, $|x + 2| < \\frac{3}{2}$\nবা, $- \\frac{3}{2} < x + 2 < \\frac{3}{2}$\nবা, $- \\frac{3}{2} + ( - 2) < x + 2 + ( - 2) < \\frac{3}{2} + ( - 2)$\nবা, $\\frac{- 3 - 4}{2} < x < \\frac{3 - 4}{2}$\nবা, $\\frac{- 7}{2} < x < \\frac{- 1}{2}$, যা অসমতাটির পরমমান চিহ্ন ব্যতীত প্রকাশ।"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0005-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\left| f(x) \\right| + \\left| g(x) \\right| \\leq 5$ অসমতাটির সমাধান সেট নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে,\n$f(x) = x + 2$\nএবং $g(x) = x - 2$\nএখানে, $\\left| f(x) \\right| + |g(x)| \\leq 5$\nবা, $\\left| (x + 2) \\right| + |(x - 2)| \\leq 5$\nবা, $|x + 2 + x - 2| \\leq 5$[⸪$|a + b| \\leq |a| + |b|$]\nবা, $|2x| \\leq 5$\nবা, $- 5 \\leq 2x \\leq 5$\nবা, $- \\frac{5}{2} \\leq \\frac{2x}{2} \\leq \\frac{5}{2}$[2 দ্বারা ভাগ করে]\nবা, $- \\frac{5}{2} \\leq x \\leq \\frac{5}{2}$\n⸫ সমাধান সেট, $S = \\left\\{ x:x \\in R; - \\frac{5}{2} \\leq x \\leq \\frac{5}{2} \\right\\}$."
+    },
+    {
+     "id": "hsc-hm2-01-cq-0005-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "লৈখিক পদ্ধতিতে $|f(x)^{2}| > 7$ এর সমাধান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে,\n$f(x) = x + 2$\nএখানে, ${|f(x)|}^{2} > 7$\nবা, ${|x + 2|}^{2} > 7$\nবা, ${(x + 2)}^{2} > 7$[⸪${|a|}^{2} = a^{2}$]\nবা, $x^{2} + 2x + 4 > 7$\nবা, $x^{2} + 2x + 4 - 7 > 7 - 7$\nবা, $x^{2} + 2x - 3 > 0$\nপ্রদত্ত অসমতা হতে প্রাপ্ত সমীকরণ,\n$x^{2} + 2x - 3 = 0$\nবা, $x^{2} + 3x - x - 3 = 0$\nবা, $x(x + 3) - 1(x + 3) = 0$\nবা, $(x + 3)(x - 1) = 0$\n⸫ $x = - 3$ অথবা $x = 1$\nসমীকরণটিতে a = 1 অর্থাৎ a > 0। সুতরাং চিত্রের আকৃতি u। লেখচিত্রটি x অক্ষকে (-3, 0) এবং (1, 0 বিন্দুতে ছেদ করে।\n[[img:data/media/hsc-hm2/ch01-image3.png]]\nপ্রদত্ত অসমতাটি ধনাত্মক। সুতরাং x এর মান হবে পরাবৃত্তের বাইরে অর্থাৎ -3 এর চেয়ে ছোট অথবা 1 এর চেয়ে বড়।\n⸫ x < -3 অথবা x > 1\nনির্ণেয় সমাধান : x < -3 অথবা x > 1."
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0006",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\left( \\mathbf{i} \\right)\\mathbf{|2x - 5| \\leq 3}$ এবং $\\left( \\mathbf{ii} \\right)\\frac{\\mathbf{1}}{\\mathbf{|2x - 3|}}\\mathbf{<}\\frac{\\mathbf{1}}{\\mathbf{5}}\\mathbf{;x \\neq}\\frac{\\mathbf{3}}{\\mathbf{2}}$.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0006-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$7 < x < 9$ কে পরম মানে প্রকাশ কর।",
+     "modelAnswer": "প্রদত্ত অসমতা, $7 < x < 9$\nপ্রান্তীয় রাশিদ্বয়ের গাণিতিক গড়ের ঋণাত্মক মান = $- \\frac{7 + 9}{2}$\n=$- \\frac{16}{2} = - 8$\nঅসমতাটির প্রত্যেক পাশে $- 8$ যোগ করে পাই,\n$7 + ( - 8) < x + ( - 8) < 9 + ( - 8$)\nবা, $- 1 < x - 8 < 1$\nবা,$|x - 8| < 1$[⸪$- a < y < a$বা, $|y| < a$]\n⸫ পরমমানে প্রকাশিত আকার : $|x - 8| < 1$."
+    },
+    {
+     "id": "hsc-hm2-01-cq-0006-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "( i) এর সমাধান নির্ণয় কর।",
+     "modelAnswer": "এখানে, $|2x - 5| \\leq 3$\nবা, $- 3 \\leq 2x - 5 \\leq 3$[⸪$|y| < a$বা, $- a < y < a$]\nবা, $- 3 + 5 \\leq 2x - 5 + 5 \\leq 3 + 5$[সকল স্থানে 5 যোগ করে]\nবা, $2 \\leq 2x \\leq 8$\nবা, $1 \\leq x \\leq 4$[2 দ্বারা ভাগ করে]\nনির্ণৈয় সমাধান : $1 \\leq x \\leq 4$."
+    },
+    {
+     "id": "hsc-hm2-01-cq-0006-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(ii) এর সমাধান সেট নির্ণয় কর এবং সংখ্যারেখায় দেখাও।",
+     "modelAnswer": "(ii) এর অসমতা,\n$\\frac{1}{|2x - 3|} \\leq \\frac{1}{5},\\ x \\neq \\frac{3}{2}$\nবা, $|2x - 3| \\geq 5$\n(2x – 3) অঋণাত্মক হলে, $2x - 3 \\geq 5$\nবা, $2x - 3 + 3 \\geq 5 + 3$\nবা, $2x \\geq 8$\nবা, $\\frac{2x}{2} \\geq \\frac{8}{2}$\nবা, $x \\geq 4$\nআবার, $(2x - 3)$ঋণাত্মক হলে, $- (2x - 3) \\geq 5$\nবা, $2x - 3 \\leq 5$\nবা, $2x - 3 + 3 \\leq - 5 + 3$\nবা, $2x \\leq - 2$\nবা, $\\frac{2x}{2} \\leq \\frac{- 2}{2}$\nবা, $x \\leq - 1$\nনির্ণেয় সমাধান : $x \\leq - 1$ অথবা $x \\geq 4$, $x \\neq \\frac{3}{2}$.\nসমাধান সেট, $S = \\{ x \\in R:x \\leq - 1$ অথবা $x \\geq 4,\\ x \\neq \\frac{3}{2}$}\nসংখ্যারেখায় সমাধান সেট :\n[[img:data/media/hsc-hm2/ch01-image4.png]]"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0007",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "a, b বাস্তব সংখ্যা এবং Q⸍=$\\sqrt{\\mathbf{3}}$.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0007-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$|x - 2| < 5$ কে সমাধান কর।",
+     "modelAnswer": "$|x - 2| < 5$\nবা, $- 5 < x - 2 < 5$\nবা, $- 5 + 2 < x < 5 + 2$\nবা, $- 3 < x < 7$"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0007-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, Q⸍অমূলদ সংখ্যা।",
+     "modelAnswer": "দেওয়া আছে, Q⸍ = $\\sqrt{3}$\nআমরা জানি, কোনো পূর্ণসংখ্যার বর্গ 3 দ্বারা বিভাজ্য হবে যদি এবং কেবল যদি ঐ সংখ্যাটি নিজেই 3 দ্বারা বিভাজ্য হয়।\nধরি, $\\sqrt{3}$ একটি মূলদ সংখ্যা।\n⸫ $\\sqrt{3} = \\frac{p}{q}$, যেখানে p, q পরস্পর সহমৌলিক এবং p, q $\\mathbb{\\in Z}$, q$\\neq 0$\nবা, $p = \\sqrt{3}q$\nবা, $p^{2} = 3q^{2}$..........(1)\n$3q^{2}$, 3 দ্বারা বিভাজ্য বলে $p^{2}$ ও 3 দ্বারা বিভাজ্য হবে ও p, 3 দ্বারা বিভাজ্য।\nধরি, $p = 3c$, যেখানে c পূর্ণসংখ্যা।\nবা, $p^{2} = = 9c^{2}$\nবা, $3q^{2} = 9c^{2}$[(1) এর সাহায্যে]\nবা,$q^{2} = 3c^{2}$\n$3c^{2}$, 3 দ্বারা বিভাজ্য বলে $q^{2}$ ও 3 দ্বারা বিভাজ্য।\n⸫ q, 3 দ্বারা বিভাজ্য।\n⸫ p ও q এর একটি সাধারণ উৎপাদক 3, যা প্রস্তাবনা বিরোধী।\n⸫ $\\sqrt{3} \\neq \\frac{p}{q}$অর্থাৎ $\\sqrt{3}$ মূলদ সংখ্যা নয়। ইহা অবশ্যই অমূলদ সংখ্যা। (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0007-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, $|a + b| \\leq |a| + |b|$",
+     "modelAnswer": "আমরা জানি,\n$|ab| \\geq ab;a,b \\in \\mathbb{R}$\nবা, $2|ab| \\geq 2ab$[2 দ্বারা গুণ করে]\nবা, $a^{2} + 2|ab| + b^{2} \\geq a^{2} + 2ab + b^{2}$[উভয়পক্ষে $(a^{2} + b^{2})$যোগ করে]\nবা, ${|a|}^{2} + 2|a|.|b| + {|b|}^{2} \\geq {(a + b)}^{2}$\nবা, ${(|a| + |b|)}^{2} \\geq {|a + b|}^{2}$[⸪${|x|}^{2} = x^{2}$]\nবা, $|a| + |b| \\geq |a + b|$\n⸫ $|a + b| \\leq |a| + |b|$. (প্রমাণিত)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0008",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "a, b, c বাস্তব এবং c$\\mathbf{\\neq 0}$।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0008-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$|x| \\leq 3$ কে সমাধান কর।",
+     "modelAnswer": "$|x| \\leq 3 \\Rightarrow x \\leq 3$\nঅথবা, $- x \\leq 3$\nবা, $x \\leq 3$ অথবা $x \\geq - 3$\nবা, $x \\leq 3$ অথবা $- 3 \\geq x$\nবা, $- 3 \\leq x \\leq 3$."
+    },
+    {
+     "id": "hsc-hm2-01-cq-0008-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ac = bc হলে প্রমাণ কর যে, a = b.",
+     "modelAnswer": "এখানে, $a,b,c$ বাস্তব সংখ্যা, $c \\neq 0$\n$ac = bc$\nবা, $(ac)c^{- 1} = (bc)c^{- 1}$\nবা, $a.\\left( cc^{- 1} \\right) = b.\\left( cc^{- 1} \\right)$\nবা, $a.1 = b.1$[বিপরীতকের অস্তিত্ব]\n⸫ $a = b$. [অভেদকের অস্তিত্ব] (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0008-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "যদি a < b এবং b < c হয়, তবে দেখাও যে, a < c.",
+     "modelAnswer": "এখানে, $a,b,c$ বাস্তব সংখ্যা, $c \\neq 0$\n$a < b$\nবা, $b > a$\nবা, $b - a > a - a$\nবা, $b - a > 0$....................(1)\nএবং $b < c$\nবা, $c > b$\nবা, $c - b > b - b$\nবা, $c - b > 0$...................(2)\n(1)নং ও (2)নং সমীকরণ যোগ করে পাই,\n$(b - a) + (c - b) > 0 + 0$\nবা, $b - a + c - b > 0$\nবা, $c - a > 0$\nবা, $c - a + a > 0 + a$\nবা, $c > a$\n⸫ $a < c$. (দেখানো হলো)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0009",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "a, b, c বাস্তব সংখ্যা।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0009-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $|x| < a = - a < x < a$",
+     "modelAnswer": "$|x| = x$যখন $x > 0$ এবং $- x$ যখন $x < 0$\n⸫ $x < a$ অথবা $- x < a$\nসুতরাং $- a < x < a$. (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0009-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $|a - b| \\geq \\left| |a| - |b| \\right|.$",
+     "modelAnswer": "এখানে, $a,b$ বাস্তব সংখ্যা।\n$|a| = |a + 0| = \\left| a + ( - b) + b \\right| = \\left| (a - b) + b \\right| \\leq |a - b| + |b|$\n⸫ $|a| - |b| \\leq |a - b|$......................(1)\nএকইভাবে, $|b| - |a| \\leq |b - a|$\nবা, $|b| - |a| \\leq |a - b|$; [⸪ $|p| = | - p|$]\nবা, $|a| - |b| \\geq - |a - b|$....................(2)\n(1) ও (2) নং অসমতা হতে পাই,\n$- |a - b| \\leq |a| - |b| \\leq |a - b|$\nবা, $||a| - |b|| \\leq |a - b|$[⸪$- p \\leq x \\leq p$ হলে $|x| < p$]\n⸫ $|a - b| \\geq ||a| - |b||$. (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0009-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "যদি a +b = a + c হয়, তবে দেখাও যে, b = c.",
+     "modelAnswer": "এখানে, $a,b,c$ বাস্তব সংখ্যা $a + b = a + c$\nবা, $(a + b) + ( - a) = (a + c) + ( - a)$\nবা, $a + ( - a) + b = a + ( - a) + c$\nবা, $0 + b = 0 + c$[বিপরীতকের অস্তিত্ব]\n⸫ $b = c$. [অভেদকের অস্তিত্ব] (দেখানো হলো)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0010",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "(i) $\\mathbf{- 1} < 2x - 3 < 5$এবং $\\left( \\mathbf{ii} \\right)\\left| \\mathbf{2x - 5} \\right|\\mathbf{<}3$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0010-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $\\sqrt{a^{2}} = |a|$",
+     "modelAnswer": "আমরা জানি,\n$\\sqrt{a^{2}} = a = |a|;a \\geq 0$\nআবার, $a = - P$ বসাই,\n$\\sqrt{a^{2}} \\pm \\sqrt{{( - P)}^{2}} = \\sqrt{P^{2}} = P = |P| = | - a| = |a|$\n⸫ $\\sqrt{a^{2}} = |a|$. (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0010-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(i) কে পরমমানের সাহায্যে প্রকাশ কর।",
+     "modelAnswer": "(i) এর অসমতা, $- 1 < 2x - 3 < 5$\nপ্রান্তীয় রাশিদ্বয়ের গাণিতিক গড়ের ঋণাত্মক মান = $\\frac{- 1 + 5}{2}$\n= $- \\frac{4}{2} = - 2$\nঅসমতা চিহ্নের প্রত্যেক পাশে $- 2$ যোগ করে পাই,\n$- 1 + ( - 2) < 2x - 3 + ( - 2) < 5 + ( - 2)$\nবা, $- 3 < 2x - 5 < 3$\nবা, $|2x - 5| < 3$[⸪$- a < y < a$ বা, $|y| < a$]\n⸫ পরমমানের সাহায্যে প্রকাশিত আকার : $|2x - 5| < 3$."
+    },
+    {
+     "id": "hsc-hm2-01-cq-0010-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(ii) এর সমাধান সেট নির্ণয় কর ও সংখ্যারেখায় দেখাও।",
+     "modelAnswer": "(ii)এর অসমতা, $|2x - 5| < 3$\nবা, $- 3 < 2x - 5 < 3$[⸪$- a < y < a$ বা, $|y| < a$]\nবা, $- 3 + 5 < 2x - 5 + 5 < 3 + 5$\nবা, $2 < 2x < 8$\nবা, $\\frac{2}{2} < \\frac{2x}{2} < \\frac{8}{2}$\nবা, $1 < x < 4$\nনির্ণেয় সমাধান : $1 < x < 4$.\nসমাধান সেট, $S = \\{ x \\in R:1 < x < 4\\}$\nসংখ্যারেখায় সমাধান সেট :\n[[img:data/media/hsc-hm2/ch01-image5.png]]"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0011",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "(i) | x – 1 | <$\\frac{\\mathbf{1}}{\\mathbf{10}}$এবং (ii) $\\mathbf{|2 - 8x| \\leq 6}$.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0011-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $a.0 = 0,\\ a \\in \\mathbb{R}$",
+     "modelAnswer": "এখানে, $a \\in R$\nধরি, $b \\in R$ এবং $b \\neq 0$\nআমরা জানি, $( - b + b)a = - ba + ba$\nবা, $0.a = 0$[⸪ $( - x) + x = 0$]\nবা, $a.0 = 0$. (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0011-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $\\left| x^{2} - 1 \\right| < \\frac{21}{100}.$",
+     "modelAnswer": "(i) এর অসমতা, $|x - 1| < \\frac{1}{10}$.........(1)\nবা, $|x - 1| + |2| < \\frac{1}{10} + |2|$\nবা, $|x - 1 + 2| \\leq |x - 1| + |2| < \\frac{1}{10} + 2$[⸪ $|a + b| \\leq |a| + |b|$]\nবা, $|x + 1| < \\frac{1 + 20}{10}$\nবা, $|x + 1| < \\frac{21}{10}$....................(2)\n(1) নং (2) নং সমীকরণ গুণ করে পাই,\n$|x - 1||x + 1| < \\frac{1}{10}.\\frac{21}{10}$\nবা, $\\left| (x - 1)(x + 1) \\right| < \\frac{21}{100}$\n⸫ $\\left| x^{2} - 1 \\right| < \\frac{21}{100}$. (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0011-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(ii) কে পরম মান চিহ্ন ব্যতীত প্রকাশ কর।",
+     "modelAnswer": "(ii) এর অসমতা, $|2 - 8x| \\leq 6$\nবা, $- 6 \\leq 2 - 8x \\leq 6$\nবা, $- 6 + ( - 2) \\leq 2 - 8x + ( - 2) \\leq 6 + ( - 2)$[$- 2$যোগ করে]\nবা, $- 8 \\leq - 8x \\leq 4$\nবা, $\\frac{- 8}{- 8} \\geq \\frac{- 8x}{- 8} \\geq \\frac{4}{- 8}$\nবা, $1 \\geq x \\geq - \\frac{1}{2}$\nবা, $- \\frac{1}{2} \\leq x \\leq 1$\n⸫ পরমমান চিহ্ন ব্যতীত প্রকাশিত আকার : $- \\frac{1}{2} \\leq x \\leq 1$."
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0012",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "(i) $\\mathbf{2 \\leq}\\frac{\\mathbf{1}}{\\mathbf{|x - 1|}}$এবং (ii) $\\frac{\\mathbf{1}}{\\mathbf{|3x - 5|}}\\mathbf{>}2$; যেখানে $\\mathbf{x \\neq}\\frac{\\mathbf{5}}{\\mathbf{3}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0012-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$2 \\leq x \\leq 8$ কে পরম মানের সাহায্যে প্রকাশ কর।",
+     "modelAnswer": "প্রদত্ত অসমতা, $2 \\leq x \\leq 8$\nপ্রান্তীয় রাশিদ্বয়ের গাণিতিক গড়ের ঋণাত্মক মান = $- \\frac{2 + 8}{2} = - \\frac{10}{2} = - 5$\nঅসমতা চিহ্নের প্রত্যেক পাশে $- 5$ যোগ করে পাই,\n$2 + ( - 5) \\leq x + ( - 5) \\leq 8 + ( - 5)$\nবা, $- 3 \\leq x - 5 \\leq 3$\nবা, $|x - 5| \\leq 3$[⸪ $- a < y < a$বা, $|y| < a$]\n⸫ পরমমানের সাহায্যে প্রকাশিত আকার : $|x - 5| \\leq 3$"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0012-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(i) এর সমাধান নির্ণয় কর।",
+     "modelAnswer": "(i) এর অসমতা, $2 \\leq \\frac{1}{|x - 1|};x \\neq 1$\nবা, $\\frac{1}{|x - 1|} \\geq 2$\nবা, $|x - 1| \\leq \\frac{1}{2}$\nবা, $- \\frac{1}{2} \\leq x - 1 \\leq \\frac{1}{2}$\nবা, $- \\frac{1}{2} + 1 \\leq x - 1 + 1 \\leq \\frac{1}{2} + 1$\n⸫ $\\frac{1}{2} \\leq x \\leq \\frac{3}{2}$\nনির্ণেয় সমাধান = $\\frac{1}{2} \\leq x \\leq \\frac{3}{2}$"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0012-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(ii) তে প্রদত্ত অসমতার সমাধান সেট নির্ণয় কর।",
+     "modelAnswer": "(ii) এর অসমতা, $\\frac{1}{|3x - 5|} > 2;$ যেখানে $x \\neq \\frac{5}{3}$\nবা, $|3x - 5| < \\frac{1}{2}$\nবা, $- \\frac{1}{2} < 3x - 5 < \\frac{1}{2}$[⸪$|y| < a$ বা, $- a < y < a$]\nবা, $- \\frac{1}{2} + 5 < 3x - 5 + 5 < \\frac{1}{2} + 5$\nবা, $\\frac{- 1 + 10}{2} < 3x < \\frac{1 + 10}{2}$\nবা, $\\frac{9}{2} < 3x < \\frac{11}{2}$\nবা, $\\frac{\\frac{9}{2}}{3} < \\frac{3x}{3} < \\frac{\\frac{11}{2}}{3}$\nবা, $\\frac{9}{6} < x < \\frac{11}{6}$[যেহেতু $x \\neq \\frac{10}{6}$]\nনির্ণেয় সমাধান : $\\frac{3}{2} < x < \\frac{11}{6},x \\neq \\frac{5}{3}$\nসমাধান সেট, $S = \\left\\{ x \\in R:\\frac{3}{2} < x < \\frac{11}{6},x \\neq \\frac{5}{3} \\right\\}$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0013",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "(i) $\\left| \\mathbf{2x + 3} \\right|\\mathbf{<}7$এবং (ii) $\\left| \\mathbf{2x + 3} \\right|\\mathbf{<}9$.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0013-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $\\left| a^{2} \\right| = a^{2}$; যেখানে $a \\in R$.২",
+     "modelAnswer": "এখানে, $a \\in R$\n$a \\geq 0$ হলে, $|a| = a$\nবা, $|a|^{2} = a^{2}$\n$a < 0$ হলে, $|a| = - a$\nবা, ${|a|}^{2} = {( - a)}^{2} = a^{2}$\nসুতরাং ${|a|}^{2} = a^{2}$. (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0013-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(i) এ বর্ণিত অসমতার সমাধান কর।",
+     "modelAnswer": "(i) এর অসমতা, $|2x + 3| < 7$\nবা, $- 7 < 2x + 3 < 7;|y| < a$ বা, $- a < y < a$\nবা, $- 7 + ( - 3) < 2x + 3 + ( - 3) < 7 + ( - 3)$\nবা, $- 10 < 2x < 4$\nবা, $- \\frac{10}{2} < \\frac{2x}{2} < \\frac{2x}{2} < \\frac{4}{2}$\nবা, $- 5 < x < 2$\nনির্ণেয় সমাধান : $- 5 < x < 2$."
+    },
+    {
+     "id": "hsc-hm2-01-cq-0013-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(ii) এ বর্ণিত অসমতাকে পরমমান ব্যতীত প্রকাশ কর এবং সংখ্যারেখায় দেখাও।",
+     "modelAnswer": "(ii) এর অসমতা, $|2x + 3| > 9$\n$(2x + 3)$ অঋণাত্মক হলে, $2x + 3 > 9$\nবা, $2x + 3 - 3 > 9 - 3$\nবা, $2x > 6$\nবা, $\\frac{2x}{2} > \\frac{6}{2}$\nবা, $x > 3$\nআবার, $(2x + 3)$ ঋণাত্মক হলে, $- (2x + 3) > 9$\nবা, $2x + 3 < - 9$\nবা, $2x + 3 - 3 < - 9 - 3$\nবা, $2x < - 12$\nবা, $\\frac{2x}{2} < - \\frac{12}{2}$\nবা, $x < - 6$\n⸫ পরমমান ব্যতীত প্রকাশিত আকার : $x < - 6$ অথবা, $x > 3$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0014",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "(i) সকল $\\mathbf{y \\in R}$ এবং a > 0 এবং\n(ii) $\\mathbf{|x - 2| \\leq 1}$এবং $\\mathbf{|x - 3| \\leq 1}$.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0014-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "মূলদ সংখ্যার সেট উল্লেখ কর।",
+     "modelAnswer": "যে সকল সংখ্যাকে $\\frac{p}{q}$ (যেখানে p ও q পূর্ণসংখ্যা এবং $q \\neq 0$ আকারে প্রকাশ করা যায়, যে সকল সংখ্যাকে মূলদ সংখ্যা বলে।\nমূলদসংখ্যার সেটকে Q দ্বারা প্রকাশ করা হয়।\nঅর্থাৎ $Q = \\{\\frac{p}{q}:p,q \\in Z$ এবং $q \\neq 0\\}$"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0014-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(i) এর জন্য দেখাও যে, $|y| < a \\Rightarrow - a < y < a.$",
+     "modelAnswer": "এখানে, সকল $y \\in R$ এবং $a > 0$\nপরম মানের সংজ্ঞানুসারে, $|y| = y;y \\geq 0 = - y;y < 0$\n⸫ $|y| < a$ বা, $y < a$ যখন $y < 0$\nবা, $y > - a$ বা, $- a < y$\n⸫ আমরা পাই, $|y| < a$ বা, $- a < y < a$. (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0014-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(ii) এর জন্য x এর মান নির্ণয় কর।",
+     "modelAnswer": "(ii) এর অসমতা,\n$|x - 2| \\leq 1$ এবং $|x - 3| \\leq 1$\nএখানে, $|x - 2| \\leq 1$\nবা, $- 1 \\leq x - 2 \\leq 1$[⸪$|y| < a$ বা, $- a < y < a$]\nবা, $- 1 + 2 \\leq x - 2 + 2 \\leq 1 + 2$\nবা, $1 \\leq x \\leq 3$\nএবং $|x - 3| \\leq 1$\nবা, $- 1 \\leq x - 3 \\leq 1$\nবা, $- 1 + 3 \\leq x - 3 + 3 \\leq 1 + 3$\nবা, $2 \\leq x \\leq 4$\nসুতরাং $2 \\leq x \\leq 3$\nনির্ণেয় মান : $x = \\lbrack 2,3\\rbrack$."
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0015",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "মনে কর, x ও y দুইটি বাস্তব সংখ্যা।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0015-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, $|x + y| \\leq |x| + |y|$.২",
+     "modelAnswer": "আমরা জানি, $|xy| \\geq xy;x,y \\in \\mathbb{R}$\nবা, $2|xy| \\geq 2xy$[2 দ্বারা গুণ করে]\nবা, $x^{2} + y^{2} + 2|xy| \\geq x^{2} + y^{2} + 2xy$[উভয়পক্ষে $x^{2} + y^{2}$ যোগ করে]\nবা, ${|x|}^{2} + 2|x||y| + {|y|}^{2} \\geq {(x + y)}^{2}$[⸪${|x|}^{2} = x^{2}$এবং ${|y|}^{2} = y^{2}$]\nবা, ${(|x| + |y|)}^{2} \\geq {|x + y|}^{2}$[⸪${|x + y|}^{2} = {(x + y)}^{2}$]\nবা, $|x| + |y| \\geq |x + y|$\nবা, $|x + y| \\leq |x| + |y|$. (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0015-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$|x - 1| < \\frac{1}{5}$ হলে, দেখাও যে, $\\left| x^{2} - 1 \\right| < \\frac{11}{25}.$",
+     "modelAnswer": "দেওয়া আছে, $|x - 1| < \\frac{1}{5}$....................(1)\nবা, $|x - 1| + 2 < \\frac{1}{5} + 2$\nবা, $|x + 1| < \\frac{11}{5}$.....................(2)\nসমীকরণ (1) ও (2) গুণ করে পাই,\n$|x - 1||x + 1| < \\frac{1}{5} \\times \\frac{11}{5}$\nবা, $\\left| x^{2} - 1 \\right| < \\frac{11}{25}$. (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0015-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\frac{x - 3}{x - 4} < \\frac{x - 2}{x - 1}$ অসমতাটির সমাধান সেট সংখ্যারেখায় দেখাও।",
+     "modelAnswer": "এখানে, $\\frac{x - 3}{x - 4} < \\frac{x - 2}{x - 1}$\nবা, $\\frac{x - 3}{x - 4} - \\frac{x - 2}{x - 1} < 0$\nবা, $\\frac{(x - 3)(x - 1) - (x - 2)(x - 4)}{(x - 1)(x - 4)} < 0$\nবা, $\\frac{x^{2} - 4x + 3 - \\left( x^{2} - 6x + 8 \\right)}{(x - 1)(x - 4)} < 0$\nবা, $\\frac{x^{2} - 4x + 3 - x^{2} + 6x - 8}{(x - 1)(x - 4)} < 0$\nবা, $\\frac{2x - 5}{(x - 1)(x - 4)} < 0$\nঅসমতাটি সত্য হবে যদি $(2x - 5)$, $(x - 1)$, $(x - 4)$ এর মধ্যে একটি ঋণাত্মক বা সবগুলোই ঋণাত্মক হয়।\n⸫ অসমতাটি সত্য হবে যদি $x < - 1$ অথবা $\\frac{5}{2} < x < 4$ হয়\n⸫ সমাধান সেট $S = \\{ x \\in R:x < - 1$ অথবা $\\frac{5}{2} < x < 4\\}$\nসংখ্যারেখায় সমাধান সেট :\nচিত্র",
+     "answerTables": [
+      {
+       "head": [
+        "শর্ত",
+        "$\\left( \\mathbf{x - 1} \\right)$",
+        "$\\left( \\mathbf{x - 4} \\right)$",
+        "$\\mathbf{(2x - 5)}$",
+        "$\\frac{\\mathbf{2x - 5}}{\\left( \\mathbf{x - 1} \\right)\\left( \\mathbf{x - 5} \\right)}$",
+        "সিদ্ধান্ত"
+       ],
+       "rows": [
+        [
+         "$x < - 1$",
+         "$-$",
+         "$-$",
+         "$-$",
+         "$-$",
+         "গ্রহণযোগ্য"
+        ],
+        [
+         "$- 1 < x < \\frac{5}{2}$",
+         "$+$",
+         "$-$",
+         "$-$",
+         "$+$",
+         "গ্রহণযোগ্য নয়"
+        ],
+        [
+         "$\\frac{5}{2} < x < 4$",
+         "$+$",
+         "$-$",
+         "$+$",
+         "$-$",
+         "গ্রহণযোগ্য"
+        ],
+        [
+         "$x > 4$",
+         "$+$",
+         "$+$",
+         "$+$",
+         "$+$",
+         "গ্রহণযোগ্য নয়"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0016",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{a,\\ b,\\ c,\\ d \\in R,\\ a + b = a + c\\ }$এবং $\\mathbf{d =}\\sqrt{\\mathbf{2}}$.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0016-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$- 2 < x < 6$ অসমতাকে পরমমান চিহ্ন ব্যবহার করে প্রকাশ কর।",
+     "modelAnswer": "এখানে, $- 2 < x < 6$\nবা, $- 2 + ( - 2) < x + ( - 2) < 6 + ( - 2)$\nবা, $- 4 < x - 2 < 4$\n⸫ $|x - 2| < 4$[⸪$- a < y < a$ বা, $|y| < a$]\n⸫ পরমমান চিহ্ন ব্যবহার করে প্রকাশিত আকার $|x - 2| < 4$."
+    },
+    {
+     "id": "hsc-hm2-01-cq-0016-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, b = c.",
+     "modelAnswer": "এখানে, $a,b,c \\in R$\n$a + b = a + c$\nবা, $(a + b) + ( - a) = (a + c) + ( - a)$\nবা, $a + ( - a) + b = a + ( - a) + c$\nবা, $0 + b = 0 + c$\n⸫ $b = c$. (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0016-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, d একটি অমূলদ সংখ্যা।",
+     "modelAnswer": "দেওয়া আছে, $d = \\sqrt{2}$\nআমরা জানি, কোনো পূর্ণসংখ্যার বর্গ 2 দ্বারা বিভাজ্য হবে যদি এবং কেবল যদি ঐ সংখ্যাটি নিজেই 2 দ্বারা বিভাজ্য হয়।\nধরি, $\\sqrt{2}$ একটি মূলদ সংখ্যাঅ\n⸫ $\\sqrt{2} = \\frac{p}{q}$, যেখানে p, q পরস্পর সহমৌলিক এবং $p,q \\in \\mathbb{Z,}q \\neq 0$\nবা, $p = \\sqrt{2}q$\nবা, $p^{2} = 2q^{2}$.............(1)\n$2q^{2}$, 2 দ্বারা বিভাজ্য বলে $p^{2}$ও 2 দ্বারা বিভাজ্য হবে ও p, 2 দ্বারা বিভাজ্য।\nধরি, $p = 2c$, যেখানে c পূর্ণসংখ্যা।\nবা, $p^{2} = 4c^{2}$\nবা, $2q^{2} = 4c^{2}$[(1) এর সাহায্যে]\nবা, $q^{2} = 3c^{2}$\n$2c^{2}$, 2 দ্বারা বিভাজ্য বলে $q^{2}$ ও 2 দ্বারা বিভাজ্য।\n⸫ $q$, 2 দ্বারা বিভাজ্য।\n⸫ p ও q এর একটি সাধারণ উৎপাদক 2, যা প্রস্তাবনা বিরোধী।\n⸫ $\\sqrt{2} \\neq \\frac{p}{q}$ অর্থাৎ $\\sqrt{2}$ মূলদ সংখ্যা নয়। ইহা অবশ্যই অমূলদ সংখ্যা।"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0017",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১ : $\\mathbf{3} > x > \\frac{\\mathbf{5}}{\\mathbf{3}}$\nদৃশ্যকল্প-২ : $\\mathbf{|5 - 3}\\mathbf{x| \\geq 4}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0017-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "যদি x কোন বাস্তব সংখ্যা হয়, তবে x এর পরমমানকে সংজ্ঞায়িত কর।",
+     "modelAnswer": "x যেকোনো বাস্তব সংখ্যা হলে x এর পরম মানকে $|x|$ দ্বারা সূচিত করা হয়\nএবং $|x| = \\left\\{ \\begin{array}{r} x;x < 0 \\\\ 0;x = 0 \\\\ - x;x < 0 \\end{array} \\right.$"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0017-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-১ কে পরমমানের সাহায্যে লিখ।",
+     "modelAnswer": "দৃশ্যকল্প-১ এ $- 3 < x < \\frac{5}{3}$\nবা, $- 3 + \\frac{2}{3} < x + \\frac{2}{3} < \\frac{5}{3} + \\frac{2}{3}$\nবা, $\\frac{- 9 + 2}{3} < x + \\frac{2}{3} < \\frac{5 + 2}{3}$\nবা, $\\frac{- 7}{3} < x + \\frac{2}{3} < \\frac{7}{3}$\nবা, $- 7 < 3x + 2 < 7$\n⸫ $|3x + 2| < 7$\n⸫ পরমমানের সাহায্যে প্রকাশিত আকার $|3x + 2| < 7$."
+    },
+    {
+     "id": "hsc-hm2-01-cq-0017-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-২ কে সমাধান কর এবং সমাধান সেট সংখ্যারেখায় দেখাও।",
+     "modelAnswer": "দৃশ্যকল্প-২ এ, $|5 - 3x| \\geq 4$\n$(5 - 3x)$ অঋণাত্মক হলে, $5 - 3x \\geq 4$\nবা, $5 - 3x + ( - 5) \\geq 4 + ( - 5)$\nবা, $- 3x \\geq - 1$\nবা, $x \\leq \\frac{1}{3}$\nআবার, $(5 - 3x)$ ঋণাত্মক হলে, $- (5 - 3x) \\geq 4$\nবা, $5 - 3x \\leq - 4$\nবা, $5 - 3x + ( - 5) \\leq - 4 + ( - 5)$\nবা, $- 3x \\leq - 9$\nবা, $x \\geq 3$\nনির্ণেয় সমাধান : $x \\leq \\frac{1}{3}$ অথবা $x \\geq 3$\nসমাধান সেট, $S = \\{ x \\in R:x \\leq \\frac{1}{3}$ অথবা $x \\geq 3\\}$\nসংখ্যারেখায় সমাধান সেট :\nচিত্র"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0018",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{= 3x + 2}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0018-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$x > y,\\ y > z$ হলে দেখাও যে, x > z.",
+     "modelAnswer": "এখানে, $x > y$\nবা, $x - y > y - y$\nবা, $x - y > 0$\nএবং $y > z$\nবা, $y - z > z - z$\nবা, $y - z > 0$\nঅর্থাৎ, $x - y + y - z > 0$\nবা, $x - z > 0$\nবা, $x - z + z > 0 + z$\n⸫ $x > z$. (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0018-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\frac{1}{|f(x)|} > 8$ হলে সমাধান সেট সংখ্যারেখায় দেখাও।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = 3x + 2$\nএখানে, $\\frac{1}{\\left| f(x) \\right|} > 8$\nবা, $\\frac{1}{|3x + 2|} > 8;3x + 2 \\neq 0$ বা, $x \\neq - \\frac{2}{3}$\nবা, $|3x + 2| < \\frac{1}{8}$\nবা, $- \\frac{1}{8} < 3x + 2 < \\frac{1}{8}$; $|y| < a$ বা, $- a < y < a$\nবা, $- \\frac{1}{8} + ( - 2) < 3x + 2 + ( - 2) < \\frac{1}{8} + ( - 2)$\nবা, $\\frac{- 1 - 16}{8} < 3x < \\frac{1 - 16}{8}$\nবা, $\\frac{- 17}{8} < 3x < \\frac{- 15}{8}$\nবা, $\\frac{- 17}{8.3} < \\frac{3x}{3} < \\frac{- 15}{8.3}$\nবা, $\\frac{- 17}{24} < x < \\frac{- 5}{8}$\nনির্ণেয় সমাধান : $\\frac{- 17}{24} < x < \\frac{- 5}{8}$, $x \\neq \\frac{- 2}{3}$\nসমাধান সেট, $S = \\{ x \\in R:\\frac{- 17}{24} < x < \\frac{- 5}{8}$, $x \\neq \\frac{- 2}{3}\\}$"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0018-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f(x)f(2x - 1) \\geq 0$ এর সমাধান সেট সংখ্যারেখায় দেখাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0019",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{a,\\ b,\\ c\\  \\in R}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0019-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, a.0 = 0",
+     "modelAnswer": "এখানে, $x \\in R$\nযেহেতু $1 \\in R$ সেহেতু $1 + 0 = 1$\nবা, $a.(1 + 0) = a.1$\nবা, $a.1 + a.0 = a.1$\nবা, $a + a.0 = a$\nবা, $- a + a + a.0 = - a + a$\nবা, $( - a + a) + a.0 = - a + a$\nবা, $0 + a.0 = 0$\n⸫ $a.0 = 0$. (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0019-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, $|a + b| \\leq |a| + |b|.$",
+     "modelAnswer": "আমরা জানি, $|ab| \\geq ab;a,b \\in \\mathbb{R}$\nবা, $2|ab| \\geq 2ab$[2 দ্বারা গুণ করে]\nবা, $a^{2} + b^{2} + 2|ab| \\geq a^{2} + b^{2} + 2ab$[উভয়পক্ষে $a^{2} + b^{2}$ যোগ করে]\nবা, ${|a|}^{2} + 2|a||b| + {|b|}^{2} \\geq {(a + b)}^{2}$[⸪${|a|}^{2} = a^{2}$এবং ${|b|}^{2} = b^{2}$]\nবা, ${(|a| + |b|)}^{2} \\geq {|a + b|}^{2}$[⸪${|a + b|}^{2} = {(a + b)}^{2}$]\nবা, $|a| + |b| \\geq |a + b|$\n⸫ $|a + b| \\leq |a| + |b|$ (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0019-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$|a - 1| \\leq \\frac{1}{2}$ হলে, প্রমাণ কর যে, $|a^{2} - 1| \\leq \\frac{5}{4}$.৪",
+     "modelAnswer": "প্রদত্ত অসমতা,\n$|a - 1| \\leq \\frac{1}{2}$..............(i)\nবা, $|a - 1| + 2 \\leq \\frac{1}{2} + 2$\nবা, $|a + 1| \\leq \\frac{5}{2}$[⸪$|a + b| \\leq |a| + |b|$]..............(ii)\n(i) নং এবং (ii) নং গুণ করে পাই,\n$|a + 1||x + 1| \\leq \\frac{5}{4}$\nবা, $|a^{2} - 1| \\leq \\frac{5}{4}$[⸪ $|ab| = |a|.|b|$]\n⸫ $|a^{2} - 1| \\leq \\frac{5}{4}$. (প্রমাণিত)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0020",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "(i) Q⸍=$\\sqrt{\\mathbf{5}}$এবং (ii) P = 2x – 3.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0020-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $( - a)( - b) = ab.$",
+     "modelAnswer": "আমরা জানি,\n$(xy)z = x(yz)$\n$x = - 1,\\ y = a$ এবং $z = - b$\n⸫ $( - 1.a)( - b) = - 1(a. - b)$\nবা, $( - a)( - b) = - 1( - ab) - 1(ab) = ab$.\n⸫ $( - a)( - b) = ab$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0020-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, Q⸍ অমূলদ সংখ্যা।",
+     "modelAnswer": "দেওয়া আছে, Q⸍ = $\\sqrt{5}$\nআমরা জানি, কোনো পূর্ণসংখ্যার বর্গ 5 দ্বারা বিভাজ্য হবে যদি এবং কেবল যদি ঐ সংখ্যাটি নিজেই 5 দ্বারা বিভাজ্য হয়।\nধরি, $\\sqrt{5}$ একটি মূলদ সংখ্যা।\n⸫ $\\sqrt{5} = \\frac{p}{q}$, যেখানে p, q পরস্পর সহমৌলিক এবং p, q $\\mathbb{\\in Z}$, q$\\neq 0$\nবা, $p = \\sqrt{5}q$\nবা, $p^{2} = 5q^{2}$..........(1)\n$5q^{2}$, 5 দ্বারা বিভাজ্য বলে $p^{2}$ ও 5 দ্বারা বিভাজ্য হবে ও p, 5 দ্বারা বিভাজ্য।\nধরি, $p = 5c$, যেখানে c পূর্ণসংখ্যা।\nবা, $p^{2} = = 25c^{2}$\nবা, $5q^{2} = 25c^{2}$[(1) এর সাহায্যে]\nবা,$q^{2} = 5c^{2}$\n$5c^{2}$, 5 দ্বারা বিভাজ্য বলে $q^{2}$ ও 5 দ্বারা বিভাজ্য।\n⸫ q, 5 দ্বারা বিভাজ্য।\n⸫ p ও q এর একটি সাধারণ উৎপাদক 5, যা প্রস্তাবনা বিরোধী।\n⸫ $\\sqrt{5} \\neq \\frac{p}{q}$অর্থাৎ $\\sqrt{5}$ মূলদ সংখ্যা নয়। ইহা অবশ্যই অমূলদ সংখ্যা। (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0020-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "[P] < 5 হলে সমাধান সেট নির্ণয় কর।",
+     "modelAnswer": "$|P| < 5$\nবা, $|2x - 3| < 5$\nবা, $- 5 < 2x - 3 < 5$\nবা, $- 5 + 3 < 2x - 3 + 3 < 5 + 3$\nবা, $- 2 < 2x < 8$\nবা, $- 1 < x < 4$[2 দ্বারা ভাগ করে]\n⸫ $- 1 < x < 4$\nনির্ণেয় সমাধান সেট, $S = \\{ x \\in R: - 1 < x < 4\\}$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0021",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{a = |4x - 5|}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0021-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "x = 2 হলে, a এর মান কত হবে?",
+     "modelAnswer": "দেওয়া আছে, $a = |4x - 5|$\n$x = 2$ হলে, $a = |4.2 - 5| = |8 - 5| = |3| = 3$\n⸫ $x = 2$ হলে a এর মান 3 হবে।"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0021-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "a < 3 অসমতাটি সমাধান কর।",
+     "modelAnswer": "দেওয়া আছে, $a = |4x - 5|$\nএখানে, $a < 3$\nবা, $|4x - 5| < 3$\nবা, $- 3 < 4x - 5 < 3$[⸪ $|y| < a$বা, $- a < y < a$]\nবা, $- 3 + 5 < 4x - 5 + 5 < 3 + 5$[প্রত্যেক স্থানে 5 যোগ করে]\nবা, $2 < 4x < 8$\nবা, $\\frac{1}{2} < x < 2$[4 দ্বারা ভাগ করে]\nনির্ণেয় সমাধান : $\\frac{1}{2} < x < 2$."
+    },
+    {
+     "id": "hsc-hm2-01-cq-0021-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "11 < a < 19 এর সমাধান সেট নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $a = |4x - 5|$\nএখানে, $11 < a < 19$\nবা, $11 < |4x - 5| < 19$\nবা, $11 + 5 < 4x - 5 + 5 < 19 + 5$[প্রত্যেকস্থানে 5 যোগ করে]\nবা, $16 < 4x < 24$\nবা, $4 < x < 6$[4 দ্বারা ভাগ করে]\nআবার, $11 < - (4x - 5) < 19$\nবা, $- 11 > 4x - 5 > - 19$\nবা, $- 11 + 5 > 4x - 5 + 5 > - 19 + 5$[প্রত্যেকস্থানে 5 যোগ করে]\nবা, $- 6 > 4x > - 14$\nবা, $- \\frac{3}{2} > x > - \\frac{7}{2}$ বা, $- \\frac{7}{2} < x < - \\frac{3}{2}$\nনির্ণেয় সমাধান : $- \\frac{7}{2} < x < - \\frac{3}{2}$ অথবা $4 < x < 6$\nসমাধান সেট, $S = \\{ x \\in R: - \\frac{7}{2} < x < - \\frac{3}{2}$ অথবা $4 < x < 6$}"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0022",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{= x + 1}$ এবং $\\mathbf{g}\\left( \\mathbf{x} \\right)\\mathbf{= x - 1.}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0022-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$- 1 < 2x - 3 < 5$ অসমতাটিকে পরমমান চিহ্নের সাহায্যে লিখ।",
+     "modelAnswer": "প্রদত্ত অসমতা, $- 1 < 2x - 3 < 5$\nপ্রান্তীয় রাশিদ্বয়ের গাণিতিক গড়ের ঋণাত্মক মান = $- \\frac{- 1 + 5}{2}$\n= $- \\frac{4}{2} = - 2$\nঅসমতা চিহ্নের প্রত্যেক পাশে $- 2$ যোগ করে পাই,\n$- 1 + ( - 2) < 2x - 3 + ( - 2) < 5 + ( - 2)$\nবা, $- 3 < 2x - 5 < 3$\nবা, $|2x - 5| < 3$[⸪ $- a < y < a$বা, $|y| < a$]\n⸫ পরমমানের সাহাযেঃ্য প্রকাশিত আকার : $|2x - 5| < 3$."
+    },
+    {
+     "id": "hsc-hm2-01-cq-0022-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\left| g(x) \\right| < \\frac{1}{9}$ হলে, দেখাও যে $\\left| x^{2} - 1 \\right| < \\frac{19}{81}$",
+     "modelAnswer": "দেওয়া আছে, $g(x) = x - 1$\nএখানে, $\\left| g(x) \\right| < \\frac{1}{9}$\nবা, $|x - 1| < \\frac{1}{9}$..............(1)\nবা, $|x - 1| + |2| < \\frac{1}{9}|2|$\nবা, $|x - 1 + 2| \\leq |x - 1| + |2| < \\frac{1}{9} + 2$[⸪ $|a + b| \\leq |a| + |b|$]\nবা, $|x + 1| < \\frac{1 + 18}{9}$\nবা, $|x + 1| < \\frac{19}{9}$.............(2)\n(1)নং ও (2)নং সমীকরণ গুণ করে,\n$|x - 1||x + 1| < \\frac{1}{9}.\\frac{19}{9}$\nবা, $\\left| (x - 1)(x + 1) \\right| < \\frac{19}{81}$\n⸫ $\\left| x^{2} - 1 \\right| < \\frac{19}{81}$. (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0022-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$g(x) + f(2y - 8) \\geq 0$ এবং $f(x) + g(y) \\leq 5$ অসমতাদ্বয়ের সমাধান সেটের লেখচিত্র আঁক।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = x + 1$\n⸫ $f(2y - 8) = 2y - 8 + 1 = 2y - 7$\nএবং $g(x) = x - 1$\n⸫ $g(y) = y - 1$\nতাহলে, প্রদত্ত অসমতাদ্বয়,\n$g(x) + f(2y - 8) \\geq 0$\nবা, $x - 1 + 2y - 7 \\geq 0$\n⸫ $x + 2y - 8 \\geq 0$\nএবং $f(x) + g(y) \\geq 5$\nবা, $x + 1 + y - 1 \\leq 5$\n⸫ $x + y - 5 \\leq 0$\nঅসমতাদ্বয়কে রৈখিক সমতায় প্রকাশ করে পাই,\n$x + 2y - 8 = 0$\nবা, $x + 2y = 8$\nবা, $\\frac{x}{8} + \\frac{2y}{8} = 1$\n⸫ $\\frac{x}{8} + \\frac{y}{4} = 1$\nঅর্থাৎ $A(8,0)$ এবং $B(0,4)$\nএবং $x + y - 5 = 0$\nবা, $x + y = 5$\nবা, $\\frac{x}{5} + \\frac{y}{5} = 1$\nঅর্থাৎ, $C(5,0);D(0,5)$\n[[img:data/media/hsc-hm2/ch01-image6.png]]\nএখন, ছক কাগজের x ও y অক্ষ বরাবর ক্ষুদ্রতম 3 বর্গের বাহুর দৈর্ঘ্য = 1 একক ধরে $x + 2y = 8$এবং $x + y = 5$ এর লেখ রেখা আঁকি।\nমূলবিন্দু $(0,0)$ তে $x + 2y - 8$ এর মান $- 8$যা ঋণাত্মক।\nলেখ রেখার যে পাশে মূল বিন্দু আছে তার বিপরীত পাশের সকল বিন্দুর জন্য $x + 2y - 8 \\geq 0$ ছক কাগজে টেনে এর সমাধান সেট (যার মধ্যে রেখাচিত্র অন্তর্ভুক্ত) চিত্রিত করি।\nআবার, মূলবিন্দু $(0,0)$ তে $x + y - 5$ এর মান $- 5$ যা ঋণাত্মক।\nসুতরাং $x + y - 5 = 0$ রেখার যে পাশে মূল বিন্দু আছে সে পাশের সকল বিন্দুর জন্য $x + y - 5 \\leq 0$। ছক কাগজে দাগ টেনে এর সমাধান সেট (যার মধ্যে রেখাটি অন্তর্ভুক্ত) চিত্রিত করি।\nঅতএব, অসমতা দুইটির ছেদ অংশই (যার মধ্যে দুইটি রেখাই অবস্থিত) অসমতা দুইটির সমাধান সেটের লেখচিত্র।"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0023",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "(i) $\\mathbf{S = \\{ x \\in R\\ :5}\\mathbf{x}^{\\mathbf{2}}\\mathbf{- 16x + 3 \\leq 0\\}}$\n(ii) $\\frac{\\mathbf{x + 2}}{\\mathbf{x - 1}}\\mathbf{<}\\frac{\\mathbf{x - 3}}{\\mathbf{x - 6}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0023-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "মূলদ এবং অমূলদ সংখ্যার সংজ্ঞা দাও।",
+     "modelAnswer": "মূলদ সংখ্যা : যে সকল সংখ্যাকে $\\frac{p}{q}$ (p ও q পূর্ণসংখ্যা এবং $q \\neq 0$ আকারে প্রকাশ করা যায়, সে সকল সংখ্যাকে মূলদ সংখ্যা বলে।\nঅমূলদ সংখ্যা : যে সকল সংখ্যাকে $\\frac{p}{q}$ (p ও q পূর্ণসংখ্যা এবং $q \\neq 0$ আকারে প্রকাশ করা যায় না, সে সকল সংখ্যাকে অমূলদ সংখ্যা বলে।"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0023-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(i) এর সুপ্রিমাম এবং ইনফিমাম নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে,\n(i) নং $S = \\left\\{ x \\in \\mathbb{R:}5x^{2} - 16x + 3 \\leq 0 \\right\\}$\n$= \\left\\{ x \\in \\mathbb{R:}5x^{2} - x - 15x + 3 \\leq 0 \\right\\}$\n$= \\left\\{ x \\in \\mathbb{R:}x(5x - 1) - 3(5x - 1) \\leq 0 \\right\\}$\n$= \\left\\{ x \\in \\mathbb{R:(}5x - 1)(x - 3) \\leq 0 \\right\\}$\nএখন,\n⸫ (i) এর সুপ্রিমাম = 3 এবং ইনফিমাম = $\\frac{1}{5}$",
+     "answerTables": [
+      {
+       "head": [
+        "",
+        "$5x - 1$",
+        "$x - 3$",
+        "মন্তব্য"
+       ],
+       "rows": [
+        [
+         "$x > \\frac{1}{5}$",
+         "$+$",
+         "$-$",
+         "গ্রহণযোগ্য"
+        ],
+        [
+         "$x > 3$",
+         "$+$",
+         "$+$",
+         "গ্রহণযোগ্য নয়"
+        ],
+        [
+         "$x < \\frac{1}{5}$",
+         "$-$",
+         "$-$",
+         "গ্রহণযোগ্য নয়"
+        ],
+        [
+         "$x < 3$",
+         "$+$",
+         "$-$",
+         "গ্রহণযোগ্য"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "hsc-hm2-01-cq-0023-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(ii)এর সমাধান কর এবং সমাধান সেট সংখ্যারেখায় দেখাও।",
+     "modelAnswer": "(ii) নং থেকে $\\frac{x + 2}{x - 1} < \\frac{x - 3}{x - 6}$\nবা, $\\frac{x + 2}{x - 1} < \\frac{x - 3}{x - 6} < 0$\nবা, $\\frac{\\left( x^{2} - 4x - 12 \\right) - \\left( x^{2} - 4x + 3 \\right)}{(x - 1)(x - 6)} < 0$\nবা, $\\frac{x^{2} - 4x - 12 - x^{2} + 4x - 3}{(x - 1)(x - 6)} < 0$\nবা, $\\frac{- 15}{(x - 1)(x - 6)} < 0$\nবা, $\\frac{15}{(x - 1)(x - 6)} < 0$\nএখানে, $15 > 0$\nঅসমতাটি সত্য হবে যদি $(x - 1)$ ও $(x - 6)$ এর উভয়ই ধনাত্মক অথবা উভয়ই ঋণাত্মক হয়।\n⸫ অসমতাটি সত্য হবে যদি $x < 1$ অথবা $x > 6$ হয়\nনির্ণেয় সমাধান : $x < 1$ অথবা $x > 6$\nসমাধান সেট, $S = \\{ x \\in R:x < 1$ অথবা $x > 6\\}$",
+     "answerTables": [
+      {
+       "head": [
+        "শর্ত",
+        "$x - 1$",
+        "$x - 6$",
+        "$\\frac{5}{(x - 1)(x - 6)}$",
+        "সিদ্ধান্ত"
+       ],
+       "rows": [
+        [
+         "$x < 1$",
+         "$-$",
+         "$-$",
+         "$+$",
+         "গ্রহণযোগ্য"
+        ],
+        [
+         "$1 < x < 6$",
+         "$+$",
+         "$-$",
+         "$-$",
+         "গ্রহণযোগ্য নয়"
+        ],
+        [
+         "$x > 6$",
+         "$+$",
+         "$+$",
+         "$+$",
+         "গ্রহণযোগ্য"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0024",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "সফল ও সুজা দুই বন্ধু মিলে একটি ব্যবসা শুরু করল। তারা সিদ্ধান্ত নিল যে, প্রত্যেকে লাভের 0-5 অংশ পাবে এবং x = 5 একটি সমীকরণ।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0024-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে বর্ণিত লাভের অংশ মূলদ না অমূলদ ব্যাখ্যা কর।",
+     "modelAnswer": "প্রদত্ত লাভের অংশ $= 0.5 = \\frac{5}{10} = \\frac{1}{2}$; যা একটি মূলদ সংখ্যা।\n⸫ প্রদত্ত লাভের অংশ একটি মূলদ সংখ্যা।"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0024-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\sqrt{x}$ কোন ধরনের সংখ্যা? তোমার উত্তরের সপক্ষে যুক্তি দ্বারা প্রমাণ কর।",
+     "modelAnswer": "দেওয়া আছে,\n$x = 5$\n⸫ $\\sqrt{x} = \\sqrt{5}$\nআমরা জানি, কোনো পূর্ণসংখ্যার বর্গ 5 দ্বারা বিভাজ্য হবে যদি এবং কেবল যদি ঐ সংখ্যাটি নিজেই 5দ্বারা বিভাজ্য হয়।\nধরি, $\\sqrt{5}$ একটি মূলদ সংখ্যা।\n⸫ $\\sqrt{5} = \\frac{p}{q}$, যেখানে p,q পরস্পর সহমৌলিক এবং $p,q \\in \\mathbb{Z,}q \\neq 0$\nবা, $p = \\sqrt{5}q$\nবা, $p^{2} = 5q^{2}$............(1)\n$5q^{2}$, 5 দ্বারা বিভাজ্য বলে $p^{2}$ও 5 দ্বারা বিভাজ্য হবে ও p, 5 দ্বারা বিভাজ্য।\nধরি, $p = 5c$, যেখানে c পূর্ণসংখ্যা।\nবা, $p^{2} = 5c^{2}$\nবা, $5q^{2} = 25c^{2}$[(1) এর সাহায্যে]\nবা, $q^{2} = 5c^{2}$\n$5c^{2}$, 5 দ্বারা বিভাজ্য বলে $q^{2}$ ও 5 দ্বারা বিভাজ্য।\n⸫ q, 5 দ্বারা বিভাজ্য।\n⸫ p ও q এর একটি সাধারণ উৎপাদক 5, যা প্রস্তাবনা বিরোধী।\n⸫ $\\sqrt{5} \\neq \\frac{p}{q}$ অর্থাৎ $\\sqrt{5}$ মূলদ সংখ্যা নয়। ইহা অবশ্যই অমূলদ সংখ্যা।"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0024-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "সফলের মূলধনের দ্বিগুণের সাথে সুজার মূলধনের 5 গুণ যোগ করলে অনূর্ধ 20 হয়। প্রাপ্ত অসমতাটির সম্ভাব্য সমাধান অঞ্চল লেখচিত্রে দেখাও।",
+     "modelAnswer": "মনে করি, সফলের মূলধন = x টাকা এবং সুজার মূলধন =y টাকা\nশর্তমতে, $2x + 5y \\leq 20$\nঅসমতাটিকে রৈখিক সমতা আকারে প্রকাশ করে পাই,\n$2x + 5y = 20$\nবা, $5y = 20 - 2x$\nবা, $y = \\frac{20 - 2x}{5}$\nx এর বিভিন্ন মানের জন্য y এর সংশ্লিষ্ট মান নির্ণয় করি :\n[[img:data/media/hsc-hm2/ch01-image7.png]]\nছক কাগজে X- অক্ষ বরাবর ক্ষুদ্রতম 3 বর্গের বাহুর দৈর্ঘ্য = 1 একক এবং Y-অক্ষ বরাবর ক্ষুদ্রতম 5 বর্গের বাহুর দৈর্ঘ্য = 1 একক ধরে $(1,3.6),(3,2.8),(5,2),(7,1.2)$ ও $(9,0.4)$ বিন্দুগুলো স্থাপন করে $2x + 5y = 20$ সমীকরণের লেখচিত্র আঁকি।\nমূলবিন্দুতে $2.0 + 5.0 - 20 = - 20$; যা ঋণাত্মক।\nসুতরাং $2x + 5y = 20$ এর লেখরেখার যে পাশে মূলবিন্দু অবস্থিত সে পাশের সকল বিন্দুর জন্য $2x + 5y - 20 \\leq 0$\nছক কাগজে দাগ টেনে এর সমাধান সেট (যার মধ্যে রেখাটি অন্তর্ভুক্ত) চিহ্নিত করি।\nচিত্রে গাঢ়ভাবে চিহ্নিত অংশই অসমতাটির সম্ভাব্য সমাধান অঞ্চল।",
+     "answerTables": [
+      {
+       "head": [
+        "x",
+        "1",
+        "3",
+        "5",
+        "7",
+        "9"
+       ],
+       "rows": [
+        [
+         "y",
+         "3.6",
+         "2.8",
+         "2",
+         "1.2",
+         "0.4"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0025",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{P =}\\left| \\mathbf{x - 2} \\right|\\mathbf{,\\ }\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{= x}$ এবং $\\mathbf{g}\\left( \\mathbf{x} \\right)\\mathbf{= 3x + 2}$.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0025-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$- 6 \\leq \\frac{5x}{2} + 1 \\leq 0$ কে পরমমান চিহ্নের সাহায্যে প্রকাশ কর।",
+     "modelAnswer": "এখানে, $- 6 \\leq \\frac{5x}{2} + 1 \\leq 0$\nবা, $- 6 + 3 \\leq \\frac{5x}{2} + 1 + 3 \\leq 0 + 3$[3 যোগ করে]\nবা, $- 3 \\leq \\frac{5x}{2} + 4 \\leq 3$\nবা, $- 3 \\leq \\frac{5x + 8}{2} \\leq 3$\nবা, $- 6 \\leq 5x + 8 \\leq 6$\n⸫ $|5x + 8| \\leq 6$."
+    },
+    {
+     "id": "hsc-hm2-01-cq-0025-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$P < \\frac{1}{5}$ হলে দেখাও যে, $\\left| x^{2} - 4 \\right| < \\frac{21}{25}$.৪",
+     "modelAnswer": "দেওয়া আছে, $P = |x - 2|$ এবং $P < \\frac{1}{5}$\nবা, $|x - 2| < \\frac{1}{5}$[⸪$P = |x - 2|$]\nবা, $- \\frac{1}{5} < x - 2 < \\frac{1}{5}$\nবা, $- \\frac{1}{5} + 2 < x - 2 + 2 < \\frac{1}{5} + 2$\nবা, $\\frac{- 1 + 10}{5} < x < \\frac{1 + 10}{5}$\nবা, $\\frac{9}{5} < x < \\frac{11}{5}$\nবা, $\\frac{81}{25} < x^{2} < \\frac{121}{25}$\nবা, $\\frac{81}{25} - 4 < x^{2} - 4 < \\frac{121}{25} - 4$\nবা, $\\frac{81 - 100}{25} < x^{2} - 4 < \\frac{121 - 100}{25}$\nবা, $\\frac{- 19}{25} < x^{2} - 4 < \\frac{21}{25}$\nবা, $\\frac{- 21}{25} < \\frac{- 19}{25} < x^{2} - 4 < \\frac{21}{25}$\nবা, $\\frac{- 21}{25} < x^{2} - 4 < \\frac{21}{25}$\n⸫ $\\left| x^{2} - 4 \\right| < \\frac{21}{25}$. (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0025-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "সমাধান কর এবং সংখ্যারেখায় দেখাও : $f(x)g(x) \\leq 1$.৪",
+     "modelAnswer": "দেওয়া আছে,\n$f(x) = x$ এবং $g(x) = 3x + 2$\nএখানে, $f(x)g(x) \\leq 1$\nবা, $x(3x + 2) \\leq 1$\nবা, $3x^{2} + 2x - 1 \\leq 0$\nবা, $3x^{2} + 3x - x - 1 \\leq 0$\nবা, $3x(x + 1) - 1(x + 1) \\leq 0$\nবা, $(x + 1)(3x - 1) \\leq 0$............(i)\n(i)নং অসমতাটি সত্য হবে যদি এবং কেবল যদি $(x + 1)$এবং $(3x - 1)$ এর একটি চিহ্ন ধনাত্মক এবং অপরটির চিহ্ন ঋণাত্মক হয়।\n(i)নং অসমতাটি সত্য হবে যদি এবং কেবল যদি $- 1 \\leq x \\leq \\frac{1}{3}$ হয়।\nনির্ণেয় সমাধান সেট : $\\{ x \\in \\mathbb{R\\ :\\  -}1 \\leq x \\leq \\frac{1}{3}\\}$\nসংখ্যারেখায় সমাধান সেট :\nচিত্র",
+     "answerTables": [
+      {
+       "head": [
+        "শর্ত",
+        "$\\left( \\mathbf{x + 1} \\right)$ এর চিহ্ন",
+        "$\\mathbf{3x - 1}$ এর চিহ্ন"
+       ],
+       "rows": [
+        [
+         "$x < - 1$",
+         "$-$",
+         "$-$"
+        ],
+        [
+         "$- 1 < x < \\frac{1}{3}$",
+         "$+$",
+         "$-$"
+        ],
+        [
+         "$x > \\frac{1}{3}$",
+         "$+$",
+         "$+$"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0026",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "(i) $\\frac{\\mathbf{x}}{\\mathbf{x}^{\\mathbf{2}}\\mathbf{+ 1}}\\mathbf{<}\\frac{\\mathbf{1}}{\\mathbf{x + 1}}$ (ii) $\\left| \\mathbf{x - 1} \\right|\\mathbf{<}\\frac{\\mathbf{1}}{\\mathbf{10}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0026-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$4 < x < 10$ অসমতাকে পরমমান চিহ্ন দ্বারা প্রকাশ কর।",
+     "modelAnswer": "এখানে, $4 < x < 10$\nবা, $4 - 7 < x - 7 < 10 - 7\\left\\lbrack \\frac{4 + 10}{2} = 7 \\right\\rbrack$\nবা, $- 3 < x - 7 < 3$\n⸫ $|x - 7| < 3$\n⸫ পরমমানের সাহায্যে প্রকাশিত আকার $|x - 7| < 3$."
+    },
+    {
+     "id": "hsc-hm2-01-cq-0026-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(i) নং সমাধান কর এবং সমাধান সেট সংখ্যারেখায় দেখাও।",
+     "modelAnswer": "$\\frac{x}{x^{2} + 1} < \\frac{1}{x + 1}$\nবা, $\\frac{x}{x^{2} + 1} - \\frac{1}{x + 1} < 0$\nবা, $\\frac{x(x + 1) - \\left( x^{2} + 1 \\right)}{\\left( x^{2} + 1 \\right)(x + 1)} < 0$\nবা, $\\frac{x^{2} + x - x^{2} - 1}{\\left( x^{2} + 1 \\right)(x + 1)} < 0$\nবা, $\\frac{x - 1}{\\left( x^{2} + 1 \\right)(x + 1)} < 0$.................(1)\nযেহেতু $\\left( x^{2} + 1 \\right)$ সর্বদা ধনাত্মক সেহেতু (1) নং অসমতাটি সত্য হবে যদি এবং কেবল যদি ($x - 1$) এবং $(x + 1)$ এর একটি ধনাত্মক ও একটি ঋণাত্মক হয়।\n⸫(1) নং সত্য যদি $- 1 < x < 1$ হয়।\nনির্ণেয় সমাধান সেট $\\left\\{ x \\in \\mathbb{R: -}1 < x < 1 \\right\\}$\nসংখ্যারেখায় সমাধান সেট :\nচিত্র",
+     "answerTables": [
+      {
+       "head": [
+        "শর্ত",
+        "($\\mathbf{x - 1}$) এর চিহ্ন",
+        "$\\left( \\mathbf{x + 1} \\right)$এর চিহ্ন"
+       ],
+       "rows": [
+        [
+         "$x < - 1$",
+         "$-$",
+         "$-$"
+        ],
+        [
+         "$- 1 < x < 1$",
+         "$-$",
+         "$+$"
+        ],
+        [
+         "$x > 1$",
+         "$+$",
+         "$+$"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "hsc-hm2-01-cq-0026-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "( ii) নং এর আলোকে দেখাও যে, $\\left| x^{2} - 1 \\right| < \\frac{21}{100}$.৪",
+     "modelAnswer": "এখানে, $|x - 1| < \\frac{1}{10}$\nবা, $- \\frac{1}{10} < x - 1 < \\frac{1}{10}$\nবা, $- \\frac{1}{10} + 1 < x < \\frac{1}{10} + 1$[1 যোগ করে]\nবা, $\\frac{9}{10} < x < \\frac{11}{10}$\nবা, $\\frac{81}{100} < x^{2} < \\frac{121}{100}$[বর্গ করে]\nবা, $\\frac{81}{100} < x^{2} < \\frac{121}{100} - 1$[(-1) যোগ করে]\nবা, $\\frac{- 19}{100} < x^{2} - 1 < \\frac{21}{100}$\nবা, $\\frac{- 21}{100} < x^{2} - 1 < \\frac{21}{100}\\left\\lbrack ⸫ - \\frac{21}{100} < - \\frac{19}{100} \\right\\rbrack$\n⸫ $\\left| x^{2} - 1 \\right| < \\frac{21}{100}$[$⸪ - a < x < a \\Rightarrow |x| < a$] (দেখানো হলো)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0027",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{= x - 1,\\ g}\\left( \\mathbf{x} \\right)\\mathbf{= 2x + 3}$ দুইটি ফাংশন।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0027-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$a,b \\in \\mathbb{R}$ হলে প্রমাণ কর $||a| - |b|| \\leq |a - b|$.২",
+     "modelAnswer": "এখানে, $|a| = \\left| (a - b) + b \\right| \\leq |a - b| + |b|$\nবা, $|a| - |b| \\leq |a - b|$\nবা, $|a - b| \\geq |a| - |b|$..............(1)\nআবার, $|b| = \\left| (b - a) + a \\right| \\leq |b - a| + |a| = |a - b| + |a|$[$⸪|b - a| = \\left| - (a - b) \\right| = |a - b|$]\nবা, $|a - b| \\geq |b| - |a|$\nবা, $|a - b| \\geq - (|a| - |b|)$\nবা, $- |a - b| \\leq |a| - |b|$..............(2)\n(1) ও (2) নং হতে পাই,\n$- |a - b| \\leq |a| - |b| \\leq |a - b|$\nবা, $\\left| |a| - |b| \\right| \\leq |a - b|$\n⸫ $||a| - |b|| \\leq |a - b|$. (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0027-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\left| f(a) - 4 \\right| < \\frac{1}{2}$ হলে দেখাও যে, $\\left| 8a^{3} + 29 \\right| < 1360$.৪",
+     "modelAnswer": "দেওয়া আছে,\n$f(x) = x - 1$\n⸫ $f(a) = a - 1$\nশর্তমতে, $\\left| f(a) - 4 \\right| < \\frac{1}{2}$\nবা, $|a - 1 - 4| < \\frac{1}{2}$\nবা, $|a - 5| < \\frac{1}{2}$\nবা, $- \\frac{1}{2} < a - 5 < \\frac{1}{2}$\nবা, $- \\frac{1}{2} + 5 < a - 5 + 5 < \\frac{1}{2} + 5$[প্রত্যেক পক্ষে 5 যোগ করে]\nবা, $\\frac{- 1 + 10}{2} < a < \\frac{1 + 10}{2}$\nবা, $\\frac{9}{2} < a < \\frac{11}{2}$\nবা, $\\left( \\frac{9}{2} \\right)^{3} < a^{3} < \\left( \\frac{11}{2} \\right)^{3}$\nবা, $\\frac{729}{8} < a^{3} < \\frac{1331}{8}$\nবা, $729 < 8a^{3} < 1331$[প্রত্যেক পক্ষকে 8 দ্বারা গুণ করে]\nবা, $729 + 29 < 8a^{3} + 29 < 1331 + 29$[প্রত্যেক পক্ষে 29 যোগ করে]\nবা, $758 < 8a^{3} + 29 < 1360$\nবা, $- 1360 < 758 < 8a^{3} + 29 < 1360$\n⸫ $\\left| 8a^{3} + 29 \\right| < 1360$. (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0027-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\left| g(x) \\right| < |f(x)|$ অসমতাটিকে সমাধান করে সমাধান সেট সংখ্যারেখায় দেখাও।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = x - 1$\nএবং$g(x) = 2x + 3$\nপ্রদত্ত অসমতা, $\\left| g(x) \\right| < \\left| f(x) \\right|$\nবা, $|2x + 3| < |x - 1|$\nবা, $\\left( |2x + 3| \\right)^{2} < \\left( |x - 1| \\right)^{2}$[বর্গ করে]\nবা, $(2x + 3)^{2} < (x - 1)^{2}$\nবা, $4x^{2} + 12x + 9 < x^{2} - 2x + 1$\nবা, $4x^{2} + 12x + 9 - x^{2} + 2x - 1 < 0$\nবা, $3x^{2} + 14x + 8 < 0$\nবা, $3x^{2} + 12x + 2x + 8 < 0$\nবা, $3x(x + 4) + 2(x + 4) < 0$\nবা, $(x + 4)(3x + 2) < 0$\nবা, $3(x + 4)\\left( x + \\frac{2}{3} \\right) < 0$\nবা, $(x + 4)\\left( x + \\frac{2}{3} \\right) < 0$...............(1)\n(1)নং সত্য হবে যদি এবং কেবল যদি $(x + 4)$ এবং $\\left( x + \\frac{2}{3} \\right)$এর যেকোনো একটি ধনাত্মক এবং অপরটি ঋণাত্মক হয়।\nসুতরাং (1) নং সত্য হবে যদি এবং কেবল যদি $- 4 < x < \\frac{- 2}{3}$ হয়।\nনির্ণেয় সমাধান : $- 4 < x < \\frac{- 2}{3}$.\nএবং সমাধান সেট $\\{ x \\in \\mathbb{R:\\  -}4 < x < \\frac{- 2}{3}\\ \\}$\nসংখ্যারেখায় সমাধান সেট :\nচিত্র",
+     "answerTables": [
+      {
+       "head": [
+        "শর্ত",
+        "$\\left( \\mathbf{x + 4} \\right)$ এর চিহ্ন",
+        "$\\left( \\mathbf{x +}\\frac{\\mathbf{2}}{\\mathbf{3}} \\right)$ এর চিহ্ন",
+        "$\\left( \\mathbf{x + 4} \\right)\\left( \\mathbf{x +}\\frac{\\mathbf{2}}{\\mathbf{3}} \\right)$ এর চিহ্ন"
+       ],
+       "rows": [
+        [
+         "$x < - 4$",
+         "$-$",
+         "$-$",
+         "$+$"
+        ],
+        [
+         "$- 4 < x < \\frac{- 2}{3}$",
+         "$+$",
+         "$-$",
+         "$-$"
+        ],
+        [
+         "$x > - \\frac{2}{3}$",
+         "$+$",
+         "$+$",
+         "$+$"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0028",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{=}\\frac{\\mathbf{1}}{\\mathbf{1 - 4x}}$ এবং $\\mathbf{g}\\left( \\mathbf{x} \\right)\\mathbf{= x - 1}$.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0028-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$- 6 \\leq x \\leq - 1$ কে পরমমান চিহ্নের সাহায্যে প্রকাশ কর।",
+     "modelAnswer": "এখানে, $- 6 \\leq x \\leq - 1$\nবা, $- 6 + \\frac{7}{2} \\leq x + \\frac{7}{2} \\leq - 1 + \\frac{7}{2}$[$\\frac{7}{2}$যোগ করে]\nবা, $\\frac{- 12 + 7}{2} \\leq x + \\frac{7}{2} \\leq \\frac{- 2 + 7}{2}$\nবা, $\\frac{- 5}{2} \\leq x + \\frac{7}{2} \\leq \\frac{5}{2}$\nবা, $- 5 \\leq 2x + 7 \\leq 5$\n⸫ $|2x + 7| \\leq 5$."
+    },
+    {
+     "id": "hsc-hm2-01-cq-0028-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\frac{1}{|f(x)|} \\geq 3,x \\neq \\frac{1}{4}$ এর সমাধান কর এবং সমাধান সেট সংখ্যারেখায় দেখাও।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = \\frac{1}{1 - 4x}$\nএখানে, $\\frac{1}{|f(x)|} \\geq 3$[যেখানে, $x \\neq \\frac{1}{4}$]\nবা, $\\frac{1}{\\left| \\frac{1}{1 - 4x} \\right|} \\geq 3$\nবা, $\\left| \\frac{1}{1 - 4x} \\right| \\leq \\frac{1}{3}$\nবা, $\\frac{1}{|1 - 4x|} \\leq \\frac{1}{3}$\nবা, $|1 - 4x| \\geq 3$\nবা, $\\left| - (4x - 1) \\right| \\geq 3$\nবা, $|4x - 1| \\geq 3$............(i)\n$(4x - 1)$ অঋণাত্মক হলে (i) হতে পাই,\n⸫ $4x - 1 \\geq 3$\nবা, $4x \\geq 3 + 1$\nবা, $4x \\geq 4$\n⸫ $x \\geq 1$\n$(4x - 1)$ ঋণাত্মক হলে (i) হতে পাই,\n$- (4x - 1) \\geq 3$\nবা, $4x - 1 \\leq - 3$\nবা, $4x \\leq - 2$\n⸫ $x \\leq - \\frac{1}{2}$\nনির্ণেয় সমাধান সেট : $\\left( \\left. \\  - \\infty, - \\frac{1}{2} \\right\\rbrack \\right.\\  \\cup \\left\\lbrack 1,\\infty) \\right.$\nসংখ্যারেখায় সমাধান সেট :\nচিত্র"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0028-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\frac{g(x)}{f(x)} > 0$ এর সমাধান কর।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = \\frac{1}{1 - 4x}$এবং $g(x) = x - 1$\nএখানে, $\\frac{g(x)}{f(x)} > 0$\nবা, $\\frac{x - 1}{\\frac{1}{(1 - 4x)}} > 0$\nবা, $(x - 1)(1 - 4x) > 0$\nবা, $- (x - 1)(4x - 1) > 0$\nবা, $(x - 1)(4x - 1) < 0$\nবা, $(x - 1)\\left( x - \\frac{1}{4} \\right) < 0$................(i)\n(i) নং সত্য হবে যদি $(x - 1)$ এবং $(4x - 1)$ এর মধ্যে একটি ধনাত্মক এবং অপরটি ঋণাত্মক হয়।\n(i) নং সত্য হবে যদি $\\frac{1}{4} < x < 1$ হয়\nনির্ণেয় সমাধান : $\\frac{1}{4} < x < 1$.",
+     "answerTables": [
+      {
+       "head": [
+        "শর্ত",
+        "$\\mathbf{(4x - 1)}$ এর চিহ্ন",
+        "$\\mathbf{(x - 1)}$ এর চিহ্ন",
+        "সিদ্ধান্ত"
+       ],
+       "rows": [
+        [
+         "$x < \\frac{1}{4}$",
+         "$-$",
+         "$-$",
+         "সত্য নয়"
+        ],
+        [
+         "$\\frac{1}{4} < x < 1$",
+         "$+$",
+         "$-$",
+         "সত্য"
+        ],
+        [
+         "$x > 1$",
+         "$+$",
+         "$+$",
+         "সত্য নয়"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0029",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{T =}\\left\\{ \\mathbf{x}\\mathbb{\\in R:}\\mathbf{7 + 6}\\mathbf{x -}\\mathbf{x}^{\\mathbf{2}}\\mathbf{<}0 \\right\\}$\nএবং $\\mathbf{S =}\\left\\{ \\mathbf{x}\\mathbb{\\in R:}\\mathbf{5}\\mathbf{x}^{\\mathbf{2}}\\mathbf{- 16}\\mathbf{x + 3} < 0 \\right\\}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0029-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$|x| > x$ এর সমাধান সেট নির্ণয় কর।",
+     "modelAnswer": "এখানে, $|x| > x$\nx অঋণাত্মক হলে, $x > x$\nবা, $x - x > x - x$\nবা, $0 > 0$ যা অসম্ভব\nআবার, x ঋণাত্মক হলে,\n$- x > x$\nবা, $x < - x$\nবা, $x + x < - x + x$\nবা, $2x < 0$\nবা, $\\frac{2x}{2} < \\frac{0}{2}$\nবা, $x < 0$\nনির্ণেয় সমাধান : $x < 0$\nসমাধান সেট, $S = \\left\\{ x \\in R:x < 0 \\right\\}$"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0029-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "T এর সুপ্রিমাম ও ইনফিমাম নির্ণয় কর।",
+     "modelAnswer": "$T = \\left\\{ x \\in \\mathbb{R\\ :}7 + 6x - x^{2} < 0 \\right\\}$\n$= \\left\\{ x \\in \\mathbb{R\\ : -}\\left( x^{2} - 6x - 7 \\right) < 0 \\right\\}$\n$= \\left\\{ x \\in \\mathbb{R\\ :}x^{2} - 6x - 7 > 0 \\right\\}$\n$= \\left\\{ x \\in \\mathbb{R\\ :}x^{2} - 7x + x - 7 > 0 \\right\\}$\n$= \\left\\{ x \\in \\mathbb{R\\ :}x(x - 7) + 1(x - 7) > 0 \\right\\}$\n$= \\left\\{ x \\in \\mathbb{R\\ :}(x - 7)(x + 1) > 0 \\right\\}$\n⸫ $(x - 7)(x + 1) > 0$..........(i)\nঅসমতাটি সত্য হবে যদি এবং কেবল যদি $(x - 7)$ এবং $(x + 1)$ উভয়ই ধনাত্মক অথবা উভয়ই ঋণাত্মক হয়।\nনির্ণেয় সমাধান সেট $T = \\left\\{ x \\in \\mathbb{R\\ \\ :}x < - 1 \\right\\} \\cup \\left\\{ x \\in \\mathbb{R\\ \\ :}x > 7 \\right\\}$\nসেটটি ঊর্ধ্বসীমিত বা নিম্নসীমিত নয়। অর্থাৎ সেটটির সুপ্রিমাম ও ইনফিমাম নাই।",
+     "answerTables": [
+      {
+       "head": [
+        "শর্ত",
+        "$\\mathbf{(x + 1)}$ এর চিহ্ন",
+        "$\\left( \\mathbf{x - 7} \\right)$ এর চিহ্ন",
+        "$\\left( \\mathbf{x - 7} \\right)\\mathbf{(x + 1)}$ এর চিহ্ন"
+       ],
+       "rows": [
+        [
+         "$x < - 1$",
+         "$-$",
+         "$-$",
+         "$+$"
+        ],
+        [
+         "$- 1 < x < 7$",
+         "$+$",
+         "$-$",
+         "$-$"
+        ],
+        [
+         "$x > 7$",
+         "$+$",
+         "$+$",
+         "$+$"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "hsc-hm2-01-cq-0029-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "S এর সমাধান সেটের অসমতাটিকে পরমমান চিহ্নের সাহায্যে প্রকাশ কর।",
+     "modelAnswer": "দেওয়া আছে,\n$S = \\left\\{ x \\in R\\ :5x^{2} - 16x + 3 < 0 \\right\\}$\n$= \\left\\{ x \\in R\\ :5x^{2} - x - 15x + 3 < 0 \\right\\}$\n$= \\left\\{ x \\in R\\ :x(5x - 1) - 3(5x - 1) < 0 \\right\\}$\n$= \\left\\{ x \\in R\\ :(5x - 1)(x - 3) < 0 \\right\\}$\n$= \\left\\{ x \\in R\\ :\\frac{1}{5} < x < 3 \\right\\}$\n⸫ S এর সমাধান সেটের অসমতা, $\\frac{1}{5} < x < 3$\nপ্রান্তীয় রাশিদ্বয়ের গাণিতিক গড়ের ঋণাত্মক মান $= - \\frac{\\frac{1}{5} + 3}{2}$\n$= - \\frac{\\frac{1 + 15}{5}}{2} = - \\frac{\\frac{16}{5}}{2}$\n$= - \\frac{16}{5} \\times \\frac{1}{2} = - \\frac{8}{5}$\nঅসমতাটির প্রত্যেক পাশে $- \\frac{8}{5}$ যোগ করে পাই,\n$\\frac{1}{5} - \\frac{8}{5} < x - \\frac{8}{5} < 3 - \\frac{8}{5}$\nবা, $\\frac{1 - 8}{5} < \\frac{5x - 8}{5} < \\frac{15 - 8}{5}$\nবা, $- \\frac{7}{5} < \\frac{5x - 8}{5} < \\frac{7}{5}$\nবা, $- 7 < 5x - 8 < 7$\nবা, $|5x - 8| < 7$\n⸫ পরমমান চিহ্নের সাহায্যে প্রকাশিত রূপ : $|5x - 8| < 7.$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0030",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{A =}\\left\\{ \\frac{\\mathbf{1}}{\\mathbf{n + 1}}\\mathbf{:n}\\mathbf{\\in N} \\right\\}$ ও $\\mathbf{B =}\\left\\{ \\frac{\\mathbf{n}}{\\mathbf{n + 1}}\\mathbf{:n}\\mathbf{\\in N} \\right\\}$ দুইটি সেট এবং $\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{= x - 1}$ একটি ফাংশন।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0030-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$a,b \\in \\mathbb{R}$ হলে প্রমাণ কর $|a + b| \\leq |a| + |b|$.২",
+     "modelAnswer": "${(|a| + |b|)}^{2} = {|a|}^{2} + 2|a||b| + {|b|}^{2}$\n$= a^{2} + 2|ab| + b^{2}$[⸪${|a|}^{2} = a^{2},\\ {|b|}^{2} = b^{2},\\ |a||b| = |ab|$]\nবা, ${(|a| + |b|)}^{2} \\geq a^{2} + 2ab + b^{2}$[⸪$|ab| \\geq ab$]\nবা, ${(|a| + |b|)}^{2} \\geq {(a + b)}^{2}$\nবা, ${(|a| + |b|)}^{2} \\geq {(|a + b|)}^{2}$\nবা, $|a + b|^{2} \\leq \\left( |a| + |b| \\right)^{2}$\n⸫ $|a + b| \\leq |a| + |b|$. (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0030-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$A\\bigcup B$এর সুপ্রিমাম ও ইনফিমাম নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $A = \\left\\{ \\frac{1}{n + 1}:n \\in \\mathbb{N} \\right\\}$\n$= \\left\\{ \\frac{1}{2},\\frac{1}{3},\\frac{1}{4},\\frac{1}{5},\\ldots,\\frac{1}{n + 1} \\right\\}$\nএবং $B = \\left\\{ \\frac{1}{n + 1}:n \\in \\mathbb{N} \\right\\}$\n$= \\left\\{ \\frac{1}{2},\\frac{2}{3},\\frac{3}{4},\\frac{4}{5},\\ldots,\\frac{n}{n + 1} \\right\\}$\n⸫ $A \\cup B = \\left\\{ \\frac{1}{2},\\frac{1}{3},\\frac{1}{4},\\frac{1}{5},\\ldots,\\frac{1}{n + 1} \\right\\} \\cup \\left\\{ \\frac{1}{2},\\frac{2}{3},\\frac{3}{4},\\frac{4}{5},\\ldots,\\frac{n}{n + 1} \\right\\}$\n$(A \\cup B)$ সেটের প্রথম অংশের নিম্নসীমা 0 এবং ঊর্ধ্বসীমা $\\frac{1}{2}$ এবং দ্বিতীয় অংশের নিম্নসীমা $\\frac{1}{2}$এবং ঊর্ধ্বসীমা 1.\n⸫ $(A \\cup B)$সেটের সুপ্রিমাম 1এবং ইনফিমাম 0।"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0030-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\left| f(x) \\right| < \\frac{1}{2}$ এবং $\\left| x^{3} - 1 \\right| < p$ হলে p এর মান কত হবে?",
+     "modelAnswer": "দেওয়া আছে, $f(x) = x - 1$\nএবং $\\left| f(x) \\right| < \\frac{1}{2}$\n⸫ $|x - 1| < \\frac{1}{2}$\nবা, $- \\frac{1}{2} < x - 1 < \\frac{1}{2}$\nবা, $- \\frac{1}{2} + 1 < x < \\frac{1}{2} + 1$[1 যোগ করে]\nবা, $\\frac{1}{2} < x < \\frac{3}{2}$\nবা, $\\frac{1}{8} < x^{3} < \\frac{27}{8}$[ঘন করে]\nবা, $\\frac{1}{8} - 1 < x^{3} - 1 < \\frac{27}{8} - 1$[(-1) যোগ করে]\nবা, $\\frac{- 7}{8} < x^{3} - 1 < \\frac{19}{8}$\nবা, $\\left| x^{3} - 1 \\right| < \\frac{19}{8}$\nকিন্তু প্রশ্নমতে, $\\left| x^{3} - 1 \\right| < p$\n⸫$p = \\frac{19}{8}$\nনির্ণেয় মান : $p = \\frac{19}{8}$."
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0031",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{=}\\frac{\\mathbf{x + 1}}{\\mathbf{x - 2}}$ এবং $\\mathbf{g}\\left( \\mathbf{x} \\right)\\mathbf{= x -}\\frac{\\mathbf{1}}{\\mathbf{3}}\\mathbf{.}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0031-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$||2 - 6| - 10 + |7 - 3||$ এর মান নির্ণয় কর।",
+     "modelAnswer": "$\\left| |2 - 6| - 10 + |7 - 3| \\right|$\n$= \\left| | - 4| - 10 + |4| \\right|$\n$= |4 - 10 + 4|$\n$= |8 - 10| = | - 2| = 2.$"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0031-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$x\\ f(x) > 0$এর সমাধান কর এবং সমাধান সেট সংখ্যারেখায় দেখাও।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = \\frac{x + 1}{x + 2}$\nএখন, $xf(x) > 0$\n$\\frac{x(x + 1)}{x - 2} > 0$................(i)\n(i) নং অসমতাটি সত্য হবে যদি এবং কেবল যদি $x,(x + 1)$ এবং $(x - 2)$ এই তিনটির মধ্যে তিনটির চিহ্নই ধনাত্মক অথবা তিনটির মধ্যে দুইটির চিহ্ন ঋণাত্মক এবং একটি চিহ্ন ধনাত্মক হয়।\n(i) নং সত্য হবে যদি $- 1 < x < 0$ অথবা $x > 2$ হয়\nনির্ণেয় সমাধান সেট : $\\{ x \\in \\mathbb{R\\ :\\ \\  -}1 < x < 0\\ \\} \\cup \\{ x \\in \\mathbb{R}\\ :x > 2$}\nসংখ্যারেখায় সমাধান সেট :\nচিত্র",
+     "answerTables": [
+      {
+       "head": [
+        "শর্ত",
+        "x এর চিহ্ন",
+        "$\\left( \\mathbf{x + 1} \\right)$ এর চিহ্ন",
+        "$\\left( \\mathbf{x - 2} \\right)$ এর চিহ্ন",
+        "$\\mathbf{x}\\left( \\mathbf{x + 1} \\right)\\mathbf{(x - 2)}$এর চিহ্ন"
+       ],
+       "rows": [
+        [
+         "$x < - 1$",
+         "$-$",
+         "$-$",
+         "$-$",
+         "$-$"
+        ],
+        [
+         "$- 1 < x < 0$",
+         "$-$",
+         "$+$",
+         "$-$",
+         "$+$"
+        ],
+        [
+         "$0 < x < 2$",
+         "$+$",
+         "$+$",
+         "$-$",
+         "$-$"
+        ],
+        [
+         "$x > 2$",
+         "$+$",
+         "$+$",
+         "$+$",
+         "$+$"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "hsc-hm2-01-cq-0031-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\frac{1}{|g(x)|} \\geq 3,x \\neq \\frac{1}{3}$ অসমতাকে পরমমান চিহ্ন ব্যতিরেকে প্রকাশ কর এবং সংখ্যারেখায় দেখাও।",
+     "modelAnswer": "দেওয়া আছে, $g(x) = x - \\frac{1}{3}$\nএখানে, $\\frac{1}{\\left| g(x) \\right|} \\geq 3,x \\neq \\frac{1}{3}$\nবা, $\\frac{1}{\\left| x - \\frac{1}{3} \\right|} \\geq 3$\nবা, $\\left| x - \\frac{1}{3} \\right| \\leq \\frac{1}{3}$[ব্যস্তকরণ করে]\nবা, $- \\frac{1}{3} \\leq x - \\frac{1}{3} \\leq \\frac{1}{3}$\nবা, $- \\frac{1}{3} + \\frac{1}{3} \\leq x - \\frac{1}{3} + \\frac{1}{3} \\leq \\frac{1}{3} + \\frac{1}{3}$\n⸫ $0 \\leq x \\leq \\frac{2}{3},\\ x \\neq \\frac{1}{3}$\nনির্ণেয় সমাধান সেট, $\\left\\{ x \\in \\mathbb{R\\ :}0 \\leq x \\leq \\frac{2}{3},\\ x \\neq \\frac{1}{3} \\right\\}$\n⸫ সংখ্যারেখায় সমাধান সেট :\nচিত্র"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0032",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{= x\\ }$একটি ফাংশন, যেখানে $\\mathbf{x}\\mathbf{\\in R.}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0032-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "যদি $a < b$ হয়, তবে দেখাও যে, $a + c < b + c;$\nযেখানে $a,b,c\\mathbf{\\in R}$.২",
+     "modelAnswer": "দেওয়া আছে, $a < b$\nবা, $a - b < b - b$[প্রত্যেকপক্ষে –b যোগ করে]\nবা, $a - b < 0$\nবা, $a - b + c < 0 + c$[প্রত্যেকপক্ষে c যোগ করে]\nবা, $a - b + c < c$\nবা, $a - b + c + b < b + c$[প্রত্যেকপক্ষে b যোগ করে]\nবা, $a + b + ( - b) + c < b + c$\nবা, $a + 0 + c < b + c$\n⸫ $a + c < b + c.$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0032-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের আলোকে $a,b \\in \\mathbb{R}$ হলে প্রমাণ কর যে,$|f(a) + f(b)| \\leq |a| + |b|.$",
+     "modelAnswer": "দেওয়া আছে, $f(x) = x$ যেখানে $x \\in \\mathbb{R}$\n⸫ $f(a) = a,\\ f(b) = b$\nএখন,$\\left( |a| + |b| \\right)^{2} = |a|^{2} + 2|a||b| + |b|^{2}$\n$= a^{2} + 2|ab| + b^{2}$[⸪ ${|a|}^{2} = a^{2},|b|^{2} = b^{2},\\ |a||b| = |ab|$]\nবা, $\\left( |a| + |b| \\right)^{2} \\geq a^{2} + 2ab + b^{2}$[⸪$|ab| \\geq ab$]\nবা, $\\left( |a| + |b| \\right)^{2} \\geq (a + b)^{2}$\nবা, $\\left( |a| + |b| \\right)^{2} \\geq \\left( |a + b| \\right)^{2}$\nবা, $|a + b|^{2} \\leq \\left( |a| + |b| \\right)^{2}$\n⸫ $|f(a) + f(b)| \\leq |a| + |b|$. (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0032-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\left| f(2x) - 1 \\right| < \\frac{1}{9}$ হলে উদ্দীপকের আলোকে দেখাও যে, $\\left| 4f\\left( x^{2} \\right) - 1 \\right| < \\frac{19}{81}.$",
+     "modelAnswer": "দেওয়া আছে, $f(x) = x$\n⸫ $f(2x) = 2x$ এবং $f\\left( x^{2} \\right) = x^{2}$\nএখন, প্রদত্ত অসমতা, $\\left| f(2x) - 1 \\right| < \\frac{1}{9}$\nবা, $|2x - 1| < \\frac{1}{9}$................(1)\nবা, $|2x - 1| + |2| < \\frac{1}{9} + |2|$[প্রত্যেকপক্ষে $|2|$ যোগ করে]\nবা, $|2x - 1 + 2| < \\frac{1}{9} + 2$\nবা, $|2x + 1| < \\frac{1 + 18}{9}$\n⸫ $|2x + 1| < \\frac{19}{9}$..............(2)\n(1)নং ও (2)নং গুণ করে পাই,\n$|2x - 1||2x + 1| < \\frac{1}{9} \\times \\frac{19}{9}$\nবা, $\\left| 4x^{2} - 1 \\right| < \\frac{19}{81}$\n⸫ $\\left| 4f\\left( x^{2} \\right) - 1 \\right| < \\frac{19}{81}$. (দেখানো হলো)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0033",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{= 3x - 4,\\ g}\\left( \\mathbf{x} \\right)\\mathbf{= 5x + 6.}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0033-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$| - 5 - 7| - | - 2 + 9| + | - 3|$ এর মান নির্ণয় কর।",
+     "modelAnswer": "$| - 5 - 7| - | - 2 + 9| + | - 3|$\n$= | - 12| - |7| + | - 3|$\n$= 12 - 7 + 3 = 8$\nনির্ণেয় মান 8."
+    },
+    {
+     "id": "hsc-hm2-01-cq-0033-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\frac{1}{|f(x)|} \\geq 5$ অসমতাটির সমাধান সেট সংখ্যারেখায় দেখাও।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = 3x - 4$\nশর্তমতে, $\\frac{1}{\\left| f(x) \\right|} \\geq 5$\nবা, $\\frac{1}{|3x - 4|} \\geq 5$ যখন $x \\neq \\frac{4}{3}$\nবা, $|3x - 4| \\leq \\frac{1}{5}$\nবা, $- \\frac{1}{5} \\leq |3x - 4| \\leq \\frac{1}{5}$\nবা, $- \\frac{1}{5} + 4 \\leq |3x - 4 + 4| \\leq \\frac{1}{5} + 4$[প্রত্যেকপক্ষে 4 যোগ করে]\nবা, $\\frac{19}{5} \\leq 3x \\leq \\frac{21}{5}$\n⸫ $\\frac{19}{15} \\leq x \\leq \\frac{21}{15}$\n⸫ সমাধান সেট, $S = \\left\\{ x \\in \\mathbb{R\\ :\\ }\\frac{19}{15} \\leq x \\leq \\frac{21}{15},\\ x \\neq \\frac{4}{3} \\right\\}$"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0033-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\frac{(x - 1)f(x)}{g(x)} < 0$ অসমতাটির সমাধান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = 3x - 4$ এবং $g(x) = 5x + 6$\nশর্তমতে, $\\frac{(x - 1)f(x)}{g(x)} < 0$\n⸫ $\\frac{(x - 1)(3x - 4)}{5x + 6} < 0$............(1)\n(1) নং অসমতাটি সত্য হবে যদি এবং কেবল যদি $(x - 1)$, $(3x - 4)$ এবং $(5x + 6)$ এই তিনটির সবগুলোই ঋণাত্মক অথবা যেকোনো দুইটি ধনাত্মক এবং অপরটি ঋণাত্মক হয়।\nনির্ণেয় সমাধান : $x < \\frac{- 6}{5}$ অথবা $1 < x < \\frac{4}{3}.$",
+     "answerTables": [
+      {
+       "head": [
+        "শর্ত",
+        "$(5x + 6)$ এর চিহ্ন",
+        "$(x - 1)$ এর চিহ্ন",
+        "$(3x - 4)$ এর চিহ্ন",
+        "$(x - 1)(3x - 4)$/$(5x + 6)$ এর চিহ্ন"
+       ],
+       "rows": [
+        [
+         "$x < \\frac{- 6}{5}$",
+         "$-$",
+         "$-$",
+         "$-$",
+         "$-$"
+        ],
+        [
+         "$\\frac{- 6}{5} < x < 1$",
+         "$+$",
+         "$-$",
+         "$-$",
+         "$+$"
+        ],
+        [
+         "$1 < x < \\frac{4}{3}$",
+         "$+$",
+         "$+$",
+         "$-$",
+         "$-$"
+        ],
+        [
+         "$x > \\frac{4}{3}$",
+         "$+$",
+         "$+$",
+         "$+$",
+         "$+$"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0034",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{= |x + 1|}$ এবং $\\mathbf{g}\\left( \\mathbf{x} \\right)\\mathbf{= |x - 1|}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0034-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $f(x) + g(x) \\geq |2x|.$",
+     "modelAnswer": "দেওয়া আছে, $f(x) = |x + 1|$ এবং $g(x) = |x - 1|$\n⸫ $f(x) + g(x) = |x + 1| + |x - 1| \\geq |x + 1 + x - 1|$\nবা, $f(x) + g(x) \\geq |2x|$\n⸫ $f(x) + g(x) \\geq |2x|.$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0034-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f(x) + g(x) \\leq 3$ হলে সমাধান সেট নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = |x + 1|$ এবং $g(x) = |x - 1|$\n$f(x) + g(x) \\leq 3$\nবা, $|x + 1| + |x - 1| \\leq 3$................(i)\nআবার, $\\left| (x + 1) + (x - 1) \\right| \\leq |x + 1| + |x - 1|$.............(ii)\n(i) ও (ii) নং হতে পাই, $|x + 1| + (x - 1) \\leq 3$\nবা, $|2x| \\leq 3$\nবা, $- 3 \\leq 2x \\leq 3$\n⸫$- \\frac{3}{2} \\leq x \\leq \\frac{3}{2}$\n⸫ সমাধান সেট $= \\left\\{ x \\in \\mathbb{R\\ :\\  -}\\frac{3}{2} \\leq x \\leq \\frac{3}{2} \\right\\}$"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0034-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "সংখ্যারেখার সাহায্যে $f(x) \\leq g(x)$এর সমাধান কর।",
+     "modelAnswer": "দেওয়া আছে, $f(x) \\leq g(x)$\nবা, $|x + 1| \\leq |x - 1|$\n⸫ $|x + 1| - |x - 1| \\leq 0$\n$x + 1 = 0$ হলে, $x = - 1$ এবং $x - 1 = 0$ হলে, $x = 1$\nসংখ্যার উপর $- 1$ ও 1 সংখ্যা দুইটির প্রতিরূপী বিন্দু চিহ্নিত করি।\nচিত্র\n(i) $x < - 1$হলে,\n$|x + 1| = - (x + 1)$ এবং $|x - 1| = - (x - 1)$\n⸫ প্রদত্ত অসমতা হতে পাই, $- (x + 1) - \\{ - (x - 1)\\} \\leq 0$\nবা, $- x - 1 + x - 1 \\leq 0$\n⸫ $- 2 \\leq 0$; যা সত্য!\n(ii)$- 1 \\leq x \\leq 1$ হলে, $|x + 1| = x + 1$\nএবং $|x - 1| = - (x - 1)$\n⸫ প্রদত্ত অসমতা হতে পাই,\n$x + 1 - \\left\\{ - (x - 1) \\right\\} \\leq 0$\nবা, $x + 1 + x - 1 \\leq 0$\nবা, $2x \\leq 0$\n⸫ $x \\leq 0$\n(iii) $x > 1$হলে $|x + 1| = x + 1$ এবং $|x - 1| = x - 1$\n⸫ প্রদত্ত অসমতা হতে পাই, $x + 1 - (x - 1) \\leq 0$\nবা, $x + 1 - x + 1 \\leq 0$\n⸫ $2 \\leq 0$; যা সত্য নয়।\nঅর্থাৎ $x > 1$ এর জন্য প্রদত্ত অসমতাটি সত্য নয়।\nনির্ণেয় সমাধান : $x \\leq 0$."
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0035",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{P = x + y - 3,\\ Q = 2x - y - 5}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0035-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "পরমমান চিহ্ন ব্যতীত প্রকাশ কর : $|x - 2| < 5.$",
+     "modelAnswer": "প্রদত্ত অসমতা, $|x - 2| < 5$\nবা, $- 5 < x - 2 < 5$\nবা, $- 5 + 2 < x - 2 + 2 < 5 + 2$[2 যোগ করে]\n⸫ $- 3 < x < 7$"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0035-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$y = - x$ হলে $\\frac{1}{|Q|} > 2$এর সমাধান নির্ণয় করে সংখ্যারেখায় উপস্থাপন কর। যখন $x \\neq \\frac{5}{3}.$",
+     "modelAnswer": "দেওয়া আছে,\n$Q = 2x - y - 5$ এবং $\\frac{1}{|Q|} > 2$\nবা, $\\frac{1}{|2x - y - 5|} > 2$\nবা, $\\frac{1}{|3x - 5|} > 2$\nবা, $|3x - 5| < \\frac{1}{2}$\nবা, $- \\frac{1}{2} < 3x - 5 < \\frac{1}{2}$\nবা, $- \\frac{1}{2} + 5 < 3x - 5 + 5 < \\frac{1}{2} + 5$[5 যোগ করে]\nবা, $\\frac{9}{2} < 3x < \\frac{11}{2}$\n⸫ $\\frac{3}{2} < x < \\frac{11}{6}$\nনির্ণেয় সমাধান : $\\frac{3}{2} < x < \\frac{11}{6}$ এবং $x \\neq \\frac{5}{3}$"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0035-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$P > 0$ এবং $Q > 0$ অসমতা যুগলের সমাধান সেটের লেখচিত্র অঙ্কন কর।",
+     "modelAnswer": "এখানে, $P > 0$ এবং $Q > 0$\nদেওয়া আছে, $P = x + y - 3$ এবং $Q = 2x - y - 5$\n⸫ $x + y - 3 > 0$....................(1)\n$2x - y - 5 > 0$....................(2)\n(1) নং অসমতার সমাধানযোগ্য সমীকরণ,\n$x + y = 3$\n⸫ $\\frac{x}{3} + \\frac{y}{3} = 1$\n$\\Rightarrow A(3,0),B(0,3)$\n(2)নং অসমতার সমাধানযোগ্য সমীকরণ,\n$2x - y = 5$\n⸫ $\\frac{x}{5/2} + \\frac{y}{- 5} = 1$\nবা, $C\\left( \\frac{5}{2},0 \\right),D(0, - 5)$\nছক কাগজের অনুভূমিক রেখা বরাবর XOX⸍ কে x অক্ষ এবং উলম্ব রেখা বরাবর YOY⸍ কে y অক্ষ ও প্রতি ছোট 1 বর্গ ঘর সমান 1 একক ধরে।\n$A(3,0)$ এবং $B(0,3)$ বিন্দু স্থাপন করে যোগ করে $x + y - 3 = 0$ রেখার লেখচিত্র পাওয়া যায়।\nআবার $C\\left( \\frac{5}{2},0 \\right),D(0, - 5)$ বিন্দু স্থাপন করে যোগ করে $2x - y - 5 = 0$ রেখার লেখচিত্র পাওয়া যায়।\n$(0,0)$ মূলবিন্দু (1) ও (2) নং এ বসিয়ে পাই,\n(1) হতে $- 3 > 0$, অসত্য\n(2) হতে $- 5 > 0$, অসত্য\nসুতরাং $x + y - 3 > 0$ এবং $2x - y - 5 > 0$ অসমতা দ্বারা নির্দেশিত অঞ্চল (1) এবং (2)নং এর যে পাশে মূলবিন্দু আছে, তার বিপরীত পার্শ্বের অঞ্চল নির্দেশ করে।\nচিত্রে লেখচিত্র রেখাদ্বয় বাদে অসমতা দুইটির সংশ্লিষ্ট ছেদক অংশই অসমতা দুইটির যুগপৎ সমাধানের লেখচিত্র।"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0036",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{= 2x + 3}$ এবং $\\mathbf{g}\\left( \\mathbf{x} \\right)\\mathbf{=}\\sqrt{\\mathbf{x}}\\mathbf{.}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0036-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "x এর মান কত হলে$f = g^{2}$ হবে?",
+     "modelAnswer": "দেওয়া আছে, $f(x) = 2x + 3$ এবং $g(x) = \\sqrt{x}$\nএখানে, $f = g^{2}$\nবা, $f(x) = {\\{ g(x)\\}}^{2}$\nবা, $(2x + 3) = {(\\sqrt{x})}^{2}$\nবা, $2x + 3 = x$\nবা, $2x - x = - 3$\n⸫ $x = - 3$\n⸫ $x = - 3$হলে, $f = g^{2}$ হবে।"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0036-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\left| f(x) \\right| < 7$ সমাধান করে সমাধান সেট সংখ্যারেখায় দেখাও।",
+     "modelAnswer": "এখানে, $\\left| f(x) \\right| < 7$\nবা, $|2x + 3| < 7$\nবা, $- 7 < 2x + 3 < 7$\nবা, $- 7 - 3 < 2x + 3 - 3 < 7 - 3$\nবা, $- 10 < 2x < 4$\nবা, $\\frac{- 10}{2} < \\frac{2x}{2} < \\frac{4}{2}$\nবা, $- 5 < x < 2$\n⸫ $- 5 < x < 2$\nনির্ণেয় সমাধান সেট : $\\{ x \\in \\mathbb{R\\ :\\  -}5 < x < 2\\}$"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0036-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, $g(3)$ একটি অমূলদ সংখ্যা।",
+     "modelAnswer": "সৃজনশীল প্রশ্ন ৭(খ) নং সমাধান দ্রষ্টব্য।"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0037",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "উদ্দীপক-১ :$\\frac{\\mathbf{x + 2}}{\\mathbf{x + 1}}\\mathbf{>}\\frac{\\mathbf{x - 3}}{\\mathbf{x - 4}}$\nউদ্দীপক-২ : $\\mathbf{x,y \\in Q}$ এবং $\\mathbf{x}\\sqrt{\\mathbf{2}}\\mathbf{- y}\\sqrt{\\mathbf{3}}\\mathbf{= 0}$.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0037-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$|x + 2| < 2$ এবং $x \\in \\mathbb{Z}$ এর সমাধান কর।",
+     "modelAnswer": "এখানে, $|x + 2| < 2$ এবং $x \\in \\mathbb{Z}$\nবা, $- 2 < x + 2 < 2$\nবা, $- 2 - 2 < x + 2 - 2 < 2 - 2$\nবা, $- 4 < x < 0$\nযেহেতু $x \\in \\mathbb{Z}$\nনির্ণেয় সমাধান : $x = - 3,\\  - 2,\\  - 1.$"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0037-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক-১ এর অসমতাটি সমাধান কর ও সমাধান সেট সংখ্যারেখায় দেখাও।",
+     "modelAnswer": "প্রদত্ত অসমতা $\\frac{x + 2}{x + 1} > \\frac{x - 3}{x - 4}$\nবা, $\\frac{x + 2}{x + 1} - \\frac{x - 3}{x - 4} > 0$\nবা, $\\frac{(x + 2)(x - 4) - (x - 3)(x + 1)}{(x + 1)(x - 4)} > 0$\nবা, $\\frac{\\left( x^{2} + 2x - 4x - 8 \\right) - \\left( x^{2} - 3x \\mp x - 3 \\right)}{(x + 1)(x - 4)} > 0$\nবা, $\\frac{x^{2} - 2x - 8 - x^{2} + 2x + 3}{(x + 1)(x - 4)} > 0$\nবা, $\\frac{- 5}{(x + 1)(x - 4)} > 0$\nবা, $\\frac{5}{(x + 1)(x - 4)} > 0$............(1)\nএখানে, $(x + 1)$এবং $(x - 4)$ এর মধ্যে একটির চিহ্ন ধনাত্মক এবং অপরটির চিহ্ন ঋণাত্মক হলে (1) নং অসমতাটি সিদ্ধ করবে।\nসুতরাং (1)নং শর্ত সত্য হবে যদি $- 1 < x < 4$ হয়।\nনির্ণেয় সমাধান সেট : $\\{ x \\in \\mathbb{R\\ :\\  -}1 < x < 4\\}$\nসংখ্যারেখায় সমাধান সেট :\nচিত্র",
+     "answerTables": [
+      {
+       "head": [
+        "শর্ত",
+        "$(x + 1)$ এর চিহ্ন",
+        "$(x - 4)$ এর চিহ্ন",
+        "$(x + 1)(x - 4)$ এর চিহ্ন"
+       ],
+       "rows": [
+        [
+         "$x < - 1$",
+         "$-$",
+         "$-$",
+         "$+$"
+        ],
+        [
+         "$- 1 < x < 4$",
+         "$+$",
+         "$-$",
+         "$-$"
+        ],
+        [
+         "$x > 4$",
+         "$+$",
+         "$+$",
+         "$+$"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "hsc-hm2-01-cq-0037-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক-২ ব্যবহার করে দেখাও যে, $x = y = 0.$",
+     "modelAnswer": "দেওয়া আছে, x, y মূলদ এবং $x\\sqrt{2} - y\\sqrt{3} = 0$\nযেহেতু, $x\\sqrt{2} - y\\sqrt{3} = 0$\nবা, $2x - y\\sqrt{2}\\sqrt{3} = 0 \\times \\sqrt{2}$[উভয়পক্ষকে $\\sqrt{2}$ দ্বারা গুণ করে]\nবা, $2x - y\\sqrt{6} = 0$...................(i)\n2x একটি মূলদ সংখ্যা এবং $y\\sqrt{6}$ একটি অমূলদ সংখ্যা।\nকাজেই এদের বিয়োগফল একটি অমূলদ সংখ্যা।\nআবার, ডানপক্ষ একটি মূলদ সংখ্যা।\nকিন্তু একটি মূলদ সংখ্যা = একটি অমূলদ সংখ্যা, যা অসম্ভব\nসুতরাং $y = 0$ হলেই কেবল (i)সত্য হয়।\nএখন, (i) এ y = 0 বসিয়ে পাই, x = 0\n⸫ $x = 0 = y.$দেখানো হলো)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0038",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-hm2/ch01-image8.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0038-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$a,b,c \\in \\mathbb{R}$ এবং $a + b = a + c$ হলে প্রমাণ কর যে, $b = c.$",
+     "modelAnswer": "দেওয়া আছে,\n$a + b = a + c$\nবা, $- a + (a + b) = - a + (a + c)$[যোগের অনন্যতা বিধি]\nবা, $( - a + a) + b = ( - a + a) + c$[যোগের সংযোগ বিধি]\nবা, $0 + b = 0 + c$[যোগের বিপরীতক বিধি]\n⸫ $b = c$[যোগের অভেদক বিধি] (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0038-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "অন্তর্বৃত্ত অপেক্ষা বড় এবং বহির্বৃত্ত অপেক্ষা ছোট বৃত্তগুলোর ব্যাসার্ধকে পরমমান সংবলিত অসমতার সাহায্যে প্রকাশ কর।",
+     "modelAnswer": "বর্গক্ষেত্রটির বাহুর দৈর্ঘ্য, $a = 4$\n⸫ বর্গক্ষেত্রটির কর্ণ $= \\sqrt{2}a = 4\\sqrt{2}$\n⸫ বহির্বৃত্তের ব্যাসার্ধ$= \\frac{4\\sqrt{2}}{2} = 2\\sqrt{2}$\nঅন্তর্বৃত্তের ব্যাসার্ধ $= \\frac{4}{2} = 2$\nএখানে, অন্তর্বৃত্ত এবং বহির্বৃত্তদ্বয়ের ব্যাসার্ধ যথাক্রমে 2 এবং $2\\sqrt{2}$ বৃত্তদ্বয়ের অভ্যন্তরে যে বৃত্তগুলো আঁকা যায় তাদের ব্যাসার্ধ হবে,\n$2 < r < 2\\sqrt{2}$\nএখানে, $\\left( \\frac{2 + 2\\sqrt{2}}{2} \\right) = (1 + \\sqrt{2})$\nঅসমতাটির প্রত্যেক পাশে $- (1 + \\sqrt{2})$ যোগ করে পাই,\n$2 - 1 - \\sqrt{2} < r - 1 - \\sqrt{2} < 2\\sqrt{2} - 1 - \\sqrt{2}$\nবা, $- \\sqrt{2} + 1 < r - 1 - \\sqrt{2} < \\sqrt{2} - 1$\nবা, $- \\left( \\sqrt{2} - 1 \\right) < r - \\sqrt{2} - 1 < \\left( \\sqrt{2} - 1 \\right)$\n⸫ $\\left| r - \\sqrt{2} - 1 \\right| < \\sqrt{2} - 1$\n⸫ পরমমান সংবলিত অসমতার সাহায্যে প্রকাশিত রূপ :\n$\\left| r - \\sqrt{2} - 1 \\right| < \\sqrt{2} - 1$"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0038-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "মধ্যবর্তী বৃত্তগুলোর ক্ষেত্রফল A হলে প্রমাণ কর যে,$\\left| A^{2} - 36\\pi^{2} \\right| < 28\\pi^{2}$",
+     "modelAnswer": "খ-হতে প্রাপ্ত,\nবহির্বৃত্তের ব্যাসার্ধ $= 2\\sqrt{2}$\n⸫ বহির্বৃত্তের ক্ষেত্রফল $= \\pi{(2\\sqrt{2})}^{2} = 8\\pi$\nএবং অন্তর্বৃত্তের ক্ষেত্রফল $= \\pi \\times 2^{2} = 4\\pi$\nযেহেতু মধ্যবর্তী বৃত্তগুলোর ক্ষেত্রফল A সেহেতু অসমতাটি দঁাড়ায়,\n$4\\pi < A < 8\\pi$\nএখানে, $\\left( \\frac{4\\pi + 8\\pi}{2} \\right) = 6\\pi$\nঅসমতাটির প্রত্যেক পাশে $- 6\\pi$ যোগ করে পাই,\n$4\\pi - 6\\pi < A - 6\\pi < 8\\pi - 6\\pi$\nবা, $- 2\\pi < A - 6\\pi < 2\\pi$\nবা, $|A - 6\\pi| < 2\\pi$.................(i)\nবা, $|A - 6\\pi| + 12\\pi < 2\\pi + 12\\pi$\nবা, $|A - 6\\pi| < 14\\pi$....................(ii)\n(i) ও (ii) নং সমীকরণ গুণ করে পাই,\n$|A - 6\\pi||A + 6\\pi| < 2\\pi \\times 14\\pi$\nবা, $\\left| A^{2} - (6\\pi)^{2} \\right| < 28\\pi^{2}$\nবা, $\\left| A^{2} - {36\\pi}^{2} \\right| < 28\\pi^{2}.$ (প্রমাণিত)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0039",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{= x(x + 1)}$ এবং $\\mathbf{g}\\left( \\mathbf{x} \\right)\\mathbf{= x - 2}$ দুইটি ফাংশন।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0039-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\left| g(x) \\right| < 5$ এর সমাধান সেট নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে,\n$g(x) = x - 2$\nএখানে, $\\left| g(x) \\right| < 5$\nবা, $|x - 2| < 5$\nবা, $- 5 < x - 2 < 5$\nবা, $- 5 + 2 < x - 2 + 2 < 5 + 2$\nবা, $- 3 < x < 7$\nনির্ণেয় সমাধান : $- 3 < x < 7$\nসমাধান সেট, $S = \\{ x \\in R\\ : - 3 < x < 7\\ \\}$"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0039-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f(x) > g(x)$ হলে অসমতাটির সমাধান সেট নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে,\n$f(x) = x(x + 1)$\nএবং $g(x) = x - 2$\nএখানে, $f(x) > g(x)$\nবা, $x(x + 1) > x - 2$\nবা, $x^{2} + x > x - 2$\nবা, $x^{2} + x - x + 2 > 0$\nবা, $x^{2} + 2 > 0$\nযেহেতু সকল বাস্তব মানের জন্য $x^{2} > 0$\nসেহেতু অসমতাটি x এর সকল বাস্তব মানের জন্য সঠিক।\nনির্ণেয় সমাধান সেট, $S = R.$"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0039-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $f(x) < g(x) + 2$ এর কোনো বাস্তব সমাধান নাই।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = x(x + 1)$\nএবং $g(x) = x - 2$\nএখানে, $f(x) < g(x) + 2$\nবা, $x(x + 1) < x - 2 + 2$\nবা, $x^{2} + x < x$\nবা, $x^{2} + x - x < 0$\nবা, $x^{2} < 0$\nযেহেতু সকল বাস্তব মানের জন্য $x^{2} < 0$\nসেহেতু অসমতাটি x এর কোনো বাস্তব মানের জন্য সত্য নয়।\n⸫ অসমতাটির কোনো বাস্তব সমাধান নেই। (দেখানো হলো)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0040",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "রহমত সাহেব তার ব্যবসা সম্প্রসারণের জন্য একটি আয়তাকার জমি ক্রয় করতে চান যার প্রস্থ অপেক্ষা দৈর্ঘ্য 15 মিটার বেশি হতে হবে। তিনি তার মূলধন হিসাব করে দেখলেন যে তিনি বড়জোড় 1000 বর্গমিটার জমি কিনতে পারবেন। জমির প্রস্থকে x মিটার ধরে তিনি একটি অসমতার সম্পর্ক তৈরি করলেন।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0040-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$x \\in \\mathbb{N}$ এবং $2 \\leq x \\leq 5$ হলে,$\\{ f(2) = 2x - 5\\}$ এর সুপ্রিমাম ও ইনফিমাম নির্ণয় কর।",
+     "modelAnswer": "এখানে, $f(x) = 2x - 5$\n$x \\in \\mathbb{N}$ এবং $2 \\leq x \\leq 5$ হলে,\n$f(2) = - 1$\n$f(3) = 1$\n$f(4) = 3$\n$f(5) = 5$\n⸫ সুপ্রিমাম, $\\left\\{ f(x) \\right\\} = 5$\nএবং ইনফিমাম, $\\left\\{ f(x) \\right\\} = - 1$"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0040-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "অসমতাটিকে একটি পরমমান চিহ্নের সাহায্যে প্রকাশ কর।",
+     "modelAnswer": "এখানে, জমির প্রস্থ x মিটার\n⸫ জমির দৈর্ঘ্য $(x + 15)$ মিটার\nশর্তমতে, $x(x + 15) \\leq 1000$\nবা, $x^{2} + 15x - 1000 \\leq 0$\nবা, $x^{2} + 40x - 25x - 1000 \\leq 0$\nবা, $x(x + 40) - 25(x + 40) \\leq 0$\nবা, $(x + 40)(x - 25) \\leq 0$\nঅসমতাটির দুটি প্রান্তিক মান $- 40$ ও $25$ এর সাহায্যে তিনটি ব্যবধি $x \\leq - 40,\\  - 40 \\leq x \\leq 25$ ও $x \\leq 25$ পাওয়া যায়।\nকিন্তু$- 40 \\leq x \\leq 25$ এর জন্য কেবল অসমতাটি সত্য হয়।\nএখন, $- 40 \\leq x \\leq 25$\nপ্রান্তীয় রাশিদ্বয়ের গাণিতিক গড়ের ঋণাত্মক মান $= - \\left( \\frac{- 40 + 25}{2} \\right)$\n$= \\frac{15}{2}$\nঅসমতাটির প্রত্যেক পাশে $\\frac{15}{2}$ যোগ করে পাই,\n$- 40 + \\frac{15}{2} \\leq x + \\frac{15}{2} \\leq 25 + \\frac{15}{2}$\nবা, $- \\frac{65}{2} \\leq x + \\frac{15}{2} \\leq \\frac{65}{2}$\nবা, $- 65 \\leq 2x + 15 \\leq 65$\n⸫ $|2x + 15| \\leq 65$\n⸫ পরমমান চিহ্নের সাহায্যে প্রকাশিত আকার : $|2x + 15| \\leq 65$."
+    },
+    {
+     "id": "hsc-hm2-01-cq-0040-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "জমির প্রস্থের সম্ভাব্য সেট S হলে S সেটের ইনফিমাম ও সুপ্রিমাম নির্ণয় কর।",
+     "modelAnswer": "এখানে, জমির প্রস্থ x মিটার\n⸫ জমির দৈর্ঘ্য $(x + 15)$ মিটার\nশর্তমতে, $x(x + 15) \\leq 1000$\n$x^{2} + 15x - 1000 \\leq 0$\nপ্রস্থের সম্ভাব্য মানের সেট, $S = \\{ x:x \\in \\mathbb{R}_{+};\\ x^{2} + 15x - 1000 \\leq 0\\}$\nএখানে, $x^{2} + 15x - 1000 \\leq 0$\nবা, $(x + 40)(x - 25) \\leq 0$\nএখন, $x + 40 = 0$ এবং $x - 25 = 0$ হলে x এর দুটি প্রান্তিক মান হলো 25 ও -40\nসুতরাং অসমতাটির জন্য তিনটি ব্যবধি উৎপন্ন হয়\n$x \\leq - 40,\\  - 40 \\leq x \\leq 25$ এবং $x \\leq 25$\nকিন্তু শুধুমাত্র $- 40 \\leq x \\leq 25$ ব্যবধির জন্য অসমতাটি সত্য হয়।\nআবার $x \\in \\mathbb{R}_{+}$কারণ দৈর্ঘ্য কখনো ঋণাত্মক হতে পারে না।\n⸫ ব্যবধিটি হবে $0 \\leq x \\leq 25$\n$S = \\left\\{ x:x \\in \\mathbb{R}_{+};0 \\leq x \\leq 25 \\right\\}$\nS সেটের নিম্নসীমার সেট $= \\left\\{ x:x \\in \\mathbb{R}_{+};x \\leq 0 \\right\\}$\n⸫ S সেটের ইনফিমাম = 0\nS সেটের ঊর্ধ্বসীমার সেট $= \\{ x:x \\in \\mathbb{R}_{+};x \\geq 25\\}$\n⸫ S সেটের সুপ্রিমাম $= 25$\nনির্ণেয় ইনফিমাম 0 এবং সুপ্রিমাম 25।"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0041",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{AB \\leq AC \\leq BC}$",
+    "images": [
+     "data/media/hsc-hm2/ch01-image9.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0041-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$x = 2$হলে ত্রিভুজটির ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "চিত্রে ABC ত্রিভুজে $AB \\leq AC \\leq BC$ চিত্র\nAB = x\nAC = 2x – 1\nএবং BC = $x^{2} - 1$\nx = 2 হলে,\nAB = 2 একক\nAC = 2.2 – 1 একক\n= 4 – 1 একক = 3 একক\nএবং $BC = 2^{2} - 1$ একক\n$= (4 - 1)$ একক = 3 একক\nABC ত্রিভুজের অর্ধ-পরিসীমা, $S = \\frac{AB + AC + BC}{2}$\n$= \\frac{2 + 3 + 3}{2}$ একক = 4 একক\nABC ত্রিভুজের ক্ষেত্রফল $= \\sqrt{S(S - AB)(S - AC)(S - BC)}$ বর্গ একক\n$= \\sqrt{4.(4 - 2).(4 - 3).(4 - 3)}$বর্গ একক\n$= \\sqrt{4.2.1.1}$ বর্গ একক\n$= \\sqrt{8}$বর্গ একক $= 2\\sqrt{2}$বর্গ একক\n⸫ ত্রিভুজটির ক্ষেত্রফল $2\\sqrt{2}$বর্গ একক।"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0041-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$|AB - 1| < \\frac{1}{10}$হলে, দেখাও যে, $|BC| < \\frac{21}{100}$.৪",
+     "modelAnswer": "সৃজনশীল প্রশ্ন ২(খ) নং এর সমাধান দ্রষ্টব্য।"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0041-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "x এর ওপর কী শর্ত আরোপ করলে ABC ত্রিভুজটি অঙ্কন করা সম্ভব, সংখ্যারেখার সাহায্যে দেখাও।",
+     "modelAnswer": "ABC ত্রিভুজে $AB \\leq AC \\leq BC$\n$AB = x$\n$AC = 2x - 1$\nএবং $BC = x^{2} - 1$\nABC ত্রিভুজটি অঙ্কন করা সম্ভব যদি $AB + AC > BC$ হয়\nবা, $x + 2x - 1 > x^{2} - 1$\nবা, $3x - 1 > x^{2} - 1$\nবা, $x^{2} - 1 < 3x - 1$\nবা, $x^{2} - 1 - 3x + 1 < 0$\nবা, $x^{2} - 3x < 0$\nবা, $x(x - 3) < 0$\nঅসমতাটি সত্য হবে যদি x ও $(x - 3)$এর যেকোনো একটি ধনাত্মক ও অপরটি ঋণাত্মক হয়।\n⸫ অসমতাটি সত্য হবে যদি $0 < x < 3$ হয়\nনির্ণেয় শর্ত : $0 < x < 3$",
+     "answerTables": [
+      {
+       "head": [
+        "শর্ত",
+        "x",
+        "$\\left( \\mathbf{x - 3} \\right)$",
+        "$\\mathbf{x}\\left( \\mathbf{x - 3} \\right)$",
+        "সিদ্ধান্ত"
+       ],
+       "rows": [
+        [
+         "$x < 0$",
+         "$-$",
+         "$-$",
+         "$-$",
+         "গ্রহণযোগ্য নয়"
+        ],
+        [
+         "$0 < x < 3$",
+         "$+$",
+         "$-$",
+         "$-$",
+         "গ্রহণযোগ্য"
+        ],
+        [
+         "$x > 3$",
+         "$+$",
+         "$+$",
+         "$+$",
+         "গ্রহণযোগ্য নয়"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0042",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\left( \\mathbf{i} \\right)\\mathbf{- 6.5 \\leq x \\leq - 3.5\\ }\\left( \\mathbf{ii} \\right)\\left| \\mathbf{4 - 3x} \\right|\\mathbf{\\geq 5}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0042-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "মূলদ ও অমূলদ সংখ্যার পার্থক্য লেখ।",
+     "modelAnswer": "মূলদ ও অমূলদ সংখ্যার পার্থক্য :\n১. মূলদ সংখ্যাকে $\\frac{p}{q}$(p ও q পূর্ণসংখ্যা এবং $q \\neq 0$) আকারে প্রকাশ করা যায়। কিন্তু অমূলদ সংখ্যাকে $\\frac{p}{q}$(p ও q পূর্ণসংখ্যা এবং $q \\neq 0$) আকারে প্রকাশ করা যায় না।\n২. মূলদ সংখ্যাকে দশমিকে প্রকাশ করলে তা সসীম দশমিক অথবা আবৃত দশমিক হয়। কিন্তু অমূলদ সংখ্যাকে দশমিকে প্রকাশ করলে তা অসীম দশমিক ও অনাবৃৃত দশমিক হয়।"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0042-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(i) কে পরমমান চিহ্নের সাহায্যে প্রকাশ কর।",
+     "modelAnswer": "(i) এ প্রদত্ত অসমতা $- 6.5 \\leq x \\leq - 3.5$\nপ্রান্তীয় রাশিদ্বয়ের গাণিতিক গড়ের ঋণাত্মক মান $= \\frac{- 6.5 - 3.5}{2}$\n$= - \\frac{- 10}{2}$\n$= - ( - 5) = 5$\nঅসমতাটির প্রত্যেক পাশে 5 যোগ করে পাই,\n$- 6.5 + 5 \\leq x + 5 \\leq - 3.5 + 5$\nবা, $- 1.5 \\leq x + 5 \\leq 1.5$\nবা, $|x + 5| \\leq 1.5$\n⸫ অসমতাটির পরমমান চিহ্নের সাহায্যে প্রকাশিত রূপ : $|x + 5| \\leq 1.5$"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0042-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(ii) এর সমাধান কর এবং সমাধান সেট সংখ্যারেখায় দেখাও।",
+     "modelAnswer": "(ii) এ প্রদত্ত অসমতা, $|4 - 3x| \\geq 5$\n$(4 - 3x)$ অঋণাত্মক হলে,\n$4 - 3x \\geq 5$\nবা, $4 - 3x - 4 \\geq 5 - 4$[উভয় পাশে 4 বিয়োগ করে]\nবা, $- 3x \\geq 1$\nবা, $\\frac{- 3x}{3} \\geq \\frac{1}{3}$\nবা, $- x \\geq \\frac{1}{3}$\nবা, $x \\leq - \\frac{1}{3}$\nআবার, $(4 - 3x)$ ঋণাত্মক হলে,\n$- (4 - 3x) \\geq 5$\nবা, $- 4 + 3x \\geq 5$\nবা, $- 4 + 3x + 4 \\geq 5 + 4$\nবা, $3x \\geq 9$\nবা, $\\frac{3x}{3} \\geq \\frac{9}{3}$\nবা, $x \\geq 3$\nনিের্ণেয় সমাধান : $x \\leq - \\frac{1}{3}$ অথবা $x \\geq 3$\nসমাধান সেট, $s = \\{ x \\in R\\ :x \\leq - \\frac{1}{3}$ অথবা $x \\geq 3\\}$\nসংখ্যারেখায় সমাধান সেট :\nচিত্র"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0043",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{x + y - 4 \\geq 0}$ এবং $\\mathbf{2x - y + 2 \\leq 0.}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0043-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "যদি x যেকোনো বাস্তব সংখ্যা হয়, তবে x এর পরম মানকে সংজ্ঞায়িত কর।",
+     "modelAnswer": "x যেকোনো বাস্তব সংখ্যা হলে x এর পরমমানকে |x| দ্বারা প্রকাশ করা হয় এবং\n$|x| = \\left\\{ \\begin{array}{r} x,\\ x > 0 \\\\ 0,\\ x = 0 \\\\ - x,x < 0 \\end{array} \\right.$\nবা, $|x| = \\left\\{ \\begin{array}{r} x,x \\geq 0 \\\\ - x,x < 0 \\end{array} \\right.$"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0043-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$x = \\frac{2}{3}$ এবংy স্বাভাবিক সংখ্যা হলে, প্রথম অসমতা থেকে y এর সর্বনিম্ন মান নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত প্রথম অসমতা, $x + y - 4 \\geq 0$\n$x = \\frac{2}{3}$ এবং y স্বাভাবিক সংখ্যা হলে,\n$\\frac{2}{3} + y - 4 \\geq 0$\nবা, $y + \\frac{2 - 12}{3} \\geq 0$\nবা, $y - \\frac{10}{3} \\geq 0$\nবা, $y - \\frac{10}{3} + \\frac{10}{3} \\geq \\frac{10}{3}$\nবা, $y \\geq \\frac{10}{3}$\n⸫ y এর সর্বনিম্ন মান $\\frac{10}{3}$ ।"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0043-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "অসমতা দুইটির লেখচিত্র অঙ্কন করে এদের সমাধান এলাকা চিহ্নিত কর।",
+     "modelAnswer": "প্রদত্ত অসমতাদ্বয়, $x + y - 4 \\geq 0$\nএবং $2x - y + 2 \\leq 0$\nঅসমতাদ্বয়কে রৈখিক সমতায় প্রকাশ করে পাই,\n$x + y - 4 = 0$..............(1)\nএবং $2x - y + 2 = 0$...........(2)\n(1)নং সমীকরণ হতে পাই,\n$y = 4 - x$\nx এর বিভিন্ন মানের জন্য y এর সংশ্লিষ্ট মান নির্ণয় কর :\n(2)নং সমীকরণ হতে পাই,\n$y = 2x + 2$\nx- এর বিভিন্ন মানের জন্য y- এর সংশ্লিষ্ট মান নির্ণয় করি :\nএখন ছক কাগজের x ও y অক্ষ বরাবর ক্ষুদ্রতম 1 বর্গের বাহুর দৈর্ঘ্যকে 1 একক ধরে $( - 8,\\ 12),\\ ( - 6,\\ 10),\\ (0,\\ 4),\\ (4,\\ 0)$ ও $(10,\\  - 6)$ বিন্দুগুলি স্থাপন করে $x + y - 4 = 0$ সমীকরণের লেখরেখা আঁকি। আবার, $- 8,\\  - 14),\\ ( - 4,\\  - 6),\\ (0,\\ 2),\\ (4,\\ 10)$ও $(6,\\ 14)$ বিন্দুগুলো স্থাপন করে $2x - y + 2 = 0$ সমীকরণের লেখরেখা আঁকি।\n[[img:data/media/hsc-hm2/ch01-image10.png]]\nমূলবিন্দু $(0,\\ 0)$ তে $x + y - 4$ এর মান -4 যা ঋণাত্মক। সুতরাং $x + y - 4 = 0$ এর লেখরেখার পাশে মূলবিন্দু অবস্থিত তার বিপরীত পাশের সকল বিন্দুর জন্য$\\ x + y - 4 \\geq 0$। ছক কাগজে দাগ টেনে এর সমাধান (যার মধ্যে রেখাটি অন্তর্ভুক্ত) চিত্রিত করি।\nআবার, মূলবিন্দু $(0,\\ 0)$ তে $2x - y + 2$ এর মান 2 যা ধনাত্মক। সুতরাং $2x - y + 2 = 0$ এর লেখরেখার যে পাশে মূলবিন্দু আছে তার বিপরীত পাশের সকল বিন্দুর জন্য $2x - y + 2\\  \\leq 0$। ছক কাগজে দাগ টেনে এর সমাধান (যার মধ্যে রেখাটি অন্তর্ভুক্ত) চিত্রিত করি।\nঅতএব, অসমতা দুইটির ছেদাংশই (যার মধ্যে রেখা দুইটি অন্তর্ভুক্ত) অসমতা দুইটির সমাধানের লেখচিত্র। চিত্রে গাঢ়ভাবে চিহ্নিত অংশই এই লেখচিত্র।",
+     "answerTables": [
+      {
+       "head": [
+        "x",
+        "-8",
+        "-6",
+        "0",
+        "4",
+        "10"
+       ],
+       "rows": [
+        [
+         "y",
+         "12",
+         "10",
+         "4",
+         "0",
+         "-6"
+        ]
+       ]
+      },
+      {
+       "head": [
+        "x",
+        "-8",
+        "-4",
+        "0",
+        "4",
+        "6"
+       ],
+       "rows": [
+        [
+         "y",
+         "-14",
+         "-6",
+         "2",
+         "10",
+         "14"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0044",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\frac{\\mathbf{1}}{\\mathbf{|2x - 3|}}\\mathbf{>}5.$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0044-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সংখ্যারেখায় $\\sqrt{2}$ এর অবস্থান চিহ্নিত কর।",
+     "modelAnswer": "সংখ্যারেখায় $\\sqrt{2}$ এর অবস্থান :\n[[img:data/media/hsc-hm2/ch01-image11.png]]"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0044-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে প্রদত্ত অসমতাটি কখন অসংজ্ঞায়িত? অসমতাটি সমাধান কর এবং সমাধান সেট সংখ্যারেখায় দেখাও।",
+     "modelAnswer": "প্রদত্ত অসমতা, $\\frac{1}{|2x - 3|} > 5$\nঅসমতাটি অসংজ্ঞায়িত হবে যখন $2x - 3 = 0$\nবা, $2x = 3$\nবা, $x = \\frac{3}{2}$\nএখন, $\\frac{1}{|2x - 3|} > 5,\\ x \\neq \\frac{3}{2}$\nবা, $|2x - 3| < \\frac{1}{5},\\ x \\neq \\frac{3}{2}$\nবা, $- \\frac{1}{5} < 2x - 3 < \\frac{1}{5},\\ x \\neq \\frac{3}{2}$\nবা, $- \\frac{1}{5} + 3 < 2x - 3 + 3 < \\frac{1}{5} + 3,\\ x \\neq \\frac{3}{2}$\nবা, $\\frac{- 1 + 15}{5} < 2x < \\frac{1 + 15}{5},\\ x \\neq \\frac{3}{2}$\nবা, $\\frac{14}{5} < 2x < \\frac{16}{5},\\ x \\neq \\frac{3}{2}$\nবা, $\\frac{7}{5} < x < \\frac{8}{5},\\ x \\neq \\frac{3}{2}$[$\\frac{1}{2}$দ্বারা গুণ করে]\nনির্ণেয় সমাধান : $\\frac{7}{5} < x < \\frac{8}{5},\\ x \\neq \\frac{3}{2}$\nসমাধান সেট, $S = \\{ x \\in R\\ :\\ \\frac{7}{5} < x < \\frac{8}{5},\\ x \\neq \\frac{3}{2}\\ \\}$\nসংখ্যারেখায় সমাধান সেট :\nচিত্র"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0044-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "অসমতা চিহ্ন পরিবর্তন করে অসমতাটি সমাধান কর এবং সমাধান সেট সংখ্যারেখায় দেখাও।",
+     "modelAnswer": "প্রদত্ত অসমতা, $\\frac{1}{|2x - 3|} > 5$\nঅসমতা চিহ্ন পরিবর্তন করে,\n$\\frac{1}{|2x - 3|} < 5$\nবা, $|2x - 3| > \\frac{1}{5}$\n$(2x - 3)$ অঋণাত্মক হলে,\n$2x - 3 > \\frac{1}{5}$\nবা, $2x - 3 + 3 > \\frac{1}{5} + 3$\nবা, $2x > \\frac{1 + 15}{5}$\nবা, $2x > \\frac{16}{5}$\nবা, $x > \\frac{8}{5}$[$\\frac{1}{2}$দ্বারা গুণ করে]\nআবার, $(2x - 3)$ ঋণাত্মক হলে,\n$- (2x - 3) > \\frac{1}{5}$\nবা, $2x - 3 < - \\frac{1}{5}$\nবা, $2x - 3 + 3 < - \\frac{1}{5} + 3$\nবা, $2x < \\frac{- 1 + 15}{5}$\nবা, $2x < \\frac{14}{5}$\nবা, $x < \\frac{7}{5}$[$\\frac{1}{2}$ দ্বারা গুণ করে]\nনির্ণেয় সমাধান : $x < \\frac{8}{5}$ অথবা $x < \\frac{7}{5}$\nসমাধান সেট, $S = \\{ x \\in R\\ :x < \\frac{8}{5}$ অথবা $x < \\frac{7}{5}\\ \\}$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  }
+ ]
+}

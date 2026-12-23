@@ -1,0 +1,2416 @@
+{
+ "chapter": "ch-03",
+ "questions": [
+  {
+   "id": "hsc-hm2-03-cq-0001",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১: $\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{=}\\left| \\mathbf{bx - c} \\right|$\nদৃশ্যকল্প-২: $\\mathbf{2x = - 1 +}\\sqrt{\\mathbf{- 3}}$ এবং $\\mathbf{2y = - 1 -}\\sqrt{\\mathbf{- 3}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0001-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$- 5 + 12\\sqrt{- 1}$ এর বর্গমূল নির্ণয় কর।",
+     "modelAnswer": "$- 5 + 12\\sqrt{- 1} = - 5 + 12i$\n$= - 5 + 2.2.3i$\n$= 2^{2} + 2.2.3i + (3i)^{2} = (2 + 3i)^{2}$\n$= {\\pm (2 + 3i)}^{2}$\n$\\therefore\\sqrt{- 5 + 12\\sqrt{- 1}} = \\sqrt{(2 + 3i)^{2}} = \\pm (2 + 3i)$\nনির্ণেয় বর্গমূল $\\pm (2 + 3i)$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0001-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-১ এ $b = 1,\\ c = 2$ এবং $f(x) < \\frac{1}{4}$ হলে দেখাও যে, $f(x^{2} - 2) < \\frac{17}{17}$",
+     "modelAnswer": "দেওয়া আছে, $f(x) = |bx - c|$\n$b = 1,\\ c = 2$ হলে $f(x) = |x - 2|$\n$\\therefore f\\left( x^{2} - 2 \\right) = \\left| x^{2} - 2 - 2 \\right| = \\left| x^{2} - 4 \\right|$\nদেওয়া আছে, $f(x) < \\frac{1}{4}$\nবা, $|x - 2| < \\frac{1}{4}\\ldots\\ldots\\ldots\\ldots(i)$\nআমরা জানি, $\\left| (x - 2) - 4 \\right| \\leq |x - 2| + |4|$\nবা, $|x + 2| \\leq |x - 2| + 4$\nবা, $|x + 2| < \\frac{1}{4} + 4$\nবা, $|x + 2| < \\frac{17}{4}\\ldots\\ldots\\ldots\\ldots(ii)$\n$(i)$ ও $(ii)$ গুণ করে পাই,\n$|x - 2|.|x + 2| < \\frac{1}{4}.\\frac{17}{4}$\nবা, $\\left| (x - 2)(x + 2) \\right| < \\frac{17}{16}$\nবা, $\\left| x^{2} - 4 \\right| < \\frac{17}{16}$\n$\\therefore f(x^{2} - 2) < \\frac{17}{17}$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0001-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-২ এর আলোকে প্রমাণ কর, $x^{4} + x^{3}y + x^{2}y^{2} + xy^{3} + y^{4} = - 1$",
+     "modelAnswer": "দৃশ্যকল্প-২ হতে,\n$2x = - 1 + \\sqrt{- 3}$\nবা, $x\\frac{- 1 + \\sqrt{- 3}}{2}$\nবা, $x = \\omega$\nএবং $2y = - 1—3$\nবা, $y\\frac{- 1 - \\sqrt{- 3}}{2}$\nবা, $y = \\omega^{2}$\nবামপক্ষ = $x^{4} + x^{3}y + x^{2}y^{2} + xy^{3} + y^{4}$\n$= \\omega^{4} + \\omega^{3}.\\omega^{2} + \\omega^{2}.\\left( \\omega^{2} \\right)^{2} + \\omega.\\left( \\omega^{2} \\right)^{3} + \\left( \\omega^{2} \\right)^{4}$\n$= \\omega + 1.\\omega^{2} + \\omega^{2}.\\omega^{4} + \\omega.\\omega^{6} + \\omega^{8}$\n$= \\omega + \\omega^{2} + \\omega^{6} + \\omega.1 + \\omega^{2}\\ \\ \\ \\ \\ \\ \\ \\ \\left\\lbrack \\omega^{3} = 1 \\right\\rbrack$\n$= \\omega + \\omega^{2} + 1 + \\omega + \\omega^{2}$\n$= \\left( \\omega + \\omega^{2} \\right) + \\left( 1 + \\omega + \\omega^{2} \\right)$\n$= - 1 + 0\\ \\ \\ \\ \\ \\left\\lbrack 1 + \\omega + \\omega^{2} = 0 \\right\\rbrack$\n$= - 1$= ডানপক্ষ\n$\\therefore x^{4} + x^{3}y + x^{2}y^{2} + xy^{3} + y^{4} = - 1$. (প্রমাণিত)"
+    }
+   ],
+   "source": "রা, বো. ’১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0002",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{Z}$ একটি জটিল সংখ্যা এবং $\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{= 5x + 1}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0002-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$S = \\left\\{ x:x \\in R,\\  - 9 < f(x) < 16 \\right\\}$ এর সুপ্রিয়াম নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = 5x + 1$\n$S = \\left\\{ x:x \\in R,\\  - 9 < f(x) < 16 \\right\\}$\nএখন $- 9 < 5x + 1 < 16$\nবা, $- 9 - 1 < 5x + 1 - 1 < 16 - 1$\nবা, $- 10 < 5x < 15$\nবা, $- 2 < x < 3$\n$\\therefore S = \\left\\{ x:x \\in R,\\  - 2 < x < 3 \\right\\}$\n$\\therefore Sup\\ S = 3.$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0002-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\frac{1}{\\left| f(x) \\right|} > \\frac{1}{9},x \\neq - \\frac{1}{5}$ সমাধান করে সমাধান সেট সংখ্যারেখায় উপস্থাপন কর।",
+     "modelAnswer": "দেওয়া আছে, $\\frac{1}{\\left| f(x) \\right|} > \\frac{1}{9},x \\neq - \\frac{1}{5}$\nবা, $\\frac{1}{|5x + 1|} > \\frac{1}{9}$\nবা, $|5x + 1| < 9$\nবা, $- 9 < 5x + 1 - 1 < 9$\nবা, $- 9 - 1 < 5x + 1 - 1 < 9 - 1$\nবা, $- 10 < 5x < 8$\nবা, $- 2 < x < \\frac{8}{5}$\nনির্ণেয় সমাধান: $- 2 < x < \\frac{8}{5}$ এবং $x \\neq - \\frac{1}{5}$\nনির্ণেয় সমাধান সেট $= \\left\\{ x:x \\in R,\\  - 2 < x < \\frac{8}{5},\\ x \\neq - \\frac{1}{5} \\right\\}$\nসংখ্যারেখায়:\n[[img:data/media/hsc-hm2/ch03-image1.png]]"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0002-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$|2Z + 3| = |3Z + 1|$ দ্বারা নির্দেশিত সঞ্চরপথ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $Z$ একটি জটিল সংখ্যা\n$\\therefore Z = x + iy$\nএবং $|2Z + 3| = |3Z + 1|$\nবা,$\\left| 2(x + iy) + 3 \\right| = \\left| 3(x + iy) + 1 \\right|$\nবা, $\\left| (2x + 3) + i2y \\right| = \\left| 3(3x + 1) + i3y \\right|$\nবা, $\\sqrt{(2x + 3)^{2} + (2y)^{2}} = \\sqrt{(3x + 1)^{2} + (3y)^{2}}$\nবা, $(2x + 3)^{2} + (2y)^{2} = (3x + 1)^{2} + (3y)^{2}$\nবা, ${4x}^{2} + 12x + 9 + {4y}^{2} = {9x}^{2} + 6x + 1 + {9y}^{2}$\nবা, ${4x}^{2} - {9x}^{2} + {4y}^{2} - {9y}^{2} + 12x - 6x + 9 - 1 = 0$\nবা,${- 5x}^{2} - {5y}^{2} + 6x + 8 = 0$\n$\\therefore{5x}^{2} + {5y}^{2} - 6x - 8 = 0$\nইহাই নির্ণয় সঞ্চারপথ যা বৃত্ত নির্দেশ করে।"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0003",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "উদ্দীপক: $\\mathbf{z = - 2 + 2i}$ একটি জটিল সংখ্যা এবং $\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{=}\\mathbf{x}^{\\mathbf{3}}\\mathbf{+}\\mathbf{2x}^{\\mathbf{2}}\\mathbf{+ x + 3}$ একটি বহুপদী রাশি।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0003-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$z$ এর মুখ্য আর্গুমেন্ট বের কর।",
+     "modelAnswer": "দেওয়া আছে, $z = - 2 + 2i$\n$z$ এর মুখ্য আর্গুমেন্ট $= \\pi - \\tan^{- 1}\\left| \\frac{2}{- 2} \\right|$\n$= \\pi - \\tan^{- 1}(1)$\n$= \\pi - \\frac{\\pi}{4} = \\frac{3\\pi}{4}$\nনির্ণেয় আর্গুমেন্ট $\\frac{3\\pi}{4}$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0003-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f(x) = 0$ বহুপদীর সমীকরণের মূলত্রয় $\\alpha,\\beta,\\gamma$ হলে $\\sum{}_{}^{}\\alpha^{3}$ এর মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = x^{3} + {2x}^{2} + x + 3$\nএখন $f(x) = x^{3} + {2x}^{2} + x + 3$ সমীকরণের মূলত্রয় $\\alpha,\\beta,\\gamma$\n$\\therefore\\alpha + \\beta + \\gamma = - \\frac{2}{1} = - 2$\n$\\alpha\\beta + \\beta\\gamma + \\gamma\\alpha = \\frac{1}{1} = 1$\n$\\alpha\\beta\\gamma = - \\frac{3}{1} = - 3$\n$\\sum{}_{}^{}\\alpha^{3} = \\alpha^{3} + \\beta^{3} + \\gamma^{3}$\n${= \\alpha}^{3} + \\beta^{3} + \\gamma^{3} - 3\\alpha\\beta\\gamma + 3\\alpha\\beta\\gamma$\n$= (\\alpha + \\beta + \\gamma)\\left( \\alpha^{2} + \\beta^{2} + \\gamma^{2} - \\alpha\\beta - \\beta\\gamma - \\gamma\\alpha \\right) + 3\\alpha\\beta\\gamma$\n$= (\\alpha + \\beta + \\gamma)\\left\\{ (\\alpha + \\beta + \\gamma)^{2} - 3\\ (\\alpha\\beta + \\beta\\gamma + \\gamma\\alpha) \\right\\} + 3\\alpha\\beta\\gamma$\n$= ( - 2)\\left\\{ {- 2}^{2} - 3 \\times 1 \\right\\} + 3( - 3)$\n$= ( - 2)(4 - 3) - 9$\n$= - 2 - 9 = - 11$\nনির্ণেয় মান $- 11$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0003-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\overline{z} = \\left( a^{2} + 2 \\right) + ib$ সমীকরণের মূল $a$ এবং $b$ এর প্রকৃতি নিরূপণ কর।",
+     "modelAnswer": "দেওয়া আছে, $z = - 2 + 2i$\n$\\therefore\\overline{z} = - 2 - 2i$\nআবার, $\\overline{z} = \\left( a^{2} + 2 \\right) + ib$\nবা, $- 2 - 2i = \\left( a^{2} + 2 \\right) + ib$\nবা, $\\left( a^{2} + 2 \\right) + ib = - 2 - 2i\\ldots\\ldots\\ldots\\ldots(1)$\n$(1$) নং সমীকরণের উভয়পক্ষ হতে বাস্তব এবং অবাস্তব অংশ সমীকৃত করে পাই,\n$a^{2} + 2 = - 2$ এবং $b = - 2$\nবা, $a^{2} = - 2 - 2$\nবা, $a^{2} = - 4$\nবা, $a^{2} = 4i^{2}\\ \\ \\ \\ \\ \\ \\left\\lbrack i^{2} = - 1 \\right\\rbrack$\n$\\therefore a = \\pm 2i$\nসুতরাং দেখা যাচ্ছে $a$ অবাস্তব সংখ্যা এবং $b$ বাস্তব সংখ্যা।"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0004",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{= x - 2}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0004-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\mathbf{- 1 \\leq f(x) \\leq 11}$ অসমতাটির পরমমান চিহ্নের সাহায্যে প্রকাশ কর।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = x - 2$\nএখন, $- 1 \\leq f(x) \\leq 11$\nবা, $\\  - 1 \\leq x - 2 \\leq 11$\nএখানে, $\\frac{- 1 + 11}{2} = \\frac{10}{2} = 5$\nপ্রত্যেক পক্ষে $( - 5)$ যোগ করে পাই,\n$- 1 - 5 \\leq x - 2 \\leq 11 - 5$\nবা, $- 6 \\leq x - 2 \\leq 6$\n$\\therefore|x - 2| \\leq 6$\n$\\therefore$ পরমমান চিহ্নের সাহায্যে প্রকাশিত আকার: $|x - 2| \\leq 6$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0004-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\frac{f(x)}{f(x + 2)} > \\frac{f(x + 3)}{f(x + 4)}$ অসমতার সমাধান সেট সংখ্যারেখায় দেখাও।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = x - 2$\n$\\frac{f(x)}{f(x + 2)} > \\frac{f(x + 3)}{f(x + 4)}$\nবা, $\\frac{x - 2}{(x + 2) - 2} > \\frac{(x + 3) - 2}{(x + 4) - 2}$\nবা, $\\frac{x - 2}{x} > \\frac{x + 1}{x + 2}$\nবা, $\\frac{x - 2}{x} - \\frac{x + 1}{x + 2} > 0$\nবা, $\\frac{\\left( x^{2} - 4 \\right) - \\left( x^{2} + x \\right)}{x(x + 2)} > 0$\nবা, $\\frac{- x + 4}{x(x + 2)} > 0$\nবা, $\\frac{x + 4}{x(x + 2)} < 0\\ldots\\ldots\\ldots\\ldots(1)$\n$(1)$ নং সত্য হবে যদি $x,\\ (x + 2),\\ (x + 4)$ রাশি তিনটির যেকোনো একটি ঋণাত্মক ও অপর দুইটি ধনাত্মক হয়।\nসুতরাং$(1)$ নং সত্য হবে যদি এবং কেবল যদি $x\\  < - 4$ অথবা $- 2 < x\\  < 0$ হয়।\nনির্ণেয় সমাধান অথবা\nএবং সমাধান সেট $x\\  < - 4$ অথবা $- 2 < x\\  < 0$\nনিম্নে সংখ্যারেখায় সমাধান সেট দেখানো হলো:\n[[img:data/media/hsc-hm2/ch03-image2.png]]",
+     "answerTables": [
+      {
+       "head": [
+        "শর্ত",
+        "$x + 4)$ এর চিহ্ন",
+        "$(x + 2)$এর চিহ্ন",
+        "$x$ এর চিহ্ন"
+       ],
+       "rows": [
+        [
+         "$x\\  < - 4$",
+         "-",
+         "-",
+         "-"
+        ],
+        [
+         "$- 4 < \\ x\\  < - 2$",
+         "+",
+         "-",
+         "-"
+        ],
+        [
+         "$- 2 < x\\  < 0$",
+         "+",
+         "+",
+         "-"
+        ],
+        [
+         "$x\\  > 0$",
+         "+",
+         "+",
+         "+"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "hsc-hm2-03-cq-0004-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$z = p + iq$ হলে, $\\left| f(z + 6) \\right| + \\left| f(z - 2) \\right| = 10$ দ্বারা নির্দেশিত সঞ্চারপথের সমীকরণ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = x - 2\\ ,z = p + iq$\nএখন, $\\left| f(z + 6) \\right| + \\left| f(z - 2) \\right| = 10$\nবা, $|z + 6 - 2| + |z - 2 - 2| = 10$\nবা, $|z + 4| + |z - 4| = 10$\nবা, $|p + ip + 4| + |p + ip - 4| = 10$\nবা, $\\left| (p + 4) + ip \\right| + \\left| (p - 4) + ip \\right| = 10$\nবা, $\\sqrt{(p + 4)^{2} + q^{2}} + \\sqrt{(p - 4)^{2} + q^{2}} = 1 =$\nবা, $\\left( \\sqrt{(p + 4)^{2} + q^{2}} \\right)^{2} = \\left( 10 - + \\sqrt{(p - 4)^{2} + q^{2}} \\right)^{2}$ বর্গ করে\nবা, $p^{2} + 8p + 16 + q^{2} = 100 - 20\\sqrt{(p - 4)^{2} + q^{2}} + p^{2} - 8p + 16 + q^{2}$\nবা, $20\\sqrt{p^{2} - 8p + 16 + q^{2}} = 100 - 16p$\nবা, $5\\sqrt{p^{2} - 8p + q^{2} + 16} = 25 - 4p$\nবা, $\\left( 5\\sqrt{p^{2} - 8p + q^{2} + 16} \\right)^{2} = (25 - 4p)^{2}$ পুনরায় বর্গ\nবা, ${25p}^{2} - 200p + {25q}^{2} + 400 = 625 - 200p + {16p}^{2}$\nবা, ${9p}^{2} + {25q}^{2} = 225$\n$\\therefore\\frac{p^{2}}{25} + \\frac{q^{2}}{9} = 1$ যা নির্ণেয় সঞ্চারপথের সমীকরণ।"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0005",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১: $\\mathbf{z = 3x + 4y}$\nশর্তসমূহ: $\\mathbf{x + y \\leq 450}$\n$\\mathbf{2x + y \\leq 600}$\n$\\mathbf{y \\leq 400}$\n$\\mathbf{x,y \\geq 0}$\nদৃশ্যকল্প-২: $\\mathbf{y}^{\\mathbf{2}}\\mathbf{+ y + 1 = 0}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0005-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$5i$ এর বর্গমূল নির্ণয় কর।",
+     "modelAnswer": "$5i$ এর বর্গমূল $= \\pm \\sqrt{5i} = \\pm \\sqrt{\\frac{5}{2}2i}$\n$= \\pm \\sqrt{\\frac{5}{2}(1 + 2i - 1)}$\n$= \\pm \\sqrt{\\frac{5}{2}\\left( 1 + 2i + i^{2} \\right)}\\ \\ \\ \\ \\ \\ \\ \\ \\left\\lbrack i^{2} = - 1 \\right\\rbrack$\n$= \\pm \\sqrt{\\frac{5}{2}(1 + i)^{2}}$\n$= \\pm \\sqrt{\\frac{5}{2}}(1 + i)^{2}$\nনির্ণেয় বর্গমূল $\\pm \\frac{5}{2}(1 + i)^{2}$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0005-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-১ হতে লেখচিত্রের সাহায্যে এর সর্বোচ্চ মান নির্ণয় কর।",
+     "modelAnswer": "অভীষ্ট ফাংশন, $z = 3x + 4y$\nশর্তসমূহ: $\\mathbf{x + y \\leq 450}$\n$2x + y \\leq 600$\n$y \\leq 400$\n$x,y \\geq 0$\nঅসমতাগুলিকে সমতা ধরে সমাধানযোগ্য সমীকরণসমূহ হতে কয়েকটি বিন্দুর স্থানাঙ্ক নির্ণয় করি:\n$x + y = 450$\nবা, $\\frac{x}{450} + \\frac{y}{450} = 1\\ldots\\ldots\\ldots\\ldots(1)$\nঅর্থাৎ $A\\ (450,0)B(0,450)$\n$2x + y = 600$\n$\\frac{2x}{300} + \\frac{y}{600} = 1\\ldots\\ldots\\ldots\\ldots(2)$\nঅর্থাৎ $C\\ (300,0)B(0,600)$\n$y = 400\\ldots\\ldots\\ldots\\ldots(3)$ যা সর্বদাই অক্ষের $x$ সমান্তরাল\n$x = 0\\ldots\\ldots\\ldots\\ldots(4)$\nএবং $y = 0\\ldots\\ldots\\ldots\\ldots(5)$\n$x$ ও $y$ অক্ষকে বরাবর ক্ষুদ্রতম বর্গের বাহুর দৈর্ঘ্য $25$ একক ধরে ছক কাগজে লেখচিত্র অঙ্কন করে সমাধান এলাকা চিহ্নিত করি।\n[[img:data/media/hsc-hm2/ch03-image4.png]]\nলেখচিত্র হতে পাই, সমাধান এলাকা $OCEFG$ ।\n$E,F,G$বিন্দুর স্থানাঙ্ক যথাক্রমে $(150,300),(50,400),(0,400)$\nএখানে $O(0,0)$ বিন্দুতে $z = 0 + 0 = 0$\n$C(300,0)$বিন্দুতে $z = 3 \\times 300 + 4 \\times 0 = 900$\n$E(150,300)$ বিন্দুতে $z = 3 \\times 150 + 4 \\times 300 = 1650$\n$F(50,400)$ বিন্দুতে $z = 3 \\times 50 + 4 \\times 400 = 1750$\n$G(0,400)$ বিন্দুতে $z = 3 \\times 0 + 4 \\times 400 = 1600$\nদেখা যাচ্ছে যে $F(50,400)$ বিন্দুতে z এর মান 1750 যা সর্বোচ্চ।\nনির্ণেয় সর্বোচ্চমান $1750$\nঘ. দৃশ্যকল্প-২ এর সমীকরণ, $y^{2} + y + 1 = 0$\nবা, $y = \\frac{- 1 \\pm \\sqrt{1^{2} - 4.1.1}}{2.1}$\n$= \\frac{- 1 \\pm \\sqrt{- 3}}{2}$\n$= \\frac{- 1 \\pm \\sqrt{3i}}{2}\\ \\ \\ \\ \\ \\ \\left\\lbrack i = \\sqrt{- 1} \\right\\rbrack$\n$= \\frac{- 1 + \\sqrt{3i}}{2}, = \\frac{- 1 - \\sqrt{3i}}{2} = \\omega,\\omega^{2}$\nসমীকরণটির মূলদ্বয় $p = \\omega$ এবং $q = \\omega^{2}$\nএখন, $p^{m} + q^{m} = \\ \\omega^{m} + \\left( \\omega^{2} \\right)^{m} = \\omega^{m} + \\omega^{2m}$\nএখানে, $m = 3n$ হলে,\n$p^{m} + q^{m} = \\ \\omega^{3n} + \\left( \\omega^{2} \\right)^{3n}$\n$= \\left( \\omega^{3} \\right)^{n} + \\left( \\omega^{3} \\right)^{2n} = 1 + 1\\ \\ \\ \\ \\ \\ \\ \\ \\left\\lbrack \\omega^{3} = 1 \\right\\rbrack$\n$= 2$\n$m = 3n + 1$ হলে,\n$p^{m} + q^{m} = \\ \\omega^{3n + 1} + \\left( \\omega^{2} \\right)^{3n + 1}$\n$= \\left( \\omega^{3} \\right)^{n}.\\omega + \\left( \\omega^{3} \\right)^{2n}.\\omega^{2}$\n$= \\omega + \\omega^{2}\\ \\ \\ \\ \\ \\left\\lbrack \\omega^{3} = 1 \\right\\rbrack$\n$= - 1\\ \\ \\ \\ \\ \\ \\ \\ \\ \\left\\lbrack 1 + \\omega + \\omega^{2} = 0 \\right\\rbrack$\n$m = 3n + 2$ হলে,\n$p^{m} + q^{m} = \\ \\omega^{3n + 2} + \\left( \\omega^{2} \\right)^{3n + 2}$\n$= \\left( \\omega^{3} \\right)^{n}.\\omega^{2} + \\left( \\omega^{3} \\right)^{2n}.\\omega^{3}.\\omega$\n$= \\omega^{2} + \\omega\\ \\ \\ \\ \\ \\left\\lbrack \\omega^{3} = 1 \\right\\rbrack$\n$= - 1\\ \\ \\ \\ \\ \\ \\ \\ \\ \\left\\lbrack 1 + \\omega + \\omega^{2} = 0 \\right\\rbrack$\nঅর্থাৎ m এর মান 3 দ্বারা বিভাজ্য হলে$\\ p^{m} + q^{m}$ এর মান 2 এবং m এর মান অপর যেকোনো পূর্ণসংখ্যা হলে $p^{m} + q^{m}$ এর মান -1.\n$\\therefore \\,\\,\\,p^{m}+q^{m}=\\left\\{ {}_{-1,\\,\\text{যখন স অপর কোনো সংখ্যা}}^{2,\\,\\,\\text{যখন স এর মান দ্বারা বিভাজন্য}} \\right.$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0005-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-২ এর সমীকরণটির মূলদ্বয় হলে দেখাও যে $p^{m}+q^{m}=\\left\\{ {}_{-1,\\,\\text{যখন স অপর কোনো পূণ}©\\text{সংখ্যা}}^{2,\\,\\,\\text{যখন স এর মান দ্বারা বিভাজন্য}} \\right.$",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0006",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১: $p(x)\\  = \\ a\\  + \\ bx\\  + {cx}^{2}$\nদশ্যকল্প-২: এককের একটি কাল্পনিক ঘনমূল $\\omega$ ।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0006-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$- \\ 3\\ –\\ 4i$ এর বর্গমূল নির্ণয় কর।",
+     "modelAnswer": "$- 3\\ –\\ 4i\\  = 1 - 4i\\  - \\ 4$\n$= \\ 1 - 4i\\  + \\ 4i\\ \\lbrack:\\ i^{2} = - 1\\rbrack$\n$= \\ {(1)}^{2} - 2.1.2i\\  + {(2i)}^{2} = {(1 - 2i)}^{2}$\n.:. $\\sqrt{- 3 - 4i} = \\pm (1 - 2i)$\nনির্ণেয় বর্গমূল $\\pm (1 - 2i).$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0006-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-১ এর সাহায্যে যদি ${\\{ p(\\omega)\\}}^{3} + \\left\\{ p\\left( \\frac{1}{\\omega} \\right) \\right\\}^{3} = 0$.\nহয়, তবে দেখাও যে, $a\\  = \\ \\frac{1}{2}(b\\  + \\ c)$ অথবা $c\\  = \\ \\frac{1}{2}(a\\  + \\ b).$",
+     "modelAnswer": "দেওয়া আছে, $p(x)\\  = \\ a\\  + \\ bx\\  + \\ {cx}^{2}$\n.:. $\\ p(\\omega)\\  = \\ a\\  + \\ b\\omega\\  + \\ {c\\omega}^{2}\\  = u$(ধরি)\n$p\\left( \\frac{1}{\\omega} \\right) = a + b\\left( \\frac{1}{\\omega} \\right) + c\\left( \\frac{1}{\\omega} \\right)^{2}$\n$= a + \\frac{b}{\\omega} + \\frac{c}{\\omega^{2}} = v$ (ধরি)\nআবার, ${\\{ p(w)\\}}^{3}\\  + \\ \\left\\{ p\\left( \\frac{1}{\\omega} \\right)\\  \\right\\}^{3} = 0$\nবা, $\\ u^{3} + v^{3}\\  = \\ 0$\nবা, $(u\\  + v)\\ (u^{2}\\ –uv\\  + v^{2})\\  = \\ 0$\nবা, $(u + v)\\ \\{ u^{2}\\  + \\ (\\omega\\  + \\ \\omega^{2})\\ uv\\  + \\ v^{2}.\\ \\ \\omega^{3}\\}\\  = \\ 0$\n$\\lbrack.:.\\ 1 + \\ \\omega + \\ \\omega^{2} = \\ 0\\ Ges\\ \\omega^{3} = \\ 1\\rbrack$\nবা, $(u + v)\\ (u^{2}\\  + \\ uv\\omega\\  + \\ {uv\\omega}^{2} + v^{2}.\\ \\omega^{3})\\  = \\ 0$\nবা, $(u + v)\\ \\{ u(u\\  + \\ v\\omega)\\  + \\ {v\\omega}^{2}(u\\  + \\ v\\omega)\\}\\  = \\ 0$\nবা, $(u + v)\\ (u + \\ v\\omega)\\ (u\\  + \\ {v\\omega}^{2})\\  = \\ 0$\nবা, $u + v = 0$\nবা, $a\\  + \\ b\\omega + \\ {c\\omega}^{2} + a + \\frac{b}{\\omega} + \\frac{c}{\\omega^{2}} = \\ 0$\nবা, ${a\\omega}^{2} + \\ {b\\omega}^{3} + \\ {c\\omega}^{4}\\  + \\ {a\\omega}^{2} + \\ b\\omega\\  + \\ c = \\ 0$\nবা, ${a\\omega}^{2} + \\ b\\  + \\ c\\omega\\  + \\ {a\\omega}^{2}\\  + \\ b\\omega\\  + \\ c\\  = \\ 0\\ \\lbrack.:.\\ \\omega^{3}\\  = \\ 1\\rbrack.$\nবা, ${2a\\omega}^{2}\\  + \\ b(1 + \\ \\omega)\\  + \\ c(1\\  + \\ \\omega)\\  = \\ 0$\nবা, ${2a\\omega}^{2}\\  - \\ {b\\omega}^{2}\\  - \\ {c\\omega}^{2}\\  = \\ 0\\ \\lbrack.:.\\ 1 + \\ \\omega\\  + \\ \\omega^{2} = \\ 0\\rbrack$\nবা,$\\ \\omega^{2}\\ (2a\\ –\\ b\\  - \\ c)\\  = \\ 0$\nবা,$\\ 2a\\ –\\ b\\  - \\ c\\  = \\ 0\\ \\lbrack.:.\\ \\omega^{2} \\neq 0\\rbrack$\nবা, $2a\\  = \\ b\\  + \\ c$\n.:. $\\ a\\  = \\frac{1}{2}(b\\  + \\ c)$\nঅথবা, $\\ u + \\ v\\omega\\  = \\ 0.$\nবা, $a\\  + \\ b\\omega + \\ {c\\omega}^{2} + \\ (a\\  + \\frac{b}{\\omega} + \\ \\frac{c}{\\omega^{2}})\\ \\omega = \\ 0$\nবা, $a\\  + \\ b\\omega\\  + \\ {c\\omega}^{2}\\  + \\ a\\omega\\  + \\ b\\  + \\ \\frac{c}{\\omega} = \\ 0$\nবা, $a\\omega\\  + \\ {b\\omega}^{2}\\  + \\ {c\\omega}^{3}\\  + \\ {a\\omega}^{2}\\  + \\ b\\omega\\  + \\ c\\  = \\ 0$\nবা,$\\ a(\\omega + \\ \\omega^{2})\\  + \\ 2c\\  + b\\ (\\omega\\  + \\ \\omega^{2})\\  = \\ 0\\ \\lbrack.:.\\ \\omega^{3} = \\ 1\\rbrack$\nবা, $- \\ a\\  + \\ 2c\\  - \\ b\\  = \\ 0\\ \\lbrack.:.\\ 1\\  + \\ \\omega\\  + \\ \\omega^{2}\\  = \\ 0\\rbrack$\nবা, $2c\\  = \\ a\\  + b$\n.:. $c\\  = \\frac{1}{2}\\ (a\\  + \\ b)$\nঅতএব, $\\ a\\  = \\frac{1}{2}\\ (b\\  + \\ c)$ অথবা $c\\  = \\ \\frac{1}{2}(a\\  + \\ b).$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0006-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-২ হতে প্রমাণ কর যে, $1\\  + \\ \\omega + \\ \\omega^{2} = \\ 0.$\n[ব. বো, '১৯]",
+     "modelAnswer": "এখানে, এককের একটি কাল্পনিক ঘনমূল $\\omega$\n.:. $\\omega = \\frac{- 1 + \\sqrt{3i}}{2}$\n.:. এককের অপর কাল্পনিক ঘনমূল $\\omega^{2} = \\frac{- 1 - \\sqrt{3i}}{2}$\nবামপক্ষ $= \\ 1 + \\ \\omega\\  + \\ \\omega^{2}$\n$= 1 + \\frac{- 1 + \\sqrt{3i}}{2} + \\frac{- 1 - \\sqrt{3i}}{2}$\n$= \\frac{2 - 1 + \\sqrt{3i} - 1 - \\sqrt{3i}}{2}$\n$= \\ \\frac{2 - 2}{2} = \\frac{0}{2} = 0 =$ডানপক্ষ\n.:. $1 + \\ \\omega + \\ \\omega^{2}\\  = \\ 0.$ (দেখানো হলো)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0007",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{a\\  =}\\mathbf{x}^{\\mathbf{3}}\\mathbf{,\\ b\\  = \\ 8.}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0007-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "bi এর বর্গমূল নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $b\\  = \\ 8$\n.:. $\\ bi\\  = \\ 8i$\n8i এর বর্গমূল $= \\sqrt{8i}$\nমনে করি, $\\sqrt{8i}\\  = \\ x + iy\\ ............(i)$\nবা, $8i\\  = \\ {(x\\  + \\ iy)}^{2}$ [বর্গ করে]\nবা, $0\\  + \\ 8i\\  = x^{2} - y^{2} + i2xy$\nউভয়পক্ষ হতে বাস্তব ও অবাস্তব অংশ সমীকৃত করে পাই,\n.:. $\\ x^{2}\\ –\\ y^{2} = \\ 0\\ ......(ii)\\ Ges\\ 2xy\\  = \\ 8$\nএখন, ${(x^{2}\\  + \\ y^{2})}^{2}\\  = \\ {(x^{2}\\  + \\ y^{2})}^{2}\\  + \\ 4x^{2}y^{2}$\n$= \\ 0 + \\ {(2xz)}^{2}\\  = \\ 8^{2}\\  = \\ 64$।\n.:. $\\ x^{2} + y^{2} = \\ 8\\ ..................(iii)$\n(i) ও (iii)নং যগো করে পাই,\n$\\ {2x}^{2}\\  = \\ 8$\nবা, ${x\\ }^{2} = 4$\nবা, $\\ x\\  = \\  \\pm 2$\n(ii)নং হতে (iii)নং বিয়গো করে পাই,\n${- 2y}^{2} = - 8$\nবা, $y^{2}\\  = \\ 4$\nবা, $\\ \\ y = \\pm 2$\n(i) নং হতে, $\\sqrt{8i}\\  = \\pm 2 \\pm i2$\n$= \\  \\pm \\ 2(1 + i)$\n.:. 8i এর বর্গমূল $= \\pm \\ 2(1 + i)$\nনির্ণেয় বর্গমূল $\\pm \\ 2(1\\  + i)$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0007-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "${(2a\\  - \\frac{2}{a})}^{10}$ এর বিস্তৃতিতে যে পদটি ধ্রুব তার মান নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত রাশি $= \\ \\left( 2a - \\frac{1}{a} \\right)^{10}$\n$= \\left( {2x}^{2} - \\frac{2}{x^{2}} \\right)^{10}\\lbrack.:.\\ \\ a\\  = x^{3}\\rbrack$\nমনে করি$\\ \\ \\left( {2x}^{3} - \\frac{2}{x^{3}} \\right)^{10}$ এর বিস্তৃতিতে $(r + \\ 1)$ তম পদটি ধ্রুব পদ।\n.:. $(r + \\ 1)$ তম পদ $= \\ 10_{C_{r}}\\ {({2x}^{3})\\ }^{10 - r}.\\left( \\frac{- 2}{x^{3}} \\right)^{r}$\n$= \\ 10_{C_{r}}.2^{10 - r}.x^{30 - 3r}\\ .\\ {( - 2)}^{r}\\ .x^{- 3r}$\n$= \\ 10_{C_{r}}.2^{10 - r}.{( - 2)}^{r}.x^{30 - 6r}$\nধ্রুব পদের জন্য, 30 – 6r = 0\nবা, 6r = 30\nবা, $r\\  = \\ 5$\n$\\therefore\\ (5\\  + \\ 1$) তম বা 6 তম পদটি ধ্রুব\n$\\therefore$ ধ্রুব পদ = $10C_{5}.\\ 2^{10 - 5}.( - 2)^{5}$\n= $10C_{5}.\\ 2^{5}.\\ ( - 2)^{5}$ =\n$- 10C_{5.}2^{10}$ = - 258048\nনির্ণেয় ধ্রুব পদের মান – 258048."
+    },
+    {
+     "id": "hsc-hm2-03-cq-0007-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$a\\ –\\ b\\  = \\ 0$ সমীকরণের জটিল মূলদ্বয় $\\ \\ z_{1}\\ I\\ z_{2}$ হলে, । প্রমাণ কর যে, $arg(z_{1}z_{2})\\  = \\ arg(z_{1})\\  + \\ arg(z_{2})$।\n[দি. বো, '১৯]",
+     "modelAnswer": "দেওয়া আছে, $a - b\\  = \\ 0$\nবা, $X^{3} - \\ 8\\  = \\ 0\\ \\lbrack a\\  = ,x^{3}\\ b\\  = 8$]।\nবা, ${x^{3} - 2\\ }^{3} = \\ 0$\nবা, ($x\\  - \\ 2)$ (${x\\ }^{2} + \\ 2x\\  + \\ 4)\\  = \\ 0$\nহয়, $x - \\ 2\\  = \\ 0$\nবা, $X = 2$\nঅথবা$,\\ {x\\ }^{2} + \\ 2x\\  + 4 = \\ 0$\nবা, $x = \\ \\frac{- 2 \\pm \\sqrt{4 - 4.1.4}}{2.1}$\n= $\\frac{- 2 \\pm \\sqrt{- 12}}{2}$\n=$\\frac{- 2 \\pm 2\\sqrt{- 3}}{2}$\n=$1 \\pm \\sqrt{- 3} = - 1 \\pm i\\sqrt{3}$\nজটিল মূলদ্বয় $- 1 + i\\sqrt{3}$ এবং $- 1 - i\\sqrt{3}$\n$Z_{1} = - 1 + i\\sqrt{3}$ এবং $Z_{2} = - 1 - i\\sqrt{3}$\n$( - 1)^{2} - \\left( i\\sqrt{3} \\right)^{2}$\n= 1+ 3 = 4 = 4 + 0i\nবামপক্ষ = Arg ( $Z_{1\\ .}Z_{2})$\n= tan -$1\\frac{0}{\\ \\ 4}\\  = \\ tan = \\ \\ {- 1}_{0}\\  = \\ 0$\nডানপক্ষ = Arg ($Z_{1}$) + Arg ($Z_{2}$)\n$= \\ \\tan^{- 1}\\left( \\frac{\\sqrt{3}}{- 1} \\right) + tan1\\left( \\frac{- \\sqrt{3}}{- 1} \\right) = \\left( \\pi - \\frac{\\pi}{3} \\right) - \\left( \\pi - \\frac{\\pi}{3} \\right) = 0$\narg ($Z_{1}\\ \\ Z_{2}$) = arg($Z_{1}$)+ arg($Z_{2}$). (প্রমাণিত)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0008",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১: f(x) = 3x +1\nদৃশ্যকল্প-২: z-5। = 3",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0008-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "R ও C দ্বারা কী বোঝায়? এদের মধ্যে সম্পর্ক কী?",
+     "modelAnswer": "R দ্বারা বাস্তব সংখ্যার সেটকে বোঝায় এবং C দ্বারা জটিল সংখ্যার সেটকে বোঝায়\nR ও C এর মধ্যে সম্পর্ক হলো R$\\mathbf{\\subset}$C"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0008-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "2/ f(x - 2) < 1 এর সমাধান সেট সংখ্যারেখায় দেখাও।",
+     "modelAnswer": "দেওয়া আছে, f(x) = 3x +1\n$\\therefore$ f(x –2) = 3(x - 2) +1 = 3x -6 +1 = 3x -5\nএবং 2|f(x –2)|$\\leq$1\nবা, 2|3x -5| $\\leq 1$\nবা,2| 3x -5|$\\leq 1$\nবা, |$3_{x}$- 5|$\\leq \\frac{1}{2}$\nবা, -$\\frac{\\ 1}{2} \\leq 3x - 5 \\leq \\frac{1}{2}$ $\\left\\lfloor \\therefore|a| \\leq a - a \\leq a \\leq a \\right\\rfloor$\nবা, $- \\frac{1}{2} + 5 \\leq 3x - 5 - 5 \\leq \\frac{1}{2} + 5$ (প্রত্যেক পক্ষে ও যোগ করে)।\nবা$\\ ,\\ \\ \\ \\ \\frac{\\ \\ \\  - 1 + 10}{2} \\leq 3x \\leq \\frac{1 + 10}{2}$\nবা ,$\\ \\ \\ \\ \\ \\frac{9}{2} \\leq 3x \\leq \\frac{11}{2}$\nবা, $\\frac{9}{2 \\times 3} \\leq \\frac{3x}{3} \\leq \\frac{11}{2 \\times 3}$ [প্রত্যেক পক্ষকে 3 দ্বারা ভাগ করে]।\n$\\therefore\\ \\ \\frac{3}{2} \\leq \\times \\leq \\frac{11}{6}$\nনির্ণেয় সমাধান সেট, S=$\\left\\{ x \\in R:\\frac{3}{2} \\leq x \\leq \\frac{11}{6} \\right\\}$\nসংখ্যারেখায় সমাধান সেট:\n[[img:data/media/hsc-hm2/ch03-image6.png]]"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0008-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "z = x + iy ল দৃশ্যকল্প-২ এর সঞ্চারপথ জ্যামিতিকভাবে কী নির্দেশ করে? চিত্র অঁাক।\n(ঢা. বো., য. বো., সি. বো., দি. বো. '১৮]",
+     "modelAnswer": "দেওয়া আছে, z= x+iy\nএবং |z-5| = 3\nবা, |x + iz-5| =3\nবা, |(x –5) + iz| = 3\nবা $\\sqrt{({x - 5)}^{2} + y^{2}}$=3\nবা, (${x - 5)}^{2}$2 + (${y - 0)}^{2}$2 = $3^{2}$\nযা একটি বৃত্তের সমীকরণ এবং বৃত্তটির কেন্দ্র (5, 0) ও ব্যাসার্ধ 3 একক। সুতরাং, প্রদত্ত সমীকরণ দ্বারা নির্দেশিত সারপথটি একটি বৃত্ত যার কেন্দ্র (5, 0) ও ব্যাসার্ধ 3 একক। ছক কাগজে x-অক্ষ ও y-অক্ষ বরাবর ক্ষুদ্রতম বর্গের 2 বাহু সমান । একক ধরে বৃত্তটি অঙ্কন করা হলো।\n[[img:data/media/hsc-hm2/ch03-image7.png]]"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0009",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১: |z+1| +| z-1| = 4; যেখানে :z=x+iy\nদৃশ্যকল্প-২: a = p + q, b = p + $\\omega$ q এবং c = p+ ${\\ \\omega}^{2}$q.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0009-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\left( \\frac{1 + i}{1 - i} \\right)$কে A + iB আকারে প্রকাশ কর।",
+     "modelAnswer": "$\\left( \\frac{1 = i}{1 - i} \\right)$\n=$\\ \\left\\{ \\frac{(1 = i)(1 = i)}{(1 - i)(1 = i)} \\right\\} 3$ [ লব ও হরের অনুবন্ধী রাশি দ্বারা গুণ করে ]\n=$\\left\\{ \\frac{(1 + i)}{1 - i^{2}} \\right\\}$3\n= $\\left\\{ \\frac{1 + 2i + i^{2}}{1 - ( - 1)} \\right\\}^{3}$ [:.$l^{2}$=- 1]\n= $\\left( \\frac{1 + 2i - 1}{2} \\right)^{3}$\n=$\\left( \\frac{2i}{2} \\right)^{3} = i^{3} = - i = + i( - 1).$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0009-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": ", দৃশ্যকল্প---১ হতে প্রমাণ কর যে, 3$x^{2} + \\ {4y}^{2}$= 12.",
+     "modelAnswer": "| z+1|+ |z - 1| = 4\nবা, |x + iz +1|+|x + iz − 1| = 4\nবা, $\\sqrt{(x + 1)^{2} + y^{2}} + \\sqrt{(x - 1)^{2}} + y^{2} = 4$\nবা, $\\sqrt{(x + 1)^{2} + y^{2}} = 4 - \\sqrt{(x - 1)^{2} + y^{2}}$\nবা, $x^{2} + 2x + 1 + y^{2} = 16 - 8\\sqrt{(x - 1)^{2} + y^{2}} + x^{2}$-2x+1+$y^{2}$\nবা,8$\\sqrt{(x = 1)^{2} + y^{2}} = 16 - 4x$\nবা ,64 {$x^{2}$-2x +1+$y^{2}$ } = 256 - 128x + 16$x^{2}$\nবা, 48$x^{2}$ + 64$y^{2}$ = 192\n$\\therefore$ 3$x^{2}$+${4y}^{2}$= 12. (প্রমাণিত)।"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0009-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প--২ হতে দেখাও যে, $a^{3} + b^{3}$+$c^{3 =}3\\ \\ \\ \\left( \\ p^{3} + q^{3} \\right)\\ .$\n(রা. ব., কু, ব., চ, ব., ব, ব, '১৮",
+     "modelAnswer": "এখানে, a =p+q, b = p+ $\\omega$q এবং c =p+ $\\omega^{2}$q\nবামপক্ষ = $a^{3}$ +$b^{3} +$ $c^{3}$\n=${\\ (p + q)}^{3}$ + ${(p + \\ oq)}^{3}$ + ${(p + \\ \\omega^{2}q)}^{3}$\n= $p^{3}$+$q^{3}$+ 3$p^{2}$q + 3p$q^{2}$ + $p^{3}$+ ${(\\omega q)}^{3}$+ 3$p^{2}\\ \\omega q$\n+3$p^{3}{(\\omega\\ q)}^{2}$+$p^{3}$ + ${(\\omega^{2}q)}^{3}$ + 3$p^{2} +$. $\\omega^{2}$q+ 3p.$\\left( \\omega^{2}q \\right)^{2}$\n= 3$p^{3}$+$q^{3}$+ 3$p^{2}$q + 3p$q^{2}$+ $\\omega^{3}q^{3}$ + 3$p^{2}$q.$\\ \\omega$\n+ 3p.$\\ \\omega^{2}$ $q^{2}$ + $\\omega^{6}$ $q^{3}$+3$p^{2}$q$\\ \\omega^{2} +$ 3p${.q}^{2}$ .${\\ \\omega}^{4}$\n=3$p^{3} + q^{3} + 3p^{3}q + 3pq^{2} + 1.q^{3} + 3p^{2}q.\\omega$\n= ${3p}^{3}$+$q^{3}$ + 3$p^{2}$q + 3p$q^{2}$+1.$q^{3}$+3p$q^{2}\\ .\\omega$\n+3p$q^{2}.\\omega^{2} + 1.q^{3} + 3p^{2}.q.\\omega^{2} + 3pq^{2}.\\omega$\n[$\\omega^{3} = 1;\\omega^{6} = \\left( \\omega^{3} \\right)^{2} = 1^{2} = 1q^{3} + 3p^{2}.q.\\omega^{2} + 3pq^{2}.\\omega\\rbrack$\n=3$p^{3} + q^{3} + 3p^{2}q + 3pq^{2} + q^{3} + 3p^{2}\\omega$\n+3p$q^{2}.\\omega^{2} + 1.q^{3} + 3p^{2}.q.\\omega^{2} + 3pq^{2}.\\omega$\n=$3p^{3} + 3q^{3} + 3p^{2}q\\left( 1 + \\omega + \\omega^{2} \\right) + 3pq^{2}\\ (1 + \\omega^{2} + \\omega)$\n= $3p^{3} + 3q^{3} + 3p^{2}q.0 + 3pq^{2}.0\\lbrack\\therefore 1 + \\omega + \\omega^{2} = 0\\rbrack$\n=3$p^{3} + 3q^{3} + 3p^{2}$q$\\left( 1 + \\omega + \\omega^{2} \\right) + 3pq^{2}\\left( 1 + \\omega^{2} + \\omega \\right)$\n=3$p^{3} + 3q^{3} + 3p^{2}q.0 + 3pq^{2}.0\\lbrack\\therefore 1 + \\ \\omega + \\omega^{2} = 0\\rbrack$\n=3$p^{3} + 3q^{3} = 3(p^{3} + q^{3})$ =(ডানপক্ষ)\n$\\therefore$ $a^{3}$+ $b^{3}$ + $c^{3}$= 3($p^{3} + q^{3}$). (দেখানো হলো)।"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0010",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১: x+iz =${\\ 2e}^{- ie}$\nদৃশ্যকল্প-২: F =y- 2x.\nশর্তগুলি : x+2y $\\leq$6, x+y$\\geq$4, x, y$\\geq$0.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0010-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "z = x + iy হলে, |z + i |= |z + 2| দ্বারা নির্দেশিত সারপথ নির্ণয় কর।",
+     "modelAnswer": "।\nক. এখানে , z = x +iy\n:. z = x-iy\nএখন, |z+i|= |z+ 2 |\nবা, | x +iy+i | = |x -iy+ 2|\nবা, |x + i(y + 1) 1| = |x + 2 – iy|\nবা,$\\sqrt{x^{2} + (y + 1)^{2}} = \\sqrt{(x + 2)^{2} + ( - y)^{2}}$\nবা,$\\sqrt{x^{2} + y^{2} + 2y + 1} = \\sqrt{x^{2} + 4x + 4 = y^{2}}$\nব,${\\ x}^{2} + y^{2} + 2y + 1 = x^{2} + 4x + 4 + y^{2}$ [বর্গ করে]\nবা, $x^{2}$ $+ \\ 4x\\  + 4 + y^{2} - x^{2} - y^{2}\\  - 2y\\  - \\ 1\\  = \\ 0$\n$ $বা, $4x\\  - 2z + 3\\  = \\ 0$ যা একটি সরলরেখা নির্দেশ করে।"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0010-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-১ হতে প্রমাণ কর যে, $x^{2}$ + $y^{2}$ = 4.",
+     "modelAnswer": "এখানে, $x + iy\\  = \\ {2e\\ }^{–i0}$\nবা, $x + iy\\  = \\ 2(cos\\theta\\ –\\ I\\ sin\\theta)\\ \\ \\ \\lbrack:\\ e^{- i0}\\  = \\ cos\\theta\\ –\\ i\\ sin\\ \\theta\\rbrack.$\nবা$,\\ x + iy = \\ 2\\ cos\\theta\\ –\\ 2i\\ sin\\ \\theta$\nবা, $x + iy1\\  = \\ 2\\ cos\\ \\theta - \\ 2i\\ sin\\ \\theta$\nবা,$\\sqrt{\\ x^{2} + z^{2}}$ = $\\sqrt{{(2\\ cos\\ \\theta)}^{2}\\  + \\ {( - 2\\ sin\\ \\theta)}^{2}}$\nবা, $\\sqrt{x^{2}{+ z}^{2}}$ =$\\sqrt{4\\ \\cos^{2}\\theta + \\ 4\\ \\sin^{2}}\\theta$\nবা, $x^{2}$+$y^{2}$ = 4 $\\cos^{2}\\theta$ + 4 $\\sin^{2}\\ \\theta$ [বর্গ করে]\nবা, $x^{2}$ + $y^{2}$ = 4($\\sin^{2}\\theta$ +$\\cos^{2}\\ \\theta)$\n। বা, $x^{2}$+$z^{2}$ = 4.1 [:: $\\sin^{2}\\theta$ e${+ \\ cos}^{2}$° $\\theta$ = 1] ।\n:. $x^{2}$+$z^{2}$ = 4. (প্রমাণিত)।"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0010-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-২ এ বর্ণিত যোগাশ্রয়ী প্রোগ্রামটি হতে লৈখিক পদ্ধতিতে F এর সর্বোচ্চ মান নির্ণয় কর।\n[য. বো. '১৭]",
+     "modelAnswer": "এখানে, অভীষ্ট ফাংশন : F =y -2x ।\nশর্তসমূহ :x+2y$\\leq$6; x + y$\\geq$4; x$\\geq$0; y$\\geq$0\nপ্রদত্ত অসমতাসমূহের অনুরূপ রৈখিক সমীকরণ,\nx + 2y = 6\nবা, $\\frac{x}{6} + \\frac{y}{3} =$1……….. (1)\nx + y = 4. ।\nবা, $\\frac{x}{4} + \\frac{y}{4}$=1......... …. (2)\nx = 0 ............................(3)\ny = 0 ........................... (4)\nছক কাগজে x-অক্ষ এবং Y-অক্ষ বরাবর ক্ষুদ্রতম 5 বর্গ = 1 একক ধরে (1), (2), (3) ও (4) নং সমীকরণের লেখচিত্র অঙ্কন করে এর সাহায্যে অসমতাসমূহের সমাধান সেট অর্থাৎ অনুকূল এলাকা চিহ্নিত করে ছায়ায়িত করি।\n[[img:data/media/hsc-hm2/ch03-image8.png]]\nলেখচিত্রে দেখা যায়, (1) নং এর সকল বিন্দু এবং এর যে পাশে, মূলবিন্দু সেই পাশের সকল বিন্দুর জন্য সত্য।\n(2) নং এর সকল বিন্দু এবং এর যে পাশে মূলবিন্দু তার বিপরীত। পাশের সকল বিন্দুর জন্য সত্য।\nআবার (1) ও (2) এর ছেদবিন্দু P(2, 2)\n(4) ও (2) এর ছেদবিন্দু Q(4, 0)\n(4) ও (১) এর ছেদবিন্দু R(6, 0)\n$\\therefore$ নির্ণেয় কৌণিক বিন্দP(2, 2), Q(4, 0) I R(6, 0)\nএখন P(2, 2) বিন্দুতে F =2 - 2.2 = 2-4 =-2\nQ(4, 0) বিন্দুতে F = 0 – 2.4 = 0 – 8\nR(6, 0) বিন্দুতে F = 0 – 2.6 = 0 – 12 = - 12\nনির্ণেয় সর্বোচ্চ মান – 2."
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0011",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "zi= 2 + 3i,z 2 = 1+ 2i, a = p$\\mathbf{\\omega}^{\\mathbf{2}}$ + q + r$\\mathbf{\\omega}$ এবং । b=p$\\mathbf{\\omega}$+q+$\\mathbf{\\omega}^{\\mathbf{2}}$, যেখানে $\\mathbf{\\omega}$এককের ঘনমূলগুলির একটি জটিল, ঘনমূল। । ঞবী ক. ১",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0011-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\frac{x}{2 - i}$এর আগ্রুমেন্ট নির্ণয় কর।",
+     "modelAnswer": "$\\frac{1}{2 - i} = \\frac{2 + i}{(2 - i)(\\ 2 + i)} = \\frac{2 + i}{2^{2} - i^{2}} = \\frac{2 + i}{4 + 1} = \\frac{2 + i}{5} = \\frac{2}{5} + \\frac{i}{5}$\nআঙ্গুমেন্ট $\\theta$ হলে,$\\ \\theta$ = tan$\\frac{1}{5}$-= tan $\\frac{1}{2}$।\nনির্ণেয় আঙ্গুমেন্ট tan\"$\\frac{1}{2}$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0011-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের আলোকে zi =Z2, এর বর্গমূল নির্ণয় কর।",
+     "modelAnswer": "এখানে,$z_{i} = 2 + 3i\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ zi = 1 + 2i$\n$Zi - z2 = 2 + 3i - 1 - 2i = 1 + i$\n$\\therefore zi - z2 = 1 - i$\n=$\\frac{1}{2}(2 - 2i)$\n=$\\frac{1}{2}\\left\\lbrack \\left\\{ \\left( \\sqrt{2 + 1} \\right)\\frac{1}{2} \\right\\}^{2} - 2.\\left( \\sqrt{2 + 1} \\right)\\frac{1}{2}\\ .\\ \\ \\left( \\sqrt{2 - 1} \\right)\\frac{1}{2i} + \\left\\{ \\left( \\sqrt{2 - 1} \\right)\\frac{1}{2i} \\right\\}^{2}\\  \\right\\rbrack$\n=$\\frac{1}{2}\\left\\{ \\left( \\sqrt{2 + 1} \\right)\\frac{1}{2} \\right\\} - \\left( \\sqrt{2 - 1} \\right)\\frac{1}{2i}$}2\n$\\sqrt{z1 - z2 = \\pm}$ $\\frac{1}{2}\\left\\{ \\left( \\sqrt{2 + 1} \\right)\\frac{1}{2i} \\right\\}\\left( \\sqrt{2 - 1} \\right)\\frac{1}{2i}\\}$2\n=$\\pm \\frac{1}{\\sqrt{2}}${($\\sqrt{2 + 1)\\frac{1}{2}} - (\\sqrt{2 - 1)\\frac{1}{2i}}$\nনির্ণেয় ঘনমূল$\\  \\pm \\frac{1}{\\sqrt{2}}\\{(\\sqrt{2 + 1)}\\frac{1}{2} - (\\sqrt{2 - 1)\\frac{1}{2i}}\\}$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0011-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের সাহায্যে $a^{2}$ + $b^{2}$ = 0 হলে, প্রমাণ কর যে, 2p = q +r, 2q =r+p এবং 2r = p +q. | ৪\n[কু. বো. '১৭]",
+     "modelAnswer": "এখানে, a=p$\\omega^{2} + q + r\\omega$\nb=p$\\omega + q + {r\\omega}^{2}\\ \\ \\ \\ \\ \\ \\ \\ \\omega$\nবা,$(a + b)\\left( a^{2} - ab + b^{2} \\right) = 0$\nবা,$(a + b)\\left\\{ a^{2} - ab + b^{2} \\right\\} = 0$\n$\\lbrack\\therefore 1 + \\ \\omega + \\omega^{2}$=0 $\\omega^{3}$=1]\n$ev\\ (a + b)a^{2} + ab\\omega + ab\\omega^{2} + b^{2}\\omega^{3}) = 0$\n$ev,(a + b)\\left\\{ a(a + b\\omega) + b\\omega^{2}(a + b\\omega) \\right\\} = 0$\n$ev,(a + b)(a + b\\omega)\\left( a + b\\omega^{2} \\right) = 0$\nহয়,a+b=0\n$ev,p\\omega^{2} + q + r\\omega + p\\omega + q + r\\omega^{2} = 0$\n$ev,$p($\\omega + \\omega^{2}) + 2q + r\\left( \\omega + \\omega^{2} \\right) = 0$\n$ev,$p(-1)+2q+r.(-1)=0 [1+$\\ \\omega + \\omega^{2} = 0\\rbrack$\n$ev,$- p+2q-r=0\n$ev,$2q=r+p\n$ev\\ ,$a+b$\\ \\omega = 0$\n$ev\\ ,$p$\\ \\omega^{2} + q + r\\omega + \\left( p\\omega + q + r\\omega^{2} \\right)\\omega = 0$\n$ev\\ ,$p$\\ \\omega^{2} + q + r\\omega + q\\omega^{2} + q\\omega + r\\omega^{3} = 0$\n$ev,$p$\\ \\omega^{2} + q + r\\omega + p\\omega^{2} + q\\omega + r.1 = 0\\ \\ \\ \\ \\lbrack\\omega^{3}$=1]\n$ev\\ ,$2p$\\ \\omega^{2}$+(1+$\\ \\omega) + r(1 + \\omega) = 0$\n$ev,$2p$\\ \\omega^{2} + q.\\left( - \\omega^{2} \\right) + .\\left( - \\omega^{2} \\right) = 0\\ \\ \\ \\lbrack 1 + \\omega + \\omega^{2} = 0\\rbrack$\n$ev,$2p$\\ \\omega^{2} - q\\omega^{2} - r\\omega^{2} = 0$\n$ev,$2p-q-r=0\na+b$\\ \\omega^{2} = 0$\n$ev,$P$\\ \\omega^{2} + q + r\\omega + \\left( p\\omega + q + r\\omega^{2} \\right)\\omega^{2} = 0$\n$ev,$P$\\ \\omega^{2} + q + r\\omega + \\left( p\\omega + q + r\\omega^{2} \\right)\\omega^{2} = 0$\n$ev,$p$\\ \\omega^{2} + q + r\\omega + p\\omega^{3} + q\\omega^{2} + r\\omega^{3}.\\omega = 0$\n$ev$ , p$\\ \\omega^{2} + q + r\\omega + p.1 + q\\omega^{2} + r.1.\\omega = 0\\ \\ \\ \\ \\left\\lbrack \\omega^{3} = 1 \\right\\rbrack$\n$ev,$p(1+$\\ \\omega^{2} + q\\left( + \\omega^{2} \\right) + 2r\\omega = 0$\n$ev,$p.(-$\\ \\omega) + q.( - \\omega) + 2r\\omega = 0\\ \\ \\ \\ \\ \\ \\lbrack 1 + \\omega + \\omega^{2} = 0\\rbrack$\n$ev,$-p$\\ \\omega - q\\omega + 2r\\omega = 0$\n$ev,\\omega( - p - q + 2r) = 0$\n$ev, - p - q + 2r = 0$\n$\\therefore 2r = p + q$\nসুতারাং $2p = q + r,2q = r + p$ এবং $2r = p + q$. (প্রমাণিত)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0012",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিচের উদ্দীপকটি লক্ষ কর :\n$z = x + iz,\\ z + \\ 5|\\  + \\ |z - 5|\\  = \\ 15$ ......... (1)\n$\\frac{2x + 3}{x - 3} < \\frac{x + 3}{x - 1}\\ldots\\ldots\\ldots\\ldots\\ldots\\ldots\\ldots\\ldots.$($2)$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0012-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": ", এককের ঘনমূলসমূহ নির্ণয় কর।",
+     "modelAnswer": "1 এর ঘনমূল$\\sqrt[3]{1}$\nমনে করি, $\\sqrt[3]{1}$ = p\nবা, 1= $p^{3}$\nবা, ${\\ p}^{3}$-1=0\nবা, (p - 1) ($p^{2}$+p + 1) = 0\nহয় p – 1 = 0,\n.:. p = 1.\nঅথবা, $p^{2}$+p +1 = 0\nবা, p=$\\frac{- 1 \\pm \\sqrt{1 - 4}}{2}$.\n=$\\frac{- 1 \\pm \\sqrt{- 3}}{2}$=$\\frac{1}{2}( - 1 \\pm \\sqrt{3i)}$\n=$\\frac{1}{2}( - 1 + \\sqrt{3i),\\frac{1}{2}}( - 1 - \\sqrt{3i)}$\nনির্ণেয় এককের ঘনমূলসমূহ : 1,$\\frac{1}{2}( - 1 + \\sqrt{3i),\\frac{1}{2}( - 1 - \\sqrt{3i)}}$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0012-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক-১ হতে, সারপথের সমীকরণ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, z=x+iy\nএবং |$\\ z + \\ 5\\ \\rbrack\\  + |\\ z - 5\\rbrack\\  = \\ 15$\nবা, $x\\  + \\ z\\  + \\ 5\\  + \\ |\\ x\\  + \\ iy - 5\\ |\\  = \\ 15$\nবা, x + 5 + iy| + |x -5+ iy| = 15\nবা, $\\sqrt{{(x + 5)}^{2} + y^{2}}$+$\\sqrt{(x - {5)}^{2} + y^{2} = 15}$\nবা, $\\sqrt{x^{2} + 10x + 25 + y^{2}}$+$\\sqrt{x^{2} - 10 + 25 + y^{2} = 152}$\nবা, $\\sqrt{x^{2} + 10x + 25 + y^{2} = 15 - \\ }\\sqrt{x^{2} - 10x25 + y^{2}}$\n${\\ x}^{2}$+10x+25+$y^{2}$=225-30$\\sqrt{x^{2} - 10x + 25 + y^{2}}$\n২$+ x^{2} - 10x + 25 + y^{2}$\n$\\ x^{2}$+10x+25+$y^{2}$-225-$x^{2}$+10 x-25-$y^{2}$\n=-30$\\ \\sqrt{x^{2} - 10x + 25 + y^{2}}$ [বর্গ করে]\nবা, 20x-225=$\\ \\sqrt{- 30\\ \\ x^{2} - 10x\\  + 25 + y^{2}}$\nবা, 5(4x-45)= $\\sqrt{- \\ 30\\ x^{2} - 10x + 25 + y^{2}}$\nবা, 4x-45= $- 6\\sqrt{\\ x^{2} - 10x + 25 + y^{2}}$\nবা, 16${\\ \\ x}^{2}$-360x+2025=36($x^{2}$-10x+25$+ y^{2}$)\nবা, 16$x^{2}$-360x+2025=36$x^{2}$-360x+900+36$y^{2}$\nবা, 36$x^{2}$-360x+36$y^{2}$-16$x^{2}$+360x=2025-900\nবা, 20$x^{2}$+36$y^{2}$=1125\nনির্ণেয় সারপথের সমীকরণ, 20$x^{2}$ + 36$y^{2}$ = 1125,"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0012-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক-২ এ বর্ণিত অসমতাটির সমাধান কর এবং সংখ্যারেখায় দেখাও। [ চি. বো, '১৭]",
+     "modelAnswer": "প্রদত্ত অসমতা, $\\frac{2x + 3}{x - 3} < \\frac{x + 3}{x - 1}$\nবা, $\\frac{2x + 3}{x - 3} - \\frac{x + 3}{x - 1} < 0$\n$\\ ev,\\ \\ \\frac{\\left( 2x^{2}\\  - \\ 2x\\  + \\ 3x\\ –\\ 3 \\right)–\\ \\left( x^{2}\\ –\\ 3x\\  + \\ 3x\\ –9 \\right)}{(x - 3)(x - 1)} < 0$\nবা, $\\frac{2x^{2} + x - 3 - x^{2} + 9}{(x - 3)(x - 1)} < 0$\n$\\ ev,\\frac{x^{2} + x + 6}{(x - 3)(x - 1)} < 0$\nএখানে, $x^{2}$+x +6> 0\nঅর্থাৎ অসমতাটি সত্য হবে যদি (x - 3) ও (x – 1) এর যেকোনো একটি ধনাত্মক ও অপরটি ঋণাত্মক হয়।\n$\\therefore$অসমতাটি সত্য হবে যদি 1 < x <3 হয়।\nনির্ণেয় সমাধান : 1<x <3\nসমাধান সেট, s = {$x\\ €\\ R:1 < x\\  < 3$}\nসংখ্যারেখায় সমাধান সেট :\n[[img:data/media/hsc-hm2/ch03-image9.png]]",
+     "answerTables": [
+      {
+       "head": [
+        "শর্ত",
+        "(x-3) এর চিহ্ন",
+        "(x-1) এর চিহ্ন",
+        "সিদ্ধান্ত"
+       ],
+       "rows": [
+        [
+         "x <1",
+         "-",
+         "-",
+         "গ্রহণযোগ্য নয়"
+        ],
+        [
+         "1 <x<3",
+         "-",
+         "+",
+         "গ্রহণযোগ্য"
+        ],
+        [
+         "x <3",
+         "+",
+         "+",
+         "গ্রহণযোগ্য নয়"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0013",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "z=-2- 2$\\sqrt{3i\\ }$একটি জটিল রাশি।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0013-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "x+iz=$\\sqrt{\\frac{p + iq}{r + is}}$হলে দেখাও যে,\n($x^{2}$+$z^{2}$)2 = $\\frac{p^{2} + 2^{2}}{r^{2} + s^{2}}$",
+     "modelAnswer": "দেওয়া আছে, x+iy $\\sqrt{\\frac{p + iq}{r + is}}$\nবা, ${(x\\  + iy)}^{2}$ $\\frac{p + iq}{r + is}$\nবা, ${\\ x}^{2} + 2xyi + {(iy)}^{2}$=$\\frac{(p + iq)(r - is)}{(r + is)(r—is)}$\nবা, $x^{2}$+2xyi-$y^{2}$=$\\frac{pr - psi + qri - {qsi}^{2}}{r^{2} - {(is)}^{2}}$\nবা, $x^{2} - y^{2} + 2xyi = \\frac{pr + qs + i(qr - ps)}{r^{2} + s^{2}}$\nবা, $X^{2}$-$y^{2}$+2xyi=$\\frac{p + qs}{r^{2} + s^{2}} + \\frac{p - qs}{r^{2} + s^{2}}i\\ldots\\ldots\\ldots..(1)$\n1. নং হতে বাস্তব ও জটিল অংশ তুলনা করে পাই,\n$x^{2} - y^{2} = \\frac{pr + qs}{r^{2} + s^{2}}Ges2xy = \\frac{qr - ps}{r^{2} + s^{2}}$\nবামপক্ষ = $(x^{2} - y^{2})2$ = $(x^{2} - y^{2})2$ + ${4x}^{2}y^{2}$\n= $\\left( \\frac{pr + qs}{r^{2} + s^{2}} \\right)^{2} + \\left( \\frac{qr - ps}{r^{2} + s^{\\begin{array}{r} \\\\ 2 \\end{array}}} \\right)^{2}$\n$= \\ \\frac{\\ p^{2}r^{2} + q^{2}s^{2} + q^{2}r^{2} + p^{2}s^{2}}{{(r}^{2} + {s^{2})}^{2}} = (\\frac{\\left( p^{2} + q^{2} \\right)(r^{2} + s^{2})}{({r^{2} + s^{2})}^{2}}$\n$\\therefore$ ($x^{2}$+${y^{2})}^{2}$=$\\frac{p^{2} + q^{2}}{r^{2} + s^{2}.}$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0013-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "Arg ($\\sqrt{2}$) নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে , z =2-2$\\sqrt{3i}$\n=${\\ 1}^{2}$ -2.$1.\\sqrt{3i +}\\sqrt{{(3i)}^{2}}$ = (1-$\\sqrt{3i}$)2\n$\\therefore$ $\\sqrt{z}$ = $\\pm$ ( $\\sqrt{{(1 - \\sqrt{3}i)}^{2}}$ =$\\pm$ (1-$\\sqrt{3i}$)\n$\\sqrt{z}$ = 1-$\\sqrt{3i}$ এর ক্ষেত্রে,\nArg ($\\left( \\sqrt{z} \\right)$=$\\tan^{- 1}\\left( \\frac{- \\sqrt{3}}{1} \\right) = - \\frac{\\pi}{3}$\n$\\sqrt{z}$=-(1-$\\sqrt{3i}$) এর ক্ষেত্রে,\nArg ($\\sqrt{z}$) = $\\tan^{- 1}$ $\\left( \\frac{\\sqrt{3}}{- 1} \\right) = \\frac{2\\pi}{3}$\nনির্ণেয় আঙ্গুমেন্ট -$\\ \\frac{\\pi}{3},$ $\\frac{2\\pi}{3}.$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0013-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "কোনো ত্রিঘাত সমীকরণের একটি মূল z এবং মূলগুলির গুণফল 80 হলে সমীকরণটি নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, z=-2- 2$\\sqrt{3i}$\n‘ত্রিঘাত সমীকরণের একটি মূল z = - 2-$\\ \\sqrt{3i}$\n.:. ত্রিঘাত সমীকরণের আরেকটি মূল হবে -2 + 2$\\sqrt{3i}$ ।\nধরি, ত্রিঘাত সমীকরণের অপর মূল y\nশর্তমতে, (-2- 2$\\sqrt{3i}$).(-2 + 2$\\sqrt{3i}$).y = 80\nবা, {${( - 2)}^{2}{- (2\\sqrt{3i})}^{2}$}y = 80\nবা, (4 + 12) y = 80\nবা, 16y = 80.\nবা, Y=$\\frac{80}{16}$ =5\n$\\therefore$ ত্রিঘাত সমীকরণটি হবে ${x\\ }^{3}$- (-2-2$\\sqrt{3i}$ - 2 + 2$\\sqrt{3i}$ + 5) $x^{2}$\n+ {(-2 - 2$\\sqrt{3i}$) (-2 + 2$\\sqrt{3i}$) + (-2+2$\\sqrt{3i}$).5 + 5.(-2-2 $\\sqrt{3}$)}x\n- (-2 - 2$\\sqrt{3i}$)(-2+ 2$\\sqrt{3i}$).5 = 0\nবা, $x^{3}$-1.$x^{2}$+[{${( - 2)}^{2}$-${(2,\\sqrt{3i})}^{2}$}-10+ 10 $\\sqrt{3}$-10- 10 $\\sqrt{3}$]x - {${( - 2)}^{2}$ – ${(2\\sqrt{3i})}^{2}$}.5 = 0\nবা, $x^{3}$-$x^{2}$ + (4 + 12 – 20)x – (4 + 12).5 = 0 ।\nবা, $x^{3}$ - $x^{2}$ - 4x – 16.5 = 0\nবা, $x^{3}$-$x^{2}$ – 4x – 80 = 0\n$\\therefore$নির্ণেয় সমীকরণ, $x^{3}$-$x^{2}$-4x - 80 = 0."
+    }
+   ],
+   "source": "সি. বো. '১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0014",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "f(x) =]x -3]; g(x) = p + qx + $\\mathbf{rx}^{\\mathbf{2}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0014-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "15 + 8i এর বর্গমূল নির্ণয় কর।",
+     "modelAnswer": "15 + 8i = 16 + 8i -1\n= $4^{2}\\  + \\ 2.4.i\\  + \\ i^{2} = \\ (4 + i)^{2}$\n$\\therefore$ $\\sqrt{15\\  + \\ 8}$i = $\\pm \\sqrt{}{(4 + i)}^{2}$= $\\pm$ (4 + i)\nনির্ণেয় বর্গমূল $\\pm \\ (4 + i)$."
+    },
+    {
+     "id": "hsc-hm2-03-cq-0014-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "f(x) <$\\frac{1}{7}$ হলে প্রমাণ কর যে, $|x^{2}$-9| <$\\frac{43}{49}$",
+     "modelAnswer": "দেওয়া আছে, $f(x) = |\\ x\\  - 3$|\nএখানে, $f(x) < \\frac{1}{7}$\nবা, |x-3|<$\\frac{1}{7}$…………….. (1)\nবা, |x-3| +6<$\\frac{1}{7}$+ 6 [উভয়পক্ষে 6 যোগ করে]\nবা, |x-3 |+ | 6 | < $\\frac{1 + 42}{7}$\nবা, x-3+6 $\\leq$|x -3 | +| 6|<$\\frac{43\\ \\ }{7}$: [ | b + c|$\\leq$|b +| c|]\nবা, |x -3 + 6|<$\\frac{43}{7}$\nবা, |x + 3|<$\\frac{43}{7}$ …………………..(2)\n(1) ও (2) নং গুণ করে পাই,\n$|x\\  - 3\\rbrack.|\\ x\\  + \\ 3\\ | < \\ \\frac{1}{7}.\\frac{43}{7}$\nবা, (x-3) (x + 3)| <$\\frac{43}{49}$ [|$\\leq |b| + c|\\rbrack$\nবা, |$x^{2}$ – $3^{2}$| <$\\frac{43}{49}$\n$\\therefore$ |$x^{2}$ - 9| <$\\ \\frac{43}{49}$ (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0014-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "p + q + r = 0 হলে প্রমাণ কর যে, $\\left\\{ g(\\omega) \\right\\} +$ {g($\\omega$)}2 = axpqr; যেখানে $\\omega$ এককের কাল্পনিক ।\nঘনমূল এবং a = x = 3.| [বি, বো, '১৭]",
+     "modelAnswer": "দেওয়া আছে, g(x) = p +qx +${\\ rx}^{2}$\nএখন, p +9+ r = 0\na = x = 3\nএবং $\\omega$ এককের কাল্পনিক ঘনমূল।\nএখন, g($\\omega$) = p +$\\ q\\omega$ +r$\\ {\\omega\\ }^{2}$\ng${(\\omega)}^{2}$= p + q$\\ \\omega^{3}$ + r$\\ \\omega^{4}$ =p +q$\\ \\omega^{2}$ + r$\\ \\omega$. $\\omega^{2}$\n= p + q$\\ \\omega^{2}$ + r$\\ \\omega$. 1[:$\\omega^{3}$ = 1]\n= p+q$\\ \\omega^{2}$ + r$\\ \\omega$\n{g($\\omega\\ )$} + {g($\\omega^{2}$)} = p + q$\\ \\omega$ + r$\\ \\omega^{2}$ + p+q$\\ \\omega^{2}$ + r$\\ \\omega$)\n= 2p +q$\\ \\omega$ + q$\\ \\omega^{2}$+r$\\ \\omega$ + r$\\ \\omega^{2}$\n= 2p + q($\\omega$ + $\\omega^{2}$ ) +r($\\omega$ + $\\omega^{2}$)\n= 2p +q. (-1) +r. (-1) [: 1+ $\\omega$ + $\\omega^{2}$ = 0]\n= 2p -q-r\n= 2p – (q +r)\n= 2p -(-p) [':p +q+r = 0]\n= 2p + p = 3p.\n{g($\\omega$)} . {g($\\omega^{2}$ )} = (p+ q$\\ \\omega$ + r$\\ \\omega^{2}$) (p+q$\\omega^{2}$+ r$\\ \\omega$)\n= $p^{2}$+ pq$\\ \\omega^{2}$ +rp$\\ \\omega$ + pq$\\ \\omega$ + $q^{2}\\ \\omega^{3}$+ qr$\\ \\omega^{2}$ + rp$\\ \\omega\\ ^{2}$ + qr$\\ \\omega^{4}$ +$r^{2}\\omega^{3}$\n= $p^{2}$+ pq$\\ \\omega^{2}$ +rp$\\ \\omega$ + pq$\\ \\omega$ + $q^{2}\\ \\omega^{3}$ + qr$\\ \\omega^{2}$ + rp$\\ \\omega^{2}$ + qr$\\ \\omega\\ \\omega^{3}$ +$r^{2}\\omega^{3}$\n= $p^{2}$ + pq$\\omega^{2}$ + rp$\\ \\omega$ + pq$\\ \\omega$ +$q^{2}$.1 +qr$\\ \\omega^{2}$ +rp$\\ \\omega^{2}$ +qr$\\ \\omega$ 1 +$r^{2}$ [:$\\ \\omega^{3}$=1]\n= $p^{2}$+$q^{2}$ +$r^{2}$ + pq$\\ \\omega$ + pq$\\ \\omega^{2}$ + qr$\\ \\omega$ + qr$\\ \\omega^{2}$ + rp$\\ \\omega$ +rp$\\ \\omega^{2}$\n= $p^{2}$ +$q^{2}$ +$r^{2}$ +pq($\\omega$ + $\\omega^{2}$) + qr($\\omega$ + $\\omega^{2}$) + rp($\\omega$ + $\\omega^{2}$)|\n=$p^{2}$ + $q^{2}$ +$r^{2}$+ pq.(-1) + qr.(-1) + rp.(-1) [: 1 + $\\omega$ + ${\\omega\\ }^{2}$=0]\n= ${p\\ }^{2}$+ $q^{2}$ +$r^{2}$ - pq-qr + rp\n= $p^{2}$ + ${(q\\  + r)}^{2}$ - 3qr – p(q +r)|\n=$p^{2}$ + ${( - p)}^{2}$ - 3qr - p.(-p) [: p+q+r= 0]\n= $p^{2}$ +$p^{2}$ - 3qr+$p^{2}$= = 3$p^{2}$ - 3qr\nবামপক্ষ = ${\\{ g(\\omega\\ )\\}}^{3}$ + ${\\{ g(\\omega^{2}\\ )\\}}^{3}$।\n= [{g($\\omega$)} + {g($\\omega^{2}$ }] [{g($\\omega$)}2 - {g($\\omega$)}.{g($\\omega^{2}$)} + {g($\\omega^{2}$)}2}\n= [{g($\\omega$)} + g($\\omega^{2}$)}] [{g$\\ \\omega$)} + {g($\\omega^{2}$)}]2 -3{g($\\omega$)}.{g($\\omega^{2}$)}]\n= 3p.{${(3p)}^{2}$ - 3.(3$p^{2}$ - 3qr)}\n= 3p(9$p^{2}$ –9$p^{2}$ +9qr)\n= 3p.9qr = 27 pqr = $3^{3}$pqr\n= $a^{x}$pqr [: a = x = 3]।\n= ডানপক্ষ :\n$\\therefore${g($\\omega^{3}$)} + {g($\\omega^{2}$ )} = $a^{x}$pqr. (প্রমাণিত)।"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0015",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প : Z 1= a + ib, Z2 = c+id; a, b,c, d, e R. .",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0015-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "যদি এককের একটি জটিল ঘনমূল $\\omega$ হয়, তবে দেখাও যে, (1 - $\\omega$ + $\\omega^{2}$)2 + (1 +$\\ \\omega$ –$\\ \\omega$ )2 =- ,4.",
+     "modelAnswer": "দেওয়া আছে, এককের একটি জটিল ঘনমূল $\\omega$\nবামপক্ষ = (1-$\\ \\omega$ + $\\omega^{2}$)2 + (1 + $\\omega$ – $\\omega^{2}$ )2 ।\n= {(1 + $\\omega^{2}$) - $\\omega^{2}$ } + {(1 + $\\omega$) - $\\omega^{2}$ }2\n= (-$\\omega$ – a)2 + (-$\\omega^{2}$ - $\\omega^{2}$) [1+ $\\omega$ + $\\omega^{2}$ = 0]\n= (-2$\\ \\omega$)2 + (-2$\\ \\omega^{2}$ )2\n= 4$\\ \\omega^{2}$ +4$\\ \\omega^{4}$\n= 4($\\omega^{2} +$ 4$\\omega$ [ [::$\\omega^{3}$ = 1]\n= 4($\\omega$ + $\\omega^{2}$)\n= 4(-1) [:1 + $\\omega$ +$\\omega^{2}$= 0]\n= -4\n= ডানপক্ষ\n.:. (1 - $\\omega$ + $\\omega^{2}$)2 + (1 + $\\omega$ – $\\omega^{2}$)2 = - 4. (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0015-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প ,অনুযায়ী যদি x : y = ${Z_{2}}^{}$ : $Z_{2}$, হয়, তবে দেখাও যে, ($c^{2}$ + $d_{2}$) $x_{2}$-2(ac + bd) xy+ ($a^{2}$ + $b^{2}$) $y^{2}$ = 0",
+     "modelAnswer": "দেওয়া আছে, $z_{1}$ = a + ib\n$Z_{2}$= c+ id; যেখানে a, b, c, d = R\nআবার, x : y = $Z_{1}$ : $Z_{2}$.\nবা, x :z = (a + ib) : (c+id)\nবা, $\\frac{x}{y}\\frac{a\\  + \\ ib}{c + id}$\nবা, x(c + id) =y (a +ib)\nবা, cx + idx = az + ibz\nবা, cx – az = i (bz- dx)\nবা, ${(cx)}^{2}$ -2.cx.az+ ${(az)}^{2}$ = $i^{2}$ {${(bz)}^{2}$ - 2.bz.dx + ${(dx)}^{2}$} ।\nবা, $c^{2}$ $x^{2}$- 2caxz+$a^{2}$ $y^{2}$ = - $b^{2}$ $y^{2}$ - 2bd xy+ $d^{2}$ $x^{2}$)\n.:. $x^{2}$ ($c^{2}$ + $d^{2}$)-2 (ac + bd) xz + ($a^{2}$ + $b^{2}$) $y^{2}$ = 0. (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0015-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$a^{2}$ + $b^{2}$ = 1 হলে, প্রমাণ কর যে, x এর একটি বাস্তব মান $\\frac{1 - ix}{1 + ix}$=Z, সমীকরণকে সিদ্ধ করে।",
+     "modelAnswer": "এখানে , $z_{1}$ = a + ib\nবা, $z_{1}$ = a – ib\nবা, $\\frac{1\\ –\\ ix\\ }{1 + ix}z_{1}$\nবা, $\\frac{1 - ix}{1 + ix}$= a – ib.\nবা, 1-ix = (1 + ix) (a – ib)।\nবা, 1- ix = a – ib + iax – $i^{2}$bx\nবা, 1- a + ib = x {b + i(1 + a)}\nবা ,x =$\\ \\frac{1\\  - \\ a\\  + \\ ib}{b + i(1 + a)}$\n$= \\frac{\\{(1\\ –\\ a)\\  + \\ ib\\}\\ \\{ b\\  - (1\\  + \\ a)\\}.}{\\{ b\\  + i\\ (1\\  + \\ a)\\}\\ \\{ b\\  - i\\ (1\\  + \\ a)\\}}$\n$= \\frac{\\ b(1\\  - \\ a)\\  - {(1\\  - \\ a)}^{2}\\  + \\ ib^{2}\\  - i^{2}b(1\\  + \\ a).}{b^{2}\\  + \\ {(1\\  + \\ a)}^{2}}$\n= $\\frac{\\ b(1\\  - \\ a\\  + 1 + \\ a)\\  + i\\ (b^{2}\\  - 1\\  + \\ a^{2}\\ )}{\\ b2\\  + 1 + 2a\\  + \\ a^{2}\\ }$\n$= \\frac{2b\\  + i\\ (1\\  - \\ 1)}{\\ 1 + 1 + \\ 2a}$ [: $a^{2}$ + $b^{2}$ = 1]|\n$= \\frac{2b}{2(1\\  + a)}$\n=$\\ \\frac{b}{1 + a'}$যা বাস্তব যখন a ও b বাস্তব ।\n.:. x এর একটি বাস্তব মান $\\frac{1 - ix}{1 + ix}$= $Z_{1}$ সমীকরণকে সিদ্ধ করে। (প্রমাণিত)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0016",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{z = 4 + 3i}$এর বর্গমূলদ্বয় হলো$\\mathbf{\\ z}_{\\mathbf{1}}$ ও $\\mathbf{\\ z}_{\\mathbf{2}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0016-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "এককের একটি ঘনমূল $\\omega$ হলে দেখাও যে, $\\left( 1 + \\omega - \\omega^{2} \\right)(\\omega + \\omega - 1)(\\omega^{2} + 1 - \\omega) = \\  - 8.$",
+     "modelAnswer": "বামপক্ষ = $\\left( 1 + \\omega - \\omega^{2} \\right)(\\omega + \\omega - 1)(\\omega^{2} + 1 - \\omega$\n=$\\left( - \\omega^{2} - \\omega^{2} \\right)( - 1 - 1)( - \\omega - \\omega)\\lbrack\\because 1 + \\omega + \\omega^{2} = 0$\n= $\\left( - 2\\omega^{2} \\right)( - 2)( - 2\\omega)$\n= $- 8\\omega^{3} = - 8.1\\ \\ \\lbrack\\because\\ \\omega^{3} = 1\\rbrack$\n= $- 8 =$ ডানপক্ষ\n$\\therefore\\ \\left( 1 + \\omega - \\omega^{2} \\right)(\\omega + \\omega - 1)(\\omega^{2} + 1 - \\omega = \\  - 8.$ (দেখানো হল)"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0016-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দ্বিঘাত সমীকরণ নির্ণয় কর যার একটি মূল $\\frac{1}{z}$ ।",
+     "modelAnswer": "দেওয়া আছে, $z = 4 + 3i$\n$\\therefore\\ \\frac{1}{Z} = \\frac{1}{4\\_ + 3i}$\n= $\\frac{4 - 3i}{(4 + 3i)(4 - 3i)} = \\frac{4 - 3i}{16 + 9} = \\frac{4 - 3i}{25} = \\frac{4}{25} - \\frac{3}{25}i$\n$\\therefore$ দ্বিঘাত সমীকরণের একটি মূল $\\frac{1}{Z} = \\frac{4}{25} - \\frac{3}{25}i$\n$\\therefore$ মূলদ্বয়ের যোগফল $= \\frac{4}{25} - \\frac{3}{25}i + \\ \\frac{4}{25} + \\frac{4}{25}i$\n$= \\ \\frac{8}{25}$\nএবং মূলদ্বয়ের গুণফল $= \\left( \\frac{4}{25} - \\frac{3}{25}i \\right) \\times \\left( \\frac{4}{25} + \\frac{3}{25}i \\right)$\n$= \\left( \\frac{4}{25} \\right)^{2} - \\left( \\frac{3}{25} \\right)^{2}$\n$= \\frac{16}{625} + \\frac{9}{625} = \\frac{16 + 9}{625} = \\frac{25}{625} = \\frac{1}{25}$\n$\\therefore$ দ্বিঘাত সমীকরণ, $x^{2} -$ (মূলদ্বয়ের যোগফল) $x +$ মূলদ্বয়ের গুণফল= 0\nবা, $x^{2} - \\frac{8}{25}x + \\frac{1}{25} = 0$\n$\\therefore 25x^{2} - 8x + 1 = 0$\nনির্ণেয় দ্বিঘাত সমীকরণ, $25x^{2} - 8x + 1 = 0$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0016-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "আর্গন্ড চিত্রে নির্দেশিত ${\\ z}_{1}$ ও ${\\ z}_{2}$ বিন্দুদ্বয়ের মধ্যবর্তী দূরত্ব নির্ণয় কর।",
+     "modelAnswer": "এখানে\n$z = 4 + 3i$\n$= \\frac{9}{2} + 3i - \\frac{1}{2} = \\frac{9}{2} + 3i + \\frac{1}{2}i^{2}$\n=$\\left( \\frac{3}{\\sqrt{2}} \\right)^{2} + 2.\\frac{3}{\\sqrt{2}}.\\frac{1}{\\sqrt{2}}i + \\left( \\frac{1}{\\sqrt{2}}i \\right)^{2}$\n=$\\left( \\frac{3}{\\sqrt{2}} + \\frac{1}{\\sqrt{2}}i \\right)^{2}$\n$\\therefore\\ \\sqrt{z_{1}} = \\pm \\left( \\frac{3}{\\sqrt{2}} + \\frac{1}{\\sqrt{2}}i \\right)$ এবং $\\sqrt{z_{2}} = - \\left( \\frac{3}{\\sqrt{2}} + \\frac{1}{\\sqrt{2}}i \\right) = \\  - \\frac{3}{\\sqrt{2}} - \\frac{1}{\\sqrt{2}}i$\n[[img:data/media/hsc-hm2/ch03-image10.png]]$z_{1}$এর প্রতিরূপী বিন্দু $\\left( \\frac{3}{\\sqrt{2}},\\frac{1}{\\sqrt{2}} \\right)$ এবং $z_{2}$ এর প্রতিরুপী বিন্ধু $\\left( - \\frac{3}{\\sqrt{2}}, - \\frac{1}{\\sqrt{2}} \\right)$।\nO মূল বিন্দু; x- অক্ষকে বাস্তব অক্ষ এবং y- অক্ষকে কাল্পনিক অক্ষ ধরে এবং x ও y অক্ষ বরাবর ক্ষুদ্রতম =10 বর্গের বাহু =1 একক বিবেচনা করে\n$z_{1}$ $\\left( \\frac{3}{\\sqrt{2}},\\frac{1}{\\sqrt{2}} \\right)$ ও${\\ \\ \\ \\ z}_{2}$ $\\left( - \\frac{3}{\\sqrt{2}}, - \\frac{1}{\\sqrt{2}} \\right)$ জটিল সংখ্যাদ্বয়কে অর্গান্ড সমতলে স্থাপন করি।\n$\\therefore$ অর্গান্ড চিত্রে নির্দেশিত $z_{1}$ ও${\\ \\ \\ \\ z}_{2}$ বিন্দুদ্বয়ের\nদুরুত্ব = $\\sqrt{\\left( \\frac{3}{\\sqrt{2}} + \\frac{3}{\\sqrt{2}} \\right)^{2} + \\left( \\frac{1}{\\sqrt{2}} + \\frac{1}{\\sqrt{2}} \\right)^{2}}$ একক\n=$\\sqrt{\\left( \\frac{6}{\\sqrt{2}} \\right)^{2} + \\left( \\frac{2}{\\sqrt{2}} \\right)^{2}}$ একক\n= $\\sqrt{\\frac{36}{2} + \\frac{4}{2}}$ একক\n=$\\sqrt{\\frac{36 + 4}{2}}$ একক\n=$\\sqrt{\\frac{40}{2}}$ একক =$\\sqrt{20}$ একক = $2\\sqrt{5}$ একক\nনির্ণেয় দুরুত্ব $2\\sqrt{5}$ একক"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0017",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প- ১ : $\\mathbf{x = iy =}\\sqrt[\\mathbf{3}]{\\mathbf{c + id}}$\nদৃশ্যকল্প- ২ : $\\frac{\\mathbf{1 + iy}}{\\mathbf{1 - iy}}\\mathbf{= p -}\\frac{\\mathbf{1}}{\\mathbf{iq}}$.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0017-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$7 - 30\\sqrt{- 2}$ কে পোলার আকৃতিতে প্রকাশ কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-03-cq-0017-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, $\\sqrt{\\frac{c}{2x}} - \\frac{d}{2y} = i\\sqrt{x^{2} + y^{2}}.$",
+     "modelAnswer": "দেওয়া আছে, $x + iy = \\sqrt[3]{c + id}$\nবা, $(x + iy)^{3} = \\left( \\sqrt[3]{c + id} \\right)^{3}$\nবা, $x^{3} + 3x^{2}iy + 3{xi}^{2}y^{2} + i^{3}y^{3} = c + id$\nবা, $x^{3} + 3x^{2}iy - 3xy^{2} - y^{3} = c + id\\ \\lbrack\\because i^{2} = - 1\\rbrack$\nবা, $\\left( x^{3} - 3xy^{2} \\right) + i\\left( 3x^{2}y - y^{3} \\right) = c + id$\nউভয় পক্ষ হতে বাস্তব ও কাল্পনিক অংশ সমীকৃত করে পাই,\n$c = x^{3} - 3xy^{2}$ ও $d = 3x^{2}y - y^{3}$\nবামপক্ষ = $\\sqrt{\\frac{c}{2x} - \\frac{d}{2y}}$\n= $\\sqrt{\\frac{x^{3} - 3xy^{2}}{2x} - \\frac{3x^{2}y - y^{3}}{2y}}$\n= $\\sqrt{\\frac{x(x^{2} - 3y)}{2x} - \\frac{y(3x^{2} - y^{2})}{2y}}$\n= $\\sqrt{\\frac{(x^{2} - 3y)}{2} - \\frac{(3x^{2} - y^{2})}{2}}$\n= $\\sqrt{\\frac{x^{2} - 3y^{2} - 3x^{2} - y^{2}}{2}}$\n= $\\sqrt{\\frac{- 2x^{2} - {2y}^{2}}{2}}$\n= $\\sqrt{\\frac{- 2(x^{2} - y^{2})}{2}}$\n= $\\sqrt{\\frac{c}{2x} - \\frac{d}{2y}} = r\\sqrt{x^{2} - y^{2}.}$ ডানপক্ষ\n$\\therefore\\sqrt{\\frac{c}{2x} - \\frac{d}{2y}} = r\\sqrt{x^{2} - y^{2}.}$ (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0017-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$p,q\\epsilon R$এবং $p^{2} + q^{2} = 1$হলে প্রমাণ কর যে , y এর একটি বাস্তব মান দৃশ্যকল্প-২ এর সমীকরণকে সিদ্ধ করে।",
+     "modelAnswer": "দৃশ্যকল্প-২ হতে, $\\frac{1 + iy}{1 - iy} = \\frac{1}{p - iq}$\nবা, $\\frac{1 + iy - 1 + iy}{1 + iy + 1 - iy} = \\frac{1 - p + iq}{1 + p - iq}$ (যোজন-বিয়োজন করে)\nবা, $\\frac{2iy}{2} = \\frac{(1 - p + iq)(1 + p + iq)}{(1 + p - iq)(1 + p + iq)}$\nবা, $iy = \\frac{\\left\\{ (1 + iq) - p \\right\\}\\left\\{ (1 + iq) + p \\right\\}}{\\left\\{ (1 + p) - iq \\right\\}\\left\\{ (1 + p) + iq) \\right\\}}$\nবা, $iy = \\frac{(1 + iq)^{2} - p^{2}}{(1 + p)^{2} - (iq)^{2}}$\nবা, $iy = \\frac{1 + 2iq + i^{2}q^{2} - p^{2}}{1 + 2p + p^{2} - i^{2}q^{2}}$\nবা, $iy = \\frac{1 + 2iq - q^{2} - p^{2}}{1 + 2p + p^{2} + q^{2}}$ $\\lbrack\\because p^{2} + \\ q^{2} = 1\\rbrack$\nবা, $iy = \\frac{2iq}{2 + 2p} = \\frac{iq}{1 + p}$\n$\\therefore y = \\frac{q}{1 + 2p}$; যা $y$ একটি বাস্তব মান। (প্রমাণিত)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0018",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{i}$ একটি কাল্পনিক সংখ্যা, যেখানে $\\mathbf{i}^{\\mathbf{2}}\\mathbf{= - 1}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0018-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$i^{4n + 1}$ এর মান নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত রাশি = $i^{4n + 1}$\n= $\\left( i^{.4} \\right)^{n}.i = \\left\\{ \\left( i^{2} \\right)^{2} \\right\\}^{n}.i$\n= $\\left\\{ ( - 1)^{2} \\right\\}.i = (1)^{n}.i = i$\nনির্ণেয় মান i."
+    },
+    {
+     "id": "hsc-hm2-03-cq-0018-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": ". $–i$ এর ঘনমূল নির্ণয় কর।",
+     "modelAnswer": "$- i$ এর ঘনমূল = $\\sqrt[3]{- i}$\nমনে করি, $\\sqrt[3]{- i} = x$\nবা, $x^{3} = - i = i^{3}$\nবা, $x^{3} - i^{3} = 0$\nবা, $(x - i)\\left( x^{2} + ix - 1 \\right) = 0$\n$\\therefore x = i$\nঅথবা $x^{2} + ix - 1 = 0$\nবা, $x = \\frac{- i \\pm \\sqrt{- 1 + 4}}{2} = \\frac{1}{2}\\left( - i \\pm \\sqrt{3} \\right)$\nনির্ণেয় মান : $\\frac{1}{2}\\left( - i \\pm \\sqrt{3} \\right).$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0018-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $\\sqrt{i} + \\sqrt{- i} = \\pm \\sqrt{2}$.",
+     "modelAnswer": "বামপক্ষ = $\\sqrt{i} + \\sqrt{- i} = \\sqrt{\\frac{1}{2}}(2i) + \\sqrt{\\frac{1}{2}}( - 2i)$\n= $\\sqrt{\\frac{1}{2}(1 - 1 + 2i)} + \\sqrt{\\frac{1}{2}(1 - 1 - 2i)}$\n= $\\sqrt{\\frac{1}{2}\\left( 1^{2} + i^{2} + 2.1.i \\right)} + \\sqrt{\\frac{1}{2}\\left( 1^{2} + i^{2} - 2.1.i \\right)}$\n= $\\sqrt{\\frac{1}{2}(1 + i)^{2}} + \\sqrt{\\frac{1}{2}(1 - i)^{2}}$\n= $\\pm \\frac{1}{\\sqrt{2}}(1 + i) + \\left\\{ \\pm \\frac{1}{\\sqrt{2}}(1 - i) \\right\\}$\n= $\\pm \\frac{1}{\\sqrt{2}}(1 + i + 1 - i) = \\  \\pm \\frac{2}{\\sqrt{2}} = \\pm \\sqrt{2} =$ ডানপক্ষ\n$\\therefore\\ \\sqrt{i} + \\sqrt{- i} = \\pm \\sqrt{2}.$ (দেখানো হলো)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0019",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\left( \\mathbf{i} \\right)\\frac{\\mathbf{1 - 2i}}{\\mathbf{3 - 4i}}$ এবং $\\left( \\mathbf{ii} \\right)\\sqrt[\\mathbf{3}]{\\mathbf{a + ib = x + iy}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0019-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$(i)$এবং $(ii)$ কে A +iB আকারে প্রকাশ কর।",
+     "modelAnswer": "$\\frac{i - 2i}{3 - 4i} = \\frac{(1 - 2i)(3 + 4i)}{(3 + 4i)(3 - 4i)}$\n=$\\frac{3 + 4i - 6i - 8i^{2}}{3^{2} - 4^{2}i^{2}} = \\frac{11 - 2i}{25} = \\frac{11}{25} + i\\left( \\frac{- 2}{25} \\right)$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0019-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$(i)$- বর্ণিত জটিল সংখ্যার মডুলাস ও আর্গুমেন্ট নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত রাশি =$\\frac{i - 2i}{3 - 4i}$\n=$\\frac{(1 - 2i)(3 + 4i)}{(3 - 4i)(3 + 4i)}$\n=$\\frac{3 + 4i - 6i - 8i^{2}}{(3)^{2} - (4i)^{2}}$\n= $\\frac{3 - 2i - 8( - 1)}{9 - 16( - 1)}$\n= $\\frac{3 + 8 - 2i}{9 + 16} = \\frac{11 - 2i}{25} = \\frac{11}{25} - \\frac{2}{25}i$\n$\\therefore$ মডুলাস = $\\sqrt{\\left( \\frac{11}{25} \\right)^{2}} + \\left( \\frac{- 2}{25} \\right)^{2}$\n= $\\sqrt{\\frac{121}{625} + \\frac{4}{625}} = \\frac{1}{\\sqrt{5}}$\nএবং আর্গুমেন্ট = $\\tan^{- 1}\\left( \\frac{\\frac{- 2}{25}}{\\frac{11}{25}} \\right)$\n= $\\tan^{- 1}{\\left( \\frac{- 2}{25} \\times \\frac{25}{11} \\right) = \\tan^{- 1}\\frac{- 2}{11}}$\n= $\\tan^{- 1}{\\left( \\frac{- 2}{25} \\times \\frac{25}{11} \\right) = \\tan^{- 1}\\frac{- 2}{11}}$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0019-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$(ii)$ - বর্ণিত উদ্দীপকের সাহায্যে প্রমাণ কর যে, $\\frac{a}{x} + \\frac{b}{y} = 4\\left( x^{2} - y^{2} \\right)$",
+     "modelAnswer": "দেওয়া আছে, $\\sqrt[3]{a + ib} = x + iy$\nবা, $\\left( \\sqrt[3]{a + ib} \\right)^{3} = (x + iy)^{3}$ [উভয়পক্ষকে ঘন করে]\nবা, $a + ib = x^{3} + 3x^{2}iy + 3xi^{2}y^{2} + i^{3}y^{3}$\nবা, $a + ib = x^{3} + 3x^{2}y.i - 3xy^{2} - iy^{3}$ [$\\because i^{2 = - 1}\\rbrack$\nবা, $a + ib = x^{3} - 3xy^{2} + \\left( 3x^{2}y - y^{3} \\right)$\nউভয়পক্ষ হতে বাস্তব ও কাল্পনিক অংশ সমীকৃত করে পাই,\n$a = x^{3} - 3xy^{2}$ এবং $b = 3x^{2}y - y^{3}.$\nএখন $\\frac{a}{x} + \\frac{b}{y} = \\frac{x^{3} - 3xy^{2}}{x} + \\frac{3x^{2}y - y^{3}}{y}$\n$= x^{2} - 3y^{2} + 3x^{2} - y^{2}$\n$= {4x}^{2} - 4y^{2}$\n$= 4\\left( x^{2} - y^{2} \\right)$\n$\\therefore\\ \\frac{a}{b} + \\frac{b}{y} = 4\\left( x^{2} - y^{2} \\right)$ (প্রমাণিত)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0020",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "(i) $\\mathbf{z = x + iy}$ এবং $\\left| \\mathbf{2z - 1} \\right|\\mathbf{=}\\left| \\mathbf{z - 2} \\right|\\mathbf{;}\\left( \\mathbf{ii} \\right)\\mathbf{x =}\\sqrt[\\mathbf{6}]{\\mathbf{- 64}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0020-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\mathbf{z}$ এবং এর অনুবন্ধী জটিলের ভাগফল এর মান নির্ণয় কর।",
+     "modelAnswer": "$\\left| \\frac{x + iy}{x - iy} \\right| = \\frac{\\sqrt{x^{2} + y^{2}}}{\\sqrt{x^{2} + y^{2}}} = 1$."
+    },
+    {
+     "id": "hsc-hm2-03-cq-0020-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক (i) এর সাহায্যে প্রমাণ কর যে $\\mathbf{x}^{\\mathbf{2}}\\mathbf{+}\\mathbf{y}^{\\mathbf{2}}\\mathbf{= 1}$",
+     "modelAnswer": "দেওয়া আছে, $\\left| \\mathbf{2z - 1} \\right|\\mathbf{=}\\left| \\mathbf{z - 2} \\right|$\nবা, $\\left| 2(x + iy) - 1 \\right| = |x + iy - 2|\\ \\lbrack\\because z = x + iy\\rbrack$\nবা, $\\left| (2x - 1) + 2iy \\right| = \\left| (x - 2) + iy \\right|$\nবা, $\\sqrt{(2x - 1)^{2} + (\\ 2y)^{2}} = \\sqrt{(x - 2)^{2} + y^{2}}$\nবা, $(2x - 1)^{2} + (\\ 2y)^{2} = (x - 2)^{2} + y^{2}$ [বর্গ করে]\nবা, $4x^{2} - 4x + 1 + 4y^{2} = x^{2} - 4x + 4 + y^{2}$\nবা, $4x^{2} - x^{2} + 4y^{2} - y^{2} - 4x + 4x = 4 - 1$\nবা, $3x^{2} + 3y^{2} = 3$\nবা, $x^{2} + y^{2} = 1$\n${\\therefore x}^{2} + y^{2} = 1$ (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0020-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক (ii) নং হতে z এর মানগুলো নির্ণয় কর।",
+     "modelAnswer": "মনে করি , $\\sqrt[6]{- 64} = x$\nবা,$\\ x^{6} = 64$\nবা,$\\ x^{6} + 64 = 0$\nবা,$\\ \\left( x^{2} \\right)^{3} + (4)^{3} = 0$\nবা,$\\ \\left( x^{2} + 4 \\right)\\left( x^{4} - 4x + 16 \\right) = 0$\nবা,$\\ x^{2} + 4 = 0$ হলে, $x^{2} = - 4 = 4i^{2}$\nআবার, $x^{4} - 4x + 16 = 0$ হলে, $\\left( x^{2} \\right)^{2} - 4x^{2} + 16 = 0$ হতে পাই,\n$x^{2} = \\frac{4 \\pm \\sqrt{16 - 64}}{2}$\nবা, $x^{2} = \\frac{4 \\pm \\sqrt{- 48}}{2}$\nবা, $x^{2} = \\frac{4 \\pm i\\sqrt{48}}{2} = \\frac{4 \\pm i4\\sqrt{3}}{2}$\n=$\\ 2 \\pm i2\\sqrt{3}$.\n=$\\ \\left( \\sqrt{3} \\right)^{2} \\pm 2\\sqrt{3}i + i^{2} = \\left( \\sqrt{3} \\pm i \\right)^{i}$\n$\\therefore x = \\pm \\left( \\sqrt{3} \\pm i \\right)$\n$\\therefore\\sqrt[6]{- 64}$ এর মানগুলো $\\pm 2i, \\pm \\left( \\sqrt{3} \\pm i \\right).$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0021",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{y = 2x + i\\ }\\left( \\mathbf{x}^{\\mathbf{2}}\\mathbf{- 1} \\right)$ এবং $\\mathbf{z =}\\sqrt[\\mathbf{4}]{\\mathbf{- 81}}\\mathbf{.}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0021-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$y$ এর মডুলাস কত ?",
+     "modelAnswer": "$y$ এর মডুলাস $= \\left| 2x + i\\ \\left( x^{2} - 1 \\right) \\right|$\n$= \\sqrt{4x^{2} + \\left( x^{2} - 1 \\right)^{2}}$\n$= \\sqrt{x^{4} + {2x}^{2} + 1}$=$x^{2} + 1$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0021-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$y$ এর বর্গমূল নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $y = 2x + i\\ \\left( x^{2} - 1 \\right)$\n$2x + i\\left( x^{2} - 1 \\right)$ এর বর্গমূল $= \\sqrt{2x + i\\ \\left( x^{2} - 1 \\right)}$\nধরি, $\\sqrt{2x + i\\ \\left( x^{2} - 1 \\right)} = a + ib$ [এখানে a ও b বাস্তব সংখ্যা।\nবা,$\\ 2x + i\\ \\left( x^{2} - 1 \\right) = a^{2} + i^{2}b^{2} + i2ab$ [বর্গ করে]\nবা,$\\ 2x + i\\ \\left( x^{2} - 1 \\right) = a^{2} - b^{2} + 2ab$\nউভয়পক্ষ হতে বাস্তব ও অবাস্তব অংশ সমীকৃত করে পাই,\n$a^{2} - b^{2} = 2x\\ldots\\ldots\\ldots\\ldots\\ldots\\ldots\\ldots\\ldots(1)$\n$2ab = x^{2} - 1\\ldots\\ldots\\ldots\\ldots\\ldots\\ldots\\ldots\\ldots(2)$\nএখন, $a^{2} + b^{2} = \\sqrt{\\left( a^{2} - b^{2} \\right)^{2} + 4a^{2}b^{2}}$\n$= \\sqrt{4x^{2} + \\left( x^{2} - 1 \\right)^{2}}$\n$= \\sqrt{4x^{2} + x^{4} - 2x^{2} + 1}$\n$= \\sqrt{x^{4} + 2x^{2} + 1}$\n$= \\sqrt{\\left( x^{2} + 1 \\right)^{2}}$\n$\\therefore a^{2} + b^{2} = x^{2} + 1\\ldots\\ldots\\ldots\\ldots\\ldots\\ldots\\ldots\\ldots(3)$\nএখন $(1)$ও $(3)$নং যোগ করে পাই,\n$a^{2} - b^{2} + a^{2} + b^{2} = 2x + x^{2} + 1$\nবা, $2a^{2} = (x + 1)^{2}$\nবা, $a^{2} = \\frac{1}{2}(x + 1)^{2}$\n$\\therefore a = \\pm \\frac{1}{\\sqrt{2}}(x + 1)$.\n$\\ (3)$ নং হতে $(1)$বিয়োগ করে পাই,\n$a^{2} + b^{2} - a^{2} - b^{2} = x^{2} + 1 - 2x$\nবা,$2b^{2} = (x - 1)^{2}$\nবা,$b^{2} = {\\frac{1}{2}(x - 1)}^{2}$\n$\\therefore b = \\pm \\frac{1}{\\sqrt{2}}(x - 1)$\nনির্ণেয় বর্গমূল $= \\pm \\frac{1}{\\sqrt{2}}(x + 1) + i\\left\\{ \\pm \\frac{1}{\\sqrt{2}} \\right\\}(x - 1)$\n$= \\pm \\frac{1}{\\sqrt{2}}\\left\\{ (x + 1) + i(x - 1) \\right\\}$."
+    },
+    {
+     "id": "hsc-hm2-03-cq-0021-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$z$ এর মানগুলো নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $z = \\sqrt[4]{- 81}$\nবা, $z^{4} = - 81$\nবা, $z^{4} = 81i^{2}$\nবা, $z^{4} = (9i)^{2}$\nবা, $z^{2} = \\pm 9i$\nবা, $z^{2} = \\frac{9}{2}( \\pm 2i) = \\frac{9}{2}(1 \\pm 2i - 1) = \\frac{9}{2}\\left( 1^{2} + 2i - i^{2} \\right) = \\frac{3}{\\sqrt{2}}(1 \\pm i)^{2}$\n$\\therefore\\ z = \\pm \\frac{3}{\\sqrt{2}}(1 \\pm i)$\n$\\therefore\\ \\sqrt[4]{- 81}$ এর মান হলো $\\pm \\frac{3}{\\sqrt{2}}(1 \\pm i).$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0022",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\left( \\mathbf{i} \\right)\\mathbf{z = - 8 - 6}\\sqrt{\\mathbf{- 1}}$ এবং $\\left( \\mathbf{ii} \\right)\\mathbf{a =}\\frac{\\mathbf{1 + 1}}{\\mathbf{2}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0022-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$1 + i$ এর আর্গুমেন্ট নির্ণয় কর।",
+     "modelAnswer": "$1 + i$ এর আর্গুমেন্ট, $\\theta = \\tan^{- 1}\\frac{1}{1}$\n$= \\tan^{- 1}\\frac{1}{1} = \\tan^{- 1}{\\tan\\frac{\\pi}{4}} = \\frac{\\pi}{4}$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0022-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$z$ এর বর্গমূল নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $z = - 8 - 6\\sqrt{- 1}$ এর বর্গমূল $= \\sqrt{- 8 - i6}$\nধরি, $\\sqrt{- 8 - i6} = a - ib$\nবা, $- 8 - i6 = a^{2} + i^{2}b^{2} - i2ab$ [উভয়পক্ষকে বর্গ করে]\nবা, $- 8 - i6 = a^{2} - i^{2}b^{2} - i2ab$\nউভয়পক্ষ হতে বাস্তব ও অবাস্তব অংশ সমীকৃত করে পাই,\n$a^{2} - b^{2} = - 8\\ldots\\ldots\\ldots\\ldots\\ldots\\ldots\\ldots.(1)$\nএবং\n$- 2ab = - 6$\nবা, $2ab = 6$\nএখন , $a^{2} + b^{2} = \\sqrt{\\left( a^{2} - b^{2} \\right)^{2} + 4a^{2}b^{2}}$ [$\\because$ বাস্তব সংখ্যার বর্গের যোগফল ধনাত্মক]\n=$\\sqrt{( - 8)^{2} + 6^{2}}$\n=$\\sqrt{64 + 36} = \\sqrt{100} = \\sqrt{(10)^{2}} = 10$\n$\\therefore a^{2} + b^{2} = 10\\ldots\\ldots\\ldots\\ldots\\ldots\\ldots(3)$\nএখন $(1)$ ও $(3)$ যোগ করে পাই,\n$a^{2} - b^{2} + a^{2} - b^{2} = 8 + 10$বা, $2a^{2} = 2$\nবা, $a^{2} = 1$ [$2$ দ্বারা ভাগ করে]\n$\\therefore a = \\pm 1$.\n$(3)$ নং হতে $(1)$ নং বিয়োগ করে পাই,\n$a^{2} + b^{2} - a^{2} + b^{2} = 10 + 8$বা, $2b^{2} = 18$বা, $b^{2} = 9$ [ $2$ দ্বারা ভাগ করে]\n$\\therefore b^{2} = \\pm 3$.\nনির্ণেয় বর্গমূল, $\\sqrt{- 8 - i6 = a - ib}$\n$= \\pm 1 - i( \\pm 3)$\n$= \\pm (1 - 3i) = \\pm \\left( 1 - 3\\sqrt{- 1} \\right).$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0022-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$(ii)$উদ্দীপক এর সাহায্যে দেখাও যে, $a^{6} + a^{4} + a^{2} + 1 = 0.$",
+     "modelAnswer": "দেওয়া আছে,\n$a = \\frac{1 + i}{\\sqrt{2}}$\nবা, $\\sqrt{2}a = 1 + i$\nবা, $2a^{2} = 1 + 2i + i^{2}$\nবা, $2a^{2} = 1 + 2i - i$\nবা, $2a^{2} = 2i\\ \\therefore a^{2} = i$\nএখন , বামপক্ষ= $a^{6} + a^{4} + a^{2} + 1$\n= $\\left( a^{2} \\right)^{2} + \\left( a^{2} \\right)^{2} + a^{2} + 1$\n= $i^{3} + i^{2} + i + 1 = \\  - i + 1 + i + 1 = 0$ ডানপক্ষ\n${\\therefore a}^{6} + a^{4} + a^{2} + 1 = 0$ (দেখানো হলো)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0023",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{(i)}\\sqrt[\\mathbf{3}]{\\mathbf{a + ib}}\\mathbf{= x + iy\\ \\ \\ \\ }\\left( \\mathbf{ii} \\right)\\mathbf{x:y = a + ib\\ :c + id}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0023-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$a + ib$ এবং $\\mathbf{x - iy}$ জটিল সংখ্যা অনুবন্ধী জটিল সংখ্যা কী ?",
+     "modelAnswer": "$\\mathbf{a + ib}$ জটিল সংখ্যার অনুবন্ধী জটিল সংখ্যা $\\mathbf{a - ib}$ এবং $\\mathbf{x - iy}$ জটিল সংখ্যার অনুবন্ধী জটিল সংখ্যা $\\mathbf{x + iy.}$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0023-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক $(i)$এর সাহায্যে প্রমাণ কর যে, $\\sqrt[\\mathbf{3}]{\\mathbf{a + ib}}\\mathbf{= x + iy\\ \\ \\ \\ }$",
+     "modelAnswer": "দেওয়া আছে, $\\sqrt[3]{a + ib} = x + iy$বা, $\\left( \\sqrt[3]{a + ib} \\right)^{3} = \\ (x + iy)^{3}$ [উভয়পক্ষকে ঘন করে]বা,\n$a + ib = x^{3} + 3x^{2}iy + 3{xi}^{2}y^{2} + {i^{3}y}^{3}$\nবা, $a + ib = x^{3} + i3x^{2}y + 3xy^{2} - {iy}^{3}$ [$\\because i^{2} = - 1$]\n$\\therefore a + ib = x^{3} - 3xy^{2} + i\\left( 3x^{2}y - y^{3} \\right)$\nউভয়পক্ষ হতে বাস্তব ও অবাস্তব অংশ সমীকৃত করে পাই,\n$a = x^{3} - 3xy^{2}$ এবং $b = 3x^{2}y - y^{3}$\nএখন, $a - ib = x^{3} - 3xy^{2} - i\\left( 3x^{2}y - y^{3} \\right)$\n${= x}^{3} - 3xy^{2} - i3x^{2}y - iy^{3}$\n${= x}^{3} - i3x^{2}y - 3{xy}^{2} - iy^{3}$\n${= x}^{3} - 3x^{2}.iy - 3{x.i^{2}y}^{2} - i^{3}y^{3} = (x - iy)^{3}$\nবা, $a - ib = (x - iy)^{3}$\n$\\therefore\\ \\sqrt[3]{a - ib} = x - iy$ (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0023-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক $(ii)$এর সাহায্যে প্রমাণ কর যে,$\\left( c^{2} + d^{2} \\right)x^{2} - 2(ac + bd)xy + \\left( a^{2} + b^{2} \\right)y^{3} = 0$",
+     "modelAnswer": "দেওয়া আছে, $x:y = a + ib:c + id$\nবা, $\\frac{x}{y} = \\frac{a + ib}{c + id}$\nবা, $x(c + id) = y(a + ib)$\nবা, $cx + idx = ay + iby$\nবা, $cx - ay = (by - dx)$\nবা, $(cx)^{2} - 2.cx.ay + (ay)^{2} = i^{2}\\left\\{ (by)^{2} - 2.by.dx + (dx)^{2} \\right\\}$\nবা, $c^{2}x^{2} - 2\\ caxy + a^{2}y^{2} = - b^{2}y^{2} - 2bd\\ xy + d^{2}x^{2}$\n${\\therefore x}^{2}\\left( c^{2} + d^{2} \\right) - 2(ac + bd)\\ xy + \\left( a^{2} + b^{2} \\right)y^{2} = 0$ (প্রমাণিত)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0024",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\left( \\mathbf{i} \\right)\\frac{\\mathbf{1 - ix}}{\\mathbf{1 + ix}}\\mathbf{= a - ib;}$ যেখানে $a^{2} + b^{2} = 1$ এবং $\\left( \\mathbf{ii} \\right)\\mathbf{p =}\\left( \\mathbf{- 1 +}\\sqrt{\\mathbf{- 3}} \\right)^{\\mathbf{4}}\\mathbf{+}\\left( \\mathbf{- 1 -}\\sqrt{\\mathbf{- 3}} \\right)^{\\mathbf{4}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0024-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "জটিল সংখ্যা $\\mathbf{- 1 + i}\\sqrt{\\mathbf{3}}$ এর মডুলাস ও আর্গুমেন্ট নির্ণয় কর।",
+     "modelAnswer": "মনে করি, $z = \\  - 1 + \\sqrt{3}i$\n$\\therefore$ মডুলাস, $|z| = \\ \\sqrt{( - 1)^{2} + \\left( \\sqrt{3}i \\right)^{2}}$\n$= \\ \\sqrt{1 + 3} = \\sqrt{4} = 2$\nএবং আর্গুমেন্ট $\\theta$ হলে,\n$\\theta = \\tan^{- 1}\\left( \\frac{\\sqrt{3}}{- 1} \\right)$\n$= \\tan^{- 1}\\left( - \\sqrt{3} \\right)$\n$= \\tan^{- 1}{\\left( - \\tan\\frac{\\pi}{3} \\right) = \\tan\\left\\{ \\tan^{- 1}\\left( \\pi - \\frac{\\pi}{3} \\right) \\right\\} = \\frac{2\\pi}{3}}$\nনির্ণেয় মডুলাস $2$ এবং আর্গুমেন্ট $\\frac{2\\pi}{3}.$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0024-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক $\\left( \\mathbf{i} \\right)$ হতে দেখাও যে, $\\mathbf{x}$ এর একটি বাস্তব মান আছে।",
+     "modelAnswer": "প্রদত্ত সমীকরণ, $\\frac{1 - ix}{1 + ix} = a - ib$\nবা, $1 - ix = (1 + ix)(a - ib)$\nবা, $1 - ix = a - ib + iax - i^{2}bx$\nবা, $1 - a + ib = x\\ \\left\\{ b + (1 + a) \\right\\}$\nবা, $x = \\frac{1 - a + ib}{b + i(1 + a)}$\n$= \\frac{\\left\\{ (1 - a) + ib \\right\\} b - i(1 + a)}{\\left\\{ b + i(1 + a) \\right\\}\\ \\left\\{ b - i(1 + a) \\right\\}}$\n$= \\frac{b(1 - a) - i\\left( 1 - a^{2} \\right) + ib^{2} - i^{2}b(1 + a)}{b^{2} + (1 + a)^{2}}$\n$= \\frac{b(1 - a + 1 + a) + i\\left( b^{2} - 1 + a^{2} \\right)}{b^{2} + 1 + 2a + a^{2}}$\n$= \\frac{2b + i(1 - 1)}{1 + 1 + 2a}$ $\\lbrack\\because a^{2} + b^{2} = 1\\rbrack$\n$= \\frac{2b}{2(1 + a)} = \\frac{b}{1 + a}$ যা বাস্তব যখন $a$ ও$\\ b$ বাস্তব\n$\\therefore x = \\frac{b}{1 + a}$ ; যা প্রদত্ত শর্ত। (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0024-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক $\\left( \\mathbf{ii} \\right)$ এর সাহায্যে প্রমাণ কর যে, $\\mathbf{P = -}\\mathbf{2}^{\\mathbf{2}}$",
+     "modelAnswer": "আমরা জানি, এককের কাল্পনিক ঘনমূলত্বয় $\\omega = \\frac{- 1 + \\sqrt{3}}{2}$\nএবং $\\omega^{2} = \\frac{- 1 - \\sqrt{- 3}}{2}$\nঅর্থাৎ $2\\omega = - 1 - \\sqrt{- 3}$\nএবং ${2\\omega}^{2} = - 1 - \\sqrt{- 3}$\n$P = \\ \\left( - 1 + \\sqrt{- 3} \\right)^{4} + \\left( - 1 - \\sqrt{- 3} \\right)^{4}$\n$= (2\\omega)^{4} + \\left( 2\\omega^{2} \\right)^{4}$\n$= {16\\omega}^{4} + {16\\omega}^{8}$\n$= {16\\omega}^{3}.\\omega + 16\\left( \\omega^{3} \\right)^{3}.\\omega^{2}$\n$\\ \\ \\ \\  = 16\\omega + 16\\omega^{2}$ $\\lbrack\\because\\omega^{3} = 1\\rbrack$\n$= 16\\left( \\omega + \\omega^{2} \\right)$\n$= 16.( - 1)\\lbrack\\because 1 + \\omega + \\omega^{2} = 0\\therefore\\ \\omega + \\omega^{2} = - 1\\rbrack$\n$= - 16 = - 2^{4}$\n$\\therefore P = - 2^{4}$ (প্রমাণিত)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0025",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 6,
+   "stimulus": {
+    "text": "এককের একটি কাল্পনিক ঘনমূল $\\mathbf{\\omega}$ হলে,\n$\\left( \\mathbf{i} \\right)\\mathbf{\\ q =}\\left( \\mathbf{x + y} \\right)^{\\mathbf{2}}\\mathbf{+}\\left( \\mathbf{x\\omega + y}\\mathbf{\\omega}^{\\mathbf{2}} \\right)^{\\mathbf{2}}\\mathbf{+}\\left( \\mathbf{x}\\mathbf{\\omega}^{\\mathbf{2}}\\mathbf{+ y\\omega} \\right)^{\\mathbf{2}}$\nএবং\n$\\left( \\mathbf{ii} \\right)\\mathbf{\\ m =}\\left\\{ \\frac{\\mathbf{- 1 +}\\sqrt{\\mathbf{- 3}}}{\\mathbf{2}} \\right\\}^{\\mathbf{n}}\\mathbf{+}\\left\\{ \\frac{\\mathbf{- 1 -}\\sqrt{\\mathbf{- 3}}}{\\mathbf{2}} \\right\\}^{\\mathbf{n}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0025-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দেখাও যে,$\\ 1$ এর ঘনমূল $1,\\omega,\\omega^{2}$",
+     "modelAnswer": "এখানে এককের একটি কাল্পনিক ঘনমূল $\\mathbf{\\omega}$\n$1$ এর ঘনমূল $= \\sqrt[3]{1}$\nমনে করি, $\\sqrt[3]{1} = x$\nবা, $1 = x^{3}$\nবা, $x^{3} - 1 = 0$\nবা, $(x - 1)\\left( x^{2} + x.1 + 1^{2} \\right) = 0$\nবা, $(x - 1)\\left( x^{2} + x + 1 \\right) = 0$\nহয়, $x - 1 =$\nবা, $x = 1$\nঅথবা,$\\ x^{2} + x + 1 = 0$\nবা, $x = \\frac{- 1 \\pm \\sqrt{1^{2} - 4.1.1}}{2.1}$\nবা, $x = \\frac{- 1 \\pm \\sqrt{1 - 4}}{2}$\nবা, $x = \\frac{- 1 \\pm \\sqrt{- 3}}{2}$\nবা, $x = \\frac{- 1 \\pm \\sqrt{3i}}{2},\\frac{- 1 \\pm \\sqrt{3i}}{2}$,\nবা, $x = \\omega,\\omega^{2}$\n$\\therefore$ এর ঘনমূল $1,\\omega,\\omega^{2}$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0025-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক $(i)$ এর সাহায্যে প্রমাণ কর যে, $q = 6xy.$ গ. উদ্দীপক $(ii)$ এর সাহায্যে দেখাও যে, $m = 2$ যখন $n,3$ দ্বারা বিভাজ্য এবং $m = - 1$ যখন $n$ অপর কোনো পূর্ণসংখ্যা।",
+     "modelAnswer": "এখানে, এককের একটি কাল্পনিক মূল $\\mathbf{\\omega}$\n$(ii)$ হতে, $q = (x + y)^{2} + \\left( x\\omega + y\\omega^{2} \\right)^{2} + \\left( x\\omega^{2} + y\\omega \\right)^{2}$\nবা, $q = x^{2} + y^{2} + 2xy + x^{2}\\omega^{2} + y^{2}\\omega^{4} + 2xy\\omega^{3} + x^{2}\\omega^{4} + y^{2}\\omega^{2} + 2xy\\omega^{3}$\nবা, $q = x^{2} + x^{2}\\omega^{2} + x^{2}\\omega^{4} + y^{2} + y^{2}\\omega^{2} + y^{2}\\omega^{4} + 2xy + 2xy\\omega^{3} + 2xy\\omega^{3}$\nবা, $q = x^{2}\\left( 1 + \\omega^{2} + \\omega^{4} \\right) + y^{2}\\left( 1 + \\omega^{2} + \\omega^{4} \\right) + 2xy\\left( 1 + \\omega^{2} + \\omega^{4} \\right)$\nবা, $q = x^{2}\\left( 1 + \\omega^{2} + {\\omega.\\omega}^{3} \\right) + y^{2}\\left( 1 + \\omega^{2} + {\\omega.\\omega}^{3} \\right) + 2xy\\left( 1 + \\omega^{3} + \\omega^{3} \\right)$\nবা, $q = x^{2}\\left( 1 + {\\omega + \\omega}^{2} \\right) + y^{2}\\left( 1 + \\omega^{2} + \\omega.1 \\right) + 2xy(1 + 1 + 1)\\ \\lbrack\\because\\ \\omega^{3} = 1\\rbrack$\nবা, $q = x^{2}\\left( 1 + {\\omega + \\omega}^{2} \\right) + y^{2}\\left( 1 + \\omega^{2} + \\omega.1 \\right) + 2xy.3$\nবা, $q = x^{2}.0 + y^{2}.0 + 6xy\\ \\lbrack\\because 1 + {\\omega + \\omega}^{2} = 0\\rbrack$\nবা, $q = 0 + 0 + 6xy$\nবা, $q = 6xy$ (প্রমাণিত)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0026",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "এককের একটি ঘনমূল $\\mathbf{\\omega}$ হলে,\n$(i)\\ p = \\left( a + b\\omega + c\\mathbf{\\omega}^{\\mathbf{2}} \\right)^{3} + \\left( a + b\\mathbf{\\omega}^{\\mathbf{2}} + c\\omega \\right)^{3}$; যেখানে $a + b + c = 0$\n$(ii)\\ 3|z - 1| = 2|z - 2|$; যেখানে $z = x + iy$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0026-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\left( \\mathbf{1 -}\\mathbf{\\omega + \\omega}^{\\mathbf{2}} \\right)^{\\mathbf{2}}\\mathbf{+}\\left( \\mathbf{1 +}\\mathbf{\\omega - \\omega}^{\\mathbf{2}} \\right)^{\\mathbf{2}}$= কত?",
+     "modelAnswer": "$\\left( 1 - {\\omega + \\omega}^{2} \\right)^{2} + \\left( 1 + {\\omega - \\omega}^{2} \\right)^{2}$\n= $( - 2\\omega)^{2} + \\left( - 2\\omega^{2} \\right)^{2}$\n= $4\\omega^{2} + 4\\omega^{4}$\n= $4\\left( \\omega^{2} + \\omega^{4} \\right)\\ \\lbrack\\because\\ \\omega^{3} = 1\\rbrack$\n= $4( - 1)\\lbrack\\because 1 + {\\omega + \\omega}^{2} = 0\\rbrack$\n= $- 4\\rbrack$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0026-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক $(i)$ এর সাহায্যে প্রমাণ কর যে,$p = 27abc.$",
+     "modelAnswer": "এখানে, এককের একটি ঘনমূল $\\mathbf{\\omega}$\n$(i)$ হতে $P = \\left( a + b\\omega + c\\omega^{2} \\right)^{3} + \\left( a + b\\omega^{2} + c\\omega \\right)^{3}$ ,যেখানে $a + b + c = 0$\nমনে করি, $a + b\\omega + c\\omega^{2} = x$ এবং $a + b\\omega^{2} + c\\omega =$\nএখানে, $x + y = a + b\\omega + c\\omega^{2} + a + b\\omega^{2} + c\\omega$\n$= 2a + b\\omega + b\\omega^{2} + c\\omega + c\\omega^{2}$\n$= 2a + b\\left( \\omega + \\omega^{2} \\right) + c(\\omega + \\omega^{2})$\n$= 2a + b( - 1) + c( - 1)\\lbrack\\because 1 + {\\omega + \\omega}^{2} = 0\\rbrack$\n$= 2a - b - c$\n$x + \\omega y = a + b\\omega + c\\omega^{2} + \\omega(a + b\\omega^{2} + c\\omega)$\n$= a + b\\omega + c\\omega^{2} + \\omega a + b\\omega^{3} + c\\omega^{2}$\n$= a(1 + \\omega) + b\\left( \\omega^{3} + \\omega \\right) + 2c\\omega^{2}$\n$= a(1 + \\omega) + b(1 + \\omega) + 2c\\omega^{2}\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\lbrack\\because\\omega^{3} = 0\\rbrack$\n$= a\\omega^{2} - b\\omega^{2} + 2c\\omega^{2}\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\lbrack\\because 1 + {\\omega + \\omega}^{2} = 0\\rbrack$\n$= \\omega^{2}—a - b + 2c$\n$x + \\omega^{2}y = a + b\\omega + c\\omega^{2} + \\omega^{2}\\left( a + b\\omega^{2} + c\\omega \\right)$\n$= a + b\\omega + c\\omega^{2} + a\\omega^{2} + b\\omega^{4} + c\\omega^{3}$\n$= a + b\\omega + c\\omega^{2} + a\\omega^{2} + b\\omega.\\omega^{3} + c\\omega^{3}$\n$= a + b\\omega + c\\omega^{2} + a\\omega^{2} + b\\omega.1 + c1\\ \\ \\lbrack\\because\\omega^{3} = 0\\rbrack$\n$= a + b\\omega + c\\omega^{2} + a\\omega^{2} + b\\omega + c$\n$= a\\left( 1 + \\omega^{2} \\right) + 2b\\omega + c\\left( 1 + \\omega^{2} \\right)$\n$= a\\omega + 2b\\omega - c\\omega^{2}\\ \\ \\ \\ \\lbrack\\because 1 + {\\omega + \\omega}^{2} = 0\\rbrack$\n$= \\omega( - a + 2b - c)$\nআবার, $p = x^{3} + y^{3}$\nবা, $p = (x + y)\\left( x^{2} - xy + y^{2} \\right)$\nবা, $p = (x + y)\\left\\{ x^{2} + \\left( \\omega + \\omega^{2} \\right)xy + \\omega^{3}y^{3} \\right\\}$ $\\lbrack\\because 1 + {\\omega + \\omega}^{2} = 0\\rbrack$ এবং $\\omega^{3} = 1\\rbrack$\nবা, $p = (x + y)\\left( x^{2} + \\omega xy + \\omega^{2}xy + \\omega^{3}y^{2} \\right)$\nবা, $p = (x + y)\\left\\{ x(x + \\omega y) + \\omega^{2}y(x + \\omega y) \\right\\}$\nবা, $p = (x + y)(x + \\omega y)\\left( x + \\omega^{2}y \\right)$\nবা, $p = (2a - b - c).\\ \\ \\ \\ \\omega^{2}( - a - b + 2c).\\omega( - a + 2b - c)$\nবা, $p = \\omega^{3}\\left\\{ 3a - (a + b + c) \\right\\}\\left\\{ 3c - (a + b + c) \\right\\}\\left\\{ 3b - (a - b - c) \\right\\}$\nবা, $p = 1.(3a - 0)(3c - 0)(3b - 0)$ $\\lbrack\\because\\omega^{3} = 1\\rbrack$ এবং $a + b + c = 0$\nবা, $p = 3a.3c.3b$\n$\\therefore p = 27\\ abc.$ (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0026-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক $(ii)$ এর সাহায্যে প্রমাণ কর যে,$5\\left( x^{2} + y^{2} \\right) = 2x + 7.$",
+     "modelAnswer": "উদ্দীপক $(i)$ হতে $3|z - 1| = |z - 2|$\nবা, $3|x + iy - 1| = 2|x + iy - 2|\\ \\lbrack\\because z = x + iy\\rbrack$\nবা, $3|x - 1 + iy| = 2|x - 2 + iy|$\nবা, $3\\sqrt{(x - 1)^{2} + y^{2}} = 2\\sqrt{(x - 2)^{2} + y^{2}\\ }$\nবা, $9\\left\\{ (x - 1)^{2} + y^{2} \\right\\} = 4\\left\\{ (x - 2)^{2} + y^{2} \\right\\}$ [বর্গ করে]\nবা, $9\\left( x^{2} - 2x + 1 + y^{2} \\right) = 4\\left( x^{2} - 4x + 4 + y^{2} \\right)$\nবা, $9x^{2} - 18x + 9 + {9y}^{2} = 4x^{2} - 16x + 16 + 4y^{2}$\nবা, $9x^{2} - 4x^{2} + {9y}^{2} - 4y^{2} = - 16x + 18x + 16 - 9$\nবা, $5x^{2} + {5y}^{2} = 2x + 7$\nসুতরাং $5\\left( x^{2} + y^{2} \\right) = 2x + 7$ . (প্রমাণিত)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0027",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{z = x + iy}$ একটি জটিল সংখ্যা।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0027-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$x = - 8$ এবং $y = - 6$ হলে $\\sqrt{z}$ এর মান নির্ণয় কর।",
+     "modelAnswer": "এখানে, $\\mathbf{z = x + iy}$\n$x = - 8$ এবং $y = - 6$\n$\\therefore z = 1 - 6i$\nবা, $z = 1 - 6i - 9 = 1^{2} - 2.1.3i + (3i)^{2} = (1 - 3i)^{2}$\n$\\therefore\\ \\ \\sqrt{z} = \\pm \\sqrt{(1 - 3i)^{2}} = \\pm (1 - 3i)$\nনির্ণেয় মান : $\\pm (1 - 3i)$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0027-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$|z + 3| + |z - 3| = 10$ দ্বারা নির্দেশিত সঞ্চারপথের সমীকরণ নির্ণয় কর।",
+     "modelAnswer": "এখানে, $\\mathbf{z = x + iy}$\nএবং, $|z + 3| + |z - 3| = 10$\nবা, $|x + iy + 3| + |x + iy - 3| = 10$\nবা, $|x + iy + 3| = 10 - |x + iy - 3|$\nবা, $\\left| (x + 3) + iy \\right| = 10 - |x + iy - 3|$\nবা, $\\sqrt{(x + 3)^{2} + y^{2}} = 10 - \\sqrt{(x - 3)^{2} + y^{2}}$\nবা, $\\sqrt{x^{2} + 6x + 9 + y^{2}} = 10 - \\sqrt{x^{2} - 6x + 9 + y^{2}}$\nবা, $\\sqrt{x^{2} + y^{2} + 6x + 9} = 10 - \\sqrt{x^{2} + y^{2} - 6x + 9}$ [বর্গ করে]\nবা, $x^{2} + y^{2} + 6x + 9 = 100 - 20\\sqrt{x^{2} + y^{2} - 6x + 9}{+ x}^{2} + y^{2} - 6x + 9$\nবা, $x^{2} + y^{2} + 6x + 9 = x^{2} + y^{2} - 6x - 20\\sqrt{x^{2} + y^{2} - 6x + 9} + 109$\nবা, ${20\\sqrt{x^{2} + y^{2} - 6x + 9} = x}^{2} + y^{2} - 6x + 109 - x^{2} - y^{2} - 6x - 9$\nবা, $20\\sqrt{x^{2} + y^{2} - 6x + 9} = \\ 100 - 12x$\nবা, $\\left( 20\\sqrt{x^{2} + y^{2} - 6x + 9} \\right)^{2} = \\ (100 - 12x)^{2}$\nবা, $400\\left( x^{2} + y^{2} - 6x + 9 \\right)^{2} = \\ 10000 - 2400x + 144x^{2}$\nবা, $400x^{2} + 400y^{2} - 2400x + 3600 = \\ 10000 - 2400x + 144x^{2}$\nবা, $400x^{2} + 400y^{2} - 2400x + 3600 - \\ 10000 + 2400x - 144x^{2}$\nবা, $256x^{2} + 400y^{2} - 6400 = 0$\nবা, $16\\left( 16x^{2} + 25y^{2} - 400 \\right) = 0$\nবা, $16x^{2} + 25y^{2} = 400$\nবা, $\\frac{x^{2}}{25} + \\frac{y^{2}}{16} = 1$\nবা, $\\frac{x^{2}}{5^{2}} + \\frac{y^{2}}{4^{2}} = 1$ ; যা একটি উপবৃত্ত নির্দেশ করে।\nনির্ণেয় উপবৃত্তের সমীকরণ $\\frac{x^{2}}{5^{2}} + \\frac{y^{2}}{4^{2}} = 1$."
+    },
+    {
+     "id": "hsc-hm2-03-cq-0027-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\sqrt[3]{a + ib} = z$ হলে, প্রমাণ কর যে, $\\frac{a}{x} + \\frac{b}{y} = 4\\left( x^{2} - y^{2} \\right).$",
+     "modelAnswer": "সৃজনশীল প্রশ্ন ১৯(গ) নং এর সমাধান দ্রষ্টব্য।"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0028",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{z = 2}\\mathbf{x + i}\\left( \\mathbf{1 -}\\mathbf{x}^{\\mathbf{2}} \\right)$ একটি জটিল রাশি।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0028-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\sqrt[\\mathbf{4}]{\\mathbf{- 16}}$এর মান নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত রাশি $\\mathbf{=}\\sqrt[\\mathbf{4}]{\\mathbf{- 16}}$\n$\\mathbf{=}\\left( \\mathbf{- 16} \\right)^{\\frac{\\mathbf{1}}{\\mathbf{4}}}\\mathbf{=}\\left( \\mathbf{- 1.16} \\right)^{\\frac{\\mathbf{1}}{\\mathbf{4}}}$\n$\\mathbf{=}\\left( \\mathbf{i}^{\\mathbf{2}}\\mathbf{.}\\mathbf{4}^{\\mathbf{2}} \\right)^{\\frac{\\mathbf{1}}{\\mathbf{4}}}\\mathbf{=}\\left\\{ \\left( \\mathbf{\\pm 4}\\mathbf{i} \\right)^{\\mathbf{2}} \\right\\}^{\\frac{\\mathbf{1}}{\\mathbf{4}}}$\n$\\mathbf{=}\\left( \\mathbf{\\pm 4}\\mathbf{i} \\right)^{\\frac{\\mathbf{1}}{\\mathbf{2}}}\\mathbf{=}\\left\\{ \\mathbf{2}\\left( \\mathbf{\\pm 2}\\mathbf{i} \\right) \\right\\}^{\\frac{\\mathbf{1}}{\\mathbf{2}}}$\n$\\mathbf{=}\\left\\{ \\mathbf{2}\\left( \\mathbf{1 \\pm i} \\right)^{\\mathbf{2}} \\right\\}^{\\frac{\\mathbf{1}}{\\mathbf{2}}}$\n$\\mathbf{= \\pm}\\sqrt{\\mathbf{2}}\\left( \\mathbf{1 \\pm i} \\right)$\nনির্ণেয় মান $\\sqrt{\\mathbf{2}}\\left( \\mathbf{1 \\pm i} \\right)$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0028-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\mathbf{\\ }\\sqrt{\\mathbf{z}}$ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে,\n$\\mathbf{z = 2}\\mathbf{x + i}\\left( \\mathbf{1 -}\\mathbf{x}^{\\mathbf{2}} \\right)$\n$\\mathbf{\\therefore\\ }\\sqrt{\\mathbf{z}}\\mathbf{=}\\sqrt{\\mathbf{2}\\mathbf{x + i}\\left( \\mathbf{1 -}\\mathbf{x}^{\\mathbf{2}} \\right)}$\nধরি,$\\sqrt{\\mathbf{z}}\\mathbf{=}\\sqrt{\\mathbf{2}\\mathbf{x + i}\\left( \\mathbf{1 -}\\mathbf{x}^{\\mathbf{2}} \\right)}\\mathbf{= a + ib\\ }$ [এখানে $\\mathbf{a\\ \\ }$ও $\\mathbf{b}$ বাস্তব সংখ্যা]বা,\n$\\mathbf{2}\\mathbf{x + i}\\left( \\mathbf{1 -}\\mathbf{x}^{\\mathbf{2}} \\right)\\mathbf{=}\\mathbf{a}^{\\mathbf{2}}\\mathbf{+}\\mathbf{i}^{\\mathbf{2}}\\mathbf{b}^{\\mathbf{2}}\\mathbf{+ i\\ 2}\\mathbf{ab}$ [বর্গ করে]\nবা, $2x + i\\left( 1 - x^{2} \\right) = a^{2} - b^{2} + i\\ 2ab$\nউভয়পক্ষ হতে বাস্তব ও অবাস্তব অংশ সমীকৃত করে পাই,\n$a^{2} - b^{2} = 2x\\ldots\\ldots\\ldots\\ldots\\ldots\\ldots(1)$\n$2ab = 1 - x^{2}\\ldots\\ldots\\ldots\\ldots\\ldots\\ldots(2)$\nএখান, $a^{2} + b^{2} = \\sqrt{\\left( a^{2} - b^{2} \\right)^{2} + 4a^{2}b^{2}}$\n$= \\sqrt{4x^{2} + \\left( 1 - x^{2} \\right)^{2}}$\n$= \\sqrt{4x^{2} + 1 - 2x^{2} + x^{4}}$\n= $\\sqrt{x^{4} + 2x^{2} + 1}$\n=$\\sqrt{\\left( x^{2} + 1 \\right)^{2}}$\n∴$a^{2} + b^{2} = x^{2} + 1$ .............. (3)\nএখন(1) ও (3)নং যোগ করে পাই,\n$a^{2} - b^{2} + a^{2} + b^{2} = 2x + x^{2} + 1$\nবা, $2a^{2} = (x + 1)^{2}$\nবা, $a^{2} = \\frac{1}{2}(x + 1)^{2}$\n$\\therefore$ $a = \\pm \\frac{1}{\\sqrt{2}}(x + 1)$\n(3)নং হতে(1)নং বিয়োগ করে পাই,\n$a^{2} + b^{2} - a^{2} + b^{2} = x^{2} + 1 - 2x$\nবা, $2b^{2} = (x - 1)^{2}$\nবা, $b^{2} = \\frac{1}{2}(x - 1)^{2}$\n∴$b = \\pm \\frac{1}{\\sqrt{2}}(x + 1)$\n∴$\\sqrt{2x + i\\left( 1 - x^{2} \\right)} = \\pm \\frac{1}{\\sqrt{2}}(x + 1) + i\\left\\{ \\pm \\frac{1}{\\sqrt{2}}(x - 1) \\right\\}$\n∴$\\sqrt{z} = \\pm \\frac{1}{\\sqrt{2}}\\{(x + 1) + i(x - 1)\\}$\n∴$\\sqrt{z} = \\pm \\frac{1}{\\sqrt{2}}\\{(x + 1) + i(x - 1)\\}$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0028-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "যদি $\\mathbf{x = 2}$এবং $\\sqrt[\\mathbf{3}]{\\mathbf{p + iq}}$ হয়, তবে প্রমাণ কর যে, $\\frac{\\mathbf{4}}{\\mathbf{p}}\\mathbf{-}\\frac{\\mathbf{3}}{\\mathbf{q}}\\mathbf{=}\\left( \\mathbf{p}^{\\mathbf{2}}\\mathbf{+}\\mathbf{q}^{\\mathbf{2}} \\right)\\mathbf{.}$",
+     "modelAnswer": "দেওয়া আছে,\n$z = 2x + i\\left( 1 - x^{2} \\right)$\n∴$z = 2x - i\\left( 1 - x^{2} \\right)$\nএখন, $\\sqrt[3]{\\overline{z}} = p + iq$\nবা, $\\sqrt[3]{2x - i\\left( 1 - x^{2} \\right)} = p + iq$\nবা, $\\sqrt[3]{2 \\cdot 2 - i\\left( 1 - 2^{2} \\right)} = p + iq\\lbrack\\therefore x = 2\\rbrack$\nবা, $\\sqrt[3]{4 - i(1 - 4)} = p + iq$ [ ঘনকরে ]\nবা, $\\sqrt[3]{4 + 3i} = p + iq$\nবা, $(\\sqrt[3]{4 + 3i})^{3} = (p + iq)^{3}$\nবা, $4 + 3i = p^{3} + 3 \\cdot p^{2} \\cdot iq + 3 \\cdot p \\cdot (iq)^{2} + (iq)^{3}$\nবা, $4 + 3i = p^{3} + 3ip^{2}q - 3pq^{2} - iq^{3}$\nবা, $4 + 3i = p^{3} - 3pq^{2} + i\\left( 3p^{2}q - q^{3} \\right)$\nউভয়পক্ষ হতে বাস্তব ও অবাস্তব অংশ সমীকৃত করে পাই,\n$4 = p^{3} - 3pq^{2}$এবং$3 = 3p^{2}q - q^{3}$\nবামপক্ষ = $\\frac{4}{p} - \\frac{3}{q} = \\frac{p^{3} - 3pq^{2}}{p} - \\frac{3p^{2}q - q^{3}}{q}$\n= $\\frac{p\\left( p^{2} - 3q^{2} \\right)}{p} - \\frac{q\\left( 3p^{2} - q^{2} \\right)}{q}$\n= $p^{2} - 3q^{2} - 3p^{2} + q^{2}$\n= $- 2p^{2} - 2q^{2} = - 2\\left( p^{2} + q^{2} \\right)$ = ডানপক্ষ\n= $\\frac{4}{p} - \\frac{3}{q} = - 2\\left( p^{2} + q^{2} \\right)$ (প্রমাণিত)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0029",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$z = - i,p - iq = \\frac{1 - ix}{1 + ix}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0029-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$|\\overline{z}|$ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $z = - i$\n∴$\\overline{z} = i$\n∴ $|\\overline{z}| = \\sqrt{1^{2}} = 1$\n∴ $|z| = 1$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0029-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\sqrt[3]{z}$নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $z = - i$\n∴$\\sqrt[3]{z} = \\sqrt[3]{- i}$\nমনেকরি, $\\sqrt[3]{- i} = x$\nবা, $x^{3} = - i = i^{3}$\nবা, $x^{3} - i^{3} = 0$\nবা, $(x - i)\\left( x^{2} + ix + i^{2} \\right) = 0$\nবা, $x - i = 0$ অথবা, $x^{2} + ix - 1 = 0$\nবা, $x = i$ বা, $x = \\frac{- i \\pm \\sqrt{- 1 + 4}}{2} = \\frac{1}{2}( - i \\pm \\sqrt{3})$\nনির্নেয়মান : $i,\\frac{1}{2}( - i \\pm \\sqrt{3})$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0029-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$p,q,x$ বাস্তব এবং$p^{2} + q^{2} = 1$ হলে x কে p ও q এরমাধ্যমে প্রকাশ কর।",
+     "modelAnswer": "দেওয়া আছে, $p,q,x$ বাস্তব $p^{2} + q^{2} = 1$\nএবং$p - iq = \\frac{1 - ix}{1 + ix}$\nবা, $1 - ix = (1 + ix)(p - iq)$\nবা, $1 - ix = p - iq + ipx + qx$\nবা, $qx + ix + ipx = 1 - p + iq$\nবা, $x\\{ q + i(1 + p)\\} = 1 - p + iq$\nবা, $x = \\frac{1 - p + iq}{q + i(1 + p)}$\nবা, $x = \\frac{\\{(1 - p) + iq\\}\\{ q - i(1 + p)\\}}{\\{ q + i(1 + p)\\}\\{ q - i(1 + p)\\}}$\nবা, $x = \\frac{(1 - p)q - i(1 + p)(1 - p) + iq^{2} - i^{2}q(1 + p)}{q^{2} - \\{ i(1 + p)\\}^{2}}$\nবা, $x = \\frac{q(1 - p + 1 + p) + i\\left( p^{2} - 1 + q^{2} \\right)}{q^{2} + \\left( 1 + 2p + p^{2} \\right)}$\nবা, $x = \\frac{2q + i\\left( p^{2} + q^{2} - 1 \\right)}{p^{2} + q^{2} + 2p + 1}$\nবা, $x = \\frac{2q + i(1 - 1)}{1 + 2p + 1}\\left\\lbrack \\because p^{2} + q^{2} = 1 \\right\\rbrack$\nবা, $x = \\frac{2q}{2p + 2} = \\frac{2q}{2(p + 1)} = \\frac{q}{p + 1}$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0030",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{z = x + iy}$ এবং $\\mathbf{g(x) = a + bx + c}\\mathbf{x}^{\\mathbf{2}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0030-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, $\\left| \\frac{\\overline{z}}{z} \\right| = 1$",
+     "modelAnswer": "$z = x + iy$\n∴$\\overline{z} = x - iy$\nবামপক্ষ = $\\left| \\frac{\\overline{z}}{z} \\right| = \\left| \\frac{x - iy}{x + iy} \\right| = \\frac{|x - iy|}{|x + iy|}$\n$= \\frac{\\sqrt{x^{2} + ( - y)^{2}}}{\\sqrt{x^{2} + y^{2}}} = \\frac{\\sqrt{x^{2} + y^{2}}}{\\sqrt{x^{2} + y^{2}}} = 1$ = ডানপক্ষ\n∴$\\left| \\frac{\\overline{z}}{z} \\right| = 1$ (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0030-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$|z + 1| + |z - 1| = 4$ দ্বারা নির্দেশিত সঞ্চারপথটি নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $z = x + iy$ এবং $|z + 1| + |2 - 1| = 4$\nবা,$|x + iy + 1| + |x + iy - 1 \\mid = 4$\nবা,$|x + 1 + iy| + |x - 1 + iy| = 4$\nবা,$\\sqrt{(x + 1)^{2} + y^{2}} + \\sqrt{(x - 1)^{2} + y^{2}} = 4$\nবা,$\\sqrt{(x + 1)^{2} + y^{2}} = 4 - \\sqrt{(x - 1)^{2} + y^{2}}$\nবা,$\\left\\{ \\sqrt{\\left. \\ (x + 1)^{2} + y^{2} \\right\\}^{2}} = \\left\\{ 4 - \\sqrt{(x - 1)^{2} + y^{2}} \\right\\}^{2} \\right.$\nবা,$(x + 1)^{2} + y^{2} = 4^{2} - 2.4 \\cdot \\sqrt{(x - 1)^{2} + y^{2}} + \\left\\{ \\sqrt{(x - 1)^{2} + y^{2}} \\right\\}^{2}$\nবা,$x^{2} + 2x \\cdot 1 + 1^{2} + y^{2} = 16 - 8\\sqrt{(x - 1)^{2} + y^{2}} + (x - 1)^{2} + y^{2}$\nবা,$x^{2} + y^{2} + 2x + 1 - 16 = - 8\\sqrt{(x - 1)^{2} + y^{2}} + x^{2} - 2x + 1^{2} + y^{2}$\nবা,$x^{2} + y^{2} + 2x + 1 - 16 - x^{2} + 2x - 1 - y^{2} = - 8\\sqrt{(x - 1)^{2} + y^{2}}$\nবা,$4x - 16 = - 8\\sqrt{(x - 1)^{2} + y^{2}}$\nবা,$x - 4 = - 2\\sqrt{(x - 1)^{2} + y^{2}}$\nবা,$(x - 4)^{2} = \\left\\{ - 2\\sqrt{(x - 1)^{2} + y^{2}} \\right\\}^{2}$\nবা,$x^{2} - 2,x \\cdot 4 + 4^{2} = 4\\left\\{ (x - 1)^{2} + y^{2} \\right\\}$\nবা,$x^{2} - 8x + 16 = 4\\left( x^{2} - 2x + 1 + y^{2} \\right)$\nবা,$x^{2} - 8x + 16 = 4x^{2} - 8x + 4 + 4y^{2}$\nবা,$x^{2} - 8x + 16 - 4x^{2} + 8x - 4 - 4y^{2} = 0$\nবা,$- 3x^{2} - 4y^{2} + 12 = 0$\nবা,$- 3x^{2} - 4y^{2} = - 12$\nবা,$3x^{2} + 4y^{2} = 12$\nবা,$\\frac{3x^{2}}{12} + \\frac{4y^{2}}{12} = 1$\nবা,$\\frac{x^{2}}{4} + \\frac{y^{2}}{3} = 1$\nএটি একটি উপবৃত্তের সমীকরণ।"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0030-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$a + b + c = 0$ এবং $\\omega$ এককের একটি কাল্পনিক ঘনমূল হলে প্রমাণ কর যে, $\\{ g(\\omega)\\}^{3} + \\left\\{ g\\left( \\omega^{2} \\right) \\right\\}^{3} = 27\\text{abc}$",
+     "modelAnswer": "দেওয়া আছে, $g(x) = a + bx + cx^{2}$\n∴ $\\ g(\\omega) = a + b\\omega + c\\omega^{2}$\n∴ $g\\left( \\omega^{2} \\right) = a + b\\omega^{2} + c\\omega^{4} = a + b\\omega^{2} + c\\omega$\nবামপক্ষ = $\\{ g(\\omega)\\}^{3} + \\left\\{ g\\left( \\omega^{2} \\right) \\right\\}^{3}$\n= $\\left( a + b\\omega + c\\omega^{2} \\right)^{3} + \\left( a + b\\omega^{2} + c\\omega \\right)^{3}$\n= $x^{3} + y^{3}\\left\\lbrack \\text{ awi, }x = a + b\\omega + c\\omega^{2},y = a + b\\omega^{2} + c\\omega \\right\\rbrack$\n= $(x + y)\\left( x^{2} - xy + y^{2} \\right)$\n=$(x + y)\\left\\{ x^{2} + ( - 1)xy + 1.y^{2} \\right\\}$\n=$(x + y)\\left\\{ x^{2} + \\left( \\omega + \\omega^{2} \\right)xy + \\omega^{3}y^{2} \\right\\}$\n=$(x + y)\\left( x^{2} + xy\\omega + xy\\omega^{2} + y^{2}\\omega^{3} \\right)$\n=$\\left. \\ (x + y)\\left\\{ x(x + y\\omega) + y\\omega^{2} \\right)(x + y\\omega) \\right\\}$\n=$\\begin{aligned} & \\\\ & \\end{aligned}(x + y)(x + y\\omega)\\left( x + y\\omega^{2} \\right)$\n= $\\left( a + b\\omega + c\\omega^{2} + a + b\\omega^{2} + c\\omega \\right)\\left( a + b\\omega + c\\omega^{2} \\right.$\n$\\left. \\ \\ \\ \\ \\ \\ \\ \\ \\  + a\\omega + b\\omega^{3} + c\\omega \\right)\\left( a + b\\omega + c\\omega^{2} + a\\omega^{2} + b\\omega^{4} + c\\omega^{3}) \\right.$\n= $\\left\\{ 2a + b\\left( \\omega + \\omega^{2} \\right) + c\\left( \\omega + \\omega^{2} \\right) \\right\\}\\left\\{ a(1 + \\omega) + b(1 + \\omega) + 2c\\omega^{2} \\right\\}$\n$\\left\\{ a\\left( 1 + \\omega^{2} \\right) + 2b\\omega + c\\left( 1 + \\omega^{2} \\right) \\right\\}$\n=$(2a - b - c)\\left( - a\\omega^{2} - b\\omega^{2} + 2c\\omega^{2} \\right)( - a\\omega + 2b\\omega - c\\omega)$\n=$(2a - b - c)( - a - b + 2c)( - a - c + 2b - c\\omega)$\n= $(2a - b - c)( - a - b + 2c)( - a - c + 2b)\\omega^{2}.\\omega)$\n= $(2a - b - c)(2c - a - b)(2b - a - c)$ $a + b + c = 0$\n= $(2a + a)(2c + c)(2b + b)$ $a = - b - c$\n= $3a.3c.3b$ $b = - a - c$\n= $27abc$ = ডান পক্ষ $c = - b - a$\n∴$\\{ g(\\omega)\\}^{3} + \\left\\{ g\\left( \\omega^{2} \\right) \\right\\}^{3} = 27\\ abc$ প্রমাণিত।"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0031",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকর-১ :$\\mathbf{z = x + iy}$ একটি জটিল রাশি।\nদৃশ্যকর-২ :$\\mathbf{x =}\\frac{\\mathbf{1}}{\\mathbf{2}}\\mathbf{( - 1 +}\\sqrt{\\mathbf{- 3}}\\mathbf{),y =}\\frac{\\mathbf{1}}{\\mathbf{2}}\\mathbf{( - 1 -}\\sqrt{\\mathbf{- 3}}\\mathbf{)}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0031-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$(2 + i)(x + iy) = 1 + 3i$ হলে x ও y নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $(2 + i)(x + iy) = 1 + 3i$\nবা, $2x + i2y + ix + i^{2}y = 1 + 3i$\nবা,$2x - y + i(x + 2y) = 1 + 3i\\left\\lbrack \\because i^{2} = - 1 \\right\\rbrack$\nউভয়পক্ষ হতে বাস্তব ও কাল্পনিক অংশ সমীকৃত করে পাই,\n$2x - y = 1$....................... (1)\nএবং$- 2y = 3$....................... (2)\n(1) নংসমীকরণকে ২ দ্বারা গুণ করেপাই,\n$4x - 2y = 2$....................... (3)\n(2) নং ও (3) নং যোগকরেপাই,\n$5x = 5$\nবা, $x = 1$\n(1) নং এ $x$ এর মান বসিয়ে পাই,\n$2.1 - y = 1$\n$y = 2 - 1$\n∴$y = 1$\nনির্ণেয় =\n$5x = 5$\nবা, $x = 1,\\ y = 1$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0031-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকর-১ এর সাহায্যে $|z + 1| + |z - 1| = 4$ এর সঞ্চারপথের সমীকরণ নির্ণয় কর।",
+     "modelAnswer": "এখানে, $Z = x + iy$\nএবং, $|Z + 1| + |Z - 1| = 4$\nবা,$|x + iy + 1| + |x + iy - 1| = 4$\nবা,$|(x + 1) + iy| + |(x - 1) + iy| = 4$\nবা,$\\sqrt{(x + 1)^{2} + y^{2}} + \\sqrt{(x - 1)^{2} + y^{2}} = 4$\nবা,$\\sqrt{(x + 1)^{2} + y^{2}} = 4 - \\sqrt{(x - 1)^{2} + y^{2}}$\nবা, $\\sqrt{x^{2} + 2x + 1 + y^{2}} = (4 - \\sqrt{x^{2} + 2x + 1 + y^{2})^{2}}$[ বর্গ করে }\nবা,$x^{2} + y^{2} + 2x + 1 = (4)^{2} - 2.4\\sqrt{x^{2} + y^{2} - 2x + 1} + \\left( \\sqrt{x^{2} + y^{2} - 2x + 1} \\right)^{2}$\nবা,$8\\sqrt{x^{2} + y^{2} - 2x + 1} = 16 + x^{2} + y^{2} - 2x + 1 - x^{2} - y^{2} - 2x - 1$\nবা,$8\\sqrt{x^{2} + y^{2} - 2x + 1} = 16 - 4x$\nবা, $2\\sqrt{x^{2} + y^{2} - 2x + 1} = (4 - x)$ [ উভয়পক্ষকে4দ্বারাভাগকরে ]\nবা, $(2\\sqrt{x^{2} + y^{2} - 2x + 1)^{2}} = (4 - x)^{2}$ [ আবারবর্গ করে ]\nবা,$4\\left( x^{2} + y^{2} - 2x + 1 \\right) = 4^{2} - 2\\text{ . 4. }x + x^{2}$\nবা,$4x^{2} + 4y^{2} - 8x + 4 = 16 - 8x + x^{2}$\nবা,$4x^{2} + 4y^{2} - 8x + 8x - x^{2} = 16 - 4$\nবা,$3x^{2} + 4y^{2} = 12$\n∴$\\frac{x^{2}}{4} + \\frac{y^{2}}{3} = 1$,যাএকটিউপবৃত্তনির্দেশ করে।\nনির্ণেয়উপবৃত্তেরসমীকরণ, $\\frac{x^{2}}{4} + \\frac{y^{2}}{3} = 1$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0031-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-২ এর আলোকে দেখাও যে, $x^{4} + x^{2}y^{2} + y^{2} = 0$",
+     "modelAnswer": "দেওয়া আছে, $x = \\frac{1}{2}( - 1 + \\sqrt{- 3})$ এবং $y = \\frac{1}{2}( - 1 - \\sqrt{- 3})$\n∴ $x + y = \\frac{1}{2}( - 1 + \\sqrt{- 3}) + \\frac{1}{2}( - 1 - \\sqrt{- 3})$\n=  $\\frac{1}{2}( - 1 + \\sqrt{- 3} - 1 - \\sqrt{- 3})$\n= $\\frac{1}{2}( - 2) = - 1$\n∴ $x - y = \\frac{1}{2}( - 1 + \\sqrt{- 3}) - \\frac{1}{2}( - 1 - \\sqrt{- 3})$\n= $\\frac{1}{2}( - 1 + \\sqrt{- 3} + 1 + \\sqrt{- 3}) = \\frac{1}{2}(2\\sqrt{- 3}) = \\sqrt{- 3}$\nএবং$4xy = (x + y)^{2} - (x - y)^{2}$\nবা, $4xy = ( - 1)^{2} - (\\sqrt{- 3})^{2}$\nবা, $4xy = 1 - ( - 3)$\nবা, $4xy = 1 + 3$\nবা, $4xy = 4$\n∴$xy = 1$\nবামপক্ষ =$x^{4} + x^{2}y^{2} + y^{4}$\n=$\\left( x^{2} \\right)^{2} + 2x^{2}y^{2} + \\left( y^{2} \\right)^{2} - x^{2}y^{2}$\n=$\\left( x^{2} + y^{2} \\right)^{2} - (xy)^{2}$\n=${\\{(x + y)}^{2} - 2xy\\}^{2} - (xy)^{2}$\n=${\\{( - 1)}^{2} - 2.1\\}^{2} - (1)^{2}$\n=$(1 - 2)^{2} - 1 = ( - 1)^{2} - (1)^{2}$\n= $(1 - 2)^{2} - 1 = ( - 1)^{2} - 1 = 1 - 1 = 0$ = ডানপক্ষ\n= $x^{4} + x^{2}y^{2} + y^{4} = 0$ (দেখানো হলো)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0032",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১ :$\\mathbf{- 8 - 6}\\sqrt{\\mathbf{- 1}}$\nদৃশ্যকল্প-২ :$\\left| \\mathbf{x - 3} \\right|\\mathbf{- |z + 3| = 4}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0032-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-১ এ বর্ণিতজটিলসংখ্যাটির মড়–লাস ও আর্গুমেন্টনির্ণয় কর।",
+     "modelAnswer": "ধরি, $z\\& = - 8 - 6\\sqrt{- 1} = - 8 - 6i$\nমডুলাস, $|z| = \\sqrt{( - 8)^{2} + ( - 6)^{2}}$\n= $\\sqrt{64 + 36} = \\sqrt{100} = 10$\nএবংআর্গুমেন্ট$\\theta$ হলে, $\\theta = \\tan^{- 1}\\left( \\frac{- 6}{- 8} \\right) = \\tan^{- 1}\\frac{3}{4}$\nনির্ণেয় মড়–লাস10 এবংআর্গুমেন্ট$\\tan^{- 1}\\frac{3}{4}$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0032-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-১ এ বর্ণিত জটিল সংখ্যার অণুবন্ধীজটিল সংখ্যার বর্গ মূল নির্ণয় কর।",
+     "modelAnswer": "$- 8 - 6\\sqrt{- 1}$সংখ্যারঅনুবন্ধীজটিলসংখ্যা$- 8 - 6\\sqrt{- 1}$\nবা, $- 8 + 6i$\n$- 8 + 6i$ এর বর্গমূল $\\sqrt{- 8 + 6i}$[ বর্গ করে ]\nধরি, $\\sqrt{- 8 + 6i} = a + ib$\nবা, $- 8 + 6i = (a + ib)^{2} = a^{2} - b^{2} + i2ab$\nউভয়পক্ষহতেবাস্তব ও অবাস্তব অংশ সমীকৃতকরণপাই,\n$a^{2} - b^{2} = - 8$.................(1)\nএবং, $2ab = 6$.................(2)\nএখন, $a^{2} + b^{2} = \\sqrt{\\left( a^{2} - b^{2} \\right)^{2} + 4a^{2}b^{2}}$\n= $\\sqrt{( - 8)^{2} + 6^{2}} = \\sqrt{64 + 36} = \\sqrt{100}$\n∴$a^{2} + b^{2} = 10$.................(3)\n(1) ও (3)নং যোগকরেপাই,\n${2a}^{2} = 2$\nবা, $a^{2} = 1$\n∴$a = \\  \\pm 1$\nআবার, (1) ও (3)নং বিয়োগ করে পাই,\n${2b}^{2} = 18$\nবা, $b^{2} = 9$\n∴$b = \\  \\pm 3$\nনির্ণেয়বর্গমূল, $\\sqrt{- 8 + 6i} = a + ib = \\pm 1 + i( \\pm 3)$\n= $\\pm (1 + i3) = \\pm (1 + 3\\sqrt{- 1})$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0032-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$z = x + iy$ হলে দৃশ্যকল্প-২ হতে দেখাও যে, $5x^{2} - 4y^{2} = 20$.",
+     "modelAnswer": "এখানে, $|z - 3| - |z + 3 \\mid = 4$\nবা,$|x + iy - 3| - |x + iy + 3 \\mid = 4\\lbrack\\because z = x + iy\\rbrack$\nবা,$|x - 3 + iy| - |x + 3 + iy| = 4$\nবা,$\\sqrt{(x - 3)^{2} + y^{2}} - \\sqrt{(x + 3)^{2} + y^{2}} = 4$\nবা,$\\sqrt{x^{2} - 6x + 9 + y^{2}} = 4 + \\sqrt{x^{2} + 6x + 9 + y^{2}}$\nবা,$\\left( \\sqrt{x^{2} - 6x + 9 + y^{2}} \\right)^{2} = \\left( 4 + \\sqrt{x^{2} + 6x + 9 + y^{2}} \\right)^{2}$\nবা,$x^{2} - 6x + 9 + y^{2} = 4^{2} + 2.4\\sqrt{x^{2} + 6x + 9 + y^{2}} + x^{2} + 6x + 9 + y^{2}$\nবা,$x^{2} - 6x + 9 + y^{2} - x^{2} - 6x - 9 - y^{2} - 16 = 9\\sqrt{x^{2} + 6x + 9 + y^{2}}$\nবা,$- 12x - 16 = 8\\sqrt{x^{2} + 6x + 9 + y^{2}}$\nবা,$- 3x - 4 = 2\\sqrt{x^{2} + 6x + 9 + y^{2}}$\nবা,$( - 3x - 4)^{2} = \\left( 2\\sqrt{x^{2} + 6x + 9 + y^{2}} \\right)^{2}$\nবা,$( - 3x)^{2} - 2( - 3x)4 + 4^{2} = 4\\left( x^{2} + 6x + 9 + y^{2} \\right)$\nবা,$9x^{2} + 24x + 16 = 4x^{2} + 24x + 36 + 4y^{2}$\nবা,$9x^{2} + 24x - 4x^{2} - 24x - 4y^{2} = 36 - 16$\n∴$5x^{2} - 4y^{2} = 20$ (দেখানো হলো)।"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0033",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\left( \\mathbf{i} \\right)\\sqrt[\\mathbf{3}]{\\mathbf{a + iq}}\\mathbf{= p + iq}$\n$\\left( \\mathbf{ii} \\right)\\mathbf{\\ a = m + n,\\ b = m\\omega + n}\\mathbf{\\omega}^{\\mathbf{2}}\\mathbf{,c = m}\\mathbf{\\omega}^{\\mathbf{2}}\\mathbf{+ n\\omega}$হলে,",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0033-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "(i) নংএরডানপক্ষেরজটিলসংখ্যাটিরআর্গন্ডচিত্রঅঁাক।",
+     "modelAnswer": "(i) নংএর ডানপক্ষের জটিল সংখ্যাটি$\\ p + iq;$\n$p + iq$ জটিল সংখ্যার ক্রমজোড় $(p,q)$\n$p + iq$জটিল সংখ্যাটির আর্গন্ড চিত্র নিচেঅঁাকা হলো:\n[[img:data/media/hsc-hm2/ch03-image11.jpg]]"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0033-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(i) নং হতে দেখাও যে, $4\\left( p^{2} - q^{2} \\right) = \\frac{a}{p} + \\frac{b}{q}$",
+     "modelAnswer": "দেওয়া আছে, $\\sqrt[3]{a + ib} = p + iq$\nবা, $(\\sqrt[3]{a + ib)^{3}} = (p + iq)^{3}$ [ উভয়পক্ষকে ঘন করে ]\nবা,$a + ib = p^{3} + 3p^{2}iq + 3pi^{2}q^{2} + i^{3}q^{3}$\nবা,$a + ib = p^{3} + 3p^{2}q \\cdot i - 3pq^{2} - iq^{3}\\left\\lbrack \\because i^{2} = - 1 \\right\\rbrack$\n∴$a + ib = p^{3} - 3pq^{2} + i\\left( 3p^{2}q - q^{3} \\right)$\nউভয়পক্ষ হতে বাস্তব ও কাল্পনিক অংশ সমীকৃত করে পাই,\n$a = p^{3} - 3pq^{2}$এবং$b = 3p^{2}q - q$\nএখন, $\\frac{a}{p} + \\frac{b}{q}\\& = \\frac{p^{3} - 3pq^{2}}{p} + \\frac{3p^{2}q - q^{3}}{q}$\n= $p^{2} - 3q^{2} + 3p^{2} - q^{2}$\n= $4p^{2} - 4q^{2} = 4\\left( p^{2} - q^{2} \\right)$\n∴$4\\left( p^{2} - q^{2} \\right) = \\frac{a}{p} + \\frac{b}{q}$ (দেখানোহলো)।"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0033-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(ii)নং হতে দেখাও যে, $a^{2} + b^{2} + c^{2} = 6mn.$",
+     "modelAnswer": "দেওয়া আছে, $a = m + n,\\ b = m\\omega + n\\omega^{2},c = m\\omega^{2} + n\\omega$\nবামপক্ষ = $a^{2} + b^{2} + c^{2}$\n=$(m + n)^{2} + \\left( m\\omega + n\\omega^{2} \\right)^{2} + \\left( m\\omega^{2} + n\\omega \\right)^{2}$\n=$m^{2} + 2mn + n^{2} + m^{2}\\omega^{2} + 2mn\\omega^{3} + n^{2}\\omega^{4} + m^{2}\\omega^{4} + 2mn\\omega^{3} + n^{2}\\omega^{2}$\n=$m^{2} + 2mn + n^{2} + m^{2}\\omega^{2} + 2mn + n^{2}\\omega + m^{2}\\omega + 2mn + n^{2}\\omega^{2}$\n=$6mn + m^{2}\\left( 1 + \\omega^{2} + \\omega \\right) + n^{2}\\left( 1 + \\omega + \\omega^{2} \\right)$\n=$6mn + m^{2} \\cdot 0 + n^{2} \\cdot 0\\left\\lbrack \\because\\omega^{2} + \\omega + 1 = 0 \\right\\rbrack$\n=$6mn$ = ডানপক্ষ\n∴$a^{2} + b^{2} + c^{2} = 6mm$ (দেখানো হলো)।"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0034",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{z = x + iy,}\\mathbf{z}_{\\mathbf{1}}\\mathbf{= a + ib}$ এবং $\\mathbf{z}_{\\mathbf{1}}\\mathbf{= c + id}$ তিনটি জটিল সংখ্যা।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0034-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$x = 3,\\ y = 4$ হলে, $|\\overline{z}|$ = কত?",
+     "modelAnswer": "এখানে, $z = x + iy;x = 3,\\ y = 4$ হলে $\\left| \\overline{z} \\right| = 3 - 4i$\n∴$|\\overline{z}|\\& = \\sqrt{3^{2} + ( - 4)^{2}}$\n= $\\sqrt{9 + 16} = \\sqrt{25} = 5$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0034-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $z_{1}z_{1} = z$ হলে, $z_{1}z_{2} = z$",
+     "modelAnswer": "দেওয়া আছে, $z = x + iy,z_{1} = a + ib\\text{ Ges }z_{2} = c + id$\n$\\overline{z} = x - iy$\n∴${\\overline{z}}_{1} = a - ib$\n∴${\\overline{z}}_{2} = c - id$\nএখানে, $z_{1}z_{2} = z$\nবা,$(a + ib)(c + id) = x + iy$\nবা,$ac + ibc + iad + i^{2}bd = x + iy$\nবা,$(ac - bd) + i(bc + ad) = x + iy\\ \\left\\lbrack \\because i^{2} = - 1 \\right\\rbrack$\nউভয়পক্ষ হতে বাস্তব ও কাল্পনিক অংশ সমীকৃত করে পাই,\n$ac - bd = x$................. (1)\n$bc + ad = y$................. (2)\nবামপক্ষ =${\\overline{z}}_{1}{\\overline{z}}_{2} = (a - ib)(c - id)$\n=$ac - ibc - iad + i^{2}bd = ac - ibc - iad - bd$\n=$(ac - bd) - i(bc + ad) = x - iy$[ (1) ও (2)নং হতে ]\n=$\\overline{z}$ = ডানপক্ষ।\n∴${\\overline{z}}_{1}{\\overline{z}}_{2}.\\overline{z}$ (দেখানো হলো)।"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0034-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$3|z - 1| = 2|z - 2|$ দ্বারা নির্দেশিত সঞ্চার পথ নির্ণয় কর।",
+     "modelAnswer": "এখানে, $3|z - 1| = 2|z - 2 \\mid$\nবা,$3|x + iy - 1| = 2|x + iy - 2|\\lbrack\\because z = x + iy\\rbrack$\nবা,$3 \\mid x - 1 + iy| = 2|x - 2 + iy$\nবা,$3\\sqrt{(x - 1)^{2} + y^{2}} = 2\\sqrt{(x - 2)^{2} + y^{2}}$\nবা,$9\\left( x^{2} - 2x + 1 + y^{2} \\right) = 4\\left( x^{2} - 4x + 4 + y^{2} \\right)$\nবা,$9x^{2} - 18x + 9 + 9y^{2} = 4x^{2} - 16x + 16 + 4y^{2}$\nবা,$9x^{2} - 4x^{2} + 9y^{2} - 4y^{2} = - 16x + 18x + 16 - 9$\nবা,$5x^{2} + 5y^{2} = 2x + 7$\nবা,$5x^{2} + 5y^{2} - 2x - 7 = 0$ যা একটি বৃত্তের সমীকরণ।\nসুতরাং প্রদত্তসমীকরণ দ্বারা নির্দেশিত সঞ্চার পথটিএকটি বৃত্ত।"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0035",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১ : $\\mathbf{z = -}\\sqrt{\\mathbf{3}}\\mathbf{+ 1;}$ দৃশ্যকল্প-২ : $\\frac{\\mathbf{2 - 31}}{\\mathbf{5 - 1}}\\mathbf{.}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0035-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সমাধান কর: $\\sqrt{3}\\sin{x - \\cos{x = 2}}$",
+     "modelAnswer": "$\\sqrt{3}\\sin x - \\cos x = 2$\nবা,$\\frac{\\sqrt{3}}{2}\\sin x - \\frac{1}{2}\\cos x = 1$\nবা,$\\sin x \\cdot \\cos\\frac{\\pi}{6} - \\cos x \\cdot \\sin\\frac{\\pi}{6} = 1$\nবা,$\\sin\\left( x - \\frac{\\pi}{6} \\right) = 1$\nবা,$x - \\frac{\\pi}{6} = (4n + 1)\\frac{\\pi}{2};\\text{‡hLv‡b }n \\in Z$\n∴$(4n + 1)\\frac{\\pi}{2} - \\frac{\\pi}{6}$\nনির্ণেয় সমাধান : $x = (4x + 1)\\frac{\\pi}{2} - \\frac{\\pi}{6}$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0035-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-১ হতে প্রমাণ কর যে, $\\arg(z) - \\arg(z) = arg(\\frac{z}{z})$",
+     "modelAnswer": "দেওয়া আছে, $z = \\  - \\sqrt{3} + 1$\n∴ $\\overline{z} = - \\sqrt{3} - \\ i$\n= $\\arg(z) = \\tan^{- 1}\\left( - \\frac{1}{\\sqrt{3}} \\right) = \\frac{5\\pi}{6}$\n= $\\arg(2) = \\tan^{- 1}\\left( \\frac{- 1}{\\sqrt{3}} \\right) = \\tan^{- 1}\\frac{1}{\\sqrt{3}} = \\frac{7\\pi}{6}$\n=$\\arg(z) - \\arg(z) = \\frac{5\\pi}{6} - \\frac{7\\pi}{6} = \\frac{5\\pi - 7\\pi}{6} = \\frac{- 2\\pi}{6} = - \\frac{\\pi}{3}$\n=$\\frac{z}{\\overline{z}} = \\frac{- \\sqrt{3} + i}{- \\sqrt{3} - i} = \\frac{( - \\sqrt{3} + 1)( - \\sqrt{3} + i)}{( - \\sqrt{3} - 1)( - \\sqrt{3} + i)} = \\frac{3 - \\sqrt{3}i - \\sqrt{3}i - 1}{\\left( - \\sqrt{3^{2} - i^{2}} \\right)}$\n=$\\frac{2 - 2\\sqrt{3}i}{3 + 1} = \\frac{2(1 - \\sqrt{3}i)}{4} = \\frac{1 - \\sqrt{3}i}{2} = \\frac{1}{2} - \\frac{\\sqrt{3}}{2}i$\n=$\\arg\\left( \\frac{z}{z} \\right) = \\tan^{- 1}\\left( \\frac{- \\frac{\\sqrt{3}}{2}}{\\frac{1}{2}} \\right) = \\tan^{- 1}( - \\sqrt{3}) = - \\frac{\\pi}{3}$\n∴$\\arg(z) - \\arg(z) = arg\\left( \\frac{z}{z} \\right)$ (প্রমাণিত)।"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0035-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-২ এর রাশিটির বর্গমূল নির্ণয় কর।",
+     "modelAnswer": "$\\frac{2 - 3i}{5 - i}$এরবর্গমূল$= \\sqrt{\\frac{2 - 3i}{5 - i}}$\n=$\\sqrt{\\frac{(2 - 3i)(5 + i)}{(5 - i)(5 + i)}}$\n=$\\sqrt{\\frac{10 + 2i - 15i + 3}{5^{2} + 1}}$\n=$\\sqrt{\\frac{13 - 13i}{26}}$\n=$\\sqrt{\\frac{13(1 - i)}{26}}$ = $\\sqrt{\\frac{1 - i}{2}}$\n=$\\sqrt{\\frac{(\\sqrt{2} + 1)^{2} + (\\sqrt{2 - 1})^{2} - 2\\sqrt{\\sqrt{2} + 1} \\cdot \\sqrt{2}}{2 \\cdot 2}}$\n=$\\sqrt{\\frac{(\\sqrt{\\sqrt{2} + 1} - i\\sqrt{\\sqrt{2} - 1})^{2}}{4}}$\n=$\\pm \\frac{1}{2}\\left\\{ (\\sqrt{2} + 1)^{\\frac{1}{2}} - i(\\sqrt{2} - 1)^{\\frac{1}{2}} \\right\\}$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0036",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "তিনটিজটিলসংখ্যা$\\mathbf{z}_{\\mathbf{1}}\\mathbf{= 2 + 5}\\mathbf{i,\\ \\ }\\mathbf{z}_{\\mathbf{2}}\\mathbf{= 3 - 7}\\mathbf{i\\ }$ এবং $\\mathbf{z}_{\\mathbf{3}}\\mathbf{= x + iy}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0036-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$z_{1} + z_{2}$এর মড়–লাস ও আর্গুমেন্ট নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $z_{1} = 2 + 5i,\\ \\ z_{2} = 3 - 7i$\n∴$z_{1} + z_{2} = 2 + 5i + 3 - 7i = 5 - 2i$\n∴ ($z_{1} + z_{2})$ এর মড়–লাস$= |z_{1} - z_{2} \\mid$\n= $\\sqrt{5^{2} + ( - 2)^{2}} = \\sqrt{25 + 4} = \\sqrt{29}$\n($z_{1} + z_{2})$ এর আর্গুমেন্ট, $\\theta\\tan^{- 1}(\\frac{- 2}{5})$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0036-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$3\\left| z_{3} + 1 \\right| = 2|z_{3} - 2 \\mid$দ্বারা নির্দেশিত সঞ্চার পথের সমীকরণ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $z_{3} = x + iy$\nএখানে, $3\\left| z_{3} - 1 \\right| = 2|z_{3} - 2 \\mid$\nবা,$3|x + iy - 1| = 2|x + iy - 2|$\nবা,$3|x - 1 + iy| = 2|x - 2 + iy|$\nবা,$3\\sqrt{(x - 1)^{2} + y^{2}} = 2\\sqrt{(x - 2)^{2} + y^{2}}$\nবা,$9\\left\\{ (x - 1)^{2} + y^{2} \\right\\} = 4\\left\\{ (x - 2)^{2} + y^{2} \\right\\}$ [ বর্গ করে ]\nবা,$9\\left( x^{2} - 2x + 1 + y^{2} \\right) = 4\\left( x^{2} - 4x + 4 + y^{2} \\right)$\nবা,$9x^{2} - 18x + 9 + 9y^{2} = 4x^{2} - 16x + 16 + 4y^{2}$\nবা,$9x^{2} - 18x + 9 + 9y^{2} - 4x^{2} + 16x - 16 - 4y^{2} = 0$\nবা,$5x^{2} + 5y^{2} - 2x - 7 = 0$\n∴$5\\left( x^{2} + y^{2} \\right) - 2x - 7 = 0$\nনির্ণেয় সঞ্চার পথের সমীকরণ : $5\\left( x^{2} + y^{2} \\right) - 2x - 7 = 0$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0036-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\frac{z_{1}}{z_{2}}$ কে $A + iB$ আকারে প্রকাশ কর।",
+     "modelAnswer": "দেওয়া আছে, $z_{1} = 2 + 5i$ এবং $z_{2} = 3 - 7_{1}$\n$\\therefore\\ \\frac{z_{1}}{z_{2}} = \\frac{2 + 5i}{3 - 7i}$\n$= \\ \\frac{(2 + 5i)(3 + 7i)}{(3 - 7i)(3 + 7i)}$\n$= \\frac{6 + 14i + 15i - 35}{9 + 49}$\n$= \\frac{- 29 + 29i}{58} = \\frac{29( - 1 + i)}{58} = \\frac{- 1}{2} + i\\frac{1}{2}$\n$\\therefore$ A+ iB আকােও প্রকাশিত আকার $\\frac{- 1}{2} + i\\frac{1}{2}$\n৭১ পৃষ্ঠা থেকে শুরু- এবং ৭৬ পৃষ্ঠা পর্যন্ত"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0037",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{z}_{\\mathbf{1}}\\mathbf{= 5 - 2i,\\ }\\mathbf{z}_{\\mathbf{2}}\\mathbf{= 2 + 3i,\\ }\\mathbf{z}_{\\mathbf{3}}\\mathbf{= 4 + 3i,\\ }\\mathbf{z}_{\\mathbf{4}}\\mathbf{= 2 - 2i}$ চারটি জঠিল সংখ্যা।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0037-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\frac{z_{1}}{z_{3}}$ কে $A + ib$ আকােও প্রকাশ কর।",
+     "modelAnswer": "দেওয়া আছে, $z_{1} = 5 - 2i$ এবং $z_{3} = 4 + 3i$\n$\\therefore$ $\\frac{z_{1}}{z_{3}} = \\frac{5 - 2i}{4 + 3i}$\n$= \\frac{(502i)(4 - 3i)}{(4 + 3i)(4 - 3i)}$\n$= \\frac{20 - 23i - 6}{16 + 9}$ $\\lbrack\\therefore\\ i^{2} = - 1\\rbrack$\n$= \\frac{14 - 23i}{25} = \\frac{14}{25} = \\frac{23i}{25} = \\frac{14}{25} + i\\left( - \\frac{23}{25} \\right)$\n$= A + iB$ [যেখানে $\\left\\lbrack A = \\frac{14}{25},\\ B = - \\frac{23}{25} \\right\\rbrack$]"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0037-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\frac{z_{2}}{z_{4}}$ এর জ্যামিতিক প্রতিরূপ দেখাও।",
+     "modelAnswer": "দেওয়া আছে, $z_{2} = 2 + 3i$ এবং $z_{4} = 2 - 2i$\n$\\therefore$ $\\frac{z_{2}}{z_{4}} = \\frac{2 + 3i}{2 - 2i}$\n$= \\frac{(2 + 3i)(2 + 2i)}{(2 - 2i)(2 + 2i)}$\n$= \\frac{4 + 4i + 6i + 6i^{2}}{(2)^{2} - (2i)^{2}}$\n$= \\frac{4 + 10i - 6}{4 - ( - 4)}$ $\\lbrack\\therefore\\ i^{2} = - 1\\rbrack$\n$= \\frac{- 2 + 10i}{8}$\n$= \\frac{- 1 + 5i}{4} = \\frac{1}{4} + i\\frac{5}{4}$\n$\\theta_{1} = arg{\\ z}_{2} = \\tan^{- 1}\\left( \\frac{3}{2} \\right) = 56{^\\circ}18`$\n$\\theta_{2} = arg{\\ z}_{4} = \\tan^{- 1}\\left| \\frac{2}{- 2} \\right| = - 45{^\\circ}$\n$\\theta_{3} = \\arg{\\frac{z_{2}}{z_{4}} = \\arg\\left( z_{2} \\right) - \\arg\\left( z_{4} \\right)}$\n$= \\theta_{1} - \\theta_{2} =$ $56{^\\circ}18` + 45{^\\circ} = 101{^\\circ}18`$\nমনে করি, $x + iy = \\frac{1}{4} + i\\frac{5}{4}$\n$\\therefore$ $x = - \\frac{1}{4}$ এবং $y = \\frac{5}{4}$\n$\\therefore$ $\\frac{z_{2}}{z_{4}}$ এর জ্যামিতিক চিত্রের প্রতিরূফ হলো\n[[img:data/media/hsc-hm2/ch03-image12.jpg]]"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0037-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, $\\left| \\frac{z_{1 + z_{2}}}{z_{3} + z_{4}} \\right| \\leq \\frac{\\left| z_{1} \\right| + \\left| z_{2} \\right|}{\\left| \\left| z_{3} \\right| - \\left| z_{4} \\right| \\right|}$",
+     "modelAnswer": "এখানে $z_{1} + z_{2} = 5 - 2i + 2 + 3i = 7 + i$\n$\\therefore$ $\\left| z_{1} + z_{2} \\right| = |7 + i| = \\sqrt{7^{2} + 1^{2}} = \\sqrt{50}$\nআবার, $z_{3} + z_{4} = 4 + 3i + 2 - 2i = 6 + 1$\n$\\therefore$ $\\left| z_{3} + z_{4} \\right| = |6 + i| = \\sqrt{6^{2} + 1^{2}} = \\sqrt{37}$\n$\\left| \\frac{z_{1} + z_{2}}{z_{3} + z_{4}} \\right| = \\left| \\frac{z_{1} + z_{2}}{z_{3} + z_{4}} \\right| = \\frac{\\sqrt{50}}{\\sqrt{37}} = 1.16$ ... ... ... ... (1)\nআবার, $\\left| z_{3} \\right| = |4 + 3i| = \\sqrt{4^{2} + 3^{2} = \\sqrt{25} = 5}$\n$\\left| z_{4} \\right| = |2 - 2i| = \\sqrt{2^{2} + {( - 2)}^{2}} = \\sqrt{8} = 2\\sqrt{2}$\n$\\therefore$ $\\frac{\\left| z_{1} + z_{2} \\right|}{\\left| \\left| z_{3} \\right| - \\left| z_{4} \\right| \\right|} = \\frac{\\sqrt{50}}{\\left| 5 - 2\\sqrt{2} \\right|} = \\frac{\\sqrt{50}}{2.172} = 3.26$ ... ... ... ...(2)\n(1) ও (2) নং হতে পাই, $\\left| \\frac{z_{1} + z_{2}}{z_{3} + z_{4}} \\right| < \\frac{\\left| z_{1} + z_{2} \\right|}{\\left| \\left| z_{3} \\right| - \\left| z_{4} \\right| \\right|}$\n$\\therefore$ $\\left| \\frac{z_{1} + z_{2}}{z_{3} + z_{4}} \\right| \\leq \\frac{\\left| z_{1} \\right| + \\left| z_{2} \\right|}{\\left| \\left| z_{3} \\right| - \\left| z_{4} \\right| \\right|}$ $\\lbrack\\therefore\\ \\left| z_{1} + z_{2} \\right| \\leq \\left| z_{1} \\right| + \\left| z_{2} \\right|\\rbrack$ (প্রমাণিত)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0038",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{f}\\left( \\mathbf{x,\\ y} \\right)\\mathbf{= x + iy}$ এবং =$\\mathbf{\\ }\\mathbf{g}\\left( \\mathbf{x} \\right)\\mathbf{= 2}\\mathbf{x}^{\\mathbf{3}}\\mathbf{+ 5}\\mathbf{x}^{\\mathbf{4}}\\mathbf{+ 2}\\mathbf{x}^{\\mathbf{2}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0038-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "এককের কাল্পনিক ঘনমূল = হলে = নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $g(x) = 2x^{3} + 5x^{4} + 2x^{2}$\n$\\therefore$ ${\\{ g(\\omega)\\}}^{6} = {(2\\omega^{3} + 5\\omega^{4} + \\omega^{2})}^{6}$\n$= {(2 + 5\\omega + 2\\omega^{2})}^{6}$ [⸪$\\omega^{3} = 1$]\n$= {(2 + 2\\omega + 2\\omega^{2} + 3\\omega)}^{6}$\n$= {\\{ 2\\left( 1 + \\omega + \\omega^{2} \\right) + 3\\omega\\}}^{6}$\n$= {(2 \\times 0 + 3\\omega)}^{6}$\n$= 729\\left( \\omega^{3} \\right)^{2}$\n$= 729$\nনির্ণেয় মান $729$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0038-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f(\\sqrt{3},\\  - 1)$ এর মডুলাস ও আর্গুমেন্ট নির্ণয় করে আরগাঁ চিত্রের সাহায্যে দেখাও।",
+     "modelAnswer": "ধরি, $z = f\\left( \\sqrt{3},\\  - 1 \\right) = \\sqrt{3} - 1$ [⸪$f(x,\\ y) = x + iy$]\n$\\therefore$ $|z| = \\sqrt{\\left( \\sqrt{3} \\right)^{2} + ( - 1)^{2}}$\n$= \\sqrt{3 + 1} = 2$\nএবং আর্গুমেন্ট $\\theta = \\tan^{- 1}{\\left| \\frac{- 1}{\\sqrt{3}} \\right| = - \\frac{\\pi}{6}}$\nআরগাঁ চিত্রে উপরের জটিল সংখ্যাটি নিম্নরূপ :\n[[img:data/media/hsc-hm2/ch03-image13.jpg]]"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0038-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, $\\left| 2f(x,y) + 1 \\right| = \\left| f(x,y) - 3 \\right|$ দ্বারা নির্দেশিত সঞ্চারপথের সমীকরণটি একটি বৃত্ত যার কেন্দ্র $\\left( - \\frac{5}{3},0 \\right)$ এবং ব্যাসার্ধ $\\frac{7}{3}$।",
+     "modelAnswer": "দেওয়া আছে, $f(x,\\ y) = x + iy$\nপ্রশ্নমতে, $\\left| 2f(x,\\ y) + 1 \\right| = \\left| f(x,\\ y) - 3 \\right|$\nবা, $\\left| 2f(x,\\ y) + 1 \\right| = |x + iy - 3|$\nবা, $\\left| (2x + 1) + i.2y \\right| = \\left| (x - 3) + iy \\right|$\nবা, $\\sqrt{{(2x + 1)}^{2} + (2y)^{2}} = \\sqrt{(x - 3)^{2} + y^{2}}$\nবা, ${(2x + 1)}^{2} + 4y^{2} = (x - 3)^{2} + y^{2}$\nবা, $4x^{2} + 4x + 1 + 4y^{2} = x^{2} - 6x + 9 + y^{2}$\nবা, $3x^{2} + 3y^{2} + 10x - 8 = 0$\nবা, $x^{2} + y^{2} + \\frac{10}{3}x - \\frac{8}{3} = 0$\n$\\therefore$ $x^{2} + y^{2} + 2.\\frac{5}{3}.x - \\frac{8}{3} = 0$ একটি বৃত্তের সমীকরণ।\nযার কেন্দ্র $- \\frac{5}{3},\\ 0$\nএবং ব্যাসার্ধ $= \\sqrt{\\frac{25}{9} - \\left( - \\frac{8}{3} \\right)}$\n$= \\sqrt{\\frac{25 + 24}{9}}$\n$= \\frac{7}{3}$ (প্রমাণিত)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0039",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-I : $\\sqrt[\\mathbf{3}]{\\mathbf{z}_{\\mathbf{1}}}\\mathbf{=}\\mathbf{z}_{\\mathbf{2}}\\mathbf{;}$ দৃশ্যকল্প- II : $\\left| \\mathbf{z}_{\\mathbf{2}}\\mathbf{- 3i} \\right|\\mathbf{+}\\left| \\mathbf{z}_{\\mathbf{2}}\\mathbf{+ 3i} \\right|\\mathbf{= 10}$ যেখানে $\\mathbf{z}_{\\mathbf{2}}\\mathbf{= x + iy}$ এবং $\\mathbf{z}_{\\mathbf{1}}\\mathbf{= a + ib}$ দুইটি জটিল সংখ্যা।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0039-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$a = - 1$ ও $b = - \\sqrt{3}$ হলে $z_{1}$ এর মডুলাস ও মুখ্য আর্গুমেন্ট নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $z_{1} = a + ib$ , $a = - 1$ ও $b = - \\sqrt{3}$\n$\\therefore$ $z_{1} = - 1 - \\sqrt{3i}$\n$\\therefore$ মডুলাস $= \\left| z_{1} \\right| = \\sqrt{{( - 1)}^{2} + \\left( - \\sqrt{3} \\right)^{2}} = \\sqrt{1 + 3} = \\sqrt{4} = 2$\nযেহেতু $z_{1}$এর জ্যামিতিক প্রতিরূপ তৃতীয় চতুর্ভাগে অবস্থিত\n$\\therefore$ মুখ্য আর্গুমেন্ট, $\\theta = - \\pi + \\tan^{- 1}\\left| \\frac{- \\sqrt{3}}{- 1} \\right|$\n$= - \\pi + \\tan^{- 1}{\\sqrt{3} = - \\pi + \\frac{\\pi}{3} = \\frac{- 2\\pi}{3}}$\nনির্ণেয় মডুলাস 2 এবং মুখ্য আর্গুমেন্ট $\\frac{- 2\\pi}{3}$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0039-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-I : হতে দেখাও যে, $\\sqrt[3]{z_{1}} = z_{2}$",
+     "modelAnswer": "দেওয়া আছে, $z_{1} = a + ib$, $z_{2} = x + iy$\nপ্রশ্নমতে, $\\sqrt[3]{z_{1}} = z_{2}$\nবা, $\\sqrt[2]{a + ib} = x + iy$\nবা, $a + ib = {(x + iy)}^{3}$ [উভয়পক্ষকে ঘন করে]\nবা, $a + ib = x^{3} + 3x^{2}iy + 3xi^{2}y^{2} + i^{3}y^{3}$\nবা, $a + ib = x^{3} + i3x^{2}y - 3xy^{2} - iy^{3}$ $\\therefore\\ i^{2} = - 1$\nএখন উভয়পক্ষ হতে বাস্তব ও অবাস্তব অংশ সমীকৃত করে পাই,\n$\\therefore\\ \\ \\ \\ \\ \\ \\ a = x^{3} - 3xy^{2} - i(3x^{2}y - y^{3})$\n$= x^{3} - 3xy^{2} - i3x^{2}y + iy^{3}$\n$= x^{3} - i3x^{2}y - 3xy^{2} - i^{3}y^{3}$ $\\lbrack\\therefore\\ i^{2} = - 1\\rbrack$\n$= (x)^{3} - 3.x^{2}.iy + 3.x(iy)^{2} - (iy)^{3}$\nবা, $a - ib = {(x - iy)}^{3}$\nবা, $\\sqrt[3]{a - ib} = x - iy$\nবা, $\\sqrt[3]{\\overline{a - ib}} = \\overline{x - iy}$\n$\\therefore\\ \\ \\sqrt[3]{\\overline{z_{1}}} = \\overline{z_{1}}$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0039-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প- II : দ্বারা নির্দেশিত সঞ্চারপথের নাম উল্লেখসহ সমীকরণ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $\\left| z_{2} - 3i \\right| + \\left| z_{2} + 3i \\right| = 10$\nবা, $\\left| z_{2} - 3i \\right| = 10 - \\left| z_{2} + 3i \\right|$\nবা, $|x + iy - 3i| = 10 - |x + iy + 3i|$\nবা, $\\left| x + (y - 3)i \\right| = 10 - \\left| x + (3 + y)i \\right|$\nবা, $\\sqrt{x^{2} + {(y - 3)}^{2}} = 10 - \\sqrt{x^{2} + {(3 + y)}^{2}}$\nবা, $x^{2} + {(y - 3)}^{2} = 100 + x^{2} + {(3 + y)}^{2} - 2.10\\sqrt{x^{2} + {(3 + y)}^{2}}$ [বর্গ করে]\nবা, $20\\sqrt{x^{2} + {(3 + y)}^{2}} = {(3 + y)}^{2} - {(y - 3)}^{2} + 100$\nবা, $20\\sqrt{x^{2} + {(y + 3)}^{2}} = 12y + 100$\nবা, $400\\left( x^{2} + 9 + 6y + y^{2} \\right) = 144y^{2} + 10000 + 2300y$\nবা, $400x^{2} + 400y^{2} + 2400y + 3600 = 144y^{2} + 10000 + 2300y$\nবা, $400x^{2} + 256y^{2} = 6400$\nবা, $25x^{2} + 16y^{2} = 400$\nবা, $\\frac{x^{2}}{16} + \\frac{y^{2}}{25} = 1$\n$\\therefore$ ইহা একটি উপবৃত্তের সমীকরণ।"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0040",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{g}\\left( \\mathbf{x} \\right)\\mathbf{= a + bx + c}\\mathbf{x}^{\\mathbf{2}}$ এবং $\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{=}\\frac{\\mathbf{1}}{\\mathbf{2}}\\mathbf{( - 1 +}\\sqrt{\\mathbf{3x}}\\mathbf{)}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0040-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সমাধান কর : $\\left| f\\sqrt{3x} + \\sqrt{3} \\right| < 1$",
+     "modelAnswer": "দেওয়া আছে, $f(x) = \\frac{1}{2}( - 1 + \\sqrt{3x})$\n$\\therefore$ $f\\left( \\sqrt{3x} + \\sqrt{3} \\right) = \\frac{1}{2}\\left\\{ - 1 + \\sqrt{3}(\\sqrt{3x} + \\sqrt{3}) \\right\\}$\n$=$ $\\frac{1}{2}\\left\\{ - 1 + 3x + 3 \\right\\} = \\frac{1}{2}(3x + 2)$\nএখন, $= \\left| f\\left( \\sqrt{3x} + \\sqrt{3} \\right) \\right| < 1$\nবা, $\\left| \\frac{1}{2}(3x + 2) \\right| < 1$\nবা, $\\frac{1}{2}(3x + 2) < 2$\nবা, $- 2 < 3x + 2 < 2$\nবা, $- 2 - 2 < 3x + 2 - 2 < 2 - 2$\nবা, $- 4 < 3x < 0$\nবা, $- \\frac{4}{3} < x < 0$\nনির্ণেয় সমাধান : $- \\frac{4}{3} < x < 0$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0040-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $\\left\\{ f(i) \\right\\}^{n} + \\left\\{ f( - i) \\right\\}^{n} = - 1$",
+     "modelAnswer": "দেওয়া আছে, $f(x) = \\frac{1}{2}( - 1 + \\sqrt{3x})$\n$\\therefore$ $f(i) = \\frac{1}{2}( - 1 + \\sqrt{3i})$\n$f( - i) = \\frac{1}{2}( - 1 - \\sqrt{3i})$\nযেহেতু $f(i)$ এবং $f( - i)$ উভয় রাশি এককের কাল্পনিক ঘনমূল, সেহেতু\n$f(i) = \\omega$ ধরলে $f( - i) = \\omega^{2}$ হবে।\nসুতরাং বামপক্ষ ${= \\left\\{ f(i) \\right\\}}^{n} + \\left\\{ f( - i) \\right\\}^{n}$\n$= \\omega^{n} + \\left( \\omega^{2} \\right)^{n} = \\omega^{n} + \\omega^{2n}$\nএখানে, $n = 3m$ হলে,\nপ্রদত্ত রাশি $= \\omega^{3m} + \\left( \\omega^{2} \\right)^{3m}$\n$= \\left( \\omega^{3} \\right)^{m} + \\left( \\omega^{3} \\right)^{m} = 1 + 1 = 2$\n$n = 3m + 1$ হলে,\nপ্রদত্ত রাশি $= \\omega^{3m + 2} + \\left( \\omega^{2} \\right)^{3m + 2}$\n$= \\left( \\omega^{3} \\right)^{m}.\\omega^{2} + \\left( \\omega^{3} \\right)^{m}.\\omega^{4}$\n$= \\omega^{2} + \\omega = - 1$ $\\lbrack\\therefore 1 + \\omega + \\omega^{2} = 0$\nঅর্থাৎ n এর মান 3 দ্বারা বিভাজ্য হলে প্রদত্ত রাশিটি =2 এবং n এর মান\nঅপর কোনো পূর্ণ সংখ্যা হলে রাশিটি =-1 (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0040-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$g(1) = 0$ হলে দেখাও যে, $\\left\\{ g(\\omega) \\right\\}^{3} + \\left\\{ g\\left( \\omega^{2} \\right) \\right\\}^{3} = 27abc$",
+     "modelAnswer": "দেওয়া আছে , $g(x) = a + bx + cx^{2}$\n$\\therefore$ $g(1) = a + b + c$\nপ্রশ্নমতে, $g(1) = 0$\n$\\therefore\\ \\ \\ a + b + c = 0$\nএখন, বামপক্ষ $= \\left\\{ g(\\omega) \\right\\}^{3} + \\left\\{ g\\left( \\omega^{2} \\right) \\right\\}^{3}$\n$= {(a + b\\omega + c\\omega^{2})}^{3} + {(a + b\\omega^{2} + c\\omega^{4})}^{3}$\n$= {(a + b\\omega + c\\omega^{2})}^{3} + {(a + b\\omega^{2} + c\\omega)}^{3}$\nধরি, $a + b\\omega + c\\omega^{2} = x$ এবং $a + b\\omega^{2} + c\\omega = y$\n$\\therefore$ $x^{3} + y^{3} = (x + y)(x^{2} - xy + y^{2})$\n$= (x + y)\\{ x^{2} + \\left( \\omega + \\omega^{2} \\right)xy + \\omega^{3}y^{2}\\}$ [⸪$1 + \\omega + \\omega^{2} = 0$]\n$= (x + y)(x + \\omega y)(x + \\omega^{2}y)$\nএখন, $x + y = 2a + b\\left( \\omega + \\omega^{2} \\right) + c\\left( \\omega + \\omega^{2} \\right)$\n$= 2a - b - c$\n$x + \\omega y = \\ a + b\\omega + c\\omega^{2} + a\\omega + b\\omega^{3} + c\\omega^{2}$\n$= a(1 + \\omega) + b(1 + \\omega) + 2c\\omega^{2}$\n$= - a\\omega^{2} - b\\omega^{2} + 2c\\omega^{2}$\n$= ( - a - b + 2c)\\omega^{2}$\n$x + \\omega^{2}y = a + b\\omega + c\\omega^{2} + a\\omega^{2} + b\\omega^{4} + c\\omega^{3}$\n$= a\\left( 1 + \\omega^{2} \\right) + b(\\omega + \\omega) + c(1 + \\omega^{2})$\n$= a\\omega + 2b\\omega - c\\omega = ( - a + 2b - c)\\omega$\n$\\therefore$ ${(a + b\\omega - c\\omega^{2})}^{3} + {(a + b\\omega^{2} - c\\omega)}^{3}$\n$= (2b - a - c)(2a - b - c)(2c - a - b)\\omega^{3}$\n$= (2b - a - c)(2a - b - c)(2c - a - b)$\n$= \\left\\{ 3b - 0 \\right)(3a - 0)(3c - 0)$ [⸪ $a + b + c = 0$]\n$= 3b.3a.3c$\n$= 27abc$\n$\\therefore$ $\\left\\{ g(\\omega) \\right\\}^{3} + \\left\\{ g\\left( \\omega^{2} \\right) \\right\\}^{3} = 27abc$ (দেখানো হলো)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0041",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-I : $\\frac{\\overline{\\mathbf{z}}}{\\mathbf{z}}\\mathbf{= p - iq}$ যেখানে $\\mathbf{z = 3 + ix}$ এবং $\\mathbf{p,\\ q\\ \\epsilon\\ R.}$\nদৃশ্যকল্প- II : $\\mathbf{(1 + x)}^{\\mathbf{n}}\\mathbf{=}\\mathbf{B}_{\\mathbf{0}}\\mathbf{+}\\mathbf{B}_{\\mathbf{1}}\\mathbf{x +}\\mathbf{B}_{\\mathbf{2}}\\mathbf{x}^{\\mathbf{2}}\\mathbf{+}\\mathbf{B}_{\\mathbf{3}}\\mathbf{x}^{\\mathbf{3}}\\mathbf{+ \\ldots +}\\mathbf{B}_{\\mathbf{n}}\\mathbf{x}^{\\mathbf{n}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0041-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$x = 4$ হলে $\\sqrt{z}$ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $z = 3 + ix$ এবং $x = 4$\n$\\therefore$ $z = 3 + 4i = 3 + 4i - 1$\n$= 2^{2} + 2.2.i + i^{2}$\n$= {(2 + i)}^{2}$\n$\\therefore$ $\\sqrt{z} = \\pm (2 + i)$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0041-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প- II : হতে দেখাও যে, ${(B_{0} - B_{2} + B_{4} - \\ldots)}^{2} + {(B_{1} - B_{3} + B_{5} - \\ldots)}^{2} =$ $B_{0} + B_{1} + B_{3} - \\ldots + B_{n}$",
+     "modelAnswer": "দেওয়া আছে,\n${(1 + x)}^{n} = B_{0} + B_{1}x + B_{2}x^{2} + B_{3}x^{3} + \\ldots + B_{n}x^{n}$ ... ... ... ... ... ... ...(I)\n(I) নং এ $x = i$ বসালে পাই,\n${(1 + i)}^{n} = B_{0} + B_{1}i + B_{2}i^{2} + B_{3}i^{3} + B_{4}i^{4} + B_{5}i^{5}\\ldots$\nবা, ${(1 + i)}^{n} = \\left( B_{0} - B_{2} + B_{4} - \\ldots \\right) + i(B_{1} - B_{3} + B_{5} - \\ldots)$ ... ... ... ... ... ... ...(2)\n(2) নং এ ‘i’ এর স্থলে $' - i'$ লিখে পাই,\n${(1 - i)}^{n} = \\left( B_{0} - B_{2} + B_{4} - \\ldots \\right) - i(B_{1} - B_{3} + B_{5} - \\ldots)$ ... ... ... ... ... ... ...(3)\n(2) ও (3) নং গুণ করে পাই,\n${(1 - i^{2})}^{n} = \\left( B_{0} - B_{2} + B_{4} - \\ldots \\right)^{2} - i^{2}{(B_{1} - B_{3} + B_{5} - \\ldots)}^{2}$\nবা, $2^{n} = \\left( B_{0} - B_{2} + B_{4} - \\ldots \\right)^{2} - {(B_{1} - B_{3} + B_{5} - \\ldots)}^{2}$ ... ... ... ... ... ... ...(4)\nআবার, (1) এ $x = - 1$ বসালে পাই,\n$2^{n} = (B_{0} + B_{1} + B_{2} + \\ldots + B_{n}$ ... ... ... ... ... ... ... (5)\n(4) ও (5) নং সমীকরণ হতে আমরা পাই,\n$\\left( B_{0} - B_{2} + B_{4} - \\ldots \\right)^{2} + {(B_{1} - B_{3} + B_{5} - \\ldots)}^{2}$\n$= \\ B_{0} + B_{1} + B_{2} + \\ldots + B_{n}$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0041-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$p^{2} + q^{2} = 1$ হলে x এর একটি বাস্তব মান নির্ণয় কর যা\nদৃশ্যকল্প$- I$ : এ বর্ণিত সমীকরণকে সিদ্ধ করে।",
+     "modelAnswer": "দেওয়া আছে, $z = 3 + ix$\nএবং $\\frac{\\overline{z}}{z} = p - iq$\nবা, $\\frac{3 + ix}{3 - ix} = p - iq$\nবা, $\\frac{3 + ix}{3 - ix} = \\frac{1}{p - iq}$ [বিপরীতকরণ করে]\nবা, $\\frac{3 + ix - 3 + ix}{3 + ix + 3 - ix} = \\frac{1 - p + iq}{1 + p - iq}$ [বিয়োজন-যোজন করে]\nবা, $\\frac{2ix}{6} = \\frac{(1 - p + iq)(1 + p + iq)}{(1 + p - iq)(1 + p + iq)}$\nবা, $\\frac{ix}{6} = \\frac{(1 + iq - p)(1 + iq + p)}{{(1 + p)}^{2} - {(iq)}^{2}}$\n$= \\frac{{(1 + p)}^{2} - p^{2}}{1 + 2ip + p^{2} - i^{2}q^{2}}$\n$= \\frac{1 + 2iq + i^{2}q^{2} - p^{2}}{1 + 2p + p^{2} + q^{2}}$\n$= \\frac{1 + 2iq - (p^{2} + q^{2})}{1 + 2p + {(p}^{2} + q^{2})}$ [⸪ ${(p}^{2} + q^{2} = 1$]\n$= \\frac{1 + 2iq - 1}{1 + 2p + 1}$\n$= \\frac{2iq}{2(1 + p)}$\n$\\therefore$ $\\frac{ix}{3} = \\frac{iq}{1 + p}$\n$\\therefore$ $x = \\frac{3q}{1 + p}$\nনির্ণেয় বাস্তব মান $x = \\frac{3q}{1 + p}$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0042",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{f}\\left( \\mathbf{x}\\mathbf{,}\\mathbf{\\ y} \\right)\\mathbf{= x + iy}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0042-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$r = f(2,\\ 1)$ হলে $r^{4} - 4r^{3} + 6r^{2} - 4r + 5$ এর মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $f(x,\\ y) = x + iy$\n$r = f(2,\\ 1) = 2 + i$\n$\\therefore\\ \\ r - 2 = i$\nবা, $r^{2} - 4r + 4 = i^{2}$ [বর্গ করে]\nবা, $r^{2} - 4r + 4 = - 1$\nবা, $r^{2} - 4r + 5 = 0$\nপ্রদত্ত রাশি $= r^{4} - 4r^{3} + 6r^{2} - 4r + 5$\n$= r^{4} - 4r^{3} + 5r^{2} + r^{2} - 4r + 5$\n$= r^{2}\\left( r^{2} - 4r + 5 \\right) + \\left( r^{2} - 4r + 5 \\right) = r^{2}.0 + 0 = 0$\nনির্ণেয় মান $0$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0042-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\sqrt[3]{f(x,y)} = f(a,\\ b)$ হলে প্রমাণ কর যে, $4ab\\left( a^{2} - b^{2} \\right) = bx + ax$",
+     "modelAnswer": "দেওয়া আছে, $\\sqrt[2]{f(x,y)} = x + iy,\\ f(a,b) = a + ib$\nপ্রশ্নমতে, $\\sqrt[3]{f(x,y)} = f(a,\\ b)$\nবা, $\\sqrt[3]{x + iy} = a + ib$\nবা, $x + iy = {(a + ib)}^{3}$\nবা, $x + iy = a^{3} + 3a^{2}.ib + 3a(ib)^{2} + (ib)^{3}$\nবা, $x + iy = a^{3} + 3a^{2}bi - 3ab^{2} + ib^{3}$\nবা, $x + iy = a^{3} + 3ab^{2} + i(3a^{2}b - b^{3})$\nবাস্তব ও কাল্পনিক অংশ সমীকৃত করে পাই,\n$x = a^{3} - 3ab^{2}$\n$y = 3a^{2}b - b^{3}$\nডানপক্ষ $= bx + ay = b(a^{3} - 3ab^{2} + a(3a^{2}b - b^{3})$\n$=$ $a^{3}b - 3ab^{3} + 3a^{3}b - ab^{3}$\n$=$ $4a^{3}b - 4ab^{3} = 4ab\\left( a^{2} - b^{2} \\right) =$ বামপক্ষ\n$\\therefore$ $4ab\\left( a^{2} - b^{2} \\right) = bx + ay.$ (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0042-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$r\\sqrt[{f(4 - 2)}]{f(1,65i)}$ এর মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়অ আছে, $f(x,\\ y) = x + iy$\n$f(4,\\  - 2i) = 4 + i.( - 2i) = 4 + 2 = 6$\n$f(1,\\ 65i) = 1 + i.65i = 1 - 65 = - 64$\n$\\sqrt[{f(4 - 2i)}]{f(1,65i)} = \\sqrt[6]{- 64}$\nমনে করি, $\\sqrt[6]{- 64} = x$\nবা, $x^{6} = - 64$ [উভয় পক্ষের ঘাতকে ৬ দ্বরা গুণ করে]\nবা, $x^{6} + 64 = 0$\nবা, $\\left( x^{2} \\right)^{3} + 4^{3} = 0$\nবা, $\\left( x^{2} + 4 \\right)\\left( x^{4} - 4x^{2} + 16 \\right) = 0$\nহয় $x^{2} + 4 = 0$\nবা, $x^{2} = - 4 = 4i^{2}$\n$\\therefore\\ \\ x = \\pm 2i$\nঅথবা, $x^{4} - 4x^{2} + 16 = 0$\n$\\therefore\\ \\ \\ \\ \\ \\ \\ x^{2} = \\frac{4 \\pm \\sqrt{16 - 64}}{2}$\n$x^{2} = \\frac{4 \\pm \\sqrt{- 48}}{2} = \\frac{4 \\pm r\\sqrt{48}}{2} = \\frac{4 \\pm i.4\\sqrt{3}}{2}$\n$= 2 \\pm i.2\\sqrt{3} = \\left( \\sqrt{3} \\right)^{2} - 1 \\pm i.2\\sqrt{3}$\n$= \\left( \\sqrt{3} \\right)^{2} \\pm 2.\\sqrt{3}.i + i^{2}$\n$\\therefore\\ \\ \\ \\ \\ \\ \\ x^{2} = \\left( \\sqrt{3} \\pm i \\right)^{2}$\n$\\therefore\\ \\ \\ \\ \\ \\ \\ x = \\pm \\left( \\sqrt{3} \\pm i \\right)$\n$\\therefore\\ \\ \\ \\ \\ \\ \\ \\ \\sqrt[6]{- 64}$ এর মানগুলো হলো: $\\pm 2i,\\  \\pm \\left( \\sqrt{3} \\pm i \\right).$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0043",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-I $\\mathbf{h}\\left( \\mathbf{x} \\right)\\mathbf{= 1 -}\\mathbf{x}^{\\mathbf{2}}$\nদৃশ্যকল্প-II : $\\mathbf{F = - 1 +}\\sqrt{\\mathbf{3i}}$এবং R একটি জটিল সংখ্যা, যেখানে $\\mathbf{R = 2,\\ argF + argR =}\\frac{\\mathbf{\\pi}}{\\mathbf{2}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0043-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দেখাও যে,\n$\\sqrt{- h(i) + h(i)\\sqrt{- h(i) + h(i)}\\sqrt{- h(i) + \\ldots\\infty}} = 1 \\pm i$",
+     "modelAnswer": "দেওয়া আছে, $F = - 1 + \\sqrt{3i}$\n$\\therefore$ $h(i) = 1 - i^{2} = 1 + 1 = 2$\n$\\therefore$ $\\sqrt{- h(i) + h(i)\\sqrt{- h(i) + h(i)}\\sqrt{- h(i) + \\ldots\\infty}} = 1 \\pm i$\n$= \\sqrt{- 2 + 2\\sqrt{- 2 + 2\\sqrt{- 2 + \\ldots\\infty}}}$\nধরি, $\\sqrt{- 2 + 2\\sqrt{- 2 + 2\\sqrt{- 2 + \\ldots\\infty}}} = a$\nবা, $\\sqrt{- 2 + 2a} = a$\nবা, $- 2 + 2a = a^{2}$\nবা, $a^{2} - 2a = a^{2}$\nবা, $a^{2} - 2a + 1 + 1 = 0$\nবা, ${(a - 1)}^{2} = - 1$\nবা, ${(a - 1)}^{2} = ( \\pm i)^{2}$\n$\\therefore$ $a - 1 = \\pm i$\n$\\therefore$ $\\sqrt{- h(i) + h(i)\\sqrt{- h(i) + h(i)}\\sqrt{- h(i) + \\ldots\\infty}} = 1 \\pm i$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0043-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$h(\\omega)\\ h\\left( \\omega^{2} \\right)\\ h\\left( \\omega^{4} \\right)\\ h(\\omega^{5})$ এর মান নির্ণয় কর যেখানে এককের একটি কাল্পনিক ঘনশূল $\\omega$",
+     "modelAnswer": "দেওয়া আছে, $h(x) = 1 - x^{2}$\nপ্রদত্ত রাশি $= h(\\omega)\\ h\\left( \\omega^{2} \\right)\\ h\\left( \\omega^{4} \\right)\\ h(\\omega^{5})$\n$= \\left( 1 - \\omega^{2} \\right)\\left( 1 - \\omega^{4} \\right)\\left( 1 - \\omega^{8} \\right)(1 - \\omega^{10})$ ⸪[$\\omega^{3} = 1$ ]\n$= (1 - \\omega)^{2}\\left( 1 - \\omega^{2} \\right)^{2}$\n$= \\left( 1 - 2\\omega + \\omega^{2} \\right)(1 - 2\\omega^{2} + \\omega^{4})$\n$= \\left( 1 + \\omega^{2} - 2\\omega \\right)(1 + \\omega - 2\\omega^{2}$\n$= ( - \\omega - 2\\omega)( - \\omega^{2} - 2\\omega^{2})$ ⸪[${1 + \\omega + \\omega}^{2} = 0$ ]\n$= ( - 3\\omega)\\left( - 3\\omega^{2} \\right) = 9\\omega^{3} = 9$\nনির্ণেয় মান $9$ ."
+    },
+    {
+     "id": "hsc-hm2-03-cq-0043-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প- III: হতে E নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $F = - 1 + \\sqrt{3i}$\n$|R| = 2$\n$argF + argR = \\frac{\\pi}{2}$\nযেহেতু = সংখ্যাটির প্রতিরূপী বিন্দু দ্বিতীয় চতুর্ভাগে অবস্থিত।\n$\\therefore$ $argF = \\pi - \\tan^{- 1}\\left| \\frac{\\sqrt{3}}{- 1} \\right|$\n$= \\pi - \\tan^{- 1}\\left( \\sqrt{3} \\right) = \\pi - \\frac{\\pi}{3} = \\frac{2\\pi}{3}$\nআবার, $argF + argR = \\frac{\\pi}{2}$\n$\\therefore\\ \\ \\ \\frac{2\\pi}{3} + argR = \\frac{\\pi}{2}$\nবা, $argR = \\frac{\\pi}{2} - \\frac{2\\pi}{3}$\nবা, $argR = \\frac{3\\pi - 4\\pi}{6}$\n$\\therefore argR = - \\frac{\\pi}{6}$\n$\\therefore\\ \\ R = |R|\\left\\{ \\cos\\left( - \\frac{\\pi}{6} \\right)i\\sin\\left( - \\frac{\\pi}{6} \\right) \\right\\}$\n$= 2\\left\\{ \\cos{\\left( \\frac{\\pi}{6} \\right)i\\sin\\left( - \\frac{\\pi}{6} \\right)} \\right\\} = 2\\left( \\frac{\\sqrt{3}}{2} - i.\\frac{1}{2} \\right) = \\sqrt{3} - i$\nনির্ণেয় মান : $R = \\sqrt{3} - i$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0044",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{z}\\mathbf{= 2b + i(1 -}\\mathbf{b}^{\\mathbf{2}}\\mathbf{)}$ এবং $\\mathbf{C = p + iq}$ দুইটি জটিল সংখ্যা।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0044-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$= \\sqrt[4]{\\omega + \\omega^{2}}$ নির্ণয় কর। যেখানে $\\omega$ এককের ঘনমূলের কাল্পনিক মূল।",
+     "modelAnswer": "$\\sqrt[4]{\\omega + \\omega^{2}} = \\sqrt[4]{- 1}$ ⸪[${1 + \\omega + \\omega}^{2} = 0$ ]\n$= \\sqrt[4]{( \\pm i)^{2}} = \\sqrt{\\pm i} = \\sqrt{\\frac{1}{2}( \\pm 2i)}$\n$= \\sqrt{\\frac{1}{2}(1 \\pm 2i - 1)} = \\sqrt{\\frac{1}{2}(1 \\pm i)^{2}} = \\pm \\frac{1}{\\sqrt{2}}(1 \\pm i)$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0044-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$b = 0$ হলে $\\sqrt[3]{\\overline{z}} = C$ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $z = 2b + i(1 - b^{2})$\n$b = 0$ হলে, $z = i$\n$\\therefore$ $= \\sqrt[2]{z} = \\sqrt[3]{i}$\nমনে করি, $x = \\sqrt[3]{i}$\nবা, $x^{3} = i$ [ঘন করে]\nবা, $x^{3} - i = 0$\nবা, $x^{3} - i^{3} = 0$ ⸪[$\\ i^{2} = - 1$ ]\nবা, $(x + i)\\left( x^{2} - ix + i^{2} \\right) = 0$\nহয়, $x + i = 0$\n$\\therefore$ $x = - 1$\nঅথবা, $x^{2} - ix + i^{2} = 0$\nবা, $x^{2} - ix - i = 0$\nবা, $x = \\frac{i \\pm \\sqrt{i^{2} - 4( - 1)}}{2} = \\frac{1 \\pm \\sqrt{- 1 + 4}}{2}$\n$\\therefore$ $\\sqrt[3]{z} = - i,\\ \\frac{1 \\pm \\sqrt{3}}{2}$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0044-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\frac{6}{p} - \\frac{8}{q} = - 2\\left( p^{2} + q^{2} \\right).$ এবং = হলে প্রমাণ কর যে,",
+     "modelAnswer": "দেওয়া আছে, $z = 2b + i(1 - b^{2})$ এবং $C = p + iq$\n$b = 3$ হলে, $z = 2.3 + i\\left( 1 - 3^{2} \\right) = 6 + i(1 - 9) = 6 - 8i$\n$\\therefore$ $\\overline{z} = 6 - 8i$\nপ্রশ্নমতে,, $\\sqrt[3]{\\overline{z}} = C$\nবা, $\\sqrt[3]{6 + 8i} = p + iq$\nবা, $6 + 8i = {(p + iq)}^{3}$ [ঘন করে]\nবা, $6 + 8i = p^{3} + 3p^{2}qi - 3pq^{2} - q^{3}i$\nবা, $6 + 8i = p^{3} - 3pq^{2} + i(3pq - q^{3})$\nবাস্তব ও কাল্পনিক অংশ সমীকৃত করে পাই,\n$p^{3} - 3pq^{2} = 6$\nএবং $3p^{2}q - q^{3} = 8$\n$\\therefore$ বামপক্ষ $= \\frac{6}{p} - \\frac{8}{q} = \\frac{p^{3} - 3pq^{3}}{p} - \\frac{p^{3} - 3pq^{2}}{p} - \\frac{3pq^{2} - q^{3}}{q}$\n$= p^{2} - 3q^{2} - 3p^{2} + q^{2}$\n$= - 2p^{2} - 2q^{2} = - 2(p^{2} + q^{2})$ (প্রমাণিত)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0045",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{z = x + iy,\\ }\\mathbf{z}_{\\mathbf{1}}\\mathbf{= a - ib,\\ }\\mathbf{z}_{\\mathbf{2}}\\mathbf{= 1 + iz}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0045-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$1 + \\sqrt{3i}$ কে পোলার আকারে প্রকাশ কর।",
+     "modelAnswer": "দেওয়া আছে, $1 + \\sqrt{3i}$\nআর, $r\\cos\\theta = 1$ ... ... ... ... ... ... ... (1)\n$r\\sin\\theta = \\sqrt{4}$ ... ... ... ... ... ... ... (2)\n(1) ও (2) নং কে বর্গ করে যোগ করে পাই,\n$r^{2}\\left( \\cos^{2}\\theta + \\sin^{2}\\theta \\right) = 1 + 3$\n$r^{2} = 4$\n$\\therefore$ $r^{2} = \\sqrt{4} = 2$\nএবং $\\theta = \\tan^{- 1}\\sqrt{3} = \\frac{\\pi}{3}$\n$\\therefore$ $1 + \\sqrt{3i} = 2\\left( \\cos\\frac{\\pi}{3} + i\\sin\\frac{\\pi}{3} \\right)$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0045-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\sqrt[3]{{\\overline{z}}_{1}} = z$ হয়, তাহলে দেখাও যে, $\\sqrt[3]{z_{1}} = \\overline{z}$",
+     "modelAnswer": "দেওয়া আছে, $\\sqrt[3]{{\\overline{z}}_{1}} = z$\nবা, $\\sqrt[3]{\\overline{a - ib}} = x + iy$\nবা, $\\sqrt[3]{a + ib} = x + iy$\nবা, $a + ib = {(x + iy)}^{3}$ [উভয়পক্ষকে ঘন করে]\nবা, $a + ib = x^{3} + 3x^{2}iy + 3xi^{2}y^{2} + i^{3}y^{3}$\nবা, $a + ib = x^{3} - i3x^{2}y - 3xy^{2} - iy^{3})$ ⸪[$i^{2} = - 1$ ]\nবা, $a + ib = x^{3} - 3xy^{2} + i(3x^{2}y - y^{3})$\nএখন উভয় পক্ষ হতে বাস্তব ও অবাস্তব অংশ সমীকৃত করে পাই,\n$a = x^{3} - 3xy^{2}$ এবং $b$=$3x^{2}y - y^{3}$\nএখন, $a - ib = x^{3} - 3xy^{2} - i(3x^{2}y - y^{3})$\n$= x^{3} - 3xy^{2} - i3x^{2}y - {iy}^{3}$\n$= x^{3} - i3x^{2}y + 3xy^{2} - i^{3}y^{3}$ ⸪[$i^{2} = - 1$ ]\n$= {(x)}^{3} - 3.x^{2}.iy + 3.x{(iy)}^{2} - {(iy)}^{3}$\nবা, $a - ib = {(x - iy)}^{3}$\nবা, $\\sqrt[3]{a - ib} = x - iy$\nবা, $\\sqrt[3]{a - ib} = \\overline{x + iy}$\n$\\therefore$ $\\sqrt[3]{z_{1}} = \\overline{z}$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0045-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$a,\\ b,\\  \\in R$ এবং $a^{2} + b^{2} = 1$ হলে দেখাও যে, $x$ এর একটি বাস্তব মান $\\frac{{\\overline{z}}_{2}}{z_{2}} - z_{1}$ সমীকরণকে সিদ্ধ করে।",
+     "modelAnswer": "দেওয়া আছে, $\\frac{{\\overline{z}}_{2}}{z_{2}} - z_{1}$\nবা, $\\frac{\\overline{1 + ix}}{1 + ix} = a - ib$\nবা, $\\frac{1 - ix}{1 + ix} = a - ib$\nবা, $\\frac{1 + ix}{1 - ix} = \\frac{1}{a - ib}$ [বিপরীতকরণ করে]\nবা, $\\ \\frac{1 + ix - 1 + ix}{1 + ix + 1 - ix} = \\frac{1 - a + ib}{1 + a - ib}$ [বিয়োজন-যোজন করে]\nবা, $\\frac{2ix}{2} = \\frac{(1 - a + ib)(1 + a + ib)}{(i + a - ib)(1 + a + ib)}$\nবা, $ix = \\frac{(1 + ib - 1)(1 + ib + a)}{{(1 - a)}^{2} - {(ib)}^{2}}$\n$= \\frac{{(1 + ib)}^{2} - a^{2}}{1 + 2a + a^{2} - i^{2}b^{2}}$\n$= \\frac{1 + 2ib + i^{2}b^{2} - a^{2}}{1 + 2a + a^{2} + b^{2}}$ ⸪[$i^{2} = - 1$ ]\n$= \\frac{1 + 2ib - (a^{2} + b^{2})}{1 + 2a + a^{2} + b^{2}} = \\frac{1 + 2ib - 1}{1 + 2a + 1}$ ⸪[$a^{2} + b^{2} = 1$ ]\n$= \\frac{2ib}{2(1 + a)} = \\frac{in}{1 + a}$\n$\\therefore$ $x = \\frac{b}{1 + a},$ যা = এর একটি বাস্তব মান। (দেখানো হলো)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0046",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-hm2/ch03-image14.jpg"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0046-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$z_{1}$ কে পোলা আকােও প্রকাশ কর।",
+     "modelAnswer": "এখানে $z_{1} = 10 + 6i$\nমনে করি, $10 + 6i = r(\\cos\\theta + i\\sin\\theta)$\n$\\therefore$ $10 = \\ r\\cos\\theta$ ... ... ... ... ... ... ... (1)\nএবং $6 = r\\sin\\theta$ ... ... ... ... ... ... ... (2)\n1. ও (2) কে বর্গ ও যোগ করে পাই,\n$r^{2}\\left( \\cos^{2}\\theta + \\sin^{2}\\theta \\right) = 100 + 36$\nবা, $r^{2} = 136$\nবা, $r^{2} = 4 \\times 34$\n$\\therefore$ $r = 2\\sqrt{34}$\n(2) কে (1) দ্বারা ভাগ করে পাই, $= \\tan\\theta = \\frac{6}{10} = \\frac{3}{5}$\n$\\therefore$ $\\theta = \\tan^{- 1}\\left( \\frac{3}{5} \\right)$\n$\\therefore$ $z_{1} = 10 + 6i$ এর পোলার আকার :\n$2\\sqrt{34}({\\cos\\theta}_{i\\sin\\theta};$ যেখানে, $\\theta = \\tan^{- 1}\\left( \\frac{3}{5} \\right)$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0046-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\frac{z_{1}}{z_{2}}$ এর মডুলাস ও আর্গুমেন্ট নির্ণয় কর।",
+     "modelAnswer": "$z_{1} = 10 + 6i$ এবং $z_{2} = 4 + 6i$\n$\\therefore$ $\\frac{z_{1}}{z_{2}} = \\frac{10 + 6i}{4 + 6i}$\n$= \\frac{(10 + 6i)(4 - 6i)}{(4 + 6i)(4 - 6i)} = \\frac{40 + 24i - 60i - 36i^{2}}{(4)^{2} - (6i)^{2}}$\n$= \\frac{40 - 36i + 36}{16 + 36}$ ⸪[$i^{2} = - 1$ ]\n$= \\frac{76 - 36i}{52}$\n$= \\frac{19 - 9i}{13} = \\frac{19}{13} - i\\frac{9}{13}$\n$\\therefore$ $\\left| \\frac{z_{1}}{z_{2}} \\right| = \\sqrt{\\left( \\frac{19}{13} \\right)^{2} + \\left( \\frac{- 9}{13} \\right)^{2}}$\n$= \\sqrt{\\frac{361}{169} + \\frac{81}{169}}$\n$= \\sqrt{\\frac{442}{169}} = \\frac{\\sqrt{442}}{13}$\nএবং আর্গুমেন্ট $\\left( \\frac{z_{1}}{z_{2}} \\right) = \\tan^{- 1}\\left( \\frac{- \\frac{9}{13}}{\\frac{19}{13}} \\right)$\n$= \\tan^{- 1}\\left( - \\frac{9}{13} \\times \\frac{13}{19} \\right)$\n$= \\tan^{- 1}\\left( - \\frac{9}{19} \\right)$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0046-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$z = x + iy$ এবং $\\arg\\left( \\frac{z - z_{1}}{z - z_{2}} \\right) = \\frac{\\pi}{4}$হলে প্রমাণ কর\nযে, $x^{2} + y^{2} - 14x - 18y + 112 = 0$",
+     "modelAnswer": "দেওয়া আছে, $z = x + iy,$ $z_{1} = 10 + 6i$, $z_{2} = 4 + 6i$\nএবং $\\arg\\left( \\frac{z - z_{1}}{z - z_{2}} \\right) = \\frac{\\pi}{4}$\nবা, $\\arg\\left( \\frac{x + iy - 10 - 6i}{x + iy - 4 + 6i} \\right)$\nবা, $\\arg\\left( \\frac{(x - 10) + i(y - 6)}{(x - 4) + i(y - 6)} \\right) = \\frac{\\pi}{4}$\nবা, $arg\\{(x - 10) + i(y - 6) - \\arg\\left\\{ (x - 4) + i(y - 6) \\right\\} = \\frac{\\pi}{4}$\nবা, $\\tan^{- 1}\\left( \\frac{y - 6}{x - 10} \\right) - \\tan^{- 1}\\left( \\frac{y - 6}{x - 4} \\right) = \\frac{\\pi}{4}$\nবা, $= \\tan^{- 1}\\frac{\\frac{y - 6}{x - 10} - \\frac{y - 6}{x - 4}}{1 + \\frac{y - 6}{x - 10} \\bullet \\frac{y - 6}{x - 4}} = \\frac{\\pi}{4}$\nবা, $\\frac{\\frac{(xy - = 6x - 4y + 24) - (xy - 6x - 10y + 60)}{(x - 10)(x - 4)} = \\tan\\left( \\frac{\\pi}{4} \\right)}{\\frac{x^{2} - 10x - 4x + 40 + y^{2} - 6y - 6y + 36}{(x - 10)(x - 4)}}$\nবা, $\\frac{xy - 6x - 4y + 24 - sy + 6y + 10y - 60}{x^{2} + y^{2} - 14x - 12y + 76} = 1$\nবা, $\\frac{6y - 36}{x^{2} + y^{2} - 14x - 12y + 76} = 1$\nবা, $x^{2} + y^{2} - 14x - 12y + 76 = 6y - 36$\n$\\therefore$ $x^{2} + y^{2} - 14x - 19y + 112 = 0$ [প্রমাণিত]"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0047",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "এখানে 3 |z-1 = 2 |z-2| ........... (1)\nএবং arg $\\left( \\frac{x - 2}{z + 1} \\right) = \\frac{\\pi}{2}\\ \\ldots\\ldots\\ldots\\ldots\\ldots\\ldots...(2)$",
+    "images": [
+     "data/media/hsc-hm2/ch03-image15.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0047-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "z কে পোলার আকারে লিখ।",
+     "modelAnswer": "মনে করি, আরগন্ড সমতলে p বিন্দুটি $\\ \\ z\\  = \\ x\\  + \\ i$y জটিল সংখ্যা নির্দেশ করে এবং p বিন্দুর পোলার স্থানাঙ্ক $(r,\\ \\theta)$ তাহলে চিত্র হতে, $x\\  = r\\ cos\\ \\theta,\\ y\\  = r\\ sin\\ \\theta$\n$\\ \\ z\\  = \\ x\\  + \\ іy\\  = \\ r\\ (cos\\ \\theta\\  + \\ i\\ sin\\ \\theta)$কে z জটিল রাশির পোলার আকার বলা হয়।"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0047-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(1) নং হতে প্রমাণ কর যে, $5\\ \\left( x^{2} + y^{2} \\right) = \\ 2x\\  + \\ 7$",
+     "modelAnswer": "দেওয়া আছে,\n$3\\ |z\\  - \\ 1\\ | = \\ 2\\ |z - \\ 2|$\nবা, $3\\ |x\\  + iy - 1|\\  = \\ 2\\ |x\\  + iy - 2|\\ \\lbrack::\\ z\\  = \\ x\\  + \\ іy\\rbrack;$\nবা, $3\\ |x\\  - 1 + iy|\\  = 2|\\ x - 2\\  + \\ iy|$\nবা, $3\\ \\sqrt{({x - 1)}^{2} + y^{2}} = 2\\sqrt{{(x - 2)}^{2} + y^{2}}$\nবা, $9\\ \\{{(x - 1)}^{2} + y^{2}\\}\\  = \\ 4\\ \\{{(x - 2)}^{2} + \\ y^{2}\\}$ [বর্গ করে]\nবা, $9(x^{2} - 2x\\  + 1 + y^{2})\\  = \\ 4(x^{2} - \\ 4x\\  + 4 + y^{2})$\nবা, $9\\ x^{2} - \\ 18x\\  + 9 + 9y^{2}\\  = \\ 4x^{2}\\  - \\ 16x\\  + \\ 16\\  + 4y^{2}$\nবা, $9\\ x^{2} - 4x^{2} + 9y^{2}\\  - \\ 4x^{2}\\  = - \\ 16x\\  + \\ 18x\\  + \\ 16\\ –9$\nবা, $5x^{2} + 5y^{2}\\  = \\ 2x\\  + 7$\nসুতরাং $5(x^{2} + y^{2})\\  = \\ 2x\\  + 7.$ (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0047-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(2) নং হতে দেখাও যে, $\\ x^{2} + y^{2} - x\\  - 2\\  = \\ 0.$",
+     "modelAnswer": "দেওয়া আছে,$\\ \\ \\ z = \\ x + iy$\nএবং arg $\\left( \\frac{z - 2}{z + 1} \\right) = \\frac{\\pi}{2}$\nবা, $\\arg\\left( \\frac{x + іy - 2}{x + іy + 1} \\right) = \\frac{\\pi}{2}$\nবা,$\\ arg\\ (x - 2 + іy) - arg(x + 1 + іy) = \\frac{\\pi}{2}$\n$\\lbrack arg\\left( \\frac{z_{1}}{z_{2}} \\right) = \\ arg\\left( z_{1} \\right) - \\ arg\\left( z_{2} \\right)\\rbrack$\nবা, $\\tan^{- 1}\\ \\frac{y}{x - 2} - \\ \\tan^{- 1}\\ \\frac{y}{x + 1} = \\ \\frac{\\pi}{2}$\nবা, $\\tan^{- 1}\\frac{\\frac{y}{x - 2} - \\frac{y}{x + 1}}{1\\  + \\ \\frac{y}{x - 2}\\frac{y}{\\ \\ x + 1}} = \\frac{\\pi}{2}$\nবা,${\\ tan}^{- 1}\\ \\frac{\\frac{y(x + 1) - y(x - 2)}{(x + 1)\\ (x - 2)}}{\\frac{(x - 2)(x + 1) + \\ y^{2}}{(x + 1)(x - 2)}} = \\ \\frac{\\pi}{2}$\nবা, $\\frac{\\ xy + y - xy + 2y}{x^{2} + x - 2x - 2 + y^{2}} = tan\\left( \\frac{\\pi}{2} \\right)$\nবা, $\\frac{3y}{x^{2} + y^{2} - x - 2} = \\ \\infty$\n.:. $x^{2} + y^{2} - x - 2\\  = \\ 0$. (দেখানো হলো)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0048",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{z}_{\\mathbf{1}}\\mathbf{= 3 - 5i\\ }\\ Ges\\mathbf{\\ }\\mathbf{z}_{\\mathbf{2}}\\mathbf{= \\ 4\\  + \\ 3i\\ \\ }$দুইটি জটিল সংখ্যা।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0048-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$- 1 + \\ і\\sqrt{3}$কে পোলার আকারে প্রকাশ কর।",
+     "modelAnswer": "ধরি, $r\\ cos\\theta\\  = \\  - 1....\\ldots\\ldots..(1)$\nএবং $r\\ sin\\ \\theta = \\sqrt{3}\\ ..\\ldots..........\\ (2)$\n(1) এবং (2) বর্গ করে যোগ করে পাই,\n${\\ \\ r}^{2} = \\ 1 + 3$\n.:. $r = 2$\n(2) $\\div$(1) করে পাই, $tan\\ \\theta\\  = - \\sqrt{3}$\nবা, $tan\\theta = - tan\\frac{\\pi}{3} = tan\\left( \\pi - \\frac{\\pi}{3} \\right)$\nবা, $tan\\theta = \\tan^{\\frac{2\\pi}{3}}$\n.:. $\\theta = \\frac{2\\pi}{3}$\n.:. $- 1 + і\\sqrt{3} = r(\\cos\\theta + і\\sin\\theta)$\n$= \\ 2(cos\\ \\frac{2\\pi}{3} + \\ i\\ sin\\ \\frac{2\\pi}{3});$ যা পোলার আকারে প্রকাশ"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0048-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, $|{z\\ }_{1} + \\ z_{2}| < |z_{1}\\  - z_{2}| < |z_{1}|\\  + \\ |z_{2}|$",
+     "modelAnswer": "দেওয়া আছে,\n$\\ \\ z_{1} = 3–\\ 5i\\ Ges\\ z_{2} = \\ 4 + 3і$\n$|z_{1} + \\ z_{2}|\\  = \\ |3\\ –\\ 5i\\  + \\ 4 + \\ 3i|$\n$= \\ |7\\ –\\ 2i|\\  = \\sqrt{49\\  + 4}$\n$= \\sqrt{53}\\  = \\ 7.28\\ .....\\ldots\\ldots\\ldots\\ldots\\ldots....(1)$\n$|z_{1}|\\ –|z_{2}| = \\ |3\\  - \\ 5i\\  - 4 - 3i|$\n$= \\ | - 1\\ –\\ 8i|\\  = \\sqrt{1 + \\ 64}$\n$= \\sqrt{65}\\  = 8.06\\ ..\\ldots\\ldots\\ldots\\ldots\\ldots\\ldots\\ldots\\ldots\\ldots(2)$\n$|z_{1}| + |z_{2}|\\  = |3\\  - \\ 5i| + |4\\  + \\ 3і|$\n$= \\sqrt{9\\  + 25\\ } + \\sqrt{16 + 9}$\n$= \\sqrt{34}\\  + \\ 5\\  = \\ 5.83\\  + 5$\n$= \\ 10.83\\ldots\\ldots\\ldots\\ldots\\ldots\\ldots\\ldots\\ldots\\ldots.\\ldots..(3)$\n(1), (2) এবং (3) নং হতে পাই,\n$|z_{1}\\  + \\ z_{2}|\\  < \\ |z_{1} - z_{2}|\\  < |z_{1}|\\  + |z_{2}|.$ (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0048-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $\\ \\ |z_{1} + z_{2}|^{2} + \\ |z_{1}–\\ z_{2}|^{2}\\  = 2(|z_{1}|^{2} + \\ |z_{2}|^{2})$",
+     "modelAnswer": "বামপক্ষ $= \\ |z_{1} + x_{1}|^{2} + \\ |z_{1} - \\ z_{2}|^{2}$\n$= \\ |3\\ –5i + 4 + \\ 3i|^{2} + |3\\ –\\ 5i\\ –4 - 3i|^{2}$\n$= \\ |7\\ –\\ 2i|^{2}\\  + | - 1 - 8i|^{2}$\n$= \\ (\\sqrt{49\\  + \\ 4})^{2}\\  + \\ (\\sqrt{1\\  + \\ 64})^{2}$\n$= \\ 53\\  + \\ 65\\  = \\ 118$\nডানপক্ষ $= \\ 2(|z_{1}|^{2}\\  + \\ |z_{2}|^{2})$\n$= \\ 2(|3\\ –\\ 5i|^{2} + |4\\  + \\ 3i|^{2})$\n$= \\ 2\\left( (\\sqrt{9\\  + \\ 25})^{2}\\  + \\ (\\sqrt{16\\  + \\ 9})^{2} \\right)$\n$= 2(34\\  + \\ 25)\\  = \\ 2.59\\  = \\ 118$\n.:.$\\ (z_{1} + z_{2})^{2}\\  + (z_{1}\\  - \\ z_{2})^{2}\\  = \\ 2(|z_{1}|^{2}\\  + |z_{2}|^{2})$. (দেখানো হলো)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0049",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প -১: $\\mathbf{|x - 1|} < \\frac{\\mathbf{1}}{\\mathbf{3}}\\mathbf{,}$ যেখানে x বাস্তব সংখ্যা।\nদৃশ্যকল্প-২: $\\frac{\\mathbf{1}}{\\mathbf{z}}\\mathbf{\\ \\ }$এর বাস্তব অংশ $\\mathbf{Re}\\left( \\frac{\\mathbf{1}}{\\mathbf{z}} \\right)\\mathbf{= 1;}$ যেখানে $\\mathbf{\\ z\\  = x + iy.}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0049-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$2x\\ –\\ іy + \\ 3ix\\  + y = \\ 4 + i$ হতে x ও z এর বাস্তব মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $2x\\ –\\ iy\\  + 3ix\\  + y = \\ 4\\  + i$\nবা, $2x + y + i(3x\\  - \\ y)\\  = \\ 4\\  + i$\nবাস্তব ও কাল্পনিক অংশ সমীকৃত করে পাই,\n$2x\\  + \\ y\\  = \\ 4\\ .....\\ldots\\ldots..(1)$\n$3x\\ –\\ y\\  = 1..............(2)$\n(1) ও (2)নং যোগ করে পাই, $5x\\  = \\ 5$\n.:. $x\\  = 1$\nx এর মান (1) নং এ বসিয়ে পাই, $2 + y = \\ 4$\n.:. $\\ y\\  = \\ 2$\n.:. $x\\  = \\ 1,\\ y\\  = \\ 2$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0049-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-১ হতে দেখাও যে, $\\ |x^{2}\\ –\\ 1| < \\frac{7}{9}.$",
+     "modelAnswer": "দেওয়া আছে, $\\ |x\\  - 1| < \\frac{1}{3}\\ldots\\ldots\\ldots..(3)$\nএখন, $\\ |x\\  + \\ 1| = |x\\  - 1\\  + \\ 2|$\nবা, $|x\\  + \\ 1| \\leq |x\\  - 1|\\  + \\ |2|\\ \\ \\lbrack.:.\\ |a\\  + \\ b| \\leq |a|\\  + |b|\\rbrack.$\nবা, $|x\\  + \\ 1| < \\frac{1}{3} + 2\\ \\lbrack.:.|x\\  - \\ 1| < \\frac{1}{3}\\ \\rbrack$\nবা, $|x\\  + \\ 1| < \\frac{7}{3}\\ldots\\ldots\\ldots\\ldots\\ldots\\ldots\\ldots..\\ .(4)$\n(3) ও (4) নং গুণ করে পাই, $\\ |x\\  - \\ 1||x\\  + 1|| < \\frac{1}{3},\\frac{7}{3}$\nবা, $|(x - 1)(x\\  + \\ 1)| < \\frac{7}{9}$\n.:. $|x^{2} - 1| < \\frac{7}{9}$(দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0049-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-২ হতে দেখাও যে, ইহা একটি বৃত্ত নির্দেশ করে যার কেন্দ্রের স্থানাঙ্ক $\\left( \\frac{1}{2},0 \\right)$ এবং ব্যাসার্ধ =$\\ \\frac{1}{2}$",
+     "modelAnswer": "দেওয়া আছে, $Re\\left( \\frac{1}{z} \\right) = 1$\nবা, $Re\\left( \\frac{1}{x + iy} \\right) = 1$\nবা, $Re\\ \\left\\{ \\frac{x - iy}{(x + iy)(x - iy)} \\right\\} = 1$\nবা, $Re\\left( \\frac{x - iy}{x^{2} +} \\right) = 1$\nবা, $\\ \\frac{x}{x^{2} + y^{2}} = 1$\nবা, $\\ x^{2} + y^{2}\\  = \\ x$\nবা, $\\ x^{2} - x + y^{2} = 0$\nবা, $\\ x^{2} - 2.x.\\frac{1}{2} + \\left( \\frac{1}{2} \\right)^{2} + y^{2} = \\ \\left( \\frac{1}{2} \\right)^{2}$\n.:. $\\ \\left( x - \\frac{1}{2} \\right)^{2}\\  + \\ {(y = 0)}^{2}\\  = \\ \\left( \\frac{1}{2} \\right)^{2}$\nইহা একটি বৃত্তের সমীকরণ যার কেন্দ্রের স্থানাঙ্ক $\\left( \\frac{1}{2},0 \\right)$ এবং ব্যাসার্ধ = $\\frac{1}{2}$(দেখানো হলো)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0050",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১: $\\frac{\\mathbf{1}}{\\mathbf{|x - 1|}}\\mathbf{\\geq 2}$ বাস্তব সংখ্যা এবং $\\mathbf{\\ x \\neq 1}$\nদৃশ্যকল্প-২: $\\sqrt[\\mathbf{4}]{\\mathbf{- 81}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0050-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\mathbf{\\ } - 2 < 3 - x < \\ 8$ কে পরমমান চিহ্নের সাহায্যে প্রকাশ কর।",
+     "modelAnswer": "দেওয়া আছে,\n$\\ \\ –2 < 3 - x\\  < 8$\nবা, $- 2 - 3\\  < 3\\ –x\\  - 3 < 8 - 3$\n[ প্রত্যেক পক্ষ হতে $\\frac{8 - 2}{2} = 3$ বিয়োগ করে ]\nবা, $- 5 < - x < 5$\nবা, $| - \\ x|\\  < 5$\n.:. $|x|\\  < \\ 5.$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0050-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-১ এর অসমতাটির সমাধানকে সংখ্যারেখায় দেখাও।",
+     "modelAnswer": "দেওয়া আছে,\n$\\frac{1}{|x - 1|} \\geq 2,\\ x \\neq 1$\nবা, $|x - 1| \\leq \\frac{1}{2}$\nবা, $- \\frac{1}{2} \\leq x - 1 \\leq \\frac{1}{2}$\nবা, $- \\frac{1}{2} + 1 \\leq x - 1 + 1 \\leq \\frac{1}{2} + 1$\n.:. $\\frac{1}{2} \\leq x \\leq \\frac{3}{2},x \\neq 1$\nসমাধান সেট = $\\{ x\\ :x\\ €\\ IR:\\frac{1}{2} \\leq x \\leq 1\\} \\cup \\{ x\\ :x\\ €\\ IR:1 < x \\leq \\frac{3}{2}$\nসংখ্যারেখায় সমাধান সেট :\n[[img:data/media/hsc-hm2/ch03-image16.png]]"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0050-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, দৃশ্যকল্প-২ হতে প্রাপ্ত মূল চারটির যোগফল শূন্য।",
+     "modelAnswer": "ধরি, $\\ x\\  = \\sqrt[4]{- 81}$\nবা, $\\ x^{4}\\  = - \\ 81\\  = \\ {8li}^{2}$\nবা, $\\ x^{2}\\  = \\pm 9i$ [বির্গমূল করে]\nবা, $\\ x^{2}\\  = \\frac{9}{2}( \\pm 2i)$\nবা, $x^{2} = \\frac{9}{2}(1 \\pm 2i\\  - \\ 1)$\nবা, $\\ x^{2}\\  = \\frac{9}{2}\\{(1)^{2} \\pm 2 \\bullet 1 \\bullet i + i^{2}\\}$\nবা, $x^{2} = \\frac{9}{2}{(1 \\pm i)}^{2}$\n.:. $x = \\pm \\frac{3}{\\sqrt{2}}\\ (1 \\pm і)$\n.:. প্রাপ্ত মূল চারটি $\\ x_{1}\\  = \\ \\frac{3}{\\sqrt{2}}(1 + i),\\ x_{2}\\  = \\frac{3}{\\sqrt{2}}(1 - i)$\n$x_{3} = - \\frac{3}{\\sqrt{2}}(1\\  + i\\ ),\\ x_{4} = - \\frac{3}{\\sqrt{2}}(1 - i)$\nমূল চারটির যোগফল $= x_{1}\\  + x_{2} + x_{3} + x_{4}$\n$= \\frac{3}{\\sqrt{2}}(1 - i) + \\frac{3}{\\sqrt{2}}(1 - i) - \\frac{3}{\\sqrt{2}}\\ (1 + i) - \\frac{3}{\\sqrt{2}}(1 - i)$\n= 0. (প্রমাণিত)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  }
+ ]
+}

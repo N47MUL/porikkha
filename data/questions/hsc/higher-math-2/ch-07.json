@@ -1,0 +1,1283 @@
+{
+ "chapter": "ch-07",
+ "questions": [
+  {
+   "id": "hsc-hm2-07-cq-0001",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{=}\\frac{\\mathbf{2x}}{\\mathbf{1 +}\\mathbf{x}^{\\mathbf{2}}}\\mathbf{,\\ g}\\left( \\mathbf{y} \\right)\\mathbf{=}\\frac{\\mathbf{1 -}\\mathbf{y}^{\\mathbf{2}}}{\\mathbf{1 +}\\mathbf{y}^{\\mathbf{2}}}$ এবং $\\mathbf{h}\\left( \\mathbf{x} \\right)\\mathbf{=}\\mathbf{\\sin}\\mathbf{x}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-07-cq-0001-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\sin^{- 1}m + \\cos^{- 1}n = \\frac{\\pi}{2}$ হলে, প্রমাণ কর যে,\n$m^{2} + n^{2} = 1$",
+     "modelAnswer": "দেওয়া আছে, $\\sin^{- 1}m + \\cos^{- 1}n = \\frac{\\pi}{2}$\nবা. $\\sin^{- 1}m = \\frac{\\pi}{2} - \\sin^{- 1}n$\nবা, $m = \\sin\\left( \\frac{\\pi}{2} - \\sin^{- 1}n \\right)$\nবা, $m = \\cos\\left( \\sin^{- 1}n \\right)$\nবা, $m^{2} = \\cos^{2}\\left( \\sin^{- 1}n \\right)$ [বর্গকরে]\nবা, $m^{2} = 1 - \\sin^{2}\\left( \\sin^{- 1}n \\right)$\nবা, $m^{2} = 1 - {\\{\\sin\\left( \\sin^{- 1}n \\right)\\}}^{2}$\nবা, $m^{2} = 1 - n^{2}$\n$\\therefore$ $m^{2} + n^{2} = 1$ (প্রমাণিত)\n[বি. দ্র: প্রশ্নে $\\cos^{- 1}n$ এর পরিবর্তে $\\sin^{- 1}n$ হবে।]"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0001-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "${cosec}^{- 1}{\\frac{1}{f(x)} - \\sec^{- 1}\\frac{1}{g(b)}} = 2\\tan^{- 1}x$ হলে, দেখাও যে, $x = \\frac{a - b}{1 + ab}$",
+     "modelAnswer": "দেওয়া আছে, $f(x) = \\frac{2x}{1 + x^{2}}$ এবং $g(y) = \\frac{1 - y^{2}}{1 + y^{2}}$\n$\\therefore$ $f(a) = \\frac{2a}{1 + a^{2}}$ $\\therefore g(b) = \\frac{1 - b^{2}}{1 + b^{2}}$\nএখানে, ${cosec}^{- 1}{\\frac{1}{f(x)} - \\sec^{- 1}\\frac{1}{g(b)}} = 2\\tan^{- 1}x$\nবা, $\\sin^{- 1}f(a) - \\cos^{- 1}{g(b)} = 2\\tan^{- 1}x$\nবা, $\\sin^{- 1}\\frac{2a}{1 + a^{2}} - \\cos^{- 1}\\frac{1 - b^{2}}{1 + b^{2}} = 2\\tan^{- 1}x$\nবা, $2\\tan^{- 1}a - 2\\tan^{- 1}b = 2\\tan^{- 1}x$\nবা, $\\tan^{- 1}a - \\tan^{- 1}b = \\tan^{- 1}x$\nবা, $\\tan^{- 1}\\frac{a - b}{1 + ab} = \\tan^{- 1}x$\n$\\therefore$ $x = \\frac{a - b}{1 + ab}$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0001-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$0 \\leq \\theta \\leq 2\\pi$ ব্যবধিতে $2h(\\theta).h(2\\theta) = 1$ সমীকরণটির সমাধান কর।",
+     "modelAnswer": "দেওয়া আছে, $h(x) = \\sin x$\nএবং $2h(\\theta).h(3\\theta) = 1;\\ \\ 0 \\leq \\theta \\leq \\pi$\nবা, $2\\sin\\theta.\\sin{3\\theta} = 1$\nবা, $\\cos{(3\\theta - \\theta)} - \\cos{(3\\theta + \\theta)} = 1$\nবা, $\\cos{2\\theta} - \\cos{4\\theta} = 1$\nবা, $\\cos{2\\theta} = 1 + \\cos{4\\theta}$\nবা, $\\cos{2\\theta} = 2\\cos^{2}{2\\theta}$\nবা, $2\\cos^{2}{2\\theta} - \\cos{2\\theta} = 0$\nবা, $\\cos{2\\theta}\\left( 2\\cos{2\\theta} - 1 \\right) = 0$\nহয়, $\\cos{2\\theta} = 0$ অথবা, $2\\cos{2\\theta} - 1 = 0$\nবা, $2\\theta = (2n + 1)\\frac{\\pi}{2}$ বা, $\\cos{2\\theta} = \\frac{1}{2}$\nবা, $\\theta = (2n + 1)\\frac{\\pi}{4}$ বা, $\\cos{2\\theta} = \\cos\\frac{\\pi}{2}$\nবা, $2\\theta = 2n\\pi \\pm \\frac{\\pi}{3}$\nবা, $\\theta = n\\pi \\pm \\frac{\\pi}{6},\\ n \\in Z$\n$n = 0$ হলে, $\\theta = \\frac{\\pi}{4},\\  \\pm \\frac{\\pi}{6}$\n$n = 1$ ” $\\theta = \\frac{3\\pi}{4},\\ \\frac{7\\pi}{6},\\ \\frac{5\\pi}{6}$\n$n = 2$ ” $\\theta = \\frac{5\\pi}{4},\\ \\frac{13\\pi}{6},\\ \\frac{11\\pi}{6}$\n$n = 3$ ” $\\theta = \\frac{7\\pi}{4},\\ \\frac{19\\pi}{6},\\ \\frac{17\\pi}{6}$\n$0 \\leq \\theta \\leq 2\\pi$ ব্যবধিতে নির্ণেয় সমাধান : $\\theta = \\frac{\\pi}{4},\\ \\frac{\\pi}{6},\\frac{3\\pi}{4},\\ \\frac{7\\pi}{6},\\ \\frac{5\\pi}{6},\\frac{11\\pi}{6},\\frac{7\\pi}{4}$"
+    }
+   ],
+   "source": "ঢা. বো. ’১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-cq-0002",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১ : $\\mathbf{\\sec}\\mathbf{A}\\mathbf{=}\\sqrt{\\mathbf{5}}\\mathbf{,\\ }\\mathbf{cosec}\\mathbf{B}\\mathbf{=}\\frac{\\mathbf{5}}{\\mathbf{3}}$ এবং $\\mathbf{\\cot}\\mathbf{C}\\mathbf{= 3}$\nদৃশ্যকল্প-২ : $\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{=}\\mathbf{\\sin}\\mathbf{x}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-07-cq-0002-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "${cosec}^{- 1}\\sqrt{17} + \\sec^{- 1}\\frac{\\sqrt{26}}{5}$ এর মান নির্ণয় কর।",
+     "modelAnswer": "[[img:data/media/hsc-hm2/ch07-image1.jpg]]\nক. প্রদত্ত রাশি ${cosec}^{- 1}\\sqrt{17} + \\sec^{- 1}\\frac{\\sqrt{26}}{5}$\n$= \\tan^{- 1}\\frac{1}{4} + {tab}^{- 1}\\frac{1}{5}$\n$= \\tan^{- 1}\\left( \\frac{\\frac{1}{4} + \\frac{1}{5}}{1 - \\frac{1}{4}.\\frac{1}{5}} \\right)$\n[[img:data/media/hsc-hm2/ch07-image2.jpg]]\n$= \\tan^{- 1}\\left( \\frac{5 + 4}{20 - 1} \\right)$\n$= \\tan^{- 1}\\left( \\frac{9}{19} \\right) = \\tan^{- 1}\\frac{9}{19}$\nনির্ণেয় মান : $\\tan^{- 1}\\frac{9}{19}$"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0002-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-১ থেকে, $A + C - \\frac{1}{b}B$ এর মান নির্ণয় কর।",
+     "modelAnswer": "দৃশ্যকল্প-১ এ\n$\\sec A = \\sqrt{5}$ এবং ${cosec}B = \\frac{5}{3}$\nবা. $A = \\sec^{- 1}\\sqrt{5}$ বা, $A = {cosec}^{- 1}\\frac{5}{3}$\nএবং $\\cot C = 3$\nবা, $C = \\cot^{- 1}3$\nপ্রদত রাশি $= A + C - \\frac{1}{2}B = \\sec^{- 1}\\sqrt{5} + \\cot^{- 1}3 - \\frac{1}{2}{cosec}^{- 1}\\frac{5}{3}$\n$= \\tan^{- 1}2 + \\tan^{- 1}\\frac{1}{3} - \\frac{1}{2}\\sin^{- 1}\\frac{3}{5}$\n$= \\tan^{- 1}2 + \\frac{1}{2}.2\\tan^{- 1}\\frac{1}{3} - \\frac{1}{2}\\sin^{- 1}\\frac{3}{5}$\n$= \\tan^{- 1}2 + \\frac{1}{2}\\sin^{- 1}\\frac{2.\\frac{1}{3}}{1 + \\frac{1}{9}} - \\frac{1}{2}\\sin^{- 1}\\frac{3}{5}$\n$= \\tan^{- 1}2 + \\frac{1}{2}\\sin^{- 1}\\left( \\frac{6}{9 + 1} \\right) - \\frac{1}{2}\\sin^{- 1}\\frac{3}{5}$\n$= \\tan^{- 1}2 + \\frac{1}{2}\\sin^{- 1}\\frac{3}{5} - \\frac{1}{2}\\sin^{- 1}\\frac{3}{5} = \\tan^{- 1}2$\nনির্ণেয় মান : $\\tan^{- 1}2$"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0002-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "সমাধান কর : দৃশ্যকল্প-২ থেকে $\\sqrt{3}\\ f(x) - \\ f\\left( \\frac{\\pi}{2} + x \\right) = 2$ যখন $- 2\\pi < x < 2\\pi$",
+     "modelAnswer": "দেওয়া আছে, $f(x) = \\sin x$\nএখানে, $\\sqrt{3}\\ f(x) - \\ f\\left( \\frac{\\pi}{2} + x \\right) = 2$\nবা, $\\sqrt{3}\\ \\sin x - \\ sin\\left( \\frac{\\pi}{2} + x \\right) = 2$\nবা, $\\sqrt{3}\\ \\sin x - \\ \\cos x = 2$\nবা, $\\cos x - \\sqrt{3}\\ \\sin x = - 2$\nবা, $\\frac{1}{2}\\cos x - \\frac{\\sqrt{3}}{2}\\ \\sin x = - 1$\n[উপয়পক্ষকে $\\sqrt{1^{2} + \\left( - \\sqrt{3} \\right)^{2}}$ বা, 2 দ্বারা ভাগ করে]\nবা, $\\cos x.\\cos\\frac{\\pi}{3}\\sin x.\\sin\\frac{\\pi}{3} = - 1$\nবা, $\\cos\\left( x + \\frac{\\pi}{3} \\right) = - 1$\nবা, $x + \\frac{\\pi}{3} = (2n + 1)\\pi;n \\in Z$\nবা, $x = 2n\\pi + \\pi - \\frac{\\pi}{3} = 2n\\pi + \\frac{2\\pi}{3}$\n$\\therefore\\ x = 2n\\pi + \\frac{2\\pi}{3}$\n$n = 0$ হলে $x = \\frac{2\\pi}{3}$\n$n = 1$ হলে $x = 2\\pi + \\frac{2\\pi}{3} = \\frac{8\\pi}{3}$\n$n = - 1$ হলে $x = - 2\\pi + \\frac{2\\pi}{3} = \\frac{- 4\\pi}{3}$\n$- 2\\pi < x < 2\\pi$ ব্যবধিতে নির্ণেয় সমাধান : $x = \\frac{- 4\\pi}{3},\\ \\frac{2\\pi}{3}$"
+    }
+   ],
+   "source": "রা. বো. ’১০",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-cq-0003",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{=}\\mathbf{\\sin}^{\\mathbf{- 1}}\\mathbf{x}$ এবং $\\mathbf{g}\\left( \\mathbf{x} \\right)\\mathbf{=}\\mathbf{\\cos}\\mathbf{x}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-07-cq-0003-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\tan^{- 1}\\frac{1}{2} + \\tan^{- 1}\\frac{1}{3}$ এর মান কত?",
+     "modelAnswer": "প্রদত্ত রাশি $\\tan^{- 1}\\frac{1}{2} + \\tan^{- 1}\\frac{1}{3}$\n$= \\tan^{- 1}\\frac{\\frac{1}{2} + \\frac{1}{3}}{1 - \\frac{1}{2}.\\frac{1}{3}}$\n$= \\tan^{- 1}\\frac{6}{1 - \\frac{1}{6}}$\n$= \\tan^{- 1}\\left( \\frac{\\frac{5}{6}}{\\frac{5}{6}} \\right) = \\tan^{- 1}(1) = \\frac{\\pi}{4}$\nনির্ণেয় মান : $\\frac{\\pi}{4}$"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0003-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f\\left\\{ \\sqrt{2}g\\left( \\frac{\\pi}{2} - \\theta \\right) \\right\\} + f\\left\\{ \\sqrt{g(2\\theta)} \\right\\}$ এর মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে,\n$ff(x) = \\sin^{- 1}x$ এবং $g(x) = \\cos x$\nএখন, $f\\left\\{ \\sqrt{2}g\\left( \\frac{\\pi}{2} - \\theta \\right) \\right\\} + f\\left\\{ \\sqrt{g(2\\theta)} \\right\\}$\n$= \\sin^{- 1}\\left\\{ \\sqrt{2}\\cos\\left( \\frac{\\pi}{2} - \\theta \\right) \\right\\} + \\sin^{- 1}\\left\\{ \\sqrt{\\cos(2\\theta)} \\right\\}$\n$= \\sin^{- 1}\\left\\{ \\sqrt{2}\\sin\\theta \\right\\} + \\sin^{- 1}\\left\\{ \\sqrt{\\cos{2\\theta}} \\right\\}$\n$= \\sin^{- 1}\\left\\{ \\sqrt{2}\\sin\\theta\\sqrt{{1 - cos}{2\\theta}} \\right\\} + \\sqrt{\\cos{2\\theta}}\\sqrt{{1 - 2\\sin^{2}}\\theta}$\n$= \\sin^{- 1}\\left\\{ \\sqrt{2}\\sin\\theta\\sqrt{2\\sin^{2}\\theta} \\right\\} + \\sqrt{\\cos{2\\theta}}.\\sqrt{\\cos{2\\theta}}$\n$= \\sin^{- 1}\\left\\{ \\sqrt{2}\\sin\\theta.\\sqrt{2}\\sin\\theta + \\cos{2\\theta} \\right\\}$\n$= \\sin^{- 1}\\left\\{ 2\\sin^{2}\\theta + \\cos{2\\theta} \\right\\}$\n$= \\sin^{- 1}\\left\\{ 1 - \\cos{2\\theta} + \\cos{2\\theta} \\right\\}$\n$= \\sin^{- 1}1 = \\frac{\\pi}{2}$\nনির্ণেয় মান : $\\frac{\\pi}{2}$"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0003-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "সমাধান কর: $\\sqrt{3}g(x) + g\\left( \\frac{\\pi}{2} - x \\right) = 1$ ; যখন $- 2\\pi < x < 2\\pi$",
+     "modelAnswer": "দেওয়া আছে, $g(x) = \\cos x$\nএখন, $\\sqrt{3}g(x) + g\\left( \\frac{\\pi}{2} - x \\right) = 1$\nবা, $\\sqrt{3}\\cos x + \\cos\\left( \\frac{\\pi}{2} - x \\right) = 1$\nবা, $\\sqrt{3}\\cos x + \\sin x = 1$\nবা, $\\frac{\\sqrt{3}}{2}\\cos x + \\frac{1}{2}\\sin x = \\frac{1}{2}$\nবা, $\\cos x.\\cos\\frac{\\pi}{6} + \\sin x.\\sin\\frac{\\pi}{6} = \\frac{1}{2}$\nবা, $\\cos\\left( x - \\frac{\\pi}{6} \\right) = \\cos\\frac{\\pi}{3}$\nবা, $x - \\frac{\\pi}{6} = 2n\\pi \\pm \\frac{\\pi}{3},n \\in Z$\nবা, $x = 2n\\pi \\pm \\frac{\\pi}{3} + \\frac{\\pi}{6} = 2n\\pi + \\frac{\\pi}{2}.2n\\pi - \\frac{\\pi}{6} = (4n + 1),\\frac{\\pi}{2}(12n - 1)\\frac{\\pi}{6}$\n$n = 0$ হলে $x = \\frac{\\pi}{2},\\frac{- \\pi}{6}$\n$n = 1$ হলে $x = \\frac{5\\pi}{2},\\frac{11\\pi}{6}$\n$n = - 1$ হলে $x = \\frac{- 3\\pi}{2},\\frac{- 13\\pi}{6} - 2\\pi < x < 2\\pi$ ব্যবধিতে নির্ণেয় সমাধান : $x = \\frac{\\pi}{2},\\frac{- \\pi}{6},\\ \\frac{11\\pi}{6},\\frac{- 3\\pi}{2}$"
+    }
+   ],
+   "source": "য. বো. ’১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-cq-0004",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১ $\\mathbf{f}\\left( \\mathbf{a} \\right)\\mathbf{=}\\mathbf{\\sec}^{\\mathbf{- 1}}\\frac{\\mathbf{1}}{\\mathbf{a}}\\mathbf{+}\\mathbf{\\sec}^{\\mathbf{- 1}}\\frac{\\mathbf{1}}{\\mathbf{b}}$\nদৃশ্যকল্প-২ : $\\mathbf{g}\\left( \\mathbf{\\alpha} \\right)\\mathbf{=}\\mathbf{\\sin}{\\mathbf{(\\pi}\\mathbf{\\cos}\\mathbf{\\alpha)}}\\mathbf{-}\\mathbf{\\cos}{\\mathbf{(\\pi}\\mathbf{\\sin}\\mathbf{\\alpha)}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-07-cq-0004-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\cot\\left( \\sin^{- 1}\\frac{1}{\\sqrt{5}} \\right)$ এর মান নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত রাশি $= \\cot\\left( \\sin^{- 1}\\frac{1}{\\sqrt{5}} \\right)$\n$= \\cot\\left( \\cot^{- 1}2 \\right)$\n$= 2$\nনির্ণেয় মান : 2। [[img:data/media/hsc-hm2/ch07-image3.jpg]]\n$\\therefore\\ \\sin^{- 1}\\frac{1}{\\sqrt{5}} = \\cot^{- 2}\\frac{2}{1}$"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0004-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-২ হতে যদি $g(\\alpha) = 0$ হয়, তবে দেখাও যে, $\\alpha \\pm \\frac{1}{2}\\sin^{- 1}\\frac{3}{4}$",
+     "modelAnswer": "দেওয়া আছে, $g(\\alpha) = \\sin{(\\pi\\cos{\\alpha)}} - \\cos{(\\pi\\sin{\\alpha)}}$\n$g(\\alpha) =$ হলে, $\\sin{(\\pi\\cos{\\alpha)}} - \\cos{(\\pi\\sin{\\alpha)}} = 0$\nবা, $\\sin{(\\pi\\cos{\\alpha)}} = \\cos{(\\pi\\sin{\\alpha)}}$\nবা, $\\sin{(\\pi\\cos{\\alpha)}} - \\sin\\left( \\frac{\\pi}{2} \\pm \\pi\\sin\\alpha \\right)$\nবা, $\\pi\\cos\\alpha = \\frac{\\pi}{2} \\pm \\pi\\sin\\alpha$\nবা, $\\cos\\alpha = \\frac{1}{2} \\pm \\sin\\alpha$\nবা, $\\cos\\alpha \\pm \\sin\\alpha = \\frac{1}{2}$\nবা, $\\left( \\cos\\alpha \\pm \\sin\\alpha \\right)^{2} = \\left( \\frac{1}{2} \\right)^{2}$ [বর্গ করে]\nবা, $\\cos^{2}\\theta \\pm \\sin^{2}\\theta \\pm 2\\cos\\alpha.\\sin\\alpha = \\frac{1}{4}$\nবা, $1 \\pm \\sin{2\\alpha} = \\frac{1}{4}$\nবা, $\\pm \\sin{2\\alpha} = \\frac{1}{4} - 1$\nবা, $\\pm \\sin{2\\alpha} = \\frac{- 3}{4}$\nবা, $\\sin{2\\alpha} = \\pm \\frac{3}{4}$\nবা, $\\alpha = \\pm \\sin^{- 1}\\frac{3}{4}$\n$\\therefore$ $\\alpha = \\pm \\sin^{- 1}\\frac{3}{4}$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0004-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-১ হতে $f(a) = \\alpha$ হলে, প্রমাণ কর যে,\n$\\sin\\alpha = \\sqrt{a^{2} + b^{2} - 2ab\\cos\\alpha}$",
+     "modelAnswer": "দেওয়া আছে, $f(a) = \\sec^{- 1}\\frac{1}{a} + \\sec^{- 1}\\frac{1}{b}$\n$f(a) = \\alpha$ হলে, $\\sec^{- 1}\\frac{1}{a} + \\sec^{- 1}\\frac{1}{b} = \\alpha$\nবা, $\\cos^{- 1}a + \\cos^{- 1}b = \\alpha$\nবা, $\\cos^{- 1}\\left( ab - \\sqrt{\\left( 1 - a^{2} \\right)(1 - b^{2})} \\right) = \\alpha$\nবা, $ab - \\sqrt{\\left( 1 - a^{2} \\right)(1 - b^{2})} = \\cos\\alpha$\nবা, $ab - \\cos\\alpha = \\sqrt{\\left( 1 - a^{2} \\right)(1 - b^{2})}$\nবা, $\\left( ab - \\cos\\alpha \\right)^{2} = \\left( 1 - a^{2} \\right)(1 - b^{2})$ [বর্গ করে]\nবা, $a^{2}b^{2} - 2ab\\cos\\alpha = 1\\cos^{2}\\alpha$\nবা, $a^{2} + b^{2} - 2ab\\cos\\alpha = \\sin^{2}\\alpha$\nবা, $\\sin^{2}\\alpha = a^{2} + b^{2} - 2ab\\cos\\alpha$\nবা, $\\sin\\alpha = \\sqrt{a^{2} + b^{2} - 2ab\\cos\\alpha}$\n$\\therefore$ $\\sin\\alpha = \\sqrt{a^{2} + b^{2} - 2ab\\cos\\alpha}.$ (প্রমাণিত)"
+    }
+   ],
+   "source": "চ. বো. ’১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-cq-0005",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{=}\\mathbf{\\tan}\\mathbf{x}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-07-cq-0005-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $\\tan^{- 1}\\frac{5}{3} = \\frac{\\pi}{2} - \\cos^{- 1}\\frac{5}{\\sqrt{34}}$",
+     "modelAnswer": "বামপক্ষ $= \\tan^{- 1}\\frac{5}{3}$\n$= \\tan^{- 1}\\frac{5}{3} + \\tan^{- 1}\\frac{3}{5} - \\tan^{- 1}\\frac{3}{5}$\n$= \\frac{\\pi}{2} - \\tan^{- 1}\\frac{3}{5}$ [ $\\tan^{- 1}x + \\tan^{- 1}y = \\frac{\\pi}{2}$ যখন $xy = 1$ ]\n[[img:data/media/hsc-hm2/ch07-image4.jpg]]\n$= \\frac{\\pi}{2} - \\cos^{- 1}\\frac{5}{\\sqrt{34}}$\n$=$ ডানপক্ষ\n$\\therefore$ $\\tan^{- 1}\\frac{5}{3} = \\frac{\\pi}{2} - \\cos^{- 1}\\frac{5}{\\sqrt{34}}$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0005-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, $\\tan^{- 1}\\left\\{ \\left( 2 + \\sqrt{3} \\right)f(x) \\right\\} + \\tan^{- 1}\\left\\{ \\left( 2 - \\sqrt{3} \\right) \\right\\}$ $f(x) = \\tan^{- 1}\\left\\{ 2f(2x) \\right\\}.$",
+     "modelAnswer": "দেওয়া আছে, $f(x) = \\tan x$\n$\\therefore f(2x) = \\tan{2x}$\nবামপক্ষ $= \\tan^{- 1}\\left\\{ \\left( 2 + \\sqrt{3} \\right)f(x) \\right\\} + \\tan^{- 1}\\left\\{ \\left( 2 - \\sqrt{3} \\right)f(x) \\right\\}$\n$= \\tan^{- 1}\\left\\{ \\left( 2 + \\sqrt{3} \\right)\\tan x \\right\\} + \\tan^{- 1}\\left\\{ \\left( 2 - \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\sqrt{3} \\right)\\tan x \\right\\}$\n$= \\tan^{- 1}\\frac{(2 + \\sqrt{3} + 2 - \\sqrt{3})\\tan x}{1 - \\left( 2 + \\sqrt{3} \\right)(2 - \\sqrt{3}){t{an}^{2}}x}$\n$= \\tan^{- 1}\\frac{4\\tan x}{1 - (4 - 3){t{an}^{2}}x}$\n$= \\tan^{- 1}\\left\\{ 2 \\times \\frac{2\\tan x}{1 - {t{an}^{2}}x} \\right\\}$\n$= \\tan^{- 1}\\left( 2\\tan{2x} \\right)$\n$= \\tan^{- 1}\\left\\{ 2f(2x) \\right\\}$\n$=$ ডানপক্ষ\n$\\therefore$ $\\tan^{- 1}\\left\\{ \\left( 2 + \\sqrt{3} \\right)f(x) \\right\\} + \\tan^{- 1}\\left\\{ \\left( 2 - \\sqrt{3} \\right)f(x) \\right\\} = \\tan^{- 1}\\left\\{ 2f(2x) \\right\\}$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0005-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "সমাধান কর : $f\\left( \\frac{\\pi}{2} - 2x \\right) = \\cos x + \\sin x$",
+     "modelAnswer": "দেওয়া আছে, $f(2x) = \\tan{2x}$\n$\\therefore$ $f\\left( \\frac{\\pi}{2} - 2x \\right) = \\tan\\left( \\frac{\\pi}{2} - 2x \\right) = \\cot{2x}$\nএখানে, $f\\left( \\frac{\\pi}{2} - 2x \\right) = \\cos x + \\sin x$\nবা, $\\cot{2x} = \\cos x + \\sin x$\nবা, $\\frac{\\cos{2x}}{\\sin{2x}} = \\cos x + \\sin x$\nবা, $\\cos{2x} = \\sin{2x}(\\cos x + \\sin x)$\nবা, $\\left( {c{os}^{2}}x + \\sin^{2}x \\right) - 2\\cos x\\sin x\\left( \\cos x + \\sin x \\right) = 0$\nবা, $\\left( \\cos x + \\sin x \\right)\\left( \\cos x - \\sin x - 2\\cos x\\sin x \\right) = 0$\nহয়, $\\cos x + \\sin x = 0$\nবা, $1 + \\tan x = 0$ [$\\cos x$ দ্বারা ভাগ করে]\nবা, $\\tan x = - 1$\nবা, $\\tan x = \\tan\\left( - \\frac{\\pi}{4} \\right)$\n$\\therefore$ $x = n\\pi - \\frac{\\pi}{4},$ যেখানে, $n \\in \\mathbb{Z}$\nঅথবা, $\\cos x - \\sin x - 2\\cos x\\sin x = 0$\nবা, $\\cos x - \\sin x = 2\\cos x\\sin x$\nবা, $\\cos x - \\sin x = \\sin{2x}$\nবা, $\\cos^{2}x + \\sin^{2}x = \\sin^{2}{2x}$ [বর্গ করে]\nবা, $\\cos^{2}x + \\sin^{2}x - 2\\cos x\\sin x = \\sin^{2}{2x}$\nবা, $1 - \\sin{2x} = \\sin^{2}{2x}$\nবা, $\\sin^{2}{2x} + \\sin{2x} - 1 = 0$\nবা, $\\sin{2x} = \\frac{- 1 \\pm \\sqrt{1 + 4}}{2} = \\frac{1}{2}( - 1 \\pm \\sqrt{5})$\nঅর্থাৎ $\\sin{2x} = \\frac{1}{2}( - 1 \\pm \\sqrt{5})$ কারণ সাইন অনুপাতের মান $- 1$ অপেক্ষা ক্ষদ্রতর হতে পারে না।\nধরি, $\\sin\\alpha = \\frac{1}{2}( - 1 - \\sqrt{5})$\nবা, $\\alpha = \\sin^{- 1}\\left\\{ \\frac{1}{2}( - 1 - \\sqrt{5}) \\right\\}$\nতাহলে, $\\sin{2x} = \\sin\\alpha$\n$\\therefore$ $2x = n\\pi + {( - 1)}^{n}.\\frac{1}{2}\\alpha$ যেখানে\nবা, $x = \\frac{1}{2}n\\pi + {( - 1)}^{n}.\\frac{1}{2}\\alpha$\nনির্ণেয় সমাধান : $x = \\frac{1}{2}n\\pi - \\frac{\\pi}{4},\\frac{1}{2}n\\pi + {( - 1)}^{n}.\\frac{1}{2}\\alpha.$\nযেখানে $\\alpha = \\sin^{- 1}\\left\\{ \\frac{1}{2}( - 1 - \\sqrt{5}) \\right\\}$"
+    }
+   ],
+   "source": "সি. বো. ’১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-cq-0006",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১ : $\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{=}\\sqrt{\\mathbf{2}}\\mathbf{x}^{\\mathbf{2}}\\mathbf{- 3x +}\\sqrt{\\mathbf{2}}$\nদৃশ্যকল্প-২ : $\\mathbf{A = 2}\\mathbf{\\sin}^{\\mathbf{- 1}}\\frac{\\mathbf{1}}{\\mathbf{3}}\\mathbf{+}\\mathbf{\\cos}^{\\mathbf{- 1}}\\sqrt{\\frac{\\mathbf{2}}{\\mathbf{3}}}\\mathbf{.}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-07-cq-0006-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\sec^{2}\\left( \\cot^{- 1}3 \\right) + {cosec}^{2}\\left( \\tan^{- 1}2 \\right)$ এর মান নির্ণয় কর।",
+     "modelAnswer": "$\\sec^{2}\\left( \\cot^{- 1}3 \\right) + {cosec}^{2}\\left( \\tan^{- 1}2 \\right)$\n$= \\left\\{ 1 + \\tan^{2}\\left( \\cot^{- 1}3 \\right) \\right\\} + \\{ 1 + \\cot^{2}\\left( \\tan^{- 1}2 \\right)$\n$= 1 + \\tan^{2}\\left( \\tan^{- 1}\\frac{1}{3} \\right) + 1 + \\cot^{2}\\left( \\cot^{- 1}\\frac{1}{2} \\right)$\n$= 2 + \\left\\{ \\tan\\left( \\tan^{- 1}\\frac{1}{3} \\right) \\right\\}^{2} + \\left\\{ \\cot^{- 1}\\left( \\cot^{- 1}\\frac{1}{2} \\right) \\right\\}^{2}$ $= 2 + \\left( \\frac{1}{3} \\right)^{2} + \\left( \\frac{1}{2} \\right)^{2}$\n$= 2 + \\frac{1}{9} + \\frac{1}{4}$\n$= \\frac{72 + 4 + 9}{36} = \\frac{85}{36}$\nনির্ণেয় মান : $\\frac{85}{36}$"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0006-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-১ হতে সমাধান কর : $f\\left( \\sin\\theta \\right) = 0$",
+     "modelAnswer": "দেওয়া আছে, $f(x) = \\sqrt{2}x^{2} - 3x + \\sqrt{2}$\n$\\therefore f\\left( \\sin\\theta \\right) = \\sqrt{2}\\sin^{2}\\theta - 3\\sin\\theta + \\sqrt{2}$\nএখানে, $f\\left( \\sin\\theta \\right) = 0$\nবা, $\\sqrt{2}\\sin^{2}\\theta - 3\\sin\\theta + \\sqrt{2} = 0$\nবা, $\\sqrt{2}\\sin^{2}\\theta - 2\\sin\\theta - \\sin\\theta + \\sqrt{2} = 0$\nবা, $\\sqrt{2}\\sin\\theta\\left( \\sin\\theta - \\sqrt{2} \\right) - 1\\left( \\sin\\theta - \\sqrt{2} \\right) = 0$\nবা, $\\left( \\sin\\theta - \\sqrt{2} \\right)\\left( \\sqrt{2}\\sin\\theta - 1 \\right) = 0$\nবা, $\\sqrt{2}\\sin\\theta - 1 = 0$ [ ⸪ $\\left( \\sin\\theta - \\sqrt{2} \\right) \\neq 0$ ]\nবা, $\\sin\\theta = \\frac{1}{\\sqrt{2}} = \\sin\\theta\\frac{\\pi}{4}$\n$\\therefore$ $\\theta = n\\pi + {( - 1)}^{n}\\frac{\\pi}{4}$ যেখানে $n \\in \\mathbb{Z}$\nনির্ণেয় সমাধান, $\\theta = n\\pi + {( - 1)}^{n}\\frac{\\pi}{4}$ যেখানে $n \\in \\mathbb{Z}$"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0006-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-২ হতে প্রমাণ কর যে, $A = \\tan^{- 1}\\frac{5}{\\sqrt{2}}$",
+     "modelAnswer": "দেওয়া আছে, $A = 2\\sin^{- 1}\\frac{1}{3} + \\cos^{- 1}\\sqrt{\\frac{2}{3}}$\n$= 2\\tan^{- 1}\\frac{1}{2\\sqrt{2}} + \\tan^{- 1}\\frac{1}{\\sqrt{2}}$\n$= 2\\tan^{- 1}\\frac{2 \\times \\frac{1}{2\\sqrt{2}}}{1 - \\frac{1}{8}} + \\tan^{- 1}\\frac{1}{\\sqrt{2}}$\n$= 2\\tan^{- 1}\\left( \\frac{1}{\\sqrt{2}} \\times \\frac{8}{7} \\right) + \\tan^{- 1}\\frac{1}{\\sqrt{2}}$\n$= 2\\tan^{- 1}\\frac{4\\sqrt{2}}{7} + \\tan^{- 1}\\frac{1}{\\sqrt{2}}$\n$= 2\\tan^{- 1}\\frac{\\frac{4\\sqrt{2}}{7} + \\frac{1}{\\sqrt{2}}}{1 - \\frac{4\\sqrt{2}}{7} + \\frac{1}{\\sqrt{2}}} = \\tan^{- 1}\\frac{15}{3\\sqrt{2}} = \\tan^{- 1}\\frac{5}{\\sqrt{2}}$\n$\\therefore$ $A = \\tan^{- 1}\\frac{5}{\\sqrt{2}}$ (প্রমাণিত)"
+    }
+   ],
+   "source": "ব. বো. ’১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-cq-0007",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১ :\nদৃশ্যকল্প-২ : $\\mathbf{g}\\left( \\mathbf{x} \\right)\\mathbf{=}\\mathbf{\\cot}\\mathbf{x}$",
+    "images": [
+     "data/media/hsc-hm2/ch07-image5.jpg"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-07-cq-0007-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\tan^{- 1}4$ ও $\\tan^{- 1}\\frac{5}{3}$ এর সমষ্টি নির্ণয় কর।",
+     "modelAnswer": "$\\tan^{- 1}4$ ও $\\tan^{- 1}\\frac{5}{3}$ এর সমষ্টি $\\tan^{- 1}4 + \\tan^{- 1}\\frac{5}{3}$\n$= \\pi + \\tan^{- 1}\\left( \\frac{12 + 5}{3 - 20} \\right)$\n$= \\pi + \\tan^{- 1}\\frac{4 + \\frac{5}{3}}{1 - 4.\\frac{5}{3}}$ $\\lbrack xy > 1\\rbrack$\n$= \\pi + \\tan^{- 1}\\left( \\frac{17}{- 17} \\right)$\n$= \\pi - \\tan^{- 1}(1) = \\pi - \\frac{\\pi}{4} = \\frac{3\\pi}{4}$\nনির্ণেয় মান : $\\frac{3\\pi}{4}$"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0007-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-১ এর আলোকে প্রমাণ কর যে,\n$\\frac{1}{2}\\varnothing + \\sin^{- 1}\\frac{3}{5} = \\cot^{- 1}2 + \\cot^{- 1}\\frac{29}{28}$",
+     "modelAnswer": "বামপক্ষ $= \\frac{1}{2}\\varnothing + \\sin^{- 1}\\frac{3}{5}$\n$= \\frac{1}{2}\\cos^{- 1}\\frac{5}{13} + \\sin^{- 1}\\frac{3}{5}$\n$= \\frac{1}{2}\\cos^{- 1}\\frac{1 - \\left( \\frac{2}{3} \\right)^{2}}{1 + \\left( \\frac{2}{3} \\right)^{2}} + \\sin^{- 1}\\frac{3}{5}$\n$= \\frac{1}{2}.2\\tan^{- 1}\\frac{2}{3} + \\sin^{- 1}\\frac{3}{5}$\n$= \\tan^{- 1}\\frac{2}{3} + \\tan^{- 1}\\frac{3}{4}$\n$= \\tan^{- 1}\\frac{\\frac{2}{3} + \\frac{3}{4}}{1 - \\frac{2}{3}.\\frac{3}{4}}$\n$=$ $\\tan^{- 1}\\frac{\\frac{8 + 9}{12}}{1 - \\frac{1}{2}}$\n$=$ $\\tan^{- 1}\\frac{\\frac{17}{12}}{\\frac{1}{2}}$\n$=$ $\\tan^{- 1}\\frac{17}{6} - \\tan^{- 1}\\frac{1}{2} + \\tan^{- 1}\\frac{1}{2}$\n$= \\tan^{- 1}\\frac{\\frac{17}{6} - \\frac{1}{2}}{1 + \\frac{17}{6}.\\frac{1}{2}} + \\tan^{- 1}\\frac{1}{2}$\n$\\sin^{- 1}\\frac{3}{5} = \\tan^{- 1}\\frac{3}{4}$\n$= \\tan^{- 1}\\frac{\\frac{17 - 3}{6}}{1 + \\frac{17}{12}} + \\tan^{- 1}\\frac{1}{2}$\n$= \\tan^{- 1}\\left( \\frac{14}{6} \\times \\frac{12}{19} \\right) + \\tan^{- 1}\\frac{1}{2}$\n$= \\cot^{- 1}\\frac{29}{28} + \\cot^{- 1}2$\n$= \\cot^{- 1}2 + \\cot^{- 1}\\frac{29}{28} =$ ডানপক্ষ\n$\\therefore$ $\\frac{1}{2}\\varnothing + \\sin^{- 1}\\frac{3}{5} = \\cot^{- 1}2 + \\cot^{- 1}\\frac{29}{28}$ (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0007-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "সমাধান কর : $g\\left( \\frac{\\pi}{2} - \\theta \\right).g\\left( \\frac{3\\pi}{2} - 2\\theta \\right) = 1,\\ 0 \\leq \\theta \\leq \\pi$",
+     "modelAnswer": "দেওয়া আছে, $g(x) = \\cot x$\nএবং $g\\left( \\frac{\\pi}{2} - \\theta \\right).g\\left( \\frac{3\\pi}{2} - 2\\theta \\right) = 1$\nবা, $\\cot^{- 1}\\left( \\frac{\\pi}{2} - \\theta \\right).\\cot^{- 1}\\left( \\frac{3\\pi}{2} - 2\\theta \\right) = 1$\nবা, $\\tan\\theta.\\tan{2\\theta} = 1$\nবা, $\\tan\\theta.\\frac{2\\tan\\theta}{1 - \\tan^{2}\\theta} = 1$\nবা, $2\\tan^{2}\\theta - 1 - \\tan^{2}\\theta$\nবা, $3\\tan^{2}\\theta = 1$\nবা, $\\tan^{2}\\theta = \\frac{1}{3}$\nবা, $\\tan\\theta = \\pm \\frac{1}{\\sqrt{3}}$\nবা, $\\tan\\theta = \\tan\\left( \\pm \\frac{\\pi}{6} \\right)$\nবা, $\\theta = n\\pi \\pm \\frac{\\pi}{6},n \\in \\mathbb{Z}$\nবা, $n = 0$ হলে, $\\theta = \\pm \\frac{\\pi}{6}$\n$n = 1$ হলে, $\\theta = \\pm \\frac{\\pi}{6} = \\frac{7\\pi}{6},\\frac{5\\pi}{6}$\n$0 \\leq \\theta \\leq \\pi$ ব্যবধিতে নির্ণেয় সমাধান : $\\theta = \\frac{\\pi}{6},\\ \\frac{5\\pi}{6}.$"
+    }
+   ],
+   "source": "দি. বো. ১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-cq-0008",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১ : $\\mathbf{\\sin}^{\\mathbf{- 1}}\\left( \\frac{\\mathbf{4}}{\\mathbf{3}} \\right)\\mathbf{+}\\mathbf{\\cos}^{\\mathbf{- 1}}\\left( \\frac{\\mathbf{2}}{\\sqrt{\\mathbf{5}}} \\right)\\mathbf{-}\\mathbf{\\cot}^{\\mathbf{- 1}}\\left( \\frac{\\mathbf{2}}{\\mathbf{11}} \\right)$\nদৃশ্যকল্প-২ : $\\mathbf{4}\\left( \\mathbf{\\sin}^{\\mathbf{2}}\\mathbf{\\theta}\\mathbf{+}\\mathbf{\\cos}\\mathbf{\\theta} \\right)\\mathbf{= 5,\\  - 2\\pi}\\mathbf{<}\\theta < 2\\mathbf{\\pi}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-07-cq-0008-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, $2\\sin^{- 1}x = \\sin^{- 1}\\left( 2x\\sqrt{1 - x^{2}} \\right)$",
+     "modelAnswer": "মনে করি, $\\sin^{- 1}x = A$\n$\\therefore$ $\\sin A = x$\nএবং $\\cos{A = \\sqrt{1 - \\sin^{2}A}} = \\sqrt{1 - x^{2}}$\nএখন, $\\sin{2A} = 2\\sin A\\cos A = 2x\\sqrt{1 - x^{2}}$\nবা, $2A = \\sin^{- 1}\\left( 2x\\sqrt{1 - x^{2}} \\right)$\n[[img:data/media/hsc-hm2/ch07-image6.jpg]]\n$\\therefore$ $2\\sin^{- 1}x = \\sin^{- 1}\\left( 2x\\sqrt{1 - x^{2}} \\right)$ (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0008-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-১ এর মান নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত রাশি $\\sin^{- 1}\\left( \\frac{4}{3} \\right) + \\cos^{- 1}\\left( \\frac{2}{\\sqrt{5}} \\right) - \\cot^{- 1}\\left( \\frac{2}{11} \\right)$\n$= \\tan^{- 1}\\left( \\frac{4}{3} \\right) + \\tan^{- 1}\\left( \\frac{1}{2} \\right) - \\cot^{- 1}\\left( \\frac{2}{11} \\right)$\n$= \\tan^{- 1}\\left( \\frac{\\frac{4}{3} + \\frac{1}{2}}{1 - \\frac{4}{3}.\\frac{1}{2}} \\right) - \\cot^{- 1}\\left( \\frac{2}{11} \\right)$\n$= \\tan^{- 1}\\left( \\frac{\\frac{8 + 3}{6}}{1 - \\frac{2}{3}} \\right) - \\cot^{- 1}\\left( \\frac{2}{11} \\right)$\n$= \\tan^{- 1}\\left( \\frac{\\frac{11}{6}}{\\frac{1}{3}} \\right) - \\cot^{- 1}\\left( \\frac{2}{11} \\right)$\n$= \\tan^{- 1}\\frac{11}{2} - \\cot^{- 1}\\left( \\frac{2}{11} \\right)$\n$= \\tan^{- 1}\\left( \\frac{11}{2} \\right) - \\tan^{- 1}\\left( \\frac{11}{2} \\right) = 0$\nনির্ণেয় মান: $0$"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0008-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-২ এ বর্ণিত সমীকরণটি সমাধান কর।",
+     "modelAnswer": "প্রদত্ত সমীকরণ, $4\\left( \\sin^{2}\\theta + \\cos\\theta \\right) = 5$\nবা, $4\\sin^{2}\\theta + 4\\cos\\theta - 5 = 0$\nবা, $4\\left( 1 - \\cos^{2}\\theta \\right) + 4\\cos\\theta - 5 = 0$\nবা, $4 - 4\\cos^{2}\\theta + 4\\cos\\theta - 5 = 0$\nবা, $- 4\\cos^{2}\\theta + 4\\cos\\theta - 1 = 0$\nবা, $4\\cos^{2}\\theta - 4\\cos\\theta + 1 = 0$\nবা, $\\left( 2\\cos\\theta - 1 \\right)^{2} = 0$\nবা, $2\\cos\\theta - 1 = 0$\nবা, $\\cos\\theta = \\frac{1}{2}$\nবা, $\\cos\\theta = \\cos\\frac{\\pi}{3}$\n$\\therefore$ $\\theta = 2n\\pi \\pm \\frac{\\pi}{3};$ যখন $n$ -এর মান শূন্য বা অন্য যে কোনো পূর্ণ সংখ্যা।\nযখন $n = 0,$ তখন, $\\theta = \\pm \\frac{\\pi}{3}$\nযখন $n = 1,$ তখন, $\\theta = \\pm \\frac{5\\pi}{3},\\frac{7\\pi}{3}$\nযখন $n = - 1,$ তখন, $\\theta = - \\frac{5\\pi}{3}, - \\frac{7\\pi}{3}$\n$\\therefore$ নির্দিস্ট ব্যবধিতে $\\theta$ -এর মান সমূহ : $\\pm \\frac{\\pi}{3},\\  \\pm \\frac{5\\pi}{3}$\nনির্ণেয় সমাধান : $\\theta = \\pm \\frac{\\pi}{3},\\  \\pm \\frac{5\\pi}{3}$"
+    }
+   ],
+   "source": "ঢা. বো., য. বো., সি. বো., দি. বো. ’১৮",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-cq-0009",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১ :\nদৃশ্যকল্প-২ : $\\mathbf{1 +}\\mathbf{\\sin}^{\\mathbf{2}}\\mathbf{x}\\mathbf{- 2}\\mathbf{\\cos}^{\\mathbf{2}}\\mathbf{x}\\mathbf{+ 3}\\mathbf{\\cos}\\mathbf{x}\\mathbf{= 3 -}\\mathbf{\\cos}^{\\mathbf{2}}\\mathbf{x}$",
+    "images": [
+     "data/media/hsc-hm2/ch07-image7.jpg"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-07-cq-0009-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, $\\sin^{- 1}x + \\cos^{- 1}x = \\frac{\\pi}{2}.$",
+     "modelAnswer": "মনে করি, $\\sin^{- 1}x = \\theta$\n$\\therefore\\ \\sin\\theta = x$\nএখন, $\\cos\\left( \\frac{\\pi}{2} - \\theta \\right) = \\sin\\theta$\nবা, $\\cos\\left( \\frac{\\pi}{2} - \\theta \\right) = x$\nবা, $\\cos^{- 1}x = \\frac{\\pi}{2} = \\theta$\nবা, $\\theta + \\cos^{- 1}x = \\frac{\\pi}{2}$\n$\\therefore\\sin^{- 1}x + \\cos^{- 1}x = \\frac{\\pi}{2}$ (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0009-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, $\\sin^{2}\\left( \\cos^{- 1}\\frac{1}{2} \\right) - \\cos^{2}\\left( \\sin^{- 1}\\frac{1}{\\sqrt{x}} \\right) = \\frac{2}{9},$ যেখানে $AB = 2,\\ y = \\sqrt{5}$",
+     "modelAnswer": "দেওয়া আছে, $AB = 2,\\ y = \\sqrt{5}$\nতাহলে, $x^{2} = 2^{2} + \\left( \\sqrt{5} \\right)^{2} = 4 + 5 = 9$ $\\therefore x = 3$\nবামপক্ষ $= \\sin^{2}\\left( \\cos^{- 1}\\frac{1}{x} \\right) - \\cos^{2}\\left( \\sin^{- 1}\\frac{1}{\\sqrt{x}} \\right)$\n$= \\sin^{2}\\left( \\cos^{- 1}\\frac{1}{3} \\right) - \\cos^{2}\\left( \\sin^{- 1}\\frac{1}{\\sqrt{3}} \\right)$\n$= 1 - \\cos^{2}\\left( \\cos^{- 1}\\frac{1}{3} \\right) - \\left\\{ 1 - \\sin^{2}\\left( \\sin^{- 1}\\frac{1}{\\sqrt{3}} \\right) \\right\\}$\n$= 1 - \\left\\{ \\cos^{2}\\left( \\cos^{- 1}\\frac{1}{3} \\right) \\right\\}^{2} - 1 + \\left\\{ \\sin^{2}\\left( \\sin^{- 1}\\frac{1}{\\sqrt{3}} \\right) \\right\\}^{2}$\n$= - \\left( \\frac{1}{3} \\right)^{2} + \\left( \\frac{1}{\\sqrt{3}} \\right)^{2} = \\frac{1}{9} + \\frac{1}{3} = \\frac{- 1 + 3}{9} = \\frac{2}{9} =$ ডানপক্ষ\n$\\therefore$ $\\sin^{2}\\left( \\cos^{- 1}\\frac{1}{x} \\right) - \\cos^{2}\\left( \\sin^{- 1}\\frac{1}{\\sqrt{x}} \\right) = \\frac{2}{9}$ (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0009-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-২ এ বর্ণিত সমীকরণটির সাধারণ সমাধান নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত সমীকরণ, $1 + \\sin^{2}x - 2\\cos^{2}x + 3\\cos x = 3 - \\cos^{2}x$\nবা, $1 + 1 - \\cos^{2}x - 2\\cos^{2}x + 3\\cos x - 3 + \\cos^{2}x = 0$\nবা, $- 2\\cos^{2}x + 3\\cos x - 1 = 0$\nবা, $2\\cos^{2}x - 3\\cos x + 1 = 0$\nবা, $2\\cos^{2}x - 2\\cos x - \\cos x + 1 = 0$\nবা, $2\\cos x\\left( \\cos x - 1 \\right) - 1\\left( \\cos x - 1 \\right) = 0$\nবা, $\\left( \\cos x - 1 \\right)\\left( 2\\cos x - 1 \\right) = 0$\nহয়, $\\cos x - 1 = 0$ অথবা, $2\\cos x - 1 = 0$\nবা, $\\cos x = 1$ বা, $2\\cos x = 1$\n$\\therefore x = 2n\\pi$ যেখানে $n \\in \\mathbb{Z}$ বা, $\\cos x = \\frac{1}{2}$\nবা, $\\cos x = \\cos\\frac{\\pi}{3}$\n$x = 2n\\pi \\pm \\frac{\\pi}{3}$ যেখানে $n \\in \\mathbb{Z}$\nনির্ণেয় সাধারণ সমাধান : $x = 2n\\pi,\\ 2n\\pi \\pm \\frac{\\pi}{3}$ যেখানে $n \\in \\mathbb{Z}$"
+    }
+   ],
+   "source": "রা. বো., কু. বো., চ. বো., ব. বো. ’১৮",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-cq-0010",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১ : $\\mathbf{\\sec}^{\\mathbf{- 1}}\\frac{\\mathbf{5}}{\\mathbf{3}}\\mathbf{+}\\mathbf{\\cot}^{\\mathbf{- 1}}\\frac{\\mathbf{11}}{\\mathbf{3}}\\mathbf{+}\\mathbf{\\sin}^{\\mathbf{- 1}}\\frac{\\mathbf{16}}{\\mathbf{65}}$\nদৃশ্যকল্প-২ : $\\sqrt{\\mathbf{3}}\\mathbf{\\sin}\\mathbf{\\theta}\\mathbf{= 2 +}\\mathbf{\\cos}\\mathbf{\\theta}\\mathbf{.}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-07-cq-0010-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $2\\tan^{- 1}x = \\sin^{- 1}\\frac{2x}{1 + x^{2}}$",
+     "modelAnswer": "ধরি, $\\tan^{- 1}x = \\theta$\nবা, $\\tan\\theta = x$\nএখন, $\\sin{2\\theta} = \\frac{2\\tan\\theta}{1 + \\tan^{2}x}$\nবা, $\\sin{2\\theta} = \\frac{2x}{1 + x^{2}}$\nবা, $2\\theta = \\sin^{- 1}\\frac{2x}{1 + x^{2}}$\n$\\therefore 2\\tan^{- 1}x = \\sin^{- 1}\\frac{2x}{1 + x^{2}}$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0010-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, দৃশ্যকল্প-১ এর মান $\\frac{\\pi}{2}$",
+     "modelAnswer": "দৃশ্যকল্প-১ এর রাশি $= \\sec^{- 1}\\frac{5}{3} + \\cot^{- 1}\\frac{11}{3} + \\sin^{- 1}\\frac{16}{65}$\n$= \\tan^{- 1}\\frac{4}{3} + \\tan^{- 1}\\frac{5}{12} + \\tan^{- 1}\\frac{16}{63}$ (পাশে্ও চিত্র হতে]\n$= \\tan^{- 1}\\frac{\\frac{4}{3} + \\frac{5}{12}}{1 - \\frac{4}{3}.\\frac{5}{12}} + \\tan^{- 1}\\frac{16}{63}$\n$\\sec^{- 1}\\frac{5}{3} = \\tan^{- 1}\\frac{4}{3}$\n$= \\tan^{- 1}\\frac{\\frac{48 + 15}{36}}{\\frac{36 - 20}{36}} + \\tan^{- 1}\\frac{16}{63}$\n$= \\tan^{- 1}\\frac{63}{16} + \\tan^{- 1}\\frac{16}{63}$\n$= \\tan^{- 1}\\frac{\\frac{63}{16} + \\frac{16}{63}}{1 - \\frac{63}{16}.\\frac{16}{63}}$\n$= \\tan^{- 1}\\frac{\\frac{63}{16} + \\frac{16}{63}}{1 - 1} = \\tan^{- 1}\\frac{\\frac{63}{16} + \\frac{16}{63}}{0}$\n$\\sec^{- 1}\\frac{16}{65} = \\tan^{- 1}\\frac{16}{63}$\n$= \\tan^{- 1}\\infty = \\tan^{- 1}{\\tan\\frac{\\pi}{2}} = \\frac{\\pi}{2}$\n$\\therefore$ $\\sec^{- 1}\\frac{5}{3} + \\cot^{- 1}\\frac{11}{3} + \\sin^{- 1}\\frac{16}{65} = \\frac{\\pi}{2}$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0010-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-২ এর সমাধান কর যখন $- 2\\pi < \\theta < 2\\pi$",
+     "modelAnswer": "দৃশ্যকল্প-২ এ প্রদত্ত সমীকরণ,\n$\\sqrt{3}\\sin\\theta = 2 + \\cos\\theta$\nবা, $\\sqrt{3}\\sin\\theta - \\cos\\theta = 2$\nবা, $\\frac{\\sqrt{3}}{2}\\sin\\theta - \\frac{1}{2}\\cos\\theta = 1$\nবা, $\\sin\\theta.\\cos\\frac{\\pi}{6} - \\cos\\theta.\\sin\\frac{\\pi}{6} = 1$\nবা, $\\sin\\left( \\theta - \\frac{\\pi}{6} \\right) = 1$\nবা, $\\theta - \\frac{\\pi}{6} = (4n + 1)\\frac{\\pi}{2}$ যেখানে $n \\in \\mathbb{Z}$\nবা, $\\theta = (4n + 1)\\frac{\\pi}{2} + \\frac{\\pi}{6}$\n$n = 0$ হলে, $\\theta = \\frac{\\pi}{2} + \\frac{\\pi}{6} = \\frac{2\\pi}{3}$\n$n = 1$ হলে, $\\theta = \\frac{5\\pi}{2} + \\frac{\\pi}{6} = \\frac{8\\pi}{3}$\n$n = - 1$ হলে, $\\theta = \\frac{3\\pi}{2} + \\frac{\\pi}{6} = \\frac{4\\pi}{3}$\n$n = - 2$ হলে, $\\theta = \\frac{7\\pi}{2} + \\frac{\\pi}{6} = \\frac{10\\pi}{3}$\n$- 2\\pi < \\theta < 2\\pi$ সীমার মধ্যে, $\\theta = - \\frac{4\\pi}{3},\\ \\frac{2\\pi}{3}$\nনির্ণেয় সমাধান : $\\theta = - \\frac{4\\pi}{3},\\ \\frac{2\\pi}{3}$\nসৃজনশীল-২য় পর্ব"
+    }
+   ],
+   "source": "ঢা. বো. ’১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-cq-0011",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{P =}\\frac{\\mathbf{x}}{\\mathbf{y}}\\mathbf{,\\ Q =}\\mathbf{\\tan}^{\\mathbf{- 1}}\\mathbf{x}$ এবং $\\mathbf{R =}\\mathbf{\\tan}^{\\mathbf{- 1}}\\mathbf{x}^{\\mathbf{3}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-07-cq-0011-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\sin{\\cot^{- 1}\\frac{\\sqrt{3}}{2}}$ এর মান নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত রাশি $= \\sin{\\cot^{- 1}\\frac{\\sqrt{3}}{2}}$\n$= \\sin{\\sin^{- 1}\\frac{2}{\\sqrt{7}}}$\n$= \\frac{2}{\\sqrt{7}}$\nনির্ণেয় মান : $\\frac{2}{\\sqrt{7}}$"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0011-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $\\sin{\\cos^{- 1}{\\tan{\\sec^{- 1}P}}} = \\frac{\\sqrt{2y^{2} - x^{2}}}{y}$",
+     "modelAnswer": "দেওয়া আছে, $P = \\frac{x}{y}$\nবামপক্ষ $= \\sin{\\cos^{- 1}{\\tan{\\sec^{- 1}P}}}$\n$= \\sin{\\cos^{- 1}{\\tan{\\sec^{- 1}\\frac{x}{y}}}}$\n$= \\sin{\\cos^{- 1}{\\tan{\\tan^{- 1}\\frac{\\sqrt{x^{2} - y^{2}}}{y}}}}$\n$= \\sin{\\cos^{- 1}\\frac{\\sqrt{x^{2} - y^{2}}}{y}}$\n$= \\sin{\\sin^{- 1}\\frac{\\sqrt{{2y}^{2} - x^{2}}}{y}}$\n$= \\frac{\\sqrt{{2y}^{2} - x^{2}}}{y}$\n$=$ ডানপক্ষ\n$\\therefore$ $\\sin{\\cos^{- 1}{\\tan{\\sec^{- 1}P}}} = \\frac{\\sqrt{2y^{2} - x^{2}}}{y}$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0011-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\tan{2Q} = 2\\tan(Q + R)$ এর সত্যতা নিরূপন কর।",
+     "modelAnswer": "দেওয়া আছে, $Q = \\tan^{- 1}x$ এবং $R = \\tan^{- 1}x^{3}$\nবামপক্ষ $= \\tan{2Q}$\n$= \\tan 2\\tan^{- 1}x$\n$= \\tan 2\\tan^{- 1}\\frac{2x}{1 - x^{2}} = \\frac{2x}{1 - x^{2}}$\nডানপক্ষ $= \\tan{(Q + R)}$\n$= 2\\tan\\left( \\tan^{- 1}x + \\tan^{- 1}x^{3} \\right)$\n$= 2\\tan{\\tan^{- 1}\\frac{x + x^{3}}{1 - x.x^{3}}}$\n$= 2\\frac{x + x^{3}}{1 - x^{4}} = 2.\\frac{x(1 + x^{2})}{\\left( 1 + x^{2} \\right)((1 - x^{2})} = \\frac{2x}{1 - x^{2}}$\n$\\therefore$ $\\tan{2Q} = 2\\tan{(Q + R)}$ সম্পর্কটি সঠিক।"
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন-১",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-cq-0012",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{\\cos}^{\\mathbf{- 1}}\\frac{\\mathbf{x}}{\\mathbf{a}}\\mathbf{+}\\mathbf{\\cos}^{\\mathbf{- 1}}\\frac{\\mathbf{y}}{\\mathbf{b}}\\mathbf{= \\theta}$ এবং $\\mathbf{P =}\\mathbf{\\sin}{\\mathbf{\\cot}^{\\mathbf{- 1}}{\\mathbf{\\tan}{\\mathbf{\\cos}^{\\mathbf{- 1}}\\mathbf{x}}}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-07-cq-0012-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\tan^{- 1}1 + \\tan^{- 1}2 + \\tan^{- 1}3$ এর মান নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত রাশি $= \\tan^{- 1}1 + \\tan^{- 1}2 + \\tan^{- 1}3$\n$= \\tan^{- 1}{\\tan\\frac{\\pi}{4}} + + \\tan^{- 1}\\frac{2 + 3}{1 - 2.3}$\n$= \\frac{\\pi}{4} + \\tan^{- 1}\\frac{5}{1 - 6}$\n$= \\frac{\\pi}{4} + \\tan^{- 1}\\frac{5}{1 - 6}$\n$= \\frac{\\pi}{4} + \\tan^{- 1}\\frac{5}{- 5}$\n$= \\frac{\\pi}{4} + \\tan^{- 1}( - 1)$\n$= \\frac{\\pi}{4} + \\tan^{- 1}{\\tan\\frac{3\\pi}{4}}$\n$= \\frac{\\pi}{4} + \\frac{3\\pi}{4} = \\frac{\\pi + 3\\pi}{4} = \\frac{4\\pi}{4} = \\pi$\nনির্ণেয় মান : $\\pi$"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0012-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক অনুসারে দেখাও যে, $\\frac{x^{2}}{a^{2}} + \\frac{2xy}{ab}\\cos\\theta + \\frac{y^{2}}{b^{2}} = \\sin^{2}\\theta$",
+     "modelAnswer": "দেওয়া আছে,\n$\\cos^{- 1}\\left\\{ \\frac{x}{a}.\\frac{y}{b} - \\sqrt{\\left( 1 - \\frac{x^{2}}{a^{2}} \\right)\\left( 1 - \\frac{y^{2}}{b^{2}} \\right)} \\right\\} = \\theta$\nবা, $\\frac{xy}{ab} - \\sqrt{\\left( 1 - \\frac{x^{2}}{a^{2}} \\right)\\left( 1 - \\frac{y^{2}}{b^{2}} \\right)} = \\cos\\theta$\nবা, $- \\sqrt{\\left( 1 - \\frac{x^{2}}{a^{2}} \\right)\\left( 1 - \\frac{y^{2}}{b^{2}} \\right)} = \\cos\\theta - \\frac{xy}{ab}$\nবা, $\\left( 1 - \\frac{x^{2}}{a^{2}} \\right)\\left( 1 - \\frac{y^{2}}{b^{2}} \\right) = \\cos^{2}\\theta - \\frac{xy}{ab}\\cos\\theta + \\frac{x^{2}y^{2}}{a^{2}b^{2}}$ [বর্গ করে]\nবা, $1 - \\frac{x^{2}}{a^{2}} - \\frac{y^{2}}{b^{2}} + \\frac{x^{2}y^{2}}{a^{2}b^{2}} = \\cos^{2}\\theta - 2\\frac{xy}{ab}\\cos\\theta + \\frac{x^{2}y^{2}}{a^{2}b^{2}}$\nবা, $\\frac{x^{2}}{a^{2}} - \\frac{y^{2}}{b^{2}} + \\frac{x^{2}y^{2}}{a^{2}b^{2}} - \\frac{x^{2}y^{2}}{a^{2}b^{2}} + 2\\frac{xy}{ab}\\cos\\theta = \\cos^{2}\\theta - 1$\nবা, $- \\left( \\frac{x^{2}}{a^{2}} - 2\\frac{xy}{ab}\\cos\\theta + \\frac{y^{2}}{b^{2}} \\right) = - \\left( 1 - \\cos^{2}\\theta \\right)$\n$\\therefore$ $\\frac{x^{2}}{a^{2}} - 2\\frac{xy}{ab}\\cos\\theta + \\frac{y^{2}}{b^{2}} = \\sin^{2}\\theta$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0012-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\frac{P}{x} = 1$ সর্ম্পটির সত্যতা যাচাই কর।",
+     "modelAnswer": "দেওয়া আছে, $= \\sin{\\cot^{- 1}{\\tan{\\cos^{- 1}x}}}$\nবামপক্ষ $= \\frac{p}{x}$\n$= \\frac{\\sin{\\cot^{- 1}{\\tan{\\cos^{- 1}x}}}}{x}$\n$= \\frac{\\sin{\\cot^{- 1}{\\tan{\\tan^{- 1}\\frac{\\sqrt{1 - x^{2}}}{x}}}}}{x}$\n$= \\frac{\\sin{\\cot^{- 1}\\frac{\\sqrt{1 - x^{2}}}{x}}}{x}$\n$= \\frac{\\sin{\\sin^{- 1}x}}{x}$\n$= \\frac{x}{x} = 1$ $=$ ডানপক্ষ\n$\\therefore\\frac{P}{x} = 1$ সম্পর্কটি সঠিক।"
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ২",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-cq-0013",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{x =}\\mathbf{\\cos}\\mathbf{\\theta}\\mathbf{-}\\mathbf{\\cos}\\mathbf{7\\theta}\\mathbf{,\\ \\ y =}\\mathbf{\\sin}\\mathbf{4\\theta}$ এবং $\\mathbf{z =}\\mathbf{\\cos}\\mathbf{x}\\mathbf{+}\\sqrt{\\mathbf{3}}\\mathbf{\\sin}\\mathbf{x}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-07-cq-0013-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\sin\\theta = - 1$ হলে $\\theta$ এর মান নির্র্ণয় কর।",
+     "modelAnswer": "এখানে, $\\sin\\theta = - 1$\nবা, $\\sin\\theta = - 1\\sin\\frac{\\pi}{2}$\nবা, $\\sin\\theta = \\sin\\left( - \\frac{\\pi}{2} \\right)$\nবা, $\\theta = m\\pi - ( - 1)^{m}\\frac{\\pi}{2}$ যেখানে = এর মান যেকোনো পূর্ণসংখ্যা $m$ জোড় সংখ্যা অর্থাৎ $m = 2n$ ($n$ একটি পূর্নসংখ্যা) হলে,\n$\\theta = 2m\\pi - {( - 1)}^{2n}\\frac{\\pi}{2}$\nবা, $\\theta = 2m\\pi - \\frac{\\pi}{2}$\nবা, $\\theta = (4n - 1)\\frac{\\pi}{2}$\nঅবার, $m$ বিজোড় সংখ্যা অর্থাৎ $m$ ($n$ একটি পূর্ণসংখ্যা) হলে, $\\pi = (2n - 1)\\pi - {( - 1)}^{2n - 1}\\frac{\\pi}{2}$\nবা, $\\theta = 2n\\pi - \\pi + \\frac{\\pi}{2}$\nবা, $\\theta = 2n\\pi - \\frac{\\pi}{2}$\nবা, $\\theta = (4n - 1)\\frac{\\pi}{2}$\nনির্ণেয় মান : $\\theta = (4n - 1)\\frac{\\pi}{2}$ যেখানে $n$ এর মান পূর্ণসংখ্যা।"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0013-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$x = y$ হলে, সমীকরণটির সাধারণ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $x = \\cos\\theta - \\cos{7\\theta}$\nএবং $y = \\sin{4\\theta}$\nএখানে, $x = y$\n$\\cos\\theta - \\cos{7\\theta} = \\sin{4\\theta}$\nবা, $2\\sin\\left( \\frac{\\theta + 7\\theta}{2} \\right)\\sin\\left( \\frac{7\\theta - \\theta}{2} \\right) = \\sin{4\\theta}$\nবা, $2\\sin{4\\theta}\\sin{3\\theta} - \\sin{4\\theta} = 0$\nবা, $\\sin{4\\theta}\\left( 2\\sin 30 - 1 \\right) = 0$\nহয়, $\\sin{4\\theta} = 0$ অথবা, $2\\sin{3\\theta} - 1 = 0$\nবা, $4\\theta = n\\pi;$ যেখানে $n \\in \\mathbb{Z}$ বা, $2\\sin{3\\theta} = 1$\n$\\therefore$ $\\theta = \\frac{n\\pi}{4}$\nবা, $\\sin{3\\theta} = \\frac{1}{2}$\nবা, $\\sin{3\\theta} = \\sin\\frac{\\pi}{6}$\nবা, $3\\theta = n\\pi + {( - 1)}^{n}\\frac{\\pi}{6};$ যেখানে $n \\in \\mathbb{Z}$\n$\\therefore\\theta = \\frac{n\\pi}{3} + {( - 1)}^{n}\\frac{\\pi}{18}$\nনির্ণেয় সমাধান : $\\theta = \\frac{n\\pi}{4},\\ \\frac{n\\pi}{3} + {( - 1)}^{n}\\frac{\\pi}{18}.$"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0013-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "= সমীকরণের একাধিক সমাধান সম্ভব কিনা, যাচাই কর।",
+     "modelAnswer": "দেওয়া আছে, $z = \\cos x + \\sqrt{3}\\sin x$\nএখানে, $z = \\sqrt{2}$\n$\\cos x + \\sqrt{3}\\sin x = \\sqrt{2}$\nবা, $\\frac{1}{2}\\cos x + \\frac{\\sqrt{3}}{2}\\sin x = \\frac{1}{\\sqrt{2}}$\nবা, $\\cos x\\cos\\frac{\\pi}{3} + \\sin x\\sin\\frac{\\pi}{3} = \\frac{1}{\\sqrt{2}}$\nবা, $\\cos\\left( x - \\frac{\\pi}{3} \\right) = \\cos\\frac{\\pi}{4}$\nবা, $x - \\frac{\\pi}{3} = 2n\\pi \\pm \\frac{\\pi}{4};$ যেখানে $n \\in \\mathbb{Z}$\nবা, $x = 2n\\pi \\pm \\frac{\\pi}{4} + \\frac{\\pi}{3}$\nনির্ণেয় সমাধান : $x = 2n\\pi \\pm \\frac{7\\pi}{12},\\ 2n\\pi \\pm \\frac{\\pi}{12}$\n$\\therefore$ সমীকরণটির একাধিক সমাধান সম্বব।"
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ৩",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-cq-0014",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{P =}\\mathbf{\\cos}\\mathbf{x}\\mathbf{+}\\mathbf{\\sin}\\mathbf{x}$ এবং $\\mathbf{Q =}\\mathbf{\\cos}\\mathbf{2x}\\mathbf{+}\\mathbf{\\sin}\\mathbf{2x}\\mathbf{.}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-07-cq-0014-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\cos{3\\theta} = - \\frac{\\sqrt{3}}{2}$ হলে $\\theta$ এর মান নির্ণয় কর।",
+     "modelAnswer": "এখানে, $\\cos{3\\theta} = - \\frac{\\sqrt{3}}{2}$\nবা, $\\cos{3\\theta} = \\cos\\frac{5\\pi}{6}$\nবা, $3\\theta = 2n\\pi \\pm \\frac{5\\pi}{6};$ যেখানে $n \\in \\mathbb{Z}$\n$\\therefore$ $\\theta = \\frac{2n\\pi}{3} \\pm \\frac{5\\pi}{18}$\nনির্ণেয় মান : $\\theta = \\frac{2n\\pi}{3} \\pm \\frac{5\\pi}{18}$ যেখানে $n \\in \\mathbb{Z}$"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0014-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$P = Q$ হলে, সমীকরণটির সাধারণ সমাধান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $P = \\cos x + \\sin x$ এবং $Q = \\cos{2x} + \\sin{2x}$\nএখানে, $P = Q$\nবা, $\\cos x + \\sin x = \\cos{2x} + \\sin{2x}$\nবা, $\\cos x - \\cos{2x} - \\left( \\sin{2x} - \\sin x \\right) = 0$\nবা, $2\\sin\\frac{3x}{2}\\sin\\frac{x}{2} - 2\\cos\\frac{3x}{2}\\sin\\frac{x}{2} = 0$\nবা, $2\\sin\\frac{x}{2}\\left( \\sin\\frac{3x}{2} - \\cos\\frac{3x}{2} \\right) = 0$\nহয়, $2\\sin\\frac{x}{2} = 0$ অথবা, $\\sin\\frac{3x}{2} - \\cos\\frac{3x}{2} = 0$\nবা, $\\sin\\frac{x}{2} = 0$ বা, $\\sin\\frac{3x}{2} = \\cos\\frac{3x}{2}$\nবা, $\\frac{x}{2} = n\\pi;$ যেখানে $n \\in \\mathbb{Z}$\nবা, $\\tan\\frac{3x}{2} = 1 = \\tan\\frac{\\pi}{4}$\n$\\therefore x = 2n\\pi.$\nবা, $\\frac{3x}{2} = n\\pi + \\frac{\\pi}{4},$ যেখানে $n \\in \\mathbb{Z}$\n$\\therefore x = \\frac{2}{3}\\left( n\\pi + \\frac{\\pi}{4} \\right)$\nনির্ণেয় সমাধান : $x = 2n\\pi,\\ \\frac{2}{3}\\left( n\\pi + \\frac{\\pi}{4} \\right).$"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0014-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "যদি $P = \\sqrt{2}$ হয় তাহলে $- \\pi < x < \\pi$ ব্যবধিতে $x$ এর প্রকৃত মান নির্ণয়যোগ্য কিনা, যুক্তি দাও।",
+     "modelAnswer": "দেওয়া আছে, $P = \\cos x + \\sin x$\nএখানে, $P = \\sqrt{2}$\nবা, $\\cos x + \\sin x = \\sqrt{2}$\nবা, $\\sin x.\\frac{1}{\\sqrt{2}} + \\cos x\\frac{1}{\\sqrt{2}} = 1\\left\\lbrack \\sqrt{1^{2 +}1^{2}} = \\sqrt{2} \\right\\rbrack$ দ্বারা ভাগ করে]\nবা, $\\sin x.\\cos\\frac{\\pi}{4} + \\cos x\\sin\\frac{\\pi}{4} = 1$\nবা, $\\sin\\left( x + \\frac{\\pi}{4} \\right) = 1$\nবা, $x + \\frac{\\pi}{4} = (4n + 1)\\frac{\\pi}{2};$ যেখানে $n \\in \\mathbb{Z}$\nবা, $x = 2n\\pi + \\frac{\\pi}{2} - \\frac{\\pi}{4}$\nবা, $x = 2n\\pi + \\frac{\\pi}{4}$\n$\\therefore$ $x = (8n + 1)\\frac{\\pi}{4}$\n$n = 0$ হলে, $x = \\frac{\\pi}{4}$\n$n = 2$ হলে $x = - \\frac{17\\pi}{4}$\n$n = 1$ হলে, $x = \\frac{9\\pi}{4}$\n$n = - 2$ হলে $x = - \\frac{15\\pi}{4}$\n$n = - 1$ হলে, $x = - \\frac{7\\pi}{4}$\n$- \\pi < x < \\pi$ ব্যবধিতে $x = \\frac{\\pi}{4}$\n$\\therefore$ $- \\pi < x < \\pi$ বাভধিতে $x$ এর প্রকৃতমান নির্ণয়যোগ্য।"
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ৪",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-cq-0015",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{P =}\\mathbf{\\sin}\\mathbf{x}\\mathbf{,\\ Q =}\\mathbf{\\sin}\\mathbf{3x}$ এবং $\\mathbf{R =}\\mathbf{\\cos}\\mathbf{x}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-07-cq-0015-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\cos\\theta = - 1$ হলে $\\theta$ সমান কত?",
+     "modelAnswer": "এখানে, $\\cos\\theta = - 1$\nবা, $\\cos\\theta = - \\cos\\theta$\nবা, $\\cos\\theta + \\cos 0 = 0$\nবা, $2\\cos\\frac{\\theta + 0}{2}\\cos\\frac{\\theta - 0}{2} = 0$\nবা, $2\\cos^{2}\\frac{\\theta}{2} = 0$\nবা, $\\cos^{2}\\frac{\\theta}{2} = 0$\nবা, $\\cos\\frac{\\theta}{2} = 0$\nবা, $\\frac{\\theta}{2} = (2n + 1)\\frac{\\pi}{2};$ যেখানে $n \\in \\mathbb{Z}$\n$\\therefore\\theta = (2n + 1)\\pi$\nনির্ণেয় মান : $\\theta = (2n + 1)\\pi;$ যেখানে $n \\in \\mathbb{Z}$"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0015-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$PQ = \\frac{1}{2}$ হলে সাধারণ সমাধান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $P = \\sin x$ এবং $Q = \\sin{3x}$\nএখানে, $PQ = \\frac{1}{2}$\nবা, $\\sin x\\sin{3x} = \\frac{1}{2}$\nবা, $2\\sin{3x}\\sin x = 1$\nবা, $\\cos{2x} - \\cos{4x} = 1$\nবা, $\\cos{2x} - 1 - \\cos{4x} = 0$\nবা, $\\cos{2x} - (1 + \\cos{4x}) = 0$\nবা, $\\cos{2x} - 2\\cos^{2}{2x} = 0$\nবা, $\\cos{2x}(1 - 2\\cos{2x}) = 0$\nহয় $\\cos{2x} = 0$ অথবা, $1 - 2\\cos{2x} = 0$\nবা, $2x = (2x + 1)\\frac{\\pi}{2}$ যেখানে $n \\in \\mathbb{Z}$\nবা, $2\\cos{2x} = 1$\n$\\therefore$ $x = (2x + 1)\\frac{\\pi}{4}$\nবা, $2\\cos{2x} = \\frac{1}{2}$\nবা, $\\cos{2x} = \\cos\\frac{\\pi}{3}$\nবা, $2x = 2n\\pi \\pm \\frac{\\pi}{3};$ যেখানে $n \\in \\mathbb{Z}$\n$\\therefore$ $x = n\\pi \\pm \\frac{\\pi}{6}$\nনির্ণেয় সমাধান : $x = (2x + 1)\\frac{\\pi}{4},\\ n\\pi \\pm \\frac{\\pi}{6}$ যেখানে $n \\in \\mathbb{Z}$"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0015-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\sqrt{3}R + P = 1$ হলে, $- 2\\pi < x < 2\\pi$ ব্যবধিতে\nপ্রকৃত সমাধান পাওয়া যাবে কি-না, যাচাই কর।",
+     "modelAnswer": "দেওয়া আছে, $P = \\sin x$ এবং $R = \\cos x$\nএখানে, $\\sqrt{3}R + P = 1$\n$\\sqrt{3}\\cos x + \\sin x = 1$\nবা, $\\frac{\\sqrt{3}}{2}\\cos x + \\frac{1}{2}\\sin x = \\frac{1}{2}\\ \\lbrack\\sqrt{\\left( \\sqrt{3} \\right)^{2} + 1^{2}} = 2$ দ্বারা ভাগ করে।]\nবা, $\\cos x\\cos\\frac{\\pi}{6} + \\sin x\\sin\\frac{\\pi}{6} = \\cos\\frac{\\pi}{3}$\nবা, $\\cos\\left( x - \\frac{\\pi}{6} \\right) = \\cos\\frac{\\pi}{3}$\nবা, $x - \\frac{\\pi}{6} = 2n\\pi \\pm \\frac{\\pi}{3}$ যেখানে $n \\in \\mathbb{Z}$\nবা, $x = 2n\\pi \\pm \\frac{\\pi}{3} + \\frac{\\pi}{6}$\nবা, $x = 2n\\pi \\pm \\frac{\\pi}{2},\\ 2n\\pi - \\frac{\\pi}{6}$\n$\\therefore x = (4n + 1)\\frac{\\pi}{2},\\ (12n + 1)\\frac{\\pi}{6}$\nযখন $n = 0$ তখন $x = \\frac{\\pi}{2},\\  - \\frac{\\pi}{6}$\nযখন $n = 1$, তখন $x = \\frac{5\\pi}{2},\\ \\frac{11\\pi}{6}$\nযখন $n = - 1$. তখন $x = \\frac{3\\pi}{2},\\  - \\frac{13\\pi}{6}$\nযখন $n = 2$, তখন $x = \\frac{9\\pi}{2},\\ \\frac{23\\pi}{6}$\nযখন $n = - 2$, তখন $x = - \\frac{7\\pi}{2},\\  - \\frac{25\\pi}{6}$\n$- 2\\pi < x < 2\\pi$ ব্যবধিতে $x = \\frac{\\pi}{2},\\  - \\frac{\\pi}{6},\\ \\frac{11\\pi}{6},\\  - \\frac{3\\pi}{2}$\n$\\therefore$ সমাধান : $x = \\frac{\\pi}{2},\\  - \\frac{\\pi}{6},\\ \\frac{11\\pi}{6},\\  - \\frac{3\\pi}{2}$\nঅতএব, $- 2\\pi < x < 2\\pi$ ব্যবধিতে প্রকৃত সমাধান পাওয়া যাবে।"
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ৫",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-cq-0016",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{x =}\\mathbf{\\tan}\\mathbf{\\theta}\\mathbf{,\\ y =}\\mathbf{\\tan}\\mathbf{2\\theta}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-07-cq-0016-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\cos\\theta = \\frac{1}{\\sqrt{2}}$ হলে $n = 1$ এর জন্য $\\theta$ এর মুখ্যমান নির্ণয় কর।",
+     "modelAnswer": "এখানে, $\\cos\\theta = \\frac{1}{\\sqrt{2}}$\nবা, $\\cos\\theta = \\cos\\frac{\\pi}{4}$\nবা, $\\theta = 2n\\pi \\pm \\frac{\\pi}{4}$ যেখানে $n \\in \\mathbb{Z}$\n$n = 0$ হলে $\\theta = \\pm \\frac{\\pi}{4}$\n$\\therefore$ $n = 0$ এর জন্য $\\theta$ এর মুখ্যমান $\\frac{\\pi}{4}$।"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0016-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$x + y + \\sqrt{3}xy = \\sqrt{3}$ সমীকরণ হতে সাধারণ সমাধান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $x = \\tan\\theta$ এবং $y = \\tan{2\\theta}$\nএখানে, $x + y + \\sqrt{3}xy = \\sqrt{3}$\nবা, $\\tan\\theta + \\tan{2\\theta} = \\sqrt{3} - \\sqrt{3}\\tan\\theta\\tan{2\\theta}$\nবা, $\\tan\\theta + \\tan{2\\theta} = \\sqrt{3}(1 - \\tan\\theta\\tan{2\\theta})$\nবা, $\\frac{\\tan\\theta + \\tan{2\\theta}}{1 - \\tan\\theta\\tan{2\\theta}} = \\sqrt{3}$\nবা, $\\tan{(\\theta + 2\\theta)} = \\tan\\frac{\\pi}{3}$\nব $\\tan{3\\theta} = \\tan\\frac{\\pi}{3}$\nবা, $3\\theta = n\\pi + \\frac{\\pi}{3};$ যেখাণে $m \\in \\mathbb{Z}$\n$\\therefore$ $\\theta = \\frac{1}{3}\\left( n\\pi + \\frac{\\pi}{3} \\right)$\nনির্ণেয় সমাধান : $\\theta = \\frac{1}{3}\\left( n\\pi + \\frac{\\pi}{3} \\right)$"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0016-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$xy = 1$ হলে, $\\theta$ এর মান নির্ণয় করা যাবে কিনা, যুক্তি দাও।",
+     "modelAnswer": "দেওয়া আছে, $x = \\tan\\theta$ এবং $y = \\tan{2\\theta}$\nএখানে, $xy = 1$\nবা, $\\tan\\theta\\tan{2\\theta} = 1$\nবা, $\\tan\\theta\\frac{2\\tan{2\\theta}}{1 - \\tan^{2}\\theta} = 1$\nবা, $2\\tan^{2}\\theta = 1 - \\tan^{2}\\theta$\nবা, $2\\tan^{2}\\theta + \\tan^{2}\\theta = 1$\nবা, $3\\tan^{2}\\theta = 1$\nবা, $\\tan^{2}\\theta = \\frac{1}{3}$\nবা, $\\tan\\theta = \\sqrt{\\frac{1}{3}}$\nবা, $\\tan\\theta = \\frac{1}{\\sqrt{3}}$\nবা, $\\tan\\theta = \\pm \\tan\\frac{\\pi}{6}$\nবা, $\\tan\\theta = \\tan\\left( \\pm \\frac{\\pi}{6} \\right)$\nবা, $\\theta = n\\pi + \\left( \\pm \\frac{\\pi}{6} \\right);$ যেখানে, $n \\in \\mathbb{Z}$\n$\\therefore$ $\\theta = n\\pi \\pm \\frac{\\pi}{6}$\n$n = 0$ হলে $\\theta = \\pm \\frac{\\pi}{6}$;\n$n = 1$ হলে $\\theta = \\frac{7\\pi}{6},\\ \\frac{5\\pi}{6}$\n$n = - 1$ হলে $\\theta = - \\frac{5\\pi}{6},\\  - \\frac{7\\pi}{6}$;\n$\\therefore$ $\\theta = - \\frac{5\\pi}{6},\\  - \\frac{7\\pi}{6}$ এর মান নির্ণয় করা যাবে।"
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ৬",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-cq-0017",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{P =}\\mathbf{\\cos}\\mathbf{x,\\ \\ }\\mathbf{\\ Q =}\\mathbf{\\cos}\\mathbf{2x}$ এবং $\\mathbf{R =}\\mathbf{\\cos}\\mathbf{3x}\\mathbf{.}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-07-cq-0017-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\sin\\theta = - \\frac{1}{2}$ হলে $\\theta$ সমান কত?",
+     "modelAnswer": "এখানে, $\\sin\\theta = - \\frac{1}{2}$\nবা. $\\sin\\theta = \\sin\\frac{7\\pi}{6}$\n$\\therefore$ $\\theta = n\\pi + {( - 1)}^{n}\\frac{7\\pi}{6};$ যেখানে, $n \\in \\mathbb{Z}$\nনির্ণেয় মান : $\\theta = n\\pi + {( - 1)}^{n}\\frac{7\\pi}{6}$ যেখানে, $n \\in \\mathbb{Z}$"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0017-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$PQR = 1$ হলে, $0 < x < \\pi$ ব্যবধিতে $x$ এর প্রকৃত মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $P = \\cos x,\\ Q = \\cos{2x}$ এবং $R = \\cos{3x}$\nএখানে, $4PQR = 1$\nবা, $4\\cos x\\cos{2x}\\cos{3x} = 1$\nবা, $\\left( 2\\cos x\\cos{3x} \\right)\\left( 2\\cos{2x} \\right) = 1$\nবা, $\\left( \\cos{4x}\\cos{2x} \\right)\\left( 2\\cos{2x} \\right) = 1$\nবা, $2\\cos{4x}\\cos{2x} + 2\\cos^{2}{2x} - 1 = 0$\nবা, $2\\cos{4x}\\cos{2x} + \\cos{4x} = 0$\nবা, $\\cos{4x}\\left( 2\\cos{2x} + 1 \\right) = 0$\nহয়, $\\cos{4x} = 0$ অথবা, $2\\cos{2x} + 1 = 0$\nবা, $4x = (2n + 1)\\frac{\\pi}{2}$ যেখানে, $n \\in \\mathbb{Z}$\nবা, $2\\cos{2x} = - 1$\n$\\therefore$ $x = (2n + 1)\\frac{\\pi}{8}$\nবা, $\\cos{2x} = - \\frac{1}{2}$\nবা, $\\cos{2x} = \\cos\\frac{2\\pi}{3}$\nবা, $2x = 2n\\pi \\pm \\frac{2\\pi}{3}$\n$\\therefore$ $x = n\\pi \\pm \\frac{\\pi}{3}$\nযখন $n$ এর মান শূন্য বা অন্য কোনো পূর্ণসংষ্যা।\n$n = 0$ হলে $x = \\frac{\\pi}{8},\\ \\frac{\\pi}{3},\\ \\frac{- \\pi}{3}$\n$n = 1$ হলে $x = \\frac{3\\pi}{8},\\ \\frac{4\\pi}{3},\\ \\frac{2\\pi}{3}$\n$n = - 1$ হলে $x = - \\frac{3\\pi}{8},\\  - \\frac{2\\pi}{3},\\  - \\frac{4\\pi}{3}$\n$n = 2$ হলে $x = \\frac{5\\pi}{8},\\ \\frac{7\\pi}{3},\\ \\frac{5\\pi}{3}$\n$n = - 2$ হলে $x = - \\frac{3\\pi}{8},\\  - \\frac{5\\pi}{3},\\  - \\frac{7\\pi}{3}$\n$n = 3$ হলে $x = \\frac{7\\pi}{8},\\ \\frac{10\\pi}{3},\\ \\frac{8\\pi}{3}$\n$n = - 3$ হলে $x = - \\frac{5\\pi}{8},\\  - \\frac{8\\pi}{3},\\  - \\frac{10\\pi}{3}$\n$n = 4$ হলে $x = \\frac{9\\pi}{8},\\ \\frac{13\\pi}{3},\\ \\frac{11\\pi}{3}$\n$0 < x < \\pi$ ব্যবধিতে $x = \\frac{\\pi}{8},\\ \\frac{\\pi}{3},\\ \\frac{3\\pi}{8},\\ \\frac{2\\pi}{3},\\ \\frac{5\\pi}{8},\\ \\frac{7\\pi}{8}.$\nনির্ণেয় মান : $x = \\frac{\\pi}{8},\\ \\frac{\\pi}{3},\\ \\frac{3\\pi}{8},\\ \\frac{2\\pi}{3},\\ \\frac{5\\pi}{8},\\ \\frac{7\\pi}{8}.$"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0017-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$P + Q + R = 0$ হলে $x$ এর মান নির্ণয়যোগ্য কি-না, যাচাই কর।",
+     "modelAnswer": "দেওয়া আছে, $P = \\cos x,\\ Q = \\cos{2x}$ এবং $R = \\cos{3x}$\nএখানে, $P + Q + R = 0$\nবা, $\\cos x + \\cos{2x} + \\cos{3x} = 0$\nবা, $\\cos{3x} + \\cos x + \\cos{2x} = 0$\nবা, $2\\cos\\frac{3x + x}{2}\\cos\\frac{3x - x}{2}$+$\\cos{2x} = 0$\nবা, $2\\cos{2x}\\cos x + \\cos{2x} = 0$\nবা, $\\cos{2x}\\left( 2\\cos x + 1 \\right) = 0$\nহয় $\\cos{2x} = 0$ অথবা, $2\\cos x + 1 = 0$\nবা, $2x = (2n + 1)\\frac{\\pi}{2}$ যেখানে $n \\in \\mathbb{Z}$\nবা, $\\cos x = - 1$\n$\\therefore$ $x = (2n + 1)\\frac{\\pi}{4}$\nবা, $\\cos x = - \\frac{1}{2}$\nবা, $\\cos x = \\cos\\frac{2\\pi}{3}$\n$\\therefore x = 2n\\pi \\pm \\frac{2\\pi}{3};$ যেখানে $n \\in \\mathbb{Z}$\n$n = 0$ হলে $x = \\frac{\\pi}{4},\\  \\pm \\frac{2\\pi}{3};$ $n = 1$ হলে $x = \\frac{3\\pi}{4},\\ \\frac{8\\pi}{3},\\ \\frac{4\\pi}{3}$\n$n = - 1$ হলে $x = - \\frac{\\pi}{4},\\  - \\frac{4\\pi}{3},\\  - \\frac{8\\pi}{3}$\n$\\therefore$ $P + Q + R = 0$ হলে $x$ এর মান নির্ণয়যোগ্য।"
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-cq-0018",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{P}\\left( \\mathbf{x} \\right)\\mathbf{=}\\mathbf{\\sin}\\mathbf{x}$ একটি ত্রিকোণমিতিক ফাংশন এবং $\\mathbf{Q}\\left( \\mathbf{x,\\ y,\\ z} \\right)\\mathbf{=}\\mathbf{\\cos}^{\\mathbf{- 1}}\\mathbf{x}\\mathbf{+}\\mathbf{\\tan}^{\\mathbf{- 1}}\\mathbf{y}\\mathbf{-}\\mathbf{\\tan}^{\\mathbf{- 1}}\\mathbf{z}$ একটি বিপরীত ত্রিকোণমিতিক ফাংশন।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-07-cq-0018-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, $\\sin^{- 1}\\alpha + \\cos^{- 1}\\alpha = \\frac{\\pi}{2}.$",
+     "modelAnswer": "মনে করি, $\\sin^{- 1}\\alpha = \\theta$\nবা, $\\sin^{- 1}\\theta = \\alpha$\nবা, $\\cos\\left( \\frac{\\pi}{2} - \\theta \\right) = \\alpha$\nবা, $\\cos^{- 1}\\alpha = \\frac{\\pi}{2} - \\theta$\nবা, $\\cos^{- 1}\\alpha = \\frac{\\pi}{2} - \\sin^{- 1}\\alpha$\nবা, $\\cos^{- 1}\\alpha + \\sin^{- 1}\\alpha = \\frac{\\pi}{2}$\n$\\therefore$ $\\sin^{- 1}\\alpha + \\cos^{- 1}\\alpha = \\frac{\\pi}{2}$ (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0018-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$x = \\frac{1}{\\sqrt{5}},\\ Y = \\frac{1}{3},\\ z = 2$ হলে, দেখাও যে, $Q$ এর মান $\\frac{1}{2}\\sin^{- 1}\\frac{3}{5}$ ।",
+     "modelAnswer": "দেওয়া আছে, $Q(x,\\ y,\\ z) = \\cos^{- 1}x + \\tan^{- 1}y - \\tan^{- 1}z$\n[[img:data/media/hsc-hm2/ch07-image8.jpg]]\n$x = \\frac{1}{\\sqrt{5}},\\ Y = \\frac{1}{3},\\ z = 2$ হলে,\n$Q$ $= \\cos^{- 1}\\frac{1}{\\sqrt{5}} + \\tan^{- 1}\\frac{1}{3} + \\tan^{- 1}2$\n$= \\cos^{- 1}\\frac{1}{\\sqrt{5}} + \\tan^{- 1}\\frac{\\frac{1}{3} - 2}{1 + \\frac{1}{3} \\times 2}$\n$= \\cos^{- 1}\\frac{1}{\\sqrt{5}} + \\tan^{- 1}\\frac{\\frac{1 - 6}{3}}{1 + \\frac{2}{3}}$\n$= \\cos^{- 1}\\frac{1}{\\sqrt{5}} + \\tan^{- 1}\\frac{\\frac{- 5}{3}}{\\frac{5}{3}}$\n$= \\cos^{- 1}\\frac{1}{\\sqrt{5}} + \\tan^{- 1}{( - 1)}$\n$= \\cos^{- 1}\\frac{1}{\\sqrt{5}} + \\tan^{- 1}1$\n$= \\tan^{- 1}2 - \\tan^{- 1}1$\n$= \\tan^{- 1}\\frac{2 - 1}{1 + 2} = = \\tan^{- 1}\\frac{1}{3} = \\frac{1}{2}.2 = \\tan^{- 1}\\frac{1}{3}$\n$= \\frac{1}{2}\\sin^{- 1}\\frac{2.\\frac{1}{3}}{1 + \\left( \\frac{1}{3} \\right)^{2}} = \\frac{1}{2}\\sin^{- 1}\\frac{\\frac{2}{3}}{1 + \\frac{1}{9}}$\n$= \\frac{1}{2}\\sin^{- 1}\\frac{\\frac{2}{3}}{\\frac{9 + 1}{9}} = \\frac{1}{2}\\sin^{- 1}\\left( \\frac{2}{3} \\times \\frac{9}{10} \\right) = \\frac{1}{2}\\sin^{- 1}\\frac{3}{5}$\n$\\therefore$ $Q$ এর মান $\\frac{1}{2}\\sin^{- 1}\\frac{3}{5}$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0018-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$0 < x < 2\\pi$ ব্যবধিতে $P(x)\\ P(3x)$ সমীকরণটি সমাধান কর।",
+     "modelAnswer": "দেওয়া আছে, $p(x) = \\sin x$\n$\\therefore$ $p(x) = \\sin x$\n$\\therefore$ এখানে, $p(x)\\ p(3x) = \\frac{1}{2},\\ \\ 0 < x < 2\\pi$\nবা, $\\sin x\\ \\sin{3x} = \\frac{1}{2}$\nবা, $2\\sin x\\ \\sin{3x} = 1$\nবা, $\\cos{2x} - \\cos{4x} = 1$\nবা, $\\cos{2x} - 1 - \\cos{4x} = 0$\nবা, $\\cos{2x} - (1 + \\cos{4x}) = 0$\nবা, $\\cos{2x} - 2\\cos^{2}{2x}) = 0$\nবা, $\\cos{2x}\\left( 1 - 2\\cos{2x} \\right) = 0$\nঅথবা, $1 - 2\\cos{2x} = 0$ হয়, $\\cos{2x} = 0$ অথবা, $1 - 2\\cos{2x} = 0$\nবা, $2x = (2n + 1)\\frac{\\pi}{2}$\nবা, $\\cos{2x} = \\frac{1}{2} = \\cos\\frac{\\pi}{3}$\n$\\therefore$ $x = (2n + 1)\\frac{\\pi}{4}$\nবা, $2x = 2n\\pi \\pm \\frac{\\pi}{6}$ যেখানে $n \\in \\mathbb{Z}$\n$\\therefore$ $x = n\\pi \\pm \\frac{\\pi}{6}$\nযখন $n = 0$ , তখন $x = \\frac{\\pi}{4},\\  \\pm \\frac{\\pi}{6}$\nযখন $n = 1$ , তখন $x = \\frac{3\\pi}{4},\\ \\ \\frac{7\\pi}{6},\\ \\frac{5\\pi}{6}$\nযখন $n = 2$ , তখন $x = \\frac{5\\pi}{4},\\ \\ \\frac{13\\pi}{6},\\ \\frac{11\\pi}{6}$\nযখন $n = 3$ , তখন $x = \\frac{7\\pi}{4},\\ \\ \\frac{19\\pi}{6},\\ \\frac{17\\pi}{6}$\n$\\therefore$ নির্দিষ্ট সীমার মধ্যে, $x = \\frac{\\pi}{4},\\ \\frac{\\pi}{6},\\ \\frac{3\\pi}{4},\\ \\frac{5\\pi}{6},\\ \\frac{7\\pi}{6},\\ \\frac{5\\pi}{4},\\ \\frac{11\\pi}{6}$ এবং $\\frac{7\\pi}{4}$\nনির্ণেয় সমাধান : $x = \\frac{\\pi}{4},\\ \\frac{\\pi}{6},\\ \\frac{3\\pi}{4},\\ \\frac{5\\pi}{6},\\ \\frac{7\\pi}{6},\\ \\frac{5\\pi}{4},\\ \\frac{11\\pi}{6}$ এবং $\\frac{7\\pi}{4}$"
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ৮",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-cq-0019",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{=}\\mathbf{\\tan}^{\\mathbf{- 1}}\\mathbf{x}\\mathbf{;g}\\left( \\mathbf{x} \\right)\\mathbf{=}\\mathbf{\\cos}^{\\mathbf{- 1}}\\mathbf{x}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-07-cq-0019-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, $2f(x) = g\\left( \\frac{1 - x^{2}}{1 + x^{2}} \\right)$",
+     "modelAnswer": "দেওয়া আছে, $f(x) = \\tan^{- 1}x$\n$2f(x) = 2\\tan^{- 1}x$\nএবং $g(x) = \\cos^{- 1}x$\n$g\\left( \\frac{1 - x^{2}}{1 + x^{2}} \\right) = \\cos^{- 1}\\left( \\frac{1 - x^{2}}{1 + x^{2}} \\right)$\n$\\therefore$ ধরি, $\\theta = \\tan^{- 1}x$\n$\\therefore$ $\\tan\\theta = x$\nআমরা জানি,\n$\\cos{2\\theta} = \\frac{1 - \\tan^{2}\\theta}{1 + \\tan^{2}\\theta}$\nবা, $\\cos{2\\theta} = \\frac{1 - x^{2}}{1 + x^{2}}$\nবা, $2\\theta = \\cos^{- 1}\\left( \\frac{1 - x^{2}}{1 + x^{2}} \\right)$\nবা, $2\\tan^{- 1}x = \\cos^{- 1}\\left( \\frac{1 - x^{2}}{1 + x^{2}} \\right)$\n$\\therefore$ $2f(x) = g\\left( \\frac{1 - x^{2}}{1 + x^{2}} \\right)$ (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0019-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, $g\\left( \\frac{4}{5} \\right) + \\frac{1}{2}g\\left( \\frac{5}{13} \\right) - f\\left( \\frac{1}{2} \\right) = f\\left( \\frac{28}{29} \\right)$",
+     "modelAnswer": "দেওয়া আছে, $g(x) = \\cos^{- 1}x$\n$\\therefore$ $g\\left( \\frac{4}{5} \\right) = \\cos^{- 1}\\frac{4}{5}$\n$\\frac{1}{2}g\\left( \\frac{4}{5} \\right) = \\frac{1}{2}\\cos^{- 1}\\frac{5}{13}$\nএবং $f(x) = \\tan^{- 1}x$\n$\\therefore$ $f\\left( \\frac{1}{2} \\right) = \\tan^{- 1}\\left( \\frac{1}{2} \\right)$\n$f\\left( \\frac{28}{29} \\right) = \\tan^{- 1}\\left( \\frac{28}{29} \\right)$\nবামপক্ষ $= g\\left( \\frac{4}{5} \\right) + \\frac{1}{2}g\\left( \\frac{5}{13} \\right) - f\\left( \\frac{1}{2} \\right)$\n$= \\cos^{- 1}\\frac{4}{5} + \\frac{1}{2}\\cos^{- 1}\\frac{5}{13} - \\tan^{- 1}\\frac{1}{2}$\n$= \\sin^{- 1}\\frac{3}{5} + \\frac{1}{2}\\cos^{- 1}\\frac{5}{13} - \\tan^{- 1}\\frac{1}{2}$\n$= \\sin^{- 1}\\frac{3}{5} + \\frac{1}{2}\\cos^{- 1}\\frac{1 - \\left( \\frac{2}{3} \\right)^{2}}{1 + \\left( \\frac{2}{3} \\right)^{2}} - \\tan^{- 1}\\frac{1}{2}$\n$= \\tan^{- 1}\\frac{3}{4} + \\frac{1}{2}.2\\tan^{- 1}\\frac{2}{3} - \\tan^{- 1}\\frac{1}{2}$\n$= \\tan^{- 1}\\frac{\\frac{3}{4} + \\frac{2}{3}}{1 - \\frac{3}{4}.\\frac{2}{3}} - \\tan^{- 1}\\frac{1}{2}$\n$= \\tan^{- 1}\\frac{\\frac{9 + 8}{12}}{\\frac{12 - 6}{12}} - \\tan^{- 1}\\frac{1}{2}$\n$= \\tan^{- 1}\\frac{\\frac{17}{12}}{\\frac{6}{12}} - \\tan^{- 1}\\frac{1}{2} = \\tan^{- 1}\\frac{17}{6} - \\tan^{- 1}\\frac{1}{2}$ $= \\tan^{- 1}\\frac{\\frac{17}{6} - \\frac{1}{2}}{1 + \\frac{17}{6}.\\frac{1}{2}} = \\tan^{- 1}\\frac{\\frac{17 - 4}{12}}{\\frac{12 + 17}{12}}$\n$= \\tan^{- 1}\\left( \\frac{14}{6} \\times \\frac{12}{29} \\right) = \\tan^{- 1}\\frac{28}{29} =$ ডানপক্ষ\n$\\therefore$ $g\\left( \\frac{4}{5} \\right) + \\frac{1}{2}g\\left( \\frac{5}{13} \\right) - f\\left( \\frac{1}{2} \\right) = f\\left( \\frac{28}{29} \\right).$ (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0019-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "সমাধান কর: $\\sqrt{3}\\sin x - \\cos x = 2$ যখন $- 2\\pi < x < 2\\pi$",
+     "modelAnswer": "এখানে, $\\sqrt{3}\\sin x - \\cos x = 2$\n$\\frac{\\sqrt{3}}{2}\\sin x - \\frac{1}{2}\\cos x = 1\\ \\lbrack\\sqrt{\\left( \\sqrt{3} \\right)^{3} + ( - 1)^{2}} = 2$ দ্বারা ভাগ করে।]\nবা, $\\sin x\\cos\\frac{\\pi}{6} - \\cos x\\sin\\frac{\\pi}{6} = 1$\nবা, $\\sin\\left( x - \\frac{\\pi}{6} \\right) = 1$\nবা, $x - \\frac{\\pi}{6} = (4n + 1)\\frac{\\pi}{2};$ যেখানে $n \\in \\mathbb{Z}$\n$\\therefore$ $x = (4n + 1)\\frac{\\pi}{2} + \\frac{\\pi}{6}.$\nযেখানে, $n$ এর মান শূন্য বা অন্য কোনো পূর্ণ সংখ্যা।\nযখন $n = 0$, তখন $x = \\frac{\\pi}{2} + \\frac{\\pi}{6} = \\frac{2\\pi}{3}$\nযখন $n = 1$,তখন $x = \\frac{- 3\\pi}{2} + \\frac{\\pi}{6} = - \\frac{4\\pi}{3}$\n$\\therefore$ নির্দিষ্ট সীমার মধ্যে, $x = - \\frac{4\\pi}{3},\\ \\frac{2\\pi}{3}$\nনির্ণেয় সমাধান : $x = - \\frac{4\\pi}{3},\\ \\frac{2\\pi}{3}.$"
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-cq-0020",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{=}\\mathbf{\\sin}\\left( \\mathbf{\\pi}\\mathbf{\\cos}\\mathbf{x} \\right)\\mathbf{,\\ g}\\left( \\mathbf{x} \\right)\\mathbf{=}\\mathbf{\\cos}\\left( \\mathbf{\\pi}\\mathbf{\\sin}\\mathbf{x} \\right)\\mathbf{,\\ }\\mathbf{\\sin}\\mathbf{\\theta}\\mathbf{=}\\frac{\\mathbf{12}}{\\mathbf{13}}\\mathbf{.}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-07-cq-0020-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, $\\cos^{- 1}\\frac{1}{\\sqrt{x}} = \\frac{1}{2}\\sec^{- 1}\\frac{1 + x}{1 - x}.$",
+     "modelAnswer": "বামপক্ষ $= \\cos^{- 1}\\frac{1}{\\sqrt{x}}$\n$= \\tan^{- 1}\\sqrt{x}$\n$= \\frac{1}{2}.2\\tan^{- 1}\\sqrt{x}$\n$= \\frac{1}{2}.\\cos^{- 1}\\frac{1 - \\left( \\sqrt{x} \\right)^{2}}{1 + \\left( \\sqrt{x} \\right)^{2}}$\n$= \\frac{1}{2}\\cos^{- 1}\\frac{1 - x}{1 + x} = \\frac{1}{2}\\sec^{- 1}\\frac{1 + x}{1 - x}$ ডানপক্ষ\n$\\therefore$ $\\cot^{- 1}\\frac{1}{\\sqrt{x}} = \\frac{1}{2}\\sec^{- 1}\\frac{1 + x}{1 - x}$ (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0020-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "সমীকরণটি সমাধান কর। $f(x) = g(x)$",
+     "modelAnswer": "দেওয়া আছে, $f(x) = \\sin\\left( \\pi\\cos x \\right),\\ g(x) = \\cos\\left( \\pi\\sin x \\right)$\nএখানে, $f(x) = g(x)$\n$\\therefore$ $\\sin\\left( \\pi\\cos x \\right) = \\sin\\left( \\pi\\sin x \\right)$\nবা, $\\sin\\left( \\pi\\cos x \\right) = \\sin\\left( \\frac{\\pi}{2} \\pm \\pi\\sin x \\right)$\nবা, $\\pi\\cos x = \\frac{1}{2}\\pi \\pm \\pi\\sin x$\nবা, $\\cos x \\pm \\sin x = \\frac{1}{2}$\nবা, $\\cos^{2}x + \\sin^{2}x \\pm 2\\sin x\\cos x = \\frac{1}{4}$\nবা, $1 \\pm 2\\sin x\\cos x = \\frac{1}{4}$\nবা, $\\pm 2\\sin x\\cos x = 1 - \\frac{1}{4}$\nবা, $\\pm 2\\sin{2x} = \\frac{3}{4}$\nবা, $\\sin( \\pm 2x) = \\frac{3}{4}$\nবা, $\\pm 2x = \\sin^{- 1}\\left( \\frac{3}{4} \\right)$\n$\\therefore$ $x = \\pm \\frac{1}{2}\\sin^{- 1}\\left( \\frac{3}{4} \\right)$\nনির্ণেয় সমাধান : $x = \\pm \\frac{1}{2}\\sin^{- 1}\\left( \\frac{3}{4} \\right).$"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0020-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, $\\cot^{- 1}\\frac{4}{3} + \\frac{\\theta}{2} - \\sin^{- 1}\\frac{1}{\\sqrt{5}} = \\cot^{- 1}\\frac{29}{28}.$",
+     "modelAnswer": "দেওয়া আছে, $\\sin\\theta = \\frac{12}{13}$\nবা, $\\theta = \\sin^{- 1}\\frac{12}{13}$\nবা, $\\frac{\\theta}{2} = \\frac{1}{2}\\sin^{- 1}\\frac{12}{13}$\n$\\therefore$ $\\frac{\\theta}{2} = \\frac{1}{2}\\cos\\frac{5}{13}$\nবামপক্ষ $= \\cot^{- 1}\\frac{4}{3} + \\frac{1}{2}\\cos^{- 1}\\frac{5}{13} - \\sin^{- 1}\\frac{1}{\\sqrt{5}}$\n$= \\cot^{- 1}\\frac{4}{3} + \\frac{1}{2}\\cos^{- 1}\\frac{1 - \\left( \\frac{2}{3} \\right)^{2}}{1 + \\left( \\frac{2}{3} \\right)^{2}} - \\sin^{- 1}{1 - \\left( \\frac{2}{3} \\right)^{2}}$\n$= \\cot^{- 1}\\frac{4}{3} + \\frac{1}{2}.2\\tan^{- 1}\\frac{2}{3} - \\sin^{- 1}\\frac{1}{\\sqrt{5}}$\n$= \\cot^{- 1}\\frac{4}{3} + \\frac{1}{2}.2\\tan^{- 1}\\frac{2}{3} - \\tan^{- 1}\\frac{1}{2}$\n$= \\tan^{- 1}\\frac{3}{4} + 2\\tan^{- 1}\\frac{2}{3} - \\tan^{- 1}\\frac{1}{2}$\n$= \\tan^{- 1}\\frac{\\frac{3}{4} + \\frac{2}{3}}{1 - \\frac{3}{4}.\\frac{2}{3}} - \\tan^{- 1}\\frac{1}{2}$\n$= \\tan^{- 1}\\frac{\\frac{9 + 8}{12}}{1 - \\frac{1}{2}} - \\tan^{- 1}\\frac{1}{2}$\n$= \\tan^{- 1}\\frac{\\frac{17}{12}}{\\frac{1}{2}} - \\tan^{- 1}\\frac{1}{2} = \\tan^{- 1}\\left( \\frac{17}{12} \\times 2 \\right) - \\tan^{- 1}\\frac{1}{2}$ $= \\tan^{- 1}\\frac{17}{6} - \\tan^{- 1}\\frac{1}{2}$\n$= \\tan^{- 1}\\frac{\\frac{17}{6} - \\frac{1}{2}}{1 + \\frac{17}{6}.\\frac{1}{2}} = \\tan^{- 1}\\left( \\frac{14}{6} \\times \\frac{12}{29} \\right)$\n$= \\tan^{- 1}\\frac{28}{29} = \\cot^{- 1}\\frac{29}{28} =$ ডানপক্ষ\n$\\therefore$ $\\cot^{- 1}\\frac{4}{3} + \\frac{\\theta}{2} - \\sin^{- 1}\\frac{1}{\\sqrt{5}} = \\cos^{- 1}\\frac{29}{28}.$ (প্রমাণিত)"
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ১০",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-cq-0021",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{=}\\mathbf{\\sin}\\mathbf{x}\\mathbf{,\\ x \\in \\rbrack -}\\frac{\\mathbf{\\pi}}{\\mathbf{2}}\\mathbf{,\\ }\\frac{\\mathbf{\\pi}}{\\mathbf{2}}$ [ এর বিপরীত ফাংশন $\\mathbf{f}^{\\mathbf{- 1}}\\left( \\mathbf{x} \\right)\\mathbf{=}\\mathbf{\\sin}^{\\mathbf{- 1}}\\mathbf{x}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-07-cq-0021-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, $\\tan^{- 1}\\frac{5}{7} + \\cot^{- 1}\\frac{8}{5} = \\cot^{- 1}\\frac{31}{75}.$",
+     "modelAnswer": "বামপক্ষ $= \\tan^{- 1}\\frac{5}{7} + \\cot^{- 1}\\frac{8}{5}$\n$= \\tan^{- 1}\\frac{5}{7} + \\tan^{- 1}\\frac{5}{8}$\n$= \\tan^{- 1}\\frac{\\frac{5}{7} + \\frac{5}{8}}{1 - \\frac{5}{7}.\\frac{5}{8}} = \\tan^{- 1}\\frac{\\frac{75}{56}}{\\frac{31}{56}.}$\n$= \\tan^{- 1}\\frac{75}{31} = \\cot^{- 1}\\frac{31}{75} =$ ডানপক্ষ\n$\\therefore$ $\\tan^{- 1}\\frac{5}{7} + \\cot^{- 1}\\frac{8}{5} = \\cot^{- 1}\\frac{31}{75}$ (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0021-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, $f^{- 1}\\left( \\sqrt{2}\\sin\\theta \\right) + f^{1}\\left( \\sqrt{\\cos{2\\theta}} \\right) = \\frac{\\pi}{2}$",
+     "modelAnswer": "সৃজনশীল প্রশ্ন ৪৬(খ)নং দ্রষ্টব্য।"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0021-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$y = f^{- 1}(x)$ লেখচিত্র অঙ্কন কর, যখন $x \\in \\lbrack - 1,\\ 1\\rbrack$",
+     "modelAnswer": "সৃজনশীল প্রশ্ন ৪৫(খ)নং দ্রষ্টব্য।"
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ১",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-cq-0022",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": ": $\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{=}\\sqrt{\\mathbf{3}}\\mathbf{\\sin}\\mathbf{x}\\mathbf{-}\\mathbf{\\cos}\\mathbf{x}$ এবং $\\mathbf{g}^{\\mathbf{- 1}}\\left( \\mathbf{x} \\right)\\mathbf{=}\\mathbf{\\cos}^{\\mathbf{- 1}}\\mathbf{x}\\mathbf{.}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-07-cq-0022-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, $\\sec^{2}\\left( \\tan^{- 1}2 \\right) + {cosec}^{2}\\left( \\cot^{- 1}3 \\right) = 15$",
+     "modelAnswer": "বামপক্ষ $= \\sec^{2}\\left( \\tan^{- 1}2 \\right) + {cosec}^{2}\\left( \\cot^{- 1}3 \\right)$\n$= \\left\\{ 1 + \\tan^{2}\\left( \\tan^{- 1}2 \\right) \\right\\} + \\left\\{ 1 + \\cot^{2}\\left( \\cot^{- 1}3 \\right) \\right\\}$\n$= 1 + \\left\\{ \\tan^{2}\\left( \\tan^{- 1}2 \\right) \\right\\}^{2} + 1 + \\left\\{ \\cot^{2}\\left( \\cot^{- 1}3 \\right) \\right\\}^{2}$\n$= 1 + 2^{2} + 1 + 3^{2}$\n$= 1 + 5 + 1 + 9$\n$= 15 =$ ডানপক্ষ\nসুতরাং, $\\sec^{2}\\left( \\tan^{- 1}2 \\right) + {cosec}^{2}\\left( \\cot^{- 1}3 \\right) = 15$ (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0022-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$g^{- 1}\\left( \\frac{x}{a} \\right) + g^{- 1}\\left( \\frac{y}{b} \\right) = \\theta$ হলে দেখাও যে, $\\frac{x^{2}}{a^{2}} - \\frac{2xy\\cos\\theta}{ab} + \\frac{y^{2}}{b^{2}} = \\sin^{2}\\theta$",
+     "modelAnswer": "দেওয়া আছে, $g^{- 1}(x) = \\cos^{- 1}x$\n$\\therefore$ $g^{- 1}\\left( \\frac{x}{a} \\right) = \\cos^{- 1}\\frac{x}{a}$\nএবং $g^{- 1}\\left( \\frac{y}{b} \\right) = \\cos^{- 1}\\frac{y}{b}$\nএখানে, $g^{- 1}\\left( \\frac{x}{a} \\right) + g^{- 1}\\left( \\frac{y}{b} \\right) = 0$\nবা, $\\cos^{- 1}\\frac{x}{a} + \\cos^{- 1}\\frac{y}{b} = 0$\nবা, $\\cos^{- 1}\\left\\{ \\frac{x}{a}.\\frac{y}{b} - \\sqrt{\\left( 1 - \\frac{x^{2}}{a^{2}} \\right)\\left( 1 - \\frac{y^{2}}{b^{2}} \\right)} \\right\\} = 0$\nবা, $= \\frac{xy}{ab} - \\sqrt{\\left( 1 - \\frac{x^{2}}{a^{2}} \\right)\\left( 1 - \\frac{y^{2}}{b^{2}} \\right)} = \\cos\\theta$\nবা, $- \\sqrt{\\left( 1 - \\frac{x^{2}}{a^{2}} \\right)\\left( 1 - \\frac{y^{2}}{b^{2}} \\right)} = \\cos\\theta - \\frac{xy}{ab}$\nবা, $\\left( 1 - \\frac{x^{2}}{a^{2}} \\right)\\left( 1 - \\frac{y^{2}}{b^{2}} \\right) = \\cos^{2}\\theta - 2\\frac{xy}{ab}\\cos\\theta + \\frac{x^{2}y^{2}}{a^{2}b^{2}}$ [বর্গ করে]\nবা, $1 - \\frac{x^{2}}{a^{2}} - \\frac{y^{2}}{b^{2}} + \\frac{x^{2}y^{2}}{a^{2}b^{2}} = \\cos^{2}\\theta - 2\\frac{xy}{ab}\\cos\\theta + \\frac{x^{2}y^{2}}{a^{2}b^{2}}$\nবা, $\\frac{x^{2}}{a^{2}} - \\frac{y^{2}}{b^{2}} + \\frac{x^{2}y^{2}}{a^{2}b^{2}} - \\frac{x^{2}y^{2}}{a^{2}b^{2}} + 2\\frac{xy}{ab}\\cos\\theta = \\cos^{2}\\theta - 1$\nবা, $- \\left( \\frac{x^{2}}{a^{2}} - 2\\frac{xy}{ab}\\cos\\theta + \\frac{y^{2}}{b^{2}} \\right) = 1(1 - \\cos^{2}\\theta)$\n$\\therefore$ $\\frac{x^{2}}{a^{2}} - 2\\frac{xy}{ab}\\cos\\theta + \\frac{y^{2}}{b^{2}} = \\sin^{2}\\theta$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0022-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f(x) = 2$ সমীকরণটির সাধারণ সমাধান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = \\sqrt{3}\\sin x - \\cos x$\nএখানে, $f(x) = 2$\nবা, $\\sqrt{3}\\sin x - \\cos x = 2$\nবা, $\\frac{\\sqrt{3}}{2}\\sin x - \\frac{1}{2}\\cos x = 1$\nবা, $\\sin x\\cos\\frac{\\pi}{6} - \\cos x\\sin\\frac{\\pi}{6} = 1$\nবা, $\\sin\\left( x - \\frac{\\pi}{6} \\right) = 1$\nবা, $x - \\frac{\\pi}{6} = (4n + 1)\\frac{\\pi}{2}$ যেখানে $n \\in \\mathbb{Z}$\n$\\therefore$ $x = (4n + 1)\\frac{\\pi}{2} + \\frac{\\pi}{6}$\nনির্ণেয় সমাধান : $x = (4n + 1)\\frac{\\pi}{2} + \\frac{\\pi}{6}$"
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ২",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-cq-0023",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{\\cos}^{\\mathbf{- 1}}\\mathbf{x}\\mathbf{+}\\mathbf{\\cos}^{\\mathbf{- 1}}\\mathbf{y}\\mathbf{+}\\mathbf{\\cos}^{\\mathbf{- 1}}\\mathbf{z}\\mathbf{= \\pi\\ldots\\ldots}\\mathbf{\\ldots}\\left( \\mathbf{i} \\right)\\mathbf{;}$\n$\\mathbf{\\cos}\\mathbf{\\theta}\\mathbf{-}\\mathbf{\\cos}\\mathbf{7\\theta}\\mathbf{=}\\mathbf{\\sin}\\mathbf{4\\theta}\\mathbf{\\ \\ \\ldots\\ldots\\ldots\\ldots\\ldots\\ldots..(ii)}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-07-cq-0023-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, $2\\tan^{- 1}\\frac{1}{3} + \\tan^{- 1}\\frac{1}{7} = \\frac{\\pi}{4}$",
+     "modelAnswer": "বামপক্ষ $= 2\\tan^{- 1}\\frac{1}{3} + \\tan^{- 1}\\frac{1}{7}$\n$= 2\\tan^{- 1}\\frac{\\frac{2}{3}}{1 - \\frac{1}{9}} + \\tan^{- 1}\\frac{1}{7}$ [ $\\therefore$ $2\\tan^{- 1}{x = \\frac{2x}{1 - x^{2}}}$ ]\n$= 2\\tan^{- 1}\\frac{\\frac{2}{3}}{\\frac{8}{9}} + \\tan^{- 1}\\frac{1}{7}$\n$= 2\\tan^{- 1}\\left( \\frac{2}{3} \\times \\frac{9}{8} \\right) + \\tan^{- 1}\\frac{1}{7}$\n$= 2\\tan^{- 1}\\frac{3}{4} + \\tan^{- 1}\\frac{1}{7}$\n$= 2\\tan^{- 1}\\frac{\\frac{3}{4} + \\frac{1}{7}}{1 + \\frac{3}{4}.\\frac{1}{7}} = = 2\\tan^{- 1}\\frac{\\frac{21 + 4}{28}}{\\frac{21 - 3}{28}}$\n$= 2\\tan^{- 1}\\left( \\frac{25}{28} \\times \\frac{28}{25} \\right) = \\tan^{- 1}1 = \\frac{\\pi}{4} =$ ডানপক্ষ\n$\\therefore$ $2\\tan^{- 1}\\frac{1}{3} + \\tan^{- 1}\\frac{1}{7} = \\frac{\\pi}{4}$ (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0023-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$(i)$ এর সাহায্যে প্রমাণ কর যে, $x^{2} + y^{2} + z^{2} + 2xyz = 1$",
+     "modelAnswer": "$(i)$ এর সমীকরণ, $\\cos^{- 1}x + \\cos^{- 1}y + \\cos^{- 1}z = \\pi$\nবা, $\\cos^{- 1}x + \\cos^{- 1}y = \\pi - \\cos^{- 1}z$\nবা, $\\cos^{- 1}\\left\\{ xy - \\sqrt{\\left( 1 - x^{2} \\right)\\left( 1 - y^{2} \\right)} \\right\\} = \\ \\left( \\pi - \\cos^{- 1}z \\right)$\nবা, $xy - \\sqrt{\\left( 1 - x^{2} \\right)\\left( 1 - y^{2} \\right)} = - \\cos\\left( \\pi - \\cos^{- 1}z \\right)$\nবা, $xy - \\sqrt{\\left( 1 - x^{2} \\right)\\left( 1 - y^{2} \\right)} = - \\cos\\left( \\cos^{- 1}z \\right)$\nবা, $xy - \\sqrt{\\left( 1 - x^{2} \\right)\\left( 1 - y^{2} \\right)} = - z$\nবা, $\\sqrt{\\left( 1 - x^{2} \\right)\\left( 1 - y^{2} \\right)} = z + xy$\nবা, $\\left( 1 - x^{2} \\right)\\left( 1 - y^{2} \\right) = {(z + xy)}^{2}$ [বর্গ করে]\nবা, $1 - x^{2} - y^{2} + x^{2}y^{2} = z^{2} + xyz + x^{2}y^{2}$\nবা, $- x^{2} - y^{2} - z^{2} - 2xyz = - 1$\nসুতরং $x^{2} + y^{2} + z^{2} + 2xyz = 1$ (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0023-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$(ii)$ সমীকরণটি সমাধান কর।",
+     "modelAnswer": "$(ii)$ এর সমীকরণ $\\cos\\theta - \\cos{7\\theta} = \\sin{4\\theta}$\nবা, $2\\sin\\left( \\frac{\\theta + 7\\theta}{2} \\right)\\sin\\left( \\frac{7\\theta - \\theta}{2} \\right) = \\sin{4\\theta}$\nবা, $2\\sin{4\\theta}\\sin{3\\theta} - \\sin{4\\theta} = 0$\nবা, $\\sin{4\\theta}\\left( 2\\sin{3\\theta} - 1 \\right) = 0$\nহয়, $\\sin{4\\theta} = 0$ অথবা, $2\\sin{3\\theta} - 1 = 0$\nবা, $4\\theta = n\\pi$ ; যেখানে $n \\in \\mathbb{Z}$ বা, $2\\sin{3\\theta} = 1$\n$\\therefore$ $\\theta = \\frac{n\\pi}{4}$ বা, $\\sin{3\\theta} = \\frac{1}{2}$\nবা, $\\sin{3\\theta} = \\sin\\frac{\\pi}{6}$\nবা, $3\\theta = n\\pi + {( - 1)}^{n}\\frac{\\pi}{6};$ যেখানে $n \\in \\mathbb{Z}$\n$\\therefore$ $\\theta = \\frac{n\\pi}{3} + {( - 1)}^{n}\\frac{\\pi}{18}$\nনির্ণেয় সমাধান : $\\theta = \\frac{n\\pi}{4},\\ \\frac{n\\pi}{3} + {( - 1)}^{n}\\frac{\\pi}{18}.$"
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ৩",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-cq-0024",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{A = 2}\\mathbf{\\sin}^{\\mathbf{- 1}}\\frac{\\mathbf{1}}{\\mathbf{3}}\\mathbf{+}\\mathbf{\\cos}^{\\mathbf{- 1}}\\sqrt{\\frac{\\mathbf{2}}{\\mathbf{3}}}\\mathbf{,\\ \\ \\ }\\mathbf{f}\\left( \\mathbf{\\theta} \\right)\\mathbf{=}\\mathbf{\\cos}\\mathbf{\\theta}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-07-cq-0024-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে,\n$\\cos^{- 1}\\left( \\sqrt{2}\\sin\\theta \\right) + \\cos^{- 1}\\left( \\sqrt{\\cos{2\\theta}} \\right) = \\frac{\\pi}{2}$",
+     "modelAnswer": "বামপক্ষ $= \\cos^{- 1}\\left( \\sqrt{2}\\sin\\theta \\right) + \\cos^{- 1}\\left( \\sqrt{\\cos{2\\theta}} \\right)$\n$= \\cos^{- 1}\\left\\{ \\sqrt{2}\\sin\\theta\\sqrt{\\cos{2\\theta}} - \\sqrt{1 - \\left( \\sqrt{2}\\sin\\theta \\right)^{2}}.1 - \\sqrt{\\left( \\cos{2\\theta} \\right)^{2}} \\right\\}$\n$= \\cos^{- 1}\\left( \\sqrt{2}\\sin\\theta\\sqrt{\\cos{2\\theta}} - \\sqrt{1 - 2\\sin^{2}\\theta}\\sqrt{{1 - cos}{2\\theta}} \\right)$\n$= \\cos^{- 1}\\left( \\sqrt{2}\\sin\\theta\\sqrt{\\cos{2\\theta}} - \\sqrt{\\cos{2\\theta}}\\sqrt{2\\sin^{2}\\theta} \\right)$\n$= \\cos^{- 1}\\left( \\sqrt{2}\\sin\\theta\\sqrt{\\cos{2\\theta}} - \\sqrt{2}\\sin\\theta\\sqrt{\\cos{2\\theta}} \\right)$\n$= \\cos^{- 1}0 = \\frac{\\pi}{2} =$ ডানপক্ষ\n$\\therefore\\cos^{- 1}\\left( \\sqrt{2}\\sin\\theta \\right) + \\cos^{- 1}\\left( \\sqrt{\\cos{2\\theta}} \\right) = \\frac{\\pi}{2}$ (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0024-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, $A = \\tan^{- 1}\\frac{5}{\\sqrt{2}}.$",
+     "modelAnswer": "দেওয়া আছে, $A = 2\\sin^{- 1}\\frac{1}{3} + \\cos^{- 1}\\sqrt{\\frac{2}{3}}$\n$= \\tan^{- 1}\\frac{1}{2\\sqrt{2}} + \\cos^{- 1}\\frac{\\sqrt{2}}{\\sqrt{3}}$\n$= \\sin^{- 1}\\frac{2.\\frac{1}{2\\sqrt{2}}}{1 + \\left( \\frac{1}{2\\sqrt{2}} \\right)^{2}} + \\cos^{- 1}\\frac{\\sqrt{2}}{\\sqrt{3}}$\n$= \\sin^{- 1}\\left( \\frac{\\frac{1}{\\sqrt{2}}}{\\frac{9}{8}} \\right) + \\tan^{- 1}\\frac{1}{\\sqrt{2}}$\n$= \\sin^{- 1}\\left( \\frac{1}{\\sqrt{2}} \\times \\frac{8}{9} \\right) + \\tan^{- 1}\\frac{1}{\\sqrt{2}}$\n$= \\sin^{- 1}\\frac{4\\sqrt{2}}{9} + \\tan^{- 1}\\frac{1}{\\sqrt{2}}$\n$= \\tan^{- 1}\\frac{4\\sqrt{2}}{7} + \\tan^{- 1}\\frac{1}{\\sqrt{2}}$\n$= \\tan^{- 1}\\frac{\\frac{4\\sqrt{2}}{7} + \\frac{1}{\\sqrt{2}}}{1 - \\frac{4\\sqrt{2}}{7}.\\frac{1}{\\sqrt{2}}}$\n$= \\tan^{- 1}\\frac{\\frac{8 + 7}{7\\sqrt{2}}}{\\frac{7\\sqrt{2} - 4\\sqrt{2}}{7\\sqrt{2}}}$\n$= \\tan^{- 1}\\frac{15}{3\\sqrt{2}} = \\tan^{- 1}\\frac{5}{\\sqrt{2}}$\n$\\therefore$ $A = \\tan^{- 1}\\frac{5}{\\sqrt{2}}$ (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0024-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$3f(\\theta) + 2f\\left( \\frac{\\pi}{2} - \\theta \\right) = 1$ সমীকরণের সাধারণ সমাধান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $f(\\theta) = \\cos\\theta$\n$\\therefore$ $f\\left( \\frac{\\pi}{2} - \\theta \\right) = \\cos\\left( \\frac{\\pi}{2} - \\theta \\right) = \\sin\\theta$\nধরি,\nপ্রদত্ত সমীকরণ, $3f(\\theta) + 2f\\left( \\frac{\\pi}{2} - \\theta \\right) = 1$ $3 = r\\cos\\alpha,\\ 2 = r\\sin\\alpha$\nবা, $3\\cos\\theta + 2\\sin\\theta = 1$ $\\therefore\\ r^{2} = 3^{} + 2^{2}$\nবা, $r$ $\\cos\\alpha\\cos\\theta + r\\sin\\alpha$ $\\sin\\theta = 1$ $\\therefore$ $r = \\sqrt{13}$\nবা, $\\cos(\\theta - \\alpha) = \\frac{1}{r}$ এবং $\\tan\\alpha = \\frac{2}{3}$\nবা, $\\cos(\\theta - \\alpha) = \\frac{1}{\\sqrt{13}}$ $\\therefore$ $\\alpha = \\tan^{- 1}\\frac{2}{3}$\nবা, $\\theta - \\alpha = 2n\\pi \\pm \\cos^{- 1}\\left( \\frac{1}{\\sqrt{13}} \\right);$ যেখানে $n \\in \\mathbb{Z}$\nবা, $\\theta = 2n\\pi \\pm \\cos^{- 1}\\left( \\frac{1}{\\sqrt{13}} \\right) + \\alpha$\n$\\therefore$ $\\theta = 2n\\pi \\pm \\cos^{- 1}\\left( \\frac{1}{\\sqrt{13}} \\right) + \\tan^{- 1}\\frac{2}{3}$\nনির্ণেয় সমাধান : $\\theta = 2n\\pi \\pm \\cos^{- 1}\\left( \\frac{1}{\\sqrt{13}} \\right) + \\tan^{- 1}\\frac{2}{3}$ যেখানে $n \\in \\mathbb{Z}$"
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ৪",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-cq-0025",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$f(x) = \\tan x,\\ g(y) = \\tan^{- 1}(y).$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-07-cq-0025-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\sin\\left\\{ \\frac{1}{2}\\left( \\sec^{- 1}3 + \\cot^{- 1}{2\\sqrt{2}} \\right) \\right\\}$ এর মান নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত রাশি $= \\sin\\left\\{ \\frac{1}{2}\\left( \\sec^{- 1}3 + \\cot^{- 1}{2\\sqrt{2}} \\right) \\right\\}$\n$= \\sin\\left\\{ \\frac{1}{2}\\left( \\tan^{- 1}{2\\sqrt{2}} + \\tan^{- 1}\\frac{1}{2\\sqrt{2}} \\right) \\right\\}$\n$= \\sin\\left\\{ \\frac{1}{2}\\tan^{- 1}\\frac{2\\sqrt{2} + \\frac{1}{2\\sqrt{2}}}{1 - 2\\sqrt{2}.\\frac{1}{2\\sqrt{2}}} \\right\\}$\n$= \\sin\\left( \\frac{1}{2}\\tan^{- 1}\\frac{\\frac{9}{2\\sqrt{2}}}{1 - 1} \\right)$\n$= \\sin\\left( \\frac{1}{2}.\\frac{\\pi}{2} \\right) = \\sin\\frac{\\pi}{4} = \\frac{1}{\\sqrt{2}}$\nনির্ণেয় মান : $\\frac{1}{\\sqrt{2}}$"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0025-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\tan\\left\\{ g\\left( \\frac{1}{2} \\right) + g\\left( \\frac{1}{3} \\right) \\right\\} = f(x)\\ \\ f(2x)$ এর সাধারণ সমাধান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = \\tan x,\\ g(y) = \\tan^{- 1}(y)$\n$\\therefore$ $f(2x) = \\tan{2x}$\n$g\\left( \\frac{1}{2} \\right) = \\tan^{- 1}\\frac{1}{2}$\n$g\\left( \\frac{1}{3} \\right) = \\tan^{- 1}\\frac{1}{3}$\nপ্রদত্ত সমীকরণ, $\\tan\\left\\{ g\\left( \\frac{1}{2} \\right) + g\\left( \\frac{1}{3} \\right) \\right\\} = f(x)f(2x)$\nবা, $\\tan\\left( \\tan^{- 1}\\frac{1}{2} + \\tan^{- 1}\\frac{1}{3} \\right) = \\tan x\\tan{2x}$\nবা, $\\tan\\left( \\tan^{- 1}\\frac{\\frac{1}{2} + \\frac{1}{3}}{1 - \\frac{1}{2}.\\frac{1}{3}} \\right) = \\tan x\\tan{2x}$\nবা, $\\tan\\left\\{ \\tan^{- 1}\\left( \\frac{5}{6} \\times \\frac{6}{5} \\right) \\right\\} = \\tan x\\tan{2x}$\nবা, $1 = \\tan x\\tan{2x}$\nবা, $\\tan x\\tan{2x} = 1$\nবা, $\\frac{\\tan{2x}}{1 - \\tan^{2}x}\\tan x = 1$\nবা, $2\\tan^{2}x = 1 - \\tan^{2}x$\nবা, $3\\tan^{2}x = 1$\nবা, $\\tan^{2}x = \\frac{1}{3}$\n$\\therefore$ $\\tan x = \\pm \\frac{1}{\\sqrt{3}} = \\pm \\tan\\frac{\\pi}{6}$\nধনাত্মক মানের জন্য $\\tan x = \\tan\\frac{\\pi}{6}$\n$\\therefore$ $x = n\\pi + \\frac{\\pi}{6};$ যেখানে, $n \\in \\mathbb{Z}$\nঋণাত্মক মানের জন্য =\n$\\therefore$ $x = n\\pi + \\frac{5\\pi}{6};$ যেখানে, $n \\in \\mathbb{Z}$\nনির্ণেয় সমাধান : = যেখানে, $n \\in \\mathbb{Z}$"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0025-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, $2g\\left( \\frac{1}{5} \\right) + g\\left( \\frac{1}{7} \\right) + \\cos^{- 1}\\frac{63}{65} = \\frac{\\pi}{4}$",
+     "modelAnswer": "দেওয়া আছে, $g(y) = \\tan^{- 1}y$\n$\\therefore$ $g\\left( \\frac{1}{5} \\right) = \\tan^{- 1}\\frac{1}{5}$\nএবং $g\\left( \\frac{1}{7} \\right) = \\tan^{- 1}\\frac{1}{7}$\nবামপক্ষ $= 2g\\left( \\frac{1}{5} \\right) + g\\left( \\frac{1}{7} \\right) + \\cos^{- 1}\\frac{63}{65}$\n$= 2\\tan^{- 1}\\frac{1}{5} + \\tan^{- 1}\\frac{1}{7} + \\tan^{- 1}\\frac{16}{63}$\n$= 2\\tan^{- 1}\\frac{1}{5} + \\tan^{- 1}\\frac{1}{7} + \\tan^{- 1}\\frac{16 \\times 4}{4 \\times 63}$\n$= 2\\tan^{- 1}\\frac{1}{5} + \\tan^{- 1}\\frac{1}{7} + \\tan^{- 1}\\frac{2.\\frac{1}{8}}{1 - \\frac{1}{8^{2}}}$\n$= 2\\tan^{- 1}\\frac{1}{5} + \\tan^{- 1}\\frac{1}{7} + 2\\tan^{- 1}\\frac{1}{8}$\n$= 2\\left( \\tan^{- 1}\\frac{1}{5} + \\tan^{- 1}\\frac{1}{8} \\right) + \\tan^{- 1}\\frac{1}{7}$\n$= 2\\tan^{- 1}\\left( \\frac{\\frac{1}{5} + \\frac{1}{8}}{1 - \\frac{1}{5}.\\frac{1}{8}} \\right) + \\tan^{- 1}\\frac{1}{7}$\n$= 2\\tan^{- 1}\\frac{1}{3} + \\tan^{- 1}\\frac{1}{7}$\n$= \\tan^{- 1}\\left( \\frac{2.\\frac{1}{3}}{1 - \\frac{1}{9}} \\right) + \\tan^{- 1}\\frac{1}{7}$\n$= \\tan^{- 1}\\frac{3}{4} + \\tan^{- 1}\\frac{1}{7}$\n$= \\tan^{- 1}\\left( \\frac{\\frac{3}{4} + \\frac{1}{7}}{1 - \\frac{3}{4}.\\frac{1}{7}} \\right)$\n$= \\tan^{- 1}1 = \\tan^{- 1}\\left( \\tan\\frac{\\pi}{4} \\right) = \\frac{\\pi}{4} =$ ডানপক্ষ\n$\\therefore$ $2g\\left( \\frac{1}{5} \\right) + g\\left( \\frac{1}{7} \\right) + \\cos^{- 1}\\frac{63}{65} = \\frac{\\pi}{4}.$ (প্রমাণিত)"
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-cq-0026",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-hm2/ch07-image9.jpg"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-07-cq-0026-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, $\\sin^{- 1}\\frac{3}{4} + \\cos^{- 1}\\frac{2}{\\sqrt{5}} = \\tan^{- 1}\\frac{11}{2}.$",
+     "modelAnswer": "বামপক্ষ $= \\sin^{- 1}\\frac{3}{4} + \\cos^{- 1}\\frac{2}{\\sqrt{5}}$\n$= \\tan^{- 1}\\frac{4}{3} + \\tan^{- 1}\\frac{1}{2}$\n$= \\tan^{- 1}\\frac{\\frac{4}{3} + \\frac{1}{2}}{1 - \\frac{4}{3}.\\frac{1}{2}}$\n$= \\tan^{- 1}\\frac{\\frac{8 + 3}{6}}{1 - \\frac{4}{6}}$\n$= \\tan^{- 1}\\frac{11}{2} =$ ডানপক্ষ\n$\\therefore$ $\\sin^{- 1}\\frac{3}{4} + \\cos^{- 1}\\frac{2}{\\sqrt{5}} = \\tan^{- 1}\\frac{11}{2}$ (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0026-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\frac{3}{BC} - \\frac{3}{AC} = 4$ হলে দেখাও যে, $\\theta = \\frac{1}{2}\\tan^{- 1}\\frac{3}{\\sqrt{7}}.$",
+     "modelAnswer": "এখানে, $\\frac{3}{BC} - \\frac{3}{AC} = 4$\nবা, $3\\frac{AB}{BC} - 3\\frac{AB}{AC} = 4$\nবা, $3\\cos\\theta - 3{cosec}\\theta = 4$\nবা, $\\frac{3}{\\cos\\theta} - \\frac{3}{\\sin\\theta} = 4$\nবা, $3(\\sin\\theta - \\cos{\\theta)} = 4\\sin\\theta\\cos\\theta$\nবা, $9(\\sin^{2}\\theta + \\cos^{2}\\theta - 2\\sin\\theta\\cos\\theta) = \\left( 2\\sin{2\\theta} \\right)^{2}$\nবা, $9\\left( 1 - \\sin{2\\theta} \\right) = 4\\sin^{2}{2\\theta}$\nবা, $4\\sin^{2}{2\\theta} + 9\\sin{2\\theta} - 9 = 0$\nবা, $4\\sin^{2}{2\\theta} + 12\\sin{2\\theta} - 3\\sin{2\\theta} = 0$\nবা, $\\left( \\sin{2\\theta} + 3 \\right)\\left( 4\\sin{2\\theta} - 3 \\right) = 0$\nকিন্তু $\\sin{2\\theta} + 3 \\neq 0$\n$\\therefore$ $4\\sin{2\\theta} - 3 = 0$\nবা, $\\sin{2\\theta} = \\frac{3}{4}$\nবা, $2\\theta = \\sin^{- 1}\\frac{3}{4}$\nবা, $2\\theta = \\tan^{- 1}\\frac{3}{\\sqrt{7}}$\n$\\therefore$ $\\theta = \\frac{1}{2}\\tan^{- 1}\\frac{3}{\\sqrt{7}}$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0026-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$2\\frac{AC^{2}}{BC} + 1 = \\frac{AC}{BC} + 2AC$ এর সাধারণ সমাধন নির্ণয় কর।",
+     "modelAnswer": "এখানে, $2\\frac{AC^{2}}{BC} + 1 = \\frac{AC}{BC} + 2AC$\nবা, $2AC.\\frac{AC}{BC} - \\frac{AC}{BC} - 2\\frac{AC}{BC} + 1 = 0$\nবা, $\\frac{AC}{BC}(2AC - 1) - 1(2AC - 1) = 0$\nবা, $(2AC - 1)\\left( \\frac{AC}{BC} - 1 \\right) = 0$\nহয়, $2AC - 1 = 0$ অথবা, $\\frac{AC}{BC} - 1 = 0$\nবা, $2AC = 1$ বা, $\\frac{AC}{BC} = 1$\nবা, $\\frac{AC}{1} = \\frac{1}{2}$ বা, $\\tan\\theta = 1$ [⸪ $\\frac{AC}{BC} = \\tan\\theta$ ]\nবা, $\\frac{AC}{BC} = \\frac{1}{2}$ বা, $\\tan\\theta = \\tan\\frac{\\pi}{4}$\nবা, $\\sin\\theta = \\frac{1}{2}$ [⸪ $\\frac{AC}{BC} = \\sin\\theta$ ] $\\therefore\\theta = n\\pi + \\frac{\\pi}{4}$ যেখানে, $n \\in \\mathbb{Z}$\nবা, $\\sin\\theta = \\sin\\frac{\\pi}{6}$\n$\\therefore$ $\\theta = n\\pi + {(01)}^{n}\\frac{\\pi}{6}$ যেখানে, $n \\in \\mathbb{Z}$\nনির্ণেয় সাধারণ সমাধান : $\\theta = n\\pi + {(01)}^{n}\\frac{\\pi}{6},\\ n\\pi + \\frac{\\pi}{4}$ যেখানে $n \\in \\mathbb{Z}$"
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ৮",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-cq-0027",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-hm2/ch07-image10.jpg",
+     "data/media/hsc-hm2/ch07-image11.jpg"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-07-cq-0027-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, $\\tan^{- 1}\\frac{2}{3} + \\sec^{- 1}\\frac{\\sqrt{13}}{2} = \\frac{\\pi}{2}$",
+     "modelAnswer": "বামপক্ষ $= \\tan^{- 1}\\frac{2}{3} + \\sec^{- 1}\\frac{\\sqrt{13}}{2}$\n$= \\tan^{- 1}\\frac{2}{3} + \\tan^{- 1}\\frac{3}{2}$\n$= \\tan^{- 1}\\frac{\\frac{2}{3} + \\frac{3}{2}}{1 - \\frac{2}{3}.\\frac{3}{2}} = \\tan^{- 1}\\frac{\\frac{13}{6}}{1 - 1}$\n$= \\tan^{- 1}{\\tan\\frac{\\pi}{2}} = \\frac{\\pi}{2} =$ ডানপক্ষ\n$\\therefore$ $\\tan^{- 1}\\frac{2}{3} + \\sec^{- 1}\\frac{\\sqrt{13}}{2} = \\frac{\\pi}{2}$ (প্রমাণিত)\n$= \\sin{\\cos^{- 1}{\\tan{\\sec^{- 1}\\left( \\cot\\theta \\right)}}}$\n[ঢা. বো. ’১৯]খ. বামপক্ষ\n$= \\sin{\\cos^{- 1}{\\tan{\\sec^{- 1}\\frac{x}{y}}}}$\n$= \\sin{\\cos^{- 1}{\\tan{\\tan^{- 1}\\frac{\\sqrt{x^{2} - y^{2}}}{y}}}}$\n$= \\sin{\\sin^{- 1}\\frac{\\sqrt{2y^{2} - x^{2}}}{y}}$\n$= \\frac{\\sqrt{2y^{2} - x^{2}}}{y}$\nডানপক্ষ $= \\sqrt{2 - {{co}^{2}t}\\theta}$\n$= \\sqrt{2 - \\frac{x^{2}}{y^{2}}}$\n$= \\sqrt{\\frac{2y^{2} - x^{2}}{y^{2}}}$\n$= \\frac{\\sqrt{2y^{2} - x^{2}}}{y}$\n$\\therefore$ . $\\sin{\\cos^{- 1}{\\tan{\\sec^{- 1}\\left( \\cot\\theta \\right)}}} = \\sqrt{2 - {{co}^{2}t}\\theta}$ (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm2-07-cq-0027-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\sin{\\cos^{- 1}{\\tan{\\sec^{- 1}\\left( \\cot\\theta \\right)}}} = \\sqrt{2 - {{co}^{2}t}\\theta}$",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-07-cq-0027-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\frac{\\sqrt{2}x}{r} - \\frac{\\sqrt{2}y}{r} = 1$ হলে, প্রমাণ কর যে, $\\theta = \\frac{\\pi}{12}$",
+     "modelAnswer": "এখানে, $\\frac{\\sqrt{2}x}{r} - \\frac{\\sqrt{2}y}{r} = 1$\nবা, $\\sqrt{2}\\cos\\theta - \\sqrt{2}\\sin\\theta = 1$\nবা, $\\frac{\\sqrt{2}}{2}\\cos\\theta - \\frac{\\sqrt{2}}{2}\\sin\\theta = \\frac{1}{2}$\nবা, $\\frac{1}{2}\\cos\\theta - \\frac{1}{2}\\sin\\theta = \\frac{1}{2}$\nবা, $\\cos\\frac{\\pi}{4}\\cos\\theta - \\sin\\frac{\\pi}{4}\\sin\\theta = \\frac{1}{2}$\nবা, $\\cos\\left( \\theta + \\frac{\\pi}{4} \\right) = \\cos\\frac{\\pi}{3}$\nবা, $\\theta + \\frac{\\pi}{4} = \\frac{\\pi}{3}$\nবা, $\\theta = \\frac{\\pi}{3} - \\frac{\\pi}{4}$\n$\\therefore$ $\\theta = \\frac{\\pi}{12}$ (প্রমাণিত)"
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ৯",
+   "review": {
+    "status": "ok"
+   }
+  }
+ ]
+}

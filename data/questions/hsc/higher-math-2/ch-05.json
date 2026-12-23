@@ -1,0 +1,2281 @@
+{
+ "chapter": "ch-05",
+ "questions": [
+  {
+   "id": "hsc-hm2-05-cq-0001",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{= 3 +}\\frac{\\mathbf{x}}{\\mathbf{2}}$ এবং $\\mathbf{g}\\left( \\mathbf{p} \\right)\\mathbf{= 1 -}\\frac{\\mathbf{1}}{\\mathbf{2}}\\mathbf{p}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0001-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "${(3 - y)}^{5}$ বিস্তৃতির প্যাসকেলের ত্রিভুজ তৈরি কর।",
+     "modelAnswer": "${(3 - y)}^{5}$ বিস্তৃতির প্যাসকেলের ত্রিভুজ :\n1\n1 1\n1 2 1\n1 3 3 1\n1 4 6 4 1\n1 5 10 10 5 1\n$\\therefore$ ${(3 - y)}^{5} = 3^{5} - 5.3^{4}y + 10.3^{3}y^{2} - 10.3^{2}.y^{3} + 5.3.y^{4} - y^{5}$\n$= 243 - 405y + 270y^{2} - 90y^{3} + 15y^{4} - y^{5}$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0001-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\left\\{ f(x) \\right\\}^{n}$ এর বিস্তৃতিতে $x^{7}$ এবং $x^{8}$ এর সহগদ্বয় সমান হলে, $n$ এর মান নির্ণয় কর, যেখানে $n \\in N$",
+     "modelAnswer": "দেওয়া আছে, $f(x) = 3 + \\frac{x}{2}$\n$\\therefore$ $\\left\\{ f(x) \\right\\}^{n} = \\left( 3 + \\frac{x}{2} \\right)^{n}$\n$\\therefore$ $(r + 1)$ তম পদ ${}_{}^{n}C_{r}3^{n - r}\\left( \\frac{x}{2} \\right)^{r}$\n$r = 7$ও 8 হলে $x^{7}$ ও $x^{8}$ এর সহগ পাওয়া যাবে।\n$\\therefore$ $x^{7}$ এর সহগ ${}_{}^{n}C_{r}3^{n - 7}\\left( \\frac{x}{2} \\right)^{7}$\nএবং $x^{8}$ এর সহগ ${}_{}^{n}C_{r}3^{n - 8}\\left( \\frac{x}{2} \\right)^{8}$\nশর্তমতে, ${}_{}^{n}C_{r}3^{n - 7}\\left( \\frac{x}{2} \\right)^{7} ={}_{}^{n}C_{r}3^{n - 8}\\left( \\frac{x}{2} \\right)^{8}$\nবা, $\\frac{\\underline{\\left| n \\right.\\ }}{\\underline{\\left| 7 \\right.\\ }\\ \\underline{\\left| n - 7 \\right.\\ }}\\ \\frac{3^{n}}{3^{7}.2^{7}} = \\frac{\\underline{\\left| n \\right.\\ }}{\\underline{\\left| 8 \\right.\\ }\\ \\underline{\\left| n - 8 \\right.\\ }}\\frac{3^{n}}{3^{8}}.\\frac{1}{2^{8}}$\nবা, $\\frac{\\underline{\\left| n \\right.\\ }}{\\underline{\\left| 7 \\right.\\ }\\ (n - 7)\\underline{\\left| n - 8 \\right.\\ }} = \\frac{1}{8\\underline{\\left| 7 \\right.\\ }\\ \\underline{\\left| n - 8 \\right.\\ }\\ .3.2}$\nবা, $\\frac{1}{n - 7} = \\frac{1}{48}$\nবা, $n - 7 = 48$\nবা, $n = 48 + 7 = 55$\n$\\therefore$ $n = 55$\nনির্ণেয় মান : $n = 55$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0001-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $\\left\\{ g(4x) \\right\\}^{- \\frac{1}{2}}$ বিস্তৃতির $n + 1$ তম পদেও সহগ $\\frac{(2n)!}{{(n!)}^{2}.2^{n}}$",
+     "modelAnswer": "দেওয়া আছে, $g(p) = 1 - \\frac{1}{2}p$\n$\\therefore$ $\\left\\{ g(4x) \\right\\}^{\\frac{- 1}{2}} = \\left( 1 - \\frac{1}{2}4x \\right)^{- \\frac{1}{2}}$\n$= (1 - 2x)$\n$\\therefore$ $(n + 1)$ তম পদ $= \\frac{\\frac{- 1}{2}\\left( \\frac{- 1}{2} - 1 \\right)\\left( \\frac{- 1}{2} - 2 \\right)\\ldots\\left\\{ \\frac{- 1}{2} - n + 1 \\right\\}}{n!}( - 2x)^{n}$\n$= \\frac{\\frac{- 1}{2}\\left( \\frac{- 3}{2} \\right)\\left( \\frac{- 5}{2} \\right)\\ldots..\\left\\{ \\frac{- (2n - 1)}{2} \\right\\}}{n!}( - 2x)^{n}$\n$= \\left( \\frac{- 1}{2} \\right)^{n}\\frac{1.3.5\\ldots\\ldots.(2n - 1)}{n!}( - 2x)^{n}$\n$= \\frac{1.2.3.4.5.6\\ldots\\ldots(2n - 1)(2n)}{n!\\{ 2.4.6\\ldots\\ldots(2n)\\}}\\left\\{ \\left( \\frac{- 1}{2} \\right)( - 2x) \\right\\}^{n}$\n$= \\frac{(2n)!}{n!.2^{2}(1.2.3\\ldots\\ldots\\ldots.n)}x^{n}$\n$= \\frac{(2n)!}{n!.2^{n}.n!}.x^{n}$\n$= \\frac{(2n)!}{{(n!)}^{2}.2^{n}}.\\ x^{n}$\n$\\therefore$ $(n + 1)$ তম পদেও সহগ $\\frac{(2n)!}{{(n!)}^{2}.2^{n}}.\\ x^{n}$ (দেখানো হলো)"
+    }
+   ],
+   "source": "ঢা. বো. ’১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0002",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{=}\\mathbf{a}\\mathbf{+}\\mathbf{bx}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0002-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\left( y^{2} - 2 + \\frac{1}{y^{2}} \\right)^{8}$ এর পদসংখ্যা কত?",
+     "modelAnswer": "$\\left( y^{2} - 2 + \\frac{1}{y^{2}} \\right)^{8}$\n$= \\left( y^{2} - 2.y.\\frac{1}{y} + \\frac{1}{y^{2}} \\right)^{8}$\n$= \\left\\{ \\left( y - \\frac{1}{y} \\right)^{2} \\right\\}^{8} = \\left( y - \\frac{1}{y} \\right)^{16}$\n$\\therefore$ মোট পদসংখ্যা : $= 16 + 1 = 17$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0002-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$a = 1,\\ b = - 2$ হলে $\\left\\{ f(x) \\right\\}^{2m}$ এর মধ্যপদ নির্ণয় কর যেখানে $m \\in N$",
+     "modelAnswer": "দেওয়া আছে, $f(x) = a + bx$\n$a = 1,\\ b = - 2$ হলে, $f(x) = (1 - 2x)$\nএখন, $\\left\\{ f(x) \\right\\}^{2m} = {(1 - 2x)}^{2m}$\nএখানে, ঘাত $2m$ জোড় সংখ্যা\nঅতএব, মধ্যপদ হবে 1টি এবং মধ্যপদটি হবে $\\left( \\frac{2m}{2} + 1 \\right)$ তম পদ বা\n$(m + 1)$ তম পদ।\n$(m + 1)$ তম পদ ${}_{}^{2m}C_{m}.1^{2m - m}.( - 2x)^{m}$\n$={}_{}^{2m}C_{m}.{( - 2)}^{m}.x^{m}$\n$= \\frac{(2m)!}{(2m - m)!m!}{( - 2)}^{m}.x^{m}$\n$= \\frac{(2m)!}{m!m!}{( - 2)}^{m}.x^{m}$\n$= \\frac{1.2.3.4.5.6\\ldots\\ldots\\ldots\\ldots(2m - 1)2m}{m!m!}{( - 2)}^{m}.x^{m}$\n$= \\frac{\\left\\{ 1.2.5\\ldots\\ldots..(2m - 1) \\right\\}(2.4.6\\ldots\\ldots.2m)}{m!m!}{( - 2)}^{m}.x^{m}$\n$= {( - 2)}^{m}x^{m}\\frac{\\left\\{ 1.3.5\\ldots\\ldots.(2m - 1) \\right\\} 2^{m}.(1.2.3\\ldots\\ldots m)}{m!m!}$\n$= {( - 4)}^{m}.x^{m}.\\frac{1.3.5\\ldots\\ldots(2m - 1)m!}{m!m!}$\n$= \\frac{1.3.5\\ldots\\ldots(2m - 1)}{m!}{( - 4)}^{m}.x^{m}$\n$\\therefore$ রাশিটির বিস্তৃতিতে মধ্যপদেও মান : $\\frac{1.3.5\\ldots\\ldots(2m - 1)}{m!}{( - 4)}^{m}.x^{m}$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0002-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$b = 2$ এর জন্য $\\left\\{ f(x) \\right\\}^{2m}$ এর প্রথম তিনটি পদ $k,\\ \\frac{10}{3}kx$ এবং $\\frac{10}{3}kx^{2}$ হলে $a,\\ k$ এবং $m$ এর মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = a + bx$\n$b = 2$ হলে, $f(x) = {(a + 2x)}^{m}$\n$\\therefore$ $\\{\\left\\{ f(x) \\right\\}^{m} = {(a + 2x)}^{m}$\n$= a^{m} +{}_{}^{m}C_{1}.a^{m - 1}.2x +{}_{}^{m}C_{2}.a^{m - 2}.(2x)^{2} + \\ldots + (2x)^{m}$\n$= a^{m} + ma^{m - 1}.2x + \\frac{m(m - 1)}{2}a^{m - 2}.4x^{2} + \\ldots + (2x)^{m}$\nপ্রশ্নমতে, $a^{m} = k$ ... ... ... ... ... ... (1)\n$\\frac{10}{3}kx = m.a^{m - 1}.2x$ ... ... ... ... ... ... (2)\n$\\frac{40}{9}kx = \\frac{(m - 1)m}{2}.a^{m - 2}.4x$ ... ... ... ... ... ... (3)\n(3) হতে পাই,\n$\\frac{10}{3}kx = m.\\frac{a^{m}}{a}.2$\nবা, $\\frac{5}{3}k = m.\\frac{k}{a}.2$ $\\lbrack a^{m} = k\\rbrack$\nবা, $\\frac{5}{3} = \\frac{m}{a}$\nবা, $5a = 3m$\nবা, $a = \\frac{3m}{5}$\n(3) নং হতে পাই,\n$\\frac{10}{9}k = \\frac{m(m - 1)}{2}\\frac{a^{m}}{a^{2}}$\nবা, $\\frac{10}{9}k = \\frac{m(m - 1)}{2}.\\frac{k}{a^{2}}\\ \\ \\lbrack a^{m} = k\\rbrack$\nবা, $\\frac{10}{9} = \\frac{m(m - 1)}{2}.\\frac{1}{a^{2}}$\nবা, $\\frac{10}{9}a^{2} = \\frac{m(m - 1)}{2}$\nবা, $\\frac{10}{9}.\\left( \\frac{3m}{5} \\right)^{2} = \\frac{m(m - 1)}{2}$ [$(4)$ হতে $a = \\frac{3m}{5}$ বসিয়ে]\nবা, $\\frac{10}{9}.\\frac{9m^{2}}{25} = \\frac{m(m - 1)}{2}$\nবা, $\\frac{2m^{2}}{5} = \\frac{m(m - 1)}{2}$\nবা, $\\frac{4m}{5} = m - 1$\nবা, $4m = 5m - 5$\nবা, $m = 5$\n$m = 5$ হলে, $a = \\frac{3.5}{5} = 3$\n(1) নং হতে, $k = 243,\\ m = 5$\n$\\therefore$ $a = 3;k = 243,\\ m = 5$\nনির্ণেয় মান : $a = 3;k = 243,\\ m = 5$"
+    }
+   ],
+   "source": "য. বো. ’১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0003",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "উদ্দীপক : $h(x) = \\frac{- 8x}{1 - x^{2}}$ একটি ভগ্নাংশ এবং $\\sum_{n = 1}^{\\propto}\\frac{n!n}{(n - 1)!3^{n}}$\nহলো একটি ধারার সমষ্টি।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0003-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$x = - i$ হলে $h(x)$ এর বর্গমূল বের কর। [$i$ একটি কাল্পনিক সংখ্যা]",
+     "modelAnswer": "দেওয়া আছে, $h(x) = \\frac{- 8x}{1 - x^{2}}$\n$x$ হলে, $h(i) = \\frac{- 8i}{1 - i^{2}}$\n$= \\frac{- 8i}{1 - i}$ [ ⸪$i^{2} = - 1$ ]\n$= \\frac{- 8i}{2}$\n$= - 4i$\n$= 2 - 4i - 2$\n$= 2 - 4i + 2i^{2}$ [⸪$i^{2} = - 1$ ]\n$= \\left( \\sqrt{2} \\right)^{2} - 2.\\sqrt{2}.\\sqrt{2}i + \\left( \\sqrt{2i} \\right)^{2}$\n$= \\left( \\sqrt{2} - \\sqrt{2i} \\right)^{2}$\n$\\therefore$ $h(i) = \\pm \\sqrt{2}(1 - i)$\nনির্ণেয় বর্গমূল = $\\pm \\sqrt{2}(1 - i)$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0003-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের ধারাটির অভিসারিতা যাচাই কর।",
+     "modelAnswer": "দেওয়া আছে,\nএকটি ধারার সমষ্টি $\\sum_{n = 1}^{\\propto}\\frac{n!n}{(n - 1)!3^{n}}$\nধারাটির $n$ তমপদ, $U_{n} = \\frac{n!n}{(n - 1)!3^{n}}$\nএবং $(n + 1)$ তম পদ, $U_{n + 1} = \\frac{(n + 1)!(n + 1)}{(n + 1 - 1)!3^{n + 1}} = \\frac{(n + 1)!(n + 1)}{n!3^{n + 1}}$\nএখন, $\\frac{U_{n + 1}}{U_{n}} = \\frac{\\frac{(n + 1)!(n + 1)}{n!3^{n + 1}}}{\\frac{n!n}{(n - 1)!3^{n}}}$\n$= \\frac{(n + 1)n!(n + 1)}{n!3^{n}.3} \\times \\frac{(n - 1)!3^{n}}{n(n - 1)!n} = \\frac{(n + 1)^{2}}{3n^{2}}$\n$\\therefore$ $\\lim_{n \\rightarrow \\infty}\\frac{U_{n + 1}}{U_{n}} = \\lim_{n \\rightarrow \\infty}\\frac{(n + 1)}{3n^{2}}^{2}$\n$= \\lim_{n \\rightarrow \\infty}\\frac{n^{2}\\left( 1 + \\frac{1}{n} \\right)^{2}}{3n^{2}}$\n$= \\lim_{n \\rightarrow \\infty}\\frac{\\left( 1 + \\frac{1}{n} \\right)^{2}}{3} = \\frac{1}{3} < 1$\nযেহেতু $= \\lim_{n \\rightarrow \\infty}\\frac{\\left( 1 + \\frac{1}{n} \\right)^{2}}{3} = \\frac{1}{3} < 1$\nসুতরাং ধারাদি অভিসারি।"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0003-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$h(x)$ এর বিস্তৃতিতে $x^{r}$ এর সহগ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $h(x) = \\frac{- 8x}{1 - x^{2}} = \\frac{- 8x}{(1 + x)(1 - x)}$\n$= \\frac{- 8x( - 1)}{(1 + x)(1 + 1)} + = \\frac{- 8 \\times 1}{(1 - x)(1 + 1)}$\n$= 4\\lbrack(1 + x)^{- 1} - (1 - x)^{- 1}\\rbrack$\n$= 4\\lbrack\\{ 1 - x + x^{2} - x^{3} + \\ldots + ( - 1)^{r}x^{r} + \\ldots\\}$\n$- (1 + x + x^{2} + x^{3} + \\ldots + x^{r} + ..)\\rbrack$\n$\\therefore$ $x^{r}$ এর সহগ $= 4\\{( - 1)^{r} - 1\\}$\nনির্ণেয় $x^{r}$ এর সহগ $= 4\\{( - 1)^{r} - 1\\}$"
+    }
+   ],
+   "source": "কু. বো. ’১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0004",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 2,
+   "stimulus": {
+    "text": "উদ্দীপক : দুইটি বিপরীত ত্রিকোণমিতিক ফাংশন হলো $\\sqrt{\\mathbf{2}}\\mathbf{x =}\\mathbf{\\sin}^{\\mathbf{- 1}}\\mathbf{A,\\ \\ }\\mathbf{\\ }\\frac{\\mathbf{- x}}{\\mathbf{2}}\\mathbf{=}\\mathbf{\\cos}^{\\mathbf{- 1}}\\mathbf{B}$ এবং একটি বহুপদী ফাংশন হলো $\\mathbf{h}\\left( \\mathbf{x} \\right)\\mathbf{= 1 - 3x + 3}\\mathbf{x}^{\\mathbf{2}}\\mathbf{-}\\mathbf{x}^{\\mathbf{3}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0004-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "প্যাসকেলের ত্রিভুজ সূত্রের সাহায্যে বিস্তার করে দেখাও যে ${(1 - x)}^{3} = h(x)$\nগ. $A - B = 0$ হলে $x$ এর সমাধানের জন্য সাধারণ রাশিমালা বের কর।\nগ. $\\left\\{ h(x) \\right\\}^{3}$ এর বিস্তারের মধ্যপদ/মধ্যপদসমূহের মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $h(x) = 1 - 3x + 3x^{2} - x^{3}$\n${(1 - x)}^{3}$ রাশিটিতে $n = 3$\nপ্যাসকেলের ত্রিভুজের সাহায্যে :\n1 ; যখন $n = 0$\n1 1 ; যখন $n = 1$\n1 2 1 ; যখন $n = 2$\n1 3 3 1; যখন $n = 3$\n$\\therefore$ ${(1 - x)}^{3} = 1^{3} + 3.( - x) + 3.{( - x)}^{2} + 1.{( - x)}^{3}$\n$= 1 - 3x + 3x^{2} - x^{3} = h(x)$\n$\\therefore$ ${(1 - x)}^{3} = h(x)$ (দেখানো হলো)"
+    }
+   ],
+   "source": "কু. বো. ’১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0005",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১ : $\\mathbf{8}\\mathbf{x}^{\\mathbf{2}}\\mathbf{- 6x + 1 = 0}$ সমীকরণের মূলদ্বয় $\\mathbf{a}$ ও $\\mathbf{b}$\nদৃশ্যকল্প-২ : $\\mathbf{(a + 3y)}^{\\mathbf{2n}}\\mathbf{;}$ যেখানে $\\mathbf{n \\in Z}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0005-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "মান নির্ণয় কর : $\\sqrt[3]{i}$",
+     "modelAnswer": "ধরি, $x = \\sqrt[3]{i}$\nবা, $x^{3} = i$ [ঘন করে]\nবা, $x^{3} - i = 0$\nবা, $x^{3} - i^{3} = 0$ $\\lbrack\\therefore i^{2} = - 1\\rbrack$\nবা, $(x + i)\\left( x^{2} - ix + i^{2} \\right) = 0$\nবা, $(x + i)\\left( x^{2} - ix + 1 \\right) = 0$\nহয়, $x + i = 0$ অথবা, $x^{2} - ix + 1 = 0$\nবা, $x = - i$ বা, $x = \\frac{- ( - i) \\pm \\sqrt{i^{2} - 4.1.( - 1)}}{2.1}$\n$= \\frac{i \\pm \\sqrt{- 1 + 4}}{2} = \\frac{i \\pm \\sqrt{3}}{2}$\nনির্ণেয় মান : $- i,$ $\\frac{i + \\sqrt{3}}{2},$ $\\frac{i - \\sqrt{3}}{2}$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0005-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-১ হতে এইরূপ একটি সমীকরণ নির্ণয় কর যার মূলদ্বয় $a + \\frac{1}{b}$ এবং $b + \\frac{1}{a}$",
+     "modelAnswer": "দৃশ্যকল্প-১ হতে, $8x^{2} - 6x + 1 = 0$ সমীকরণের মূলদ্বয় $a$ ও $b$\n$\\therefore$ $a + b = \\frac{6}{8}$\nবা, $a + b = \\frac{3}{4}$ এবং $ab = \\frac{1}{8}$\nএখন, $\\left( a + \\frac{1}{b} \\right) + \\ \\left( b + \\frac{1}{a} \\right)$\n$= a + b + \\frac{1}{b} + \\frac{1}{a}$\n$= a + b + \\frac{a + b}{ab} = \\frac{3}{4} + \\frac{\\frac{3}{4}}{\\frac{1}{8}} = \\frac{3}{4} + \\frac{3}{4}.\\frac{8}{1} = \\frac{3}{4} + 6 = \\frac{27}{4}$\nএবং $\\left( a + \\frac{1}{b} \\right)\\left( b + \\frac{1}{a} \\right)$ $= ab + 1 + 1 + \\frac{1}{ab}$\n$= \\frac{1}{8} + 2 + 8 = \\frac{1}{8} + 10 = \\frac{81}{8}$\n$\\therefore$ $\\left( a + \\frac{1}{b} \\right)$ এবং $\\left( b + \\frac{1}{a} \\right)$ মূলবিশিষ্ট সমীকরণ\n$x^{2} - \\left\\{ \\left( a + \\frac{1}{b} \\right) + \\left( b + \\frac{1}{a} \\right) \\right\\} x + \\left( a + \\frac{1}{b} \\right).\\left( b + \\frac{1}{a} \\right) = 0$\nবা, $x^{2} - \\frac{27}{4}x + \\frac{81}{8} = 0$\nবা, $x^{2} - 54x + 81$ ইহাই নির্ণেয় সমীকরণ।"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0005-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-২ এর আলোকে প্রদত্ত বিস্তৃতির মধ্যপদটি হবে $\\frac{1.3.5\\ldots\\ldots.(2n - 1)}{n!}6^{n}y^{n}$",
+     "modelAnswer": "দৃশ্যকল্প-২ : হতে, প্রদত্ত রাশি $= {(1 + 3y)}^{2n}$\nএখানে, $2n$ জোড় সংখ্যা।\nঅতএব, মধ্যপদ থাকবে একটি যা $\\left( \\frac{2n}{2} + 1 \\right)$ তম বা $(n + 1)$ তম পদ।\n$\\therefore$ $(n + 1)$ তম পদ $={}_{}^{2n}C_{n}.1^{2n - n}.{(3y)}^{n}$\n$={}_{}^{2n}C_{n}.\\ {(3y)}^{n}$\n$= \\frac{(2n)!}{(2n - n)!n!}{(3y)}^{n} = \\frac{(2n)!}{n!n!}{(3y)}^{n}$\n$= \\frac{1.2.3.4.5\\ldots\\ldots\\ldots(2n - 1)(2n)}{n!n!}{(3y)}^{n}$\n$= \\frac{\\left\\{ 1.3.5\\ldots\\ldots.(2n - 1) \\right\\}\\{ 2.4.6\\ldots..(2n)\\}}{n!n!}{(3y)}^{n}$\n$= \\frac{\\left\\{ 1.3.5\\ldots\\ldots.(2n - 1) \\right\\}.2^{n}(1.2.3\\ldots..n)}{n!n!}{(3y)}^{n}$\n$= \\frac{\\left\\{ 1.3.5\\ldots..(2n - 1) \\right\\} 2^{n}.n!}{n!n!}{(3y)}^{n}$\n$= \\frac{1.3.5\\ldots\\ldots\\ldots.(2n - 1)}{n!n!}{(2.3y)}^{n}$\n$= \\frac{1.3.5\\ldots\\ldots\\ldots.(2n - 1)}{n!n!}6^{n}y^{n}$\n$\\therefore$ রাশিটির বিস্তৃতির মধ্যপদটির মান $\\frac{1.3.5\\ldots\\ldots\\ldots.(2n - 1)}{n!n!}6^{n}y^{n}$\n(প্রশাণিত)"
+    }
+   ],
+   "source": "চ. বো. ’১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0006",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১ : $\\mathbf{p}\\mathbf{x}^{\\mathbf{2}}\\mathbf{+ qx + r = 0}$ সমীকরণের মূল দুইটির অনুপাত $\\mathbf{u:v}$\nদৃশ্যকল্প-২ : $\\left( \\mathbf{3}\\mathbf{x}^{\\mathbf{2}}\\mathbf{-}\\frac{\\mathbf{1}}{\\mathbf{x}} \\right)^{\\mathbf{n}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0006-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$4x^{2} + 2x + 1 = 0$ সমীকরণের মূলের প্রকুতি নির্ণয় কর",
+     "modelAnswer": "দেওয়া আছে $4x^{2} + 2x + 1 = 0$\n(১) এর নিশ্চায়ক, $D = 2^{2} - 4.4( - 1)$\n$= 4 + 16 = 20 > 0$\nযেহেতু নিশ্চায়ক $D > 0$ এবং পূর্ণবর্গ সংখ্যা নয়\nসুতরাং সমীকরণটির মূলদ্বয় বাস্তব, অসমান ও অমূলদ।"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0006-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-১ থেকে প্রমাণ কর যে, $\\sqrt{\\frac{u}{v}} + \\sqrt{\\frac{v}{u}} + \\sqrt{\\frac{q}{p}} =$",
+     "modelAnswer": "দৃশ্যকল্প-১ এ প্রদত্ত দ্বিঘাত সমীকরণ, $px^{2} + qx + r =$ ধরি, সমীকরণটির মূলদ্বয় $\\alpha$ ও $\\beta$\n$\\therefore$ মূলদ্বয়ের যোগফল, $\\alpha + \\beta = - \\frac{q}{p}$\nএবং মূলদ্বয়ের গুণফল, $\\alpha\\beta = \\frac{u}{v}$\nশর্তমতে, $\\frac{\\alpha}{\\beta} = \\frac{u}{v}$\nবামপক্ষ $= \\sqrt{\\frac{u}{v}} + \\sqrt{\\frac{v}{u}} + \\sqrt{\\frac{q}{p}}$\n$= \\sqrt{\\frac{\\alpha}{\\beta}} + \\sqrt{\\frac{\\beta}{\\alpha}} + \\sqrt{\\frac{q}{p}}$\n$= \\frac{\\alpha + \\beta}{\\sqrt{ab}} + \\sqrt{\\frac{q}{p}}$\n$= \\frac{\\frac{- q}{p}}{\\sqrt{\\frac{q}{p}}} + \\sqrt{\\frac{q}{p}}$\n$= - \\sqrt{\\frac{q}{p}} + \\sqrt{\\frac{q}{p}}$\n$= 0 =$ ডানকপক্ষ\nসুতরাং $\\sqrt{\\frac{u}{v}} + \\sqrt{\\frac{v}{u}} + \\sqrt{\\frac{q}{p}} = 0$ (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0006-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-২ এর আলোকে $n = 9$ ও $n = 12$ এর জন্য প্রদত্ত বিস্তৃতির মধ্যপদেও মান নির্ণয় কর।",
+     "modelAnswer": "দৃশ্যকল্প-২ এ প্রদত্ত রাশি $= \\left( 3x^{2} - \\frac{1}{x} \\right)^{n}$\nরাশিটির সাধারণ পদ বা $(r + 1)$ তম পদ\n$T_{r + 1} ={}_{}^{n}C_{r}{(3x^{2})}^{n - r}\\left( - \\frac{1}{r} \\right)^{r}$\n$n = 9$ সংখ্যাটি বিজোড় হওয়ায় রাশিটির বিস্তৃতিতে পদসংখ্যা হবে জোড় সংখ্যক। এক্ষেত্রে মধ্যপদ থাকবে দুইটি এবং তাহলো $\\left( \\frac{9 - 1}{2} + 1 \\right)$ তম বা ৫ তম পদ ও $\\left( \\frac{9 + 1}{2} + 1 \\right)$ তম বা 6 তম পদ।\n$\\therefore$ $n = 9$ এর ক্ষেত্রে 5 তম বা $(4 + 1)$ তম পদ\n$={}_{}^{9}C_{4}{(3x^{2})}^{9 - 4}\\left( - \\frac{1}{x} \\right)^{4}$\n$= 126 \\times 243 \\times x^{10} \\times \\frac{1}{x^{4}}$\n$= 30618x^{4}$\n6 তম বা $(5 + 1)$ তম পদ ${}_{}^{9}C_{5}{(3x^{2})}^{9 - 5}\\left( - \\frac{1}{x} \\right)^{5}$\n$= 126 \\times 81 \\times x^{8}\\left( - \\frac{1}{x^{5}} \\right)$\n$= - 1020x^{3}$\nআবার, $n = 12$ সংখ্যাটি জোড় হওয়ায় রাশিটির বিস্তৃতিতে পদসংখ্যা হবে বিজোড় সংখ্যক।\nএক্ষেত্রে মধ্যপদ থাকবে একটি এবং তা হলো $\\left( \\frac{12}{2} + 1 \\right)$ তম বা 7 তম পদ।\n$\\therefore$ $n = 12$ এর ক্ষেত্রে, 7 তম বা $(6 + 1)$ তম পদ\n$={}_{}^{12}C_{6}{(3x^{2})}^{9 - 6}\\left( - \\frac{1}{x} \\right)^{6}$\n$= 924 \\times 729 \\times x^{12} \\times \\frac{1}{x^{6}}$\n$= 673596x^{6}$"
+    }
+   ],
+   "source": "ব. বো. ’১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0007",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১ : $\\frac{\\mathbf{1}}{\\mathbf{x}}\\mathbf{+}\\frac{\\mathbf{1}}{\\mathbf{p - x}}\\mathbf{=}\\frac{\\mathbf{1}}{\\mathbf{q}}$\nদৃশ্যকল্প-২ : $\\left( \\mathbf{2}\\mathbf{x}^{\\mathbf{3}}\\mathbf{-}\\frac{\\mathbf{1}}{\\mathbf{x}} \\right)^{\\mathbf{20}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0007-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$p = q = 1$ হলে দৃশ্যকল্প-১ এর সমীকরটির মূলের প্রকৃতি নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $\\frac{1}{x} + \\frac{1}{p - x} = \\frac{1}{q}$\nবা, $\\frac{p - x + x}{x(p - x)} = \\frac{1}{q}$\nবা, $\\frac{p}{px - x^{2}} = \\frac{1}{q}$\nবা, $pq = px - x^{2}$\nবা, $x^{2} - px + pq = 0$ .. ... ... ... (1)\nএখন, $p = q - 1$ হলে $(i)$ নং হতে পাই,\n$x^{2} - x + 1 = 0$ .. ... ... ... (2)\n(2) নং এর পৃথায়ক $= {( - 1)}^{2} - 4.1.1$\n$= 1 - 4 = - 3 < 0$\nপৃথায়ক ঋণাত্মক হওয়ায় প্রদত্ত সমীকরণটির মূলদ্বয় জটিল ও অসমান হবে।"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0007-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-১ এ মূলদ্বয়ের অন্তর $r$ হলে $p,\\ q$ এবং $r$ এর মধ্যে একটি সম্পর্ক লিখ।",
+     "modelAnswer": "দেওয়া আছে, $\\frac{1}{x} + \\frac{1}{p - x} = \\frac{1}{q}$\nবা, $x^{2} - px + pq = 0$ . ... ... [ $(ii)$ [ক হতে প্রাপ্ত]\nমনে করি, $(ii)$ নং সমীকরণের মূলদ্বয় $\\alpha,\\ \\beta$\n$\\therefore$ $\\alpha + \\beta = p$\nএবং $\\alpha\\beta = pq$\nশর্তমতে, $\\alpha - \\beta = \\pm r$\nবা, $(\\alpha - \\beta)^{2} = \\pm r^{2}$ [বর্গ করে]\nবা, $p^{2} - 4pq = r^{2}$\nবা, $p^{2} - 2.2q + {(2q)}^{2} - 4q^{2} = r^{2}$\nবা, ${(p - 2q)}^{2} = r^{2} + 4q^{2}$\nবা, $p - 2q = \\pm \\sqrt{r^{2} + 4q^{2}}$\n$\\therefore$ $p$=$2q \\pm \\sqrt{r^{2} + 4q^{2}}$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0007-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-২ এর বিস্তৃতিতে $x^{12}$ সংবলিত পদেও সহগ বের কর।",
+     "modelAnswer": "মনে করি $\\left( 2x^{3} - \\frac{1}{x} \\right)^{20}$ এর বিস্তৃতিতে $(r + 1)$ তম পদে $x^{12}$ এর সহগ বিদ্যমান।\nএখন, $(r + 1)$ তম পদ $={}_{}^{20}C_{r}{(2x^{3})}^{20 - r}\\left( - \\frac{1}{x} \\right)^{r}$\n$={}_{}^{20}C_{r}2^{20 - r}x^{60 - 3r}{( - 1)}^{r}x^{- r}$\n${}_{}^{20}C_{r}2^{20 - r}{( - 1)}^{r}x^{60 - 3r}$\nযেহেতু পদটিতে $x^{12}$ আছে\nসেহেতু $60 - 4r = 12$\nবা, $4r = 60 - 12$\nবা, $4r = 48$\n$\\therefore$ $r = 12$\n$\\therefore$ $x^{12}$ সংবলিত পদেও সহগ ${}_{}^{20}C_{12}2^{20 - 12}{( - 1)}^{12}$\n$= 125970 \\times 2^{8}$\n$= 32248320.$\nনির্ণেয় $x^{12}$ সংবলিত পদেও সহগ $32248320.$ ।"
+    }
+   ],
+   "source": "ঢা. বো., য. বো., সি. বো., দি. বো ’১৮",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0008",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{=}\\left( \\mathbf{2 -}\\frac{\\mathbf{3}}{\\mathbf{x}} \\right)^{\\mathbf{15}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0008-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$n = 4$ এর জন্য প্যাসকেলের ত্রিভুজ অঁাক।",
+     "modelAnswer": "$n = 4$ এর জন্য প্যাসকেলের ত্রিভুজ :\n1\n1 1\n1 2 1\n1 3 3 1"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0008-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f(x)$ এর বিস্তৃতিতে কততম পদ $x$ বর্জিত এবং পদটির মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে,\nমনে করি, $f(x)$ এর বিস্তৃতিতে $r + 1$ তম পদ $x$ বর্জিত।\n$r + 1$ তম পদ $={}_{}^{15}C_{r}.2^{15 - r}.\\left( - \\frac{3}{r} \\right)^{r}$\n$= ( - 1)^{r}.{}_{}^{15}C_{r}.2^{15 - r}.3^{r}.x^{- r}$\n$x$ বর্জিত পদেও জন্য, $- r = 0$ বা, $r = 0$\n$\\therefore$ $(0 + 1)$ তম বা 1 তম পদ $x$ বর্জিত।\n1 তম পদ $= ( - 1)^{0}.{}_{}^{15}C_{0}.2^{15 - 0}.3^{0}.x^{- 0}$\n$= 1.1.2^{15}.1.1 = 32768$\n$f(x)$ এর বিস্তৃতিতে 1ম পদ $x$ বর্জিত এবং পদটির মান $32768$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0008-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f(x)$ এর বিস্তৃতিতে মধ্যপদ দুইটির পার্থক্য নির্ণয় কর; যখন $x = 1$",
+     "modelAnswer": "দেওয়া আছে, $f(x) = \\left( 2 - \\frac{3}{x} \\right)^{15}$\n$f(x) = \\left( 2 - \\frac{3}{x} \\right)^{15}$এর বিস্তৃতিতে মোট পদসংখ্যা $15 + 1$ বা 16 যা জোড় সংখ্যা।\n$\\therefore$ এর বিস্তৃতিতে মধ্যপদ থাকবে দুইটি।\nমধ্যপদ দুইটি হচ্ছে $\\left( \\frac{15 - 1}{2} + 1 \\right)$ তম বা 8 তম পদ\nএবং – $\\left( \\frac{15 + 1}{2} + 1 \\right)$ তম বা 9 তম পদ\n8 তম পদ $={}_{}^{15}C_{7}.2^{15 - 7}.\\left( - \\frac{3}{x} \\right)^{7}$\n$= - 6435.2^{8}.\\frac{2187}{x^{7}}$\n$= - 6435.256.\\frac{2187}{x^{7}} = - \\frac{3602776320}{x^{7}}$\n9 তম পদ $={}_{}^{15}C_{8}.2^{15 - 8}.\\left( - \\frac{3}{x} \\right)^{8}$\n$= 6435.2^{8}.\\frac{6561}{x^{8}}$\n$= 6435.128.\\frac{6561}{x^{8}} = \\frac{5404164480}{x^{8}}$\nমধ্যপদ দুইটির পার্থক্য $= \\frac{5404164480}{x^{8}} - \\left( - \\frac{3602776320}{x^{7}} \\right)$\n$= \\frac{5404164480}{x^{8}} + \\frac{3602776320}{x^{7}}$\n$= \\frac{5404164480}{1^{8}} + \\frac{3602776320}{1^{7}}$ [ ⸪$x = 1$ ]\n$= 5404164480 + 3602776320$\n$= 9006940800$\nবিকল্প পদ্ধতি :\n8 তম পদ $={}_{}^{15}C_{7}.2^{15 - 7}.\\left( - \\frac{3}{x} \\right)^{7}$\n$={}_{}^{15}C_{7}.2^{8}.( - 1)^{7}.3^{7}.\\frac{1}{x^{7}}$\n$= -{}_{}^{15}C_{7}.2^{8}.3^{7}.1$ [ ⸪$x = 1$ ]\n$= -{}_{}^{15}C_{7}.6^{7}.2$\n9 তম পদ $={}_{}^{15}C_{8}.2^{15 - 8}.\\left( - \\frac{3}{x} \\right)^{8}$\n$={}_{}^{15}C_{8}.2^{7}.( - 1)^{8}.3^{8}.\\frac{1}{x^{8}}$\n$={}_{}^{15}C_{8}.2^{7}.3^{8}.1$ [ ⸪$x = 1$ ]\n$={}_{}^{15}C_{7}.6^{7}.3$\nএধ্যপদ দুইটির পার্থক্য = 9 তম পদ - 8 তম পদ\n$={}_{}^{15}C_{7}.6^{7}.3 - ( -{}_{}^{15}C_{7}.6^{7}.2)$\n$={}_{}^{15}C_{7}.6^{7}.(3 + 2)$\n$={}_{}^{15}C_{7}.6^{7}.5$\n$= 9006940800$"
+    }
+   ],
+   "source": "ঢা. বো. ’১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0009",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১ : $\\mathbf{A =}\\left( \\frac{\\mathbf{2}}{\\mathbf{x}}\\mathbf{+}\\frac{\\mathbf{x}}{\\mathbf{2}} \\right)^{\\mathbf{n}}$\nদৃশ্যকল্প-১ : $\\mathbf{A =}{\\mathbf{(1 - ox + 20}\\mathbf{x}^{\\mathbf{2}}\\mathbf{)}}^{\\mathbf{- 1}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0009-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$6x^{2} - 5x - 1 = 0$ সমীকরণের মূলদ্বয়ের প্রকৃতি নির্ণয় কর।",
+     "modelAnswer": "$6x^{2} - 5x - 1 = 0$ সমীকরণের নিশ্চায়ক\n$= {( - 5)}^{2} - 4.6.( - 1)$\n$= 25 + 24 = 49 > 0$ এবং পূর্ণবর্গ সংখ্যা\nযেহেতু সমীকরণটির নিশ্চায়ক ০ থেকে বড় এবং পূর্ণবর্গ সংখ্যা\nসেহেতু সমীকরণটির মূলদ্বয় মূলদ ও অসমান।"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0009-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$n$ এর জন্য কোন শর্ত আরোপ করলে দৃশ্যকল্প $A$ এর একটি মধ্যপদ থাকবে? $n = 21$ হলে মধ্যপদ বা (পদসমূহের) মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $A = \\left( \\frac{2}{x} + \\frac{x}{2} \\right)^{n}$\nএখানে $n$ এর মান বিজোড় সংখ্যা হলে মধ্যপদ থাকবে দুইটি এবং $n$ এর মান জোড় সংখ্যা হলে মধ্যপদ থাকবে একটি\n$\\therefore$ $n$ এর মান জোড় সংখ্যা শর্তে $A = \\left( \\frac{2}{x} + \\frac{x}{2} \\right)^{n}$ এর একটি মধ্যপদ থাকবে।\n$n = 21$ হলে, $A = \\left( \\frac{2}{x} + \\frac{x}{2} \\right)^{21}$\nএখানে, $n = 21$ যা বিজোড় সংখ্যা\n$\\therefore$ বিস্তৃতিতে মধ্যপদ থাকবে দুইটি।\nমধ্যপদ দুইটি হবে $\\left( \\frac{21 - 1}{2} + 1 \\right)$ তম বা 11 তম পদ\nএবং $\\left( \\frac{21 + 1}{2} + 1 \\right)$ তম বা 12 তম পদ।\n11 তম পদ $={}_{}^{21}C_{10}.\\left( \\frac{2}{x} \\right)^{21 - 10}.\\left( \\frac{x}{2} \\right)^{10}$\n$= 352716.\\frac{2^{11}}{x^{11}}.\\frac{x^{10}}{2^{10}}$\n$= 352716.\\frac{2}{x}$\n$= \\frac{705432}{x}$\n12 তম পদ $={}_{}^{21}C_{11}.\\left( \\frac{2}{x} \\right)^{21 - 11}.\\left( \\frac{x}{2} \\right)^{11}$\n$= 352716.\\frac{2^{10}}{2^{10}}.\\frac{x^{11}}{2^{11}}$\n$= 352716.\\frac{x}{2}$\n$= 176358x$\nনির্ণেয় মধ্যপদসমূহের মান $\\frac{705432}{x}$ ও $176358x$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0009-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প $B$ এর জন্য প্রমাণ কর যে, $x^{9}$ এর সহগ $5^{10} - 4^{10}$",
+     "modelAnswer": "দেওয়া আছে,\n$B = {(1 - 9x + 20x^{2})}^{- 1}$\n$= {(1 - 5x - 4x + 20x^{2})}^{- 1}$\n$= {\\{ 1(1 - 5x) - 4x(1 - 5x)\\}}^{- 1}$\n$=$ ${\\{(1 - 5x)(1 - 4x)\\}}^{- 1}$\n$= \\frac{1}{(1 - 5x)(1 - 4x)}$\n$= \\frac{1}{1 - 5x} - \\frac{4}{1 - 4x}$\n$= 5{(1 - 5x)}^{- 1} - 4{(1 - 4x)}^{- 1}$\n$= 5(1 + 5^{2}x^{2} + 5^{3}x^{3} + 5^{4}x^{4} + 5^{5}x^{5} + 5^{6}x^{6} + 5^{7}x^{7} + 5^{8}x^{8}5^{9}x^{9} + 5^{10}x^{10} + \\ldots) - 4(1 + 4^{2}x^{2} + 4^{3}x^{3} + 4^{4}x^{4} + 4^{5}x^{5} +$ $4^{6}x^{6} + 4^{7}x^{7} + 4^{8}x^{8} + 4^{9}x^{9} + 4^{10}x^{10} + \\ldots)$\n$\\therefore$ $x^{9}$ এর সহগ$= 5.5^{9} - 4.4^{9} = 5^{10} - 4^{10}$\n$\\therefore$ $x^{9}$ এর সহগ $5^{10} - 4^{10}$ (প্রমাণিত)"
+    }
+   ],
+   "source": "রা. বো. ’১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0010",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১: $\\mathbf{x}^{\\mathbf{2}}\\mathbf{- 5x + 3 = 0}$ এর মূলদ্বয় $\\mathbf{\\alpha}$ ও $\\mathbf{\\beta.}$\nদৃশ্যকল্প-২ : $\\frac{\\mathbf{1 + x}}{\\sqrt{\\mathbf{1 - 2x}}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0010-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "${(3 - 2x)}^{\\frac{1}{2}}$ এর বিস্তৃতি $x$ এর কোন মানের জন্য বৈধ?",
+     "modelAnswer": "প্রদত্ত রাশি ${(3 - 2x)}^{\\frac{1}{2}} = 3^{\\frac{1}{2}}\\left( 1 - \\frac{2}{3}x \\right)^{\\frac{1}{2}}$\nপ্রদত্ত রাশির বিস্তৃতি বৈধ হওয়ার শর্ত হলো : $\\left| \\frac{2x}{3} \\right| < 1$\nবা, $- 1 < \\frac{2x}{3} < 1$\nবা, $- 3 < 2x < 3$\nবা, $- \\frac{3}{2} < \\frac{2x}{2} < \\frac{3}{2}$\nবা, $- \\frac{3}{2} < x < \\frac{3}{2}$\n$\\therefore$ $|x| < \\frac{3}{2}$\nঅর্থাৎ $|x| < \\frac{3}{2}$ এর জন্য প্রদত্ত বিস্তৃতি বৈধ।"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0010-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-১ এর সাহায়ে $\\frac{3}{5 - \\alpha}$ ও $\\frac{3}{5 - \\beta}$ মূলবিশিষ্ট সমীকরণ নির্ণয় কর।",
+     "modelAnswer": "এখানে, $x^{2} - 5x + 3 = 0$ এর মূলদ্বয় $\\alpha$ ও $\\beta$\n$\\therefore$ $\\alpha + \\beta = - \\left( \\frac{- 5}{1} \\right) = 5$\nএবং $\\alpha\\beta = - \\frac{3}{1} = 3$\n$\\frac{3}{5 - \\alpha}$ ও $\\frac{3}{5 - \\beta}$ মূলবিশিষ্ট সমীকরণ\n$x^{2} - (\\frac{3}{5 - \\alpha} + \\frac{3}{5 - \\beta}$)ী+$\\frac{3}{5 - \\alpha}.\\frac{3}{5 - \\beta} = 0$\nবা, $x^{2} - \\left\\{ \\frac{15 - 3\\beta + 15 - 3\\alpha}{(5 - \\alpha)(5 - \\beta)} \\right\\} x + \\frac{9}{25 - 5(\\alpha + \\beta) + \\alpha\\beta} = 0$\nবা, $x^{2} - \\left\\{ \\frac{30 - 3(\\alpha + \\beta)}{25 - - 5(\\alpha + \\beta) + \\alpha\\beta} \\right\\} x$+$\\frac{9}{25 - 5(\\alpha + \\beta) + \\alpha\\beta} = 0$\nবা, $x^{2} - \\left( \\frac{30 - 15}{25 - 25 + 3} \\right) + \\frac{9}{25 - 25 + 3} = 0$\nবা, , $x^{2} - \\frac{15}{3}x + \\frac{9}{3} = 0$\nবা, $x^{2} - 5x + 3 = 0$\nনির্ণেয় সমীকরণ : $x^{2} - 5x + 3 = 0$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0010-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-২ এ প্রদত্ত রাশিটির বিস্তৃতি হলে $x^{3}$ এর সহগ নির্ণয় কর।",
+     "modelAnswer": "$\\frac{1 + x}{\\sqrt{1 - 2x}} = (1 + x){(1 - x)}^{- \\frac{1}{2}}$\n$= (1 + x)\\{ 1 + \\left( - \\frac{1}{2} \\right).( - 2x) + \\frac{- \\frac{1}{2}\\left( - \\frac{1}{2} - 1 \\right)}{2!}{( - 2x)}^{2}$\n$+ \\frac{- \\frac{1}{2}\\left( - \\frac{1}{2} - 1 \\right)\\left( - \\frac{1}{2} - 2 \\right)}{3!}{( - 2x)}^{3} + \\ldots\\}$\n$= (1 + x)(1 + x + \\frac{3}{2}x^{2} + \\frac{5}{2}x^{3} + \\ldots)$\n$= 1 + 2x + \\frac{3}{2}x^{2} + 4x^{3} + \\ldots$\n$\\therefore$ রাশিটির বিস্তৃতিতে $x^{3}$ এর সহগ ৪"
+    }
+   ],
+   "source": "য. বো. ’১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0011",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{z = \\alpha + \\beta i,}$ যেখানে $\\mathbf{\\alpha}$ ও $\\mathbf{\\beta}$ বাস্তব সংখ্যা।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0011-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\frac{x^{3} - 8}{x - 2}$ বহুপদীর ঘাত নির্ণয় কর।",
+     "modelAnswer": "$\\frac{x^{3} - 8}{x - 2} = \\frac{x^{3} - 2^{3}}{x - 2}$\n$\\frac{(x - 2)(x^{2} + 2x + 4)}{x - 2} = x^{2} + 2x + 4$\n$\\therefore$ বহুপদীটির ঘাত 2."
+    },
+    {
+     "id": "hsc-hm2-05-cq-0011-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে $\\alpha - 2,$ $\\beta = \\sqrt{3}$ হলে, $z$ মূলবিশিষ্ট দ্বিঘাত সমীকরণ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $z = \\alpha + \\beta i$\nএখানে, $\\alpha = 2$ এবং $\\beta = \\sqrt{3}$\n$\\therefore$ $\\therefore = 2 + \\sqrt{3}i$\n$z = 2 + \\sqrt{3}i$ মূলবিশিষ্ট দ্বিঘাত সমীকরণের অপর মূলটি হবে $2 - \\sqrt{3}i$\n$2 + \\sqrt{3}i$ এবং $2 - \\sqrt{3}i$ মূলবিশিষ্ট দ্বিঘাত সমীরকণ,\n$x^{2} - \\left( 2 + \\sqrt{3}i + 2 - \\sqrt{3}i \\right)x + \\left( 2 + \\sqrt{3}i \\right)\\left( 2 - \\sqrt{3}i \\right) = 0$\nবা, $x^{2} - 4x + \\left\\{ 2^{2} - \\left( \\sqrt{3}i \\right)^{2} \\right\\} = 0$\nবা, $x^{2} - 4x + (4 + 3) = 0$\nবা, $x^{2} - 4x + 7 = 0$\nনির্ণেয় সমীকরণ $x^{2} - 4x + 7 = 0$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0011-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে $\\beta = 0$ এবং $\\alpha^{5}$ ও $\\alpha^{15}$ এর সহগ পরস্পর সমান হলে $\\left( 2z^{2} + \\frac{R}{z^{3}} \\right)^{10}$ এর বিস্তৃতি থেকে $R$ এর মান নির্ণয় কর।\n[কৃ. রো. ’১৭]",
+     "modelAnswer": "দেওয়া আছে, $z = \\alpha + \\beta i$\nএখানে, $\\beta = 0$\n$\\therefore$ $z = \\alpha + 0.i = \\alpha$\n$\\left( 2z^{2} + \\frac{R}{z^{3}} \\right)^{10} = \\left( \\left( 2\\alpha^{2} + \\frac{R}{\\alpha^{3}} \\right)^{10} \\right)$\n$= {(2\\alpha^{2})}^{10} +{}_{}^{10}C_{1}{(2\\alpha^{2})}^{10 - 1}.\\frac{R}{\\alpha^{3}} +{}_{}^{10}C_{2}{(2\\alpha^{2})}^{10 - 2}.\\left( \\frac{R}{\\alpha^{3}} \\right)^{2}$\n$+{}_{}^{10}C_{3}{(2\\alpha^{2})}^{10 - 3}.\\left( \\frac{R}{\\alpha^{3}} \\right)^{2} +{}_{}^{10}C_{4}{(2\\alpha^{2})}^{10 - 4}.\\left( \\frac{R}{\\alpha^{3}} \\right)^{4} + \\ldots$\n$= 1024\\alpha^{20} + 10.2^{9}.\\alpha^{18}.\\frac{R}{\\alpha^{3}} + 45.2^{8}.\\alpha^{16}.\\frac{R^{2}}{\\alpha^{6}} + 120.2^{7}.\\alpha^{14}.\\frac{R^{3}}{\\alpha^{9}} + 210.2^{6}.\\alpha^{12},\\frac{R^{4}}{\\alpha^{12}} + \\ldots$\n$= 1024\\alpha^{20} + 512.R\\alpha^{15} + 45.256.R^{2}\\alpha^{10}$ $+ 120.128.R^{3}\\alpha^{5} + 210.64.R^{4} + \\ldots$\n$= 1024\\alpha^{20} + 5120R\\alpha^{15} + 11520R^{2}\\alpha^{10}$\n$+ 15360R^{3}\\alpha^{5} + 13440R^{4} + \\ldots$\n$\\therefore$ $\\alpha^{5}$ এর সহগ $=$ $15360R^{3}$\nএবং $\\alpha^{15}$ এর সহগ $5120R$\nশর্তমতে, $15360R^{3} = 5120R$\nবা, $\\frac{R^{3}}{R} = \\frac{5120}{15360}$\nবা, $R^{2} = \\frac{1}{3}$\nবা, $R \\pm \\sqrt{\\frac{1}{3}} = \\pm \\frac{1}{\\sqrt{3}}$\nনির্ণেয় মান, $R = \\pm \\frac{1}{\\sqrt{3}}$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0012",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{=}\\left( \\mathbf{x}^{\\mathbf{2}}\\mathbf{+}\\frac{\\mathbf{3}}{\\mathbf{x}} \\right)^{\\mathbf{11}}$ . ... ... ... (1)\n$\\mathbf{g}\\left( \\mathbf{x} \\right)\\mathbf{=}\\left( \\mathbf{1 + px} \\right)^{\\mathbf{m}}$ ... (2)",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0012-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$(1 + px)^{- 1}$ এর বিস্তৃতি নির্ণয় কর।",
+     "modelAnswer": "$(1 + 3x)^{- 1} = 1 + 3x + {(3x)}^{2} + {(3x)}^{3} + {(3x)}^{4} + \\ldots$\n$= 1 + 3x + 9x^{2} + 27x^{2} + 81x^{2} + \\ldots$\nনির্ণেয় বিস্তৃতি : $1 + 3x + 9x^{2} + 27x^{2} + 81x^{2} + \\ldots$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0012-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f(x)$ এর বিস্তৃতিতে $(r + 1)$ তম ও $(r + 2)$ তম পদেও সহগ সমান হলে $r$ এর মান নির্ণয় কর।",
+     "modelAnswer": "এখানে, $f(x) = \\left( x^{2} + \\frac{3}{x} \\right)^{11}$\n$f(x) = \\left( x^{2} + \\frac{3}{x} \\right)^{11}$ এর বিস্তৃতিতে\n$(r + 1)$ তম পদ $={}_{}^{11}C_{r}.{(x^{2})}^{11 - r}.\\left( \\frac{3}{x} \\right)^{r}$\n$={}_{}^{11}C_{r}.x^{22 - 2r}.\\frac{3^{r}}{x^{r}}$\n$={}_{}^{11}C_{r}.3^{r}.x^{22 - 2r}$\n$(r + 2)$ তম পদ $={}_{}^{11}C_{r + 1}.{(x^{2})}^{11 - r - 1}.\\left( \\frac{3}{x} \\right)^{r + 1}$\n$={}_{}^{11}C_{r + 1}.x^{22 - 2r - 2}.\\frac{3^{r + 1}}{x^{r + 1}}$\n$={}_{}^{11}C_{r + 1}.3^{r + 1}.x^{22 - 2r}$\nশর্তমতে, ${}_{}^{11}C_{r}.3^{r} ={}_{}^{11}C_{r + 1}.3^{r + 1}$\nবা, $\\frac{11!}{r!(11 - r)!}.3^{r} = \\frac{11!}{(r + 1)!(11 - r - 1)!}.3^{r}.3$\nবা, $\\frac{1}{r!(11 - r)(10 - r)!} = \\frac{3}{(r + 1)r!(10 - r)!}$\nবা, $\\frac{1}{(11 - r)} = \\frac{3}{r + 1}$\nবা, $r + 1 = 33 - 3r$\nবা, $r + 3r = 33 - 1$\nবা, $4r = 32$\nবা, $r = \\frac{32}{4}$\nবা, $r = 8$\nনির্ণেয় মান : $r = 8$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0012-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$g(x)$ এ $p = - 8$ এবং $m = - \\frac{1}{2}$ হলে দেখাও যে, $x^{r}$ এর সহগ $\\frac{(2r)!2^{r}}{{(r!)}^{2}}$",
+     "modelAnswer": "এখানে $g(x) = (1 + px)^{m}$\n$p = - 8$ এবং $m = - \\frac{1}{2}$\n$\\therefore$ $g(x) = {(1 - 8x)}^{- \\frac{1}{2}}$ এর বিস্তৃতিতে $(r + 1)$ তম পদ\n$= \\frac{\\left( - \\frac{1}{2} \\right)\\left( - \\frac{1}{2} - 1 \\right)\\left( - \\frac{1}{2} - 2 \\right)\\ldots\\ldots\\ldots\\ \\left( - \\frac{1}{2} - r + 1 \\right)}{r!} = {( - 8x)}^{r}$\n$= \\frac{\\left( - \\frac{1}{2} \\right)\\left( - \\frac{3}{2} \\right)\\left( - \\frac{5}{2} \\right)\\ldots\\ldots\\ldots\\ \\left\\{ - \\frac{1}{2}(2r - 1 \\right\\}}{r!} = {( - 8x)}^{r}$\n$= \\frac{1.3.5\\ldots\\ldots..(2r - 1)\\left( - \\frac{1}{2} \\right)r}{r!}.{( - 2.2.2)}^{r}x^{r}$\n$= \\frac{1.2.3.4.5.6\\ldots\\ldots(2r - 1)(2r).\\left\\{ \\left( - \\frac{1}{2} \\right),( - 2) \\right\\}^{r}}{2.4.6.\\ \\ \\ \\ (2r).r!}.2^{r}.2^{r}.x^{r}$\n$= \\frac{(2r)!.1^{r}.2^{r}.2^{r}}{(2.1)(2.2)(2.3)\\ldots..(2.r).r!}.x^{r}$\n$= \\frac{(2r)!.2^{r}.2^{r}}{2^{r}(1.2.3\\ldots..r).r!}.x^{r} = \\frac{(2r)!.2^{r}.2^{r}}{2^{r}.r!.r!}.x^{r} = \\frac{(2r)!.2^{r}}{{(r!)}^{2}}.x^{r}$\n$\\therefore$ $x^{r}$ এর সহগ $\\frac{(2r)!.2^{r}}{{(r!)}^{2}}$ (দেখানো হলো)"
+    }
+   ],
+   "source": "চ. বো. ’১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0013",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{(1 + 2y)}^{\\mathbf{m}}$ একটি বীজগাণিতিক রাশি।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0013-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "${(42x^{2} - 13x + 1)}^{- 1}$ এর বিস্তৃতিতে $x^{n}$ এর সহগ নির্ণয় কর।",
+     "modelAnswer": "${(42x^{2} - 13x + 1)}^{- 1} = \\frac{1}{42x^{2} - 13x + 1}$\n$= \\frac{1}{1 - 7x - 6x + 42x^{2}}$\n$= \\frac{1}{(1 - 7x) - 6x(1 - 7x)}$\n$= \\frac{1}{(1 - 7x)(1 - 6x)}$\n$= \\frac{7}{1 - 7x} - \\frac{6}{1 - 6x}$\n$= 7{(1 - 7x)}^{- 1} - 6{(1 - 6x)}^{- 1}$\n$= 7(1 + 7x + 7^{2}x^{2} + 7^{3}x^{3} + \\ldots + 7^{n}x^{n} + \\ldots$\n$- 6(1 + 6x + 6^{2}x^{2} + 6^{3}x^{3} + \\ldots + 6^{n}x^{n} + \\ldots$\n$\\therefore$ বিস্তৃতিতে $x^{n}$ এর সহগ $= 7^{n}x^{n} - 6^{n}x^{n} = 7^{n + 1}$-$6^{n + 1}$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0013-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$m = 2n,\\ (n \\in Z)$ হলে দেখাও যে, উদ্দীপকের রাশিটির বিস্তৃতিতে মধ্যপদের মান $\\frac{.3.5\\ldots\\ldots.(2n - 1)}{n!}.2^{2n}.x^{n}$",
+     "modelAnswer": "প্রদত্ত বীজগাণিতিক রাশি $= {(1 + 2y)}^{m}$\n$m = 2n,\\ (n \\in Z)$ হলে, ${(1 + 2y)}^{m} = {(1 + 2y)}^{2n}$\nএখানে, $2n$ একটি জোড় সংখ্যা।\n$\\therefore$ ${(1 + 2y)}^{2n}$ এর বিস্তৃতিতে মধ্যপদ থাকবে একটি।\nমধ্যপদটি হবে $\\left( \\frac{2n}{2} + 1 \\right)$ তম বা $(n + 1)$ তম পদ।\n$(n + 1)$ তম পদ $={}_{}^{2n}C_{n}.{(2y)}^{n}$\n$= \\frac{(2n)!}{n!(2n - n)!}2^{n}y^{n}$\n$= \\frac{(2n)!}{n!n!}2^{n}y^{n}$\n$= \\frac{1.2.3.4.5.6\\ldots\\ldots.(2n - 1)2n}{n!n!}2^{n}y^{n}$\n$= \\frac{\\left\\{ 1.3.5\\ldots..(2n - 1) \\right\\}(2.4.6\\ldots\\ldots..2n)}{n!n!}2^{n}y^{n}$\n$= \\frac{\\left\\{ 1.3.5\\ldots..(2n - 1) \\right\\}\\{(2.1).(2.2).(2.3).\\ldots\\ldots..2n)}{n!n!}2^{n}y^{n}$\n$= \\frac{\\left\\{ 1.3.5\\ldots\\ldots..(2n - 1) \\right\\} 2^{n}(1.2.3\\ldots\\ldots\\ldots.n)}{n!n!}2^{n}y^{n}$\n$= \\frac{\\left\\{ 1.3.5\\ldots\\ldots..(2n - 1) \\right\\}.n!}{n!n!}2^{n}y^{n}$\n$= \\frac{1.3.5\\ldots\\ldots..(2n - 1)}{n!}2^{n}y^{n}$\n$\\therefore$ রাশিটির বিস্তৃতিতে মধ্যপদের মান : $\\frac{1.3.5\\ldots\\ldots..(2n - 1)}{n!}2^{n}y^{n}$\n(দেখানো হলো)\n[বি. দ্র: প্রশ্নে $x^{n}$ এর পরিবর্তে $y^{n}$ হবে]"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0013-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$m = 20$ হলে উদ্দীপরেক রাশিটির বিস্তৃতিতে দুইটি ক্রমিক পদের সহগের অনুপাত $11:20$ হয়। পদ দুইট নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত বীজগাণিতিক রাশি ${(1 + 2y)}^{m}$\n$m = 20$ হলে, ${(1 + 2y)}^{m} = {(1 + 2y)}^{20}$\nমনে করি, রাশিটির বিস্তৃতিতে ক্রমিক পদ দুইটি যথাক্রমে $r + 1$ তম পদ এবং $r + 2$ তম পদ।\n$r + 1$ তম পদ $={}_{}^{20}C_{r}.{(2y)}^{r} ={}_{}^{20}C_{r}.2^{r}.y^{r}$\n$r + 2$ তম পদ $={}_{}^{20}C_{r + 1}.{(2y)}^{r + 1} ={}_{}^{20}C_{r + 1}.2^{r + 1}.y^{r + 1}$\nশর্তমতে, ${}_{}^{20}C_{r}.2^{r}:{}_{}^{20}C_{r + 1}.2^{r + 1} = 11:20$\nবা, $\\frac{{}_{}^{20}C_{r}.2^{r}}{{}_{}^{20}C_{r + 1}.2^{r + 1}} = \\frac{11}{20}$\nবা, $\\frac{\\frac{20!}{r!(20 - r)!}.2^{r}}{\\frac{20!}{(r + 1)!(20 - r - 1)!}.2^{r}.2} = \\frac{11}{20}$\nবা, $\\frac{\\frac{20!}{r!(20 - r)(20 - r - 1)!}}{\\frac{20!}{(r + 1)r!(20 - r - 1)!}.2} = \\frac{11}{20}$\nবা, $\\frac{r + 1}{2(20 - r)} = \\frac{11}{20}$\nবা, $\\frac{r + 1}{40 - 2r} = \\frac{11}{20}$\nবা, $20r + 20 = 440 - 22r$\nবা, $20r + 22r = 440 - 20$\nবা, $40r = 420$\n$r$ ক্রমিক পদ দুইটি যথাক্রমে $10 + 1$ তম বা 11 তম পদ $={}_{}^{20}C_{10}.{(2y)}^{10}$ এবং $10 + 2$ তম বা 12 তম পদ $={}_{}^{20}C_{11}.{(2y)}^{11}$\nনির্ণেয় 11 তম পদ $={}_{}^{20}C_{10}.{(2y)}^{10}$\nএবং 12 তম পদ $={}_{}^{20}C_{11}.{(2y)}^{11}$।"
+    }
+   ],
+   "source": "সি. বো. ’১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0014",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{=}\\mathbf{x}^{\\mathbf{4}}\\mathbf{- 13}\\mathbf{x}^{\\mathbf{3}}\\mathbf{+ 61}\\mathbf{x}^{\\mathbf{2}}\\mathbf{- 107x + 58,\\ \\ g}\\left( \\mathbf{x} \\right)\\mathbf{=}\\frac{\\mathbf{x}}{\\mathbf{1 - 4x + 3}\\mathbf{x}^{\\mathbf{2}}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0014-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "উদাহরণসহ পৃথায়কের সংজ্ঞা দাও।",
+     "modelAnswer": "$ax^{2} + bx + c = 0\\ (a \\neq 0$ দ্বিঘাত সমীকরণের মূলদ্বয়,\n$\\frac{- b + \\sqrt{b^{2} - 4ac}}{2a}$ এবং $\\frac{–b - \\sqrt{b^{2} - 4ac}}{2a}$\nযেখানে, $a,\\ b,\\ c$ বাস্তব সংখ্যা। এখানে উভয় মূলেই $\\sqrt{b^{2} - 4ac}$ বিদ্যমান।\nসুতরাং $b^{2} - 4ac$ এর বিভিন্ন মানের জন্য মূলদ্বয়ের প্রকৃতিও পরিবর্তিত হয়্\nঅর্থাৎ, $(b^{2} - 4ac)$ এর মান পর্যালোচনা করে দ্বিঘাত সমীকরণের মূলের প্রকৃতি নিশ্চিতভাবে\nনিরূপণ করা যায় বা বিভিন্ন প্রকার মূলকে পৃথক করা যায়। এজন্য $(b^{2} - 4ac)$ কে উল্লেখিত\nদ্বিঘাত সমীকরণের পৃথায়ক বা নিশ্চায়ক বলে। যেমন :\n$2x^{2} + 7x + 3 = 0$ সমীকরণের পৃথায়ক $= 7^{2} - 4.2.3$\n$= 49 - 24 = 25$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0014-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f(x) = 0$ সমীকরণের একটি মূল $5 + 2i$ হলে অপর মূলগুলো নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = x^{4} + 13x^{3} + 61x^{2} - 107x + 58$\nএখানে, $f(x) = 0$\nবা, $x^{4} - 13x^{3} + 61x^{2} - 107x + 58 = 0$\nসমীকরণটির একটি মূল $5 + 2i$\n$\\therefore$ সমীকরণটির অপর একটি মূল $5 - 2i$\n$5 + 2i$ এবং $5 - 2i$ মূলবিশিষ্ট দ্বিঘাত সমীকরণ,\n$x^{2} - (5 + 2i + 5 - 2i)x + (5 + 2i)(5 - 2i) = 0$\nবা, $x^{2} - 10x + 25 + 4 = 0$\nবা, $x^{2} - 10x + 29 = 0$\n$\\therefore x^{4} - 13x^{3} + 61x^{2} - 107x + 58$ এর একটি দ্বিঘাত উৎপাদক\n$x^{2} - 10x + 29$\nএখন, $x^{4} - 13x^{3} + 61x^{2} - 107x + 58 = 0$\nবা, $x^{4} - 10x^{3} + {29x}^{2} - 3x^{3} + 30x^{2} - 87x - 2x^{2} - 20x + 58 = 0$\nবা, $x^{2}\\left( x^{2} - 10x + 29 \\right) - 3x\\left( x^{2} - 10x + 29 \\right) + 2\\left( x^{2} - 10x + 29 \\right) = 0$\nবা, $\\left( x^{2} - 10x + 29 \\right)(x^{2} - 3x + 2) = 0$\nবা, $\\left( x^{2} - 10x + 29 \\right)(x^{2} - x - 2x + 2) = 0$\nবা, $\\left( x^{2} - 10x + 29 \\right)\\{ x(x - 1) - 2(x - 1)\\}$\nবা, $\\left( x^{2} - 10x + 29 \\right)(x - 1)(x - 2) = 0$\n$\\therefore$ $x = 5 + 2i,\\ 502i,\\ 1,\\ 2$\n$\\therefore$ অপর মূলগুলো $5 - 2i,\\ 1,\\ 2.$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0014-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$g(x)$ এর বিস্তৃতিতে $x^{r}$ এর সহগ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে,\n$g(x) = \\frac{x}{1 - 4x + 3x^{2}}$\n$= \\frac{x}{1 - 3x - x + 3x^{2}}$\n$= \\frac{x}{2(1 - 3x) - x(1 - 3x)} = \\frac{x}{(1 - 3x)(1 - x)}$\n$= \\frac{1}{2(1 - 3x)} - \\frac{1}{2(1 - x)} = \\frac{1}{2}(1 - 3x)^{- 1} - \\frac{1}{2}(1 - x)^{- 1}$\n$= \\frac{1}{2}(1 + 3x + 3^{2}x^{2} + 3^{3}x^{3} + \\ldots + 3^{r}x^{r} + \\ldots)$\n$- \\frac{1}{2}(1 + x + x^{2} + x^{32} + \\ldots + 3^{r}x^{r} + \\ldots)$\n$\\therefore$ $x^{r}$ এর সহগ $= \\frac{1}{2}.3^{r} - \\frac{1}{2} = \\frac{1}{2}(3^{r} - 1)$"
+    }
+   ],
+   "source": "ব. বো. ’১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0015",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{P = 4x + 3}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0015-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\left( 2x^{2} - \\frac{3}{x} \\right)^{12}$ এর বিস্তৃতিতে মধ্যপদ নির্ণয় কর।",
+     "modelAnswer": "$\\left( 2x^{2} - \\frac{3}{x} \\right)^{12}$ এর ঘাত 12 যা জোড় সংখ্যা।\n$\\therefore$ রাশিটির বিস্তৃতিতে মধ্যপদ থাকবে একটি।\nমধ্যপদটি হবে $\\left( \\frac{12}{2} + 1 \\right)$ তম বা 7তম পদ।\n7 তম পদ $={}_{}^{12}C_{6}.{({2x}^{2})}^{12 - 6}.\\left( - \\frac{3}{x} \\right)^{6}$\n$= 924.2^{6}.x^{12}.\\frac{3^{6}}{x^{6}} = 924.64.729.x^{6} = 43110144x^{6}$\n$\\therefore$ রাশিটির বিস্তৃতিতে মধ্যপদ $43110144x^{6}$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0015-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$P^{34}$ এর বিস্তৃতিতে দুইটি ক্রমিক পদের সমান হলে এ পদ দুইটির $x$ এর ঘাত নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $P = 4x + 3$\n$\\therefore$ $P^{34} = (3 + 4x)^{34}$\nমনে করি, $(3 + 4x)^{34}$ এর বিস্তৃতিতে $r + 1$ তম এবং $r + 2$ তম ক্রমিক পদ দুইটির সহগ সমান।\n$(r + 1)$ তম পদ $={}_{}^{34}C_{r}.3^{34 - r}.(4x)^{r} ={}_{}^{34}C_{r}.3^{34 - r}.4^{r}.x^{r}$\n$(r + 2)$ তম পদ $={}_{}^{34}C_{r + 1}.3^{34 - r - 1}.(4x)^{r + 1}$\n$={}_{}^{34}C_{r + 1}.3^{33 - r}.4^{r + 1}.x^{r + 1}$\nশর্তমতে, ${}_{}^{34}C_{r}.3^{34 - r}.4^{r} = ={}_{}^{34}C_{r + 1}.3^{33 - r}.4^{r + 1}$\nবা, $\\frac{34!}{r!(34 - r)!}.3^{34}.3^{- r}.4^{r} = \\frac{34!}{(r + 1)!(34 - r - 1)!}.3^{33}.3^{- r}.4^{r}.4$\nবা, $\\frac{3}{r!(34 - r)(33 - r)!} = \\frac{434!}{(r + 1)r!(33 - r)!}$\nবা, $\\frac{3}{34 - r} = \\frac{4}{r + 1}$\nবা, $3r + 3 = 136 - 4r$\nবা, $3r + 4r = 136 - 3$ বা, $7r = 133$ বা, $r = \\frac{133}{7} = 19$\n$\\therefore$ $(r + 1)$ তম পদে $x$ এর ঘাত $= 19$\n$(r + 2)$তম পদে $x$ এর ঘাত $= 19 + 1 = 20$\n$\\therefore$ পদ দুইটিতে $x$ এর ঘাত $19$ এবং $20$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0015-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$P^{- \\frac{1}{2}}$ এর বিস্তৃতিতে $r^{r}$ এর সহগ নির্ণয় করে বিস্তৃতিটির পঞ্চম পদটিও বের কর।",
+     "modelAnswer": "দেওয়া আছে, $P = 4x + 3$\n$\\therefore$ $P^{- \\frac{1}{2}} = {(3 + 4x)}^{- \\frac{1}{2}}$\n$= \\left\\{ 3\\left( 1 + \\frac{4}{3}x \\right) \\right\\}^{- \\frac{1}{2}}$\n$= 3^{- \\frac{1}{2}}\\left( 1 + \\frac{4}{3}x \\right)^{- \\frac{1}{2}}$\nবিস্ৃততিতে $(r + 1)$ তম পদ\n$= 3^{- \\frac{1}{2}}\\frac{\\left( - \\frac{1}{2} \\right)\\left( - \\frac{1}{2} - 1 \\right)\\left( - \\frac{1}{2} - 2 \\right)\\ldots\\ldots.\\left( - \\frac{1}{2} - r + 1 \\right)}{r!}\\left( \\frac{4}{3}x \\right)^{r}$\n$= 3^{- \\frac{1}{2}}\\frac{\\left( - \\frac{1}{2} \\right)\\left( - \\frac{3}{2} \\right)\\left( - \\frac{5}{2} \\right)\\ldots\\ldots\\left\\{ - \\frac{1}{2}(2r - 1) \\right\\}.}{r!}.\\frac{4^{r}}{3^{r}}x^{r}$\n$= \\frac{( - 1)^{r}.1.3.5\\ldots\\ldots(2r - 1).\\frac{1}{2^{r}}.2^{r}.2^{r}}{r!.3^{\\frac{1}{2} + r}}x^{r}$\n$= \\frac{( - 1)^{r}\\{ 1.3.5\\ldots\\ldots(2r - 1).\\}.2^{r}}{2.4.6\\ldots\\ldots.2r.r!.3^{\\frac{1}{2} + r}}x^{r}$\n$= \\frac{( - 1)^{r}(2r)!2^{r}}{\\left\\{ (2,1).(2.2).(2.3)\\ldots\\ldots\\ldots(2.r) \\right\\}.r!.3^{\\frac{1}{2} + r}}x^{r}$\n$= \\frac{( - 1)^{r}(2r)!2^{r}}{2^{r}.(1.2.3\\ldots\\ldots.r)r!.3^{\\frac{1}{2} + r}}x^{r}$\n$= \\frac{( - 1)^{r}(2r)!}{r!.r!.3^{\\frac{1}{2} + r}}x^{r} = \\frac{( - 1)^{r}(2r)!}{(r!)^{2}.3^{\\frac{1}{2} + r}}x^{r}$\nপ্রফেসর এ. এম. এম. আহসান উল্লাহ, জাকারিয়া তৌহিদ, প্রকৌ. মেহেদী হাসান ও তাহমিনা বেগম স্যাারের বইয়ের সৃজনশীল প্রশ্ন ও সমাধান\nঅনুশীলনী (৫.২)"
+    }
+   ],
+   "source": "দি. বো. ’১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0016",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{(1 - 2y)}^{\\mathbf{n}}$ একটি বীজগাণিতিক রাশি।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0016-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "${(42x^{2} - 13x + 1)}^{- 1}$ এর বিস্তৃতিতে $x^{n}$ এর সহগ নির্ণয় কর।",
+     "modelAnswer": "${(42x^{2} - 13x + 1)}^{- 1}$\n$= \\frac{1}{42x^{2} - 13x + 1}$\n$= \\frac{1}{1 - 7x - 6x + 2x^{2}}$\n$= \\frac{1}{(1 - 7x) - 6x(1 - 7x)} = \\frac{1}{(1 - 7x)(1 - 6x)}$\n$= \\frac{1}{1 - 7x} - \\frac{1}{1 - 6x} = 7{(1 - 7x)}^{- 1} - 6{(1 - 6x)}^{- 1}$\n$= 7(1 + 7x + 7^{2}x^{2} + 7^{3}x^{3} + \\ldots\\ldots\\ldots + 7^{n}x^{n} + \\ldots)$\n$- 6(1 + 6x + 6^{2}x^{2} + 6^{3}x^{3} + \\ldots\\ldots\\ldots + 6^{n}x^{n} + \\ldots)$\n$\\therefore$ বিস্তৃতিতে $x^{n}$ এর সহগ $= 7.7^{n} - 6.6^{n} = 7^{n + 1} - 6^{n + 1}$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0016-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$n = 2m,\\ (m \\in Z)$ হলে উদ্দীপকের রাশিটির মধ্যপদ নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত বীজগাণিতিক রাশি $= {(1 - 2y)}^{n}$\n$n = 2m,\\ (m \\in Z)$ হলে, ${(1 - 2y)}^{n} = {(1 - 2y)}^{2m}$\nএখানে, $2m$ একটি জোড় সংখ্যা।\n$\\therefore$ ${(1 - 2y)}^{2m}$ এর বিস্তৃতিতে মধ্যপদ থাকবে একটি।\nমধ্যপদটি হবে $\\left( \\frac{2m}{2} + 1 \\right)$ তম বা $(m + 1)$ তম পদ।\n$(m + 1)$ তম পদ $={}_{}^{2m}C_{m}.{( - 2y)}^{m}$\n$= \\frac{(2m)!}{m!(2m - m)!}{( - 2)}^{m}y^{m}$\n$= \\frac{(2m)!}{m!m!}{( - 2)}^{m}y^{m}$\n$= \\frac{\\left\\{ 1.3.5\\ldots\\ldots\\ldots.(2m - 1) \\right\\}(2.4.6\\ldots\\ldots\\ldots 2m)}{m!m!}{( - 2)}^{m}y^{m}$\n$= {( - 2)}^{m}y^{m}\\frac{\\left\\{ 1.3.5\\ldots\\ldots\\ldots(2m - 1) \\right\\}\\{(2.1).(2.2.).(2.3)\\ldots..(2.m))\\}}{m!m!}$\n$= {( - 2)}^{m}y^{m}\\frac{\\left\\{ 1.3.5\\ldots\\ldots\\ldots(2m - 1) \\right\\} 2^{m}.(1.2.3\\ldots\\ldots..m)}{m!m!}$\n$= {( - 1)}^{m}.2^{2m}y^{m}\\frac{1.3.5\\ldots\\ldots\\ldots(2m - 1)m!}{m!m!}$\n$= \\frac{1.3.5\\ldots\\ldots\\ldots(2m - 1)}{m!}{( - 1)}^{m}.2^{2m}y^{m}$\n$\\therefore$ রাশিটির বিস্তৃতিতে মধ্যপদেও মান $\\frac{1.3.5\\ldots\\ldots\\ldots(2m - 1)}{m!}{( - 1)}^{m}.2^{2m}y^{m}$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0016-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$n = 20$ হলে উদ্দীপকে উল্লেখিত রাশিটির বিস্তৃতিতে দুইট ক্রমিক পদের সহগের অনুপাত ২:৩ হলে ক্রমিক পদ দুইটি নির্ণয় সম্ভব কি-না, যাচাই কর।",
+     "modelAnswer": "প্রদত্ত বীজগাণিতিক রাশি $= {(1 - 2y)}^{n}$\n$n = 20$ হলে, ${(1 - 2y)}^{n} = {(1 - 2y)}^{20}$\nমনে করি, রাশিটির বিস্তৃতিতে ক্রমিক পদ দুইটি যথাক্রমে $(r + 1)$ তম পদ এবং $(r + 2)$ তম পদ\n$(r + 1)$ তম পদ $={}_{}^{20}C_{r}.{( - 2y)}^{r} ={}_{}^{20}C_{r}.{( - 2)}^{r}.y^{r}$\n$(r + 2)$তম পদ $={}_{}^{20}C_{r + 1}.{( - 2y)}^{r + 1} ={}_{}^{20}C_{r + 1}.{( - 2)}^{r + 1}.y^{r + 1}$\nশর্তমতে, ${}_{}^{20}C_{r}.{( - 2)}^{r}:\\ {}_{}^{20}C_{r| + 1}.{( - 2)}^{r + 1} = 2:3$\nবা, $\\frac{{}_{}^{20}C_{r}.{( - 2)}^{r}}{{}_{}^{20}C_{r| + 1}.{( - 2)}^{r + 1}} = \\frac{2}{3}$\nবা, $\\frac{\\frac{(20)!}{r!(20 - r)!}{( - 2)}^{r}}{\\frac{(20)!}{(r + 1)!(20 - r - 1)!}{( - 2)}^{r + 1}} = \\frac{2}{3}$\nবা, $\\frac{\\frac{(20)!}{r!(20 - r)(20 - r - 1)!}{( - 2)}^{r}}{\\frac{(20)!}{(r + 1)r!(20 - r - 1)!}{( - 2)}^{r}.{( - 2)}^{1}} = \\frac{2}{3}$\nবা, $\\frac{(20)!}{r!(20 - r)(20 - r - 1)!} \\times \\frac{(r + 1)r!(20 - r - 1)!}{(20)!( - 2)} = \\frac{2}{3}$\nবা, $\\frac{r + 1}{20 - r} \\times \\frac{1}{- 2} = \\frac{2}{3}$\nবা, $\\frac{r + 1}{2r - 40} = \\frac{2}{3}$\nবা, $4r - 80 = 3r + 3$\nবা, $4r - 3r = 80 + 3$\n$\\therefore$ $r - 83$\n$\\therefore$ ক্রমিক পদ দুইটি যথাক্রমে $83 + 1$ তম বা 84 তম পদ এবং $83 + 2$ তম বা = 85 তম পদ।\n$\\therefore$ রাশিটির বিস্তৃতিতে দুইটি ক্রমিক পদেও সহগের অনুপাত $2:3$ হলে ক্রমিক পদ দুইটি নির্ণয় সম্ভব।"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0017",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{P =}{\\mathbf{(x}\\mathbf{y}^{\\mathbf{- 1}}\\mathbf{+ y}\\mathbf{x}^{\\mathbf{- 1}}\\mathbf{)}}^{\\mathbf{21}}\\mathbf{,\\ Q = 1 - 4x - 21}\\mathbf{x}^{\\mathbf{2}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0017-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\left( 2x^{2} - \\frac{3}{x} \\right)^{15}$ এর বিস্তৃতিতে $x^{18}$ এর সহগ নির্ণয় ক",
+     "modelAnswer": "ধরি, $\\left( 2x^{2} - \\frac{3}{x} \\right)^{15}$ এর বিস্তৃতিতে $(r + 1)$ তম পদে বিদ্যমান\n$\\therefore$ $(r + 1)$ তম পদ $={}_{}^{15}C_{r}.{({2x}^{2})}^{15 - r}.\\left( - \\frac{3}{x} \\right)^{r}$\n$={}_{}^{15}C_{r}.2^{15 - r}.x^{30 - 2r}{( - 3)}^{r}x^{- r}$\n$={}_{}^{15}C_{r}.2^{15 - r}$,$\\ {( - 3)}^{r}.x^{30 - 3r}$\nযেহেতু এ পদটিতে $x^{18}$ বিদ্যমান।\nসেহেতু $x^{30 - 3r} = x^{18}$\nবা, $30 - 3r = 18$\nবা, $3r = 30 - 18$\nবা, $3r = 12$\nবা, $r = \\frac{12}{3}$\n$\\therefore$ $r = 4$\n$\\therefore$ $(4 + 1)$ বা 5 তম পদে $x^{18}$ আছে।\n$x^{18}$ এর সহগ $={}_{}^{15}C_{4}.2^{15 - 4}.{( - 3)}^{4}$\n$= 1365.2^{11}.{( - 3)}^{4}$\n$= 226437120$\nনির্ণেয় $x^{18}$ এর সহগ : $226437120$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0017-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$P$ এর বিস্তৃতিতে মধ্যপদ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $P = {(xy^{- 1} + yx^{- 1})}^{21}$\n$= {(\\frac{x}{y} + \\frac{y}{x})}^{21}$\nরাশিটির ঘাত $21$ যা বিজোড় সংখ্যা। অর্থাৎ রাশিটির বিস্তৃতিতে মধ্যপদ হবে দুইটি।\nসুতরাং রাশিটির বিস্তৃতিতে $\\left( \\frac{21 - 1}{2} + 1 \\right)$ তম এবং $\\left( \\frac{21 + 1}{2} + 1 \\right)$ তম অর্থাৎ $(10 + 1)$ তম এবং $(11 + 1)$ তম পদদ্বয় হবে মধ্যপদ।\n$\\therefore$ $(10 + 1)$ তম পদ $={}_{}^{21}C_{10}.\\left( \\frac{x}{y} \\right)^{21 - 10}\\left( \\frac{y}{x} \\right)^{10}$\n$= 352716\\left( \\frac{x}{y} \\right)^{11}\\left( \\frac{y}{x} \\right)^{10}$\n$= 352716\\frac{x^{11 - 10}}{y^{11 - 10}}$\n$= \\frac{35276x}{y}$\n$(11 + 1)$ তম পদ $={}_{}^{21}C_{11}.\\left( \\frac{x}{y} \\right)^{21 - 11}\\left( \\frac{y}{x} \\right)^{11}$\n$= 352716\\left( \\frac{x}{y} \\right)^{10}\\left( \\frac{y}{x} \\right)^{11}$\n$= 352716\\frac{y^{11 - 10}}{x^{11 - 10}}$\n$= \\frac{35276y}{x}$\nনির্ণেয় মধ্যপদ্বয় $\\frac{35276x}{y}$ ও $\\frac{35276y}{x}$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0017-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$Q^{- 1}$ এর বিস্তৃতিতে প্রমাণ কর যে, $x^{10}$ এর সহগ $\\frac{1}{10}$ $(3^{11} + 7^{11})$",
+     "modelAnswer": "দেওয়া আছে, $Q = 1 - 4x - 21x^{2}$\n$= 1 - 7x + 3x - 21x^{2}$\n$= 1(1 - 7x) + 3x(1 - 7x)$\n$= (1 - 7x)(1 + 3x)$\nএখন, $Q^{- 1} = \\frac{1}{Q} = \\frac{1}{(1 - 7x)(1 + 3x)}$\n$= \\frac{1}{10}\\left( \\frac{3}{1 + 3x} + \\frac{7}{1 - 7x} \\right)$\n$= \\frac{1}{10}\\{ 3(1 - 3x + 3^{2}x^{2} - \\ldots + 3^{10}x^{10} - \\ldots$}\n+$7(1 + 7x + 7^{2}x^{2} + \\ldots + 7^{10}x^{10} + \\ldots$)\n$\\therefore$ $x^{10}$ এর সহগ $\\frac{1}{10}\\left( 3.3^{10} + 7.7^{10} \\right) = \\frac{1}{10}\\left( 3^{11} + 7^{11} \\right)$\n$\\therefore$ $x^{10}$ এর সহগ $\\frac{1}{10}\\left( 3^{11} + 7^{11} \\right)$ (প্রমাণিত)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0018",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "= -এর বিস্তৃতিতে মধ্যপদটি হলো-\n$\\frac{\\mathbf{1.3.5\\ldots\\ldots\\ldots}\\left( \\mathbf{2n - 1} \\right)}{\\underline{\\left| \\mathbf{n} \\right.\\ }}\\mathbf{( - 2)}^{\\mathbf{n}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0018-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\left( x - \\frac{1}{x} \\right)^{6}$ কে দ্বিপদী ধারায় বিস্তৃত কর।",
+     "modelAnswer": "$\\left( x - \\frac{1}{x} \\right)^{6} = x^{6} +{}_{}^{6}C_{1}x^{6 - 1}\\left( - \\frac{1}{x} \\right) +{}_{}^{6}C_{2}x^{6 - 2}\\left( - \\frac{1}{x} \\right)^{2} +{}_{}^{6}C_{3}x^{6 - 3}\\left( - \\frac{1}{x} \\right)^{3} +{}_{}^{6}C_{4}x^{6 - 4}\\left( - \\frac{1}{x} \\right)^{4} +{}_{}^{6}C_{5}x^{6 - 5}\\left( - \\frac{1}{x} \\right)^{5} + \\left( - \\frac{1}{x} \\right)^{6}$\n$= x^{6} - 6x^{5} + \\frac{1}{x} + \\frac{6.5}{1.2}x^{4}.\\frac{1}{x^{2}} - \\frac{6.5.4}{1.2.3}x^{3}.\\frac{1}{x^{3}} + \\frac{6.5.4.3}{1.2.3.4}x^{2}.\\frac{1}{x^{4}} - \\frac{6.5.4.3.2}{1.2.3.4.5}x.\\frac{1}{x^{5}} + \\frac{1}{x^{6}}$\n$\\therefore\\left( x - \\frac{1}{x} \\right) = x^{6} - 6x^{4} + 15x^{2} - 20 + \\frac{15}{x^{2}} - \\frac{6}{x^{4}} + \\frac{1}{x^{6}}$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0018-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দ্বিপদীটির $x$ বর্জিত পদেও মান নির্র্ণয় কর।",
+     "modelAnswer": "প্রদত্ত রাশি, $\\left( x - \\frac{1}{x} \\right)^{2n}$\nএনে করি, প্রদত্ত রাশির $(r + 1)$ তম পদ $x$ বর্জিত\n$\\therefore$ $(r + 1)$ তম পদ $={}_{}^{2n}C_{r}.\\left( \\frac{x}{y} \\right)^{2n - r}\\left( - \\frac{1}{n} \\right)^{r}$\n$={}_{}^{2n}C_{r}.x^{2n - 2r}( - 1)^{r}$\nএর পদটি $x$ বর্জিত হবে যদি $2n - 2r = 0$\nবা, $2n = 2r$\nবা, $n = r$\n$\\therefore$ $(n + 1)$ তম পদ $x$ বর্জিত এবং এর মান $={}_{}^{2n}C_{n}.{( - 1)}^{2}$\n$= {( - 1)}^{n}.\\frac{\\underline{\\left| 2n \\right.\\ }}{\\underline{\\left| n \\right.\\ }.\\underline{\\left| 2n - n \\right.\\ }}$\n$= {( - 1)}^{n}.\\frac{\\underline{\\left| 2n \\right.\\ }}{{(\\underline{\\left| n \\right.\\ }.)}^{2}}$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0018-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের দ্বিপদীর ক্ষেত্রে মধ্যপদটি যুক্তিসঙ্গত কি-না তা যাচাই কর।",
+     "modelAnswer": "$\\left( x - \\frac{1}{x} \\right)^{2n}$ এর বিস্তৃতিতে মধ্যপদ হবে $\\left( \\frac{2n}{2} + 1 \\right)$ তম\nবা, $(n + 1)$ তম পদ\n$\\therefore$ মধ্যপদ $={}_{}^{2n}C_{n}.x^{n}\\frac{1}{x^{n}}( - 1)^{n}$\n$={}_{}^{2n}C_{n}( - 1)^{n}$\n$= \\frac{(2n)!}{{(n!)}^{2}}( - 1)^{n}$\n$= \\frac{2n(2n - 1)(2n - 2)\\ldots\\ldots 6.5.4.3.2.1}{{(n!)}^{2}}( - 1)^{n}$\n$= \\frac{\\left\\{ 1.3.4.\\ldots\\ldots(2n - 1) \\right\\}(2.4.6\\ldots\\ldots.2n)}{{(n!)}^{2}}( - 1)^{n}$\n$= \\frac{1.3.4.\\ldots\\ldots(2n - 1).2^{n}n!}{{(n!)}^{2}}( - 1)^{n}$\n$= \\frac{1.3.4.\\ldots\\ldots(2n - 1)}{n!}( - 2)^{n}$\nসুতরাং প্রদত্ত দ্বিপদীর ক্ষেত্রে মধ্যপদটি যুক্তিসঙ্গত।"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0019",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\left( \\mathbf{2}\\mathbf{x}^{\\mathbf{2}}\\mathbf{-}\\frac{\\mathbf{3}}{\\mathbf{x}} \\right)^{\\mathbf{n}}$ এবং $\\mathbf{(1 - 2x)}^{\\mathbf{-}\\frac{\\mathbf{1}}{\\mathbf{2}}}$ দুইটি দ্বিপদী রাশি।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0019-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের ২য় রাশিকে ৪র্থ পদ পর্যন্ত বিস্তৃতি কর।",
+     "modelAnswer": "প্রদত্ত রাশি ${(1 - 2x)}^{- \\frac{1}{2}}$\n$= 1 + \\left( - \\frac{1}{2} \\right)( - 2x) + \\frac{- \\frac{1}{2}\\left( - \\frac{1}{2} - 1 \\right)}{\\underline{\\left| 2 \\right.\\ }}( - 2x)^{2}$\n+$\\frac{- \\frac{1}{2}\\left( - \\frac{1}{2} - 1 \\right)\\left( - \\frac{1}{2} - 2 \\right)}{\\underline{\\left| 3 \\right.\\ }}( - 2x)^{23} + \\ldots$\n$= 1 + x + \\frac{3}{2}x^{2} + \\frac{5}{2}x^{3}$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0019-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে উল্লেখিত ১ম রাশির $x^{10}$ এর সহগ নির্ণয় কর।",
+     "modelAnswer": "$\\left( 2x^{2} - \\frac{3}{x} \\right)^{n}$এর বিস্তৃতিতে $(r + 1)$ তম পদ\n$={}_{}^{11}C_{n}.{(2x^{2})}^{11 - r}\\left( - \\frac{3}{x} \\right)^{r}$\n$={}_{}^{11}C_{n}.2^{11 - r}.x^{22 - 3r}.3^{r}.( - 1)^{r}$\n$x^{10}$ এর সহগের জন্য, $22 - 3r = 10$\n$\\overset{\\Rightarrow}{}$ $r = 4$\n$\\therefore$ $x^{10}$ এর সহগ $={}_{}^{11}C_{4}.2^{7}..3^{4}.( - 1)^{4} ={}_{}^{11}C_{4}.2^{7}..3^{4}$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0019-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে উল্লেখিত ২য় রাশি হতে দেখাও যে, এর $(r + 1)$ তম পদেও সহগ $\\frac{\\underline{\\left| 2r \\right.\\ }}{2^{r}{(\\underline{\\left| 2r \\right.\\ })}^{2}}$",
+     "modelAnswer": "$(1 - 2x)^{- \\frac{1}{2}}$এর বিস্তৃতিতে $(r + 1)$ তম পদ\n$= \\frac{\\frac{1}{2}\\left( \\frac{1}{2} + 1 \\right)\\left( \\frac{1}{2} + 2 \\right)\\ldots.\\left( \\frac{1}{2} + r - 1 \\right)}{\\underline{\\left| r \\right.\\ }}{(2x)}^{r}$\n$= \\frac{\\frac{1}{2}.\\frac{3}{2}.\\frac{5}{2}\\ldots.\\frac{2r - 1}{2}}{\\underline{\\left| r \\right.\\ }}2^{r}x^{r}$\n$= \\frac{1.3.5\\ldots..(2r - 1)}{\\underline{\\left| r \\right.\\ }}2^{r}x^{r}$\n$= \\frac{1.2.3.4.5.6\\ldots\\ldots..(2r - 1).2r}{\\underline{\\left| r \\right.\\ }(2.4.6\\ldots\\ldots.2r)}x^{r}$\n$= \\frac{\\underline{\\left| 2r \\right.\\ }}{\\underline{\\left| r \\right.\\ }\\{ 2^{r}\\underline{\\left| r \\right.\\ }\\}}x^{r} = \\frac{\\underline{\\left| 2r \\right.\\ }}{2^{r}{\\{\\underline{\\left| r \\right.\\ }\\}}^{2}}x^{r}$\n$\\therefore$ $(r + 1)$ তম পদেও সহগ $= \\frac{\\underline{\\left| 2r \\right.\\ }}{2^{r}{\\{\\underline{\\left| r \\right.\\ }\\}}^{2}}$ (দেখানো হলো)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0020",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{(1 + x)}^{\\mathbf{P}}\\left( \\mathbf{1 +}\\frac{\\mathbf{1}}{\\mathbf{x}} \\right)^{\\mathbf{q}}$ এবং ${\\mathbf{(1 - 5x + 6}\\mathbf{x}^{\\mathbf{2}}\\mathbf{)}}^{\\mathbf{- 1}}$ দুইটি দ্বিপদী রাশি।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0020-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$P = 4$ হলে, ${(1 + x)}^{P}$ কে প্যাসকেলের ত্রিভুজের সাহায্যে বিস্তৃতি কর।",
+     "modelAnswer": "$P = 4$ হলে, ${(1 + x)}^{P} = {(1 + x)}^{4}$\nপ্যাসকেলের ত্রিভুজ ব্যবহার করে পাই,\n1\n1 1\n1 2 1\n1 3 3 1\n$\\therefore$ ${(1 + x)}^{4} = 1 + 4x + 6x^{2} + 4x^{3} + x^{4}$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0020-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে উল্লেখিত ১ম রামি হতে $x$ মুক্ত পদ নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত ১ম রাশি $= \\ {(1 + x)}^{P}\\left( 1 + \\frac{1}{x} \\right)^{q}$\n$= \\ {(1 + x)}^{P}\\frac{{(1 + x)}^{q}}{x^{q}} = \\frac{{(1 + x)}^{p + q}}{x^{q}}$\n$(r + 1)$ তম পদেও জন্য, $r - q = 0$ ⇒ $r = q$\n$\\therefore$ $(q + 1)$ তম পদ $x$ মুক্ত।\n$\\therefore$ $x$ মুক্ত পদের মান $={}_{}^{p + q}{C_{q} = \\frac{(p + q)!}{q!p!}}$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0020-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকেও উল্লেখিত ২য় রাশি হতে $x^{m}$ এর সহগ নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত রাশি ${(1 - 5x + 6x^{2})}^{- 1}$\n$= {(1 - 5x + 6x^{2})}^{- 1}$\n$= {(1 - 3x - 2x + 6x^{2})}^{- 1}$\n$= {\\{ 1(1 - 3x) - 2x(1 - 3x)\\}}^{- 1}$\n$= {\\{(1 - 3x)(1 - 3x)\\}}^{- 1}$\n$= \\frac{1}{(1 - 3x)(1 - 3x)}$\n$= \\frac{3}{1 - 3x} - \\frac{2}{1 - 2x}$\n$= 3\\left( 1 + 3x + \\ldots + 3^{m}x^{m} + \\ldots \\right) - 2(1 + 2x + 2^{2}x^{2} + \\ldots + 2^{m}x^{m} + \\ldots)$\n$\\therefore$ $x^{m}$ এর সহগ $= 3.3^{m} - 2.2^{m}$\n$= 3^{m + 1} - 2^{m + 1}$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0021",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 6,
+   "stimulus": {
+    "text": "$\\left( \\mathbf{i} \\right)\\mathbf{\\ }\\left( \\mathbf{x}^{\\mathbf{2}}\\mathbf{- 2 +}\\frac{\\mathbf{1}}{\\mathbf{x}^{\\mathbf{2}}} \\right)^{\\mathbf{6}}$ এবং $\\left( \\mathbf{ii} \\right)\\mathbf{\\ y = 2x + 3}\\mathbf{x}^{\\mathbf{2}}\\mathbf{+ 4}\\mathbf{x}^{\\mathbf{3}}\\mathbf{\\ldots..\\infty}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0021-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$(i)$নং রাশির পদসংখ্যা নির্ণয় কর।",
+     "modelAnswer": "এখানে, $(i)$নং রাশির ঘাত $n = 6$\n$\\therefore$ রাশিটির পদ সংখ্যা $= n + 1 = 6 + 1 = 7$\nনির্ণেয় পদসংখ্যা $7$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0021-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকেও উল্লেখিত $(i)$ রাশি হতে $x$ মুক্ত পদ নির্ণয় করন. উদ্দীপক $(ii)$ নং হতে প্রমাণ কর যে, $x = \\frac{1}{2}y - \\frac{3}{8}y^{2} + \\frac{5}{16}y^{3}\\ldots.$",
+     "modelAnswer": "প্রদত্ত রাশি $= \\left( x^{2} - 2 + \\frac{1}{x^{2}} \\right)^{6}$\n$= \\left\\{ \\left( x - \\frac{1}{x} \\right)^{2} \\right\\}^{6} = \\left( x - \\frac{1}{x} \\right)^{12}$\n$\\therefore$ বিস্তৃতিতে $(r + 1)$ তম পদ $={}_{}^{12}C_{r}.x^{12 - r}.\\left( - \\frac{1}{x} \\right)^{r}$\n$={}_{}^{12}C_{r}.x^{12 - r}.{( - 1)}^{r}.x^{- r}$\n$= {( - 1)}^{r}.{}_{}^{12}C_{r}.x^{12 - 2r}$\n$x$ বর্জিত পদেও জন্য, $12 - 2r = 0$\n⇒ $2r = 12$ ⇒ $r = 6$\n$\\therefore$ $(6 + 1)$ তম অর্থাৎ 7 তম পদ $x$ বর্জিত\n$\\therefore$ $7$ তম পদ $={}_{}^{12}C_{6}{( - 1)}^{6}$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0022",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{P}\\left( \\mathbf{y} \\right)\\mathbf{=}\\left( \\mathbf{2 +}\\frac{\\mathbf{y}}{\\mathbf{4}} \\right)^{\\mathbf{10}}\\mathbf{,\\ g}\\left( \\mathbf{y} \\right)\\mathbf{=}\\mathbf{(1 + my)}^{\\mathbf{t}}\\mathbf{;t \\in N,\\ m}$ ধ্রুবক।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0022-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$P(y)$ এর বিস্তৃতির চতুর্থ পদ পর্যন্ত নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $P(y) = \\left( 2 + \\frac{y}{4} \\right)^{10}$\n$= 2^{10} +{}_{}^{10}C_{2}2^{10 - 2}\\left( \\frac{y}{4} \\right)^{2} +{}_{}^{10}C_{3}2^{10 - 3}\\left( \\frac{y}{4} \\right)^{3} + \\ldots$\n$= 1024 + 1280y + 720y^{2} + 240y^{3} + \\ldots$\nনির্ণেয় $P(y)$ এর চতুর্থ পদ পর্যন্ত বিস্তৃতি : $1024 + 1280y + 720y^{2} + 240y^{3}$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0022-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$y$ এর যথাযথ মান বসিয়ে ${(2.025)}^{10}$ এর মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $P(y) = \\left( 2 + \\frac{y}{4} \\right)^{10}$\nএখানে, $2 + \\frac{y}{4} = 2.025$\nবা, $\\frac{y}{4} = 2.025 - 2$\nবা, $\\frac{y}{4} = 0.025$\nবা, $y = 4 \\times 0.025$\n$\\therefore$ $y = 0.1$\nক-হতে প্রাপ্ত, $\\left( 2 + \\frac{y}{4} \\right)^{10} = 1024 + 1280y + 720y^{2} + 240y^{3} + \\ldots$\nএখন, উক্ত বিস্তৃতিতে $y = 0.1$ বসিয়ে পাই,\n, $\\left( 2 + \\frac{0.1}{4} \\right)^{10} = 1024 + 1280 \\times (0.1) + 720 \\times {(0.1)}^{2} + 240 \\times {(0.1)}^{3} + \\ldots$\nবা, ${(2 + 0.025)}^{10} = 1024 + 128 + 7.2 + 0.24 + \\ldots$\n$\\therefore$ ${(2.025)}^{10} = 1159.44$ (প্রায়)\nনির্ণেয় মান : $1159.44$ (প্রায়)"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0022-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$y$ এর উর্দ্ধক্রম অনুসােও $g(y)$ এর বিস্তৃতি $1 + 12y + 70y^{2} + \\ldots..$হলে $t$ ও $m$ এর মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $g(y) = {(1 + my)}^{t};t \\in N,\\ m$ ধ্রুবক\n$= 1 +{}_{}^{t}C_{1}(my) +{}_{}^{t}C_{1}{(my)}^{2} + \\ldots$\nশর্তমতে, $1 +{}_{}^{t}C_{1}my + 1 +{}_{}^{t}C_{1}m^{2}y^{2} + \\ldots = 1 + 12y + 70y^{2} + \\ldots$\nউভয় পক্ষ থেকে $y$ ও $y^{2}$ এর সহগ সমীকৃত করে পাই,\n${}_{}^{t}C_{1}m = 12$ এবং ${}_{}^{t}C_{1}m^{2} = 70$\nবা, $\\frac{t!}{1!(t - 1)!}m = 12$ বা, , $\\frac{t!}{2!(t - 2)!}m^{2} = 70$\nবা, $\\frac{t(t - 1)!}{(t - 1)!}m = 12$ বা, $\\frac{t(t - 1)(t - 2)!}{2(t - 2)!}m^{2} = 70$\nবা, $tm = 12$ বা, $\\frac{t(t - 1)m^{2}}{2} = 70$\nবা, $m = \\frac{12}{t}$ ... ...... ... (1) বা, $t(t - 1)m^{2} = 140$\nবা, $t(t - 1) \\times \\frac{144}{t^{2}} = 140$ [⸪$m = \\frac{12}{t}$ ]\nবা, $\\left( t^{2} - t \\right) \\times 144 = 140t^{2}$\nবা, $(144t^{2} - 140t^{2} - 144t = 0$\nবা, $4t^{2} - 144t = 0$\nবা, $t^{2} - 36t = 0$\nবা, $t(t - 36) = 0$\n$\\therefore$ $t = 36$ [⸪$t \\neq 0$ ]\n(1) নং ও $t$ এর মান বসিয়ে পাই, $m = \\frac{12}{36} = \\frac{1}{3}$\nনির্ণেয় মান : $t = 36$ এবং $m = \\frac{1}{3}$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0023",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "রাশি দুইটি লক্ষ কর :\n(i) $\\left( \\frac{\\mathbf{1}}{\\mathbf{x}^{\\mathbf{2}}}\\mathbf{- x} \\right)^{\\mathbf{18}}$ এবং $\\left( \\frac{\\mathbf{1}}{\\mathbf{x}^{\\mathbf{2}}}\\mathbf{- x} \\right)^{\\mathbf{18}}$(ii) $\\frac{\\mathbf{1}}{\\left( \\mathbf{1 - x} \\right)\\mathbf{(1 - 2x)}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0023-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "প্যাসকেলের ত্রিভুজ ব্যবহার করে $(a + x)^{4}$ কে বিস্তৃত ক",
+     "modelAnswer": "প্যাসকেলের ত্রিভুজ ব্যবহার করে $(a + x)^{4}$ কে বিস্তৃত করা হলো :\n1\n1 1\n1 2 1\n1 3 3 1\n$\\therefore(a + x)^{4} = a^{4} + 4a^{3} + 6a^{2}x^{2} + 4ax^{3} + x^{4}.$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0023-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(i) নং রাশি হতে $x$ বর্জিত পদ নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত ( i) নং রাশি $\\left( \\frac{1}{x^{2}} - x \\right)^{18}$\nমনে করি, প্রদত্ত রাশির বিস্তৃতিতে $(r + 1)$ তম পদটি $x$ বর্জিত\n$\\therefore$ $(r + 1)$ তম পদ $={}_{}^{18}C_{r}\\left( \\frac{1}{x^{2}} \\right)^{18 - r}.{( - x)}^{r}$\n$={}_{}^{18}C_{r}x^{36 + 2r}.{( - 1)}^{r}.{( - x)}^{r}$\n${= ( - 1)}^{r}.{}_{}^{18}C_{r}x^{36 + 3r}$\nযেহেতু পদটি $x$ বর্জিত তাই $x$ এর ঘাত শূন্য হবে।\n$\\therefore$ $- 36 + 3r = 0$\nবা, $3r = 36$\nবা, $r = \\frac{36}{3}$\n$\\therefore$ $r = 12$\n$\\therefore$ $(r + 1)$ বা $(12 + 1)$ বা 13 তম পদটি $x$ বর্জিত।\n$\\therefore$ $(12 + 1)$ বা, 13 তম পদ ${= ( - 1)}^{12}.{}_{}^{18}C_{12}$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0023-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$(ii)$ নং রাশি হতে $x^{r}$ এর সহগ নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত ( ii) নং রাশি $= \\frac{1}{(1 - x)(1 - 2x)}$\n$= \\frac{2}{1 - 2x} - \\frac{1}{1 - x}$\n$= {2(1 - 2x)}^{- 1} - {(1 - x)}^{- 1}$\n$= 2(1 + 2x + 2^{2}x^{2} + \\ldots 2^{r}x^{r} + \\ldots \\propto )$ $- (1 + x + x^{2} + \\ldots x^{r} + \\ldots \\propto$)\n$\\therefore$ $x^{r}$ এর সহগ $= 2.2^{r} - 2^{r + 1} - 1.$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0024",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "(i) $\\mathbf{(a + x)}^{\\mathbf{n}}$ এবং $\\left( \\mathbf{ii} \\right)\\mathbf{\\ }\\left( \\frac{\\mathbf{x}}{\\mathbf{a}}\\mathbf{+}\\frac{\\mathbf{a}}{\\mathbf{x}} \\right)^{\\mathbf{2n + 1}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0024-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\left( {2x}^{\\frac{1}{2}} - y^{\\frac{1}{2}} \\right)$ এর বিস্তৃতিতে 19 তম পদ নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত রাশি $= \\left( {2x}^{\\frac{1}{2}} - y^{\\frac{1}{2}} \\right)$\n19 তম পদ বা $(18 + 1)$ তম পদ $={}_{}^{20}C_{18}\\left( {2x}^{\\frac{1}{2}} \\right)^{20 - 18}.\\left( - y^{\\frac{1}{2}} \\right)^{18}$\n$={}_{}^{20}C_{18}.2^{2}x,y^{9}$\n$= 190 \\times 4xy^{9}$\n$= 760xy^{9}$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0024-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(i) নং রাশির বিস্তৃতিতে প্রথম তিনটি পদেও মান $729$. $7290$ এবং $30375$ হলে $a$ ও $n$ এর মান নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত ( i) নং রাশি ${(a + x)}^{n}$\n$= a^{n} +{}_{}^{n}C_{1}a^{n - 1}n +{}_{}^{n}C_{2}a^{n - 2}n^{2} + \\ldots n^{n}$\nপ্রশ্নমতে, ১ম পদ $a^{n} = 729$ ... ...... ... (1)\n২য় পদ, ${}_{}^{n}C_{1}a^{n - 1}n = 7290$\nবা, $na^{n}.a^{- 1}n = 7290$\nবা, $n^{2}.a^{- 1} \\times 729 = 7290$\nবা, $n^{2}.a^{- 1} = 10$\nবা, $a^{- 1} = \\frac{10}{n^{2}}$ ... ...... ... (2)\n৩য় পদ, ${}_{}^{n}C_{2}a^{n - 2}n^{2} = 30375$\nবা, $\\frac{n(n - 1)}{2!}a^{n}.a^{- 2}.n^{2} = 30375$\nবা, $\\frac{n(n - 1)}{n^{2}} \\times 729 \\times \\frac{100}{n^{4}} \\times n^{2} = 30375$\nবা, $\\frac{n(n - 1)}{n^{2}} = \\frac{30375 \\times 2}{72900}$\nবা, $\\frac{n(n - 1)}{n^{2}} = \\frac{5}{6}$\nবা, $5n^{2} - 6n^{2} - 6n = 0$\nবা, $- n^{2} - 6n = 0$\nবা, $- n(n + 6) = 0$\n$\\therefore$ $n = 0,\\  - 6$\nকিন্তু $n \\neq 0$, $\\therefore$ $n = - 6$\nএখন, এর মান 2নং এ বসিয়ে পাই,\n$a^{- 1} = \\frac{10}{( - 6)^{2}}$\nবা, $\\frac{1}{a} = \\frac{10}{36}$\nবা, $a = \\frac{36}{10} = \\frac{18}{5}$\nনির্ণেয় মান $a = \\frac{18}{5},\\ n = - 6$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0024-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$(ii)$ নং রাশির বিস্তৃতিতে মধ্যপদ নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত $(ii)$ নং রাশি $= \\left( \\frac{x}{a} + \\frac{a}{x} \\right)^{2n + 1} = \\left( \\frac{a}{x} + \\frac{x}{a} \\right)^{2n + 1}$\nএখানে $(2n + 1)$ বিজোড় সংখ্যা বলে মধ্যপদ থাকবে দুইটি।\nমধ্যপদদ্বয় হবে $\\left( \\frac{2n + 1 - 1}{2} + 1 \\right)$ তম ও $\\left( \\frac{2n + 1 + 1}{2} + 1 \\right)$ তম পদ\nঅর্থাৎ $(n + 1)$ তম ও $n + 2)$ তম পদ ।\n$\\therefore$ $(n + 1)$ তম পদ $={}_{}^{(2n + 1)}C_{n}\\left( \\frac{a}{x} \\right)^{2n + 1 - n}\\left( \\frac{x}{a} \\right)^{n}$\n$={}_{}^{(2n + 1)}C_{n}\\left( \\frac{a}{x} \\right)^{n + 1}\\left( \\frac{x}{a} \\right)^{n}$\n$={}_{}^{(2n + 1)}C_{n}\\left( \\frac{a}{x} \\right)^{n + 1 - n}$\n$={}_{}^{(2n + 1)}C_{n}\\left( \\frac{a}{x} \\right)$\nএবং $(n + 2)$ তম পদ $={}_{}^{(2n + 1)}C_{n + 1}\\left( \\frac{a}{x} \\right)^{2n + 1 - n - 1}\\left( \\frac{x}{a} \\right)^{n + 1}$\n$={}_{}^{(2n + 1)}C_{n + 1}\\left( \\frac{a}{x} \\right)^{n}\\left( \\frac{x}{a} \\right)^{n + 1}$\n$={}_{}^{(2n + 1)}C_{n + 1}\\left( \\frac{x}{a} \\right)^{- n}\\left( \\frac{x}{a} \\right)^{n + 1}$\n$={}_{}^{(2n + 1)}C_{n + 1}\\left( \\frac{x}{a} \\right)^{- n + n + 1}$\n$={}_{}^{(2n + 1)}C_{n + 1}\\left( \\frac{x}{a} \\right)$\nনির্ণেয় মধ্যপদ দুইট ${}_{}^{(2n + 1)}C_{n}\\left( \\frac{a}{x} \\right)$ এবং ${}_{}^{(2n + 1)}C_{n + 1}\\left( \\frac{x}{a} \\right)$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0025",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "(i) ${\\mathbf{(3 +}\\frac{\\mathbf{x}}{\\mathbf{2}}\\mathbf{)}}^{\\mathbf{n}}$ এবং $\\left( \\mathbf{ii} \\right)\\mathbf{\\ y = x +}\\mathbf{x}^{\\mathbf{2}}\\mathbf{+}\\mathbf{x}^{\\mathbf{3}}\\mathbf{+}\\mathbf{x}^{\\mathbf{4}}\\mathbf{+ \\ldots\\ \\infty}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0025-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "${(1 - x)}^{- 3}$ এর বিস্তৃতিতে $x^{r}$ তম পদটি লিখ।",
+     "modelAnswer": "${(1 - x)}^{- 3}$ এর বিস্তৃতিতে $x^{2}$ তম পদ হবে সাধারণ পদ।\nমনে করি, ${(1 - x)}^{- 3}$এর বিস্তৃতিতে $(r + 1)$ তম পদে = বিদ্যমান।\n$\\therefore$ $(r + 1)$ তম পদ $= \\frac{- 3( - 3 - 1)( - 3 - 2)\\ldots..( - 3 - r + 1)}{r!}{( - 1)}^{r}.x^{r}$\n$= \\frac{3.4.5\\ldots\\ldots(r + 2)}{r!}x^{r}$\n$= \\frac{1.23.4.5\\ldots\\ldots(r + 2)}{(1.2)r!}x^{r}$\n$= \\frac{(r + 2)}{2r!}x^{r}$\n$= \\frac{(r + 2)(r + 1)r!}{2r!}x^{r}$\n$= \\frac{1}{2}(r + 1)(r + 2)x^{r}$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0025-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(i) নং রাশির বিস্তৃতিতে $x^{7}$ এবং $x^{8}$ এর সহগ সমান হলে $n$ এর মান কত?",
+     "modelAnswer": "প্রদত্ত রাশি ${(3 + \\frac{x}{2})}^{n}$\n$\\therefore$ $(r + 1)$ তম পদ $={}_{}^{n}C_{r}3^{n - r}.\\left( \\frac{x}{2} \\right)^{r}$\n$r = 7$ ও 8 হলে $x^{7}$ ও $x^{8}$ এর সহগ পাওয়া যাবে।\n$\\therefore$ $x^{7}$ এর সহগ $={}_{}^{n}C_{7}3^{n - 7}.\\left( \\frac{1}{2} \\right)^{7}$\nএবং $x^{8}$ এর সহগ $={}_{}^{n}C_{8}3^{n - 8}.\\left( \\frac{1}{2} \\right)^{8}$\nশর্তমতে, ${}_{}^{n}C_{7}3^{n - 7}.\\left( \\frac{1}{2} \\right)^{7} ={}_{}^{n}C_{8}3^{n - 8}.\\left( \\frac{1}{2} \\right)^{8}$\nবা, $\\frac{\\underline{\\left| n \\right.\\ }}{\\underline{\\left| 7 \\right.\\ }\\ \\underline{\\left| n - 7 \\right.\\ }}\\frac{3^{n}}{3^{7}.2^{7}} = \\frac{\\underline{\\left| n \\right.\\ }}{\\underline{\\left| 7 \\right.\\ }\\ \\underline{\\left| n - 8 \\right.\\ }}\\frac{3^{n}}{3^{8n}}.\\frac{1}{2^{8}}$\nবা, $\\frac{1}{\\underline{\\left| 7 \\right.\\ }\\ (n - 7)\\underline{\\left| n - 8 \\right.\\ }} = \\frac{1}{8\\underline{\\left| 7 \\right.\\ }\\ \\underline{\\left| n - 8 \\right.\\ }\\ .3.2}$\nবা, $\\frac{1}{n - 7} = \\frac{1}{48}$\nবা, $n - 7 = 48$\nবা, $n = 48 + 7 = 55$\n$\\therefore$ $n = 55$\nনির্ণেয় মান : 55"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0025-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$(ii)$ নং এর সাহায্যে দেখাও যে, $x = y - y^{2} + y^{3} + \\ldots\\infty$",
+     "modelAnswer": "দেওয়া আছে, $y = x + x^{2} + x^{3} + \\ldots\\ \\infty$\n$\\therefore$ $1 + y = 1 + x + x^{2} + x^{3} + \\ldots\\ \\infty$\nবা, $1 + y = {(1 - x)}^{- 1}$\nবা, $1 + y = \\frac{1}{1 - x}$\nবা, $1 - x = \\frac{1}{1 + y}$\nবা, $1 - x = {(1 - y)}^{- 1}$\nবা, $1 - x = 1 - \\ y + y^{2} - y^{3} + \\ldots\\infty$\nবা, $- x = - \\ y + y^{2} - y^{3} + \\ldots\\infty$\nবা, $x = y - y^{2} + y^{3} - y^{4} + \\ldots\\infty$\nসুতরা $x = y - y^{2} + y^{3} - y^{4} + \\ldots\\infty$ (দেখানো হলো)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0026",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "(i) $\\mathbf{(1 + x)}^{\\mathbf{44}}$ এবং $\\left( \\mathbf{ii} \\right)\\mathbf{(a + 3x)}^{\\mathbf{n}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0026-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\left( x + \\frac{1}{x} \\right)^{18}$ এর বিস্তৃতিতে মধ্যপদ কত?",
+     "modelAnswer": "প্রদত্ত রাশি $\\left( x + \\frac{1}{x} \\right)^{18}$\nএখানে, $n = 18$ জোড় সংখ্যা, সুতরাং মধ্যপদ থাকবে একটি\nমধ্যপদটি হবে $\\left( \\frac{18}{2} + 1 \\right)$ তম বা 10 তম পদ\n$\\therefore$ মধ্যপদটি, অর্থাৎ $(9 + 1)$ তম পদ $={}_{}^{18}C_{9}{(x)}^{18 - 9}.\\left( \\frac{1}{x} \\right)^{9}$\n$={}_{}^{18}C_{9}(x)^{9}.\\left( \\frac{1}{x^{9}} \\right) ={}_{}^{18}C_{9}$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0026-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(i) নং রাশির বিস্তৃতিতে 21 তম ও 22 তম পদ দুইটি পরস্পর সমান হলে $x$ এর মান নির্ণয় কর।",
+     "modelAnswer": "${(1 + x)}^{44}$ রাশির 21 তম পদ $={}_{}^{44}C_{20}x^{20}$\nএবং 22 তম পদ $={}_{}^{44}C_{21}x^{21}$\nপ্রশ্নমতে, $={}_{}^{44}C_{20}x^{20} ={}_{}^{44}C_{21}x^{21}$\nবা, $\\frac{\\underline{\\left| 44 \\right.\\ }}{\\underline{\\left| 20 \\right.\\ }\\ \\underline{\\left| 44 - 20 \\right.\\ }} = \\frac{\\underline{\\left| 44 \\right.\\ }}{\\underline{\\left| 21 \\right.\\ }\\ \\underline{\\left| 44 - 21 \\right.\\ }}$\nবা, $\\frac{1}{\\underline{\\left| 20 \\right.\\ }\\ \\underline{\\left| 24 \\right.\\ }} = \\frac{x}{\\underline{\\left| 20 \\right.\\ }\\ \\underline{\\left| 23 \\right.\\ }}$\nবা, $x = \\frac{\\underline{\\left| 20 \\right.\\ }\\ \\underline{\\left| 23 \\right.\\ }}{\\underline{\\left| 20 \\right.\\ }\\ \\underline{\\left| 24 \\right.\\ }} = \\frac{21 \\times \\underline{\\left| 20 \\right.\\ } \\times \\underline{\\left| 23 \\right.\\ }}{20 \\times 24 \\times \\underline{\\left| 23 \\right.\\ }} = \\frac{21}{24} = \\frac{7}{8}$\nনির্ণেয় মান : $\\frac{7}{8}$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0026-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$(ii)$ নং রাশির বিস্তৃতিতে ১ম তিনটি পদেও মান যথাক্রমে $b,\\ \\frac{21}{2}bx,\\ \\frac{180}{4}bx^{2}$ হলে $a,\\ b.n$ নির্ণয় কর।",
+     "modelAnswer": "${(a + 3x)}^{n} = a^{n} +{}_{}^{n}C_{1}.a^{n - 1}.3x +{}_{}^{n}C_{2}.a^{n - 2}.3^{2}x^{2} + \\ldots$\nপ্রশ্নমতে, ${}_{}^{n}C_{2}.a^{n - 2}.3^{2}.x^{2} = \\frac{189}{4}bx^{2}$\n⇒ $\\frac{n(n - 1)}{\\left\\lfloor \\underline{2} \\right.\\ }\\frac{a^{n}}{a^{2}} = \\frac{21}{4}b$\n⇒ $n(n - 1)\\frac{a^{n}}{a^{2}} = \\frac{21}{4}b$ ...... ... (1)\n${}_{}^{n}C_{1}.a^{n - 1}.3x = \\frac{21}{2}bx$\n⇒ $n.\\frac{a^{n}}{a} = \\frac{7}{2}b$ ... ......... ...... ... (2)\n$a^{n} = b$ ... ......... ...... ... (3)\nসমীকরণ (1) $\\div$ (2) ⇒ $\\frac{n - 1}{a} = 3 \\Rightarrow n - 1 = 3a$ ... ......... ...... ... (4)\nসমীকরণ (2) $\\div$ (3) ⇒ $\\frac{n}{a} = \\frac{7}{2} \\Rightarrow n = \\frac{7}{2}a$ ... ......... ...... ... (5)\nসমীকরণ (4) ও (5) হতে পাই,\n$\\frac{7}{2}a - 1 = 3a \\Rightarrow \\ \\frac{a}{2} = 1 \\Rightarrow a = 2$\nসমীকরণ (5) এ $a = 2$ বসাই,\n$\\therefore$ $n = \\frac{7}{2}.2$\nসমীকরণ (3) এ $a$ ও $n$ এর মান বসাই,\n$\\therefore$ $b = 2^{7}$\nনির্ণেয় মান : $a = 2,\\ b = 2^{7}$ এবং $n = 7$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0027",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{y = 1 + 3x}$ এবং $\\mathbf{z = 1 +}\\frac{\\mathbf{1}}{\\mathbf{3x}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0027-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$z^{12}$ এর বিস্তৃতি থেকে মধ্যপদ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $z = 1 + \\frac{1}{3x}$\n$\\therefore$ $z^{12} = \\left( 1 + \\frac{1}{3x} \\right)^{12}$\nএখানে, দ্বিপদী রাশির ঘাতের সূচক 12 যা জোড় সংখ্যা।\n$\\therefore$ মধ্যপদ থাকবে একটি\nমধ্যপদটি হবে $\\left( \\frac{12}{2} + 1 \\right)$ বা 7 তম পদ\n7 তম পদ $={}_{}^{12}C_{7}.1^{12 - 6}.\\left( \\frac{1}{3x} \\right)^{6}$\n$= 924.1.\\frac{1}{729x^{6}} = \\frac{308}{243x^{6}}$\nনির্ণেয় মধ্যপদ : $\\frac{308}{243x^{6}}$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0027-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$y^{n}$ এর বিস্তৃতিতে তৃতীয় ও চতুর্থ পদ যথাক্রমে $27bx^{2}$ ও $135bx^{2}$ হলে $b$ ও $n$ এর মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $y = 1 + 3x$\n$\\therefore$ $y^{n} = (1 + 3x)^{2}$\n$= 1 +{}_{}^{n}C_{1}.3x +{}_{}^{n}C_{2}.(3x)^{2} +{}_{}^{n}C_{3}.(3x)^{3} + \\ldots$\nশর্তমতে, ${}_{}^{n}C_{2}.(3x)^{2} = 27bx^{2}$ ......... ...... ... (1)\nএবং ${}_{}^{n}C_{3}.(3x)^{3}$ ... ......... ...... ... (2)\n(1) নং হতে পাই $\\frac{n(n - 1)}{2}.9x^{2} = 27bx^{2}$\nবা, $n(n - 1) = \\left( \\frac{27bx^{2} \\times 2}{9x^{2}} \\right)$\nবা, $n(n - 1) = 6b$ ...... ... (3)\n(2) নং হতে পাই,\n$\\frac{n(n - 1)(n - 2)}{2..3}.27bx^{3} = 135bx^{3}$\nবা, $\\frac{6n.(n - 2)}{6}.27bx^{3} = 135bx^{3}$ [(৩) নং এর সাহায্যে]\nবা, $27b(n - 2)x = 135bx^{3}$\nবা, $n - 2 = \\frac{135bx^{3}}{27bx^{3}}$\nবা, $n - 2 = 5$\nবা, $n = 5 + 2 = 7$\n(৩) নং এ $n$ এর মান বসিয়ে পাই, $7.(7 - 1) = 6b$\nবা, $7 \\times 6 = 6b$\nবা, $b = \\frac{7 \\times 6}{6} = 7$\nনির্ণেয় মান : $b = 7$ এবং $n =$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0027-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$y^{p}z^{q}$ এর বিস্তৃতি থেকে সাধারণ পদ বের করে $x$ বর্জিত পদেও মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $y = 1 + 3x$ এবং $z = 1 + \\frac{1}{3x}$\n$\\therefore$ $y^{p}z^{q} = {(1 + 3x)}^{p}\\left( 1 + \\frac{1}{3x} \\right)^{q}$\n$= {(1 + 3x)}^{p}\\left( \\frac{3x + 1}{3x} \\right)^{q}$\n$= {(1 + 3x)}^{p}.\\frac{(3x + 1)^{q}}{(3x)^{p}} = \\frac{(1 + 3x)^{p + q}}{(3x)^{p}}$\n$\\frac{(1 + 3x)^{p + q}}{(3x)^{p}}$ এর বিস্তৃতিতে $r + 1$ তম পদ $={}_{}^{p + q}C_{r}.\\frac{(3x)^{r}}{(3x)^{q}}$ =\n${}_{}^{p + q}C_{r}.3^{r - q}.x^{r - q}$\n$x$ বর্জিত পদের জন্য $r - q = 0$\nবা, $r = q$\n$\\therefore$ $(q + 1)$ তম পদ $x$ বর্জিত\n$x$ বর্জিত পদ ${}_{}^{p + q}C_{r}.3^{r - q}$\n$= \\frac{\\underline{\\left| p + q \\right.\\ }}{\\underline{\\left| q \\right.\\ }\\ \\underline{\\left| p + q - q \\right.\\ }} = \\frac{\\underline{\\left| p + q \\right.\\ }}{\\underline{\\left| p \\right.\\ }\\ \\underline{\\left| q \\right.\\ }}$\nনির্ণেয় $x$ বর্জিত পদ : $\\frac{\\underline{\\left| p + q \\right.\\ }}{\\underline{\\left| p \\right.\\ }\\ \\underline{\\left| q \\right.\\ }}$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0028",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{(a - y)}^{\\mathbf{n}}$ একটি বীজগাণিতিক রাশি।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0028-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$n = 5$ হলে বিস্তৃতিটি লিখ।",
+     "modelAnswer": "$n = 5$ হলে, প্রদত্ত রাশি $= {(a - y)}^{5}$\n$\\therefore$ ${(a - y)}^{5} = a^{5} +{}_{}^{5}C_{1}.a^{5 - 1}( - y) +{}_{}^{5}C_{2}.a^{5 - 2}( - y)^{2}$ $+{}_{}^{5}C_{3}.a^{5 - 3}( - y)^{3} +{}_{}^{5}C_{4}.a^{5 - 4}( - y)^{4} + ( - y)^{5}$\n$= a^{5} + 5a^{4}y + 10a^{2}y^{2} - 10a^{2}y^{3} + 5ay^{4} - y^{5}$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0028-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রদত্ত রাশির বিস্তৃতিতে ১ম তিনটি পদ যথাক্রমে $b,\\ \\frac{21}{2}bx$ ও $\\frac{189}{4}bx^{2}$ হলে $a,\\ b,\\ n$ এর মান নির্ণয় কর যেখানে $y = - 3x$",
+     "modelAnswer": "সৃজনশীল প্রম্ন ২৬ (গ) নং এর সমাধান দ্রষ্টব্য।"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0028-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$a = 1,\\ y = 4x$ এবং $n = - \\frac{1}{2}$ হলে প্রদত্ত রাশিটির বিস্তৃতিতে $x^{r + 1}$ তম পদেও সহগ নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত রাশি $= {(a - y)}^{n}$\n$a = 1,\\ y = 4x$ এবং $n = - \\frac{1}{2}$ হলে,\n${(a - y)}^{n} = {(1 - 4x)}^{- \\frac{1}{2}}$\n${(1 - 4x)}^{- \\frac{1}{2}}$ এর বিস্তৃতিতে $(r + 1)$ তম পদ\n$= \\frac{\\frac{1}{2}\\left( \\frac{1}{2} + 1 \\right)\\left( \\frac{1}{2} + 2 \\right)\\ldots\\ldots.\\left( \\frac{1}{2} + r - 1 \\right)}{\\underline{\\left| r \\right.\\ }}{(4x)}^{r}$\n$= \\frac{\\frac{1}{2}.\\frac{3}{2}.\\frac{5}{2}\\ldots\\ldots\\ldots..\\frac{2r - 1}{2}}{\\underline{\\left| r \\right.\\ }}$ $2^{r}.2^{r}.x^{r}$\n$= \\frac{1.2.3.4.5.6\\ldots\\ldots\\ldots(r - 1).2r}{\\underline{\\left| r \\right.\\ }\\{ 2.4.6\\ldots\\ldots 2r)}2^{r}.x^{r}$\n$= \\frac{\\underline{\\left| 2r \\right.\\ }}{\\underline{\\left| r \\right.\\ }\\ \\{ 2(1.2.3\\ldots\\ldots..r)\\}}2^{r}.x = \\frac{\\underline{\\left| 2r \\right.\\ }}{\\underline{\\left| r \\right.\\ }\\ .\\underline{\\left| r \\right.\\ }}x^{r} = \\frac{(2r)!}{{(r!)}^{r}}.x^{r}$\n$\\therefore$ $(r + 1)$ তম পদে $x^{r}$ এর সহগ $\\frac{(2r)!}{{(r!)}^{r}}$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0029",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{P}\\left( \\mathbf{x} \\right)\\mathbf{=}\\left( \\mathbf{2}\\mathbf{x}^{\\mathbf{3}}\\mathbf{-}\\frac{\\mathbf{3}}{\\mathbf{x}} \\right)^{\\mathbf{n}}\\mathbf{,\\ Q}\\left( \\mathbf{x} \\right)\\mathbf{=}\\left( \\mathbf{1 - 2x} \\right)\\mathbf{(1 - 3x)}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0029-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$n = 1$ হলে, $\\left( P(x) + \\frac{3}{x} \\right)^{2}$ এর মান কত?",
+     "modelAnswer": "$n = 1$ হলে $P(x) = 2x^{2} - \\frac{3}{x}$\nপ্রদত্ত রাশি $\\left( P(x) + \\frac{3}{x} \\right)^{2}$\n$\\left( 2x^{2} + \\frac{3}{x} + \\frac{3}{x} \\right)^{2} = \\left( 2x^{2} \\right)^{2} = 4x^{4}$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0029-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$n = 11$ হলে প্রথম উদ্দীপকের বিস্তৃতিতে $x^{10}$ এর সহগ নির্ণয় কর।",
+     "modelAnswer": "$n = 11$ হলে, প্রথম উদ্দীপক $p(x) = \\left( 2x^{2} + \\frac{3}{x} \\right)^{11}$\nআর, $\\left( 2x^{2} + \\frac{3}{x} \\right)^{11}$ এর বিস্তৃতিতে $(r + 1)$ তম পদে $x^{10}$ এর সহগ বিদ্যমান।\n$(r + 1)$ তম পদ $={}_{}^{11}C_{r}\\left( 2x^{2} \\right)^{11 - r}.\\left( - \\frac{3}{x} \\right)^{r}$\n$={}_{}^{11}C_{r}2^{11 - r}.x^{22 - 2r}( - 1)^{r}.3^{r}.\\frac{1}{x^{r}}$\n$= ( - 1)^{r}{}_{}^{11}C_{r}2^{11 - r}.x^{22 - 2r}$\nযেহেতু পদটিতে $x^{10}$ এর সহগ বিদ্যমান\n$\\therefore$ $22 - 3r = 10$\nবা, $3r = 22 - 10$\nবা, $3r = 12$\nবা, $r = \\frac{12}{3}$\n$\\therefore$ $r = 4$\n$\\therefore$ $x^{10}$ এর সহগ $= ( - 1)^{4}{}_{}^{11}C_{4}2^{11 - 4}.3^{4}$\n$={}_{}^{11}{C_{4}.2^{7}}.3^{4}$\n$= 3421440$\nনির্ণেয় $x^{10}$ এর সহগ ${}_{}^{11}{C_{4}.2^{7}}.3^{4}$ বা, $3421440$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0029-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\frac{1}{Q(x)}$ এর বিস্তৃতিতে $x^{r}$ এর সহগ নির্ণয় কর।",
+     "modelAnswer": "এখানে, $Q(x) = (1 - 2x)(1 - 3x)$\n$\\therefore$ $\\frac{1}{Q(x)} = \\frac{1}{(1 - 2x)(1 - 3x)}$\n$= \\frac{3}{1 - 3x} - \\frac{2}{1 - 2x}$\n$= 3{(1 - 3x)}^{- 1} - 2{(1 - 2x)}^{- 1}$\n$= 3(1 + 3x + 3^{2}x^{2} + 3^{3}x^{3} + \\ldots + 3^{r}x^{r} + \\ldots)$\n$- 2(1 + 2x + 2^{2}x^{2} + 2^{3}x^{3} + \\ldots + 2^{r}x^{r} + \\ldots)$\n$\\therefore$ $x^{r}$ এর সহগ $= 3.3^{r} - 2.2^{r} = 3^{r + 1} - 2^{r + 1}$\nনির্ণেয় $x^{r}$ এর সহগ : $3^{r + 1} - 2^{r + 1}$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0030",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{A =}\\left( \\mathbf{x -}\\frac{\\mathbf{1}}{\\mathbf{x}} \\right)^{\\mathbf{2n}}\\mathbf{,\\ \\ y = 2x + 3}\\mathbf{x}^{\\mathbf{2}}\\mathbf{+ 4}\\mathbf{x}^{\\mathbf{3}}\\mathbf{+ \\ldots}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0030-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$n = 2$ হলে $A$ এর বিস্তৃতিটি লিখ।",
+     "modelAnswer": "এখানে, $A = \\left( x - \\frac{1}{x} \\right)^{2n}$\n$n = 2$ হলে $A = \\left( x - \\frac{1}{x} \\right)^{2 \\times 2} = \\left( x - \\frac{1}{x} \\right)^{4}$\n$\\therefore\\left( x - \\frac{1}{x} \\right)^{4} = x^{4} +{}_{}^{11}C_{1}x^{4 - 1}\\left( - \\frac{1}{x} \\right) +{}_{}^{11}C_{2}x^{4 - 2}\\left( - \\frac{1}{x} \\right)^{2}$ $+{}_{}^{11}C_{3}x^{4 - 3}\\left( - \\frac{1}{x} \\right)^{3} + \\left( - \\frac{1}{x} \\right)^{4}$\n$= x^{4} - 4x^{3}.\\frac{1}{x} + \\frac{4.3}{1.2}x^{2}.\\frac{1}{x^{2}} - \\frac{4.3.2}{1.2.3}x.\\frac{1}{x^{3}} + \\frac{1}{x^{4}}$ $= x^{4} - 4x^{2} + 6 - \\frac{4}{x^{2}} + \\frac{1}{x^{4}}$\n$\\therefore$ $\\left( x - \\frac{1}{x} \\right)^{4} = x^{4} - 4x^{2} + 6 - \\frac{4}{x^{2}} + \\frac{1}{x^{4}}$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0030-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $A$ মধ্যপদটি হবে $\\frac{1.3.5\\ldots\\ldots\\ldots.(2n - 1){( - 2)}^{n}}{n!}$",
+     "modelAnswer": "দেওয়া আছে,\n$A = \\left( x - \\frac{1}{x} \\right)^{2n}$এর বিস্তৃতিতে মধ্য পদ হবে $\\left( \\frac{2n}{2} + 1 \\right)$ তম\nবা, $(n + 1)$ তম পদ।\n$\\therefore$ মধ্য পদ $={}_{}^{2n}C_{n}x^{n}\\frac{1}{x^{n}}( - 1)^{n}$\n$={}_{}^{2n}C_{n}( - 1)^{n}$\n$= \\frac{(2n)!}{{(n!)}^{2}}( - 1)^{n}$\n$= \\frac{2n(2n - 1)(2n - 2)\\ldots\\ldots.6.5.4.3.2.1}{{(n!)}^{2}}( - 1)^{n}$\n$= \\frac{\\left\\{ 1.3.5\\ldots\\ldots\\ldots(2n - 1) \\right\\}(2.4.6\\ldots\\ldots.2n)}{{(n!)}^{2}}( - 1)^{n}$\n$= \\frac{1.3.5\\ldots\\ldots(2n - 1).2^{n}n!}{{(n!)}^{2}}( - 1)^{n}$\n$= \\frac{1.3.5\\ldots\\ldots(2n - 1)}{n!}( - 2)^{n}$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0030-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, $x = \\frac{1}{2}y - \\frac{3}{8}y^{2} + \\frac{5}{16}y^{3} - \\ldots\\ldots.$",
+     "modelAnswer": "সৃজনশীল প্রশ্ন ২১নং দ্রষ্টব্য।"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0031",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\left( \\mathbf{x}^{\\mathbf{2}}\\mathbf{+}\\frac{\\mathbf{1}}{\\mathbf{x}^{\\mathbf{2}}}\\mathbf{- 2} \\right)^{\\mathbf{p}}$ একটি রাশি।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0031-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$p = 3$ হলে উদ্দীপকের রাশিটির বিস্তৃতি কর।",
+     "modelAnswer": "প্রদত্ত রাশি $\\left( x^{2} + \\frac{1}{x^{2}} - 2 \\right)^{p}$\n$p = 3$ হলে,\n$\\left( x^{2} + \\frac{1}{x^{2}} - 2 \\right)^{p} = \\left( x^{2} + \\frac{1}{x^{2}} - 2 \\right)^{3}$ $= \\left\\{ \\left( x - \\frac{1}{x} \\right)^{2} \\right\\}^{3} = \\left( x - \\frac{1}{x} \\right)^{6}$\n$= x^{6} +{}_{}^{6}C_{1}x^{6 - 1}\\left( - \\frac{1}{x} \\right) +{}_{}^{6}C_{2}x^{6 - 2}\\left( - \\frac{1}{x} \\right)^{2} +{}_{}^{6}C_{3}x^{6 - 3}\\left( - \\frac{1}{x} \\right)^{3} +{}_{}^{6}C_{4}x^{6 - 4}\\left( - \\frac{1}{x} \\right)^{4} +{}_{}^{6}C_{5}x^{6 - 5}\\left( - \\frac{1}{x} \\right)^{5} + \\left( - \\frac{1}{x} \\right)^{6}$\n$= x^{6} - 6.x^{5}.\\frac{1}{x} + 15.x^{4}.\\frac{1}{x^{2}} - 20.x^{3}.\\frac{1}{x^{3}} + 15.x^{2}.\\frac{1}{x^{4}} - 6.x.\\frac{1}{x^{5}} + \\frac{1}{x^{6}}$ $= x^{6} - 6x^{4} + 15x^{2} - 20 + \\frac{15}{x^{2}} - \\frac{6}{x^{4}} + \\frac{1}{x^{6}}$\nনির্ণেয় বিস্তৃতি : $x^{6} - 6x^{4} + 15x^{2} - 20 + \\frac{15}{x^{2}} - \\frac{6}{x^{4}} + \\frac{1}{x^{6}}$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0031-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকেও রাশিটির মধ্যপদ নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত রাশি $= \\left( x^{2} + \\frac{1}{x^{2}} - 2 \\right)^{p}$\n$= \\left\\{ \\left( x - \\frac{1}{x} \\right)^{2} \\right\\}^{p}$\n$= \\left( x - \\frac{1}{x} \\right)^{2p}$\nএখানে, $2p$ জোড় সংখ্যা। অতএব মধ্যপদ থাকবে একটি, যা $\\left( \\frac{2p}{2} + 1 \\right)$ তম বা $(p + 1)$ তম পদ।\nএখন, $(p + 1)$ তম পদ $={}_{}^{2p}C_{p}x^{2p - p}\\left( - \\frac{1}{x} \\right)^{p}$\n$={}_{}^{2p}C_{p}x^{p}.( - 1)^{p}.\\frac{1}{x^{p}} ={}_{}^{2p}C_{p}( - 1)^{p}$\n$= ( - 1)^{p}.\\frac{\\underline{\\left| 2p \\right.\\ }}{\\underline{\\left| p \\right.\\ \\ \\underline{\\left| 2p - p \\right.\\ }}}$\n$= ( - 1)^{p}.\\frac{\\underline{\\left| 2p \\right.\\ }}{\\underline{\\left| p \\right.\\ }\\ \\underline{\\left| p \\right.\\ }}$\n$= ( - 1)^{p}\\frac{1.2.3.4.5.6\\ldots\\ldots..(2p - 1)2p}{\\underline{\\left| p \\right.\\ }\\ \\underline{\\left| p \\right.\\ }}$\n$= ( - 1)^{p}\\left\\lbrack \\frac{(2.4.6\\ldots\\ldots..2p)\\{ 1.3.5\\ldots\\ldots.(2p - 1)\\}}{\\underline{\\left| p \\right.\\ }\\ \\underline{\\left| p \\right.\\ }} \\right\\rbrack$\n$= \\frac{( - 1)^{p}.\\left\\{ (2.1)(2.2)(2.3)\\ldots\\ldots.(2.p) \\right\\}\\{ 1.3.5\\ldots\\ldots(2p - 1)\\}}{\\underline{\\left| p \\right.\\ }\\ \\underline{\\left| p \\right.\\ }}$\n$= \\frac{( - 1)^{p}.2^{p}(1.2.3\\ldots\\ldots.p)\\{ 1.3.5\\ldots..(2p - 1)\\}}{\\underline{\\left| p \\right.\\ }\\ \\underline{\\left| p \\right.\\ }}$\n$= \\frac{1.3.5\\ldots..(2p - 1)\\}}{\\underline{\\left| p \\right.\\ }\\ }( - 2)^{p}$\nনির্ণেয় মধ্যপদ : $\\frac{1.3.5\\ldots..(2p - 1)\\}}{\\underline{\\left| p \\right.\\ }\\ }( - 2)^{p}$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0031-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$p = - \\frac{1}{4}$ হলে, দেখাও যে, উদ্দীপকের রাশিটির $(n + 1)$ তম পদ $p = \\frac{(2n)!}{{(n!)}^{2}.2^{2n}.x^{\\frac{4n + 1}{2}}}$",
+     "modelAnswer": "প্রদত্ত রাশি $= \\left( x^{2} + \\frac{1}{x^{2}} - 2 \\right)^{p}$\n$p = - \\frac{1}{4}$ হলে,\n$\\left( x^{2} + \\frac{1}{x^{2}} - 2 \\right)^{p} = \\left( x^{2} + \\frac{1}{x^{2}} - 2 \\right)^{- \\frac{1}{4}}$\n$= \\left\\{ \\left( x - \\frac{1}{2} \\right)^{2} \\right\\}^{- \\frac{1}{4}} = \\left( x - \\frac{1}{2} \\right)^{- \\frac{1}{2}}$\n$\\left( x - \\frac{1}{2} \\right)^{- \\frac{1}{2}}$ এর বিস্তৃতিতে $(n + 1)$ তম পদ\n$= \\frac{\\frac{1}{2}\\left( \\frac{1}{2} + 1 \\right)\\left( \\frac{1}{2} + 2 \\right)\\ldots\\ldots.\\left( \\frac{1}{2} + n - 1 \\right)}{n!}.x^{- \\frac{1}{2} - n}.\\left( \\frac{1}{x} \\right)^{n}$\n$= \\frac{\\frac{1}{2}.\\frac{3}{2}.\\frac{5}{2}\\ldots\\ldots.\\frac{2n - 1}{2}}{n!}x^{- \\frac{1}{2} - n - n}$\n$= \\frac{1.3.5\\ldots\\ldots\\ldots.(2n - 1)}{2^{n}n!}x^{- \\frac{1}{2} - n - n}$\n$= \\frac{1.2.3.4.5.6\\ldots\\ldots\\ldots.(2n - 1).2n}{{(2.4.6\\ldots\\ldots..2n)2}^{n}n!}x^{\\frac{- 4n - 1}{2}}$\n$= \\frac{(2n)!}{2^{n}(1.2.3\\ldots\\ldots\\ldots n).2^{n}.n!}x^{\\frac{- 4n - 1}{2}}$\n$= \\frac{(2n)!}{2^{n}.n!.2^{n}.n!}x^{\\frac{- 4n - 1}{2}}$\n$= \\frac{(2n)!}{{(n!)}^{2}.2^{2n}}$.$\\ x^{\\frac{- 4n - 1}{2}}$\n$= \\frac{(2n)!}{(n!).2^{2n}.x^{\\frac{- 4n - 1}{2}}}$\n$\\therefore$ $(n + 1)$ তম পদ $\\frac{(2n)!}{(n!).2^{2n}.x^{\\frac{- 4n - 1}{2}}}$ (দেখানো হলো)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0032",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\left( \\mathbf{i} \\right)\\mathbf{\\ }\\left( \\mathbf{ax -}\\frac{\\mathbf{b}}{\\mathbf{x}} \\right)^{\\mathbf{m}}$ একটি দ্বিপদী রাশি।\n$(ii)\\ R = \\frac{x}{(1 - px)(1 - qx)}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0032-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\left( \\frac{4x}{5} - \\frac{5}{2x} \\right)^{4}$ এর বিস্তৃতি কর।",
+     "modelAnswer": "$\\left( \\frac{4x}{5} - \\frac{5}{2x} \\right)^{4} = \\left( \\frac{4x}{5} \\right)^{4} +{}_{}^{4}C_{1}.\\left( \\frac{4x}{5} \\right)^{4}.\\left( - \\frac{5}{2x} \\right) +{}_{}^{4}C_{2}.\\left( \\frac{4x}{5} \\right)^{4 - 2}.\\left( - \\frac{5}{2x} \\right)^{2} +{}_{}^{4}C_{3}.\\left( \\frac{4x}{5} \\right)^{4 - 3}.\\left( - \\frac{5}{2x} \\right)^{3} + \\left( - \\frac{5}{2x} \\right)^{4}$\n$= \\frac{256x^{4}}{625} - 4.\\frac{64x^{3}}{125}.\\frac{5}{2x} + 6.\\frac{16x^{2}}{25}.\\frac{15}{4x^{2}} - 4.\\frac{4x}{5}.\\frac{125}{8x^{3}} + \\frac{625}{16x^{4}}$\n$= \\frac{256x^{4}}{625} - \\frac{128x^{2}}{25} + 24 - \\frac{50}{x^{3}} + \\frac{625}{16x^{4}}$\nনির্ণেয় বিস্তৃতি : $\\left( \\frac{4x}{5} - \\frac{5}{2x} \\right)^{4}\\mathbf{=}\\frac{256x^{4}}{625} - \\frac{128x^{2}}{25} + 24 - \\frac{50}{x^{3}} + \\frac{625}{16x^{4}}$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0032-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$a = b = 1$ এবং $m = 2n$ হলে দেখাও যে, রাশিটির বিস্তৃতির মধ্যপদটির মান $\\frac{1.3.5\\ldots\\ldots..(2n - 1)}{n!}{( - 2)}^{n}$ যেখানে $n \\in N$",
+     "modelAnswer": "প্রদত্ত রাশি $= \\ \\left( ax - \\frac{b}{x} \\right)^{m}$\n$a = b = 1$ এবং = হলে,\n$\\left( ax - \\frac{b}{x} \\right)^{m} = \\left( 1.x - \\frac{1}{x} \\right)^{2n}$\nএখানে, $2n$ জোড় সংখ্যা। অতএব মধ্যপদ থাকবে একটি, যা $\\left( \\frac{2n}{2} + 1 \\right)$ তম বা $(n + 1)$ তমপদ।\nএখন, $\\left( \\frac{2n}{2} + 1 \\right)$ তম পদ $(n + 1)$\n$={}_{}^{2n}C_{n}.x^{n}.( - 1)^{n}.\\frac{1}{x^{n}} ={}_{}^{2n}C_{n}( - 1)^{n}$\n$= ( - 1)^{n}.\\frac{\\underline{\\left| 2p \\right.\\ }\\ }{\\underline{\\left| n \\right.\\ }\\ \\underline{\\left| 2n - n \\right.\\ }\\ }$\n$= ( - 1)^{n}.\\frac{\\underline{\\left| 2p \\right.\\ }\\ }{\\underline{\\left| n \\right.\\ }\\ \\underline{\\left| n \\right.\\ }\\ }$\n$= ( - 1)^{n}.\\frac{1.2.3.4.5.6\\ldots\\ldots\\ldots.(2n - 1)2n\\ }{\\underline{\\left| n \\right.\\ }\\ \\underline{\\left| n \\right.\\ }\\ }$\n$= ( - 1)^{n}\\left\\lbrack \\frac{(2.4.6\\ldots\\ldots\\ldots..2n)\\{ 1.3.5\\ldots\\ldots\\ldots(2n - 1)\\}}{\\underline{\\left| n \\right.\\ }\\ \\underline{\\left| n \\right.\\ }} \\right\\rbrack$\n$= \\frac{( - 1)^{n}.\\left\\{ (2.1)(2.2)(2.3)\\ldots\\ldots\\ldots..n \\right)\\{ 1.3.5\\ldots\\ldots\\ldots(2n - 1)\\}}{\\underline{\\left| n \\right.\\ }\\ \\underline{\\left| n \\right.\\ }}$\n$= \\frac{( - 1)^{n}.2^{n}(1.2.3\\ldots\\ldots\\ldots.n)\\{ 1.3.5\\ldots\\ldots\\ldots(2n - 1)\\}}{\\underline{\\left| n \\right.\\ }\\ \\underline{\\left| n \\right.\\ }}$\n$= \\frac{1.3.5\\ldots\\ldots..(2n - 1)}{\\underline{\\left| n \\right.\\ }}{( - 2)}^{n}$\n$\\therefore$ রাশিটির বিস্তৃতির মধ্যপদটির মান =\n(দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0032-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও $R$ এর বিস্তৃতিতে $x^{}n$ এর সহগ $\\frac{p^{n} - q^{n}}{p - q}$",
+     "modelAnswer": "দেওয়া আছে, $R = \\frac{x}{(1 - px)(1 - qx)}$\n$= \\frac{1}{p = q}\\left( \\frac{1}{1 - px} - \\frac{1}{1 - qx} \\right)$\n$= \\frac{1}{p = q}\\{(1 - px)^{- 1} - (1 - qx)^{- 1}\\}$\n$= \\frac{1}{p = q}\\{ 1 + px + p^{2}x^{2} + \\ldots + p^{n}x^{n} + \\ldots)$ $- (1 + qx + q^{2}x^{2} + \\ldots + q^{n}x^{n} + \\ldots)\\}$\n$\\therefore$ $x^{n}$ এর সহগ $\\frac{p^{n} - q^{n}}{p - q}$\n$\\therefore$ $R$ এর বিস্তৃতিতে $x^{n}$ এর সহগ $\\frac{p^{n} - q^{n}}{p - q}$ (দেখানো হলো)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0033",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\left( \\mathbf{a + p} \\right)^{\\mathbf{n}}$ একটি দ্বিপদী রাশি।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0033-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$x$ এর শক্তির উর্দ্ধক্রম অনুসােও ৫র্থ পদ পর্যন্ত বিস্তৃার কর যেখানে $a = 1,\\ n = - \\frac{1}{3},\\ p = - 2x.$",
+     "modelAnswer": "প্রদত্ত রাশি $(a + p)^{n}$\n$a = 1,\\ n = - \\frac{1}{3}$ এবং $p = - 2x$ হলে,\n$= 1 + \\left( \\frac{1}{3} \\right).(2x) + \\frac{\\frac{1}{3}\\left( \\frac{1}{3} + 1 \\right)}{2}{(2x)}^{2}$\n$+ \\frac{\\frac{1}{3}\\left( \\frac{1}{3} + 1 \\right)\\left( \\frac{1}{3} + 2 \\right)}{2.3}{(2x)}^{3} + \\ldots$\n$= 1 + \\frac{2}{3}x + \\frac{4}{3}x^{2} + \\frac{80}{81}x^{3} + \\ldots$\nনির্ণেয় বিস্তার : $1 + \\frac{2}{3}x + \\frac{4}{3}x^{2} + \\frac{80}{81}x^{3} + \\ldots$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0033-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$p = 3x$ এবং বিস্তৃতির ১ম তিনটি পদ যথাক্রমে $b,\\ \\frac{21}{2}bx,\\ \\frac{189}{4}bx^{2}$ হলে $b$ এর মান কত?",
+     "modelAnswer": "প্রদত্ত রাশি $(a + p)^{n}$\n$p = 3x$ হলে, $(a + p)^{n} = {(a + 3x)}^{n}$\n$= a^{n} +{}_{}^{n}C_{1}.a^{n - 1}.3x +{}_{}^{n}C_{2}.a^{n - 2}.(3x)^{2} + \\ldots$\nশর্তমতে, $a^{n} = b$ ...... ... (1)\n${}_{}^{n}C_{1}.a^{n - 1}.3x = \\frac{21}{2}bx$ ......... ...... ... (2)\nএবং ${}_{}^{n}C_{2}.a^{n - 2}.(3x)^{2} = \\frac{189}{4}bx^{2}$...... ... (3)\n(2) নং হতে পাই,\n$n.\\frac{a^{n}}{a} = \\frac{21}{2 \\times 3x}bx$\nবা, $\\frac{{na}^{n}}{a} = \\frac{7}{2}b$ ... ......... ...... ... (4)\n(3) নং হতে পাই,\n$\\frac{n(n - 1)}{2}.\\frac{a^{n}}{a^{2}} = \\frac{189}{4.9x^{2}}bx^{2}$\nবা, $\\frac{n(n - 1)a^{n}}{2a^{2}} = \\frac{21}{4}b$\nবা, $\\frac{n(n - 1)a^{n}}{a^{2}} = \\frac{21 \\times 2}{4}b$\nবা, $\\frac{n(n - 1)a^{n}}{a^{2}} = \\frac{21}{2}b$... ......... ...... ... (5)\n(5) নং কে (4) নং দ্বারা ভাগ করে পাই,\n$\\frac{n - 1}{a} = 3$\nবা, $n - 1 = 3a$ ... ......... ...... ... (6)\n(4) নং কে (1) নং দ্বারা ভাগ করে পাই,\n$\\frac{n}{a} = \\frac{7}{2}$\nবা, $n = \\frac{7}{2}a$ ... ......... ...... ... (7)\n(7) নং থেকে (6) নং বিয়োগ করে পাই,\n$1 = \\frac{7a - 6a}{2}$\nবা, $1 = \\frac{a}{2}$\nবা, $a = 2$\n$(6)$ নং এ $a$ এর মান বসিয়ে পাই,\n$n - 1 = 3.2$\nবা, $n - 1 = 6$\nবা, $n = 6 + 1 = 7$\n$(1)$ নং এ $a$ ও $n$ এর মান বসিয়ে পাই,\n$2^{7} = b$\nবা, $b = 128$\nনির্ণেয় মান : $b = 128$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0033-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$a = 1,\\ p = - 8x,\\ n = - \\frac{1}{2}$ হলে দেখাও যে, $x^{r}$ এর সহগ $\\frac{2^{r}.(2r)!}{(r!)^{2}}$",
+     "modelAnswer": "প্রদত্ত রাশি $= (a + p)^{n}$\n$a = 1,\\ p = - 8x$ এবং $n = - \\frac{1}{2}$ হলে,\n$(a + p)^{n} = {(1 - 8x)}^{- \\frac{1}{2}}$\nমনে করি, ${(1 - 8x)}^{- \\frac{1}{2}}$ বিস্তৃতিটির $(r + 1)$ তম পদে $x^{r}$ আছে।\n$\\therefore$ ${(1 - 8x)}^{- \\frac{1}{2}}$ এর বিস্তৃতিতে $(r + 1)$ তম পদ\n$= \\frac{\\frac{1}{2}\\left( \\frac{1}{2} + 1 \\right)\\left( \\frac{1}{2} + 2 \\right)\\ldots\\left( \\frac{1}{2} + r - 1 \\right)}{r!}{(8x)}^{r}$\n$= \\frac{\\frac{1}{2}.\\frac{3}{2}.\\frac{5}{2}\\ldots\\ldots..\\frac{2r - 1}{2}}{r!}.r^{r}.4^{r}.x^{r}$\n$= \\frac{1.3.5\\ldots\\ldots\\ldots\\ldots(2r - 1)}{2r^{r}.r!}.2^{r}.4^{r}.x^{r}$\n$= \\frac{1.3.5\\ldots\\ldots\\ldots\\ldots(2r - 1)}{r!}.4^{r}.x^{r}$\n$= \\frac{1.2.3.4.5\\ldots\\ldots\\ldots\\ldots(2r - 1)2r}{(2.4.6\\ldots\\ldots\\ldots)r!}.4^{r}.x^{r}$\n$= \\frac{(2r)!}{2^{r}(1.2.3\\ldots\\ldots\\ldots.r).r!}.\\ 2^{r}.2^{r}.x^{r}$\n$= \\frac{(2r)!}{r!r!}.2^{r}.x^{r} = \\frac{2^{r(2r)!}}{(r!)^{2}}.x^{r}$\n$\\therefore$ এর সহগ $\\frac{2^{r(2r)!}}{(r!)^{2}}$ (দেখানো হলো)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0034",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১ : $\\mathbf{(1 + 4x)}^{\\mathbf{p}}\\left( \\mathbf{1 +}\\frac{\\mathbf{1}}{\\mathbf{4}\\mathbf{x}} \\right)^{\\mathbf{q}}$\nদৃশ্যকল্প-২ : ${\\mathbf{(}\\mathbf{1 - 5x + 6}\\mathbf{x}^{\\mathbf{2}}\\mathbf{)}}^{\\mathbf{- 1}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0034-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\left( 3x^{2} + \\frac{1}{2x} \\right)^{10}$ এর বিস্তৃতিতে মধ্যপদ নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত রাশি ${= \\left( 3x^{2} + \\frac{1}{2x} \\right)}^{10}$\nএখানে, $n - 10$ জোড় সংখ্যা। সুতরায় রাশিটির বিস্তৃতিতে মধ্যপদ থাকবে একটি।\n$\\therefore$ মধ্যপদটি $= \\left( \\frac{10}{2} + 1 \\right)$ তম পদ\n$= (5 + 1)$ তম\n$={}_{}^{10}C_{5}.{(3x^{2})}^{10 - 5}.\\left( - \\frac{1}{2x} \\right)^{5}$\n$={}_{}^{10}C_{5}.3^{5}.x^{20 - 10}.( - 1)^{5}.\\frac{1}{2^{5}x^{5}}$\n$={}_{}^{10}C_{5}.3^{5}.x^{10}.( - 1)^{5}.\\frac{1}{2^{5}x^{5}}$\n$= ( - 1)^{5}{}_{}^{10}C_{5}.\\left( \\frac{3}{2} \\right)^{5}.x^{5}$ বা, $\\frac{- 15309}{8}.x^{5}$\nনির্ণেয় মধ্যপদ : $( - 1)^{5}{}_{}^{10}C_{5}.\\left( \\frac{3}{2} \\right)^{5}.x^{5}$ বা, $\\frac{- 15309}{8}.x^{5}$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0034-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-১ এর রাশিটির বিস্তৃতিতে ধ্রুব পদটির মান নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত রাশি $= {(1 + 4x)}^{p}\\left( 1 + \\frac{1}{4x} \\right)^{q}$\n$= {(1 + 4x)}^{p}\\left( \\frac{1 + 4x}{4x} \\right)^{q}$\n$= {(1 + 4x)}^{p}\\frac{(1 + 4x)^{q}}{{4x}^{q}} = \\frac{(1 + 4x)^{q + q}}{{(4x)}^{q}}$\nএখন $\\frac{(1 + 4x)^{q + q}}{{(4x)}^{q}}$ এর বিস্তৃতিতে $(r + 1)$ তম পদ\n$= \\frac{{}_{}^{p + q}C_{r}.{(4x)}^{r}}{{(4x)}^{q}}$\n$={}_{}^{p + q}C_{r}.{(4x)}^{r - q}$\n$={}_{}^{p + q}C_{r}.4^{r - q}.x^{r - q}$\nপদটি ধ্রুব পদ বা $x$ বর্জিত পদ হলে,\n$r - q = 0$\n$\\therefore$ $r = q$\n$\\therefore$ ধ্রুবপদ বা $x$ বর্জিত পদ $={}_{}^{p + q}C_{r}.4^{r - q}$\n=\n$\\therefore$দৃশ্যকল্প-১ এর রাশিটির ধ্রুবপদ $= \\frac{\\underline{\\left| p + q \\right.\\ }}{\\underline{\\left| q \\right.\\ }\\ \\underline{\\left| p + q - q \\right.\\ }}4^{{^\\circ}} = \\frac{\\underline{\\left| p + q \\right.\\ }}{\\underline{\\left| q \\right.\\ }\\ \\underline{\\left| p \\right.\\ }} \\times 1$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0034-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-১ এর রাশিটির বিস্তৃতিতে $x$ এর সহগ $3^{r + 1} - 2^{r + 1}$ প্রমাণ কর।",
+     "modelAnswer": "প্রদত্ত রাশি $= {(1 - 5x + 6x^{2})}^{- 1}$\n$= {(1 - 3 - 2x + 6x^{2})}^{- 1}$\n$= {\\{ 1(1 - 3x) - 2x(1 - 3x)\\}}^{- 1}$\n$= {\\{(1 - 2x)(1 - 3x)\\}}^{- 1}$\n$= \\frac{1}{(1 - 2x)(1 - 3x)}$\n$= \\frac{3}{1 - 3x} - \\frac{2}{1 - 2x}$\n$= 3{(1 - 3x)}^{- 1} - 2{(1 - 2x)}^{- 1}$\n$= 3(1 + 3x + 3^{2}x^{2} + \\ldots + 3^{r}x^{r} + \\ldots.)$\n$- 2(1 + 2x + 2^{2}x^{2} + \\ldots + 2^{r}x^{r} + \\ldots)$\n$\\therefore$ দৃশ্যকল্প-২ এর রাশিটির বিস্তৃতিতে $x^{r}$ এর সহগ $= 3.3^{r} - 2.2^{r}$\n$= 3^{r + 1} - 2^{r + 1}$\n(প্রমাণিত)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0035",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{P =}\\mathbf{(1 - 2x)}^{\\mathbf{-}\\frac{\\mathbf{1}}{\\mathbf{2}}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0035-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "প্যাসকেলের সূত্রের সাহায্যে $\\left( x - \\frac{1}{x} \\right)^{6}$ কে বিস্তৃতি কর।",
+     "modelAnswer": "প্যাসকেলের ত্রিভূজের সাহায্যে আমরা পাই,\n1\n1 1\n1 2 1\n1 3 3 1\n1 4 6 4 1\n1 5 10 10 5 1\n$\\therefore$ $\\left( x - \\frac{1}{x} \\right)^{6} = x^{6}\\left( 1 - \\frac{1}{x^{2}} \\right)^{6}$\n$= x^{6}\\left\\{ 1 + 6\\left( - \\frac{1}{x^{2}} \\right) + 15\\left( - \\frac{1}{x^{2}} \\right)^{2} + 20\\left( - \\frac{1}{x^{2}} \\right)^{3} + 15\\left( - \\frac{1}{x^{2}} \\right)^{4} + 6\\left( - \\frac{1}{x^{2}} \\right)^{5} + \\left( - \\frac{1}{x^{2}} \\right)^{6} \\right\\}$\n$= x^{6}\\left( 1 - \\frac{6}{x^{2}} + \\frac{15}{x^{4}} - \\frac{20}{x^{6}} + \\frac{15}{x^{8}} - \\frac{6}{x^{10}} + \\frac{1}{x^{12}} \\right)$\n$= x^{6} - 6x^{4} + 15x^{2} - 20 + \\frac{15}{x^{2}} - \\frac{6}{x^{4}} + \\frac{1}{x^{6}}$\nনির্ণেয় বিস্তৃতি : $\\left( x - \\frac{1}{x} \\right)^{6} = x^{6} - 6x^{4} + 15x^{2} - 20 + \\frac{15}{x^{2}} - \\frac{6}{x^{4}} + \\frac{1}{x^{6}}$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0035-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$P$ এর বিস্তৃতি থেকে দেখাও যে, $(r + 1)$ তম পদের সহগ $\\frac{2r!}{2^{r}{(r!)}^{2}}$",
+     "modelAnswer": "দেওয়া আছে, $P = {(1 - 2x)}^{- \\frac{1}{2}}$\n$P = {(1 - 2x)}^{- \\frac{1}{2}}$ এর বিস্তৃতিতে $(r + 1)$ তম পদ\n$= \\frac{\\frac{1}{2}\\left( \\frac{1}{2} + 1 \\right)\\left( \\frac{1}{2} + 2 \\right)\\ldots\\ldots.\\left( \\frac{1}{2} + r - 1 \\right)}{r!}{(2x)}^{r}$\n$= \\frac{\\frac{1}{2}.\\frac{3}{2}.\\frac{51}{2}\\ldots\\ldots\\ldots\\frac{2r - 1}{2}}{r!}.2^{r}.x^{r}$\n$= \\frac{1.3.5\\ldots\\ldots\\ldots..(2r - 1)}{r!}.x^{r}$\n$= \\frac{1.2.3.4.5.6\\ldots\\ldots\\ldots..(2r - 1).2r}{(2.4.6\\ldots\\ldots\\ldots 2r).r!}.x^{r}$\n$= \\frac{2r!}{2^{r}.(1.2.3\\ldots\\ldots..r).r!}.x^{r}$\n$= \\frac{2r!}{2^{r}.r!.r!}..x^{r} = \\frac{2r!}{2^{r}(r!)^{2}}.x^{r}$\n$\\therefore$ $(r + 1)$ তম পদেও সহগ $\\frac{2r!}{2^{r}(r!)^{2}}$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0035-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$P$ এর বিস্তৃতি থেকে $x^{n}(n \\in N)$ এর সহগ সরল আকােও নির্ণয় কর।",
+     "modelAnswer": "[’খ’ এর অনুরূপ। এক্ষেত্রে $r = n$ হবে।]"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0036",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "${(a + 3y)}^{n}$ একটি দ্বিপদী রাশি।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0036-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$y = x + x^{2} + x^{3} + \\ldots$ হলে $x$ কে $y$ এর শক্তির উর্ধ্বক্রম ধারায় প্রকাশ কর।",
+     "modelAnswer": "এখানে, $y = x + x^{2} + x^{3} + \\ldots$\nবা, $1 + y = 1 + x + x^{2} + x^{3} + \\ldots$\nবা, $1 + y = {(1 - x)}^{- 1}$\nবা, $1 + y = \\frac{1}{1 - x}$\nবা, $1 - x = \\frac{1}{1 + y}$\nবা, $1 - x = {(1 + y)}^{- 1}$\nবা, $1 - x = 1 - y + y^{2} - y^{3} + \\ldots$\nবা, $x = 1 - 1 + y - y^{2} + y^{3} - \\ldots$\nবা, $x = y - y^{2} + y^{3} - \\ldots$\n$\\therefore$ $y$ এর শক্তির উর্ধ্বক্রম ধারায় প্রকাশিত আকার : $x = y - y^{2} + y^{3} - \\ldots$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0036-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদীপকের রাশিটির বিস্তৃতিতে ১ম তিনটি পদ যথাক্রমে $b,\\ \\frac{21by}{2}$ ও $\\frac{189by^{2}}{4}$ হলে $a,\\ b,\\ n$ এর মান নির্ণয় কর।",
+     "modelAnswer": "সৃজনশীর প্রশ্ন ২৬(গ) নং দ্রষ্টব্য।"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0036-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$n = 21$ হলে, রাশিটির বিস্তৃতিতে মধ্যপদ নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত দ্বিপদী রাশি $= {(a + 3y)}^{n}$\n$n = 21$ হলে, ${(a + 3y)}^{n} = {(a + 3y)}^{21}$\nযেহেতু $n = 21$ যা বিজোড় সংখ্যা\nসেহেতু রাশিটির বিস্তৃতিতে দুইটি মধ্যপদ থাকবে।\nমধ্যপদ দুইটি হবে $\\left( \\frac{21 = 1}{2} + 1 \\right)$ তম পদ বা 11 তম পদ\nএবং $\\left( \\frac{21 + 1}{2} + 1 \\right)$ তম পদ বা 12 তম পদ\n11 তম পদ $={}_{}^{21}C_{10}.a^{21 - 10}.(3y)^{10}$\n$={}_{}^{21}C_{10}.a^{11}.3^{10}.y^{10}$\n$= 3^{10}{}_{}^{21}C_{10}a^{11}y^{10}$\n11 তম পদ $={}_{}^{21}C_{11}.a^{21 - 11}.(3y)^{11}$\n$= 3^{11}{}_{}^{21}C_{11}a^{10}y^{11}$\nনির্ণেয় মধ্যপদ $3^{10}{}_{}^{21}C_{10}a^{11}y^{10}$ এবং $3^{11}{}_{}^{21}C_{11}a^{10}y^{11}$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0037",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\left( \\mathbf{i} \\right)\\mathbf{\\ }\\mathbf{(a + 2x)}^{\\mathbf{n}}$ $\\left( \\mathbf{ii} \\right)\\mathbf{\\ }\\frac{\\mathbf{5x - 7}}{\\left( \\mathbf{x - 1} \\right)\\mathbf{(x - 2)}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0037-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\left( 3x - \\frac{5}{x^{2}} \\right)^{15}$ এর বিস্তৃতিতে সাধারণ পদ নির্ণয় কর।",
+     "modelAnswer": "$\\left( 3x - \\frac{5}{x^{2}} \\right)^{15}$ এর বিস্তৃতিতে সাধারণ পদ,\n$\\left( 3x - \\frac{5}{x^{2}} \\right)^{15} ={}_{}^{15}C_{r}.{(3x)}^{15 - r}.\\left( - \\frac{5}{x^{2}} \\right)^{r}$\n$={}_{}^{15}C_{r}.3^{15 - r}.x^{15 - r}.{( - 1)}^{r}.\\frac{5^{r}}{x^{2r}}$\n$= {( - 1)}^{r}{}_{}^{15}C_{r}.3^{15 - r}.5^{r}.x^{15 - 3r}$\nপ্রদত্ত $(i)$ নং রাশি ${(a + 2x)}^{n}$\n${(a + 2x)}^{n} = a^{n} +{}_{}^{n}C_{1}.a^{n - 1}.2x +{}_{}^{n}C_{2}.a^{n - 2}.(2x)^{2} + \\ldots$\n$a^{n} = p$ ... ......... ...... ... (1)\n${}_{}^{n}C_{1}.a^{n - 1}.2x = \\frac{10}{3}px$ ......... ...... ... (2)\n${}_{}^{n}C_{2}.a^{n - 2}.(2x)^{2}$ ... ......... ...... ... (3)\n(3) নং সমীকরণ হতে পাই,\n$\\frac{n(n - 1)a^{n}}{2a^{2}} = \\frac{40}{9 \\times 4x^{2}}px^{2}$\nবা, $\\frac{n(n - 1)a^{n}}{2a^{2}} = \\frac{10}{9x^{2}}px^{2}$ ......... ...... ... (5)\n(5) নং কে (4) নং দ্বারা ভাগ করে পাই,\n$\\frac{n - 1}{a} = \\frac{2}{3}$\nবা, $n - 1 = \\frac{2}{3}a$ ... ......... ...... ... (6)\n(4) নং কে (1) নং দ্বারা ভাগ করে পাই,\n$\\frac{n}{a} = \\frac{5}{3}$\nবা, $n = \\frac{5}{3}a$ ... ......... ...... ... (7)\nএখন (7) নং থেকে (6) নং বিয়োগ করে পাই,\n$1 = \\left( \\frac{5}{3} - \\frac{2}{3} \\right)a$\nবা, $1 = \\frac{3}{3}a$\n$\\therefore$ $a = 1$\n$a$ এর মান (7) নং সমীকরণে বসিয়ে পাই,\n$n = \\frac{5}{3} \\times 1$\n$\\therefore$ $n = \\frac{5}{3}$\nআবার, $n$ ও $a$ এর মান (1) নং সমীকরণে বসিয়ে পাই,\n${(1)}^{\\frac{5}{3}}$\nবা, $1 = p$\n$\\therefore$ $p - 1$\nনির্ণেয় মান, $a = 1,\\ p = 1,\\ n = \\frac{5}{3}$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0037-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$(i)$ এর বিস্তৃতিতে প্রথম তিনটি পদ যথাক্রমে $p,\\ \\frac{10}{3}$ ও $\\frac{40}{9}px^{2}$ হলে $a,\\ p,\\ n$ এর মান নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-05-cq-0037-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$(ii)$ এর বিস্তৃতিতে $x^{n}$ এর সহগ নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত $(ii)$ নং রাশি $\\frac{5x - 7}{(x - 1)(x - 2)}$\nধরি, $\\frac{5x - 7}{(x - 1)(x - 2)} = \\frac{A}{x - 1} + \\frac{B}{x - 2}$\nউভয়পক্ষে $(x - 1)(x - 2)$ দ্বারা গুণ করে পাই,\n$5x - 7 = A(x - 2) + B(x - 1)$\n$x = 2$ হলে,\n$3 = B$\n$\\therefore$ $B = 3$\nআবার, $x = 1$ হলে,\n$- 2 = - A$\n$\\therefore$ $A = 2$\n$\\therefore$ $\\frac{5x - 7}{(x - 1)(x - 2)} = \\frac{2}{x - 1} + \\frac{3}{x - 2}$\n$= \\frac{2}{- (1 - x)} + \\frac{3}{- (2 - x)}$\n$= - 2{(1 - x)}^{- 1} - \\frac{3}{2}\\left( 1 - \\frac{x}{2} \\right)^{- 1}$\n$= - 2(1 + x + x^{2} + \\ldots + x^{n} + \\ldots)$\n$- \\frac{3}{2}\\left( 1 + \\frac{x}{2} + \\frac{x^{2}}{2^{2}} + \\ldots + \\frac{x^{n}}{2^{n}} + \\ldots \\right)$\n$\\therefore$ $x^{n}$ এর সহগ $= - 2.1. - \\frac{3}{2}$.$\\ \\frac{1}{2^{n}}$\n$= - 2 - \\frac{3}{2^{n + 1}}$\n$= - 2\\left( 1 + \\frac{3}{2^{n + 1}} \\right)$\nনির্ণেয় = এর সহগ : $- 2\\left( 1 + \\frac{3}{2^{n + 1}} \\right)$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0038",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{= 1 - 2x - 15}\\mathbf{x}^{\\mathbf{2}}$ এবং $\\mathbf{g}\\left( \\mathbf{x} \\right)\\mathbf{=}\\left( \\mathbf{x}^{\\mathbf{2}}\\mathbf{+}\\frac{\\mathbf{1}}{\\mathbf{x}^{\\mathbf{2}}} \\right)^{\\mathbf{14}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0038-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$f(x) = 0$ সমীকরণের মূলদ্বয়ের প্রকৃতি নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = 1 - 2x - 15x^{2}$\nএখন, $f(x) = 0$\nবা, $1 - 2x - 15x^{2}$\nবা, $15x^{2} + 2x - 1 = 0$\nসমীকরণের নিশ্চায়ক $= 2^{2} - 4.15( - 1)$\n$= 4 + 60 = 64 = 8^{2}$ যা পূর্ণবর্গ\n$\\therefore$ মূলদ্বয় বাস্তব, অসমান ও মূলদ"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0038-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$g(x)$ এর বিস্তৃতিতে $x$ বর্জিত পদেও মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $g(x) = \\left( x^{2} + \\frac{1}{x^{2}} \\right)^{14}$\nআর, $g(x)$ এর বিস্তৃতিতে $(r + 1)$ তম পদ $x$ বর্জিত\n$\\therefore$ $(r + 1)$ তম পদ $={}_{}^{14}C_{r}.{(x^{2})}^{14 - r}.\\left( - \\frac{1}{x^{2}} \\right)^{r}$\n$={}_{}^{14}C_{r}.x^{28 - 2r}.( - 1)^{r}.x^{- 2r}$\n$={}_{}^{14}C_{r}( - 1)^{r}x^{28 - 4r}$\n$\\therefore$ $28 - 4r = 0$\nবা, $4r = 28$\n$\\therefore$ $r = 7$\nনির্ণেয় $x$ বর্জিত পদ : ${}_{}^{14}C_{7}( - 1)^{7}$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0038-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $\\frac{x}{f(x)}$ এর বিস্তৃতিতে $x^{r}$ এর সহগ $\\frac{1}{8}\\left\\{ 5^{r} + ( - 3)^{r} \\right\\}$",
+     "modelAnswer": "দেওয়া আছে, $f(x) = 1 - 2x - 15x^{2}$\n$= 1 - 5x + 3I - 15x^{2}$\n$= 1(1 - 5x) + 3x(1 - 5x) = (1 - 5x)(1 + 3x)$\n$\\therefore$ $\\frac{x}{f(x)} = \\frac{x}{(1 - 5x)(1 + 3x)}$\n$= \\frac{x}{(1 - 5x)(1 + 3.\\frac{1}{5})} + \\frac{- \\frac{1}{3}}{\\left\\{ 1 - 5\\left( - \\frac{1}{3} \\right) \\right\\}(1 + 3x)}$\n$= \\frac{\\frac{1}{5}}{(1 - 5x)\\left( \\frac{8}{5} \\right)} + \\frac{- \\frac{1}{3}}{\\frac{8}{5}(1 + 3x)}$\n$= \\frac{1}{8(1 - 5x)} - \\frac{1}{8(1 + 3x)}$\n$= \\frac{1}{8}\\left\\lbrack \\frac{1}{(1 - 5x)} - \\frac{1}{(1 + 3x)} \\right\\rbrack$\n$= \\frac{1}{8}\\left\\lbrack (1 - 5x)^{- 1} - (1 + 3x)^{- 1} \\right\\rbrack$\n$= \\frac{1}{8}\\{\\left( 1 + 5x + 5^{2}x^{2} + \\ldots + 5^{r}x^{r} + \\ldots \\right)$\n$- (1 - 3x + 5^{2}x^{2} - 5^{3}x^{3} + \\ldots. + ( - 3)^{r}x^{r} + \\ldots)\\}$\n(দেখানো হলো)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0039",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{\\varphi}\\left( \\mathbf{x} \\right)\\mathbf{= 3 + x}$ এবং $\\mathbf{g}\\left( \\mathbf{x} \\right)\\mathbf{= p}\\mathbf{x}^{\\mathbf{2}}\\mathbf{+ qx + r}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0039-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$g(x) = 0$ হলে $x$ এর মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $g(x) = px^{2} + qx + r$\nপ্রশ্নমতে, $g(x) = 0$\nবা, $px^{2} + qx + r = 0$\nবা, $4p^{2}x^{2} + 4pqx + 4pr = 0$\nবা, $(2px)^{2} + 2(2px).q + q^{2} - q^{2} + 4pr = 0$\nবা, $\\left( 2px + q^{2} \\right) = q^{2} - 4pr$\nবা, $2px + q = \\pm \\sqrt{q^{2} - 4pr}$\nবা, $2px = - q \\pm \\sqrt{q^{2} - 4pr}$\n$\\therefore$ $x = \\frac{- q \\pm \\sqrt{q^{2} - 4pr}}{2p}$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0039-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\left\\{ \\varphi\\left( \\frac{x}{2} \\right) \\right\\}^{n}$ এর বিস্তৃতিতে $x^{4}$ এবং $x^{5}$ এর সহগদ্বয় পরস্পর সমান হলে $n$ এর মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $\\varphi(x) = 3 + x$\n$\\therefore$ $\\varphi\\left( \\frac{x}{2} \\right) = 3 + \\frac{x}{2}$\n$\\therefore$ $\\left\\{ \\varphi\\left( \\frac{x}{2} \\right) \\right\\}^{n} = \\left( 3 + \\frac{x}{2} \\right)^{n}$ এর বিস্তৃতিতে সাধারণ পদ\nঅর্থাৎ $(r + 1)$ তম পদ $={}_{}^{n}C_{r}3^{n - r}\\left( \\frac{x}{2} \\right)^{r} ={}_{}^{n}C_{r}3^{n - r}2^{- r}x^{r}$\n$\\therefore$ $x^{4}$ এর সহগ $={}_{}^{n}C_{4}3^{n - 4}2^{- 4}$\nএবং $x^{5}$ এর সহগ $={}_{}^{n}C_{5}3^{n - 5}4^{- 5} ={}_{}^{n}C_{5}3^{n - 5}2^{- 5}$\nপ্রশ্নমতে, ${}_{}^{n}C_{4}3^{n - 4}2^{- 4} ={}_{}^{n}C_{5}3^{n - 5}2^{- 5}$\nবা, ${}_{}^{n}C_{4} ={}_{}^{n}C_{5}2^{- 1}3^{- 1}$\nবা, $\\frac{n!}{4!(n - 4)!} = \\frac{n!}{5!(n - 5)!}\\frac{1}{2}.\\frac{1}{3}$\nবা, $\\frac{1}{4!(n - 4)(n - 5)!} = \\frac{n!}{5.4!(n - 5)!}\\frac{1}{6}$\nবা, $\\frac{1}{n - 4} = \\frac{1}{5}\\frac{1}{6}$\nবা, $\\frac{1}{n - 4} = \\frac{1}{30}$\nবা, $n - 4 = 30$\n$\\therefore$ $n = 34$\nনির্ণেয় মান : $n = 34$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0039-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$p = 9,\\ \\ q = - \\frac{2}{3x}$ এবং $r = \\frac{1}{81x^{2}}$ হলে $\\left\\{ g(x) \\right\\}^{7}$ এর বিস্তৃতিতে $x$ বর্জিত পদেও মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $g(x) = px^{2} + qx + r$\n$q = \\frac{2}{3x}.r = \\frac{1}{81x^{2}}$\n$\\therefore$ $g(x) = 9x^{2} - \\frac{2}{3x}.x + \\frac{1}{81x^{2}}$\n$= 9x^{2} - \\frac{2}{3} + \\frac{1}{81x^{2}}$\n$= {(3x)}^{2} - 2.3x.\\frac{1}{9x} + \\left( \\frac{1}{9x} \\right)^{2}$\n$= \\left( 3x - \\frac{1}{9x} \\right)^{2}$\n$\\therefore$ $\\left\\{ g(x) \\right\\}^{7} = \\left\\{ \\left( 3x - \\frac{1}{9x} \\right)^{2} \\right\\}^{7} = \\left( 3x - \\frac{1}{9x} \\right)^{14}$\nমনে করি, $\\left( 3x - \\frac{1}{9x} \\right)^{14}$এর বিস্তৃতিতে $(r + 1)$ তম $x$ বর্জিত\n$\\therefore$ $(r + 1)$ তম পদ $={}_{}^{14}C_{r}{(3x)}^{14 - r}\\left( - \\frac{1}{9x} \\right)^{r}$\n$={}_{}^{14}C_{r}3^{14 - r}x^{14 - r}{( - 1)}^{r}9^{- r}x^{- r}$\n$={}_{}^{14}C_{r}{( - 1)}^{r}3^{14 - r}3^{- 2r}x^{- r}$\n$={}_{}^{14}C_{r}{( - 1)}^{r}3^{14 - 3r}x^{- r}$\nযেহেতু $(r + 1)$ তম পদ $x$ বর্জিত,\nসেহেতু $14 - 2r = 0$\nবা, $2r = 14$\n$\\therefore$ $r = 7$\nনির্ণেয় $x$ বর্জিত পদেও মান $={}_{}^{14}C_{7}{( - 1)}^{7}3^{14 - 21} = -{}_{}^{14}C_{7}3^{- 7}$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0040",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{R}\\left( \\mathbf{x} \\right)\\mathbf{= 1 + x.}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0040-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সমাধান কর : $\\left| R\\left( \\frac{4x}{3} \\right) \\right| < 5$",
+     "modelAnswer": "দেওয়া আছে, $R(x) = 1 + x$\nএখন, $\\left| R\\left( \\frac{4x}{3} \\right) \\right| < 5$\nবা, $\\left| 1 + \\frac{4x}{3} \\right| < 5$\nবা, $- 5 < 1 + \\frac{4x}{3} < 5$\nবা, $- 5 - 1 < \\frac{4x}{3} < 5 - 1$\nবা, $- 6 < \\frac{4x}{3} < 4$\nবা, $- 6.\\frac{3}{4} < x < 4.\\frac{3}{4}$\nবা, $- \\frac{9}{2} < x < 3$\nনির্ণেয় সমাধান : $- \\frac{9}{2} < x < 3$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0040-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $\\left\\{ R(x) - R\\left( \\frac{1}{x} \\right) \\right\\}^{2n}$ এর বিস্তৃতিতে মধ্যপদ $\\frac{1.3.5\\ldots\\ldots\\ldots(2n - 1)}{n!}{( - 2)}^{n},$ যেখানে $n \\in N$",
+     "modelAnswer": "দেওয়া আছে, $R(x) = 1 + x,\\ \\ R\\left( \\frac{1}{x} \\right) = 1 + \\frac{1}{I}$\n$R(x) - R\\left( \\frac{1}{x} \\right) = 1 + x - \\left( 1 + \\frac{1}{x} \\right)$\n$= 1 + x - 1 - \\frac{1}{x} = x - \\frac{1}{x}$\n$\\therefore$ $\\left\\{ R(x) - R\\left( \\frac{1}{x} \\right) \\right\\}^{2n} = \\left( x - \\frac{1}{x} \\right)^{2n}$\n$\\left( x - \\frac{1}{x} \\right)^{2n}$ এর বিস্তৃতিতে পদ সংখ্যা $(2n + 1)$ টি যা বিজোড় সংখ্যা।\nসুতরাং এর মধ্যপদ হচ্ছে একটি অর্থাৎ $\\left( \\frac{2n}{2} + 1 \\right)$\nবা, $(n + 1)$ তম পদ।\n$\\therefore$ $(n + 1)$ তম পদ $={}_{}^{2n}C_{n}x^{2n - n}\\left( - \\frac{1}{x} \\right)^{n}$\n$={}_{}^{2n}C_{n}x^{n}{( - 1)}^{n}x^{- n} = {( - 1)}^{n}{}_{}^{2n}C_{n}$\n$= {( - 1)}^{n}\\frac{(2n)!}{(2n - n)!n!}$\n$= {( - 1)}^{n}\\frac{2n.(2n - 1)(2n - 2)(2n - 3)\\ldots\\ldots..4.3.2.1}{n!n!}$\n$= {( - 1)}^{n}\\frac{\\left\\{ 1.3.5\\ldots\\ldots(2n - 3)(2n - 1) \\right\\}\\left\\{ 2.4.6\\ldots\\ldots..(2n - 2)2n \\right\\}}{n!n!}$\n$= {( - 1)}^{n}\\frac{\\left\\{ 1.3.5\\ldots\\ldots.(2n - 3)(2n - 1) \\right\\} 2^{n}\\left\\{ 1.2.3.4\\ldots\\ldots.(n - 1)n \\right\\}}{n!n!}$\n$= \\frac{\\left\\{ 1.3.5\\ldots\\ldots\\ldots\\ldots.(2n - 1) \\right\\}\\{ 1.2.3\\ldots\\ldots\\ldots n\\}}{n!n!}( - 1)^{n}2^{n}$\n$= \\frac{\\left\\{ 1.3.5\\ldots\\ldots\\ldots\\ldots.(2n - 1) \\right\\} n!}{n!n!}{( - 2)}^{n}$\n$= \\frac{1.3.5\\ldots\\ldots\\ldots\\ldots.(2n - 1)n!}{n!}{( - 2)}^{n}$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0040-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\left\\{ R(x) \\right\\}^{n}$ এর বিস্তৃতিতে তিনটি ক্রমিক পদের সহগের অনুপাত 1:7:42 হলে, $n$ এর মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $R(x) = 1 + x$\n$\\therefore$ $\\left\\{ R(x) \\right\\}^{n} = {(1 + x)}^{n}$\nমনে করি, ${(1 + x)}^{n}$ এর বিস্তৃতিতে ক্রমিক পদত্রয় $(r + 1)$ তম, $(r + 2)$ তম এবং $(r + 3)$ তম\nএখন, $(r + 1)$ তম পদ $={}_{}^{n}C_{r}x^{r}$\n$(r + 2)$ বা, $(r + 1 + 1)$ তম পদ $={}_{}^{n}C_{r + 1}x^{r + 1}$ এবং\n$(r + 3)$ বা, $(r + 2 + 1)$ তম পদ $={}_{}^{n}C_{r + 2}x^{r + 2}$\n$\\therefore$ $x^{r},\\ x^{r + 1}$ এবং $x^{r + 2}$ পদত্রয়ের সহগ যথাক্রমে ${}_{}^{n}C_{r},\\ \\ {}_{}^{n}C_{r + 1},\\ \\ {}_{}^{n}C_{r + 2}$\nপ্রশ্নানুসারে, ${}_{}^{n}C_{r}:{}_{}^{n}C_{r + 1}:{}_{}^{n}{C_{r + 2} = 1:7:42}$\nসুতরাং, ${}_{}^{n}C_{r}:{}_{}^{n}C_{r + 1} = 1:7$\nবা, $\\frac{{}_{}^{n}C_{r}}{{}_{}^{n}C_{r + 1}} = \\frac{1}{7}$\nবা, $7{}_{}^{n}C_{r} ={}_{}^{n}C_{r + 1}$\nবা, $7\\frac{n!}{r!(n - r)!} = \\frac{n!}{(r + 1)!(n - r - 1)!}$\nবা, $7.\\frac{1}{r!(n - r)(n - r - 1)!} = \\frac{1}{(r + 1)r!(n - r - 1)!}$\nবা, $\\frac{7}{n - r} = \\frac{1}{r + 1}$\nবা, $7(r + 1) = n - r$ বা, $7r + 7 + r = n$\n$\\therefore$ $8r = n - 7$ ... ... ... ... ... ... ... (1)\nআবার, ${}_{}^{n}C_{r + 1}:{}_{}^{n}C_{r + 2} = 7:42$\nবা, $\\frac{{}_{}^{n}C_{r + 1}}{{}_{}^{n}C_{r + 2}} = \\frac{7}{42}$\nবা, $6.{}_{}^{n}C_{r + 1} ={}_{}^{n}C_{r + 2}$\nবা, $6.\\frac{n!}{(r + 1)!(n - r - 1)!} = \\frac{n!}{(r + 2)!(n - r - 2)!}$\nবা, $\\frac{6}{(r + 1)!(n - r - 1)(n - r - 2)!} = \\frac{1}{(r + 2)(r + 1)!(n - r - 2)!}$\nবা, $\\frac{6}{n - r - 1} = \\frac{1}{r + 2}$\nবা, $6(r + 2) = n - r - 1$\nবা, $6r + 12 + r = n - 1$\n$\\therefore$ $7r = n - 13$ ... ... ... ... ... ... (2)\nএখন, (1) নং হতে (2) নং সমীকরণ বিয়োগ করে পাই,\n$8r - 7r = n - 7 - n + 13$\n$\\therefore$ $r = 6$\n(2) এ $r = 6$ বসিয়ে $7 \\times 6 = n - 13$\nবা, $n = 42 + 13 = 55$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0041",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{M = 1 + 3x,\\ \\ N = 3 +}\\frac{\\mathbf{1}}{\\mathbf{x}}$ এবং $\\mathbf{P}\\left( \\mathbf{x} \\right)\\mathbf{= 3x - 6}\\mathbf{x}^{\\mathbf{2}}\\mathbf{+ 1}\\mathbf{0}\\mathbf{x}^{\\mathbf{3}}\\mathbf{- \\ldots}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0041-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$N^{8}$ এর বিস্তৃতিতে মধ্যপদ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $N = 3 + \\frac{1}{x}$\n$\\therefore$ $N^{8} = \\left( 3 + \\frac{1}{x} \\right)^{8}$\n$\\therefore$ $N^{8}$ এর বিস্তৃতিতে মোট পদসংখ্যা $= 8 + 1 = 9$, যা একটি বিজোড় সংখ্যা।\nসুতরাং, বিস্তৃতিতে একটি মধ্যপদ আছে এটি $\\left( \\frac{8}{2} + 1 \\right)$ তম পদ বা, 5 তম পদ।\n$\\therefore$ মধ্যপদ $={}_{}^{8}C_{4}3^{8 - 4}\\left( \\frac{1}{x} \\right)^{8}$\n$={}_{}^{8}C_{4}3^{4}\\frac{1}{x^{4}} = 70 \\times 81 \\times \\frac{1}{x^{4}} = \\frac{5670}{x^{4}}$\nনির্ণেয় মধ্যপদ $\\frac{5670}{x^{4}}$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0041-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$p,\\ q\\  \\in N$ হলে, $M^{p}N^{q}$ এর বিস্তৃতি থেকে ধ্রুবক পদের মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $M = 1 + 3x,\\ \\ N = 3 + \\frac{1}{x}$\n$\\therefore$ $M^{p}N^{q} = (1 + 3x)^{p}\\left( 3 + \\frac{1}{x} \\right)^{q}$\n$= (1 + 3x)^{p}\\left( \\frac{1 + 3x}{x} \\right)^{q} = \\frac{{(1 + 3x)}^{p + q}}{x^{q}}$\nমনে করি, $M^{p}N^{q}$ এর বিস্তৃতিতে $(r + 1)$ তম পদ ধ্রুবক পদ।\n$\\therefore(r + 1)$ তম পদ $= \\frac{1}{x^{q}}.{}_{}^{p + q}C_{r}{(3x)}^{r} ={}_{}^{p + q}C_{r}3^{r}x^{r - q}$\n$\\therefore$ $r - q = 0$\nবা, $r = q$\n$\\therefore$ $(q + 1)$ তম পদ ধ্রুবক পদ এবং ধ্রুবক পদের মান $={}_{}^{p + q}C_{q}3^{q}$\nনির্ণেয় ধ্রুবক পদের মান : ${}_{}^{p + q}C_{q}3^{q}$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0041-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$y = P(x)$ হলে দেখাও যে, $x = \\frac{1}{3}y + \\frac{2}{9}y^{2} + \\frac{14}{81}y^{3} + \\ldots\\infty$",
+     "modelAnswer": "দেওয়া আছে, $P(x) = 3x - 6x^{2} + 10x^{3} - \\ldots$\nআবার, $y = P(x)$\nবা. $y = 3x - 6x^{2} + 10x^{3} - \\ldots$\nবা, $1 - y = 1 - 3x + 6x^{2} - 10x^{3} + \\ldots$\nবা, $1 - y = {(1 + x)}^{- 3}$\nবা, $1 + x = (1 - y)^{- \\frac{1}{3}}$\nবা, $1 + x = 1 - \\left( - \\frac{1}{3} \\right)y + \\frac{- \\frac{1}{3}\\left( - \\frac{1}{3} - 1 \\right)}{2!}$\n$y^{2} - \\frac{- \\frac{1}{3}\\left( - \\frac{1}{3}\\_ 1 \\right)\\left( - \\frac{1}{3} - 2 \\right)}{3!}y^{3} + \\ldots\\infty$\nবা, $1 + x = 1 + \\frac{1}{3}y + \\frac{2}{9}y^{2} + \\frac{14}{81}y^{3} + \\ldots\\infty$\n$\\therefore$ $x = \\frac{1}{3}y + \\frac{2}{9}y^{2} + \\frac{14}{81}y^{3} + \\ldots\\infty$ (দেখানো হলো)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0042",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{F = b - cx}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0042-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$b = 7$ এবং $x = \\frac{30\\sqrt{- 2}}{c}$ হলে $\\sqrt{F}$ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $F = b - cx,\\ \\ b = 7,\\ \\ x = \\frac{30\\sqrt{- 2}}{c}$\n$\\therefore$ $\\sqrt{F} = \\sqrt{b - cx}$\n$= \\sqrt{7 - c.\\frac{30\\sqrt{- 2}}{c}}$\n$= \\sqrt{7 - 30\\sqrt{- 2}}$\n$= \\sqrt{7 - 30\\sqrt{2}i}$\n$= \\sqrt{25 - 2.15\\sqrt{2}i - 18}$\n$= \\sqrt{5^{2} - 2.5.3\\sqrt{2}i + \\left( 3\\sqrt{2}i \\right)^{2}}$\n$= \\sqrt{{(5 - 3\\sqrt{2}i)}^{2}} = \\pm (5 - 3\\sqrt{3}i$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0042-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $F^{\\frac{- 1}{2}}$ এর বিস্তৃতিতে $(r + 1)$ তম পদেও সহগ $\\frac{(2r)!}{{(r!)}^{2}2^{r}}$ যখন $b = 1$ এবং $c = 2$",
+     "modelAnswer": "দেওয়া আছে, $F = b - cx,\\ \\ b = 1,\\ \\ c = 2$\n$\\therefore$ $F = 1 - 2x$\n$\\therefore$ $F^{- \\frac{1}{2}} = {(1 - 2x)}^{- \\frac{1}{2}}$\n${(1 - 2x)}^{- \\frac{1}{2}}$ এর বিস্তৃতিতে $(r + 1)$ তম পদ\n$= \\frac{\\left( - \\frac{1}{2} \\right)\\left( - \\frac{1}{2} - 1 \\right)\\ldots\\ldots\\left( - \\frac{1}{2} - r + 1 \\right)}{r!}{( - 2x)}^{r}$\n$= \\frac{{( - 1)}^{r}\\frac{1}{2}\\left( \\frac{1}{2} + 1 \\right)\\left( \\frac{1}{2} + 1 \\right)\\ldots\\ldots\\left( r - 1 + \\frac{1}{2} \\right)}{r!}{( - 1)}^{r}.2^{r}x^{r}$\n$= {( - 1)}^{2r}.\\frac{1.3.5.7\\ldots\\ldots\\ldots.(2r - 1)}{2^{r}.r!}.2^{r}x^{r}$\n$= \\frac{\\left\\{ 1.3.5.7\\ldots\\ldots\\ldots(2r - 1) \\right\\}\\{ 2.4.6.8\\ldots\\ldots\\ldots 2r\\}}{r!(2.4.6\\ldots\\ldots\\ldots 2r)}x^{r}$\n$= \\frac{1.2.3.4\\ldots\\ldots\\ldots.2r}{r!2^{r}(1.2.3\\ldots\\ldots r)}x^{r} = \\frac{(2r)!}{2^{r}.r!.r!}x^{r} = \\frac{(2r)!}{2^{r}.(r!)^{2}}x^{r}$\n$\\therefore$ $(r + 1)$ তম পদেও সহগ : $= \\frac{(2r)!}{2^{r}.(r!)^{2}}x^{r}$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0042-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$c = - 3$ হলে $F^{m}$ এর বিস্তৃতির প্রথম তিনটি পদ যথাক্রমে $p,\\ \\ \\frac{21}{2}px$ এবং $\\frac{189}{4}px^{2}$ হলে $b,\\ p$ ও $m$ এর মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $F = b - cx,\\ \\ c = - 3$\n$\\therefore$ $F = b - cx$\n$\\therefore$ $F^{m} = {(b + 3x)}^{m}$\nএখানে, প্রদত্ত দ্বিপদী রাশি $= {(b + 3x)}^{m}$ এর বিস্তৃতি\n${(b + 3x)}^{m} = b^{m} +{}_{}^{m}C_{1}b^{m - 1}(3x) +{}_{}^{m}C_{1}b^{m - 2}(3x)^{2} + \\ldots + (3x)^{m}$\nসুতরাং, প্রশ্নানুসারে,\n$b^{m} = p$ ... ... ... ... ... ... ... (1)\n${}_{}^{m}C_{1}b^{m - 1}(3x) = \\frac{21}{2}px$... ... ... ... (2)\nএবং ${}_{}^{m}C_{1}b^{m - 2}(3x)^{2} = \\frac{189}{4}px^{2}$... ... ... ... (3)\nএখন, (২) নং হতে পাই,\n$m.\\frac{b^{m}}{b}.3x = \\frac{21}{2}px$\nবা, $m.\\frac{p}{b} = \\frac{7}{2}p$ [(1) নং হতে]\n$\\therefore$ $m = \\frac{7b}{2}$ ... ... ... ... (4)\nআবার, (3) নং হতে পাই,\n${}_{}^{m}C_{1}b^{m - 2}(3x)^{2} = \\frac{189}{4}px^{2}$\nবা, $\\frac{m(m - 1)}{2!}.\\frac{b^{m}}{b^{2}}.9x^{2} = \\frac{189}{4}px^{2}$\nবা, $\\frac{m(m - 1)}{2!}.\\frac{p}{b^{2}} = \\frac{21}{4}p$ [(1) নং হতে $b^{m} = p$]\nবা, $m(m - 1).\\frac{1}{b^{2}} = \\frac{21}{4}$\nবা, $2m(m - 1) = 21b^{2}$\n$\\therefore$ $2.\\frac{7b}{2}\\left( \\frac{7b}{2} - 1 \\right) = 21b^{2}$ [(4) নং হতে]\nএখন $\\frac{7b - 2}{2} = 3b$ [উভয়পক্ষকে $7b$ দ্বারা ভাগ করে]\n$7b - 2 = 6b$\n$\\therefore$ $b = 2$\nএখন (4) নং এ $b = 2$ বসিয়ে $m = \\frac{7}{2} \\times 2 = 7$\n= নং এ $b = 2,\\ \\ p = 7$ বসিয়ে $p = 2^{7}$\n$\\therefore$ $p$ ও $m$ এর মান যথাক্রমে $2,\\ 128$ ও $7$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0043",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{g}\\left( \\mathbf{x} \\right)\\mathbf{= 2x + 3}\\mathbf{x}^{\\mathbf{2}}\\mathbf{+ 4}\\mathbf{x}^{\\mathbf{3}}\\mathbf{+ \\ldots\\infty}$ এবং $\\mathbf{P = 1 - 4x}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0043-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "পরমমান চিহ্ন ব্যতীত প্রকাশ কর : $\\frac{1}{|p|} \\geq 3$ যখন $x \\neq \\frac{1}{4}$",
+     "modelAnswer": "দেওয়া আছে, $P = 1 - 4x$\n$\\therefore$ $\\frac{1}{|p|} \\geq 3$\nবা, $\\frac{1}{|1 - 4I|} \\geq 3$\nবা, $\\frac{1}{|1 - 4I|} \\geq 3,\\ x \\neq \\frac{1}{4}$\nবা, $|1 - 4I| \\leq \\frac{1}{3},\\ x \\neq \\frac{1}{4}$\nবা, $- \\frac{1}{3} \\leq 4x \\leq - \\frac{1}{3}$\nবা, $- \\frac{1}{3} \\leq 1 - 4x \\leq \\frac{1}{3} - 1$\nবা, $- \\frac{4}{3} \\leq - 4x \\leq - \\frac{2}{3}$ বা, $\\frac{1}{3} \\geq x \\geq \\frac{1}{6}$\n$\\therefore$ $\\frac{1}{6} \\leq x \\leq \\frac{1}{3},\\ \\ x \\neq \\frac{1}{4}$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0043-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, $g^{- 1}(x) = \\frac{1}{2}x - \\frac{3}{4}x^{2} + \\frac{5x^{3}}{16} - \\ldots$",
+     "modelAnswer": "দেওয়া আছে, $g(x) = 2x + 3x^{2} + 4x^{3} + \\ldots\\infty$\nধরি, $y = g(x)$\n$\\therefore$ $x = g^{- 1}(y)$\nএখন, $y = 2x + 3x^{2} + 4x^{3} + \\ldots\\infty$\nবা, $1 + y = 1 + 2x + 3x^{2} + 4x^{3} + \\ldots$\nবা, $1 + y = {(1 - x)}^{- 2}$\nবা, $1 + y = \\frac{1}{{(1 - x)}^{2}}$\nবা, ${(1 - x)}^{2} = \\frac{1}{1 + y}$\nবা, ${(1 - x)}^{2} = {(1 + y)}^{- 1}$\nবা, $1 - x = {(1 + y)}^{- \\frac{1}{2}}$\nবা, $1 - x = 1 - \\frac{1}{2}y + \\frac{\\left( - \\frac{1}{2} \\right)\\left( - \\frac{1}{2} - 1 \\right)}{2!}y^{2}$\n$+ \\frac{\\left( - \\frac{1}{2} \\right)\\left( - \\frac{1}{2} - 1 \\right)\\left( - \\frac{1}{2} - 2 \\right)}{3!}y^{3} + \\ldots\\infty$\nবা, $1 - x = 1 - \\frac{1}{2}y + \\frac{1.3}{4.2}y^{2} - \\frac{1.3.5}{8.6}y^{3} + \\ldots\\infty$\nবা, $1 - x = 1 - \\frac{1}{2}y + \\frac{3}{8}y^{2} - \\frac{5}{16}y^{3} + \\ldots\\infty$\nবা, $- x = - \\frac{1}{2}y + \\frac{3}{8}y^{2} - \\frac{5}{16}y^{3} + \\ldots\\infty$\nবা, $x = \\frac{1}{2}y - \\frac{3}{8}y^{2} + \\frac{5}{16}y^{3} - \\ldots\\infty$\n$\\therefore$ $g^{- 1}(y) = \\frac{1}{2}y - \\frac{3}{8}y^{2} + \\frac{5}{16}y^{3} - \\ldots\\infty$\n$\\therefore$ $g^{- 1}(x) = \\frac{1}{2}x - \\frac{3}{8}x^{2} + \\frac{5}{16}x^{3} - \\ldots\\infty$ (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0043-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $\\frac{1}{\\sqrt{p}}$ এর বিস্তৃতিতে $(r + 1)$ তম পদেও সহগ $\\frac{(2r)!}{{(r!)}^{2}}$",
+     "modelAnswer": "দেওয়া আছে, $P = 1 - 4x$\n$\\therefore$ $\\frac{1}{\\sqrt{p}} = \\frac{1}{\\sqrt{1 - 4x}} = {(1 - 4x)}^{- \\frac{1}{2}}$\nপ্রদত্ত দ্বিপদী রাশি ${(1 - 4x)}^{- \\frac{1}{2}}$ এর বিস্তৃতিতে $(r + 1)$ তম পদ\n$= \\frac{\\left( - \\frac{1}{2} \\right)\\left( - \\frac{1}{2} - 1 \\right)\\left( - \\frac{1}{2} - 2 \\right)\\left( - \\frac{1}{2} - 3 \\right)\\ldots\\ldots\\left( - \\frac{1}{2} - r + 1 \\right)}{r!}( - 4x)^{r}$\n$= \\frac{( - 1)^{r}\\left( \\frac{1}{2} \\right)\\left( \\frac{1}{2} + 1 \\right)\\left( \\frac{1}{2} + 2 \\right)\\left( \\frac{1}{2} + 3 \\right)\\ldots\\ldots\\left( r + \\frac{1}{2} - 1 \\right)}{r!}( - 1)^{r}.(4)^{r}.x^{r}$\n$= \\frac{( - 1)^{2r}\\{ 1.3.5\\ldots\\ldots.(2r - 1)\\}\\frac{1}{2^{r}}}{r!}.2^{2r}.x^{r}$\n$\\therefore(r + 1)$ তম পদের সহগ $= \\frac{1.3.5\\ldots\\ldots\\ldots(2r - 1)}{2^{r}r!}2^{2r}$\n$= \\frac{\\left\\{ 1.3.5\\ldots\\ldots\\ldots(2r - 1) \\right\\}\\{ 2.4.6\\ldots\\ldots 2r\\}}{r!\\{ 2.4.6\\ldots\\ldots..2r\\}}2^{r}$\n$= \\frac{(1.2.3.4\\ldots\\ldots.(2r - 1).2r}{r!(1.2.3.4\\ldots\\ldots r)2^{r}}2^{r}$\n$= \\frac{(2r)!}{r!r!} = \\frac{(2r)!}{(r!)^{2}}$ (দেখানো হলো)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0044",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{A}$ ক্ষেত্রফল বিশিষ্ট একটি সংকর ধাতু বৃত্তাকার চাকটির উপর $\\mathbf{\\pi}$ মানের বল প্রয়োগ করায় চাকতিটির উপর $\\mathbf{P}$ মানের চাপ অনুভূত হলো। $\\mathbf{\\theta ℃}$ তাপমাত্রা হ্রাস করায় চাকতিটির ক্ষেক্রফল ও ব্যাসার্ধ উভয়ই সূক্ষ্মভাবে হ্রাস পায় যা $\\mathbf{r =}\\left( \\mathbf{\\theta}^{\\mathbf{2}}\\mathbf{- 2 +}\\frac{\\mathbf{1}}{\\mathbf{\\theta}^{\\mathbf{2}}} \\right)^{\\mathbf{- 3}}$ দ্বারা সম্পর্কিত।\nউল্লেখ্য $\\mathbf{P =}\\frac{\\mathbf{বল}}{\\mathbf{ক্ষেত্রফল}\\mathbf{(A)}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0044-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "${(2 + 3x)}^{- 4}$ এর বিস্তৃতির ১ম তিনটি পদ নির্ণয় কর।",
+     "modelAnswer": "${(2 + 3x)}^{- 4} = \\left\\{ 2\\left( 1 + \\frac{3x}{2} \\right) \\right\\}^{- 4}$\n$= {2^{- 4}\\left( 1 + \\frac{3x}{2} \\right)}^{- 4}$\n$= {\\frac{1}{2^{4}}\\left( 1 + \\frac{3x}{2} \\right)}^{- 4}$\n$= \\frac{1}{16}\\left\\{ 1 + ( - 4)\\left( \\frac{3x}{2} \\right) + \\frac{( - 4)( - 4 - 1)}{2!}\\left( \\frac{3x}{2} \\right)^{2} + \\ldots \\right\\}$\n$= \\frac{1}{16}\\left\\{ 1 - 6x + \\frac{45x^{2}}{2} - \\ldots \\right\\}$\n$= \\frac{1}{16} - \\frac{3x}{8} + \\frac{45x^{2}}{32} - \\ldots$\n$\\therefore$ রাশিটির বিস্তৃতিতে ১ম তিনটি পদ যথাক্রমে $\\frac{1}{16},\\  - \\frac{3x}{8}$ এবং $\\frac{45x^{2}}{32}$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0044-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$P$ এর বিস্তৃতির $\\theta$ বর্জিত পদ নির্ণয় কর।",
+     "modelAnswer": "এখানে, বল $= \\pi$\nব্যাসার্ধ, $r = \\left( \\theta^{2} - 2 + \\frac{1}{\\theta^{2}} \\right)^{- 3}$\nচাপ, $P = \\frac{বল}{ক্ষেত্রফল(A)}$\n$= \\frac{\\pi}{\\pi r^{2}} = \\frac{1}{r^{2}} = \\frac{1}{\\left\\{ \\left( \\theta^{2} - 2 + \\frac{1}{\\theta^{2}} \\right)^{- 3} \\right\\}^{2}} = \\left( \\theta^{2} - 2 + \\frac{1}{\\theta^{2}} \\right)^{6} = \\left\\{ \\left( \\theta - \\frac{1}{\\theta} \\right)^{2} \\right\\}^{6}$\n$\\therefore$ $P = \\left( \\theta - \\frac{1}{\\theta} \\right)^{12}$\nধরি, $\\left( \\theta - \\frac{1}{\\theta} \\right)^{12}$ এর বিস্তৃতিতে $\\theta$ বর্জিত পদ $(r + 1)$ তম পদ\n$\\therefore$ $(r + 1)$ তম পদ $={}_{}^{12}C_{r}\\theta^{12 - r}\\left( - \\frac{1}{\\theta} \\right)^{r} ={}_{}^{12}C_{r}{( - 1)}^{r}\\theta^{12 - 2r}$\nএখানে, $(r + 1)$ তম পদে $\\theta$ এর ঘাত $0$ হবে।\nঅর্থাৎ, $2r - 12 = 0$\nবা, $r = \\frac{12}{2}$ $\\therefore\\ \\ r = 6$\n$\\therefore$ $\\theta$ বর্জিত পদ $={}_{}^{12}C_{6}{( - 1)}^{6} = 924$\nনির্ণেয় $\\theta$ বর্জিত পদ : $924$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0044-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, $r^{- \\frac{n}{3}}$ এর বিস্তৃতির মধ্যপদ $\\frac{1.3.5\\ldots\\ldots..(2n - 1)}{n!}{( - 2)}^{n}$ যেখানে $n \\in N$",
+     "modelAnswer": "এখানে, $r = \\left( \\theta^{2} - 2 + \\frac{1}{\\theta^{2}} \\right)^{- 3}$\nবা, $r^{- 1} = \\left( \\theta^{2} - 2 + \\frac{1}{\\theta^{2}} \\right)^{3}$\nবা, $r^{- \\frac{n}{3}} = \\left( \\theta^{2} - 2 + \\frac{1}{\\theta^{2}} \\right)^{n}$\nবা, $r^{- \\frac{n}{3}} = \\left\\{ \\left( \\theta - \\frac{1}{\\theta} \\right)^{2} \\right\\}^{n}$\n$\\therefore$ $r^{- \\frac{n}{3}} = \\left( \\theta - \\frac{1}{\\theta} \\right)^{2n}$\n$\\therefore\\left( \\theta - \\frac{1}{\\theta} \\right)^{2n}$ এর বিস্তৃতিতে পদ সংখ্যা $(2n + 1)$ টি যা বিজোড় সংখ্যা।\nঅতএব, এর মধ্যপদ হবে একটি যা $\\left( \\frac{2n}{2} + 1 \\right)$ তম পদ অর্থাৎ $(n + 1)$ তম পদ।\n$\\therefore$ $(n + 1)$ তম পদ $={}_{}^{2n}C_{n}\\theta^{2n - n}\\left( - \\frac{1}{\\theta} \\right)^{n}$\n$={}_{}^{2n}C_{n}.\\theta^{n}.( - 1)^{n}.\\theta^{- n}$\n$= ( - 1)^{n}\\frac{2n(2n - 1)(2n - 2)(2n - 3)\\ldots\\ldots..4.3.2.1}{n!n!}$\n$= ( - 1)^{n}\\frac{1.2.3.4\\ldots.(2n - 3)(2n - 2)(2n - 1)2n}{n!n}$\n$= ( - 1)^{n}\\frac{\\left\\{ 1.3.5\\ldots\\ldots(2n - 3)(2n - 1) \\right\\}\\{ 2.4.6\\ldots\\ldots(2n - 2)2n\\}}{n!n!}$\n$= ( - 1)^{n}\\frac{\\left\\{ 1.3.5\\ldots\\ldots(2n - 3)(2n - 1) \\right\\}\\ 2^{n}\\ \\{ 1.2.3\\ldots\\ldots(n - 1)n\\}}{n!n!}$\n$= \\frac{\\left\\{ 1.3.5\\ldots\\ldots.(2n - 1) \\right\\}\\left\\{ 1.2.3\\ldots\\ldots.n \\right\\}}{n!n!}( - 1)^{n}2^{n}$\n$= \\frac{\\left\\{ 1.3.5\\ldots\\ldots.(2n - 1) \\right\\} n!}{n!n!}( - 2)^{n}$\n$= \\frac{1.3.5\\ldots\\ldots.(2n - 1)}{n!}( - 2)^{n}$\n$\\therefore$ $r^{- \\frac{n}{3}}$ এর বিস্তৃতির মধ্যপদ : $\\frac{1.3.5\\ldots\\ldots.(2n - 1)}{n!}( - 2)^{n}$ (প্রমাণিত)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0045",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "1 মিটার দূরত্বে অবস্থিত $\\mathbf{10}^{\\mathbf{- 4}}$ কুলম্ব ধনাত্মক আধান বিশিষ্ট দুটি বিন্দুর মাঝে $\\mathbf{y}$ নিউটন বল ক্রিয়া করছে। বিন্দুদ্বয়ের মধ্যবর্তী দূরত্ব $\\mathbf{x}$ মিটার পরিবর্তন করলে $\\mathbf{y}$ বলকে একটি ঋণাত্মক ঘাতের দ্বিপদী হিসেবে প্রকাশ করা যায়। সেখানে $\\mathbf{y}$ বল আধানদ্বয় ($\\mathbf{q}_{\\mathbf{1}}$ ও $\\mathbf{q}_{\\mathbf{2}}$ ) এর সাথে সমানুপাতিক এবং দূরত্ব $\\mathbf{(r)}$ এর বর্গের সাথে ব্যস্তানুপাতে সম্পর্কিত। সামগ্রিক সমানুপাতিক ধ্রুবক $\\mathbf{C = 9 \\times}\\mathbf{10}^{\\mathbf{9}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0045-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\left( x^{2} - 2 + \\frac{1}{x^{2}} \\right)^{6}$ এর বিস্তৃতিতে পদেও সংখ্যা কত?",
+     "modelAnswer": "$\\left( x^{2} - 2 + \\frac{1}{x^{2}} \\right)^{6} = \\left\\{ \\left( x + \\frac{1}{x} \\right)^{2} \\right\\}^{6} = \\left( x - \\frac{1}{x} \\right)^{12}$\n$\\therefore$রাশিটির বিস্তৃতিতে পদেও সংখ্যা $= (12 + 1)$ টি $= 13$ টি\n$\\therefore$রাশিটির বিস্তৃতিতে পদেও সংখ্যা 13 টি"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0045-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "বিন্দুদ্বয়ের দূরত্ব 0.25 মিটার পরিবর্তন করলে $y$ বলের মান কত হবে?",
+     "modelAnswer": "এখানে, $q_{1} = q_{2} = 10^{- 4}$ কুলম্ব\nএবং $C = 9 \\times 10^{9}$\nশর্তমতে, $y\\infty\\frac{q_{1}q_{2}}{r^{2}}$\nবা, $y = C\\frac{q_{1}q_{2}}{r^{2}}$ ... ... ... ... ... ... ... ... (1)\nএখন বিন্দুদ্বয়ের মধ্যবর্তী দূরত্ব 0.25 মিটার পরিবর্তন করলে,\n$r = (1 + 0.25)$ মিটার $= (1.25)$ মিটার\n(1) নং সমীকরণ হতে পাই,\n$y = \\frac{9 \\times 10^{9} \\times 10^{- 4} \\times 10^{- 4}}{(1.25)^{2}}$\n$= 57.6$ নিউটন\n$\\therefore$ $y$ বলের মান $57.6$ নিউটন হবে।"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0045-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$y$ বলের দ্বিপদীটির বিস্তৃতির প্রথম তিনটি পদ ব্যবহার করে $x$ নির্ণয় কর যখন $y = 180$",
+     "modelAnswer": "এখানে, $q_{1} = q_{2} = 10^{- 4}$ কুলম্ব\n$c = 9 \\times 10^{9}$\n$r = 1 + x$\nশর্তমতে, $y\\infty\\frac{q_{1}q_{2}}{r^{2}}$বা,\nবা, $y = c\\frac{q_{1}q_{2}}{r^{2}}$\nবা, $y = 9 \\times 10^{9} \\times \\frac{10^{- 4} \\times 10^{- 4}}{{(1 + x)}^{2}}$\nবা, $y = 90{(1 + x)}^{- 2}$\n$\\therefore$ $y = 90(1 - 2x + 3x^{2} - 4x^{3} + \\ldots)$\nদ্বিপদীটির বিস্তৃতির ১ম তিনটি পদ নিয়ে পাই,\n$y = 90(1 - 2x + 3x^{2})$\nআবার $y = 180$\nবা, $90\\left( 1 - 2x + 3x^{2} \\right) = 180$\nবা, $3x^{2} - 2x + 1 = 2$\nবা, $3x^{2} - 2x - 1 = 0$\nবা, $3x^{2} - 3x + x - 1 = 0$\nবা, $3x(x - 1) + I(x - 1) = 0$\nবা, $(x - 1)(3x + 1) = 0$\nহয়, $x - 1 = 0$ অথবা, $3x + 1 = 0$\n$\\therefore$ $x = 1$ বা, $3x = - 1$\n$\\therefore$ $x = - \\frac{1}{3}$ যা গ্রহণযোগ্য নয় কারন দূরত্ব ঋণাত্মক হতে পারে না।\nঅতএব, $x = 1$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0046",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{(b + 2x)}^{\\mathbf{n}}$ এবং $\\left( \\mathbf{3 +}\\frac{\\mathbf{x}}{\\mathbf{2}} \\right)^{\\mathbf{m}}$ দুইটি বীজগাণিতিক রাশি।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0046-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "শর্তসহ ${(1 + x)}^{- 2}$ কে বিস্তৃতি কর।",
+     "modelAnswer": "$|x| < 1$ অর্থাৎ $- 1 < x < 1$ হলে,\n${(1 + x)}^{- 2} = 1 - 2x + 3x^{2} - 4x^{3} + \\ldots + ( - 1)^{r}(r + 1)x^{r} + \\ldots.$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0046-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রথম রাশিটির বিস্তৃতিতে প্রথম তিনটি পদ যথাক্রমে $a,\\ \\frac{10}{3}ax,\\ \\frac{40}{9}ax^{2}$ হলে $b,a,\\ n$ এর মান নির্ণয় কর।",
+     "modelAnswer": "সৃজনশীল প্রশ্ন ৩৭(খ) নং দ্রষ্টব্য।"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0046-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দ্বিতীয় রাশিটির বিস্তৃতিতে $x^{7}$ এবং $x^{8}$ এর সহগদ্বয় সমান হলে $m$ এর মান নির্ণয় কর যখন $m \\in N$",
+     "modelAnswer": "$\\left( 3 + \\frac{x}{2} \\right)^{m}$ এর বিস্তৃতিতে সাধারণ পদ\nঅর্থাৎ $(r + 1)$ তম পদ $={}_{}^{m}C_{r}3^{m - r}\\left( \\frac{x}{2} \\right)^{r}$\n$={}_{}^{m}C_{r}.{(3)}^{m - r}.2^{- r}.x^{r}$\nযদি $(r + 1)$ তম পদে $x^{7}$ থাকে, তবে $r = 7$\nআবার, যদি $(r + 1)$ তম পদে $x^{8}$ থাকে তবে $r = 8$\nসুতরাং $r = 7$ এবং $x^{8}$ এর সহগদ্বয় পরস্পর সমান হলে,\n$={}_{}^{m}C_{7}.3^{m - 7}.2^{- 7} ={}_{}^{m}C_{8}.3^{m - 8}.2^{- 8}$\nবা, ${}_{}^{m}C_{7}.3^{m}.3^{- 7}.2^{- 7} ={}_{}^{m}C_{8}.3^{m}.3^{- 8}.2^{- 8}$\nবা, ${}_{}^{m}C_{7} ={}_{}^{m}C_{8}$.$\\ 3^{- 1}.2^{- 1}$\nবা, $\\frac{m!}{7!(m - 7)!} = \\frac{m!}{8!(m - 8)!}.\\frac{1}{3}.\\frac{1}{2}$\nবা, $\\frac{m!}{7!(m - 7)(m - 8)!} = \\frac{m!}{8 \\times 7!(m - 8)!}.\\frac{1}{6}$\nবা, $\\frac{1}{m - 7} = \\frac{1}{48}$\nবা, $m - 7 = 48$ বা, $m = 48 + 7$\n$\\therefore$ $m = 55$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0047",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{S = 1 - x +}\\mathbf{x}^{\\mathbf{2}}\\mathbf{-}\\mathbf{x}^{\\mathbf{3}}\\mathbf{+ \\ldots}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0047-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$x^{r}$ এর সহগ নির্ণয় কর।",
+     "modelAnswer": "$S = 1 - x + x^{2} - x^{3} + \\ldots$\n$= 1 - x + x^{2} - x^{3} + \\ldots + {( - 1)}^{r}x^{r}$\n$\\therefore$ $x^{r}$ এর সহগ ${( - 1)}^{r}$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0047-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$S^{\\frac{3}{2}}$ এর বিস্তৃতির প্রথম চারটি পদ পর্যন্ত নির্ণয় কর।",
+     "modelAnswer": "$S = 1 - x + x^{2} - x^{3} + \\ldots$\n$\\therefore$ $S = {(1 + x)}^{- 1}$\n$\\therefore$ $S^{\\frac{3}{2}} = {(1 + x)}^{- \\frac{3}{2}}$\n$= 1 + \\left( - \\frac{3}{2} \\right)x + \\frac{- \\frac{3}{2}\\left( - \\frac{3}{2} - 1 \\right)}{\\underline{\\left| 2 \\right.\\ }}x^{2} + \\frac{- \\frac{3}{2}\\left( - \\frac{3}{2} - 1 \\right)\\left( - \\frac{3}{2} - 2 \\right)}{\\underline{\\left| 3 \\right.\\ }}x^{3}$\n$= 1 - \\frac{3}{2}x + \\frac{3.5}{2.2.2}x^{2} - \\frac{3.5.7}{2.2.2.2}x^{3} + \\ldots$\n$= 1 - \\frac{3}{2}x + \\frac{15}{8}x^{2} - \\frac{35}{16}x^{3} + \\ldots$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0047-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\frac{1}{S^{n}}$ এর বিস্তৃতির $(r + 1)$ তম পদের সহগ $(r + 3)$ তম পদের সহগের সমান হলে দেখাও যে, $2r = n - 2.$",
+     "modelAnswer": "$S = 1 - x + x^{2} - x^{3} + \\ldots$\nবা, $S = (1 + x)^{- 1} = \\frac{1}{1 + x}$\nবা, $\\frac{1}{S^{n}} = \\frac{1}{\\frac{1}{(1 + x)^{n}}} = (1 + x)^{n}$\n$(1 + x)^{n}$ এর বিস্তৃতিতে $(r + 1)$ তম এবং $(r + 3)$ তম পদেও সহগ সমান। অর্থাৎ\n${}_{}^{n}C_{r} ={}_{}^{n}{C_{r + 2} ={}_{}^{n}C_{n - (r + 2)}}$\n$\\therefore$ $r = n - (r + 2)$\nবা, $r = n - r - 2$\n$\\therefore$ $2r = n - 2$ (দেখানো হলো)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0048",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{=}\\left( \\mathbf{x +}\\frac{\\mathbf{1}}{\\mathbf{3x}} \\right)^{\\mathbf{2n}}\\mathbf{,\\ n \\in N}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0048-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$f(x)$ দ্বিপদী রাশিটির সমদূরবর্তী দুইটি পদ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = \\left( x + \\frac{1}{3x} \\right)^{2n},\\ n \\in N$\n$\\therefore f(x)$ এর বিস্তৃতিতে $(r + 1)$ তম পদ এবং $(2n - r + 1)$ তম পদদ্বয় সমূরবর্তী।\nএখন, $(r + 1)$ তম পদ $={}_{}^{2n}C_{r}.x^{2n - r}.\\left( \\frac{1}{3x} \\right)^{r} = \\frac{1}{3^{r}}.{}_{}^{2n}C_{r}.x^{2n - r}$\nআবার, $(2n - r + 1)$ তম পদ $={}_{}^{2n}C_{2n - r}.x^{2n - 2n + r}.\\left( \\frac{1}{3x} \\right)^{2n - r}$\n$={}_{}^{2n}C_{r}.x^{- 2n + r + r}.\\frac{1}{3^{2n - r}}$\n$= \\frac{{}_{}^{2n}C_{r}}{3^{2n - r}}.\\ x^{2r - 2n}$\n$\\therefore$ রাশিটির সমূরবর্তী দুইটি পদ হচ্ছে $\\frac{1}{3^{r}}.{}_{}^{2n}C_{r}x^{2r - 2n}$ এবং $\\frac{{}_{}^{2n}C_{r}}{3^{2n - r}}.x^{2r - 2n}$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0048-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f(x)$ বিস্তৃতির $x$ বর্জিত পদ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = \\left( x + \\frac{1}{3x} \\right)^{2n},\\ n \\in N$\nধরি, $f(x)$ এর বিস্তৃতিতে $(r + 1)$ তম পদ $x$ বর্জিত\n$\\therefore$ $(r + 1)$ তম পদ $\\frac{1}{3^{r}}.{}_{}^{2n}C_{r}x^{2r - 2n}$=\nযেহেতু পদটি $x$ বর্জিত, সেহেতু $2n - 2r = 0$\nবা, $n = r$\n$\\therefore$ $x$ বর্জিত পদ $= \\frac{1}{3^{n}}.{}_{}^{2n}C_{n} = \\frac{1}{3^{n}}.\\frac{(2n)!}{n!(2n - n)!}$\n$= \\frac{1}{3^{n}}.\\frac{2n(2n - 1)(2n - 2)\\ldots\\ldots..4.3.2.1}{n!n!}$\n$= \\frac{1}{3^{n}}.\\frac{\\left\\{ 1.3.5\\ldots\\ldots.(2n - 3)(2n - 1) \\right\\}\\{ 2.4.6\\ldots\\ldots..(2n - 2)2n\\}}{n!n!}$\n$= \\frac{2^{n}}{3^{n}}.\\frac{\\left\\{ 1.3.5\\ldots\\ldots..(2n - 3)(2n - 1) \\right\\}(1.2.3\\ldots\\ldots..(n - 1)(n)\\}}{n!n!}$\n$= \\frac{1.3.5\\ldots\\ldots\\ldots(2n - 3)(2n - 1)}{n!}.\\left( \\frac{2}{3} \\right)^{n}$\nনির্ণেয় $x$ বর্জিত পদ : $\\frac{1.3.5\\ldots\\ldots\\ldots(2n - 3)(2n - 1)}{n!}.\\left( \\frac{2}{3} \\right)^{n}$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0048-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f(x)$ এবং $\\left\\lbrack f(x) \\right\\rbrack^{\\frac{3}{n}}$ এর বিস্তৃতির মধ্যপদ সমান হলে, দেখাও যে, $n = 3$",
+     "modelAnswer": "দেওয়া আছে, $f(x) = \\left( x + \\frac{1}{3x} \\right)^{2n}$\nএখানে, $2n$ জোড় সংখ্যা। অতএব মধ্যপদ হবে $\\left( \\frac{2n}{2} + 1 \\right)$ তম\nবা, $(n + 1)$ তম পদ\n$\\therefore$ $f(x)$ এর বিস্তৃতির $(n + 1)$ তম পদ $={}_{}^{2n}C_{n}.x^{n}.\\left( \\frac{1}{3x} \\right)^{2n - n}$\n$={}_{}^{2n}C_{n}.x^{n}.\\frac{1}{3^{n}x^{n}} ={}_{}^{2n}C_{n}.\\frac{1}{3^{n}}$\nআবার, $f(x) = \\left( x + \\frac{1}{3x} \\right)^{2n},\\ n \\in N$\nবা, $f(x) = \\left( 2x + \\frac{1}{6x} \\right)^{2n}$\nবা, $\\left\\lbrack f(x) \\right\\rbrack^{\\frac{3}{n}} = \\left( 2x + \\frac{1}{6x} \\right)^{2n.\\frac{3}{n}}$\n$\\therefore$ $\\left\\lbrack f(x) \\right\\rbrack^{\\frac{3}{n}} = \\left( 2x + \\frac{1}{6x} \\right)^{6}$\n$\\left\\lbrack f(x) \\right\\rbrack^{\\frac{3}{n}}$ এর বিস্তৃতিতে মোট পদসংখ্যা (6+1) বা, 7 যা একটি বিজোড় সংখ্যা। এক্ষেত্রে মধ্যপদ হবে $\\left( \\frac{6}{2} + 1 \\right)$ তম পদ বা 4 তম পদ।\n$\\therefore$ 4 তম পদ $={}_{}^{6}C_{3}.{(2x)}^{3}.\\left( \\frac{1}{6x} \\right)^{3}$\n$={}_{}^{6}C_{3}.\\left( \\frac{1}{3} \\right)^{3}$\nশর্তমতে, $\\frac{1}{3^{n}}{}_{}^{2n}C_{n} = \\left( \\frac{1}{3} \\right)^{3}$.$\\ {}_{}^{6}C_{3}$\n$\\therefore$ $n = 3$ (দেখানো হলো)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0049",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{= 2x + 3}\\mathbf{x}^{\\mathbf{2}}\\mathbf{+ 4}\\mathbf{x}^{\\mathbf{3}}\\mathbf{+ \\ldots}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0049-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$f(x)$ ফাংশনটির ১০ম পদ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে,\n$f(x)\\ \\ \\ \\  = 2x + 3x^{2} + 4x^{3} + \\ldots$\n$= (1 + 1)x + (2 + 1)x^{2} + (3 + 1)x^{3} + \\ldots$\n$\\therefore$ সাধারণ পদ $= (n + 1)x^{n}$ যেখানে $n = 1,\\ 2,\\ 3\\ldots\\ldots$\nযখন $n = 10$ তখন ১০ম পদ $= (10 + 1)x^{10} = 11x^{10}$\n$\\therefore$ ফাংশনটির ১০ম পদ $11x^{10}$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0049-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f(0.5)$ এর সঠিক মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে $f(x)\\ \\ \\ \\  = 2x + 3x^{2} + 4x^{3} + \\ldots$\n$\\therefore$ $1 + f(x) = 1 + 2x + 3x^{2} + 4x^{3} + \\ldots$\n[উভয়পক্সে 1 যোগ করে]\nবা, $1 + f(x) = {(1 - x)}^{- 2}$\nবা, $1 + f(0.5) = {(1 - 0.5)}^{- 2}$\nবা, $1 + f(0.5) = (0.5)^{- 2}$\nবা, $1 + f(0.5) = 4$\nবা, $1 + f(0.5) = 4 - 1$\n$\\therefore$ $1 + f(0.5) = 3$\nনির্ণেয় মান 3."
+    },
+    {
+     "id": "hsc-hm2-05-cq-0049-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের সাহায্যে দেখাও যে, $f^{1}(x) = \\frac{1}{2}x - \\frac{3}{8}x^{2} + \\frac{5}{16}x^{3} - \\ldots$",
+     "modelAnswer": "দেওয়া আছে, $f(x) = 2x + 3x^{2} + 4x^{3} + \\ldots + (n + 1)x^{4} + \\ldots$\nধরি, $f(x) = y$\n$\\therefore$ $y = 2x + 3x^{2} + 4x^{3} + \\ldots$\nবা, $1 + y = 1 + 2x + 3x^{2} + 4x^{3} + \\ldots$\nবা, $1 + y = {(1 - x)}^{- 2}$\nবা, $1 + y = \\frac{1}{{(1 - x)}^{2}}$\nবা, ${(1 - x)}^{2} = \\frac{1}{1 + y}$\nবা, ${(1 - x)}^{2} = (1 + y)^{- 1}$\nবা, $1 - x = (1 + y)^{2}$\nবা, $1 - x = 1 - \\frac{1}{2}y + \\frac{\\left( - \\frac{1}{2} \\right)\\left( - \\frac{1}{2} - 1 \\right)}{2!}y^{2}$\n$+ \\frac{\\left( - \\frac{1}{2} \\right)\\left( - \\frac{1}{2} - 1 \\right)\\left( - \\frac{1}{2} - 2 \\right)}{3!}y^{3} + x$\nবা, $1 - x = 1 - \\frac{1}{2}y + \\frac{1.3}{4.2}y^{2} - \\frac{1.3.5}{8.6}y^{3} + \\ldots$\nবা, $1 - x = 1 - \\frac{1}{2}y + \\frac{3}{8}y^{2} - \\frac{5}{16}y^{3} + \\ldots$\nবা, $x = 1 - 1 + \\frac{1}{2}y - \\frac{3}{8}y^{2} + \\frac{5}{16}y^{3} - \\ldots$\nবা, $f^{1}(y) = \\frac{1}{2}y - \\frac{3}{8}y^{2} + \\frac{5}{16}y^{3} - \\ldots$ [⸪$f(x) = y$ বা, $x = f^{1}(y)$ ]\n$\\therefore$ $f^{1}(x) = \\frac{1}{2}x - \\frac{3}{8}x^{2} + \\frac{5}{16}x^{3} - \\ldots$ (দেখানো হলো)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  }
+ ]
+}

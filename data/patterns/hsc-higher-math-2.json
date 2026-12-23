@@ -1,0 +1,20 @@
+{
+  "patternId": "hsc-higher-math-2-v1",
+  "class": "hsc",
+  "subject": "higher-math-2",
+  "title": "এইচএসসি — উচ্চতর গণিত ২য় পত্র",
+  "fullMarks": 50,
+  "durationMinutes": 155,
+  "source": "এইচএসসি প্রচলিত সৃজনশীল অংশের বিভাজন",
+  "sections": [
+    {
+      "key": "creative",
+      "heading": "সৃজনশীল প্রশ্ন",
+      "questionType": "cq",
+      "count": 8,
+      "attempt": 5,
+      "marksEach": 10,
+      "instructions": "৮টির মধ্যে যেকোনো ৫টির উত্তর দাও। (ক=২, খ=৪, গ=৪ নম্বর)"
+    }
+  ]
+}

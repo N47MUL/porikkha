@@ -5700,7 +5700,7 @@
    "difficulty": "unrated",
    "difficultySource": null,
    "marks": 1,
-   "text": "$2P$নিচের কোনটি?",
+   "text": "উদ্দীপক: $P = \\begin{bmatrix} 1 & 2 & 3 \\\\ 3 & 0 & 2 \\\\ 1 & 2 & 5 \\end{bmatrix}$\n$2P$নিচের কোনটি?",
    "options": {
     "ক": "$\\left[ \\begin{matrix}2 \\\\ 6 \\\\ 1\\end{matrix}\\begin{matrix}4 \\\\ 0 \\\\ 2\\end{matrix}\\begin{matrix}3 \\\\ 2 \\\\ 10\\end{matrix} \\right]$",
     "খ": "$\\left[ \\begin{matrix}2 \\\\ 6 \\\\ 2\\end{matrix}\\begin{matrix}4 \\\\ 0 \\\\ 4\\end{matrix}\\begin{matrix}6 \\\\ 4 \\\\ 10\\end{matrix} \\right]$",
@@ -5725,7 +5725,7 @@
    "difficulty": "unrated",
    "difficultySource": null,
    "marks": 1,
-   "text": "$P-2I$= কত?",
+   "text": "উদ্দীপক: $P = \\begin{bmatrix} 1 & 2 & 3 \\\\ 3 & 0 & 2 \\\\ 1 & 2 & 5 \\end{bmatrix}$\n$P-2I$= কত?",
    "options": {
     "ক": "$\\left[ \\begin{matrix}1 \\\\ 3 \\\\ 1\\end{matrix}\\begin{matrix}2 \\\\ 0 \\\\ 2\\end{matrix}\\begin{matrix}1 \\\\ 1 \\\\ 3\\end{matrix} \\right]$",
     "খ": "$\\left[ \\begin{matrix}-1 \\\\ 3 \\\\ 1\\end{matrix}\\begin{matrix}2 \\\\ 0 \\\\ 2\\end{matrix}\\begin{matrix}1 \\\\ 1 \\\\ 1\\end{matrix} \\right]$",
@@ -5750,7 +5750,7 @@
    "difficulty": "unrated",
    "difficultySource": null,
    "marks": 1,
-   "text": "$P$ম্যাট্রিক্স সংশ্লির্ষ্ট নির্ণায়কের মান কত?",
+   "text": "উদ্দীপক: $P = \\begin{bmatrix} 1 & 2 & 3 \\\\ 3 & 0 & 2 \\\\ 1 & 2 & 5 \\end{bmatrix}$\n$P$ম্যাট্রিক্স সংশ্লির্ষ্ট নির্ণায়কের মান কত?",
    "options": {
     "ক": "$-12$",
     "খ": "$12$",
@@ -6883,7 +6883,7 @@
     "ঘ": "$\\ (i),(ii)$ ও $(iii)$"
    },
    "answer": "ক",
-   "explanation": "",
+   "explanation": "উত্তর যাচাই করা হয়নি",
    "source": "",
    "review": {
     "status": "ok"
@@ -6933,56 +6933,6 @@
     "ঘ": "$3 \\times 3$"
    },
    "answer": "খ",
-   "explanation": "",
-   "source": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
-   "id": "hsc-hm1-01-mcq-0152",
-   "class": "hsc",
-   "subject": "higher-math-1",
-   "chapter": "ch-01",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "$2P$ নিচের কোনটি?",
-   "options": {
-    "ক": "$\\begin{bmatrix} 2 & 4 & 3 \\\\ 6 & 0 & 2 \\\\ 1 & 2 & 10 \\end{bmatrix}$",
-    "খ": "$\\begin{bmatrix} 2 & 4 & 6 \\\\ 6 & 0 & 4 \\\\ 2 & 4 & 10 \\end{bmatrix}$",
-    "গ": "$\\begin{bmatrix} 2 & 2 & 6 \\\\ 6 & 0 & 4 \\\\ 2 & 2 & 5 \\end{bmatrix}$",
-    "ঘ": "$\\begin{bmatrix} 2 & 2 & 3 \\\\ 3 & 0 & 2 \\\\ 1 & 2 & 10 \\end{bmatrix}$"
-   },
-   "answer": "খ",
-   "explanation": "",
-   "source": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
-   "id": "hsc-hm1-01-mcq-0153",
-   "class": "hsc",
-   "subject": "higher-math-1",
-   "chapter": "ch-01",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "$P - 2I = $কত?",
-   "options": {
-    "ক": "$\\begin{bmatrix} 1 & 2 & 1 \\\\ 3 & 0 & 1 \\\\ 1 & 2 & 3 \\end{bmatrix}$",
-    "খ": "$\\begin{bmatrix} - 1 & 2 & 1 \\\\ 3 & 0 & 1 \\\\ 1 & 2 & 1 \\end{bmatrix}$",
-    "গ": "$\\begin{bmatrix} - 1 & 2 & 3 \\\\ 3 & - 2 & 2 \\\\ 1 & 2 & 3 \\end{bmatrix}$",
-    "ঘ": "$\\begin{bmatrix} - 1 & 2 & 3 \\\\ 3 & 0 & 2 \\\\ 1 & 2 & - 3 \\end{bmatrix}$"
-   },
-   "answer": "গ",
    "explanation": "",
    "source": "",
    "review": {
@@ -7358,7 +7308,7 @@
     "ঘ": "$\\ 45{^\\circ},\\ \\ 60{^\\circ}$"
    },
    "answer": "গ",
-   "explanation": "",
+   "explanation": "উত্তর যাচাই করা হয়নি",
    "source": "",
    "review": {
     "status": "ok"

@@ -1,0 +1,4605 @@
+{
+ "chapter": "ch-01",
+ "questions": [
+  {
+   "id": "hsc-phy2-01-mcq-0001",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "পানিকে পরিবেশের তুলনায় আরো ঠাণ্ডা করতে বহিঃস্থ শক্তির প্রয়োজন। নিচের কোন সূত্র এ ঘটনার সাথে সম্পর্কিত?",
+   "options": {
+    "ক": "তাপ গতিবিদ্যার শূন্যতম সূত্র",
+    "খ": "তাপ গতিবিদ্যার প্রথম সূত্র",
+    "গ": "তাপ গতিবিদ্যার দ্বিতীয় সূত্র",
+    "ঘ": "নিউটনের শীতলীকরণ সূত্র"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0002",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দুটি বস্তুর মধ্যে সংঘর্ষের ফলে উৎপন্ন তাপ কোন প্রক্রিয়া অনুসরণ করে?",
+   "options": {
+    "ক": "সমোঞ্চ",
+    "খ": "রুদ্ধতাপীয়",
+    "গ": "প্রত্যাবর্তী",
+    "ঘ": "অপ্রত্যাবর্তী"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0003",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "0.05 kg ভরের পানিকে 0°C তাপমাত্রা থেকে 20°C তাপমাত্রায় উত্তপ্ত করা হলো। এন্ট্রপির পরিবর্তন কত?",
+   "options": {
+    "ক": "8.31 $JK^{-1}$",
+    "খ": "14.85 $JK^{-1}$",
+    "গ": "273 $JK^{-1}$",
+    "ঘ": "3.6 × $10^{5}$ $JK^{-1}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0004",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তাপ গতিবিদ্যার দ্বিতীয় সূত্রের গাণিতিক রূপ কোনটি?",
+   "options": {
+    "ক": "dW = PdV",
+    "খ": "dQ = T.dS",
+    "গ": "dQ = tdS + PdV",
+    "ঘ": "dU = TdS − PdV"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0005",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "“কোনো বস্তুকে এর পরিপার্শ্বের শীতলতম অংশ হতে অধিকতর শীতল করে শক্তির অবিরাম সরবরাহ পাওয়া সম্ভব নয়।”− এটি কোন বিজ্ঞানীর বিবৃতি?",
+   "options": {
+    "ক": "কার্নো",
+    "খ": "প্ল্যাঙ্ক",
+    "গ": "ক্লসিয়াস",
+    "ঘ": "কেলভিন"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0006",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি তাপ ইঞ্জিন 175°C ও 75°C এর মধ্যে কার্যরত। এর কর্মদক্ষতা–",
+   "options": {
+    "ক": "30%",
+    "খ": "28.8%",
+    "গ": "25%",
+    "ঘ": "22.3%"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0007",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "এক পারমাণবিক গ্যাসের জন্য $\\frac{C_{P}}{C_{V}}$ এর মান কত?",
+   "options": {
+    "ক": "1.76",
+    "খ": "1.67",
+    "গ": "1.40",
+    "ঘ": "1.33"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0008",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "গ্যাসীয় পদার্থের অভ্যন্তরীণ শক্তি নির্ভর করে–",
+   "options": {
+    "ক": "চাপ",
+    "খ": "আয়তন",
+    "গ": "তাপমাত্রা",
+    "ঘ": "এনট্রপি"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0009",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "রুদ্ধতাপীয় পরিবর্তনের ক্ষেত্রে–\ni. $PV^{γ}$ = k ii. $TV^{γ-1}$ = k\niii. $T^{γ}$ $P^{1+γ}$ = k\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0010",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "এনট্রপির মাত্রা কোনটি?",
+   "options": {
+    "ক": "[$ML^{2}$ $T^{3}$θ$^{-1}$]",
+    "খ": "[$MLT^{-2}$θ$^{-1}$]",
+    "গ": "[$ML^{2}$ $T^{-2}$θ$^{-1}$]",
+    "ঘ": "[$ML^{2}$ $T^{2}$θ$^{-2}$]"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0011",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি ইঞ্জিনের দক্ষতা যদি η হয়, তবে নিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "η ≤ 1",
+    "খ": "η < 1",
+    "গ": "η > 1",
+    "ঘ": "η ≥ 1"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0012",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "রুদ্ধতাপীয় প্রক্রিয়ায় স্থির থাকে−\ni. এনট্রপি ii. তাপ\niii. চাপ\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0013",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দ্বি-পারমাণবিক গ্যাসের জন্য, γ এর মান কত?",
+   "options": {
+    "ক": "1.33",
+    "খ": "1.40",
+    "গ": "1.67",
+    "ঘ": "1.69"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0014",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তাপগতিবিদ্যার ১ম সূত্র নিচের কোন সূত্রের বিশেষ রূপ?",
+   "options": {
+    "ক": "বয়েলের সূত্র",
+    "খ": "চার্লসের সূত্র",
+    "গ": "ভীনের সূত্র",
+    "ঘ": "শক্তির নিত্যতা সূত্র"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0015",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কার্নোর চকেক্রর ৩য় ধাপে সিস্টেমের এন্ট্রপির ক্ষেত্রে কোনটি প্রযোজ্য?",
+   "options": {
+    "ক": "শূন্য হয়",
+    "খ": "বৃদ্ধি পায়",
+    "গ": "হ্রাস পায়",
+    "ঘ": "স্থির থাকে"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0016",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি ত্রূটিপূর্ণ থার্মোমিটারে নিম্নস্থির বিন্দু 4°C এবং উচ্চস্থির বিন্দু 98°C। ঐ থার্মোমিটার 51°C পাঠ দিলে প্রকৃত পাঠ কত?",
+   "options": {
+    "ক": "46°C",
+    "খ": "50°C",
+    "গ": "52°C",
+    "ঘ": "54°C"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0017",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি তাপ ইঞ্জিন গৃহীত তাপের এক-চতুর্থাংশ বর্জন করলে এর দক্ষতা কত?",
+   "options": {
+    "ক": "25%",
+    "খ": "33.3%",
+    "গ": "66.6%",
+    "ঘ": "75%"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0018",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ফারেনহাইট স্কেলে নিম্ন স্থির বিন্দুর তাপমাত্রা কত?",
+   "options": {
+    "ক": "0°F",
+    "খ": "32°F",
+    "গ": "212°F",
+    "ঘ": "273°F"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0019",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "রুদ্ধতাপীয় প্রসারণে−\ni. সিস্টেম উষ্ণ হয় ii. সিস্টেম শীতল হয়\niii. অন্তঃস্থ শক্তি হ্রাস পায়\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0020",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "আদর্শ গ্যাস ধ্রুবক, R হলে এক পারমাণবিক গ্যাসের ক্ষেত্রে $C_{p}$ = ?",
+   "options": {
+    "ক": "4R",
+    "খ": "$\\frac{7}{2}$ R",
+    "গ": "3R",
+    "ঘ": "$\\frac{5}{2}$ R"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0021",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তাপগতিবিদ্যার কোন সূত্রের উপর ভিত্তি করে রেফিক্রজারেটর নির্মিত হয়?",
+   "options": {
+    "ক": "শূন্যতম সূত্র",
+    "খ": "প্রথম সূত্র",
+    "গ": "দ্বিতীয় সূত্র",
+    "ঘ": "সবক’টি"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0022",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ফারেনহাইট স্কেলে পরমশূন্য তাপমাত্রা কত?",
+   "options": {
+    "ক": "− 409°",
+    "খ": "− 419.4°",
+    "গ": "− 429.2°",
+    "ঘ": "− 459.4°"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0023",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "রুদ্ধতাপীয় প্রক্রিয়ায় সিস্টেমের কোন বৈশিষ্ট্য ধ্রুব থাকে?",
+   "options": {
+    "ক": "চাপ",
+    "খ": "এন্ট্রপি",
+    "গ": "তাপমাত্রা",
+    "ঘ": "আয়তন"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0024",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "40°C তাপমাত্রায় 1 mole $CO_{2}$ গ্যাসকে ধীরে ধীরে প্রসারিত করে আয়তন দ্বিগুণ করলে সম্পন্ন কৃতকাজ হলো@",
+   "options": {
+    "ক": "230.4 J",
+    "খ": "664.8 J",
+    "গ": "1802.9 J",
+    "ঘ": "5202.1 J"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0025",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ফারেনহাইট স্কেলে মৌলিক ব্যবধানকে কয়ভাগে ভাগ করা হয়েছে?",
+   "options": {
+    "ক": "32",
+    "খ": "100",
+    "গ": "180",
+    "ঘ": "212"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0026",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "এক পদার্থ থেকে অন্য পদার্থে তাপের প্রবাহ নির্ভর করে@",
+   "options": {
+    "ক": "পদার্থের পরিমাণের উপর",
+    "খ": "তাপমাত্রার পার্থক্যের উপর",
+    "গ": "তাপের পার্থক্যের উপর",
+    "ঘ": "পদার্থদ্বয়ের উপাদানের উপর"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0027",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোন উষ্ণতামিতিক পদার্থের উষ্ণতামিতিক ধর্ম তাপমাত্রার@",
+   "options": {
+    "ক": "সমানুপাতিক",
+    "খ": "বর্গের সমানুপাতিক",
+    "গ": "ব্যস্তানুপাতিক",
+    "ঘ": "বর্গের ব্যস্তানুপাতি"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0028",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি পরিবাহী সিলিন্ডারে কিছু আবদ্ধ গ্যাসকে সমোষ্ণ প্রক্রিয়ায় সংকুচিত করলে গ্যাসের@",
+   "options": {
+    "ক": "অভ্যন্তরীণ শক্তি বৃদ্ধি পায়",
+    "খ": "তাপমাত্রা হ্রাস পায়",
+    "গ": "সিস্টেম নিজে কাজ করে",
+    "ঘ": "তাপশক্তি স্থির থাকে"
+   },
+   "answer": "",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0029",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তাত্ত্বিকভাবে তাপগ্রাহকের তাপমাত্রা কত হলে একটি তাপ ইঞ্জিনের কর্মদক্ষতা ১০০% হবে?",
+   "options": {
+    "ক": "শূন্য",
+    "খ": "অসীম",
+    "গ": "সিংকের তাপমাত্রা সমান",
+    "ঘ": "যে কোনো ঋণাত্মক তাপমাত্রা"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0030",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিম্নের কোন তাপগতীয় রাশিটিকে তাপীয় জড়তা হিসাবে বিবেচনা করা হয়?",
+   "options": {
+    "ক": "তাপমাত্রা",
+    "খ": "চাপ",
+    "গ": "এনট্রপি",
+    "ঘ": "তাপ"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0031",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "Ar গ্যাসের ক্ষেত্রে γ এর মান কত?",
+   "options": {
+    "ক": "1.33",
+    "খ": "1.41",
+    "গ": "1.67",
+    "ঘ": "176"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0032",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "এন্ট্রপির মাত্রা নিচের কোনটি?",
+   "options": {
+    "ক": "$ML^{2}$ $T^{2}$ $K^{-1}$",
+    "খ": "$ML^{2}$ $T^{2}$ $K^{-2}$",
+    "গ": "$ML^{2}$ $T^{-2}$ $K^{-1}$",
+    "ঘ": "$ML^{2}$ $T^{-2}$ $K^{-2}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0033",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিয়ন গ্যাসের γ এর মান কত?",
+   "options": {
+    "ক": "1.33",
+    "খ": "1.40",
+    "গ": "1.50",
+    "ঘ": "1.67"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0034",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তাপগতিবিদ্যায় গৃহীত বা বর্জিত তাপ শূন্য হয়−",
+   "options": {
+    "ক": "স্থির চাপে",
+    "খ": "স্থির আয়তনে",
+    "গ": "স্থির তাপমাত্রায়",
+    "ঘ": "রুদ্ধতাপে"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0035",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "120°C ও 30°C এর মধ্যে কার্যরত কার্নো ইঞ্জিনের দক্ষতা কত?",
+   "options": {
+    "ক": "22.90%",
+    "খ": "2.5%",
+    "গ": "29%",
+    "ঘ": "77.09%"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0036",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোন প্রক্রিয়ায়, কোনো ব্যবস্থা কর্তৃক কৃতকাজ ব্যবস্থায় সরবরাহকৃত তাপশক্তির সমান হয়?",
+   "options": {
+    "ক": "সমআয়তন",
+    "খ": "সমচাপ",
+    "গ": "সমোষ্ণ",
+    "ঘ": "রুদ্ধতাপীয়"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0037",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "AC রেখার C বিন্দুতে $V_{2}$ হবে−",
+   "options": {
+    "ক": "$\\frac{14}{3}$ $m^{3}$",
+    "খ": "$\\frac{7}{2}$ $m^{3}$",
+    "গ": "$\\frac{7}{3}$ $m^{3}$",
+    "ঘ": "$\\frac{3}{14}$ $m^{3}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0038",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তাপগতিবিদ্যার শূন্যতম সূত্রের উপর ভিত্তি করে তৈরি করা হয়−",
+   "options": {
+    "ক": "রেফিক্রজারেটর",
+    "খ": "কার্নো ইঞ্জিন",
+    "গ": "থার্মোমিটার",
+    "ঘ": "ক্যালরিমিটার"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0039",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "গ্যাসের অভ্যন্তরীণ শক্তির বৃদ্ধি নির্ভর করে নিচের কোন রাশির উপর?",
+   "options": {
+    "ক": "তাপমাত্রা",
+    "খ": "চাপ",
+    "গ": "আয়তন",
+    "ঘ": "এনট্রপি"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0040",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ওজোন গ্যাসের জন্য স্থির চাপে মোলার আপেক্ষিক তাপ কত?",
+   "options": {
+    "ক": "16.86 $JK^{-1}$ $mole^{-1}$",
+    "খ": "25.18 $JK^{-1}$ $mole^{-1}$",
+    "গ": "29.09 $JK^{-1}$ $mole^{-1}$",
+    "ঘ": "33.49 $JK^{-1}$ $mole^{-1}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0041",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি কোন তাপ-ইঞ্জিন থেকে তাপ বর্জিত না হয়, তবে ইঞ্জিনের দক্ষতা কত হবে?",
+   "options": {
+    "ক": "0%",
+    "খ": "1%",
+    "গ": "50%",
+    "ঘ": "100%"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0042",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কার্নোচকেক্রর চতুর্থ ধাপে নিচের কোনটি স্থির থাকে?",
+   "options": {
+    "ক": "চাপ",
+    "খ": "আয়তন",
+    "গ": "তাপমাত্রা",
+    "ঘ": "এনট্রপি"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0043",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "এক কেটলি গরম পানিতে লোহার দন্ড ডুবালে কী ঘটবে?",
+   "options": {
+    "ক": "লোহার দন্ডের অন্তঃস্থ শক্তি বৃদ্ধি পাবে।",
+    "খ": "পানির অন্তঃস্থ শক্তি বৃদ্ধি পাবে।",
+    "গ": "লোহার দন্ডের অন্তঃস্থ শক্তি হ্রাস পাবে।",
+    "ঘ": "পানির অন্তঃস্থ শক্তি একই থাকবে।"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0044",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোন নির্দিষ্ট পরিমাণ গ্যাসের অভ্যন্তরীণ শক্তি কেবল নির্ভর করে এর−",
+   "options": {
+    "ক": "তাপমাত্রার উপর",
+    "খ": "চাপের উপর",
+    "গ": "আয়তনের উপর",
+    "ঘ": "এনট্রপির উপর"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0045",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি কার্নো ইঞ্জিন গৃহীত তাপের $\\frac{1}{4}$ অংশ কাজে পরিণত করে। এর তাপ গ্রাহকের তাপমাত্রা 30 K কমালে দক্ষতা দ্বিগুণ হয়।\nইঞ্জিনের দক্ষতা কত?",
+   "options": {
+    "ক": "80%",
+    "খ": "75%",
+    "গ": "33%",
+    "ঘ": "25%"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0046",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তাপ উৎসের তাপমাত্রা কত?",
+   "options": {
+    "ক": "60 K",
+    "খ": "90 K",
+    "গ": "120 K",
+    "ঘ": "150 K"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0047",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোন প্রক্রিয়ার ক্ষেত্রে dQ = dW হয়?",
+   "options": {
+    "ক": "সমোষ্ণ প্রক্রিয়া",
+    "খ": "সমচাপ প্রক্রিয়া",
+    "গ": "সমআয়তন প্রক্রিয়া",
+    "ঘ": "রুদ্ধ তাপীয় প্রক্রিয়া"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0048",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কার্নো চকেক্রর কোন ধাপে তাপ গৃহীত হয়?",
+   "options": {
+    "ক": "প্রথম",
+    "খ": "দ্বিতীয়",
+    "গ": "তৃতীয়",
+    "ঘ": "চতুর্থ"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0049",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$20ms^{-1}$ বেগ প্রাক্রত একটি সীসার বুলেট কোথাও থামিয়ে দেয়ার ফলে সমস্ত গতিশক্তি তাপে পরিণত হলো। বুলেটের তাপমাত্রা সর্বোচ্চ কত বৃদ্ধি পাবে?\n(সীসার আপেক্ষিক তাপ 1.$26Jkg^{-1}$ $K^{-1}$)",
+   "options": {
+    "ক": "148.73 K",
+    "খ": "158.73 K",
+    "গ": "185.73 K",
+    "ঘ": "186.73 K"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0050",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোন পদ্ধতিতে কাজের পরিমাণ শুন্য?",
+   "options": {
+    "ক": "স্থির আয়তন",
+    "খ": "স্থির চাপ",
+    "গ": "সমোষ্ণ",
+    "ঘ": "রুদ্ধতাপীয়"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0051",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "0°C তাপমাত্রায় 40g বরফকে 0°C তাপমাত্রার 40g পানিতে পরিণত করতে এন্ট্রপির পরিবর্তন কত?",
+   "options": {
+    "ক": "49.2 $JK^{-1}$",
+    "খ": "49.2×$10^{2}$ $JK^{-1}$",
+    "গ": "49.2×$10^{3}$ $JK^{-1}$",
+    "ঘ": "49.2×$10^{3}$ $KJK^{-1}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0052",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "রুদ্ধতাপীয় প্রসারণে গ্যাসের শক্তির উৎস হলো−",
+   "options": {
+    "ক": "বাহ্যিক কাজ",
+    "খ": "তাপ বর্জন",
+    "গ": "অভ্যন্তরীণ শক্তি",
+    "ঘ": "তাপ গ্রহণ"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0053",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "এন্ট্রপির এসআই একক হলো−",
+   "options": {
+    "ক": "$JK^{-1}$",
+    "খ": "JK",
+    "গ": "$Js^{-1}$",
+    "ঘ": "J/$^{0}$C"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0054",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বহু পারমাণবিক গ্যাসের ক্ষেত্রে γ এর মান কত?",
+   "options": {
+    "ক": "1.05",
+    "খ": "1.33",
+    "গ": "1.4",
+    "ঘ": "1.66"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0055",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিম্নের কোনটি সমোষ্ণ পরিবর্তনের শর্ত?",
+   "options": {
+    "ক": "এটি দ্রুত গতির প্রক্রিয়া",
+    "খ": "চতুর্পার্শ্বস্থ মাধ্যমের তাপ ধারকত্ব কম",
+    "গ": "পাত্রের দেয়াল তাপ কুপরিবাহী",
+    "ঘ": "তাপ অপসারণ বা সরবরাহ প্রয়োজন"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0056",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "রুদ্ধতাপীয় প্রক্রিয়ায় একটি দ্বিপরমাণু গ্যাসের চাপ 5% বৃদ্ধি করলে গ্যাসের আয়তন শতকরা কত কমবে? (γ=1.4)",
+   "options": {
+    "ক": "2.5%",
+    "খ": "3.42%",
+    "গ": "4.76%",
+    "ঘ": "5%"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0057",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "এনট্রপি বলতে বুঝায়−",
+   "options": {
+    "ক": "সিস্টেমের বিশৃঙ্খলা পরিমাপ",
+    "খ": "রূপান্তরের জন্য শক্তির প্রাক্রততা",
+    "গ": "শক্তি রূপান্তরের সক্ষমতা",
+    "ঘ": "শক্তি রূপান্তরের সম্ভাব্যতা"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0058",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "γ = $\\frac{5}{3}$ এর জন্য কোনটি সঠিক?",
+   "options": {
+    "ক": "$C_{p}$ = $\\frac{5}{3}$R",
+    "খ": "$C_{v}$ = $\\frac{5}{3}$R",
+    "গ": "$C_{v}$ = $\\frac{3}{2}$R",
+    "ঘ": "$C_{v}$ = 2R"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0059",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$CO_{2}$ গ্যাসের জন্য γ এর মান কত?",
+   "options": {
+    "ক": "1.33",
+    "খ": "1.40",
+    "গ": "1.67",
+    "ঘ": "1.69"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0060",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি কার্নো ইঞ্জিনের দক্ষতা 60%। যদি তার তাপ গ্রাহকের তাপমাত্রা 17°C হয় তবে উৎসের তাপমাত্রা কত?",
+   "options": {
+    "ক": "725°C",
+    "খ": "700°C",
+    "গ": "452°C",
+    "ঘ": "290°C"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0061",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি কার্নো ইঞ্জিন 427°C ও 227°C তাপমাত্রা পরিসরে কাজ করে। ইঞ্জিনের দক্ষতা কত?",
+   "options": {
+    "ক": "28.5%",
+    "খ": "40%",
+    "গ": "46.83%",
+    "ঘ": "81%"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0062",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি গাড়ি চলতে থাকলে এর টায়ারের ভিতর কোন তাপগতীয় প্রক্রিয়া চলে?",
+   "options": {
+    "ক": "সমোষ্ণ",
+    "খ": "রুদ্ধতাপীয়",
+    "গ": "সমআয়তন",
+    "ঘ": "সমচাপীয়"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0063",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি সিলিন্ডারে কিছু গ্যাস আবদ্ধ আছে। গ্যাসের চাপ 400 Pa এ স্থির রেখে সিস্টেমে 800 J তাপশক্তি প্রদান করায় কৃতকাজ 1200 J পাওয়া যায়।\nগ্যাসের অন্তঃস্থ শক্তির পরিবর্তন কত হবে?",
+   "options": {
+    "ক": "− 800 J",
+    "খ": "− 400 J",
+    "গ": "− 100 J",
+    "ঘ": "0 J"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0064",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সিস্টেমে তাপশক্তি ধীরে ধীরে সরবরাহ করা হলে সিস্টেম কর্তৃক সম্পাদিত কাজ কত হবে?",
+   "options": {
+    "ক": "1200 J",
+    "খ": "800 J",
+    "গ": "400 J",
+    "ঘ": "0 J"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0065",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "এনট্রপির SI একক নিচের কোনটি?",
+   "options": {
+    "ক": "$JK^{-1}$",
+    "খ": "$NK^{-1}$",
+    "গ": "$Jkg^{-1}$ $K^{-1}$",
+    "ঘ": "$JK^{-1}$ $mol^{-1}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0066",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "“কোনো নির্দিষ্ট পরিমাণ তাপশক্তি সম্পূর্ণভাবে যান্ত্রিক শক্তিতে রূপান্তর করার মত যন্ত্র নির্মাণ সম্ভব নয়।”@ বিবৃতিটি প্রদান করেন কোন বিজ্ঞানী?",
+   "options": {
+    "ক": "প্লাংক",
+    "খ": "কার্নো",
+    "গ": "কেলভিন",
+    "ঘ": "ক্লসিয়াস"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0067",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোন তাপগতীয় প্রক্রিয়ার ক্ষেত্রে dQ = dW হবে?",
+   "options": {
+    "ক": "সমচাপ",
+    "খ": "সমোষ্ণ",
+    "গ": "রুদ্ধতাপীয়",
+    "ঘ": "সমআয়তন"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0068",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "পরিবেশের সাথে শক্তি বিনিময় করতে পারে–\ni. বিচ্ছিন্ন সিস্টেম ii. উন্মুক্ত সিস্টেম\niii. বন্ধ সিস্টেম\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0069",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "রুদ্ধতাপ প্রক্রিয়ার ক্ষেত্রে কোনটি সঠিক?",
+   "options": {
+    "ক": "dS = 0",
+    "খ": "dV = 0",
+    "গ": "dQ ≠ 0",
+    "ঘ": "dW = dU"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0070",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ফারেনহাইট স্কেলের কোন তাপমাত্রা সেলসিয়াস স্কেলের পাঠের দ্বিগুণ হয়?",
+   "options": {
+    "ক": "12.31°",
+    "খ": "22.15°",
+    "গ": "160.00°",
+    "ঘ": "288.00°"
+   },
+   "answer": "",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0071",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "− 8° এবং 27°C তাপমাত্রার মধ্যে ক্রিয়ারত একটি হিমায়কের সর্বোচ্চ কার্যকৃত সহগ কত?",
+   "options": {
+    "ক": "8.57",
+    "খ": "7.57",
+    "গ": "2.132",
+    "ঘ": "0.469"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0072",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নাইট্রোজেন গ্যাসের ক্ষেত্রে γ এর মান কত?",
+   "options": {
+    "ক": "1.67",
+    "খ": "1.4",
+    "গ": "1.33",
+    "ঘ": "1.28"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0073",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "রেফিজারেটর তাপগতিবিদ্যার কোন সূত্রের ভিত্তিতে নির্মিত nq?",
+   "options": {
+    "ক": "শূন্যতম",
+    "খ": "প্রথম",
+    "গ": "দ্বিতীয়",
+    "ঘ": "তৃতীয়"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0074",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোন তাপগতীয় প্রক্রিয়ায় অভ্যন্তরীণ শক্তি ধ্রুব থাকে?",
+   "options": {
+    "ক": "সমচাপ",
+    "খ": "সমআয়তন",
+    "গ": "সমোষ্ণ",
+    "ঘ": "রুদ্ধতাপীয়"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0075",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "P চাপের V আয়তনের এক পারমাণবিক $\\left(\\gamma =\\frac{5}{3}\\right)$একটি গ্যাসকে সমএনট্রপি প্রক্রিয়ায় সংকোচিত করে আয়তন এক-অষ্টমাংশে পরিণত করা হলে চূড়ান্ত চাপ কত হবে?",
+   "options": {
+    "ক": "P",
+    "খ": "8P",
+    "গ": "32P",
+    "ঘ": "64P"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0076",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "স্থির চাপে 10gm অক্সিজেনে 200J তাপ শক্তি সরবরাহ করা হলো।\nএখানে [$C_{p}$ = 29.4 $Jmol^{-1}$ $K^{-1}$]\nউদ্দীপক থেকে গ্যাস কর্তৃক কৃতকাজ কত?",
+   "options": {
+    "ক": "53.5 J",
+    "খ": "54.5 J",
+    "গ": "55.5 J",
+    "ঘ": "56.5 J"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0077",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "0.01kg পানিকে 0°C হতে 20°C এ উত্তপ্ত করা হলো। এন্ট্রিপির পরিবর্তন হলো−",
+   "options": {
+    "ক": "2.969J/K",
+    "খ": "1.69J/K",
+    "গ": "0.69J/K",
+    "ঘ": "0.069J/K"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0078",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ফারেনহাইট স্কেলে পরমশূন্য তাপমাত্রা কত?",
+   "options": {
+    "ক": "− 40.9°F",
+    "খ": "− 419.9°F",
+    "গ": "− 429.2°F",
+    "ঘ": "− 459.4°F"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0079",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "STP তে নির্দিষ্ট পরিমাণ নাইট্রোজেন গ্যাস হঠাৎ প্রসারিত হয়ে আয়তন দ্বিগুণ হয়। চূড়ান্ত তাপমাত্রা কত?",
+   "options": {
+    "ক": "57°C",
+    "খ": "−65°C",
+    "গ": "− 66.13°C",
+    "ঘ": "66.14°C"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0080",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তাপগতীয় চলক হলো−\ni. অন্তস্থ শক্তি ii. চাপ\niii. আয়তন\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0081",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "পাম্প করার সময় একটি মোটর গাড়ির টায়ার 15°C তাপমাত্রায় 2 বায়ুমন্ডলীয় চাপে হঠাৎ ফেটে গেল। টায়ারটি ফেটে যাওয়ায় তাপমাত্রা কত কমে যাবে?",
+   "options": {
+    "ক": "32°C",
+    "খ": "42°C",
+    "গ": "52°C",
+    "ঘ": "62°C"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0082",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "গ্যাসের রূদ্ধতাপীয় প্রসারণে শক্তির উৎস হলো−",
+   "options": {
+    "ক": "বাহ্যিক কার্য",
+    "খ": "তাপ গ্রহণ",
+    "গ": "অভ্যন্তরীণ শক্তি",
+    "ঘ": "তাপ বর্জন"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0083",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি হিমায়কের শীতল বস্তুর তাপমাত্রা 250K এবং বাহিরের গরম আবহাওয়ার তাপমাত্রা 500K। এর কার্যকৃত সহগ কত?",
+   "options": {
+    "ক": "1",
+    "খ": "1.5",
+    "গ": "2",
+    "ঘ": "2.5"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0084",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কার্নোর চক্রের তৃতীয় ধাপে কী হয়?",
+   "options": {
+    "ক": "সমোষ্ণ প্রসারণ",
+    "খ": "রুদ্ধতাপীয় প্রসারণ",
+    "গ": "সমোষ্ণ সংনমন",
+    "ঘ": "বুদ্ধতাপীয় সংনমন"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0085",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনটি তাপগতিবিদ্যার প্রথম সূত্রের সমীকরণ?",
+   "options": {
+    "ক": "ΔQ = ΔW − ΔU",
+    "খ": "ΔU = ΔW − ΔQ",
+    "গ": "ΔW = ΔU + ΔQ",
+    "ঘ": "ΔU = ΔQ − ΔW"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0086",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তাপগতিবিদ্যার কোন সূত্রের Dci নির্ভর করে রেফিজারেটর ˆZwi?",
+   "options": {
+    "ক": "শূন্যতম সূত্র",
+    "খ": "প্রথম সূত্র",
+    "গ": "দ্বিতীয় সূত্র",
+    "ঘ": "তৃতীয় সূত্র"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0087",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তিনটি সিস্টেম তাপীয় সাম্যাবস্থায় থাকলে তাদের নিচের কোন রাশিটি একই হবে?",
+   "options": {
+    "ক": "তাপ",
+    "খ": "ভর",
+    "গ": "বিভব শক্তি",
+    "ঘ": "তাপমাত্রা"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0088",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "−10°C এবং 20°C তাপমাত্রার মধ্যে ক্রিয়ারত একটি হিমায়কের সর্বোচ্চ কার্যকৃত সহগের মান কত?",
+   "options": {
+    "ক": "4.8",
+    "খ": "3.9",
+    "গ": "7.8",
+    "ঘ": "8.8"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0089",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "এনট্রপির একক নিচের কোনটি?",
+   "options": {
+    "ক": "$Jk^{-1}$",
+    "খ": "$kJ^{-1}$",
+    "গ": "Jk",
+    "ঘ": "কোনটিই নয়"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0090",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি পদার্থের তাপমাত্রার পরিবর্তন এবং অবস্থার পরিবর্তন করা হলে, এন্ট্রপির পরিবর্তন−",
+   "options": {
+    "ক": "তাপমাত্রার পরিবর্তনে বেশি",
+    "খ": "অবস্থার পরিবর্তনে বেশি",
+    "গ": "উভয় ক্ষেত্রে সমান",
+    "ঘ": "কোন পরিবর্তন হয় না"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0091",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "100°C তাপমাত্রার 400 gm পানিকে বাষ্পে পরিণত করা হলে এনট্রপির পরিবর্তন কত হবে? [পানির বাষ্পীভবনের আপেক্ষিক সুপ্ততাপ 2.26 × $10^{6}$ $Jkg^{-1}$]",
+   "options": {
+    "ক": "2423.$6JK^{-1}$",
+    "খ": "2436.$8JK^{-1}$",
+    "গ": "2426.$6JK^{-1}$",
+    "ঘ": "1223.$6JK^{-1}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0092",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "পরিবেশের সাথে শক্তি বিনিময় করতে পারে−\ni. বিচ্ছিন্ন সিস্টেম ii. উন্মুক্ত সিস্টেম\niii. বদ্ধ সিস্টেম\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0093",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "0.05 kg ভরের পানিকে 0°C তাপমাত্রা থেকে 20°C তাপমাত্রায় উত্তপ্ত করা হলো। এনট্রপির পরিবর্তন কত?",
+   "options": {
+    "ক": "14.85 $JK^{-1}$",
+    "খ": "20.85 $JK^{-1}$",
+    "গ": "273 $JK^{-1}$",
+    "ঘ": "− 20.85 $JK^{-1}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0094",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোন তাপমাত্রায় ফারেনহাইট ও কেলভিন স্কেলে একই পাঠ পাওয়া যায়?",
+   "options": {
+    "ক": "−40",
+    "খ": "574.25",
+    "গ": "29.17",
+    "ঘ": "754.25"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0095",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি কার্ণো ইঞ্জিনে গৃহীত তাপের $\\frac{1}{6}$ অংশ কাজে পরিণত করে। পরবর্তীতে গ্রাহকের তাপমাত্রা 65 K কমালে দক্ষতা $\\frac{1}{3}$ অংশ হয়।\nপ্রাথমিক অবস্থায় ইঞ্জিনের কর্মদক্ষতা কত ছিল?",
+   "options": {
+    "ক": "16.67%",
+    "খ": "20.67%",
+    "গ": "33.33%",
+    "ঘ": "40%"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0096",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তাপ উৎসের তাপমাত্রা কত?",
+   "options": {
+    "ক": "325 K",
+    "খ": "390 K",
+    "গ": "220K",
+    "ঘ": "300 K"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0097",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ফারেনহাইট স্কেলের কোন তাপমাত্রা সেলসিয়াস স্কেলের পাঠের দ্বিগুণ হবে?",
+   "options": {
+    "ক": "12.31°",
+    "খ": "22.15°",
+    "গ": "160.00°",
+    "ঘ": "320.00°"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0098",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তাপগতিবিদ্যার ১ম ও ২য় সূত্রের সমন্বিত রূপ−",
+   "options": {
+    "ক": "du = Tds + pdv",
+    "খ": "du = Tds − pdv",
+    "গ": "du = vdp − Tds",
+    "ঘ": "du = vdp + Tds"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0099",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যে ভৌত প্রক্রিয়ায় এনট্রপি স্থির থাকে তা হলে−",
+   "options": {
+    "ক": "রূদ্ধতাপীয় প্রক্রিয়া",
+    "খ": "সমোষ্ণ প্রক্রিয়া",
+    "গ": "সমচাপ প্রক্রিয়া",
+    "ঘ": "সম আয়তন প্রক্রিয়া"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0100",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "127°C তাপমাত্রায় কোন নির্দিষ্ট পরিমাণ গ্যাস হঠাৎ সংকুচিত হলে $\\frac{1}{3}$আয়তন লাভ করে। তাপমাত্রার পরিবর্তন কত? (γ = 1.40)",
+   "options": {
+    "ক": "210.70K",
+    "খ": "200K",
+    "গ": "240K",
+    "ঘ": "220.74K"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0101",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সমোষ্ণ প্রক্রিয়ায় যে ভৌত রাশিটি অপরিবর্তিত থাকে তাকে কী বলা হয়?",
+   "options": {
+    "ক": "এন্ট্রপি",
+    "খ": "চাপ",
+    "গ": "অন্তঃস্থ শক্তি",
+    "ঘ": "আয়তন"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0102",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "এন্ট্রপির মাত্রা কোনটি?",
+   "options": {
+    "ক": "[$ML^{2}$ $T^{3}$θ$^{-1}$]",
+    "খ": "[$MLT^{2}$θ$^{-1}$]",
+    "গ": "[$ML^{2}$ $T^{2}$θ$^{-1}$]",
+    "ঘ": "[$ML^{2}$ $T^{2}$θ$^{-2}$]"
+   },
+   "answer": "",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0103",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোন অবস্থায় এন্ট্রপি কম থাকে?",
+   "options": {
+    "ক": "কঠিন",
+    "খ": "তরল",
+    "গ": "বায়বীয়",
+    "ঘ": "প্লাজমা"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0104",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "− 8°C এবং 27°C তাপমাত্রার মধ্যে ক্রিয়ারত একটি হিমায়কের সর্বোচ্চ কার্যকৃত সহগ কত?",
+   "options": {
+    "ক": "8.57",
+    "খ": "7.57",
+    "গ": "2.132",
+    "ঘ": "0.469"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0105",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোন প্রক্রিয়ায় ক্ষেত্রে dQ = dW? হবে−",
+   "options": {
+    "ক": "সমচাপ",
+    "খ": "সমোষ্ণ",
+    "গ": "রুদ্ধতাপীয়",
+    "ঘ": "সমআয়তন"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0106",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তাপ গতিবিদ্যার ১ম সূত্র নিচের কোন সূত্রের বিশেষ রূপ?",
+   "options": {
+    "ক": "বয়েলের",
+    "খ": "চার্লসের সূত্র",
+    "গ": "ভীনের সূত্র",
+    "ঘ": "শক্তির নিত্যতার সূত্র"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0107",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তাপগতিবিদ্যার প্রথম সূত্রের গাণিতিক রূপ কোনটি?",
+   "options": {
+    "ক": "ΔQ = ΔU + ΔW",
+    "খ": "ΔW = ΔQ + ΔU",
+    "গ": "ΔQ = ΔW − ΔU",
+    "ঘ": "ΔW = P($V_{2}$ − $V_{1}$)"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0108",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "120°C ও 30°C এর মধ্যে কার্যরত কার্নো ইঞ্জিনের দক্ষতা কত?",
+   "options": {
+    "ক": "20.90%",
+    "খ": "22.90%",
+    "গ": "75%",
+    "ঘ": "80%"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0109",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তিনটি সিস্টেম তাপীয় সাম্যবস্থায় থাকলে নিচের কোন রাশিটি একই হবে?",
+   "options": {
+    "ক": "ভর",
+    "খ": "তাপ",
+    "গ": "তাপমাত্রা",
+    "ঘ": "বিভব শক্তি"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0110",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "শক্তির অপচয়ের ধারণা দেন কে?",
+   "options": {
+    "ক": "লর্ড কেলভিন",
+    "খ": "প্লাঙ্ক",
+    "গ": "ওবাটন",
+    "ঘ": "ম্যাক্সওয়েল"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0111",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি কার্নো চক্রে সমোষ্ণ ও রুদ্ধতাপীয় প্রক্রিয়ার সংখ্যা যথাক্রমে−",
+   "options": {
+    "ক": "1, 2",
+    "খ": "3, 1",
+    "গ": "1, 1",
+    "ঘ": "2, 2"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0112",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো কার্নো ইঞ্জিনের দক্ষতা 75% এবং তাপ গ্রাহকের তাপমাত্রা 67°C। তাপ উৎসের তাপমাত্রা কত হবে?",
+   "options": {
+    "ক": "85°C",
+    "খ": "840°C",
+    "গ": "1087°C",
+    "ঘ": "1360°C"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0113",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ফারেনহাইট স্কেলে পরমশূন্য তাপমাত্রা কত?",
+   "options": {
+    "ক": "− 409°F",
+    "খ": "− 419.4°F",
+    "গ": "− 429.2°F",
+    "ঘ": "− 459.4°F"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0114",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "পানিকে পরিবেশের তুলনায় আরও ঠাণ্ডা করতে বহিঃস্থ শক্তির প্রয়োজন। নিচের কোন সূত্র এ ঘটনার সাথে সম্পর্কিত?",
+   "options": {
+    "ক": "তাপগতিবিদ্যার শূন্যতম সূত্র",
+    "খ": "তাপগতিবদ্যার প্রথম সূত্র",
+    "গ": "তাপগতিবিদ্যার দ্বিতীয় সূত্র",
+    "ঘ": "নিউটনের শীতলীকরণ সূত্র"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0115",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সমচাপ প্রক্রিয়ায় একটি এক পারমাণবিক গ্যাস $\\left(\\gamma =\\frac{5}{3}\\right)$ কর্তৃক গৃহীত তাপ ও কৃতকাজের অনুপাত কত হবে?",
+   "options": {
+    "ক": "$\\frac{5}{3}$",
+    "খ": "$\\frac{3}{5}$",
+    "গ": "$\\frac{3}{2}$",
+    "ঘ": "$\\frac{5}{2}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0116",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "এনট্রপির SI একক নিচের কোনটি?",
+   "options": {
+    "ক": "$JK^{-1}$",
+    "খ": "JK",
+    "গ": "$J^{-1}$K",
+    "ঘ": "$J^{-1}$ $K^{-1}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0117",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "রুদ্ধতাপীয় প্রক্রিয়া হল−",
+   "options": {
+    "ক": "ধীর প্রক্রিয়া",
+    "খ": "দ্রুত প্রক্রিয়া",
+    "গ": "dU ধ্রুব প্রক্রিয়া",
+    "ঘ": "বিচ্ছিন্ন প্রক্রিয়া"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0118",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তাপগতিবিদ্যার ২য় সূত্র হতে কোন ভৌত রাশির ধারণা পাওয়া যায়?",
+   "options": {
+    "ক": "তাপমাত্রা",
+    "খ": "চাপ",
+    "গ": "আয়তন",
+    "ঘ": "এনট্রপি"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0119",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "এন্ট্রপির মাত্রা সমীকরণ নিম্নের কোনটি?",
+   "options": {
+    "ক": "$ML^{2}$ $T^{2}$ $K^{-1}$",
+    "খ": "$MLT^{2}$ $K^{-1}$",
+    "গ": "$ML^{2}$ $T^{-2}$ $K^{-1}$",
+    "ঘ": "$ML^{2}$ $T^{-2}$ $K^{-2}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0120",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোন ব্যবস্থা ধ্রুব আয়তনে 300 J তাপ বর্জন করে। ব্যবস্থার অন্তঃস্থ শক্তির পরিবর্তন হবে−",
+   "options": {
+    "ক": "− 150 J",
+    "খ": "− 300 J",
+    "গ": "300 J",
+    "ঘ": "− 450 J"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0121",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তাপের ক্ষেত্রে কোনটি সঠিক?",
+   "options": {
+    "ক": "বস্তুর অণুসমূহের গড় গতিশক্তির সমানুপাতিক",
+    "খ": "বস্তুর অণুসমূহের মোট শক্তির সমানুপাতিক",
+    "গ": "বস্তুর অণুসমূহের গড় যান্ত্রিক শক্তির সমানুপাতিক",
+    "ঘ": "অণুসমূহের মোট স্থিতিশক্তির সমানুপাতিক"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0122",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনগুলো তাপ গতীয় চল রাশি নির্দেশ করে?",
+   "options": {
+    "ক": "P, V, T, M",
+    "খ": "P, V, T, Q",
+    "গ": "P, T, V, U",
+    "ঘ": "P, V, T, S"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0123",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "রুদ্ধ তাপীয় প্রক্রিয়ায় নিচের কোন তাপীয় ধর্মটি স্থির থাকে?\ni. তাপ ii. তাপমাত্রা\niii. এনট্রপি\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i",
+    "খ": "ii",
+    "গ": "iii",
+    "ঘ": "i ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0124",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তাপ-আপনা হতে শীতল বস্তু হতে উষ্ণ বস্তুতে প্রবাহিত হতে পারে না। এটি সূত্রের বিবৃতি।",
+   "options": {
+    "ক": "তাপগতিবিদ্যার প্রথম",
+    "খ": "তাপগতিবিদ্যার দ্বিতীয়",
+    "গ": "তাপগতিবিদ্যার তৃতীয়",
+    "ঘ": "তাপগতিবিদ্যার শূন্যতম"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0125",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি দ্বি-পরমাণুক গ্যাসের ক্ষেত্রে $C_{p}$/$C_{V}$ হল−",
+   "options": {
+    "ক": "1.67",
+    "খ": "1.4",
+    "গ": "1.33",
+    "ঘ": "1.2"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0126",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোন প্রক্রিয়ায় তাপমাত্রা পরিবর্তন হলেও কাজ শূন্য?",
+   "options": {
+    "ক": "সমতাপীয়",
+    "খ": "সমআয়তনিক",
+    "গ": "সমচাপীয়",
+    "ঘ": "রুদ্ধতাপীয়"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0127",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোন প্রক্রিয়ার PV গ্রাফ উল্লম্ব সরলরেখা?",
+   "options": {
+    "ক": "সমতাপীয়",
+    "খ": "সমচাপীয়",
+    "গ": "সমআয়তনিক",
+    "ঘ": "রুদ্ধতাপীয়"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0128",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দুটি বস্তুর মধ্যে সংঘর্ষের ফলে উৎপন্ন তাপ কোন প্রক্রিয়া অনুসরণ করে?",
+   "options": {
+    "ক": "সমোষ্ণ",
+    "খ": "রুদ্ধতাপীয়",
+    "গ": "প্রত্যাবর্তী",
+    "ঘ": "অপ্রত্যাবর্তী"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0129",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "40°C তাপমাত্রায় 1mole $CO_{2}$ গ্যাসকে দ্রুত প্রসারিত করে আয়তন দ্বিগুণ করলে সম্পন্ন কৃতকাজ হলো−",
+   "options": {
+    "ক": "230.4J",
+    "খ": "664.8J",
+    "গ": "1850J",
+    "ঘ": "কোনোটিই নয়"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0130",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$20ms^{-1}$ বেগ প্রাপ্ত একটি সীসার বুলেট কোথাও থামিয়ে দেওয়ার ফলে সমস্ত গতিশক্তি তাপে পরিণত হলো। বুলেটের তাপমাত্রা সর্বোচ্চ কত বৃদ্ধি পাবে? (সীসার আপেক্ষিক তাপ 1.$26JKg^{-1}$ $K^{-1}$)",
+   "options": {
+    "ক": "148.73K",
+    "খ": "158.73K",
+    "গ": "185.73K",
+    "ঘ": "186.73K"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0131",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "রুদ্ধতাপীয় প্রক্রিয়ায় নিচের কোন রাশিটি স্থির থাকে?",
+   "options": {
+    "ক": "তাপমাত্রা",
+    "খ": "চাপ",
+    "গ": "আয়তন",
+    "ঘ": "এনট্রপি"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0132",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোন পদ্ধতিতে কাজের পরিমাণ শূন্য?",
+   "options": {
+    "ক": "সমআয়তন",
+    "খ": "সমচাপ",
+    "গ": "সমোষ্ণ",
+    "ঘ": "রুদ্ধতাপ"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0133",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তাপ গতিবিদ্যার কোন সূত্রকে ভিত্তি করে থার্মোমিটার তৈরি করা হয়?",
+   "options": {
+    "ক": "প্রথম",
+    "খ": "দ্বিতীয়",
+    "গ": "তৃতীয়",
+    "ঘ": "শূন্যতম"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0134",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি কার্নো ইঞ্জিন বাষ্পবিন্দু ও বরফ বিন্দুর মধ্যে কাজ করলে এর দক্ষতা কত?",
+   "options": {
+    "ক": "61.28%",
+    "খ": "42.86%",
+    "গ": "28.18%",
+    "ঘ": "70.25%"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0135",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যে সিস্টেম পরিবেশের সাথে ভর এবং শক্তি বিনিময় করেনা তাকে বলে−",
+   "options": {
+    "ক": "উন্মুক্ত সিস্টেম",
+    "খ": "বন্ধ সিস্টেম",
+    "গ": "ধ্রুবসিস্টেম",
+    "ঘ": "বিচ্ছিন্ন সিস্টেম"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0136",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "STP এর হিলিয়াম গ্যাসকে সমোষ্ণ ও রুদ্ধতাপীয় প্রক্রিয়ায় আয়তন 4 গুণ করা হয় (R=8.31 $JK^{-1}$ $mol^{-1}$, γ = 1.4)\nরুদ্ধতাপীয় প্রক্রিয়ায় চূড়ান্ত চাপ কত?",
+   "options": {
+    "ক": "2.26 × $10^{4}$ $Nm^{-2}$",
+    "খ": "2.96 × $10^{4}$ $Nm^{-2}$",
+    "গ": "3.37 × $10^{4}$ $Nm^{-2}$",
+    "ঘ": "4.12 × $10^{4}$ $Nm^{-2}$"
+   },
+   "answer": "",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0137",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "γ = $\\frac{5}{3}$এর জন্যে নিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "$C_{p}$ = $\\frac{5}{3}$R",
+    "খ": "$C_{v}$ = $\\frac{5}{3}$R",
+    "গ": "$C_{v}$ = $\\frac{3}{2}$R",
+    "ঘ": "$C_{p}$ = $\\frac{3}{2}$R"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0138",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "'s' তাপেক্ষিক তাপ বিশিষ্ট একটি কণার গতিশক্তি সম্পূর্ণ তাপ শক্তিতে রূপান্তরে তাপমাত্রার পার্থক্য Δθ হলে কণাটির বেগ হবে?",
+   "options": {
+    "ক": "$\\sqrt{2s\\Delta \\theta}$",
+    "খ": "2sΔθ",
+    "গ": "$\\sqrt{s\\Delta \\theta}$",
+    "ঘ": "sΔθ"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0139",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ওজোন গ্যাসের জন্য γ এর মান কত?",
+   "options": {
+    "ক": "1.03",
+    "খ": "1.33",
+    "গ": "1.4",
+    "ঘ": "1.67"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0140",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "রুদ্ধতাপীয় প্রক্রিয়ায় কোন রাশি স্থির থাকে?",
+   "options": {
+    "ক": "তাপমাত্রা",
+    "খ": "তাপ",
+    "গ": "চাপ",
+    "ঘ": "আয়তন"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0141",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "এক স্থির বিন্দু পদ্ধতিতে তাপমাত্রা পরিমাপের মূলনীতি ব্যবহৃত হয় নিচের কোন স্কেলে?",
+   "options": {
+    "ক": "সেলসিয়াস",
+    "খ": "রোমান",
+    "গ": "কেলভিন",
+    "ঘ": "ফারেনহাইট"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0142",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো গ্যাসের দুটি মোলার আপেক্ষিক তাপের অনুপাত একটি ধ্রুব রাশি। এ ধ্রুব রাশিকে যে প্রতীক দ্বারা প্রকাশ করা হয় তা হলো−",
+   "options": {
+    "ক": "λ",
+    "খ": "R",
+    "গ": "γ",
+    "ঘ": "K"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0143",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোন শক্তিটি সহজেই অন্য শক্তিতে রূপান্তর হতে চায় না?",
+   "options": {
+    "ক": "শব্দ",
+    "খ": "আলো",
+    "গ": "তাপ",
+    "ঘ": "তড়িৎ"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0144",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "রেফিজারেটর তাপগতিবিদ্যার কোন সূত্রের ভিত্তিতে নির্মিত nq?",
+   "options": {
+    "ক": "প্রথম সূত্র",
+    "খ": "দ্বিতীয় সূত্র",
+    "গ": "তৃতীয় সূত্র",
+    "ঘ": "শূন্যতম সূত্র"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0145",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "রুদ্ধতাপীয় প্রক্রিয়ায় একটি দ্বিপারমাণবিক গ্যাসের চাপ 5% বৃদ্ধি করলে গ্যাসের আয়তন শতকরা কত কমবে?",
+   "options": {
+    "ক": "2.5%",
+    "খ": "3.42%",
+    "গ": "4.76%",
+    "ঘ": "5%"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0146",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বায়ুর মধ্য দিয়ে শব্দ সঞ্চালন কী ধরনের প্রক্রিয়া?",
+   "options": {
+    "ক": "সমোষ্ণ প্রক্রিয়া",
+    "খ": "রূদ্ধতাপীয় প্রক্রিয়া",
+    "গ": "ধ্রুব আয়তন প্রক্রিয়া",
+    "ঘ": "ধ্রুব চাপ প্রক্রিয়া"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0147",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তাপ গতিবিদ্যার ২য় সূত্রকে প্লাংক কোন দৃষ্টিকোণ থেকে প্রকাশ করেছেন?",
+   "options": {
+    "ক": "হিমায়ক",
+    "খ": "ইঞ্জিন",
+    "গ": "তাপীয় যন্ত্র",
+    "ঘ": "এন্ট্রপি"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0148",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনটি পরম শূন্য তাপমাত্রা?",
+   "options": {
+    "ক": "0°C",
+    "খ": "273K",
+    "গ": "− 273°C",
+    "ঘ": "273°C"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0149",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি কার্নো ইঞ্জিনে যখন 27°C উষ্ণতায় তাপ গ্রাহকে থাকে তখন এর কর্মদক্ষতা 50%। ইঞ্জিনের উৎসের তাপমাত্রা কত?",
+   "options": {
+    "ক": "500 K",
+    "খ": "550 K",
+    "গ": "600 K",
+    "ঘ": "650 K"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0150",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "এক গ্লাস গরম পানিতে একটি ঠান্ডা চামচ ডুবানো হলে কী ঘটে?",
+   "options": {
+    "ক": "চামচের অন্তঃস্থ শক্তি বৃদ্ধি পায়",
+    "খ": "পানির অন্তঃস্থ শক্তি একই থাকে",
+    "গ": "পানির অন্তঃস্থ শক্তি বৃদ্ধি পায়",
+    "ঘ": "চামচের অন্তঃস্থ শক্তি একই থাকে"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0151",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "রুদ্ধতাপীয় প্রক্রিয়ায় নিচের কোনটি স্থির থাকে?",
+   "options": {
+    "ক": "তাপমাত্রা",
+    "খ": "এন্ট্রপি",
+    "গ": "অভ্যন্তরীণ শক্তি",
+    "ঘ": "আয়তন"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0152",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি ফুটবলের অভ্যন্তরে বায়ুর আয়তন 20L এবং চাপ 2atm। বলটি হঠাৎ ফেটে গেল। এর ফলে ফুটবলস্থিত বায়ুর তাপমাত্রা ও আয়তন যথাক্রমে−",
+   "options": {
+    "ক": "কমবে এবং বাড়বে",
+    "খ": "বাড়বে এবং কমবে",
+    "গ": "কমবে এবং কমবে",
+    "ঘ": "বাড়বে এবং বাড়বে"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0153",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "এনট্রপি কোন পরিবর্তনে স্থির থাকে?",
+   "options": {
+    "ক": "সমচাপ",
+    "খ": "রুদ্ধতাপীয়",
+    "গ": "সমআয়তন",
+    "ঘ": "সমোষ্ণ"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0154",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "STP তে কিছু পরিমাণ গ্যাসকে হঠাৎ সংকুচিত করে আয়তন এক-চতুর্থাংশ করা হলে তাপমাত্রা কতগুণ বৃদ্ধি পাবে?",
+   "options": {
+    "ক": "1.74",
+    "খ": "4",
+    "গ": "6.96",
+    "ঘ": "16"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0155",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "500 K ও 100 K তাপমাত্রার মধ্যে কার্যরত একটি কার্নো ইঞ্জিনের দক্ষতা কত?",
+   "options": {
+    "ক": "1.4",
+    "খ": "6",
+    "গ": "0.8",
+    "ঘ": "− 4"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0156",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "গাড়ি চলার সময় টায়ারের ভেতরে কোন ধরনের তাপগতির প্রক্রিয়া ঘটে?",
+   "options": {
+    "ক": "সমোষ্ণ",
+    "খ": "রুদ্ধতাপীয়",
+    "গ": "সমআয়তন",
+    "ঘ": "সমচাপ"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0157",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "গ্যাসের ক্ষেত্রে 'PV' কী নির্দেশ করে?",
+   "options": {
+    "ক": "ক্ষমতা",
+    "খ": "ভরবেগ",
+    "গ": "শক্তি",
+    "ঘ": "জড়তা"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0158",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "এন্ট্রপির মাত্রা কোনটি?",
+   "options": {
+    "ক": "$ML^{2}$ $T^{-2}$ $K^{-1}$",
+    "খ": "$ML^{2}$ $T^{-3}$ $K^{-1}$",
+    "গ": "$ML^{-2}$ $T^{-2}$ $K^{1}$",
+    "ঘ": "$ML^{2}$ $T^{-1}$ $K^{-1}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0159",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তাপগতিবিদ্যার প্রথম সূত্র কোন দুটির মধ্যে সম্পর্ক স্থাপন করে?",
+   "options": {
+    "ক": "তাপ ও ক্ষমতা",
+    "খ": "তাপ ও কাজ",
+    "গ": "তাপ ও গতি",
+    "ঘ": "গতি ও কাজ"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0160",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "0°C তাপমাত্রার 10 কেজি পানিকে 100°C এ নিতে এন্ট্রপির পরিবর্তন কত?",
+   "options": {
+    "ক": "13.11 $kJK^{-1}$",
+    "খ": "12.15 $kJK^{-1}$",
+    "গ": "8.63 $kJK^{-1}$",
+    "ঘ": "4.12 $kJK^{-1}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0161",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কার্নো চক্রের চতুর্থ ধাপে কী ঘটে?",
+   "options": {
+    "ক": "সমোষ্ণ প্রসারণ",
+    "খ": "সমোষ্ণ সংকোচন",
+    "গ": "রুদ্ধতাপীয় সংকোচন",
+    "ঘ": "রুদ্ধতাপীয় প্রসারণ"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0162",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি একটি তাপ ইঞ্জিন তাপ গ্রাহকে কোনো তাপ বর্জন না করে, তবে এর দক্ষতা হবে-",
+   "options": {
+    "ক": "0%",
+    "খ": "50%",
+    "গ": "অসীম",
+    "ঘ": "100%"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0163",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি কোনো গ্যাসের জন্য γ = 1.5 হয়, তবে ঐ গ্যাসের জন্য কোনটি সঠিক?",
+   "options": {
+    "ক": "$C_{p}$ = 5R",
+    "খ": "$C_{p}$ = 3R",
+    "গ": "$C_{v}$ = 5R",
+    "ঘ": "$C_{v}$ = 3R"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0164",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বরফের গলনাঙ্ক এবং পানির ùুটনাঙ্কের মধ্যে একটি কার্নো ইঞ্জিন পরিচালিত হলে এর দক্ষতা কত?",
+   "options": {
+    "ক": "98%",
+    "খ": "62.18%",
+    "গ": "46.28%",
+    "ঘ": "26.81%"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0165",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো সিস্টেমের এনট্রপি নির্দেশ করে-",
+   "options": {
+    "ক": "কঠিন অবস্থা",
+    "খ": "বিশৃঙ্খলা",
+    "গ": "তাপমাত্রা",
+    "ঘ": "অভ্যন্তরীণ শক্তি"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0166",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "এক কেলভিন পানির ত্রৈধবিন্দুর তাপমাত্রার কত অংশ?",
+   "options": {
+    "ক": "$\\frac{1}{273}$",
+    "খ": "$\\frac{1}{273.15}$",
+    "গ": "$\\frac{1}{273.16}$",
+    "ঘ": "− 273"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0167",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটির এনট্রপি সর্বাধিক?",
+   "options": {
+    "ক": "কঠিন",
+    "খ": "তরল",
+    "গ": "প্লাজমা",
+    "ঘ": "গ্যাসীয় পদার্থ"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0168",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি পরীক্ষায় একটি গ্যাসকে 1 atm চাপে 27°C তাপমাত্রায় উত্তপ্ত করা হলো। হঠাৎ আয়তন দ্বিগুণ করা হলে চূড়ান্ত তাপমাত্রা কত হবে? (γ = 1.4)",
+   "options": {
+    "ক": "45.64 K",
+    "খ": "127.36 K",
+    "গ": "227.36 K",
+    "ঘ": "327 K"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0169",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": ")\nএকটি কার্নো ইঞ্জিন 400 K তাপমাত্রার উৎস থেকে 1200 J তাপ গ্রহণ করে এবং সিংকে 600 J তাপ বর্জন করে।\nচূড়ান্ত তাপমাত্রা কত?",
+   "options": {
+    "ক": "200 K",
+    "খ": "300 K",
+    "গ": "800 K",
+    "ঘ": "1800 K"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0170",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ইঞ্জিনটি 60% দক্ষতা সম্পন্ন হতে হলে কত তাপ শোষণ করতে হবে?",
+   "options": {
+    "ক": "900 J",
+    "খ": "1200 J",
+    "গ": "1500 J",
+    "ঘ": "1800 J"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0171",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তাপগতিবিদ্যার কোনো প্রক্রিয়ায় যদি অভ্যন্তরীণ শক্তির বৃদ্ধি ΔU এবং সিস্টেম দ্বারা কৃত কাজ ΔW হয়, তবে নিচের কোনটি সত্য?",
+   "options": {
+    "ক": "ΔU = − ΔW, রুদ্ধতাপীয় প্রক্রিয়ায়",
+    "খ": "ΔU = ΔW, সমোষ্ণ প্রক্রিয়ায়",
+    "গ": "ΔU = ΔW, রুদ্ধতাপীয় প্রক্রিয়ায়",
+    "ঘ": "ΔU = − ΔW, সমোষ্ণ প্রক্রিয়ায়"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0172",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি রুদ্ধতাপীয় প্রক্রিয়ায় গ্যাসের চাপ পরম তাপমাত্রার ঘনফলের সমানুপাতিক দেখা গেল। গ্যাসটির $\\frac{C_{p}}{C_{v}}$ এর অনুপাত কত?",
+   "options": {
+    "ক": "2",
+    "খ": "$\\frac{3}{2}$",
+    "গ": "$\\frac{4}{3}$",
+    "ঘ": "$\\frac{5}{3}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0173",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি কার্নো ইঞ্জিনের দক্ষতা 50%। এর তাপ উৎসের তাপমাত্রা স্থির রাখা হলো। তাপ গ্রাহকের তাপমাত্রা কত কমালে দক্ষতা 60% হবে?",
+   "options": {
+    "ক": "1 K",
+    "খ": "2 K",
+    "গ": "30 K",
+    "ঘ": "83 K"
+   },
+   "answer": "",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0174",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিয়ন (Ne) গ্যাসের ক্ষেত্রে γ-এর মান কত?",
+   "options": {
+    "ক": "1.33",
+    "খ": "1.40",
+    "গ": "1.67",
+    "ঘ": "1.73"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0175",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তাপগতিবিদ্যার কোন সূত্রটি এনথালপি (enthalpy)- এর ধারণা দেয়?",
+   "options": {
+    "ক": "তাপগতিবিদ্যার প্রথম সূত্র",
+    "খ": "তাপগতিবিদ্যিার দ্বিতীয় সূত্র",
+    "গ": "তাপগতিবিদ্যার তৃতীয় সূত্র",
+    "ঘ": "তাপগতিবিদ্যার শূন্যতম সূত্র"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0176",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি কার্নো ইঞ্জিন 600 K তাপমাত্রার উৎস এবং 300 K তাপমাত্রার গ্রাহকের (sink) মধ্যে কাজ করে।\nএই কার্নো ইঞ্জিনের তাপীয় দক্ষতা কত?",
+   "options": {
+    "ক": "25%",
+    "খ": "50%",
+    "গ": "75%",
+    "ঘ": "100%"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0177",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "হিলিয়ামের ক্ষেত্রে $C_{p}$ ও $C_{v}$ এর অনুপাত কত?",
+   "options": {
+    "ক": "7/5",
+    "খ": "5/3",
+    "গ": "8/6",
+    "ঘ": "9/7"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0178",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "15° C তাপমাত্রার কোনো গ্যাসের আয়তন হঠাৎ 4 গুণ করা হলো। চূড়ান্ত তাপমাত্রা কত? [γ = 16.7]",
+   "options": {
+    "ক": "114.3° C",
+    "খ": "− 158.7 K",
+    "গ": "114.333 K",
+    "ঘ": "− 158.7° C"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0179",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তাপ ধারণ ক্ষমতার মাত্রা কোনটি?",
+   "options": {
+    "ক": "$ML^{2}$ $T^{-2}$θ$^{-1}$",
+    "খ": "$ML^{-1}$ $T^{-2}$θ$^{-1}$",
+    "গ": "$MLT^{-2}$θ$^{-1}$",
+    "ঘ": "$MLT^{-2}$θ$^{-2}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0180",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "20gm পানিকে 0°C ও 40° C তাপমাত্রায় উত্তপ্ত করা হলো। এন্ট্রপির পরিবর্তন কত হবে?",
+   "options": {
+    "ক": "24.02 $JK^{-1}$",
+    "খ": "21.59 $JK^{-1}$",
+    "গ": "40.20 $JK^{-1}$",
+    "ঘ": "59.21 $JK^{-1}$"
+   },
+   "answer": "",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0181",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "রূদ্ধতাপীয় পরিবর্তনের সময় আদর্শ গ্যাসের ক্ষেত্রে চাপ ও তাপমাত্রার সম্পর্কগুলো−",
+   "options": {
+    "ক": "PT$\\frac{1 - \\gamma}{\\gamma}$ = ধ্রুবক",
+    "খ": "TP$\\frac{\\gamma}{1 - \\gamma}$ = ধ্রুবক",
+    "গ": "PT$\\frac{\\gamma}{1 - \\gamma}$ = ধ্রুবক",
+    "ঘ": "TP$\\frac{1 - \\gamma}{\\gamma}$ = ধ্রুবক"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0182",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "প্রত্যাগামী প্রক্রিয়া একটি−",
+   "options": {
+    "ক": "স্বতঃùূর্ত প্রক্রিয়া",
+    "খ": "দ্রুত প্রক্রিয়া",
+    "গ": "একমুখী প্রক্রিয়া",
+    "ঘ": "তাপগতীয় প্রক্রিয়া"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0183",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তাপগতিবিদ্যার প্রথম সূত্র নিচের কোন রাশিটির সংরক্ষণশীলতা নির্দেশ করে?",
+   "options": {
+    "ক": "ভর",
+    "খ": "শক্তি",
+    "গ": "চার্জ",
+    "ঘ": "টর্ক"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0184",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "এনট্রপির একক হলো−",
+   "options": {
+    "ক": "$JK^{-1}$",
+    "খ": "$JS^{-1}$",
+    "গ": "JK",
+    "ঘ": "JS"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  }
+ ]
+}

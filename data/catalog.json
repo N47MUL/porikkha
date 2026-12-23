@@ -923,6 +923,24 @@
               "file": "data/questions/hsc/physics-1/ch-10.json"
             }
           ]
+        },
+        {
+          "id": "physics-2",
+          "name": "পদার্থবিজ্ঞান ২য় পত্র",
+          "questionTypes": {"mcq": "বহুনির্বাচনি"},
+          "chapters": [
+            {"id": "ch-01", "name": "তাপগতিবিদ্যা", "file": "data/questions/hsc/physics-2/ch-01.json"},
+            {"id": "ch-02", "name": "স্থির তড়িৎ", "file": "data/questions/hsc/physics-2/ch-02.json"},
+            {"id": "ch-03", "name": "চল তড়িৎ", "file": "data/questions/hsc/physics-2/ch-03.json"},
+            {"id": "ch-04", "name": "তড়িৎ প্রবাহের চৌম্বক ক্রিয়া ও চুম্বকত্ব", "file": "data/questions/hsc/physics-2/ch-04.json"},
+            {"id": "ch-05", "name": "তাড়িতচৌম্বকীয় আবেশ ও পরিবর্তী প্রবাহ", "file": "data/questions/hsc/physics-2/ch-05.json"},
+            {"id": "ch-06", "name": "জ্যামিতিক আলোকবিজ্ঞান", "file": "data/questions/hsc/physics-2/ch-06.json"},
+            {"id": "ch-07", "name": "ভৌত আলোকবিজ্ঞান", "file": "data/questions/hsc/physics-2/ch-07.json"},
+            {"id": "ch-08", "name": "আধুনিক পদার্থবিজ্ঞানের সূচনা", "file": "data/questions/hsc/physics-2/ch-08.json"},
+            {"id": "ch-09", "name": "পরমাণুর মডেল এবং নিউক্লিয়ার পদার্থবিজ্ঞান", "file": "data/questions/hsc/physics-2/ch-09.json"},
+            {"id": "ch-10", "name": "সেমিকন্ডাক্টর ও ইলেকট্রনিক্স", "file": "data/questions/hsc/physics-2/ch-10.json"},
+            {"id": "ch-11", "name": "জ্যোতির্বিজ্ঞান", "file": "data/questions/hsc/physics-2/ch-11.json"}
+          ]
         }
       ]
     }

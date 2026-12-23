@@ -863,6 +863,66 @@
             {"id": "ch-04", "name": "তড়িৎ রসায়ন", "file": "data/questions/hsc/chemistry-2/ch-04.json"},
             {"id": "ch-05", "name": "অর্থনৈতিক রসায়ন", "file": "data/questions/hsc/chemistry-2/ch-05.json"}
           ]
+        },
+        {
+          "id": "physics-1",
+          "name": "পদার্থবিজ্ঞান ১ম পত্র",
+          "questionTypes": {
+            "mcq": "বহুনির্বাচনি",
+            "cq": "সৃজনশীল"
+          },
+          "chapters": [
+            {
+              "id": "ch-01",
+              "name": "ভৌতজগৎ ও পরিমাপ",
+              "file": "data/questions/hsc/physics-1/ch-01.json"
+            },
+            {
+              "id": "ch-02",
+              "name": "ভেক্টর",
+              "file": "data/questions/hsc/physics-1/ch-02.json"
+            },
+            {
+              "id": "ch-03",
+              "name": "গতিবিদ্যা",
+              "file": "data/questions/hsc/physics-1/ch-03.json"
+            },
+            {
+              "id": "ch-04",
+              "name": "নিউটনীয় বলবিদ্যা",
+              "file": "data/questions/hsc/physics-1/ch-04.json"
+            },
+            {
+              "id": "ch-05",
+              "name": "কাজ, শক্তি ও ক্ষমতা",
+              "file": "data/questions/hsc/physics-1/ch-05.json"
+            },
+            {
+              "id": "ch-06",
+              "name": "মহাকর্ষ ও অভিকর্ষ",
+              "file": "data/questions/hsc/physics-1/ch-06.json"
+            },
+            {
+              "id": "ch-07",
+              "name": "পদার্থের গাঠনিক ধর্ম",
+              "file": "data/questions/hsc/physics-1/ch-07.json"
+            },
+            {
+              "id": "ch-08",
+              "name": "পর্যাবৃত্ত গতি",
+              "file": "data/questions/hsc/physics-1/ch-08.json"
+            },
+            {
+              "id": "ch-09",
+              "name": "তরঙ্গ",
+              "file": "data/questions/hsc/physics-1/ch-09.json"
+            },
+            {
+              "id": "ch-10",
+              "name": "আদর্শ গ্যাস ও গ্যাসের গতিতত্ত্ব",
+              "file": "data/questions/hsc/physics-1/ch-10.json"
+            }
+          ]
         }
       ]
     }

@@ -25,7 +25,7 @@
     if (r.kind === 'mcq') {
       const keys = P.optionKeys(q), long = keys.some((k) => String(q.options[k]).length > 30);
       h += `<div class="p-opts ${long ? 'one' : ''}">${keys.map((k) => `<div>(${P.esc(k)}) ${P.math(q.options[k])}</div>`).join('')}</div>`;
-      if (key) h += `<div class="p-ans"><b>${P.T('উত্তর', 'Answer')}:</b> (${P.esc(q.answer || '—')})${q.explanation ? ' — ' + P.math(q.explanation) : ''}</div>`;
+      if (key) h += `<div class="p-ans"><b>${P.T('উত্তর', 'Answer')}:</b> ${q.answer ? `(${P.esc(q.answer)})` : P.T('উত্তর নেই', 'No answer')}${q.explanation ? ' — ' + P.math(q.explanation) : ''}</div>`;
     } else if (key) h += keyBlock(q);
     return h + '</div>';
   }

@@ -228,15 +228,15 @@
     if (kind === 'mcq') {
       body = `<div class="q-stem-bold" style="margin:6px 0 10px">${P.blockHTML(q)}</div>` +
         `<div class="prac-opts">${P.optionKeys(q).map((k) => `<div class="opt prac-opt ${showAllAns && k === q.answer ? 'right' : ''}" data-ans="${k === q.answer ? '1' : '0'}"><span class="k">(${P.esc(k)})</span><span>${P.math(q.options[k])}${k === q.answer ? `<span class="prac-tick ${openCls}"> ✔</span>` : ''}</span></div>`).join('')}</div>`;
-      ansHTML = `<div class="notice good prac-ans ${openCls}"><b>${P.T('সঠিক উত্তর', 'Correct Answer')}:</b> (${P.esc(q.answer || '—')})${q.explanation ? `<br><b>${P.T('ব্যাখ্যা', 'Explanation')}:</b> ${formatCleanText(q.explanation)}` : ''}</div>`;
+      ansHTML = `<div class="notice good prac-ans ${openCls}"><b>${P.T('সঠিক উত্তর', 'Correct Answer')}:</b> ${q.answer ? `(${P.esc(q.answer)})` : P.T('উত্তর নেই', 'No answer')}${q.explanation ? `<br><b>${P.T('ব্যাখ্যা', 'Explanation')}:</b> ${formatCleanText(q.explanation)}` : ''}</div>`;
     } else if (kind === 'cq') {
       body = `<div class="stim q-passage">${P.blockHTML(q.stimulus)}</div>` +
         (q.parts || []).map((p) => `<div class="q-cq-part"><b class="q-part-lbl">${P.esc(p.label)}.</b><div class="q-part-txt">${P.blockHTML(p)}</div></div>`).join('');
       const partsAns = (q.parts || []).map((p) => p.modelAnswer ? `<div style="margin:6px 0"><b>${P.esc(p.label)}.</b> ${formatCleanText(p.modelAnswer)}${P.answerTablesHTML(p)}</div>` : '').join('');
-      ansHTML = `<div class="notice good prac-ans ${openCls}"><b>${P.T('আদর্শ উত্তর', 'Model Answer')}:</b>${partsAns || ' ' + P.T('দেওয়া নেই', 'Not provided')}</div>`;
+      ansHTML = `<div class="notice good prac-ans ${openCls}"><b>${P.T('আদর্শ উত্তর', 'Model Answer')}:</b>${partsAns || ' ' + P.T('উত্তর নেই', 'No answer')}</div>`;
     } else {
       body = `<div class="q-passage-wrap">${formatRichBlock(q)}</div>`;
-      ansHTML = `<div class="notice good prac-ans ${openCls}"><b>${P.T('আদর্শ উত্তর', 'Model Answer')}:</b><br>${q.modelAnswer ? formatCleanText(q.modelAnswer) : P.T('দেওয়া নেই', 'Not provided')}</div>`;
+      ansHTML = `<div class="notice good prac-ans ${openCls}"><b>${P.T('আদর্শ উত্তর', 'Model Answer')}:</b><br>${q.modelAnswer ? formatCleanText(q.modelAnswer) : P.T('উত্তর নেই', 'No answer')}</div>`;
     }
 
     return `<article class="card prac-card">

@@ -81,7 +81,7 @@
           const opt = (k) => `(${k}) ${P.plain(q.options[k])}`;
           if (long) ks.forEach((k) => out.push(P_([run(opt(k))], { indent: { left: 700 }, spacing: { after: 20 } })));
           else for (let i = 0; i < ks.length; i += 2) out.push(P_([run(opt(ks[i])), ...(ks[i + 1] ? [run('\t' + opt(ks[i + 1]))] : [])], { indent: { left: 700 }, tabStops: [{ type: D.TabStopType.LEFT, position: 5200 }], spacing: { after: 20 } }));
-          if (key) out.push(P_([run(P.T('উত্তর: ', 'Answer: '), { bold: true }), run(`(${q.answer || '—'})`), ...(q.explanation ? [run(' — '), ...lines(q.explanation)] : [])], { indent: { left: 700 } }));
+          if (key) out.push(P_([run(P.T('উত্তর: ', 'Answer: '), { bold: true }), run(q.answer ? `(${q.answer})` : P.T('উত্তর নেই', 'No answer')), ...(q.explanation ? [run(' — '), ...lines(q.explanation)] : [])], { indent: { left: 700 } }));
         } else if (key) ansBlock(q, 700);
       }
     }

@@ -1,0 +1,7253 @@
+{
+ "chapter": "ch-05",
+ "questions": [
+  {
+   "id": "hsc-phy1-05-mcq-0001",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বলের দ্বারা কাজ হবে যদি-\ni. বলের প্রয়োগবিন্দু বলের ক্রিয়া অভিমুখে সরে যায়\nii. বলের দিকে সরণের ধনাত্মক উপাংশ থাকে\niii. ধনাত্মক মানের কাজ পাওয়া যায়\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0002",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি 1 জুল কাজের সমতুল্য?",
+   "options": {
+    "ক": "10$^{7}$ আর্গ",
+    "খ": "1.6 × 10$^{-19}$ ইলেকট্রন ভোল্ট",
+    "গ": "980 নিউটন মিটার",
+    "ঘ": "1 ডাইন মিটার"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0003",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কিলোওয়াট-ঘণ্টা নিচের কোন রাশির একক?",
+   "options": {
+    "ক": "ক্ষমতা",
+    "খ": "শক্তি",
+    "গ": "বল",
+    "ঘ": "বলের ঘাত"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0001",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি কুয়া থেকে পাম্পের সাহায্যে প্রতি মিনিটে 600 kg পানি 40 m গড় উচ্চতায় উঠানো হয়। পাম্পটির দক্ষতা 70% এবং অভিকর্ষজ ত্বরণ 9.8 ms$^{-2}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0001-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "কাজ শক্তি উপপাদ্যটি লেখো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0001-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ক্রিয়া বল ও প্রতিক্রিয়া বল পরস্পরকে প্রশমিত করে না– ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0001-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "পাম্প কর্তৃক কৃতকাজ হিসেব করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0001-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "পাম্পটির দক্ষতা 50% হলে কার্যকর ক্ষমতার কীরূপ পরিবর্তন হবে? গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0004",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বস্তুর উপর (5$\\hat{i}$ − 3$\\hat{j}$ − 2$\\hat{k}$)N বল প্রয়োগ করায় 7 sec সময় পর বেগ (3$\\hat{i}$ + 2$\\hat{j}$ + $\\hat{k}$)ms$^{-1}$ হলে বস্তুটির ক্ষমতা কত?",
+   "options": {
+    "ক": "1W",
+    "খ": "3.31W",
+    "গ": "7.0W",
+    "ঘ": "23.19W"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0005",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো যন্ত্রের কার্যকর শক্তি E, মোট প্রদত্ত শক্তি E′ এবং শক্তির অপচয় E$_{1}$ হলে নিচের কোনটি সঠিক নয়?",
+   "options": {
+    "ক": "যখন E = E′ তখন কর্মদক্ষতা η = 100%",
+    "খ": "যখন E$_{1}$ = 0 তখন কর্মদক্ষতা η = 100%",
+    "গ": "যখন E′ = E$_{1}$ তখন কর্মদক্ষতা η = 0%",
+    "ঘ": "যখন E′ = E$_{1}$ তখন কর্মদক্ষতা η = 100%"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0006",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "10 W ক্ষমতা বলতে বোঝায়–",
+   "options": {
+    "ক": "1 s এ কৃতকাজ 10 J",
+    "খ": "2 s এ কৃতকাজ 5 J",
+    "গ": "5 s এ কৃতকাজ 2 J",
+    "ঘ": "10 s এ কৃতকাজ 1 J"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0007",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "10 gm ভরের একটি বস্তু সরল দোলন গতিতে আছে। এর দোলনকাল 2s, বিস্তার 10 cm\n2 cm সরণে গতিশক্তি বিভব শক্তির কতগুণ?",
+   "options": {
+    "ক": "0.42 গুণ",
+    "খ": "2.4 গুণ",
+    "গ": "4.2 গুণ",
+    "ঘ": "24 গুণ"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0002",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি পানিপূর্ণ কুয়ার গভীরতা 10 m এবং ব্যাস 1.5 m। একটি পাম্প 25 মিনিটে কুয়াটিকে পানিশূন্য করতে পারে কিন্তু এক-তৃতীয়াংশ পানি উত্তোলন করার পর পাম্পটি নষ্ট হয়ে যায়। পরবর্তীতে 0.82 h.p কার্যকর ক্ষমতার ২য় একটি পাম্প দ্বারা বাকি পানি উত্তোলন করা হয়। [পানির ঘনত্ব ρ = 10$^{3}$ kgm$^{-3}$ এবং অভিকর্ষীয় ত্বরণ g = 9.8 ms$^{-2}$]",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0002-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ভেক্টর ও সমাকলন ব্যবহারে কাজের সংজ্ঞা দাও।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0002-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কোনো যন্ত্রের কর্মদক্ষতা 100% হতে পারে কিনা ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0002-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "১ম পাম্পটির কার্যকর ক্ষমতা কত অশ্বক্ষমতা? নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0002-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের কুয়াটির ১ম এক-তৃতীয়াংশ এবং ৩য় এক-তৃতীয়াংশ যথাক্রমে ১ম এবং ২য় পাম্প দ্বারা পানি শূন্য করতে প্রয়োজনীয় সময় এক-না ভিন্ন হবে? গাণিতিকভাবে বিশ্লেষণের মাধ্যমে যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0008",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি ইঞ্জিন 10$^{5 }$kg ভরের বস্তুকে ভূমির সাথে 65° কোণে 72 kmh$^{-1}$ বেগে টেনে নিয়ে যাচ্ছে। ঘর্ষণজনিত বাধা 10$^{3 }$kg তে 20 N; [g = 9.8 ms$^{-2}$]।\nইঞ্জিনের ক্ষমতা কত?",
+   "options": {
+    "ক": "2.65 × 10$^{4}$ HP",
+    "খ": "2.51 × 10$^{4}$ HP",
+    "গ": "2.38 × 10$^{4}$ HP",
+    "ঘ": "2.25 × 10$^{4}$ HP"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0009",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বল ও সরণের মধ্যবর্তী কোণ কত হলে কাজের পরিমাণ সর্বাধিক হবে?",
+   "options": {
+    "ক": "0°",
+    "খ": "45°",
+    "গ": "60°",
+    "ঘ": "90°"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0010",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বলের বিরুদ্ধে কাজ সম্পন্ন হয় যখন বল ও সরণের মধ্যবর্তী কোণ θ এর মান–",
+   "options": {
+    "ক": "0° < θ < 90°",
+    "খ": "0° < θ < 90°",
+    "গ": "90° < θ < 180°",
+    "ঘ": "90° < θ < 180°"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0011",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বস্তুর ভর ও বেগ উভয়ই 4 গুণ বৃদ্ধি পেলে এর গতিশক্তি কতগুণ বৃদ্ধি পাবে?",
+   "options": {
+    "ক": "64",
+    "খ": "32",
+    "গ": "16",
+    "ঘ": "4"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0003",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "ভূগর্ভস্থ একটি পানিপূণ চৌবাচ্চার দৈর্ঘ্য, প্রস্থ ও উচ্চতা যথক্রমে 10 m, 8 m ও 6 m। চৌবাচ্চাটিকে পানিশূন্য করার জন্য 3730 Watt-এর একটি পাম্প যুক্ত করা হলো। এক-তৃতীয়াংশ পানি তোলার পর পাম্পটি নষ্ট হলে বাকি পানি তোলার জন্য তিনগুণ ক্ষমতাসম্পন্ন অন্য একটি পাম্প যুক্ত করা হলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0003-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "স্প্রিং ধ্রুবকের সংজ্ঞা দাও।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0003-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "অভিকর্ষীয় বল সংরক্ষণশীল বল –ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0003-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "১ম পাম্প দ্বারা সম্পাদিত কাজের পরিমাণ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0003-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দ্বিতীয় পাম্প দ্বারা অবশিষ্ট পানি তুলতে পূর্বের সময়ের চেয়ে কম সময় লেগেছিল কিনা গাণিতিকভাবে বিশ্লেষণ করে মতামত ব্যক্ত করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0012",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "স্প্রিংকে প্রসারিত করলে এর মধ্যে কোন ধরনের শক্তি সঞ্চিত হয়?",
+   "options": {
+    "ক": "তাপশক্তি",
+    "খ": "গতিশক্তি",
+    "গ": "বিভবশক্তি",
+    "ঘ": "রাসায়নিক শক্তি"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0013",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি কুয়া থেকে ইঞ্জিনের সাহায্যে প্রতি ঘণ্টায় 25 × 10$^{6}$ kg পানি 50 m উচ্চতায় উঠানো হয়। 70% ক্ষমতা ক্ষয় হলে এর অশ্বক্ষমতা কত হবে?",
+   "options": {
+    "ক": "6251 HP",
+    "খ": "3649 HP",
+    "গ": "1.5 × 10$^{4}$ HP",
+    "ঘ": "4.8 × 10$^{6}$ HP"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0014",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "50 kg ভরের একটি বস্তু 150 m উঁচু দালানের ছাদে উঠানো হলে–\ni. বস্তুটির ওজন 490 N\nii. কৃতকাজ হবে 7.35 × 10$^{4}$ J\niii. বলের বিরুদ্ধে কাজ হবে\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0015",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ক্ষমতা এর ক্ষেত্রে−\ni. $\\frac{dw}{dt}$ ii. Fv\niii. $\\frac{mgh}{t}$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0016",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "90 Nm$^{-1}$ বল ধ্রুবকের স্পিংকে 4 cm সংকুচিত করলে কৃতকাজ কত হবে?",
+   "options": {
+    "ক": "0.072J",
+    "খ": "0.078J",
+    "গ": "0.82J",
+    "ঘ": "0.086J"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0017",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "স্প্রিং বল দ্বারা কৃতকাজ−\ni. সরণের সমাণুপাতিক\nii. সরণের বর্গের সমাণুপাতিক\niii. সরণের ব্যস্তাণুপাতিক\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i",
+    "খ": "i ও ii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0018",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনটি ঘূর্ণায়মান বস্তুর গতিশক্তি?",
+   "options": {
+    "ক": "K.E = $\\frac{1}{2}$ Iω",
+    "খ": "K.E = $\\frac{1}{2}$ iω$^{2}$",
+    "গ": "K.E = Iω$^{2}$",
+    "ঘ": "K.E = $\\frac{1}{2}$ I"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0004",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি ইঞ্জিন 1200 kg ভরের একটি গাড়িকে অনুভূমিকের সাথে 1.13° কোণে ঢালু ঘর্ষণবিহীন পথে 72 kmh$^{-1}$ ধ্রুব বেগে 5 m উপরে তুলতে পারে। ধরি, g = 9.8 ms$^{-2}$। এক ব্যক্তি উক্ত ইঞ্জিনটির সাহায্যে 100 m গভীর একটি কুয়া থেকে 5 মিনিটে 1000 kg পানি তোলার কাজে ব্যবহার করতে চাইলেন।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0004-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "পৃথিবীর আহ্নিক গতি কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0004-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "অসম ভরের দুটি বস্তুর ভরবেগ সমান হলে গতিশক্তিও সমান হবে কি? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0004-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "গাড়িটি তুলতে ইঞ্জিনটির কৃতকাজ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0004-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ঐ ব্যক্তি পানি তুলতে সক্ষম হয়েছিলেন কি-না? গাণিতিকভাবে বিশ্লেষণ করে মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0019",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনটি ঘূর্ণায়মান বস্তুর গতিশক্তি?",
+   "options": {
+    "ক": "$\\frac{1}{2}$ Mω$^{2}$",
+    "খ": "$\\frac{1}{2}$ Mv$^{2}$",
+    "গ": "$\\frac{1}{2}$ Iv$^{2}$",
+    "ঘ": "$\\frac{1}{2}$ Iω$^{2}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0005",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি পানির ট্যাংকের গভীরতা 20m এবং ব্যাস 4m। ট্যাংকটিকে পানিশূন্য করার জন্য একটি পাম্প লাগানো হলো। পাম্পটি চালু করার 10 মিনিট পর ট্যাংকের এক চতুর্থাংশে খালি করে পাম্পটি নষ্ট হয়ে গেলো। পরে অন্য আরেকটি পাম্প দ্বারা ট্যাংকের বাকি পানি শূন্য করা হলো।\n[পানির ঘনত্ব 1000 kg m$^{-3}$]",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0005-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "কর্ম দক্ষতা কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0005-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "স্প্রিং দ্বারা কৃত কাজ ঋণাত্মক হয় কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0005-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "প্রথম পাম্পটির ক্ষমতা নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0005-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের দ্বিতীয় পাম্পটি যদি বাকি ট্যাংকের পানি 20 মিনিটে শূন্য করতে পারে তাহলে উভয় পাম্পের মধ্যে কোনটির অশ্বক্ষমতা বেশি গাণিতিকভাবে যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0020",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "100 gm ভর ও 1 cm পুরুত্বের একটি মিটার স্কেল খাড়া অবস্থা হতে ভূমিতে পড়ে গেলো। [g = 9.8 ms$^{-2}$]\nঅভিকর্ষজ বল দ্বারা কৃতকাজ কত J?",
+   "options": {
+    "ক": "0.4851",
+    "খ": "0.9751",
+    "গ": "0.4900",
+    "ঘ": "0.9800"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0021",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বস্তুকণাকে সুতায় বেঁধে বৃত্তাকার পথে ঘুরালে কাজের পরিমাণ হবে–",
+   "options": {
+    "ক": "ঋণাত্মক",
+    "খ": "শূন্য",
+    "গ": "ধনাত্মক",
+    "ঘ": "অসীম"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0006",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "ঘর্ষণহীন অনুভূমিক তলের উপর একটি দৃঢ় অবস্থান থেকে একটি স্প্রিং এর এক প্রান্ত আটকিয়ে অপর প্রান্তে বল প্রয়োগ করে 5cm সংকুচিত করে ছেড়ে দেয়া হলো। এতে স্প্রিংটি আদি অবস্থায় ফিরে আসল।\n[স্প্রিং ধ্রুবক K = 120 Nm$^{-1}$]",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0006-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "সংরক্ষনশীল বল কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0006-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "বল ও সরণ শূন্য না হলেও কাজ শূন্য হতে পারে কি? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0006-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "স্প্রিংটি 2.5 cm প্রসারিত করলে এতে সঞ্চিত বিভব শক্তি নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0006-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে স্প্রিং বলটি কি সংরক্ষণশীল বল? গাণিতিকভাবে ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0022",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "40N বল কোনো স্প্রিংকে টেনে 10m বৃদ্ধি করে। স্প্রিংকে 500 cm প্রসারিত করতে কৃত কাজের মান কত হবে?",
+   "options": {
+    "ক": "1J",
+    "খ": "5J",
+    "গ": "10J",
+    "ঘ": "50J"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0023",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বলের দ্বারা কাজের উদাহরণ :\ni. কোনো বস্তুকে উপর থেকে নিচে ফেলে দেওয়া হলে\nii. ভূ-পৃষ্ঠ হতে একটি বস্তুকে উপরে উঠিয়ে পুনরায় পূর্বের স্থানে রাখলে\niii. চলন্ত একটি ফুটবলে বল প্রয়োগের ফলে ফুটবলটি বলের ক্রিয়ার দিকে সরে যায়\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0024",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "এক ব্যক্তি একটি ব্লককে অনুভূমিক তল বরাবর 49N মানের বল প্রয়োগে 2m সরণ ঘটায়। ঐ ব্যক্তি কর্তৃক কৃতকাজের পরিমাণ কত হবে?\n[এখানে, g = 9.8 m/s$^{2}$]",
+   "options": {
+    "ক": "96.8 J",
+    "খ": "−96.8 J",
+    "গ": "−98 J",
+    "ঘ": "98 J"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0007",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A ও B দুটি পানিপূর্ণ কুয়া যাদের গভীরতা যথাক্রমে 12m ও 10m এবং ব্যাস যথাক্রমে 1.8m ও 2m। X ও Y দুটি পাম্প যাদের কর্মদক্ষতা যথাক্রমে ৭০% ও ৬০%। X পাম্পটি A কুয়াকে ২৪ মিনিটে পানিশূন্য করতে পারে । Y পাম্পের ক্ষমতা 2.4 H.P।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0007-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "গতিশক্তি কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0007-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "শূন্য কাজ ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0007-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "X পাম্পটির ক্ষমতা নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0007-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ঢ ও ণ পাম্প দ্বারা ই কুয়াকে একই সময়ে পানিশূন্য করা যাবে কি-না? গাণিতিক বিশ্লেষণপূর্বক মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0025",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "50 kg ভরের বোঝা মাথায় নিয়ে 50 kg ভরের এক ব্যক্তি খাড়া দেয়ালের সাথে 60° কোণে 4 মিটার দীর্ঘ মই বেয়ে নিচে নামলে কাজের পরিমাণ−",
+   "options": {
+    "ক": "3920J",
+    "খ": "1960J",
+    "গ": "200J",
+    "ঘ": "100J"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0026",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "স্থিতিস্থাপক বলের বিরুদ্ধে সরণের মান দ্বিগুণ করলে কৃতকাজ বৃদ্ধি পাবে−",
+   "options": {
+    "ক": "50%",
+    "খ": "100%",
+    "গ": "200%",
+    "ঘ": "300%"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0008",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "পানিপূর্ণ একটি চৌবাচ্চার ব্যাসার্ধ 2 মিটার ও উচ্চতা 20 মিটার। চৌবাচ্চাটির অর্ধেক পানিশূন্য করতে 75% কর্মদক্ষতা সম্পন্ন একটি পাম্পের 20 মিটার সময় লাগে।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0008-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "টর্ক কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0008-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সংরক্ষনশীল বল বস্তুর গতিপথের উপর নির্ভর করে না− ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0008-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "পাম্পটির ক্ষমতা H.P এককে কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0008-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "চৌবাচ্চার বাকি অর্ধেক পানি নিষ্কাশন করতে পাম্পটির একই সময় লাগবে কি-না গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0027",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সর্বোচ্চ কাজের জন্য প্রযুক্ত বল ও সরণের মধ্যবর্তী কোন কত?",
+   "options": {
+    "ক": "180°",
+    "খ": "90°",
+    "গ": "45°",
+    "ঘ": "0°"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0028",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সমআয়তনের একটি পিতলের গোলক ও একটি টেনিস বলের ভরবেগ সমান হলে–\ni. টেনিস বলের গতিশক্তি বেশি\nii. পিতলের গোলকের গতিশক্তি বেশি\niii. উভয়ের গতিশক্তি সমান\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0029",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ভূমিতে অনুভূমিকভাবে থাকা 2 kg ভরের এবং 104 cm দৈর্ঘ্য, 4 cm প্রস্থ ও 4 cm পুরুত্বের আয়তাকার দণ্ডকে উলম্ব অবস্থায় আনতে কী পরিমাণ কাজ সম্পাদিত হবে?",
+   "options": {
+    "ক": "9.41 J",
+    "খ": "9.8 J",
+    "গ": "10.19 J",
+    "ঘ": "20.38 J"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0030",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "k স্প্রিং ধ্রুবকবিশিষ্ট একটি স্প্রিং এর মুক্ত প্রান্তের x পরিমাণ সরণ ঘটালে সঞ্চিত বিভব শক্তির পরিমাণ কত?",
+   "options": {
+    "ক": "U = $\\frac{1}{2}$ kx",
+    "খ": "U = kx",
+    "গ": "U = $\\frac{1}{2}$ kx$^{2}$",
+    "ঘ": "U = kx$^{2}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0031",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বল ও সরণের মধ্যবর্তী কোণ α হলে ধনাত্মক কাজের শর্ত কোনটি?",
+   "options": {
+    "ক": "0° ≤ α < 90°",
+    "খ": "0° < α < 90°",
+    "গ": "0° ≤ α ≤ 180°",
+    "ঘ": "0° < α ≤ 180°"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0032",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "স্প্রিং এর বল ধ্রুবকের একক কোনটি?",
+   "options": {
+    "ক": "Nm$^{-2}$",
+    "খ": "Nm$^{-1}$",
+    "গ": "Nm",
+    "ঘ": "Nm$^{2}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0009",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "উপরের চিত্রে একটি বস্তু স্থির অবস্থা থেকে হেলানো তল বরারব নিচের দিকে পড়ছে। P, Q এবং R এর উচ্চতা যথাক্রমে 50 m, 20m এবং 10m.",
+    "images": [
+     "data/media/hsc-phy1/01-image56.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0009-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "এক জুল কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0009-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "স্প্রিং ধ্রুবক 2200 Nm$^{-1}$ বলতে কী বুঝায়? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0009-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "P বিন্দুতে বিভবশক্তি নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0009-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "Q বিন্দু ও R বিন্দুতে উদ্দীপকের বস্তুটির মোট শক্তির অনুপাত 1 অপেক্ষা বেশি হবে কি-না? গাণিতকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0010",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রের গাড়িটির ভর 3000 kg এবং ক্ষমতা 152.18 kW, [g = 9.8 ms$^{-2}$]",
+    "images": [
+     "data/media/hsc-phy1/01-image68.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0010-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "অশ্ব ক্ষমতা কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0010-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "প্রদত্ত শক্তি ও কার্যকর শক্তির ব্যবধান বেশি হলে যন্ত্রের দক্ষতা কম হবে- ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0010-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "গাড়িটি A হতে B তে যেতে কৃত কাজের পরিমাণ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0010-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "“AB রাস্তা বরাবর গাড়িটির বেগ 72 kmh$^{-1}$ সীমা অতিক্রম করা সম্ভব নয়” − গাণিতিকভাবে উক্তিটির সত্যতা যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0033",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "অসংরক্ষণশীল বলের উদাহরণ কোনটি?",
+   "options": {
+    "ক": "অভিকর্ষ বল",
+    "খ": "বৈদু্যতিক বল",
+    "গ": "চৌম্বক বল",
+    "ঘ": "ঘর্ষণ বল"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0034",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বস্তুর উপর F = (5x$^{2}$ − x + 1) N মানের একটি পরিবর্তী X-অক্ষ বরাবর গতিশীল। যদি বস্তুটির x = 0 m হতে x = 3 m পর্যন্ত সরণ ঘটে তবে কৃতকাজ কত?",
+   "options": {
+    "ক": "43.5 J",
+    "খ": "43 J",
+    "গ": "42 J",
+    "ঘ": "40.5 J"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0011",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "W$_{1}$ ও W$_{2}$ দুটি পানিপুর্ণ কুয়া যাদের গভীরতা যথাক্রমে 12 m ও 10 m এবং ব্যাস যথাক্রমে 1.8m ও 2m। X$_{1}$ ও X$_{2}$ দুটি পাম্প যাদের কর্মদক্ষতা যথাক্রমে 75% ও 65%। X$_{1}$ পাম্পটি W$_{1}$ কুয়াকে 24 মিনিটে পানিশূন্য করতে পারে। X$_{2}$ পাম্পের ক্ষমতা 2.5 H.P.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0011-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "পরিবর্তনশীল বল কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0011-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "মহাকর্ষ বল সংরক্ষণশীল বল—ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0011-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "X$_{1}$ পাম্পটির ক্ষমতা নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0011-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "X$_{1}$ ও X$_{2}$ পাম্প দ্বারা W$_{2}$ কুয়াকে একই সময়ে পানিশূন্য করা যাবে কিনা– গাণিতিকভাবে মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0035",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি পাম্পের কার্যকর ক্ষমতা 3kW এবং কর্মদক্ষতা 75% হলে পাম্পটির প্রকৃত ক্ষমতা কত?",
+   "options": {
+    "ক": "4 kW",
+    "খ": "3 kW",
+    "গ": "2.25 kW",
+    "ঘ": "1.25 kW"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0036",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সংরক্ষণশীল বলের ক্রিয়ার ক্ষেত্রে নিচের কোনটি সঠিক নয়?",
+   "options": {
+    "ক": "পূর্ণচক্রে কাজের পরিমাণ শূন্য হয়",
+    "খ": "কৃতকাজ গতিপথের উপর নির্ভরশীল",
+    "গ": "সম্পাদিত কাজ পুনরুদ্ধার করা সম্ভব",
+    "ঘ": "যান্ত্রিক শক্তির নিত্যতা বজায় থাকে"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0012",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "400 kg ভরের একটি গাড়ি 60 kmh$^{-1}$ সমবেগে 10° কোণে নততল বরাবর উপরে উঠে। [ঘর্ষণ গুণাঙ্ক μ এর মান 0.3 এবং g এর মান 9.8 ms$^{-2}$]",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0012-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ডাইভারজেন্স কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0012-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "একটি স্প্রিং-কে খণ্ডিত করলে এর ধ্রুবক পরিবর্তন হবে কি? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0012-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "গাড়ির উপর ক্রিয়াশীল বিরুদ্ধ বলের মান নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0012-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "গাড়ির ইঞ্জিনের ক্ষমতা কত হলে গাড়িটি সমবেগে না চলে বরং ত্বরণ প্রাপ্ত হবে? গাণিতিক বিশ্লেষণ দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0037",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "100 Nm$^{-1}$ স্প্রিং-ধ্রুবকবিশিষ্ট একটি স্প্রিংকে সমান দু’ভাগে কাটা হলো। প্রতিটি খণ্ডের স্প্রিং ধ্রুবক হলো–",
+   "options": {
+    "ক": "50 Nm$^{-1}$",
+    "খ": "100 Nm$^{-1}$",
+    "গ": "200 Nm$^{-1}$",
+    "ঘ": "10$^{4}$ Nm$^{-1}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0038",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ক্ষমতার একক হলো–\ni. Js$^{-1}$\nii. Watt\niii. erg s$^{-1}$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0039",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি ক্রেন 100 kg ভরের একটি ব্লককে 0.1 ms$^{-1}$ ধ্রুববেগে উপরে তুলছে। ক্রেনটির ক্ষমতা–",
+   "options": {
+    "ক": "9.8 watt",
+    "খ": "98 watt",
+    "গ": "980 watt",
+    "ঘ": "9800 watt"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0013",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি স্প্রিং এর উপর 10 N বল প্রয়োগ করায় এটি 4 cm প্রসারিত হলো। স্প্রিংটিকে প্রথমে 6 cm এবং পরে আরো 6 cm প্রসারিত করা হলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0013-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "সংরক্ষণশীল বল কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0013-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "‘শূন্য কাজ’ প্রযুক্ত বলের দিকের উপর নির্ভর করে− ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0013-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "স্প্রিংটির স্প্রিং ধ্রুবক নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0013-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রথম ও দ্বিতীয় ক্ষেত্রে সমান প্রসারণের জন্য কাজের পরিমাণ সমান হবে কী? গাণিতিক ব্যাখ্যার মাধ্যমে তোমার মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0040",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি 1.5 m দীর্ঘ ও 2 kg ভরের রডকে আনুভূমিক হতে উল্লম্ব অবস্থায় নিতে কাজের পরিমাণ কত?",
+   "options": {
+    "ক": "0 J",
+    "খ": "14 J",
+    "গ": "29 J",
+    "ঘ": "44 J"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0041",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "এক অশ্ব ক্ষমতা কত ওয়াটের সমান?",
+   "options": {
+    "ক": "746",
+    "খ": "550",
+    "গ": "946",
+    "ঘ": "750"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0014",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "20 kg ভরের একটি বস্তুকে চিত্রানুযায়ী A বিন্দু থেকে B বিন্দুতে উঠানো হলো। একই ভরের অপর একটি বস্তুকে C থেকে B বিন্দুতে নেয়া হলো।",
+    "images": [
+     "data/media/hsc-phy1/01-image96.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0014-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "সংরক্ষণশীল বল কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0014-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সরণ বনাম গতিশক্তির লেখচিত্রের ঢালটি বল নির্দেশ করে– ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0014-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "প্রথম ক্ষেত্রে কাজের পরিমাণ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0014-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রথম ও দ্বিতীয় কোন ক্ষেত্রে বস্তুটিকে নিয়ে যাওয়া সহজ হয়েছে? গাণিতিকভাবে দেখাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0042",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোন স্প্রিংকে 10 N বল দ্বারা টেনে 5 cm প্রসারিত করা হলে, স্প্রিং ধ্রুবক কত হবে?",
+   "options": {
+    "ক": "0.005 Nm$^{-1}$",
+    "খ": "0.5 Nm$^{-1}$",
+    "গ": "2 Nm$^{-1}$",
+    "ঘ": "200 Nm$^{-1}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0043",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কাজের মান শূন্য হবে, যদি–\ni. সরণ না ঘটলে\nii. বলের বিপরীতে সরণ হলে\niii. যখন sinθ = 1 হয়\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0044",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের জোড়াগুলোর মধ্যে কোনটির মাত্রা একই?",
+   "options": {
+    "ক": "কাজ ও ক্ষমতা",
+    "খ": "কাজ ও শক্তি",
+    "গ": "বল ও কাজ",
+    "ঘ": "বল ও টর্ক"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0045",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সংরক্ষণশীল বলের ক্ষেত্রে–\ni. পূর্ণচক্রে মোট কাজ শূন্য নয়\nii. গতিপথের ওপর নির্ভর করে না\niii. প্রকৃষ্ট উদাহরণ আদর্শ স্প্রিং বল\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0015",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি স্প্রিং এর উপর 10 N বল প্রয়োগ করায় এটি 4 cm প্রসারিত হয় স্প্রিংটিকে প্রথমে 6 cm এবং পরবর্তীতে আরো 6 cm প্রসারিত করা হলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0015-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "কর্মদক্ষতা কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0015-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কেন্দ্রমুখী বল দ্বারা কৃত কাজ শূন্য হয়– ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0015-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "স্প্রিংটির স্প্রিং ধ্রুবক নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0015-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রথম ও দ্বিতীয় ক্ষেত্রে সমান প্রসারণের জন্য কাজের পরিমাণ সমান হবে কি? গাণিতিকভাবে ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0046",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বস্তুটি AC পথ বরাবর 4 ms$^{-1}$ সুষম দ্রুতিতে গতিশীল রয়েছে।\nC বিন্দুতে পৌঁছতে কৃতকাজের পরিমাণ হলো–",
+   "options": {
+    "ক": "80 Joule",
+    "খ": "98 Joule",
+    "গ": "169.74 Joule",
+    "ঘ": "196 Joule"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/01-image101.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0047",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বস্তুটি AC পথ বরাবর 4 ms$^{-1}$ সুষম দ্রুতিতে গতিশীল রয়েছে।\nযদি কোণের মান 60° করা হয় তবে–\ni. A বিন্দুতে মোট শক্তি 169.74 Joule\nii. C বিন্দুতে গতিশক্তি 169.74 Joule\niii. গতিশীল বস্তুটি শক্তির নিত্যতার সূত্র মেনে চলে না\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/01-image101.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0048",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ক্ষমতার একক ওয়াট ও অশ্ব ক্ষমতা (H.P.) এর মধ্যে সম্পর্ক–",
+   "options": {
+    "ক": "1 H.P. = 467 watt",
+    "খ": "1 H.P. = 550 watt",
+    "গ": "1 H.P. = 674 watt",
+    "ঘ": "1 H.P. = 746 watt"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0049",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সুষম দ্রুতিতে ঘূর্ণায়মান একটি বস্তুর ওপর কেন্দ্রের দিকে ব্যাসার্ধ বরাবর বল প্রয়োগে কৃত কাজ–",
+   "options": {
+    "ক": "20π Joule",
+    "খ": "10π Joule",
+    "গ": "20 Joule",
+    "ঘ": "0 Joule"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0016",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি কণার উপর $\\vec{F}$ = (2$\\hat{i}$ + 3$\\hat{j}$ − 2$\\hat{k}$) N বল প্রয়োগ করায় P(2, 1, − 3) বিন্দু হতে Q(3, − 2, 1) বিন্দুতে স্থানান্তরিত হয়। অপর একটি বল F′ = (−$\\hat{i}$ − $\\hat{j}$ + $\\hat{k}$) N\n$\\vec{F}$ এর সাথে প্রযুক্ত হয়ে কণাটিকে P বিন্দুতে থেকে R(−2, 1, 3) বিন্দুতে স্থানান্তরিত করে।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0016-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "যান্ত্রিক শক্তি কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0016-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ঘর্ষণ বল অসংরক্ষণশীল বল, ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0016-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "$\\overrightarrow{PQ}$ সরণের জন্য কৃত কাজ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0016-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\overrightarrow{PQ}$ এবং $\\overrightarrow{PR}$ সরণের উভয়ক্ষেত্রে গতিশক্তির পরিবর্তন সমান হবে কিনা– গাণিতিক বিশ্লেষণসহ মন্তব্য করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0050",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো স্প্রিংকে 2 cm প্রসারিত করলে সঞ্চিত বিভবশক্তি U। এটিকে 10 cm প্রসারিত করলে সঞ্চিত বিভবশক্তি কত?",
+   "options": {
+    "ক": "$\\frac{U}{25}$",
+    "খ": "$\\frac{U}{5}$",
+    "গ": "5U",
+    "ঘ": "25U"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0051",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "অসংরক্ষণশীল বলের ক্রিয়ায়–",
+   "options": {
+    "ক": "পূর্ণচক্রে কাজের পরিমাণ শূন্য",
+    "খ": "কৃত কাজ বস্তুর গতিপথের উপর নির্ভরশীল নয়",
+    "গ": "সম্পাদিত কাজ পুনরুদ্ধার করা সম্ভব",
+    "ঘ": "যান্ত্রিক শক্তির নিত্যতা সংরক্ষিত হয় না"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0052",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "অক্সিজেন গ্যাসের তাপমাত্রা 0°C হতে বৃদ্ধি করে 27°C করা হলো।\nপরিবর্তিত ও প্রাথমিক গতিশক্তির অনুপাত–",
+   "options": {
+    "ক": "1 : 27",
+    "খ": "27 : 1",
+    "গ": "91 : 100",
+    "ঘ": "100 : 91"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0017",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি পানিপূর্ণ কূপের গভীরতা ও ব্যাস যথাক্রমে 20 m ও 2m। একটি পাম্প 30 min এ কূপটিকে পানিশূন্য করতে পারে। [g = 9.8 ms$^{-2}$]",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0017-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "কাজ-শক্তি উপপাদ্যটি লেখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0017-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "গতিশক্তির মান সর্বদা ধনাত্মক হয়– ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0017-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "পাম্পের ক্ষমতা বের করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0017-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "কূপটির ১ম চতুর্ভাগ ও ৪র্থ চতুর্ভাগ পানিশূন্য করতে প্রয়োজনীয় সময়ের তারতাম্য হবে কিনা? হলে কেমন হবে হিসাব বের দেখাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0053",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি সরল দোলকের ববের ভর 5gm এবং কার্যকর দৈর্ঘ্য 13cm। ববটিকে সাম্যবিন্দুগামী উল্লম্ব রেখা থেকে 5cm দূরে টেনে ছেড়ে দেয়া হলে,\ni. সাম্যবিন্দু অতিক্রম কালে গতিশক্তি, 4.9 × 10$^{-4}$J\nii. ব্যবস্থাটি শক্তির সংরক্ষণশীল নীতি মেনে চলে\niii. ববের ত্বরণ সরণের সমানুপাতিক\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0054",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "স্প্রিংকে প্রসারিত করলে এর মধ্যে কোন ধরনের শক্তি সঞ্চিত হয়?",
+   "options": {
+    "ক": "বিভব শক্তি",
+    "খ": "শব্দ শক্তি",
+    "গ": "গতিশক্তি",
+    "ঘ": "তাপশক্তি"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0055",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি ভারী বস্তুর ভর অপর একটি হালকা বস্তুর ভরের দ্বিগুণ। হালকা ও ভারী বস্তু দুটির গতিশক্তির অনুপাত হবে–",
+   "options": {
+    "ক": "1 : 2",
+    "খ": "2 : 1",
+    "গ": "1 : 4",
+    "ঘ": "4 : 1"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0056",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বুলেটের গতিশক্তি কতগুণ হলে, এটি এর প্রাথমিক বেগের তিনগুণ বেগ অর্জন করবে?",
+   "options": {
+    "ক": "2 গুণ",
+    "খ": "3 গুণ",
+    "গ": "9 গুণ",
+    "ঘ": "27 গুণ"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0057",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বস্তু ভূমি থেকে 10m উচ্চতায় আছে। উপর থেকে বস্তুটিকে বিনা বাধায় পড়তে দিলে ভূমি থেকে 8m উচ্চতায় বস্তুটির গতিশক্তি ও স্থিতিশক্তির অনুপাত হবে–",
+   "options": {
+    "ক": "1 : 4",
+    "খ": "4 : 1",
+    "গ": "5 : 4",
+    "ঘ": "4 : 5"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0058",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি কাঠের ব্লকের দৈর্ঘ্য 0.24m, প্রস্থ 0.12m এবং উচ্চতা 0.06m. এর ভর 2 kg। কাঠের ব্লকের দৈর্ঘ্যকে অনুভূমিক অবস্থান হতে উলম্ব অবস্থানে রাখতে কী পরিমাণ কাজ করতে হবে?",
+   "options": {
+    "ক": "0.588J",
+    "খ": "1.764J",
+    "গ": "2.352J",
+    "ঘ": "4.704J"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0059",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সরল দোলগতি সম্পন্ন একটি কণার সরণ x = $\\sqrt{3}$ sin2πt মিটার।\n1m দূরে কণার গতিশক্তি ও বিভবশক্তির অনুপাত কত?",
+   "options": {
+    "ক": "1 : 2",
+    "খ": "2 : 1",
+    "গ": "1 : $^{ }\\sqrt{3}$",
+    "ঘ": "$\\sqrt{3}$ : 1"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0060",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "30 m উচ্চতা থেকে একটি বস্তুকে বিনা বাধায় পড়তে দিলে কত নিম্নতায় এর গতিশক্তি বিভবশক্তির দ্বিগুণ হবে?",
+   "options": {
+    "ক": "10 m",
+    "খ": "15 m",
+    "গ": "20 m",
+    "ঘ": "30 m"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0061",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ক্রেনের সাহায্যে 500 kg ভরের বস্তুকে 0.20 ms$^{-1}$ সমদ্রুতিতে টেনে তোলা হলে ক্রেনের ক্ষমতা কত?",
+   "options": {
+    "ক": "980 Watt",
+    "খ": "1050 Watt",
+    "গ": "2000 Watt",
+    "ঘ": "3000 Watt"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0062",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "m ভরের, l দৈর্ঘে্যর, b প্রস্থের এবং h উচ্চতার একটি সুষম দণ্ডকে শায়িত অবস্থা হতে খাড়া করলে–\ni. দণ্ডের ভারকেন্দ্রের সরণ হবে, h$_{C}$ = l$_{G}$ − h$_{G}$\nii. কৃত কাজের পরিমাণ হবে W = mgh$_{C }$\niii. কৃত কাজের পরিমাণ হবে W = mg $\\left( \\frac{1}{2} - \\frac{h_{.}}{2}\\right)$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0018",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি পানিপূর্ণ কূয়ার গভীরতা 10 m এবং ব্যাস 1.5 m। একটি পাম্প 25 মিনিটে কূয়াটিকে পানি শূন্য করতে পারে। কিন্তু এক তৃতীয়াংশ পানি উত্তোলন করার পর পাম্পটি নষ্ট হয়ে যায়। পরে 70% দক্ষতার আরও একটি পাম্প যুক্ত করে 30 মিনিটে বাকী পানি উত্তোলন করা হয়।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0018-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "পরিবর্তনশীল বল কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0018-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ক্ষমতার বৈদু্যতিক ব্যবহারিক এককের সাথে ক্ষমতার যান্ত্রিক ব্যবহারিক এককের সম্পর্ক দেখাও।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0018-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "১ম পাম্পটি কত সময় ব্যাপী কাজ করে তা নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0018-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের কোন পাম্পটির ক্ষমতা বেশি? গাণিতিকভবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0019",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি হালকা সুতার সাথে যুক্ত 2 kg ভরের একটি কণা 1.0m ব্যাসার্ধের একটি উল্লম্ব বৃত্তাকার পথে ঘুরছে। গতির সর্বনিম্ন বিন্দুতে এর দ্রুতি 8m/s হয়। বৃত্তের সর্বোচ্চ বিন্দুতে পৌঁছানোর পর এর দ্রুতি v$_{2}$ m/s হয়। ধরে নাও g = 9.8 m/s$^{2}$।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0019-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "কাজ বলতে কী বোঝায়?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0019-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "গতিশক্তি এবং বিভব শক্তির মধ্যে পার্থক্য লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0019-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "v₂ এর মান নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0019-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "যদি কণাটি একটি পূর্ণ ঘূর্ণন সম্পন্ন করতে 0.8s সময় নেয়, তবে একটি ঘূর্ণনের জন্য গড় ক্ষমতা নির্ণয় করো। গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0020",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "ক্যাডেট হাউসের পানির রিজার্ভারের মাত্রা 1.6 m × 1.4 m × 1.2m। রিজার্ভারটির দুই-তৃতীয়াংশ পানি দ্বারা পূর্ণ। পানিকে 50 মিটার উচ্চতায় তোলার জন্য 5.5 kW ক্ষমতা এবং 80% কর্মদক্ষতা সম্পন্ন একটি পাম্প ব্যবহার করা হয়। অর্ধেক পানি তোলার পর লোডশেডিংয়ের কারণে পাম্পটি বন্ধ হয়ে যায়। বাকি পানি লোডশেডিংয়ের পর তোলা হয়।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0020-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "অসংরক্ষণশীল বলের সংজ্ঞা দাও।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0020-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ব্যাখ্যা কর যে, গতিশক্তির মান সর্বদা ধনাত্মক।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0020-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "লোডশেডিংয়ের আগে পানি তুলতে পাম্পটি কতটুকু শক্তি ব্যয় করেছে তা নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0020-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "কখন পানি তুলতে পাম্পটির বেশি সময় লাগবে? লোডশেডিংয়ের আগে নাকি পরে - গাণিতিকভাবে ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0021",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একজন ডেলিভারি কর্মী ইলেকট্রিক কার্ট ব্যবহার করে একটি র‍্যাম্প (ঢালু পথ) দিয়ে গুদামে প্যাকেজ তুলছেন। র‍্যাম্পটি ভূমির সাথে 30° কোণে হেলে আছে এবং এর দৈর্ঘ্য 5 মিটার। কার্ট ও প্যাকেজের মোট ভর 120 কেজি। ইলেকট্রিক মোটরটি 900 ওয়াট ধ্রুব ক্ষমতা সরবরাহ করে। ঘর্ষণ বল 100 নিউটন গতির বিপরীতে কাজ করছে ধরে নাও।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0021-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "প্রত্যয়নী বল কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0021-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সমতল রাস্তায় হাঁটার সময় হাতে পানির বালতি নিয়ে হাঁটলে পদার্থবিজ্ঞানের মতে কোনো কাজ না হওয়া সত্ত্বেও ব্যক্তিটি কেন ক্লান্তিবোধ করেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0021-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "মোটরটি দ্বারা কার্টটিকে র‍্যাম্পের উপরে তুলতে কত সময় লাগবে তা নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0021-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "এই প্রক্রিয়ায় মোটরের দক্ষতা ৮৫%-এর বেশি হবে কি নাঙ্ গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0022",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একজন সাইকেল আরোহী (সাইকেলসহ ভর 70 কেজি) ভূমির সাথে 10° কোণে ঢালু একটি পাহাড়ে উঠছেন। সাইকেল আরোহী 5 মি./সে. সমবেগে চলছেন। বাতাস ও ঘর্ষণজনিত মোট বাধা দানকারী বল 50 নিউটন।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0022-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "অভিকর্ষজ বল দ্বারা কৃতকাজ কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0022-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "রাস্তার বিভিন্ন অংশে সাইকেলের গতিশক্তি ও বিভব শক্তি কীভাবে পরিবর্তিত হয়?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0022-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "অভিকর্ষের বিরুদ্ধে কাজ করার হার নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0022-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "যদি সাইকেল আরোহীর শরীর রাসায়নিক শক্তিকে ২৫% দক্ষতায় যান্ত্রিক শক্তিতে রূপান্তরিত করে, তবে আরোহী কী হারে রাসায়নিক শক্তি ব্যয় করছেন তা বের করা সম্ভব কি নাঙ্ গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0023",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "জামাল সাহেবের বাড়ির পানির ট্যাঙ্কের দৈর্ঘ্য, প্রস্থ ও গভীরতা যথাক্রমে 10m, 4m এবং 6m। একটি দুর্বল পাম্প দ্বারা সম্পূর্ণ পানি উঠাতে 1 ঘণ্টা সময় লাগে। ট্যাঙ্কটি অর্ধেক সময়ে খালি করতে উনি 40% কর্মদক্ষতাসম্পন্ন 9.8 kW এর নতুন একটি পাম্প ক্রয় করলেন।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0023-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "পৃষ্ঠটান কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0023-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দুটি শব্দ উৎসের কম্পাঙ্কের পার্থক্য 10 Hz এর বেশি হলে বিট শোনা যায় না কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0023-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "দুর্বল পাম্পটির ক্ষমতা কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0023-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "নতুন পাম্প ব্যবহার করে জামাল সাহেব তার উদ্দেশ্য পূরণ করতে পারবেন কি না− গাণিতিক বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0024",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "1000kg ভরের একটি গাড়ি অনুভূমিক রাস্তা বরাবর সমবেগে চলতে চলতে 100m দূরত্ব অতিক্রম করার পর অনুভূমিকের সাথে 30° কোণে ঢালু 20m দৈর্ঘে্যর ঘর্ষণহীন রাস্তা বরাবর একটি পাহাড়ের চূড়ায় উঠতে শুরু করার মুহূর্তে গাড়ির ইঞ্জিন বন্ধ হয়ে যায়। গাড়িটি ঐ মুহুর্তে যে গতিশক্তিতে আছে সেই শক্তি দ্বারা পাহাড়ের চূড়ায় উঠতে পারবে ভেবে গাড়ির চালক কোন ব্রেক প্রয়োগ করেনি। অনুভূমিক রাস্তার সর্বত্র গতীয় ঘর্ষণ বল 100N এবং গাড়ির ইঞ্জিনের কার্যকর ক্ষমতা 1kW।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0024-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "বিভব শক্তি কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0024-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, অভিকর্ষ একটি সংরক্ষণশীল বল।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0024-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "অনুভূমিক রাস্তা বরাবর উল্লেখিত দূরত্ব অতিক্রম করতে ব্যয়িত শক্তির পরিমাণ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0024-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "গাড়িটি পাহাড়ের চূড়ায় উঠতে পারবে কী? গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0025",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "80% দক্ষতা সম্পন্ন একটি মোটর একটি ক্রেন নিয়ন্ত্রণ করে যার দক্ষতা 75%। মোটরটি 4kW ক্ষমতা প্রয়োগ করে একটি বস্তুকে উপরে তুলতে পারে।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0025-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "কাজশক্তি উপপাদ্য লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0025-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "একটি বস্তুর রৈখিক ভরবেগে 50% বৃদ্ধি করলে গতিশক্তি শতকরা কত বৃদ্ধি পায়– ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0025-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে উল্লিখিত বস্তুর ওজন 800N হলে বস্তুটির ঊর্ধ্বমুখী গড় বেগ কত হবে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0025-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের মোটরটি ব্যবহার করে কোন কূয়া থেকে 20 m উপরে পানি তোলা যায়। ইহা প্রতি মিনিটে 1000 লিটার পানি তুলবে কি−গাণিতিক বিশ্লেষণ করে দেখাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0026",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "এখানে, AB = 30m এবং AB পথ ঘর্ষণযুক্ত। গাড়িটির ভর 600kg। গাড়ির ড্রাইভার A বিন্দু হতে ব্রেক করে B বিন্দুতে গাড়িটি থামিয়ে দিল।",
+    "images": [
+     "data/media/hsc-phy1/02a-image14.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0026-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "কাজ-শক্তি উপপাদ্য লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0026-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "স্থিতিস্থাপক সীমার মধ্যে স্প্রিং বল একটি সংরক্ষণশীল বল। ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0026-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "AB পথের ঘর্ষণ গুণাঙ্ক নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0026-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "গাড়ির ক্ষেত্রে যান্ত্রিক শক্তির নিত্যতার সূত্র মেনে চলে কিনা তা ঢালু রাস্তার শীর্ষ বিন্দু ও মধ্যবিন্দুর সাপেক্ষে গাণিতিকভাবে যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0027",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "মাবরুর 20m গভীর ও 0.75m ব্যাসার্ধের পানিপূর্ণ কুয়া থেকে 2Hp ক্ষমতার একটি পাম্প দিয়ে পানি উত্তোলন করে 112 মিনিটে অর্ধেক পানি উত্তোলনের পর ত্রুটির কারণে পাম্পের দক্ষতা 5% হ্রাস পাওয়ায় মাবরুর দাবি করল, বাকি অর্ধেক পানি তুলতে পূর্বের চেয়ে 20 মিনিটে সময় বেশি লাগবে?",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0027-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "কাজ-শক্তি উপপাদ্য কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0027-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কাঁচে গুলি করলে ছিদ্র হয় কিন্তু ঢিল ছুঁড়লে কাঁচ চুর্ণবিচুর্ণ হয় ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0027-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "প্রথম অর্ধেক পানি তুলতে পাম্প কর্তৃক কৃতকাজ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0027-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "গাণিতিক বিশ্লেষণের মাধ্যমে মাবরুরের দাবিটি সত্য কিনা ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0028",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি পানি পূর্ণ কূপের ব্যাস 4m এবং গভীরতা 10m। একটি পাম্প 20 মিনিটে কূপটি পানি শূন্য করতে পারে। পাম্পটি চালু করার 5 মিনিট পর সেটি নষ্ট হয়। অবশিষ্ট পানি 20 মিনিটে উঠানোর জন্য একটি 9HP ক্ষমতার পাম্প সেট করা হলো। দ্বিতীয় পাম্পটি 60% দক্ষতায় কূপের অবশিষ্ট পানি খালি করে।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0028-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "কাজ শক্তি উপপাদ্য বিবৃত করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0028-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "অভিকর্ষ বল একটি সংরক্ষণশীল বল ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0028-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "প্রথম পাম্পটির কার্যকরী ক্ষমতা নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0028-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দ্বিতীয় পাম্পটি নির্ধারিত সময়ে অবশিষ্ট কূপের পানি উঠাতে সক্ষম হবে কী? গাণিতিক বিশ্লেষণের সাহায্যে ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0029",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি পাম্প দ্বারা ১ম ও ২য় কূপকে পানি শূন্য করতে সময় লাগে যথাক্রমে t$_{1}$ ও t$_{2}$। দুটি কূপে একই পরিমাণ পানি ধরে।",
+    "images": [
+     "data/media/hsc-phy1/02a-image26.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0029-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "আয়ত একক ভেক্টর কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0029-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "লন রোলার ঠেলা অপেক্ষা টানা সহজ কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0029-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "২য় কূপটি পানি শূন্য করতে 24 মিনিট সময় লাগলে পাম্পটির অশ্ব ক্ষমতা কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0029-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের দুটি কূপের ক্ষেত্রে t$_{1}$ ও t$_{2}$ এর মধ্যে সম্পর্ক গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0030",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "পানিপূর্ণ একটি কুয়ার গভীরতা 10m এবং ব্যাস 3m। 20 HP এবং 15HP এর দুটি পাম্পের সাহায্যে যথাক্রমে 30 মিনিট এবং 40 মিনিটে কুয়াটি সম্পূর্ণ পানিশূন্য করা যায়। অভিকর্ষজ ত্বরণ 9.8 ms$^{-2}$,পানির ঘনত্ব 1000kgm$^{-3}$।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0030-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "কাজ-শক্তি উপপাদ্যটি লেখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0030-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ঘর্ষণ বল হল অসংরক্ষণশীল বল-ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0030-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "কুয়াটির পানি এক-তৃতীয়াংশ খালি করতে প্রথম পাম্পের কৃতকাজের পরিমাণ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0030-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "কোন পাম্পটির ব্যবহার অধিক সাশ্রয়ী হবে? গাণিতিকভাবে ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0031",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি স্প্রিং এর উপর 5N বল প্রয়োগ করার এটি 2cm প্রসারিত হয়। স্প্রিংটিকে প্রথমে 4cm এবং পরবর্তীতে আরো 4cm প্রসারিত করা হলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0031-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "অশ্ব-ক্ষমতা কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0031-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "বৃত্তাকার পথে কেন্দ্রমুখী বল দ্বারা কৃতকাজ শূন্য কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0031-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "স্প্রিংটির স্প্রিং ধ্রুবক নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0031-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রথম ও দ্বিতীয় ক্ষেত্রে সমান প্রসারণের জন্য কাজের পরিমাণ সমান হবে কী? গাণিতিকভাবে ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0032",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি জলাধারের দৈর্ঘ্য, প্রস্থ ও উচ্চতা যথাক্রমে 15m, 12m ও 9m। এর অর্ধেক পানি দ্বারা পূর্ণ আছে। একে পানি শূন্য করতে একটি 2hp ক্ষমতার পাম্প চালু করা হলো। এক তৃতীয়াংশ পানি তোলার পর পাম্পটি বিকল হয়ে গেল। অবশিষ্ট অংশের পানি একই সময়ে খালি করতে একটি নতুন পাম্প চালু করা হলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0032-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "অসংরক্ষণশীল বল কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0032-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "তীর্যকভাবে উপরে নিক্ষিপ্ত বস্তুর সর্বোচ্চ উচ্চতায় বেগ শূন্য হয় না− ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0032-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "জলাধারটি থেকে 10000 kg পানি ভূমির 15m উচ্চতায় তুলতে কৃতকাজ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0032-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "নতুন পাম্পটির ক্ষমতা পূর্বের পাম্পের ক্ষমতার সমান কি-না? − গাণিতিক বিশ্লেষণ করে মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0033",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি পানি ভর্তি কূপের গভীরতা 15m এবং ব্যাস 5m। 130 মিনিটের মধ্যে কূপটি পানিশূন্য করার জন্য একটি পাম্প তৈরি করা হলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0033-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "পার্কিং কক্ষপথ কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0033-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "বল ও সরণ শূন্য না হলেও কাজ শূন্য হতে পারে কি? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0033-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের পাম্পটির অশ্বক্ষমতার নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0033-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "আমরা যদি 0.85 HP ক্ষমতার অন্য একটি পাম্প যোগ করি তাহলে কুয়াটি শূন্য করতে কত সময় কম লাগবে? গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0034",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "উদ্দীপকে 0.2kg ভরের বস্তু ঝুলছে। BP = 0.6m CQ = 0.3m",
+    "images": [
+     "data/media/hsc-phy1/02a-image51.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0034-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "স্প্রিং বল কি?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0034-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "শূন্য কাজ ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0034-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "A বিন্দুতে বস্তুটির বেগ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0034-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "বস্তুটি শক্তির সংরক্ষণ সূত্র মেনে চলে গাণিতিক বিশ্লেষণের মাধ্যমে দেখাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0035",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "পানিপূর্ণ একটি চৌবাচ্চার ব্যাসার্ধ 4 মিটার ও উচ্চতা 30 মিটার। চৌবাচ্চাটির অর্ধেক পানিশূন্য করতে 75% কর্মদক্ষতা সম্পন্ন একটি পাম্পের 20 min সময় লাগে।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0035-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "টর্ক কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0035-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সংরক্ষণশীল বল বাস্তব গতিপথের উপর নির্ভর করে না− ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0035-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "পাম্পটির ক্ষমতা H.P এককে নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0035-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "চৌব্বাচার বাকি অর্ধেক পানি নিষ্কাশন করতে পাম্পটির একই সময় লাগবে কি-না গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0036",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি পাম্প দ্বারা যথাক্রমে 20m ও 10m উচ্চতার কুপকে পানি শূন্য করতে সময় লাগে t$_{1}$ ও t$_{2}$ সে.। দুটি কূপে একই পরিমাণ পানি ধরে। ২য় কূপটির ব্যাস 1.8m।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0036-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "অশ্ব ক্ষমতা কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0036-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কোন একটি যন্ত্রের ক্ষমতা 50 MW বলতে কী বুঝায়?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0036-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "২য় কূপটি পানিশূন্য করতে 24 মিনিট সময় লাগলে পাম্পটির অশ্বক্ষমতা কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0036-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "t$_{2}$ ও t$_{2}$ এর মধ্যে সম্পর্ক স্থাপন কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0037",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি পানির ট্যাংকের গভীরতা 20 m এবং ব্যাস 4m। ট্যাংকটিকে পানিশূণ্য করার জন্য একটি পাম্প লাগানো হলো। পাম্পটি চালু করার 10 মিনিট পর ট্যাংকের এক চতুর্থাংশ খালি করে পাম্পটি নষ্ট হয়ে গেল। পরে অন্য আরেকটি পাম্প দ্বারা ট্যাংকের বাকি পানি শূণ্য করা হলো। [পানির ঘনত্ব 1000 kg m$^{-3}$]",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0037-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "কর্ম দক্ষতা কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0037-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "স্প্রিং দ্বারা কৃত কাজ ঋণাত্মক হয় কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0037-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "প্রথম পাম্পটির ক্ষমতা নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0037-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের দ্বিতীয় পাম্পটি যদি বাকি ট্যাংকের পানি 20 মিনিটে শূন্য করতে পারে তাহলে উভয় পাম্পের মধ্যে কোনটির অশ্বক্ষমতার বেশি গাণিতিকভাবে যাচাই করে।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0038",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "5 kg ভরের একটি শক্ত পাথর 7 m উঁচু হতে মাটিতে পোঁতা একটি লোহার রডের উপর খাড়াভাবে পড়ল। ফলে লোহার রডটি মাটির ভেতর আরও 15 cm প্রবেশ করল।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0038-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "সংরক্ষণশীল বল কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0038-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "1 কিলোওয়াট ঘণ্টা বলতে কী বুঝ?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0038-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "মাটির গড় প্রতিরোধে বল কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0038-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে বর্ণিত ঘটনাটি কাজ শক্তি উপপাদ্য সমর্থন করে কী? গাণিতিকভাবে ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0039",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি পানিপূর্ণ কুয়ার গভীরতা 12m এবং ব্যাস 1.8m। একটি পাম্প কুয়াটিকে 24min এ পানি শূন্য করতে পারে। উক্ত কাজে 1H.P এর আরও একটি পাম্প যুক্ত করা হলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0039-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "সংরক্ষণশীল বল কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0039-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "বল ও সরণ দিক রাশি হলেও কাজ একটি স্কেলার রাশি কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0039-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "পাম্পটির ক্ষমতা নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0039-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দ্বিতীয় পাম্প যুক্ত করায় উক্ত কাজে কত সময় সাশ্রয় হবে?",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0040",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি ইঞ্জিন 1000kg ভরের একটি গাড়িকে অনুভূমিকের সাথে 1.20° কোণে ঢালু ঘর্ষণবিহীন পথে 72 kmh$^{-1}$ ধ্রুব বেগে 5m উপরে তুলতে পারে। এক ব্যক্তি উক্ত ইঞ্জিনটির সাহায্যে 100m গভীর একটি কুয়া থেকে 5 মিনিটে 1000kg পানি তোলার কাজে ব্যবহার করতে চাইলেন। [এখানে g = 9.8 ms$^{-2}$]",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0040-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "কর্মদক্ষতা কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0040-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "বল ও সরণ শূন্য না হলেও কাজ শূন্য হতে পারে কি? ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0040-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "গাড়িটি তুলতে ইঞ্জিনটির কৃতকাজ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0040-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ঐ ব্যক্তি কুয়া থেকে পানি তুলতে সক্ষম হয়েছিলেন কিনা? গাণিতিকভাবে বিশ্লেষণ করে মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0063",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি স্প্রিংকে কেটে সমান দুই টুকরো করা হলে, এর স্প্রিং ধ্রুবক (spring constant) হবে-",
+   "options": {
+    "ক": "অর্ধেক",
+    "খ": "দ্বিগুণ",
+    "গ": "একই",
+    "ঘ": "চার গুণ"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0064",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বল দ্বারা কৃতকাজ ধনাত্মক হওয়ার শর্ত কী?",
+   "options": {
+    "ক": "0 < θ < 90°",
+    "খ": "0 < θ ≤ 90°",
+    "গ": "0 ≤ θ < 90°",
+    "ঘ": "90° < θ < 180°"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0065",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নাইট্রোজেনের তাপমাত্রা 0°C থেকে বৃদ্ধি পেয়ে 27°C হয়েছে।\nপরিবর্তিত এবং প্রাথমিক গতিশক্তির অনুপাত হলো-",
+   "options": {
+    "ক": "1 : 27",
+    "খ": "27 : 1",
+    "গ": "91 : 100",
+    "ঘ": "100 : 91"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0066",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বিল্ডিংয়ের ছাদে 10 m লম্বা একটি মই ভূমির সাথে 30° কোনে আনত অবস্থায় আছে। 68 kg ভরের একজন ব্যক্তি একটি 12 kg ভরের বস্তু নিয়ে 19.6 s সময়ে মই বেয়ে ছাদে উঠলেন। ওই ব্যক্তি কত ওয়াট ক্ষমতা ব্যবহার করেছিলেন?",
+   "options": {
+    "ক": "200",
+    "খ": "300",
+    "গ": "400",
+    "ঘ": "600"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0067",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "1 N/m স্প্রিং ধ্রুবকের একটি স্প্রিংকে এর সাম্যাবস্থা থেকে 0.1m সংকুচিত করা হলো। স্প্রিংটির অভ্যন্তরীণ বিভব শক্তি কত?",
+   "options": {
+    "ক": "10$^{-3}$J",
+    "খ": "5 × 10$^{-2}$J",
+    "গ": "5 × 10$^{-3}$J",
+    "ঘ": "5 × 10$^{-4}$J"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0068",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A এবং B দুটি সমান ভরের বস্তু। A কে ভূমি থেকে উপরের দিকে নিক্ষেপ করা হলো এবং B কে h = 500 m উচ্চতা থেকে খাড়া নিচের দিকে ফেলা হলো। তাদের বেগ-সময় গ্রাফ O বিন্দুতে পরস্পরকে ছেদ করে। (g=10 ms$^{-2}$)\nউদ্দীপক অনুসারে কোনটি সঠিক?",
+   "options": {
+    "ক": "বস্তু দুটি O বিন্দুতে মিলিত হবে",
+    "খ": "O বিন্দুতে বস্তু দুটির গতিশক্তি সমান হবে",
+    "গ": "O বিন্দুতে বস্তু দুটির বিভব শক্তি সমান হবে",
+    "ঘ": "O বিন্দুতে বস্তু দুটি মিলিত হবে যা O বিন্দু দ্বারা উপস্থাপিত সময়কে নির্দেশ করে"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/02b-image8.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0069",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সরল ছন্দিত গতিতে একটি সরলরেখা বরাবর দোদুল্যমান 0.02 kg ভরের একটি কণার দোলনকাল 1.5s,বিস্তার 0.08 m এবং সরণ 0.04m।\nপ্রদত্ত সরণে কণাটির গতিশক্তি ও বিভব শক্তির অনুপাত কত?",
+   "options": {
+    "ক": "1 : 1",
+    "খ": "3 : 1",
+    "গ": "1 : 3",
+    "ঘ": "4 : 1"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0070",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি স্প্রিং প্রসারিত করা হলে তখন-\ni. এটি বিভব শক্তি অর্জন করবে\nii. এটি প্রত্যয়নী বল অর্জন করবে\niii. প্রত্যয়নী বল দ্বারা কৃত কাজই এর বিভব শক্তি\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0071",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "2 cm সরণে গতিশক্তি বিভব শক্তির কত গুণ?",
+   "options": {
+    "ক": "0.29 গুণ",
+    "খ": "2.9 গুণ",
+    "গ": "00.29 গুণ",
+    "ঘ": "29.25 গুণ"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0072",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি ∇.F = 0 হয়, তবে ক্ষেত্রটি হলো-",
+   "options": {
+    "ক": "সংরক্ষণশীল",
+    "খ": "অঘূর্ণনশীল",
+    "গ": "সলিনয়ডাল",
+    "ঘ": "কেন্দ্রীয়"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0073",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "পর্যায়বৃত্ত গতির ক্ষেত্রে-\ni. গতিশক্তি পর্যায়ক্রমিকভাবে পরিবর্তিত হয়\nii. বিভব শক্তি পর্যায়ক্রমিকভাবে পরিবর্তিত হয়\niii. মোট যান্ত্রিক শক্তি স্থির থাকে (আদর্শ ক্ষেত্রে)\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i",
+    "খ": "i ও ii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0074",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি একটি বন্দুকের গুলির ভর এবং বেগ দ্বিগুণ করা হয়, তবে এর গতিশক্তি কত গুণ হবে?",
+   "options": {
+    "ক": "2 গুণ",
+    "খ": "4 গুণ",
+    "গ": "8 গুণ",
+    "ঘ": "16 গুণ"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0075",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "100 gm ভরের একটি বস্তু 30° কোণে আনত 5 মিটার দীর্ঘ পথ বরাবর চললে কৃত কাজের পরিমাণ কত?",
+   "options": {
+    "ক": "0.048 J",
+    "খ": "0.439 J",
+    "গ": "1.225 J",
+    "ঘ": "2.45 J"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0076",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি তারকে সমান দুই টুকরা করা হলে, ভার সহনের ক্ষমতা-",
+   "options": {
+    "ক": "পূর্বের মানের অর্ধেক হবে",
+    "খ": "পূর্বের মানের সমান হবে",
+    "গ": "পূর্বের মানের দ্বিগুণ হবে",
+    "ঘ": "পূর্বের মানের এক-চতুর্থাংশ হবে"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0077",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটির গতিশক্তি (kinetic energy) বেশি?",
+   "options": {
+    "ক": "ভর 2M, বেগ 3u",
+    "খ": "ভর 3M, বেগ 2u",
+    "গ": "ভর 3M, বেগ u",
+    "ঘ": "ভর M, বেগ 4u"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0078",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি θ বল ও সরণের মধ্যবর্তী কোণ হয়, তবে বলের বিরুদ্ধে কাজ বা ঋণাত্মক কাজের শর্ত হবে-",
+   "options": {
+    "ক": "180° ≥ θ > 90°",
+    "খ": "180° ≥ θ ≥ 90°",
+    "গ": "180° > θ > 90°",
+    "ঘ": "180° ≤ θ ≤ 90°"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0079",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি 5m দৈর্ঘে্যর একটি স্প্রিং এবং স্প্রিং ধ্রুবক k বিশিষ্ট স্প্রিং-কে তিনটি সমান ভাগে কাটা হয়, তাহলে প্রতিটি অংশের স্প্রিং ধ্রুবক হবে-",
+   "options": {
+    "ক": "$\\frac{k}{3}$",
+    "খ": "$\\frac{3}{2k}$",
+    "গ": "k",
+    "ঘ": "3k"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0080",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একজন মালি যদি একটি লন রোলারকে 20 m দূরত্বে ঠেলে নিয়ে যায় এবং ভূমির সাথে 60° কোণে 20 kg − weight সমপরিমাণ বল প্রয়োগ করে, তবে কৃতকাজের পরিমাণ কত? (g = 9.8 ms$^{-2}$)",
+   "options": {
+    "ক": "250 J",
+    "খ": "400 J",
+    "গ": "1960 J",
+    "ঘ": "2514 J"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0081",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি স্প্রিং-এর সাথে একটি বস্তু ঝুলিয়ে দেয়া হলো এবং এটি 6 cm বিস্তারে দোল খাচ্ছে। স্প্রিংটির স্প্রিং ধ্রুবক 200 Nm$^{-1}$।\nস্প্রিংটির সর্বোচ্চ গতিশক্তি কত হবে?",
+   "options": {
+    "ক": "360 J",
+    "খ": "180 J",
+    "গ": "36 × 10$^{-2}$J",
+    "ঘ": "18 × 10$^{-2}$J"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0082",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি স্প্রিং-এর সাথে একটি বস্তু ঝুলিয়ে দেয়া হলো এবং এটি 6 cm বিস্তারে দোল খাচ্ছে। স্প্রিংটির স্প্রিং ধ্রুবক 200 Nm$^{-1}$।\nসাম্যাবস্থান থেকে কত দূরত্বে মোট শক্তির অর্ধেক গতিশক্তি ও অর্ধেক বিভবশক্তি হবে?",
+   "options": {
+    "ক": "6 cm",
+    "খ": "3$\\sqrt{2}$ cm",
+    "গ": "3 cm",
+    "ঘ": "$\\sqrt{2}$ cm"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0083",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "1500 কেজি ভরের একটি গাড়ির বেগ 30 কিমি/ঘণ্টা থেকে 60 কিমি/ঘণ্টা বৃদ্ধি করতে কী পরিমাণ কাজ সম্পন্ন হবে?",
+   "options": {
+    "ক": "156250 J",
+    "খ": "156150 J",
+    "গ": "800 J",
+    "ঘ": "0 J"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0084",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি সরল দোলকের বল ধ্রুবক 20 Nm$^{-1}$ এবং বিস্তার 8 cm।\nx = − 4 সে.মি. অবস্থানে-\ni. গতিশক্তি = 0.0512 J\nii. বিভবশক্তি = 0.0064 J\niii. গতিশক্তি সাম্যাবস্থানের গতিশক্তির চেয়ে বেশি\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0085",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "500 gm ভরের একটি বস্তু মুক্তভাবে নিচে পড়ছে। ভূমি স্পর্শ করার ঠিক পূর্বে এর গতিশক্তি 24.5 J। বস্তুটির উচ্চতা কত ছিল?",
+   "options": {
+    "ক": "7 m",
+    "খ": "6 m",
+    "গ": "5 m",
+    "ঘ": "4 m"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0086",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি একটি চলন্ত গাড়ির বেগ তিনগুণ করা হয়, তবে এর গতিশক্তি কতগুণ হবে?",
+   "options": {
+    "ক": "12 গুণ",
+    "খ": "9 গুণ",
+    "গ": "6 গুণ",
+    "ঘ": "3 গুণ"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0087",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সংরক্ষণশীল বলের বৈশিষ্ট্য কোনগুলো?\ni. পূর্ণচক্রে মোট কাজ শূন্য\nii. কৃতকাজ সম্পূর্ণভাবে পুনরুদ্ধার করা যায় না\niii. স্থিতিশক্তি ঋণাত্মক নতিমাত্রার সমান\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0088",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "M ভরের এটি গোলক V বেগে গড়িয়ে চললে মোট গতিশক্তির পরিমাণ হবে−",
+   "options": {
+    "ক": "$\\frac{7}{10}$ MV$^{2}$",
+    "খ": "$\\frac{7}{5}$ MV$^{2}$",
+    "গ": "$\\frac{2}{5}$ MV$^{2}$",
+    "ঘ": "$\\frac{10}{7}$ MV$^{2}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0089",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোন শর্তের জন্য কৃতকাজ ধনাত্মক বলে বিবেচিত হয়? [বল ও সরণের মধ্যবর্তী কোণ θ]",
+   "options": {
+    "ক": "0° ≤ θ ≤ 90°",
+    "খ": "0° < θ < 90°",
+    "গ": "90° ≤ θ ≤ 180°",
+    "ঘ": "90° < θ ≤ 180°"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0090",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "K স্প্রিং ধ্রুবক বিশিষ্ট কোনো স্প্রিং-এর মুক্ত প্রান্তের x পরিমাণ সরণ ঘটলে সঞ্চিত বিভভশক্তি-",
+   "options": {
+    "ক": "E$_{p}$ = Kx",
+    "খ": "E$_{p}$ = Kx$^{2}$",
+    "গ": "E$_{p}$ = $\\frac{1}{2}$ Kx$^{2}$",
+    "ঘ": "E$_{p}$ = − $\\frac{1}{2}$ Kx"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0091",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি হাতুড়ির ভর 1kg। এটি 10ms$^{-1}$ বেগে একটি পেরেকের মাথায় আঘাত করল। এতে পেরেক কাঠের মধ্যে সোজা 2cm ঢুকে গেল।\nহাতুড়ি দ্বারা সম্পাদিত কাজ কত?",
+   "options": {
+    "ক": "150 J",
+    "খ": "100 J",
+    "গ": "50 J",
+    "ঘ": "25 J"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0092",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ক্ষমতার একক নিচের কোনটি?",
+   "options": {
+    "ক": "Nm$^{-1}$",
+    "খ": "kgm$^{2}$s$^{-3}$",
+    "গ": "Joule",
+    "ঘ": "Nm$^{-2}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0093",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ক্ষমতা, বল এবং বেগের মধ্যে সম্পর্ক কোনটি?",
+   "options": {
+    "ক": "F = pv",
+    "খ": "v = PF",
+    "গ": "F = $\\frac{p}{v}$",
+    "ঘ": "p = $\\frac{v}{F}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0094",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "60 kg ভরের একজন লোক প্রতিটি 15 cm উঁচু 50 টি সিড়ি 20 সেকেন্ডে উঠতে পারে। লোকটির অশ্বক্ষমতা কত? সিড়িটি ভুমির সাথে 60° কোণে আনত।",
+   "options": {
+    "ক": "1.05 HP",
+    "খ": "1.82 HP",
+    "গ": "2.1 HP",
+    "ঘ": "3.64 HP"
+   },
+   "answer": "",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0095",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি স্প্রিংকে 30 cm টেনে ছেড়ে দিলে কত সরণে বিভবশক্তি ও গতিশক্তির লেখচিত্র পরস্পরকে ছেদ করবে?",
+   "options": {
+    "ক": "0 cm",
+    "খ": "− 15 cm",
+    "গ": "+ 15 cm",
+    "ঘ": "± 21.21 cm"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0096",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "স্প্রিংকে সম্প্রসারিত করলে এর মধ্যে কোন ধরনের শক্তি সঞ্চিত হবে?",
+   "options": {
+    "ক": "গতিশক্তি",
+    "খ": "তাপশক্তি",
+    "গ": "পারমাণবিক শক্তি",
+    "ঘ": "বিভবশক্তি"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0097",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "10 kg ভরের বস্তুকে ভূমি হতে 10 m উঁচুতে 10 sec ধরে রাখতে কৃতকাজ কতো? (g = 10 ms$^{-2}$)",
+   "options": {
+    "ক": "1000 J",
+    "খ": "980 J",
+    "গ": "10000 J",
+    "ঘ": "0 J"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0098",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "5 kW ক্ষমতার একটি পাম্পের দক্ষতা 60%। এটি 10 m উপরে প্রতি সেকেন্ডে কতটুকু পানি তুলতে পারবে?",
+   "options": {
+    "ক": "0.30 kg",
+    "খ": "15.3 kg",
+    "গ": "30.6 kg",
+    "ঘ": "3.06 kg"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0099",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "60 kg ভরের একজন লোক প্রতিটি 15 cm উঁচু 50টি সিঁড়ি 20 sec এ উঠতে পারে। লোকটির অশ্বক্ষমতা কত? সিড়িটি ভূমির সাথে সাথে 60° কোণে আনত।",
+   "options": {
+    "ক": "0.396 HP",
+    "খ": "0.496 HP",
+    "গ": "0.596 HP",
+    "ঘ": "0.296 HP"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0100",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "27°C উষ্ণতায় 2g নাইট্রোজেনের গতিশক্তি কত?",
+   "options": {
+    "ক": "267 J",
+    "খ": "276 J",
+    "গ": "627 J",
+    "ঘ": "672 J"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0101",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ধনাত্মক কাজের শর্ত নিচের কোনটি?",
+   "options": {
+    "ক": "0° ≤ θ < 90°",
+    "খ": "90° < θ ≤ 180°",
+    "গ": "0° ≤ θ ≤ 180°",
+    "ঘ": "θ = 90°"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0102",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "অসংরক্ষণশীল বল-\ni. ঘর্ষণ বল\nii. চৌম্বক বল\niii. সান্দ্রবল\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0103",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সরল দোলনগতি সম্পন্ন একটি কণার সরণ x = $\\sqrt{3}$ sin2πt\nসাম্যাবস্থান থেকে 1 m দূরে কণাটির গতিশক্তি ও বিভবশক্তির অণুপাত−",
+   "options": {
+    "ক": "1 : $\\sqrt{3}$",
+    "খ": "$\\sqrt{2}$ : 1",
+    "গ": "2 : 1",
+    "ঘ": "3 : 1"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0104",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "m ভরের l দৈর্ঘে্যর, b প্রস্থের এবং h উচ্চতার একটি সুষম দণ্ডকে শায়িত অবস্থা হতে খাড়া করলে−\ni. দণ্ডের ভারকেন্দ্রের সরণ হবে, I$_{G}$ − h$_{G}$\nii. কৃত কাজের পরিমাণ হবে W = mgh\niii. কৃত কাজের পরিমাণ হবে W = mg$\\left( \\frac{l}{2} - \\frac{h}{2}\\right)$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0105",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "270 kg ভরের একটি বোঝা একটি ক্রেনের সাহায্যে 0.1ms$^{-1}$ ধ্রুববেগে উপরে উঠানো হলো। ক্রেনের ক্ষমতা কত?",
+   "options": {
+    "ক": "365.6 w",
+    "খ": "463.6 w",
+    "গ": "164.5 w",
+    "ঘ": "264.6 w"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0106",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "10 kg ভরের একটি বস্তুর বেগ ($7\\hat{i}$ − $6\\hat{j}$ + $5\\hat{k}$)ms$^{-1}$ হলে এর গতিশক্তি কত জুল?",
+   "options": {
+    "ক": "450",
+    "খ": "500",
+    "গ": "550",
+    "ঘ": "600"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0107",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কাজের পরিমাণ সবচেয়ে বেশি হয় যখন প্রযুক্ত বল ও সরণের মধ্যে কোণের মান−",
+   "options": {
+    "ক": "0°",
+    "খ": "45°",
+    "গ": "90°",
+    "ঘ": "30°"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0108",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "এক ব্যক্তি একটি বস্তুকে 30s-এ 1m উচ্চতায় ওঠায়। অপর এক ব্যক্তি একই বস্তুকে 60s-এ একই উচ্চতায় তুলতে পারে। তাদের কাজের অণুপাত হবে−",
+   "options": {
+    "ক": "1 : 2",
+    "খ": "1 : 1",
+    "গ": "2 : 1",
+    "ঘ": "4 : 1"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0109",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "K স্প্রিং ধ্রুবকের একটি স্প্রিংকে টেনে দ্বিগুণ লম্বা করা হলো। সম্পাদিত কাজ হবে-",
+   "options": {
+    "ক": "দ্বিগুণ",
+    "খ": "চারগুণ",
+    "গ": "অর্ধেক",
+    "ঘ": "এক-চতুর্থাংশ"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0110",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি পানিপূর্ণ কুয়ার গভীরতা 10m এবং ব্যাস 1.5 m। একটি পাম্প 25 মিনিটে কুয়াটির সম্পূর্ণ পানি 20m উঁচু ছাদের ট্যাংকে উঠাতে পারে।\nপাম্পটির ক্ষমতা কত?",
+   "options": {
+    "ক": "0.774 HP",
+    "খ": "1.55 HP",
+    "গ": "3.095 HP",
+    "ঘ": "3.87 HP"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0111",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি পানিপূর্ণ কুয়ার গভীরতা 10m এবং ব্যাস 1.5 m। একটি পাম্প 25 মিনিটে কুয়াটির সম্পূর্ণ পানি 20m উঁচু ছাদের ট্যাংকে উঠাতে পারে।\n0.4 HP ক্ষমতার আরও একটি পাম্প যুক্ত করলে কী পরিমাণ সময় সাশ্রয় হবে?",
+   "options": {
+    "ক": "2.34 মিনিট",
+    "খ": "2.86 মিনিট",
+    "গ": "5.13 মিনিট",
+    "ঘ": "8.51 মিনিট"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0112",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "স্প্রিং ধ্রুবকের একক কোনটি?",
+   "options": {
+    "ক": "Nm$^{2}$",
+    "খ": "Nm",
+    "গ": "Nm$^{-1}$",
+    "ঘ": "Nm$^{-2}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0113",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কাজের একক−\ni. জুল ii. kg.m$^{2}$.s$^{-2}$\niii. ইলেকট্রন ভোল্ট\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0114",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "K ধ্রুবক বিশিষ্ট একটি স্প্রিংকে টেনে দ্বিগুণ লম্বা করা হলে সম্পাদিত কাজ হবে-",
+   "options": {
+    "ক": "দ্বিগুণ",
+    "খ": "এক-চতুর্থাংশ",
+    "গ": "অর্ধেক",
+    "ঘ": "চারগুণ"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0115",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনটি অসংরক্ষণশীল বল?",
+   "options": {
+    "ক": "মাধ্যাকর্ষণ বল",
+    "খ": "বিদু্যৎ বল",
+    "গ": "চৌম্বক বল",
+    "ঘ": "সান্দ্র বল"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0116",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সংকুচিত অবস্থায় স্প্রিং এর ভিতর কোন শক্তি সঞ্চিত থাকে?",
+   "options": {
+    "ক": "বিভব শক্তি",
+    "খ": "গতি শক্তি",
+    "গ": "তাপ শক্তি",
+    "ঘ": "অন্তঃস্থ শক্তি"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0117",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "250 kg ভরের একটি বস্তু ক্রেনের সাহায্যে 0.1ms$^{-1}$ ধ্রুবকের উপরে উঠানো হলো। ক্রেনের ক্ষমতা কত?",
+   "options": {
+    "ক": "24500 w",
+    "খ": "2500 w",
+    "গ": "245 w",
+    "ঘ": "24.5 w"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0118",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "100 Nm$^{-1}$ স্প্রিং ধ্রুবকবিশিষ্ট একটি স্প্রিং কে সমান দু’ভাগে কাটা হলো। প্রতিটি খণ্ডের স্প্রিং ধ্রুবক কত Nm$^{-1}$?",
+   "options": {
+    "ক": "50",
+    "খ": "100",
+    "গ": "200",
+    "ঘ": "10$^{4}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0119",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কাজের মান শূন্য হবে যদি−\ni. সরণ না ঘটলে\nii. বলের বিপরীতে সরণ হলে\niii. যখন sinθ = 1 হয়\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0120",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি হাতুরির ভর 1kg। এটি 10ms$^{-1}$ বেগে একটি পেরেকের মাথায় আঘাত করলো। এতে পেরেক কাঠের মধ্যে সোজা 2cm ঢুকে গেলো।\nহাতুরিটি দ্বারা সম্পাদিত কাজ কত?",
+   "options": {
+    "ক": "150 J",
+    "খ": "100 J",
+    "গ": "50 J",
+    "ঘ": "25 J"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0121",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "4N ওজনের বস্তুকে ভূমি থেকে 2m উঁচুতে 3s ধরে রাখতে কাজের পরিমাণ কত হবে?",
+   "options": {
+    "ক": "0 J",
+    "খ": "40 N",
+    "গ": "120 J",
+    "ঘ": "240 J"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0122",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সরল দোলগতিতে নিচের কোন রাশিটি ধ্রুবক?",
+   "options": {
+    "ক": "প্রত্যায়নী দল",
+    "খ": "গতিশক্তি",
+    "গ": "স্থিতিশক্তি",
+    "ঘ": "পর্যায়কাল"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0123",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি ভারী ও একটি হালকা বস্তুর ভরবেগ সমান। তাদের ভরের অনুপাত ৩।\nতাদের গতিশক্তির অনুপাত-",
+   "options": {
+    "ক": "1 : 2",
+    "খ": "1 : 3",
+    "গ": "1 : $\\frac{1}{2}$",
+    "ঘ": "1 : $\\frac{1}{3}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0124",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো কণার উপর বল, $\\vec{F}$= ($\\hat{i}$ − 2$\\hat{j}$ + 3$\\hat{k}$) N প্রয়োগ করলে সরণ $\\vec{r}$ = ($\\hat{i}$ − $\\hat{j}$ + $\\hat{k}$)m হয়। কাজের পরিমাণ কত?",
+   "options": {
+    "ক": "3J",
+    "খ": "4J",
+    "গ": "5J",
+    "ঘ": "6J"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0125",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কাজ-শক্তি উপপাদ্য অনুসারে সম্পন্ন কাজ নিচের কোন রাশির পরিবর্তনের সমান?",
+   "options": {
+    "ক": "বিভব শক্তি",
+    "খ": "গতিশক্তি",
+    "গ": "বল",
+    "ঘ": "ভরবেগ"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0126",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কেনো বস্তুতে $\\vec{F}$ = (3$\\hat{i}$ + 2$\\hat{j}$ − $\\hat{k}$)N মানের বল 2 sec ক্রিয়া করায় বলের দিকে বস্তুর বেগ হয় $\\vec{v}$ = ($\\hat{i}$ + 2$\\hat{j}$ + $\\hat{k}$) ms$^{-1}$।\nক্ষমতা কত?",
+   "options": {
+    "ক": "(4$\\hat{i}$ + 4$\\hat{j}$)W",
+    "খ": "(3$\\hat{i}$ + 4$\\hat{j}$ − $\\hat{k}$)W",
+    "গ": "6 W",
+    "ঘ": "8 W"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0127",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কেনো বস্তুতে $\\vec{F}$ = (3$\\hat{i}$ + 2$\\hat{j}$ − $\\hat{k}$)N মানের বল 2 sec ক্রিয়া করায় বলের দিকে বস্তুর বেগ হয় $\\vec{v}$ = ($\\hat{i}$ + 2$\\hat{j}$ + $\\hat{k}$) ms$^{-1}$।\nবলের দ্বারা কৃতকাজ কত?",
+   "options": {
+    "ক": "12 J",
+    "খ": "16 J",
+    "গ": "2(4$\\hat{i}$ + 4$\\hat{j}$)W",
+    "ঘ": "$\\frac{1}{2}$((4$\\hat{i}$ − 4$\\hat{j}$ + 4$\\hat{k}$)W"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0128",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ঋণাত্মক কাজের শর্ত−",
+   "options": {
+    "ক": "180° ≥ θ > 90°",
+    "খ": "180° ≥ θ ≥ 90°",
+    "গ": "180° ≤ θ > 90°",
+    "ঘ": "180° ≤ θ ≤ 90°"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0129",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "অসংরক্ষণশীল বলের উদাহরণ কোনটি?",
+   "options": {
+    "ক": "চৌম্বক বল",
+    "খ": "অভিকর্ষ বল",
+    "গ": "কুলম্ব বল",
+    "ঘ": "সান্দ্র বল"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0130",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "70 Nm$^{-1}$ স্প্রিং ধ্রুবকবিশিষ্ট একটি স্প্রিংকে সমান দুইভাগে কাটা হলে প্রতিটি খন্ডের স্প্রিং ধ্রুবক হবে-",
+   "options": {
+    "ক": "70 Nm$^{-1}$",
+    "খ": "100 Nm$^{-1}$",
+    "গ": "140 Nm$^{-1}$",
+    "ঘ": "180 Nm$^{-1}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0131",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "প্রতটি সেকেন্ডে 5L পানি 8m উপরে তোলার জন্য অন্তত কত ক্ষমতার পাম্প দরকার?",
+   "options": {
+    "ক": "262 W",
+    "খ": "392 W",
+    "গ": "431 W",
+    "ঘ": "662 W"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0132",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোন শর্তের জন কৃতকাজ ধনাত্মক বলে বিবেচিত হবে?",
+   "options": {
+    "ক": "0° < θ < 90°",
+    "খ": "0° ≤ θ < 90°",
+    "গ": "0° < θ ≤ 90°",
+    "ঘ": "90° < θ < 180°"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0133",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি সংরক্ষণশীল বলের উদাহরণ?",
+   "options": {
+    "ক": "ঘর্ষণ বল",
+    "খ": "সান্দ্র বল",
+    "গ": "ঘাত বল",
+    "ঘ": "অভিকর্ষ বল"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0134",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো বস্তুতে $\\vec{F}$ = (3$\\hat{i}$ + 2$\\hat{j}$ − $\\hat{k}$)N মানের একটি বল 2 sec ধরে ক্রিয়া করায় বলের দিকে বস্তুর বেগ হয় $\\vec{V}$ = ($\\hat{i}$ + 2$\\hat{j}$ + $\\hat{k}$) ms$^{-1}$\nউদ্দীপকের তথ্যমতে কত ক্ষমতা প্রয়োগ করা হয়েছিল?",
+   "options": {
+    "ক": "(4$\\hat{i}$ + 2$\\hat{j}$) W",
+    "খ": "(4$\\hat{i}$ − 4$\\hat{j}$ + 4$\\hat{k}$)W",
+    "গ": "6W",
+    "ঘ": "8W"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0135",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো বস্তুতে $\\vec{F}$ = (3$\\hat{i}$ + 2$\\hat{j}$ − $\\hat{k}$)N মানের একটি বল 2 sec ধরে ক্রিয়া করায় বলের দিকে বস্তুর বেগ হয় $\\vec{V}$ = ($\\hat{i}$ + 2$\\hat{j}$ + $\\hat{k}$) ms$^{-1}$\nবলের দ্বারা কৃতকাজ কত?",
+   "options": {
+    "ক": "12 J",
+    "খ": "16 J",
+    "গ": "2(4$\\hat{i}$ − 4$\\hat{j}$ + 4$\\hat{k}$)J",
+    "ঘ": "$\\frac{1}{2}$ (4$\\hat{i}$ + 2$\\hat{j}$) J"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0136",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোন বল দ্বারা কৃত কাজের মান শূন্য হয়?",
+   "options": {
+    "ক": "সান্দ্র বল",
+    "খ": "সংরক্ষণশীল বল",
+    "গ": "অসংরক্ষণশীল বল",
+    "ঘ": "ঘাত বল"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0137",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো লোক 40 কেজি ভরের একটি বোঝা মাথায় নিয়ে 2 মিনিট দাঁড়িয়ে থাকলে কৃত কাজের পরিমাণ-",
+   "options": {
+    "ক": "4800 জুল",
+    "খ": "392 জুল",
+    "গ": "89 জুল",
+    "ঘ": "শূন্য জুল"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0138",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "15 m উঁচু একটি গাছের ডাল হতে 200 g ভরের একটি আম নিচের কাদা মাটিতে পড়ে 10 cm গর্তের সৃষ্টি করে। [g = 9.8 ms$^{-2}$]\nভূমি হতে কত উচ্চতায় আমটির বিভবশক্তি এর গতি শক্তির দ্বিগুণ হবে?",
+   "options": {
+    "ক": "6 m",
+    "খ": "8 m",
+    "গ": "10 m",
+    "ঘ": "12 m"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0139",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কত উচ্চতা হতে 5kg ভরের কোন বস্তুকে ছেড়ে দিলে গতিশক্তি 980 J হবে?",
+   "options": {
+    "ক": "10 m",
+    "খ": "30 m",
+    "গ": "20 m",
+    "ঘ": "40 m"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0140",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বল দ্বারা বস্তুর উপর কৃত কাজ শূন্য হবে?\ni. যদি cosθ = 0\nii. বস্তুর উপর বল প্রয়োগে উলম্বদিকে সরণ হলে\niii. বস্তুর উপর বল প্রয়োগে কোন সরণ না হলে\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i, ii ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0141",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি মোটর একটি 120 m গভীর কূপ থেকে 5 মিনিটে 400 kg পানি উত্তোলন করতে সক্ষম। মোটরটির অশ্ব ক্ষমতা কত?",
+   "options": {
+    "ক": "3.0 HP",
+    "খ": "2.8 HP",
+    "গ": "2.5 HP",
+    "ঘ": "2.1 HP"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0142",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি কণার উপর $\\vec{F}$ = 2$\\hat{i}$ + 3$\\hat{j}$ − 4$\\hat{k}$ বল ক্রিয়া করায় বলের দিকে কণাটির সরণ হয় $\\vec{r}$ = m$\\hat{i}$ + 2$\\hat{j}$ + 5$\\hat{k}$। m এর কোন মানের জন্য সম্পাদিত কাজের পরিমাণ শূন্য হবে?",
+   "options": {
+    "ক": "− 7",
+    "খ": "7",
+    "গ": "22",
+    "ঘ": "− 22"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0143",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোন কণার বিনিময়ে সবল নিউক্লিয় বল কাজ করে?",
+   "options": {
+    "ক": "ফোটন",
+    "খ": "গ্র্যাভিটন",
+    "গ": "বোসন",
+    "ঘ": "মেসন"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0144",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোন স্প্রিংকে 15N বল দ্বারা টেনে 0.03 m প্রসারিত করা হলে, স্প্রিং ধ্রুবক কত হবে?",
+   "options": {
+    "ক": "0.002 Nm$^{-1}$",
+    "খ": "0.5 Nm$^{-1}$",
+    "গ": "500 Nm$^{-1}$",
+    "ঘ": "0.02 Nm$^{-1}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0145",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি বল এবং বেগের গুণফল?",
+   "options": {
+    "ক": "শক্তি",
+    "খ": "কাজ",
+    "গ": "ক্ষমতা",
+    "ঘ": "ভরবেগ"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0146",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি স্থির বস্তুর উপর 15N এর একটি বল 4 sec ধরে কাজ করল। বলের ক্রিয়া বন্ধ হওয়ার পর বস্তুটি 9 sec এ 54 m গেল। বস্তুর ভর কত?",
+   "options": {
+    "ক": "10 kg",
+    "খ": "8 kg",
+    "গ": "12 kg",
+    "ঘ": "6 kg"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0147",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "গতিশীল বস্তুর বেগ দ্বিগুণ হলে গতিশক্তি হবে−",
+   "options": {
+    "ক": "সমান",
+    "খ": "চারগুণ",
+    "গ": "অর্ধেক",
+    "ঘ": "দ্বি-গুণ"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0148",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি অসংরক্ষণশীল বল?\ni. মহাকর্ষ বল ii. সান্দ্র বল\niii. ঘর্ষণ বল\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0149",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ভূমিতে অনুভূমিকভাবে থাকা 2kg ভরের এবং 104cm দৈর্ঘ্য, 4cm প্রস্থ ও 4cm পুরুত্বের আয়তকার দণ্ডকে উলম্ব অবস্থায় আনতে কী পরিমাণ কাজ সম্পাদিত হবে?",
+   "options": {
+    "ক": "9.8J",
+    "খ": "10.19J",
+    "গ": "12.38J",
+    "ঘ": "20.48J"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0150",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি অসংরক্ষণশীল বল?",
+   "options": {
+    "ক": "অভিকর্ষজ বল",
+    "খ": "বৈদু্যতিক বল",
+    "গ": "স্প্রিং বল",
+    "ঘ": "ঘর্ষণ বল"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0151",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "250kg ভরের একটি বস্তু ক্রেনের সাহায্যে 0.1 ms$^{-1}$ ধ্রুববেগে উপরে উঠানো হলো। ক্রেনের ক্ষমতা কত?",
+   "options": {
+    "ক": "24500W",
+    "খ": "2500 W",
+    "গ": "245 W",
+    "ঘ": "24.5 W"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0152",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি কোন ভেক্টর ক্ষেত্র $\\vec{v}$ অঘূর্ণনশীল হয় তবে নিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "সলিনয়েডাল",
+    "খ": "সংরক্ষণশীল",
+    "গ": "অসংরক্ষণশীল",
+    "ঘ": "ননসলিনয়েডাল"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0153",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "অসংরক্ষণশীল বলের উদাহরণ-",
+   "options": {
+    "ক": "মহাকর্ষ বল",
+    "খ": "তড়িৎ বল",
+    "গ": "চৌম্বক বল",
+    "ঘ": "সান্দ্রবল"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0154",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বাইফেলে গুলির বেগ যদি দ্বিগুণ করা হয় এর গতিশক্তি কতগুণ হবে?",
+   "options": {
+    "ক": "2 গুণ",
+    "খ": "4 গুণ",
+    "গ": "8 গুণ",
+    "ঘ": "16 গুণ"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0155",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "200 gm ভরের একটি বস্তু 10 m উপর থেকে পড়লে ভূমি স্পর্শ করার পূর্ব মুহূর্তে এর গতিশক্তি কত?",
+   "options": {
+    "ক": "19.6 J",
+    "খ": "39.2 J",
+    "গ": "78.4 J",
+    "ঘ": "98 J"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0156",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "পাম্পের সাহায্যে একটি পানির ট্যাঙ্কে 100 s সময়ে 1000 kg পানি উত্তোলন করা যায়। ট্যাঙ্কে পানির গড় উচ্চতা 20m হলে পাম্পের ক্ষমতা কত? (g = 9.8 ms$^{-2}$)",
+   "options": {
+    "ক": "2.96 kW",
+    "খ": "1.56 kW",
+    "গ": "1.96 kW",
+    "ঘ": "1kW"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0157",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনটি সংরক্ষণশীল বল?",
+   "options": {
+    "ক": "বায়ুর বাধা",
+    "খ": "তড়িৎ বল",
+    "গ": "ঘর্ষণ বল",
+    "ঘ": "সান্দ্র বল"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0158",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কাজের মান শূন্য হবে, যদি-\ni. সরণ না ঘটলে\nii. বলের বিপরীত সরণ ঘটলে\niii. যখন sinθ = 1 হয়\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0159",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি পানিপূর্ণ কুয়ার গভীরতা 10m এবং ব্যাস 1.5m একটি পাম্প 25 মিনিটে কুয়াটিকে পানিশূন্য করতে পারে।\nপাম্পটির ক্ষমতা কত?",
+   "options": {
+    "ক": "0.773 HP",
+    "খ": "1.543 HP",
+    "গ": "3.095 HP",
+    "ঘ": "6.190 HP"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0160",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি পানিপূর্ণ কুয়ার গভীরতা 10m এবং ব্যাস 1.5m একটি পাম্প 25 মিনিটে কুয়াটিকে পানিশূন্য করতে পারে।\n0.4 HP ক্ষমতার আরও একটি পাম্প যুক্ত করলে কী পরিমাণ সময় সাশ্রয় হবে?",
+   "options": {
+    "ক": "24.36 মিনিট",
+    "খ": "16.48 মিনিট",
+    "গ": "8.52 মিনিট",
+    "ঘ": "0.63 মিনিট"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0161",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "k স্প্রিং ধ্রুবক বিশিষ্ট একটি স্প্রিংকে কেটে সমান দুই ভাগে বিভক্ত করা হলে প্রতি টুকরার স্প্রিং ধ্রুবক কত?",
+   "options": {
+    "ক": "4k",
+    "খ": "2k",
+    "গ": "$\\frac{k}{2}$",
+    "ঘ": "$\\frac{k}{4}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0162",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি অসংরক্ষণশীল বল?",
+   "options": {
+    "ক": "আদর্শ স্প্রিং এর বল",
+    "খ": "তড়িৎ বল",
+    "গ": "চৌম্বক বল",
+    "ঘ": "ঘর্ষণ বল"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0163",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনটি অসংরক্ষণশীল বলের উদাহরণ?",
+   "options": {
+    "ক": "অভিকর্ষ বল",
+    "খ": "স্প্রিং বল",
+    "গ": "সান্দ্রতা বল",
+    "ঘ": "স্থিতিস্থাপক বল"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0164",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "m ভরের একটি বস্তু v ধ্রুব বেগে এবং ধ্রুব বল F এর বিরুদ্ধে চলে s দূরত্ব অতিক্রম করে। এই গতিকে ধরে রাখতে কত ক্ষমতার প্রয়োজন?",
+   "options": {
+    "ক": "mv",
+    "খ": "$\\frac{1}{2}$mv$^{2}$",
+    "গ": "$\\frac{1}{2}$ Fs",
+    "ঘ": "Fv"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0165",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "10 kg ভরের একটি বস্তুকে স্প্রিং থেকে ঝুলানো হয় যার স্প্রিং ধ্রুবক 200 N/m। স্প্রিং এর দৈর্ঘ্য বৃদ্ধি (স্প্রিং এর একপ্রান্ত আটকানো আছে) হবে−",
+   "options": {
+    "ক": "0.05 m",
+    "খ": "20.0 m",
+    "গ": "2.4 m",
+    "ঘ": "0.49 m"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0166",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ঋণাত্মক কাজের জন্য কোণের সীমা হল",
+   "options": {
+    "ক": "90° < θ ≤ 180°",
+    "খ": "0° < θ ≤ 90°",
+    "গ": "180° ≤ θ < 90°",
+    "ঘ": "90° < θ ≤ 0°"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0167",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি ভারী বস্তুর ভর হালকা বস্তুর ভরের দ্বিগুণ। হালকা ও ভারী বস্তু দুটির গতিশক্তির অনুপাত হবে-",
+   "options": {
+    "ক": "1 : 2",
+    "খ": "2 : 1",
+    "গ": "1 : 4",
+    "ঘ": "4 : 1"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0168",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সংরক্ষণশীল বলের ক্ষেত্রে-\ni. পূর্ণচক্রে কাজের পরিমাণ শূন্য\nii. পতিপথের উপর নির্ভর করে না\niii. প্রকৃষ্ট উদাহরণ হল অভিকর্ষ বল\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0169",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো বস্তুর ভর এবং বেগ উভয়কে বৃদ্ধি করে চারগুণ করা হলে, গতিশক্তি কত গুণ বৃদ্ধি পাবে?",
+   "options": {
+    "ক": "4",
+    "খ": "16",
+    "গ": "48",
+    "ঘ": "64"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0041",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "100 cm বাহু বিশিষ্ট কোনো ঘনকের ভর 30 kg। এরূপ পাঁচটি ঘনককে একটির ওপর আরেকটি রেখে একটি স্তম্ভ তৈরি করা হলো। অন্যদিকে অনুরূপ পাঁচটি ব্লককে ভূমিতে পাশাপাশি সংযুক্ত করে স্তম্ভটিকে খাড়া করা হলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0041-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "কর্মদক্ষতা কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0041-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কাজ-শক্তি উপপাদ্য বিবৃত ও ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0041-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "স্তম্ভের চূড়া হতে একটি বস্তুকে বিনা বাধায় পড়তে দিলে ভূমি হতে কত উচ্চতায় বিভবশক্তি গতিশক্তি অর্ধেক হবে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0041-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "স্তম্ভ তৈরির কোন উপায়টি অধিক গ্রহণযোগ্য গাণিতিকভাবে বিশ্লেষণের মাধ্যমে ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0042",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "অর্ধেক পানিপূর্ণ একটি কূয়ার গভীরতা 16m ও ব্যাস 6m। কূয়াটিকে পানিশূন্য করার জন্য 2KW ক্ষমতার ও 80% দক্ষতার একটি পাম্প চালু করা হলো। অর্ধেক পানি উত্তোলনের পর পাম্পটি বিকল হয়ে যাওয়ায় 3HP ক্ষমতার অপর একটি পাম্প 2 ঘণ্টায় কূয়াটিকে পানিশূন্য করতে সক্ষম হয়।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0042-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "অশ্বক্ষমতা কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0042-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ঘর্ষণ বল অসংরক্ষণশীল বল-ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0042-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "প্রথম পাম্পটি কত সময় পর বিকল হয়েছিল?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0042-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের দ্বিতীয় পাম্পের দক্ষতা কম ছিল কিনা-গাণিতিকভাবে বিশ্লেষণের মাধ্যমে মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0170",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি স্প্রিং বল (ধ্রুবক k) কে কেটে দুই অংশে এমনভাবে ভাগ করা হলো যে একটির দৈর্ঘ্য অপরটির দ্বিগুণ। অধিকতর লম্বা স্প্রিংটির ধ্রুবক বলের মান কত?",
+   "options": {
+    "ক": "$\\frac{2}{3}$ K",
+    "খ": "$\\frac{3}{2}$ K",
+    "গ": "3 K",
+    "ঘ": "2 K"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0171",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "40 N ওজনের বস্তুকে মেঝে থেকে 3m উঁচুতে 2 সেকেন্ড ধরে রাখতে কাজের পরিমাণ হবে-",
+   "options": {
+    "ক": "0 J",
+    "খ": "40 J",
+    "গ": "120 J",
+    "ঘ": "240 J"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0172",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বল ও সরণের মধ্যবর্তী কোণ কত হলে বলের দ্বারা কাজ সম্পন্ন হবে?",
+   "options": {
+    "ক": "45°",
+    "খ": "120°",
+    "গ": "100°",
+    "ঘ": "180°"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0173",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সরল দোলনগতি সম্পন্ন একটি কণার সরণ\nx = $\\sqrt{3}$sin2πt\nসাম্যবস্থান থেকে 1m দূরত্বে কণাটির গতিশক্তি ও বিভশক্তির অণুপাত-",
+   "options": {
+    "ক": "1 : $\\sqrt{3}$",
+    "খ": "$\\sqrt{2}$ : 1",
+    "গ": "2 : 1",
+    "ঘ": "3 : 1"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0174",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি স্প্রিং কে সম্প্রসারিত করা হলে, এর মধ্যে কোন ধরনের শক্তি সঞ্চিত হয়?",
+   "options": {
+    "ক": "বিভব শক্তি",
+    "খ": "গতিশক্তি",
+    "গ": "রাসায়নিক শক্তি",
+    "ঘ": "তাপশক্তি"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0175",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি মোটরের ক্ষমতা 16 watt, 4 min সময়ে এর দ্বারা কৃতকাজ কত হবে?",
+   "options": {
+    "ক": "64 J",
+    "খ": "3840 J",
+    "গ": "240 J",
+    "ঘ": "960 J"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0176",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "500 gm ভরের একটি বস্তু 10m উঁচু একটি ছাদ হতে পারে গেল। কোথায় এর গতিশক্তি বিভব শক্তির সমান হবে?",
+   "options": {
+    "ক": "4 m",
+    "খ": "5 m",
+    "গ": "6 m",
+    "ঘ": "7 m"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0177",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ক্ষমতার মাত্রা কোনটি?",
+   "options": {
+    "ক": "ML$^{2}$T$^{-3}$",
+    "খ": "ML$^{2}$T$^{-2}$",
+    "গ": "MLT$^{-2}$",
+    "ঘ": "ML$^{-1}$T$^{-1}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0178",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "1 watt = 1 JN$^{-1}$",
+    "খ": "1J = 1Ns$^{-1}$",
+    "গ": "1 kWh = 3.6 × 10$^{5}$ J",
+    "ঘ": "1 erg = 10$^{-7}$ J"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0179",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ক্ষমতার মাত্রা কোনটি?",
+   "options": {
+    "ক": "[MLT$^{-2}$]",
+    "খ": "[ML$^{2}$T$^{-3}$]",
+    "গ": "[ML$^{2}$T$^{-2}$]",
+    "ঘ": "[MLT$^{-3}$]"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0180",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিম্নের কোনটি শক্তির একক নয়?",
+   "options": {
+    "ক": "N-m",
+    "খ": "kW-h",
+    "গ": "J",
+    "ঘ": "N-M$^{-2}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0181",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "স্প্রিং ধ্রুবকের মাত্রা কোনটি?",
+   "options": {
+    "ক": "[ML$^{-1}$T$^{-2}$]",
+    "খ": "[MT$^{-2}$]",
+    "গ": "[ML$^{2}$T$^{-2}$]",
+    "ঘ": "[ML$^{-1}$T$^{2}$]"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0182",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোন ধরনের গতির ক্ষেত্রে বল ও বলের দিকে বস্তুর সরণের মধ্যবর্তী কোণ 0° হয়?",
+   "options": {
+    "ক": "একমাত্রিক গতি",
+    "খ": "দ্বিমাত্রিক গতি",
+    "গ": "ত্রিমাত্রিক গতি",
+    "ঘ": "বহুমাত্রিক গতি"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0183",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি W(Watt)-এর সমতুল্য?",
+   "options": {
+    "ক": "Js",
+    "খ": "Nms$^{-1}$",
+    "গ": "Nms",
+    "ঘ": "N"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0184",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "শক্তির একক হলো-\ni. জুল\nii. kgm$^{-2}$s$^{2}$\niii. ইলেকট্রন ভোল্ট\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0185",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "1 kW h = ?",
+   "options": {
+    "ক": "1000J",
+    "খ": "3.6 × 10$^{-6}$ J",
+    "গ": "3600 J",
+    "ঘ": "3.6 × 10$^{6}$ J"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0186",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বুলেট দেয়ালে 12 cm প্রবেশের পর বেগ অর্ধেক হারায়। বুলেটটি দেওয়ালে কতটুকু প্রবেশ করবে?",
+   "options": {
+    "ক": "3 cm",
+    "খ": "12 cm",
+    "গ": "16 cm",
+    "ঘ": "24 cm"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0187",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বুলেট নির্দিষ্ট পুরুত্বের তক্তা ভেদ করার পর বেগ $\\frac{1}{16}$ অংশ হ্রাস পায়। অনুরূপ কয়টি তক্তা ভেদ করতে পারবে?",
+   "options": {
+    "ক": "6টি",
+    "খ": "3টি",
+    "গ": "8টি",
+    "ঘ": "4টি"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0188",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "গতিশক্তির মাত্রা হলো−",
+   "options": {
+    "ক": "MLT$^{2}$",
+    "খ": "ML$^{-2}$T$^{-2}$",
+    "গ": "ML$^{2}$T$^{-2}$",
+    "ঘ": "ML$^{2}$T$^{2}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0189",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বন্দুকের গুলি কোনো দেয়ালের মধ্যে 9 cm প্রবেশের পর অর্ধেক বেগ হারায়। গুলিটি আর কত দূর প্রবেশ করবে?",
+   "options": {
+    "ক": "4.5 cm",
+    "খ": "3 cm",
+    "গ": "5 cm",
+    "ঘ": "4 cm"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0190",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "এক কিলোওয়াট ঘণ্টা সমান−",
+   "options": {
+    "ক": "3.6 × 10$^{6}$J",
+    "খ": "3.6 × 10$^{5}$J",
+    "গ": "36 × 10$^{3}$J",
+    "ঘ": "1000J"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0191",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "1 Watt = 1JN$^{-1}$",
+    "খ": "1J = 1Ns$^{-1}$",
+    "গ": "1kWh = 3.6 × 10$^{5}$J",
+    "ঘ": "1erg= 10$^{-7}$J"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0192",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি শক্তির একক নয়?",
+   "options": {
+    "ক": "kWhr",
+    "খ": "Nm",
+    "গ": "kgms$^{-1}$",
+    "ঘ": "Ws"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0193",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কিলোওয়াট ঘন্টার সাথে জুলের সম্পর্ক - 1kwh = ?",
+   "options": {
+    "ক": "3.4 × 10$^{6}$ J",
+    "খ": "3.6 × 10$^{6}$ J",
+    "গ": "3.8 × 10$^{6}$ J",
+    "ঘ": "3.2 × 10$^{6}$ J"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0194",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি স্প্রিং ধ্রুবকের মাত্রা?",
+   "options": {
+    "ক": "MT$^{2}$",
+    "খ": "MT$^{-2}$",
+    "গ": "ML$^{-2}$T$^{-3}$",
+    "ঘ": "ML$^{-2}$T$^{2}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0195",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি শূন্য হলেও কাজ সম্পন্ন হবে?",
+   "options": {
+    "ক": "বল",
+    "খ": "সরণ",
+    "গ": "বল ও সরণের মধ্যবর্তী কোণ",
+    "ঘ": "ত্বরণ"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  }
+ ]
+}

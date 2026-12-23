@@ -7,6 +7,8 @@
       if (!r) return { uid, e: it.e, kind: 'missing', marks: 0, status: 'missing', got: 0, sec: it.sec };
       const base = { uid, e: it.e, kind: r.kind === 'mcq' ? 'mcq' : 'written', marks: r.marks, sec: it.sec };
       if (r.kind === 'mcq') {
+        // no answer key: never counted right or wrong, and left out of the total
+        if (!r.q.answer) return Object.assign(base, { marks: 0, given: ans, status: 'nokey', got: 0 });
         if (!ans) return Object.assign(base, { status: 'unanswered', got: 0 });
         return Object.assign(base, { given: ans, status: ans === r.q.answer ? 'correct' : 'wrong', got: ans === r.q.answer ? r.marks : 0 });
       }

@@ -1,0 +1,3126 @@
+{
+ "chapter": "ch-03",
+ "questions": [
+  {
+   "id": "hsc-phy1-03-cq-0001",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি দাতব্য প্রতিষ্ঠানের জন্য অর্থ সংগ্রহের প্রচেষ্টায় অংশগ্রহণকারীদের কিছু ভ্যানের উপর একটি বল কিক মারার জন্য স্পন্সর করা হয়। ভ্যানগুলি প্রতিটি 2m উঁচু এবং 1.8m প্রস্থ এবং অনুভূমিকভাবে ভূমিতে অবস্থিত। হামজা চৌধুরী ভূমির সাথে 30° কোণে 22ms$^{-1}$ বেগে বলকে কিক করেন। g = 10 ms$^{-2}$.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-03-cq-0001-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "প্রাস কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0001-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, সর্বাধিক প্রক্ষেপণ সীমার ক্ষেত্রে সর্বোচ্চ অবস্থানে গতিশক্তি প্রাথমিক গতিশক্তির অর্ধেক হয়।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0001-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "বলটি সর্বাধিক কত উচ্চতায় উঠবে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0001-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "হামজা চৌধুরী কি 19টি ভ্যান পার করতে পারবে কিনা? গাণিতিকভাবে ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0001",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বস্তুর বেগ v = (6t$^{2}$ + 3t)ms$^{-1}$, 3s পরে বস্তুর সরণ কত?",
+   "options": {
+    "ক": "90 m",
+    "খ": "67.5 m",
+    "গ": "63 m",
+    "ঘ": "27 m"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0002",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "h উচ্চতা থেকে ভূমিতে পড়ার ক্ষেত্রে শেষ বেগ v হলে প্রয়োজনীয় সময় নিচের কোনটি?",
+   "options": {
+    "ক": "2v/g",
+    "খ": "v/2g",
+    "গ": "v/g",
+    "ঘ": "v$^{2}$/2g"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0003",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "100 kg ভরের একটি পাথরকে 200 m উঁচু থেকে ফেলে দেয়া হলো। বাতাসের বাধা অগ্রাহ্য করা হলে এবং g = 9.8 ms$^{-2}$ হলে 3s পর পাথরটি মাটি থেকে কত উঁচুতে থাকবে?",
+   "options": {
+    "ক": "14.7 m",
+    "খ": "44.1 m",
+    "গ": "155.9 m",
+    "ঘ": "185.3 m"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0004",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি v(t) = 6t + 2 হয়, তবে 2s পর সরণ (displacement) কত হবে?",
+   "options": {
+    "ক": "16",
+    "খ": "26",
+    "গ": "28",
+    "ঘ": "56"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0005",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "অনুভূমিকভাবে নিক্ষিপ্ত বস্তুর গতিপথ হয়-",
+   "options": {
+    "ক": "উপবৃত্তাকার",
+    "খ": "অধিবৃত্তাকার",
+    "গ": "বৃত্তাকার",
+    "ঘ": "রৈখিক"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0006",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বলকে এমনভাবে কিক করা হলো যে এটি সর্বোচ্চ 40 m উচ্চতায় উঠে 40 m আনুভূমিক দূরত্বে গিয়ে পড়ল।\nবলটি কত কোণে কিক করা হয়েছে?",
+   "options": {
+    "ক": "75°",
+    "খ": "75.69°",
+    "গ": "75.96°",
+    "ঘ": "76°"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0007",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বলকে এমনভাবে কিক করা হলো যে এটি সর্বোচ্চ 40 m উচ্চতায় উঠে 40 m আনুভূমিক দূরত্বে গিয়ে পড়ল।\nবলটির ক্ষেত্রে−\ni. 28.68 ms$^{-1}$ বেগে কিক করা হয়েছে\nii. বেগ 2.85 s সময় পর উলম্বের সাথে লম্ব হবে\niii. 3.5 s পর বেগ আনুভুমিকের সাথে 42° কোণে নিম্নমুখী\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0008",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো বস্তুর অবস্থান x = (12 ms$^{-1}$)t − (1.2 ms$^{-1}$)t$^{2}$. যেখানে অবস্থান x সময় t এর উপর নির্ভরশীল।\nt = 3 s সময়ে বস্তুটির বেগের মান কত হবে?",
+   "options": {
+    "ক": "4.4 ms$^{-1}$",
+    "খ": "4.8 ms$^{-1}$",
+    "গ": "10.8 ms$^{-1}$",
+    "ঘ": "25.2 ms$^{-1}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0009",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "S = $\\frac{1}{3}$ t$^{3}$ + 3t অনুসারে একটি বস্তু সরলরেখায় চলছে। 2 সেকেন্ড পর বেগ কত?",
+   "options": {
+    "ক": "2 একক",
+    "খ": "3 একক",
+    "গ": "7 একক",
+    "ঘ": "8 একক"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0010",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি গাড়ি প্রথম X মিনিটে Y km এবং পরবর্তী Y মিনিটে X km যায়। গাড়িটির গড় দ্রুতি কত?",
+   "options": {
+    "ক": "60 kms$^{-1}$",
+    "খ": "60 kmh$^{-1}$",
+    "গ": "60 mh$^{-1}$",
+    "ঘ": "60 ms$^{-1}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0011",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বয় \\ড়(♦,♦) স্থির অবস্থা থেকে যাত্রা শুরু করে একটি বস্তুর বেগ v(t) = (6t$^{2}$ + 2t)ms$^{-1}$. 2sec পর বস্তুটির সরণ কত m?",
+   "options": {
+    "ক": "20",
+    "খ": "26",
+    "গ": "28",
+    "ঘ": "56"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0012",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "স্থির অবস্থান হতে গতিশীল কোনো বস্তুর দ্বিতীয় ও তৃতীয় সেকেন্ডে অতিক্রান্ত দূরত্বের অনুপাত কত?",
+   "options": {
+    "ক": "4 : 5",
+    "খ": "3 : 5",
+    "গ": "2 : 3",
+    "ঘ": "1 : 2"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0013",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি প্রাসের ভূমি হতে 5m উচ্চতায় বেগ v = 10($\\sqrt{2}$i + j)m/s\nবস্তুটির প্রাথমিক বেগ কত?",
+   "options": {
+    "ক": "10 ms$^{-1}$",
+    "খ": "10$\\sqrt{2}$ ms$^{-1}$",
+    "গ": "20 ms$^{-1}$",
+    "ঘ": "20$\\sqrt{2}$ ms$^{-1}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0014",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো কণার অবস্থান ভেক্টর, $\\vec{r}$= $\\hat{i}$ sin 2t + $\\hat{j}$cos 4t\n$\\vec{V}$ কোনটি?",
+   "options": {
+    "ক": "2$\\hat{i}$cos2t + 4$\\hat{j}$sin4t",
+    "খ": "$\\hat{i}$cos2t − 4$\\hat{j}$sin4t",
+    "গ": "2$\\hat{i}$cos2t + $\\hat{j}$sin4t",
+    "ঘ": "2$\\hat{i}$cos2t − 4$\\hat{j}$sin4t"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0015",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দ্বিমাত্রিক গতির ক্ষেত্রে গতিপথের বিভিন্ন স্থানের স্থানাঙ্ক কয়টি?",
+   "options": {
+    "ক": "৩টি",
+    "খ": "২টি",
+    "গ": "১টি",
+    "ঘ": "০টি"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0016",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "রবিন একটি ক্রিকেট বলকে 30° কোণে 25ms$^{-1}$ বেগে ব্যাট দ্বারা আঘাত করে। (g = 9.8 ms$^{-2}$)\nব্যাটসম্যান থেকে 80 m দূরে থাকা একজন ফিল্ডার নূ্যনতম কত বেগে দৌড়ালে বলটি মাটিতে পড়ার পূর্বে ধরতে পারবে?",
+   "options": {
+    "ক": "9.72 ms$^{-1}$",
+    "খ": "11.22 ms$^{-1}$",
+    "গ": "31.37 ms$^{-1}$",
+    "ঘ": "36.23 ms$^{-1}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0017",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "খাড়া উপরের দিকে নিক্ষিপ্ত বস্তুর অনুভূমিক দূরত্ব R এর মান কত?",
+   "options": {
+    "ক": "R = R$_{max}$",
+    "খ": "R = $\\frac{v^{0}}{2}$",
+    "গ": "R = $\\frac{v^{0}}{g}$",
+    "ঘ": "R = 0"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0018",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "প্রক্ষেপকের বিচরণকালের সমীকরণ−",
+   "options": {
+    "ক": "T = $\\frac{V_{0}sin\\theta ^{\\circ}}{g}$",
+    "খ": "T = $\\frac{2V_{0}sin\\theta ^{\\circ}}{g}$",
+    "গ": "T = $\\frac{2V_{0}cos\\theta ^{\\circ}}{g}$",
+    "ঘ": "T = $\\frac{V_{0}cos\\theta ^{\\circ}}{g}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0019",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "200 m দীর্ঘ একটি ট্রেন 36 km h$^{-1}$ বেগে চলে 600 m দীর্ঘ একটি ব্রিজ অতিক্রম করে। ব্রিজটি অতিক্রম করতে ট্রেনটির কত সময় লাগবে?",
+   "options": {
+    "ক": "60 sec",
+    "খ": "80 sec",
+    "গ": "16.6 sec",
+    "ঘ": "22.22 sec"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0020",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "u বেগে ভূমি থেকে উপরের দিকে নিক্ষিপ্ত কোনো বস্তু ভূমিতে ফিরে আসতে কত সময় নিবে?",
+   "options": {
+    "ক": "u/g",
+    "খ": "2u/g",
+    "গ": "0",
+    "ঘ": "H/2"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0021",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দুর্বল নিউক্লিয় বলের ক্ষেত্রে কোন উত্তর সঠিক?\ni. এই বল অস্থিতিশীল নিউক্লিয়াসের কারণ\nii. এই বলের পাল্লা 10$^{-16}$ m\niii. এই বলের জন্য দায়ী ফোটন\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i",
+    "খ": "i ও ii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0022",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "0.1 kg ভরের স্থির বস্তুর উপর সমবল প্রয়োগ করায় বস্তুটি 10ms$^{-2}$ সমত্বরণে চলতে থাকে। বস্তুটির উপর প্রযুক্ত বলের মান কত?",
+   "options": {
+    "ক": "0.1N",
+    "খ": "1 N",
+    "গ": "10 N",
+    "ঘ": "100 N"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0023",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বস্তুর ত্বরণ থাকবে কখন?",
+   "options": {
+    "ক": "বেগ থাকলে",
+    "খ": "গতিশক্তি থাকলে",
+    "গ": "বল প্রযুক্ত থাকলে",
+    "ঘ": "ভরবেগ থাকলে"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0024",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সরল দোল গতিসম্পন্ন একটি কণার ρ সরণ–\nY = 0.5 sin 4πt মিটার (m).\nউক্ত সরল দোলরত কণার−\ni. কম্পাঙ্ক = 2Hz\nii. বেগ = 2π cos 4πt ms$^{-1}$\niii. ত্বরণ = 4π$^{2}$ sin 4πt ms$^{-2}$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0025",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বস্তুসমূহ সমত্বরণে গতিশীল হলে 15 kg ভরের বস্তুর উপর কার্যকর বল F$_{3}$ এর মান কত?",
+   "options": {
+    "ক": "50 N",
+    "খ": "75 N",
+    "গ": "125 N",
+    "ঘ": "150 N"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/01-image62.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0026",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোন মৌলিক বলের পাল্লা সবচেয়ে কম?",
+   "options": {
+    "ক": "মহাকর্ষ বল",
+    "খ": "তাড়িতচুম্বক বল",
+    "গ": "সবল নিউক্লীয় বল",
+    "ঘ": "দুর্বল নিউক্লীয় বল"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0027",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি কার ও একটি মোটর সাইকেল একই দিকে যথাক্রমে v$_{c }$ও v$_{m}$ বেগে গতিশীল হলে কারের সাপেক্ষে মোটর সাইকেলের আপেক্ষিক বেগ কত?",
+   "options": {
+    "ক": "v$_{c }$− v$_{m}$",
+    "খ": "v$_{m }$− v$_{c}$",
+    "গ": "v$_{c }$+ v$_{m}$",
+    "ঘ": "$\\frac{v_{c}}{v_{m}}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0028",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সর্বনিম্ন কত বেগে ভূ-পৃষ্ঠ হতে কোনো বস্তুকে উপরের দিকে নিক্ষেপ করলে তা আর কখনো ফিরে আসবে না?",
+   "options": {
+    "ক": "2gR",
+    "খ": "gR",
+    "গ": "$\\sqrt{2gR}$",
+    "ঘ": "$\\sqrt{2gR^{2}}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0029",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "P বিন্দুতে রাখা m ভরের বস্তুটি P বিন্দু হতে PR বরাবর R বিন্দুতে আসে।\nP হতে R এ বস্তুটি পৌঁছায়–",
+   "options": {
+    "ক": "সমমন্দনে",
+    "খ": "সমত্বরণে",
+    "গ": "সমবেগে",
+    "ঘ": "অসম ত্বরণে"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/01-image136.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-03-cq-0002",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "আরিয়ান ভূমি থেকে একটি ফুটবল v$_{0}$ আদি বেগে কিক করল যা অনুভূমিকের সাথে θ কোণ তৈরি করে। 3 সেকেন্ড পর ফুটবলটির বেগ পাওয়া গেল v = 3$\\hat{i}$ + 2$\\hat{j}$ m/s। ধরে নাও অভিকর্ষজ ত্বরণ g = 9.8 m/s$^{2}$।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-03-cq-0002-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "অপারেটর কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0002-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "প্রাসের গতির কোন বিন্দুতে গতিশক্তি সর্বনিম্ন হবে? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0002-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "3 সেকেন্ড পর ফুটবলটির অনুভূমিক সরণ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0002-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "t = 3s সময়ে ফুটবলের অবস্থান এবং এর সর্বোচ্চ উচ্চতার মধ্যে উল্লম্ব উচ্চতার পার্থক্য নির্ণয় করো। গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-cq-0003",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "অনুশীলনের সময় দুইজন ফুটবল খেলোয়াড় যথাক্রমে 30° এবং 60° কোণে 10ms$^{-1}$ বেগে ফুটবলে লাথি মারল। বলটি মাটিতে পড়ার ঠিক আগ মুহূর্তে একজন গোলরক্ষক দাঁড়িয়ে গেল।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-03-cq-0003-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "প্রাস কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0003-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ঘূর্ণায়মান কণার ক্ষেত্রে রৈখিক বেগ, কৌণিক বেগের সাথে লম্বভাবে থাকে− ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0003-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "প্রথম খেলোয়াড়ের ক্ষেত্রে 1 সেকেন্ড পর বলটির বেগ কত হবে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0003-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "গোলরক্ষক কি একই সময়ে দুটি ফুটবল ধরতে পারবে? গাণিতিকভাবে তোমার উত্তরের পক্ষে যুক্তি দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-cq-0004",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি প্রক্ষেপকের আনুভূমিক পাল্লা 79.3 m এবং বিচরণকাল 5.3 s।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-03-cq-0004-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "স্বাধীনতার মাত্রা (Degrees of freedom) কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0004-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "‘ভেক্টর বিভাজন হলো ভেক্টর যোজনের বিপরীত প্রক্রিয়া’ঙ্ ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0004-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক থেকে প্রক্ষেপণ কোণ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0004-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "আনুভূমিক পাল্লা একই রেখে বিচরণকাল পরিবর্তন করতে হলে প্রক্ষেপণ কোণ কত হতে হবে? গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-cq-0005",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি বস্তুকে 30m উচ্চতার একটি টাওয়ারের উপর থেকে 20 ms$^{-1}$ বেগে 30° কোণে উপরের দিকে নিক্ষেপ করা হলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-03-cq-0005-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "প্রক্ষেপক (Projectile) কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0005-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "স্থিতিস্থাপক বল এবং মহাকর্ষ বল দ্বারা কৃতকাজের মধ্যে পার্থক্য ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0005-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "বস্তুটি মাটিতে পড়তে কত সময় নেবে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0005-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "‘ভূমিতে আঘাত করার আগে বস্তুটির অতিক্রান্ত আনুভূমিক দূরত্ব এর আনুভূমিক পাল্লার চেয়ে বেশি হবে’ঙ্ গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-cq-0006",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A বস্তুটিকে ভূমির সাথে 30° কোণে 40 m/s বেগে এবং B বস্তুটিকে 40° কোণে ভূমির সাথে 30 m/s বেগে একই সময় নিক্ষেপ করা হলো। A ও B বস্তু দুটির ভর যথাক্রমে 0.5kg এবং 0.2kg।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-03-cq-0006-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তাৎক্ষণিক ত্বরণ কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0006-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "বাতাসের প্রবাহের দিকে দৌড়ালে বাতাসের বেগ কম মনে হয় কেন? ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0006-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "1.5 সেকেণ্ড পরে A বস্তুটির ভরবেগ কত হবে নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0006-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "নিক্ষেপের কত সময় পর প্রাস দুইটির উচ্চতার পার্থক্য 0.5m হবে বলে তুমি মনে করো-গাণিতিক বিশ্লেষণপূর্বক তোমার মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-cq-0007",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "ক্রিকেট খেলার মাঠে রিপন ব্যাট দিয়ে বলকে আঘাত করায় বলটি 30m/s বেগ প্রাপ্ত হয় এবং সর্বোচ্চ অনুভূমির দূরত্ব অতিক্রম করে। সঙ্গে সঙ্গে একজন ফিল্ডার ক্যাচ ধরার জন্য 10m/s বেগে দৌড় শুরু করে এবং 40 m অতিক্রম করে [g=9.8m/s$^{2}$]",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-03-cq-0007-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "প্রাস কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0007-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "নিক্ষেপণ কোণ 45° হলে প্রাসের পাল্লা সর্বাধিক হয় ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0007-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "2s পরে বলটির বেগ কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0007-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "বলটি মাটিতে পড়ার আগে ফিল্ডার ক্যাচ ধরতে পারবে কি-না? গাণিতিকভাবে বিশ্লেষণের মাধ্যমে মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-cq-0008",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নওশাদ 30m দূরত্বে একটি গাছের ডালে ঝুলে থাকা একটি বানরকে লক্ষ করে অনুভূমিকের সাথে 200° কোণে 35ms$^{-1}$ বেগে একটি কলা ছুড়ে মারল। কলাটিকে ধরার জন্য কলাটি নিক্ষেপের মুহূর্তে বুদ্ধিমান বানরটি এর অবস্থান হতে মুক্তভাবে নিচের দিকে পড়তে শুরু করল।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-03-cq-0008-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "বিচরণকাল কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0008-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ভূমি হতে তীর্যকভাবে নিক্ষিপ্ত বস্তুর অনুভূমিক ত্বরণ থাকে না কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0008-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "নিক্ষেপের 1s পর কলাটির বেগ কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0008-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ভূমি হতে গাছের ডালের উচ্চতা 12m হলে বানরের পক্ষে কলাটি ধরা সম্ভব কী? গাণিতিক ব্যাখ্যা দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-cq-0009",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি বস্তুকে 40ms$^{-1}$ বেগে অনুভূমিকের সাথে 60° কোণে নিক্ষেপ করা হলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-03-cq-0009-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তাৎক্ষণিক বেগ কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0009-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "বৃত্তাকার ট্র্যাকে কোনো দৌড়বিদ সমবেগে দৌড়াতে পারে না কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0009-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "1s পরে বস্তুটির বেগের মান কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0009-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রাসটির নিক্ষেপণ বিন্দু থেকে X অক্ষ বরাবর 15m দূরে 25m উঁচু দেয়াল অতিক্রম করতে পারবে কী? গাণিতিক বিশ্লেষণের মাধ্যমে তোমার মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-cq-0010",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একজন ফুটবল খেলোয়াড় গোলপোস্টের 25m সামনে হতে ভূমির সাথে 20° কোণে এবং 20m/s বেগে ফুটবলকে কিক করে। গোলপোস্টের উচ্চতা 2m.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-03-cq-0010-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "প্রাস কি?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0010-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "উপরের দিকে নিক্ষিপ্ত বস্তুর গতিবেগ হ্রাস পায় কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0010-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "1 sec পর বলটির বেগ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0010-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উক্ত বল হতে গোল হওয়ার সম্ভাবনা গাণিতিক বিশ্লেষণের মাধ্যমে ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-cq-0011",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রে একটি বস্তুকে ১ম ক্ষেত্রে একটি নির্দিষ্ট কোণে নিক্ষেপ করা হলে বস্তুটির অনুভূমিক পাল্লা সর্বাধিক উচ্চতার সমান হয়। ২য় ক্ষেত্রে বস্তুটিকে চিত্র অনুসারে নিক্ষেপ করা হয়।",
+    "images": [
+     "data/media/hsc-phy1/02a-image63.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-03-cq-0011-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "বিচরণকাল কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0011-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "গড় বেগ শূন্য হলেও গড় দ্রুতি শূন্য হয় না কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0011-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "১ম ক্ষেত্রে নিক্ষেপণ কোণ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0011-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "P বিন্দুর প্রকৃত স্থানাঙ্ক কত হবে উদ্দীপক হতে নির্ণয় করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-cq-0012",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "ক্রিকেট খেলার মাঠে ব্যাট দিয়ে বলকে আঘাত করায় বলটি 40 ms$^{-1}$ বেগ প্রাপ্ত হয় এবং সর্বোচ্চ আনুভূমিক দূরত্ব অতিক্রম করে। সঙ্গে সঙ্গে একজন ফিল্ডার ক্যাচ ধরার জন্য 8ms$^{-1}$ বেগে দৌড় শুরু করে এবং 30 m অতিক্রম করে। [g = 9.8ms$^{-2}$]",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-03-cq-0012-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "প্রাস কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0012-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "প্রাসের ক্ষেত্রে কোন সময়ে বেগ সর্বোচ্চ হবে? ব্যাখ্যা দাও।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0012-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "2s পরে বলটির বেগ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0012-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "বলটি মাটিতে পড়ার আগে ফিল্ডার ক্যাচ ধরতে পারবে কি-না? গাণিতিকভাবে বিশ্লেষণের মাধ্যমে মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-cq-0013",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি বল তামিম ইকবাল চিত্রের ন্যায় বেগ এবং কোণে আঘাত করল।",
+    "images": [
+     "data/media/hsc-phy1/02a-image70.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-03-cq-0013-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "চক্রগতির ব্যাসার্ধ কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0013-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "প্রাসের গতি দ্বিমাত্রিক হলেও ত্বরণ একমাত্রিক ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0013-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "2 sec পর বলটির উচ্চতা নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0013-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের বলটি নিক্ষেপণ কোণের সমান কোণে ভূমিতে আঘাত করবে কী? গাণিতিক বিশ্লেষণ পূর্বক মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-cq-0014",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "রাজু ভূমি থেকে (15$\\hat{\\text{র}}$+20$\\hat{\\text{ল}}$)ms$^{-1}$ বেগে একটি বলকে আঘাত করে। রাজুর থেকে 95 m দূরে থাকা রনি ক্যাচ ধরার জন্য 10$\\hat{\\text{র}}$ms$^{-1}$ বেগে দৌড় দিল।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-03-cq-0014-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "বল ধ্রুবক কি?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0014-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "নিদিষ্ট প্রাসের ক্ষেত্রে বেগের অনুভূমিক উপাংশের কোন পরিবর্তন হয় কি-না? ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0014-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "1s পরে বলটির বেগের মান নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0014-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "রনি দৌড় দিয়ে ক্যাচটি ধরতে পেরেছিল কি? গাণিতিক বিশ্লেষণের মাধ্যমে সঠিক মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-cq-0015",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "বরিশাল সরকারি মহিলা কলেজের আন্তঃবিভাগ ক্রিকেট টুর্ণামেন্ট -২০২৫ এর কোন একটি (পদার্থবিজ্ঞান বিভাগ বনাম অন্য একটি বিভাগ) ক্রিকেট ম্যাচে পদার্থবিজ্ঞান বিভাগের খেলোয়াড় সুমাইয়া 10m দূর হতে 10 m/s বেগে 60° কোণে উইকেটের পাশে দাঁড়ানো আরমিনকে বল পাঠাল। ঠিক তখনই অন্য বিভাগের ব্যাটসম্যান আশা 8 m/s বেগ 13 m দূরে নন স্ট্রাইকিং প্রান্ত থেকে দৌড় শুরু করল।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-03-cq-0015-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তাৎক্ষণিক বেগ কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0015-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "একটি প্রাসের সাপেক্ষে অন্য একটি প্রাসের গতিপথ সরলরেখা-ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0015-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের বলটির সর্বোচ্চ উচ্চতা নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0015-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের ব্যাটসম্যান আশার আউট হওয়ার সম্ভাবনা আছে কিনা? গাণিতিক যুক্তিসহ ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0030",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি কণা 2 m ব্যাসার্ধের একটি অর্ধবৃত্তাকার পথে 2 s-এ অতিক্রম করে। কণাটির গড় বেগ (Average velocity) কত?",
+   "options": {
+    "ক": "1 m/s",
+    "খ": "π m/s",
+    "গ": "2 m/s",
+    "ঘ": "2π m/s"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0031",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "প্রক্ষেপকের (projectile) গতিপথের সর্বোচ্চ বিন্দুতে বেগ এবং ত্বরণের মধ্যবর্তী কোণ কত?",
+   "options": {
+    "ক": "0",
+    "খ": "90",
+    "গ": "180",
+    "ঘ": "45"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0032",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি প্রক্ষেপকের (projectile) সর্বোচ্চ আনুভূমিক পাল্লা 200 m। এর সর্বোচ্চ উচ্চতা কত?",
+   "options": {
+    "ক": "50 m",
+    "খ": "75 m",
+    "গ": "100 m",
+    "ঘ": "200 m"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0033",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A এবং B দুটি সমান ভরের বস্তু। A কে ভূমি থেকে উপরের দিকে নিক্ষেপ করা হলো এবং B কে h = 500 m উচ্চতা থেকে খাড়া নিচের দিকে ফেলা হলো। তাদের বেগ-সময় গ্রাফ O বিন্দুতে পরস্পরকে ছেদ করে। (g=10 ms$^{-2}$)\nভূমিতে B বস্তুর বেগ কত?",
+   "options": {
+    "ক": "7 ms$^{-1}$",
+    "খ": "10 ms$^{-1}$",
+    "গ": "71 ms$^{-1}$",
+    "ঘ": "100 ms$^{-1}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/02b-image8.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0034",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একই দ্রুতিতে কিন্তু θ এবং (90° − θ) কোণে দুটি প্রক্ষিপ্ত বস্তু A ও B নিক্ষেপ করা হলো। উভয়ের ক্ষেত্রে কোন রাশিটি সমান হবে?",
+   "options": {
+    "ক": "সর্বাধিক উচ্চতা",
+    "খ": "বিচরণকাল",
+    "গ": "অনুভূমিকপাল্লা",
+    "ঘ": "বেগের উলম্ব উপাংশ"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0035",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সর্বোচ্চ উচ্চতায় একটি প্রাসের বেগ এবং ত্বরণের মধ্যবর্তী কোণ হলো-",
+   "options": {
+    "ক": "0°",
+    "খ": "45°",
+    "গ": "90°",
+    "ঘ": "180°"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0036",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সুষম বৃত্তাকার গতির ক্ষেত্রে নিচের কোন উক্তিগুলো সঠিক?\ni. কণার দ্রুতি ধ্রুব থাকে\nii. কণার বেগ ক্রমাগত পরিবর্তিত হয়\niii. কণার ত্বরণ শূন্য\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i",
+    "খ": "i ও ii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও ii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0037",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "মুক্তভাবে পড়ন্ত বস্তুর ক্ষেত্রে-\ni. বেগ পরিবর্তনশীল\nii. দূরত্ব সময়ের সমানুপাতিক\niii. ত্বরণ ধ্রুবক\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0038",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো বস্তুকে খাড়া উপরের দিকে নিক্ষেপ করা হলে, সর্বোচ্চ উচ্চতায় পৌঁছাতে সময় লাগে-",
+   "options": {
+    "ক": "t = $\\frac{Vo}{2g}$",
+    "খ": "t = $\\frac{2V_{O}}{g}$",
+    "গ": "t = $\\frac{V_{O}}{g}$",
+    "ঘ": "t = v$_{O}$g"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0039",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "প্রক্ষেপকের প্রক্ষেপণ কোণ কত হলে পাল্লা সর্বোচ্চ হবে?",
+   "options": {
+    "ক": "25°",
+    "খ": "45°",
+    "গ": "65°",
+    "ঘ": "75°"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0040",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "স্থির অবস্থা থেকে পড়ন্ত কোনো বস্তুর বেগ-",
+   "options": {
+    "ক": "পতনের সময়র ব্যস্তানুপাতিক",
+    "খ": "পতনের সময়ের সমানুপাতিক",
+    "গ": "পতনের সময়ের বর্গের ব্যস্তানুপাতিক",
+    "ঘ": "পতনের সময়ের বর্গের সমানুপাতিক"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0041",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "প্রাসের সর্বোচ্চ বিন্দুতে শূন্য হবে−",
+   "options": {
+    "ক": "বেগের অনুভূমিক উপাংশ",
+    "খ": "বেগের উলম্ব উপাংশ",
+    "গ": "ত্বরণের উলম্ব উপাংশ",
+    "ঘ": "বেগের মান"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0042",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি কাঠবিড়াল গাছের লতা বেয়ে নিচে নামছে। লতাটি যদি সর্বোচ্চ কাঠবিড়ালের ওজনের $\\frac{3}{4}$ অংশ টান সহ্য করতে পারে তাহলে লতাটি না ছিড়ে কাঠবিড়ালটি সর্বনিম্ন কত ত্বরণে নিচে নামতে পারবে?",
+   "options": {
+    "ক": "g",
+    "খ": "$\\frac{3g}{4}$",
+    "গ": "$\\frac{g}{2}$",
+    "ঘ": "$\\frac{g}{4}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0043",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "h উচ্চতা থেকে কোন বস্তুকে ভূপৃষ্ঠের সমান্তরালভাবে v = $\\frac{v_{e}}{\\sqrt{2}}$ বেগে নিক্ষেপ করা হলে তার গতিপথ হবে−",
+   "options": {
+    "ক": "অধিবৃত্তাকার",
+    "খ": "উপবৃত্তাকার",
+    "গ": "পরাবৃত্তাকার",
+    "ঘ": "বৃত্তাকার"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0044",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো বস্তুর অবস্থান x = (12 ms$^{-1}$)t − (1.2 ms$^{-1}$)t$^{2}$. যেখানে অবস্থান x সময় t এর উপর নির্ভরশীল।\nবস্তুটির ত্বরণ কত হবে?",
+   "options": {
+    "ক": "− 2.4 ms$^{-2}$",
+    "খ": "− 4.8 ms$^{-2}$",
+    "গ": "9.6 ms$^{-2}$",
+    "ঘ": "+ 2.4 ms$^{-2}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0045",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বিনা বাঁধায় মুক্তভাবে পড়ন্ত বস্তুর দ্বিতীয়, তৃতীয় ও চতুর্থ সেকেন্ডে অতিক্রান্ত দূরত্বের অনুপাত কত?",
+   "options": {
+    "ক": "1 : 4 : 9",
+    "খ": "2 : 3 : 4",
+    "গ": "4 : 9 : 16",
+    "ঘ": "2 : 4 : 16"
+   },
+   "answer": "",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0046",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সর্বনিম্ন কত বেগে ভূ-পৃষ্ঠ হতে কোনো বস্তুকে উপরের দিকে নিক্ষেপ করলে তা আর কখনো ফিরে আসবে না?",
+   "options": {
+    "ক": "11.2 kmh$^{-1}$",
+    "খ": "11.2 kms$^{-1}$",
+    "গ": "11.2 ms$^{-1}$",
+    "ঘ": "11200 kms$^{-1}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0047",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A ও B দুটি গাড়ি পরস্পর একই দিকে 10 ms$^{-1}$ ও 15 ms$^{-1}$ বেগে অগ্রসর হচ্ছে, তাদের আপেক্ষিক বেগ কত হবে?",
+   "options": {
+    "ক": "5 ms$^{-1}$",
+    "খ": "10 ms$^{-1}$",
+    "গ": "15 ms$^{-1}$",
+    "ঘ": "20 ms$^{-1}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0048",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বস্তুকে অনুভূমিকের সাথে 60° কোণে 10ms$^{-1}$ বেগে নিক্ষেপ করা হলো, নিক্ষিপ্ত বস্তুর অনুভূমিক বেগ কত?",
+   "options": {
+    "ক": "3 ms$^{-1}$",
+    "খ": "4 ms$^{-1}$",
+    "গ": "5 ms$^{-1}$",
+    "ঘ": "6 ms$^{-1}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0049",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "প্রাসের গতিপথের যেকোনো বিন্দুতে ত্বরণের অনুভূমিক উপাংশ কত?",
+   "options": {
+    "ক": "শূন্য",
+    "খ": "− g",
+    "গ": "g/2",
+    "ঘ": "g"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0050",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "প্রাসের নিক্ষেপণ বিন্দু ও পতন বিন্দুর মধ্যবর্তী দূরত্ব হলো−",
+   "options": {
+    "ক": "সরণ",
+    "খ": "দূরত্ব",
+    "গ": "পাল্লা",
+    "ঘ": "অভিক্ষেপ"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0051",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "প্রাসের ক্ষেত্রে−\ni. প্রাসের উপর একমাত্র ক্রিয়াশীল বল অভিকর্ষজ বল\nii. প্রাসের গতির ক্ষেত্রে g এর মান স্থির ধরা হয়\niii. প্রাসের গতিপথ ত্রিমাত্রিক\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0052",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "আলোক বর্ষ কিসের একক?",
+   "options": {
+    "ক": "সময়",
+    "খ": "দূরত্ব",
+    "গ": "ত্বরণ",
+    "ঘ": "বেগ"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0053",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি ভবনের ছাদ থেকে একটি প্রাস অনুভুমিকভাবে 80ms$^{-1}$ বেগে নিক্ষেপ করা হলো। ভূমি স্পর্শ করার মুহূর্তে প্রাসটি 900m অনুভূমিক দূরত্ব অতিক্রম করে। ভবনটির উচ্চতা কত?",
+   "options": {
+    "ক": "124 m",
+    "খ": "620 m",
+    "গ": "55 m",
+    "ঘ": "720 m"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0054",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি প্রাসের ভূমি হতে 5m উচ্চতায় বেগ v = 10($\\sqrt{2}$i + j)m/s\nবস্তুটির প্রক্ষেপণ কোণ কত?",
+   "options": {
+    "ক": "30°",
+    "খ": "45°",
+    "গ": "60°",
+    "ঘ": "90°"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0055",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "প্রাসের গতিপথের যে কোনো বিন্দুতে ত্বরণের অনুভূমিক উপাংশ-",
+   "options": {
+    "ক": "সর্বোচ্চ",
+    "খ": "সর্বনিম্ন",
+    "গ": "শূন্য",
+    "ঘ": "ঋণাত্মক"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0056",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ভূমির সাথে 30° কোণে এবং 50 ms$^{-1}$ বেগে উপরের দিকে একটি বস্তুকে নিক্ষেপ করা হলো।\nনিক্ষেপ করার 2 Sec পর বস্তুটির বেগ কত?",
+   "options": {
+    "ক": "62.6 ms$^{-1}$",
+    "খ": "5.4 ms$^{-1}$",
+    "গ": "31.89 ms$^{-1}$",
+    "ঘ": "43.63 ms$^{-1}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0057",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ভূমির সাথে 30° কোণে এবং 50 ms$^{-1}$ বেগে উপরের দিকে একটি বস্তুকে নিক্ষেপ করা হলো।\nউদ্দীপকের প্রাসটির−\ni. অনুভূমিক পারা 220.92 m\nii. সর্বাধিক উচ্চতা 63.77 m\niii. সর্বাধিক উচ্চতায় বেগের উলম্ব উপাংশ শূন্য\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0058",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "প্রাসের গতিপথের সর্বোচ্চ বিন্দুতে শূন্য হবে-\ni. বেগের অনুভূমিক উপাংশ\nii. বেগের উলম্ব উপাংশ\niii. ত্বরণের অনুভূমিক উপাংশ\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0059",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দুটি গাড়ি পরস্পর বিপরীত দিক থেকে যথাক্রমে 15ms$^{-1}$ ও 25ms$^{-1}$ বেগে আসছে। গাড়িদ্বয়ের আপেক্ষিক বেগ কত?",
+   "options": {
+    "ক": "10 ms$^{-1}$",
+    "খ": "35 ms$^{-1}$",
+    "গ": "40 ms$^{-1}$",
+    "ঘ": "43 ms$^{-1}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0060",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "45° কোণে নিক্ষিপ্ত প্রাসের সর্বাধিক উচ্চতা H ও অনুভূমিক পাল্লা R হলে–",
+   "options": {
+    "ক": "R = 2H",
+    "খ": "H = 3R",
+    "গ": "H = 4R",
+    "ঘ": "H = R/4"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0061",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বৃত্তাকার পথে ঘূর্ণায়মান কোনো কণার বেগ ও ত্বরণের মধ্যবর্তী কোণ-",
+   "options": {
+    "ক": "0°",
+    "খ": "45°",
+    "গ": "90°",
+    "ঘ": "180°"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0062",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বোরের হাইড্রোজেন পরমাণু মডেলের একটি ইলেকট্রন একটি প্রোটনের চারদিকে 5.2 × 10$^{-11}$ m ব্যাসার্ধের একটি বৃত্তাকার পথে 2.18 × 10$^{6}$ms$^{-1}$ বেগে প্রদক্ষিণ করে। ইলেকট্রনের ভর 9.1 × 10$^{-31}$kg।\nকেন্দ্রমুখি ত্বরণ কত?",
+   "options": {
+    "ক": "9.14 × 10$^{22}$ ms$^{-2}$",
+    "খ": "9.14 × 10$^{-22}$ ms$^{-2}$",
+    "গ": "9.14 × 10$^{20}$ ms$^{-2}$",
+    "ঘ": "9.14 × 10$^{-20}$ ms$^{-2}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0063",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি কোনো প্রাসের সর্বাধিক অনুভূমিক পাল্লা R হয় তবে তার সর্বোচ্চ উচ্চতা হবে-",
+   "options": {
+    "ক": "4R",
+    "খ": "R/2",
+    "গ": "R/4",
+    "ঘ": "2R"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0064",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো বস্তুর উপর লব্ধি বল শূন্য হলে-\ni. সমবেগে চলে\nii. সমত্বরণে চলে\niii. গতিশক্তি পরিবর্তন হয় না\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0065",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বস্তুকে অনুভূমিকের সাথে 60° কোণে 10ms$^{-1}$ বেগে নিক্ষেপ করা হলো:\nনিক্ষিপ্ত বস্তুর অনুভূমিক বেগ কত?",
+   "options": {
+    "ক": "3 ms$^{-1}$",
+    "খ": "4 ms$^{-1}$",
+    "গ": "5 ms$^{-1}$",
+    "ঘ": "6 ms$^{-1}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0066",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বস্তুকে অনুভূমিকের সাথে 60° কোণে 10ms$^{-1}$ বেগে নিক্ষেপ করা হলো:\nসর্বোচ্চ উচ্চতায় বিভব শক্তি ও গতি শক্তির অনুপাত কত?",
+   "options": {
+    "ক": "1 : 2",
+    "খ": "1 : 1",
+    "গ": "3 : 2",
+    "ঘ": "3 : 1"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0067",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "অনুভূমিক পাল্লা সর্বোচ্চ হলে নিক্ষেপণ কোণ কত হবে?",
+   "options": {
+    "ক": "30°",
+    "খ": "45°",
+    "গ": "90°",
+    "ঘ": "60°"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0068",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ভূমির সঙ্গে 60° কোণে আনত একটি প্রক্ষেপকের অনুভূমিক পাল্লা ও সর্বোচ্চ উচ্চতার অনুপাত কত?",
+   "options": {
+    "ক": "3 : 2",
+    "খ": "$\\sqrt{3}$ : 4",
+    "গ": "4 : $\\sqrt{3}$",
+    "ঘ": "4 : 3"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0069",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দুটি বস্তুর ভর 2 kg এবং 4 kg। এদের বেগ যথাক্রমে 6ms$^{-1}$ এবং 4ms$^{-1}$।\nপ্রথমটি 2m দূরত্বে থামাতে হল। এর ত্বরণ কত?",
+   "options": {
+    "ক": "− 9ms",
+    "খ": "− 1.5 ms$^{-2}$",
+    "গ": "1.5ms$^{-2}$",
+    "ঘ": "9 ms$^{-2}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0070",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "প্রাসের ক্ষেত্রে−\ni. প্রাসের উপর একমাত্র ক্রিয়াশীল বল অভিকর্ষ বল\nii. প্রাসের গতির ক্ষেত্রে g এর মান স্থির ধরা হয়\niii. প্রাসের গতিপথ ত্রিমাত্রিক\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0071",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "আনুভূমিকের সাথে 45° কোণে নিক্ষিপ্ত একটি বস্তুর আনুভূমিক পাল্লা 100m। সর্বোচ্চ উচ্চতা কত?",
+   "options": {
+    "ক": "14.43 m",
+    "খ": "17.68 m",
+    "গ": "25.00 m",
+    "ঘ": "43.00 m"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0072",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বস্তু 5$^{th}$ সেকেন্ডে 50 m এবং 10$^{th}$ সেকেন্ডে 100 m দুরত্ব অতিক্রম করে। বস্তুটির−\ni. ত্বরণ 10 ms$^{-2}$\nii. আদিবেগ 5 ms$^{-1}$\niii. 20s এ অতিক্রান্ত দূরত্ব 2100 m\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0073",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি গতিশীল বস্তুকণার বেগ v = (10 + 4t$^{2}$) সমীকরণ দ্বারা প্রকাশ করা হয়। 3 সেকেন্ড পরে বস্তুটির ত্বরণ কত?",
+   "options": {
+    "ক": "34 ms$^{-2}$",
+    "খ": "34 ms$^{-1}$",
+    "গ": "24 ms$^{-1}$",
+    "ঘ": "24 ms$^{-2}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0074",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একজন স্প্রিন্টার স্থির অবস্থা থেকে প্রথম 50 মিটার সমত্বরণে অতিক্রম করে। শেষের 50 মিটার সমবেগে অতিক্রম করে। মোট 10 সেকেন্ডে 100 মিটার অতিক্রম করে ফিনিশিং লাইনে পৌঁছানোর সময় তার বেগ কত ছিল?",
+   "options": {
+    "ক": "50 ms$^{-1}$",
+    "খ": "25 ms$^{-1}$",
+    "গ": "15 ms$^{-1}$",
+    "ঘ": "5 ms$^{-1}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0075",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "এক ব্যক্তি একটি বলকে খাড়াভাবে সর্বোচ্চ h উচ্চতায় উঠাতে পারেন। তিনি বলটিকে সর্বোচ্চ কত দূরে নিক্ষেপ করতে পারবেন?",
+   "options": {
+    "ক": "h/2",
+    "খ": "h",
+    "গ": "2h",
+    "ঘ": "4h"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0076",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "প্রাস কত মাত্রিক ঘটনা?",
+   "options": {
+    "ক": "একমাত্রিক",
+    "খ": "দ্বিমাত্রিক",
+    "গ": "ত্রিমাত্রিক",
+    "ঘ": "চতুর্মাত্রিক"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0077",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "প্রাসের সর্বোচ্চ উচ্চতায় বেগের দিক ও অভিকর্ষজ ত্বরণের মধ্যবর্তী কোণ কত?",
+   "options": {
+    "ক": "$\\frac{\\pi}{2}$",
+    "খ": "π",
+    "গ": "0",
+    "ঘ": "$\\frac{\\pi}{4}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0078",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোন বস্তুকে আনুভূমিকের সাথে 30° কোণে 30 ms$^{-1}$ বেগে নিক্ষেপ করলে সর্বাধিক আনুভূমিক পাল্লা কত?",
+   "options": {
+    "ক": "91.84 m",
+    "খ": "79.53 m",
+    "গ": "2.65 m",
+    "ঘ": "44.5 m"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0079",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো বস্তুর ত্বরণ a = (3t$^{2}$ + 3) ms$^{-2}$ হলে, স্থির অবস্থান থেকে শুরু করে 4s সময়ে অতিক্রান্ত দূরত্ব কত?",
+   "options": {
+    "ক": "126 m",
+    "খ": "88 m",
+    "গ": "65 m",
+    "ঘ": "34 m"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-cq-0016",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একজন শিকারী লক্ষ্য করেন তার সামনে 75m দূরে 10m উঁচু একটি দেয়ালে একটি ঘুঘু পাখি বসা। পাখিটি শিকার করার জন্য তিনি ভূমির সাথে 60° কোণে 30ms$^{-1}$ বেগে গুলি ছোড়েন।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-03-cq-0016-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "প্রাসের অনুভূমিক পাল্লা কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0016-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "বলের একক মৌলিক এককের মাধ্যমে ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0016-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে উল্লেখিত বুলেটটি কত সময় শূন্যে থাকবে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0016-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "শিকারী পাখিটি শিকার করতে পারবে কিনা-গাণিতিকভাবে বিশ্লেষণের মাধ্যমে মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-cq-0017",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি ফুটবল প্রশিক্ষণকালে দুজন খেলোয়াড় উভয়ই 10ms$^{-1}$ বেগে যথাক্রমে 30° এবং 60° কোণে ফুটবল কিক করলেন। একজন গোলকিপার বল দুটিকে মাটিতে পড়বার ঠিক আগে মুহূর্তে ধরবার জন্য দাঁড়িয়েছিলেন।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-03-cq-0017-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "পরম স্থিতি কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0017-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "প্রাসের গতি একমাত্রিক হতে পারে কিনা? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0017-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "১ম খেলোয়াড়ের ক্ষেত্রে 1 sec পরে বলটির বেগের মান কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0017-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "গোলকিপার স্থান পরিবর্তন না করে ভিন্ন সময়ে বল দুটি ধরতে সক্ষম হবে। এর সত্যতা গাণিতিকভাবে যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-cq-0018",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "গোলরক্ষকের 75m সামনে থেকে একজন ফুটবল খেলোয়াড় অনুভূমিকের সাথে 30° কোণে 25 ms$^{-1}$ বেগে বল কিক করে। একই সময়ে গোলকিপার বলটি ধরার জন্য বলের দিকে 10ms$^{-1}$ সমবেগে দৌড়ে যায়। [g = 9.8 ms$^{-2}$]",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-03-cq-0018-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "প্রাস কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0018-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "শীতকাল অপেক্ষা বর্ষাকালে কাপড় দেরীতে শুকায়− ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0018-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "বলটি কিক করার 1 s পর বলটির বেগ কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0018-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "বলটি ভূমিতে পড়ার আগে গোলকিপার বলটি ধরতে পারবে কিনা− গাণিতিক বিশ্লেষণ করে মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0080",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নির্দিষ্ট দিকে একটি বস্তুকণার সরণ x = 2t$^{2}$ + 3 m সমীকরণ দ্বারা প্রকাশ করা যায়। 3.0 সেকেন্ডের মধ্যে বস্তুকণাটির গড় ত্বরণ কত?",
+   "options": {
+    "ক": "4 ms$^{-2}$",
+    "খ": "5 ms$^{-2}$",
+    "গ": "6 ms$^{-2}$",
+    "ঘ": "4.5 ms$^{-2}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0081",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "প্রাসের গতিপথের যে কোন বিন্দুতে ত্বরণের অনুভুমিক উপাংশ-",
+   "options": {
+    "ক": "g",
+    "খ": "− g",
+    "গ": "$\\frac{g}{2}$",
+    "ঘ": "শূন্য"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0082",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "মুক্তভাবে পড়ন্ত কোনো বস্তুর প্রাপ্ত বেগ অতিবাহিত সময়ের−",
+   "options": {
+    "ক": "সমানুপাতিক",
+    "খ": "ব্যাস্তানুপাতিক",
+    "গ": "সমান",
+    "ঘ": "বর্গের সমানুপাতিক"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0083",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি গাড়ি স্থিরাবস্থা হতে 10 ms$^{-2}$ সমত্বরণে চলতে শুরু করলো। 10s পরে এটি কতদূর যাবে?",
+   "options": {
+    "ক": "10 m",
+    "খ": "20 m",
+    "গ": "500 m",
+    "ঘ": "100 m"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0084",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি প্রাসকে কত কোণে নিক্ষেপ করলে পাল্লা সর্বাধিক হবে?",
+   "options": {
+    "ক": "0°",
+    "খ": "45°",
+    "গ": "90°",
+    "ঘ": "18°"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  }
+ ]
+}

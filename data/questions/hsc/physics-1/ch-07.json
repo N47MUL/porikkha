@@ -8552,6 +8552,709 @@
    "images": [
     "data/media/hsc-phy1/fig-266-0.png"
    ]
+  },
+  {
+   "id": "hsc-phy1-07-mcq-0218",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "চিত্রে ‘D’ বিন্দু হচ্ছে–",
+   "options": {
+    "ক": "অসহ বল",
+    "খ": "অসহ পীড়ন",
+    "গ": "স্থিতিস্থাপক সীমা",
+    "ঘ": "স্থিতিস্থাপক ক্লান্তি"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-14-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-07-mcq-0219",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বিকৃতি বনাম পীড়ন লেখচিত্রের ঢাল কী নির্দেশ করে?",
+   "options": {
+    "ক": "স্থিতিস্থাপক গুণাংক",
+    "খ": "পয়সনের অনুপাত",
+    "গ": "মোট কৃতকাজ",
+    "ঘ": "একক আয়তনে বিভবশক্তি"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-07-cq-0056",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "X এবং Y তারের বিভিন্ন রাশির মান নিম্নের ছকে দেয়া হল:",
+    "images": [
+     "data/media/hsc-phy1/fig-71-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-07-cq-0056-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "কর্মদক্ষতা কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-07-cq-0056-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "তামার তারের পয়সনের অনুপাত 0.33 বলতে কী বুঝায়? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-07-cq-0056-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "X তারের পয়সনের অনুপাত নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-07-cq-0056-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "X ও Y তারের মধ্যে কোনটি বেশি স্থিতিস্থাপক− গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-07-cq-0057",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "P, Q ও R তারের বিভিন্ন রাশির মান নিম্নরূপ:",
+    "images": [
+     "data/media/hsc-phy1/fig-78-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-07-cq-0057-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "আপেক্ষিক আর্দ্রতা কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-07-cq-0057-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "পৃথিবীর কেন্দ্রে অভিকর্ষজ ত্বরণের মান শূন্য কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-07-cq-0057-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "'R' তারটির পয়সনের অনুপাত কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-07-cq-0057-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "P ও Q তার দুটির মধ্যে কোনটি বেশি স্থিতিস্থাপক? তোমার উত্তরের সপক্ষে গাণিতিক যুক্তি দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-07-mcq-0220",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "1 m দীর্ঘ ও 10$^{-4}$m$^{2}$ প্রস্থচ্ছেদের ক্ষেত্রফলবিশিষ্ট একটি তারে ইয়ং এর গুণাংক 2 × 10$^{-11}$Nm$^{-2}$ একে টেনে 2 cm প্রসারিত করা হল।\nপ্রসারণে কৃত কাজ কত?",
+   "options": {
+    "ক": "1 × 10$^{5}$ J",
+    "খ": "2 × 10$^{5}$ J",
+    "গ": "4 × 10$^{5}$ J",
+    "ঘ": "2 × 10$^{6}$ J"
+   },
+   "answer": "",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-07-mcq-0221",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "1 m দীর্ঘ ও 10$^{-4}$m$^{2}$ প্রস্থচ্ছেদের ক্ষেত্রফলবিশিষ্ট একটি তারে ইয়ং এর গুণাংক 2 × 10$^{-11}$Nm$^{-2}$ একে টেনে 2 cm প্রসারিত করা হল।\nউক্ত ক্ষেত্রে−\n i. পীড়ন = 4 × 10$^{9}$ N/m$^{2}$\n ii. বিকৃতি = 2 × 10$^{-2}$\n iii. সম্পাদিত কাজ ঋণাত্মক\n নিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-07-cq-0058",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "3 m লম্বা ও 4 × 10$^{-6}$ m$^{2}$ প্রস্থচ্ছেদের ক্ষেত্রফলবিশিষ্ট কোনো ধাতব তারের একপ্রান্তে 10 kg ভার ঝুলালে এটির দৈর্ঘ্য 1% বৃদ্ধি পায়। বিভিন্ন ধাতুর পয়সনের অনুপাত দেখানো হলো।",
+    "images": [
+     "data/media/hsc-phy1/fig-85-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-07-cq-0058-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "স্থিতিস্থাপক গুণাঙ্ক কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-07-cq-0058-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "“কোনো তারের স্থিতিস্থাপক বিভবশক্তি 50 J” বলতে কী বুঝায়?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-07-cq-0058-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "তারটির দৈর্ঘ্য 1% বৃদ্ধিতে কৃতকাজ কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-07-cq-0058-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "তারটি কোন পদার্থের তৈরি? মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-07-cq-0059",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিম্নের ছকে দু’টি তার A ও B এর বিভিন্ন রাশির মান প্রদান করা হলো:",
+    "images": [
+     "data/media/hsc-phy1/fig-91-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-07-cq-0059-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "পীড়নের সংজ্ঞা দাও।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-07-cq-0059-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "বায়বীয় পদার্থের আন্তঃআণবিক বল নগণ্য কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-07-cq-0059-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "বল প্রয়োগে A তারের ব্যাস কত হ্রাস পাবে নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-07-cq-0059-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "কোন তারটি দিয়ে অপেক্ষাকৃত শক্তিশালী স্প্রিং তৈরি করা যাবে? গাণিতিক বিশ্লেষণের সাহায্যে মন্তব্য করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-07-cq-0060",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিচের ছকে দুটি তার A ও B এর বিভিন্ন রাশির মান প্রদান করা হলো:",
+    "images": [
+     "data/media/hsc-phy1/fig-93-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-07-cq-0060-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "স্থিতিস্থাপক সীমার সংজ্ঞা দাও।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-07-cq-0060-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "একটি স্টিল তারের ওপর প্রযুক্ত বল এবং ব্যাসার্ধ যদি দ্বিগুণ করা হয় তবে ইয়ং এর গুণাঙ্কের কি পরিবর্তন হবে? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-07-cq-0060-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "বল প্রয়োগে A তারের ব্যাস কত হ্রাস পাবে? নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-07-cq-0060-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "কোন তারটি দিয়ে অপেক্ষাকৃত শক্তিশালী স্প্রিং তৈরি করা যাবে? গাণিতিক বিশ্লেষণের সাহায্যে মন্তব্য করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-07-cq-0061",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিম্নের ছকে দুটি তার A ও B এর বিভিন্ন রাশির মান প্রদান করা হলো:",
+    "images": [
+     "data/media/hsc-phy1/fig-96-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-07-cq-0061-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "অসহ পীড়ন কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-07-cq-0061-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "একই উপাদানের তৈরি একটি সরু ও একটি মোটা তারের ইয়ং এর গুণাংক সমান হবে কিনা– ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-07-cq-0061-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "বল প্রয়োগে A তারের ব্যাস কত হ্রাস পাবে নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-07-cq-0061-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "কোন তার দিয়ে অপেক্ষাকৃত শক্তিশালী স্প্রিং তৈরী করা যাবে– গাণিতিক বিশ্লেষণের সাহায্যে মন্তব্য করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-07-cq-0062",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "গবেষণাগারে ব্যবহারের জন্য বিশেষভাবে নির্মিত দুটি তার P ও Q নেয়া হল। পরীক্ষায় প্রাপ্ত বিভিন্ন রাশির মান নিম্নরূপ:",
+    "images": [
+     "data/media/hsc-phy1/fig-101-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-07-cq-0062-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "সরল ছন্দিত গতি কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-07-cq-0062-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "আকাশ মেঘলা থাকলে শিশির পড়ে না কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-07-cq-0062-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "'P' তারের পয়সনের অনুপাত নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-07-cq-0062-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "কোন তারটি বেশি স্থিতিস্থাপক, গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-07-cq-0063",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "X ও Y তারের বিভিন্ন রাশির মান নিম্নের ছকে দেওয়া হলো:",
+    "images": [
+     "data/media/hsc-phy1/fig-135-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-07-cq-0063-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "পৃষ্ঠটান কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-07-cq-0063-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "পারদ কাঁচনলকে ভিজায় না কিন্তু পানি ভিজায় কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-07-cq-0063-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "X-তারের পয়সনের অনুপাত নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-07-cq-0063-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের তার দুটির মধ্যে কোনটি বেশি স্থিতিস্থাপক? গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-07-cq-0064",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "2 m লম্বা ও 4 × 10$^{-4}$ m$^{2}$ প্রস্থচ্ছেদের ক্ষেত্রফলবিশিষ্ট কোনো ধাতব তারের একপ্রান্তে 10 kg ভর ঝুলালে এটি দৈর্ঘ্য 1% বৃদ্ধি পায়। বিভিন্ন ধাতুর পয়সনের অনুপাত দেখানো হলো।",
+    "images": [
+     "data/media/hsc-phy1/fig-149-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-07-cq-0064-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "স্থিতিস্থাপক গুণাঙ্ক কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-07-cq-0064-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "“কোনো তারের স্থিতিস্থাপক বিভবশক্তি 50 J” বলতে কী বুঝায়?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-07-cq-0064-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "তারটির দৈর্ঘ্য 1% বৃদ্ধিতে কৃতকাজ কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-07-cq-0064-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "তারটি কোন পদার্থে তৈরি? মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-07-mcq-0223",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একজন ছাত্র কোনো ধাতব তারের ইয়ং-এর গুণাঙ্ক নির্ণয়ের জন্য পাঠ নিয়ে ওপরের লেখচিত্রটি আঁকলো। কিন্তু সে X ও Y অক্ষে কি থাকবে তা লিখতে ভুলে গেলো। X এবং Y অক্ষে যথাক্রমে কি থাকলে ভুল বলা যাবে না?\n i. ঝুলানো ওজন ও দৈর্ঘ্য বৃদ্ধি\n ii. প্রযুক্ত বল ও দৈর্ঘ্য বৃদ্ধি\n iii. প্রযুক্ত পীড়ন ও উৎপন্ন বিকৃতি\n নিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "i, ii ও iii",
+    "ঘ": "ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-212-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-07-mcq-0224",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "পীড়ন বনাম বিকৃতি লেখচিত্রের ঢাল কী নির্দেশ করে?",
+   "options": {
+    "ক": "স্থিতিস্থাপক গুণাঙ্ক",
+    "খ": "একক আয়তনে বিভবশক্তি",
+    "গ": "পয়সনের অণুপাত",
+    "ঘ": "মোট কৃতকাজ"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-07-mcq-0225",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "স্পর্শ কোণ θ হলে−\n i. কাচ ও পানির ক্ষেত্রে 0 < θ < 90\n ii. পারদ ও কাচের ক্ষেত্রে 0 < θ < 180\n iii. কাচ ও কেরোসিনের ক্ষেত্রে 0 < θ < 90\n নিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i",
+    "খ": "ii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

@@ -1975,6 +1975,87 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-phy1-01-cq-0001",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যপট-১: পরীক্ষাগারে একটি নিরেট সিলিন্ডারের পরিমাপের জন্য স্লাইড ক্যালিপার্স ব্যবহার করা হলো। মূল স্কেল পাঠ 4.2cm এবং ভার্নিয়ার সমপাতন ৪ পাওয়া গেল। যন্ত্রটির ভার্নিয়ার ধ্রুবক 0.01cm। সিলিন্ডারটি একটি আনত তল বেয়ে নিচে গড়িয়ে পড়ছে।\nদৃশ্যপট-২: ঘূর্ণনরত অবস্থায় সিলিন্ডারটির কৌণিক বেগ $\\vec{\\omega}$ = 2$\\hat{i}$ − 3$\\hat{j}$ + $\\hat{k}$ rad/s এবং ব্যাসার্ধ ভেক্টর $\\vec{r}$ = $\\hat{i}$ − 2$\\hat{j}$ + 2$\\hat{k}$ m।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-01-cq-0001-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "পিচ (pitch) কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-01-cq-0001-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ভেক্টর গুণন বিনিময় সূত্র মেনে চলে কী? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-01-cq-0001-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "দৃশ্যপট-১ এর সিলিন্ডারটির ব্যাস নির্ণয় কর এবং আয়তন নির্ণয়ে আপেক্ষিক ত্রুটি বের করো। (ধরি ত্রুটিহীন উচ্চতা 10 cm)",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-01-cq-0001-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যপট-২ এর তথ্যের আলোকে সিলিন্ডারটির রৈখিক বেগ ভেক্টর নির্ণয় কর এবং দেখাও যে রৈখিক বেগ ব্যাসার্ধ ভেক্টরের উপর লম্ব।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-01-mcq-0080",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি স্থির তরঙ্গের সমীকরণ Y = (8 sin $\\frac{\\pi x}{4}$ cos20πt) cm।\nপর পর দুটি সুস্পন্দ বিন্দুর মধ্যবর্তী দূরত্ব কত?",
+   "options": {
+    "ক": "4 cm",
+    "খ": "8 cm",
+    "গ": "10 cm",
+    "ঘ": "80 cm"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

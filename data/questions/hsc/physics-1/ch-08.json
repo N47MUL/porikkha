@@ -8490,6 +8490,273 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-phy1-08-mcq-0200",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "0.02 kg ভরের একটি বস্তু সরলছন্দিত গতিতে স্পন্দিত হচ্ছে যার দোলনকাল 2s বিস্তার 0.2 m.\nদোলকের কার্যকর দৈর্ঘ্য কত?",
+   "options": {
+    "ক": "9.929 m",
+    "খ": "0.9964 m",
+    "গ": "0.9929 m",
+    "ঘ": "0.3171 m"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-08-cq-0063",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-phy1/fig-125-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-08-cq-0063-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "কর্মদক্ষতা কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-08-cq-0063-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সরল ছন্দিত গতি সম্পন্ন একটি কণার সরণ ও গতিশক্তির কম্পাঙ্কের গ্রাফ ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-08-cq-0063-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "B বিন্দুতে কণাটির উপর ক্রিয়াশীল প্রত্যয়নী বল নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-08-cq-0063-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "OC ও OB অবস্থান থেকে সরল দোলককে ছেড়ে দিয়ে দোলন সৃষ্টি করলে সরণের সমীকরণদ্বয় কীরূপ হবে? গাণিতিক বিশ্লেষণের মাধ্যমে দেখাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-08-cq-0064",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি সেকেন্ড দোলক ঘড়ি পাহাড়ের পাদদেশে ঠিক সময় দেয় কিন্তু পাহাড়ের চূড়ায় উঠলে 2 ঘন্টায় 8 সেকেন্ড সময়ের পার্থক্য দেখায়। পরবর্তীতে পাহাড়ের চূড়ায় সঠিকভাবে কাজ করতে 0.2% দোলকের দৈর্ঘ্য কমানো হয়। [পৃথিবীর ব্যাস 12800 km]",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-08-cq-0064-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "স্পন্দনরত বস্তু কণার দশা বলতে কী বোঝ?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-08-cq-0064-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সরল দোলকের ক্ষেত্রে L−T$^{2}$ লেখচিত্রের প্রকৃতি ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-08-cq-0064-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "পাহাড়ের উচ্চতা নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-08-cq-0064-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের দোলকের দৈর্ঘ্য কমানোর ফলে পাহাড়ের চূড়ায় দোলকটি সঠিকভাবে কাজ করেছিল কি-না? গাণিতিকভাবে যাচাই কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-08-mcq-0201",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি সরল দোলকের পর্যায়কাল 6sec এবং বিস্তার 2 cm।\nসাম্যাবস্থান থেকে কত দূরত্বে গতিশক্তি বিভব শক্তির দ্বিগুণ হবে−",
+   "options": {
+    "ক": "0.01154 m",
+    "খ": "0.0066 m",
+    "গ": "0.01414 m",
+    "ঘ": "0.045 m"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-08-mcq-0202",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি সরল দোলকের পর্যায়কাল 6sec এবং বিস্তার 2 cm।\nদোলকটিকে পৃথিবীর ব্যাসার্ধের সমান উচ্চতায় নিয়ে গিয়ে কী ব্যবস্থা নিলে সেখানে দোলকটি সেকেন্ড দোলকের ন্যায় আচরণ করবে?",
+   "options": {
+    "ক": "দৈর্ঘ্য $\\frac{1}{6}$ গুণ করতে হবে",
+    "খ": "দৈর্ঘ্য $\\frac{1}{9}$ গুণ করতে হবে",
+    "গ": "দৈর্ঘ্য $\\frac{1}{36}$ গুণ করতে হবে",
+    "ঘ": "দৈর্ঘ্য 36 গুণ করতে হবে"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-08-mcq-0203",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি সেকেন্ড দোলকের সিলিন্ডার আকৃতির বব পানিপূর্ণ অবস্থায় আছে। ববের দৈর্ঘ্য 8 cm।\nদোলকটির কার্যকর দৈর্ঘ্য কত?",
+   "options": {
+    "ক": "95 cm",
+    "খ": "99 cm",
+    "গ": "103 cm",
+    "ঘ": "107 cm"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-08-mcq-0204",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি সেকেন্ড দোলকের সিলিন্ডার আকৃতির বব পানিপূর্ণ অবস্থায় আছে। ববের দৈর্ঘ্য 8 cm।\nববটি অর্ধেক খালি করলে, এই ক্ষেত্রে দোলনকাল কত হবে?",
+   "options": {
+    "ক": "1.99 সে.",
+    "খ": "2 সে.",
+    "গ": "2.01 সে.",
+    "ঘ": "2.03 সে."
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-08-mcq-0205",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "চিত্রে m ভরের বস্তুটির কৌণিক কম্পাঙ্ক কত?",
+   "options": {
+    "ক": "$\\sqrt{\\frac{m}{k_{1} + k_{2}}}$",
+    "খ": "$\\sqrt{\\frac{k_{1}k_{2}}{m(k_{1} + k_{2})}}$",
+    "গ": "$\\sqrt{\\frac{m(k_{1} + k_{2})}{m}}$",
+    "ঘ": "$\\frac{m(k_{1} + k_{2})}{k_{1} + k_{2}}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-252-0.png"
+   ]
   }
  ]
 }

@@ -8074,6 +8074,334 @@
    "images": [
     "data/media/hsc-phy1/fig-286-0.png"
    ]
+  },
+  {
+   "id": "hsc-phy1-05-cq-0050",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রে 30 gm ভরের একটি বব সুতার সাহায্যে ঝুলানো আছে। যেখানে OC = lm, AM = 30cm এবং BN = 20 cm।",
+    "images": [
+     "data/media/hsc-phy1/fig-39-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0050-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "কর্মদক্ষতা কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0050-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "খেলনা গাড়িতে স্প্রিং যক্ত করা হয় কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0050-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "A বিন্দুতে বিভব শক্তি নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0050-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "B বিন্দুতে ববের গতিশক্তি C বিন্দুতে গতিশক্তির অর্ধেক হবে কিনা− গাণিতিক বিশ্লেষণের মাধ্যমে যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0211",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "0.02 kg ভরের একটি বস্তু সরলছন্দিত গতিতে স্পন্দিত হচ্ছে যার দোলনকাল 2s বিস্তার 0.2 m.\nস্পন্দিত বস্তুর সরণ যখন 0.1 m তখন গতিশক্তি ও স্থিতিশক্তির অনুপাত হবে কত?",
+   "options": {
+    "ক": "1 : 2",
+    "খ": "1 : 3",
+    "গ": "3 : 1",
+    "ঘ": "2 : 1"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0051",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি পানিপূর্ণ কুয়ার গভীরতা 15 m ও ব্যাসার্ধ 1 m। কুয়াটি পানিশূন্য করার জন্য 6 HP একটি পাম্প লাগানো হলো। অর্ধেক পানি উঠানোর পর পাম্পটি নষ্ট হয়ে গেল। বাকি পানি তোলার জন্য একই ক্ষমতাসম্পন্ন আরো একটি পাম্প লাগানো হল।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0051-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "জড়তার ভ্রামক কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0051-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কোনো বস্তুর গতিশক্তির সাথে ভরবেগের সম্পর্ক লেখচিত্রের সাহায্যে ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0051-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "প্রথম পাম্পের দ্বারা কৃতকাজ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0051-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "পাম্প দুটি দ্বারা পানি তুলতে সময় একই লাগবে কি? গাণিতিক বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0052",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "তারেক দেখল চিত্রের সিলিন্ডার আকৃতির কুয়াটির 75% পানি পূর্ণ এবং উক্ত পানি থেকে 25% পানি উঠাতে 4 kwatt ক্ষমতার একটি পাম্পের 5 মিনিট সময় লাগে। তারেক ধারণা করল উক্ত পাম্পের সাহয্যে উক্ত কুয়া থেকে অবশিষ্ট পানি উঠাতে আরও 20 মিনিট সময় লাগবে।",
+    "images": [
+     "data/media/hsc-phy1/fig-139-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0052-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "সংরক্ষণশীল বল কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0052-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "চাঁদের উপর পৃথিবীর আকর্ষণ বল দ্বারা কোনো কাজ হয় না কেন? ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0052-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের পাম্পের দক্ষতা কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0052-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের তারেকের ধারণা সঠিক কি-না তা গাণিতিক যুক্তিদ্বারা ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0053",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "80% দক্ষতাসম্পন্ন একটি মটর, 50% দক্ষতাসম্পন্ন একটি ক্রেনের উপর 3.73kw ক্ষমতা প্রয়োগ করে ক্রেনের সাহায্যে 2000kg ভরের একটি বস্তুকে নীচতলা হতে 10m উচ্চতা বিশিষ্ট কোন ভবনের ছাদে উঠানো হলো। পরবর্তীতে শুধু মটর দ্বারা নীচতলায় অবস্থিত 8m$^{3}$ ঘনক আকৃতির একটি পানিপূর্ণ রিজার্ভ ট্যাংক হতে 2000kg পানি একই ভবনের ছাদে উঠানো হলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0053-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "মুক্তি বেগ কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0053-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "পৃথিবীর কেন্দ্র হতে পৃথিবীর বাইরের কোন বিন্দু পর্যন্ত দুরত্বের সাথে অভিকর্ষজ ত্বরণের পরিবর্তন লেখাচিত্রের সাহায্যে ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0053-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "বস্তুটিকে ছাদে উঠাতে কত সময় লাগবে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0053-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "বস্তুটিকে ছাদে উঠাতে যে সময় লাগে তা পানি উঠানোর সময়ের দ্বিগুণ। গাণিতিক বিশ্লেষণের মাধ্যমে এর সত্যতা যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0212",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বস্তু যখন মুক্তভাবে নিচে পড়ে তখন অভিকর্ষ বল দ্বারা কৃতকাজ কেমন হয়?",
+   "options": {
+    "ক": "ঋণাত্মক",
+    "খ": "শূন্য",
+    "গ": "ধনাত্মক",
+    "ঘ": "ভরের উপর নির্ভরশীল"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0213",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি কণার উপর $\\vec{F}$ = 2$\\hat{i}$ + $\\sqrt{3}\\hat{j}$ + 4$\\hat{k}$ ধ্রুব বল প্রয়োগ করায় কণাটির $\\vec{r}$ = $\\hat{i}$ + $\\sqrt{3}\\hat{j}$ − $\\hat{k}$ সরণ হয়।\nকৃত কাজের মান কত জুল?",
+   "options": {
+    "ক": "1",
+    "খ": "3",
+    "গ": "5",
+    "ঘ": "9"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0214",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি কণার উপর $\\vec{F}$ = 2$\\hat{i}$ + $\\sqrt{3}\\hat{j}$ + 4$\\hat{k}$ ধ্রুব বল প্রয়োগ করায় কণাটির $\\vec{r}$ = $\\hat{i}$ + $\\sqrt{3}\\hat{j}$ − $\\hat{k}$ সরণ হয়।\nবলের z- উপাংশ শূন্য হলে, বল ও সরণের মধ্যবর্তী কোণ কত?",
+   "options": {
+    "ক": "80.13°",
+    "খ": "81.79°",
+    "গ": "88.36°",
+    "ঘ": "89.50°"
+   },
+   "answer": "",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

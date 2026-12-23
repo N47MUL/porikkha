@@ -8756,6 +8756,658 @@
    "images": [
     "data/media/hsc-phy1/fig-234-0.png"
    ]
+  },
+  {
+   "id": "hsc-phy1-10-cq-0069",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "X ও Y গ্যাসের যথাক্রমে 450 gm এবং 300 gm ভরকে দুটি পাত্রে রাখা আছে। প্রত্যেকটি গ্যাসের ক্ষেত্রেই মোল সংখ্যা 10. প্রথম পাত্রে গ্যাসের চাপ ও তাপমাত্রা যথাক্রমে 20 kPa এবং 350 K. অন্যদিকে দ্বিতীয় পাত্রে গ্যাসের চাপ ও তাপমাত্রা যথাক্রমে 30 kPa এবং 450 K.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-10-cq-0069-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "আপেক্ষিক আর্দ্রতা কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-10-cq-0069-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "গ্যাসের ক্ষেত্রে গড় বর্গের বর্গমূল মান নেয়া হয় কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-10-cq-0069-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "X গ্যাসের আয়তন নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-10-cq-0069-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "পাত্র দুটিকে একসাথে খুলে দিলে কোন পাত্রটি থেকে অধিক দ্রুত বেগে গ্যাস র্নিগত হবে? গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-10-mcq-0197",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তিনটি P − V গ্রাফ হচ্ছে–\nবয়েলের সূত্র অনুযায়ী নিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-20-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-10-mcq-0198",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "স্থির তাপমাত্রায় কোনো গ্যাসের ঘনত্ব ও চাপের সঠিক লেখচিত্রটি কোনটি?",
+   "options": {
+    "ক": "ক নং চিত্র",
+    "খ": "খ নং চিত্র",
+    "গ": "গ নং চিত্র",
+    "ঘ": "ঘ নং চিত্র"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-33-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-10-cq-0070",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একজন গবেষক ঢাকা ও গাইবান্ধায় স্থাপিত দুটি শুষ্ক ও আর্দ্র বাল্ব আর্দ্রতামাপক যন্ত্রে নিচের উপাত্তগুলো সংগ্রহ করলেন:\n \n17°C, 18°C, 22°C, 23°C, 30°C, 31°C, 33°C এবং 34°C তাপমাত্রায় সম্পৃক্ত বাষ্পচাপ যথাক্রমে 14.56 mm, 15.48 mm, 19.83 mm, 21.11 mm, 31.85 mm, 33.75 mm, 37.78 mm এবং 39.90 mm পারদ চাপ।",
+    "images": [
+     "data/media/hsc-phy1/fig-36-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-10-cq-0070-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "সম্পৃক্ত বাষ্পচাপ কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-10-cq-0070-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কোনো স্থানের শিশিরাংক 12°C বলতে কী বোঝায়?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-10-cq-0070-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক অনুসারে ঢাকার শিশিরাংক নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-10-cq-0070-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উপরোক্ত তথ্যমতে কোন স্থানে ভেজা কাপড় দ্রুত শুকাবে? গাণিতিক বিশ্লেষণসহ মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-10-mcq-0199",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তাপমাত্রা স্থির থাকলে আয়তন V ও চাপ P এর সম্পর্ক নিচের কোন লেখচিত্র প্রকাশ করে?\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-73-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-10-cq-0071",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দুইজন শিক্ষার্থী একটি দ্বীপে বেড়াতে গিয়ে পাশাপাশি অবস্থিত দুটি পুকুরের বায়ু বুদবুদ নিম্নরূপ পর্যবেক্ষণ করল। বায়ুমণ্ডলের চাপ = 10$^{5}$ Pa।",
+    "images": [
+     "data/media/hsc-phy1/fig-102-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-10-cq-0071-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "শিশিরাংক কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-10-cq-0071-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কোনো একটি গ্যাসের একটি অণুর গতিশক্তি তাপমাত্রার সাথে কীভাবে পরিবর্তিত হয়– লেখচিত্রের মাধ্যমে ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-10-cq-0071-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "মিঠাপানির পুকুরের গভীরতা নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-10-cq-0071-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উক্ত পুকুর দুটিতে পানির তলদেশের চাপের তারতম্য গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-10-cq-0072",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একজন আবহাওয়াবিদ দৈনিক প্রতিবেদন তৈরির জন্য একদিন ঢাকা এবং রাজশাহীতে স্থাপিত দুটি সিক্ত ও শুষ্ক বাল্ব আদ্রতা মাপক যন্ত্রের মাধ্যমে নিম্নের উপাত্তগুলো সংগ্রহ করলেন।\n \n[14°C, 16°C, 28°C, 30°C, 32°C এবং 34°C তাপমাত্রায় সম্পৃক্ত জলীয়বাষ্পের চাপ যথাক্রমে 11.99, 13.63, 28.35, 31.83, 35.66 এবং 39.90 mm Hg স্বাস্থ্যের জন্য আপেক্ষিক আর্দ্রতার স্বাচ্ছন্দ্যকর মান হলো 40% থেকে 60% পর্যন্ত]",
+    "images": [
+     "data/media/hsc-phy1/fig-107-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-10-cq-0072-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "আর্দ্রতামিতি কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-10-cq-0072-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "একই তাপমাত্রায় ভিন্ন ভিন্ন এক মোল গ্যাসের ক্ষেত্রে গড় গতিশক্তি ধ্রুব থাকে কিনা? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-10-cq-0072-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "ঐ দিন ঢাকার শিশিরাঙ্ক কত ছিল?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-10-cq-0072-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের আলোকে কোন ব্যক্তি কোথায় অধিকতর স্বস্তি বোধ করবেন? গাণিতিক বিশ্লেষণপূর্বক মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-10-mcq-0200",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "স্থির চাপে গ্যাসের তাপমাত্রার সাথে আয়তনের পরিবর্তনের লেখচিত্রে P বিন্দুর তাপমাত্রা হচ্ছে–\n i. 0°C ii. 0 K\n iii. −273°C\n নিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-108-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-10-cq-0073",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একজন গবেষক ঢাকা ও গাইবান্ধায় স্থাপিত দুটি শুষ্ক ও আর্দ্র বাল্ব আর্দ্রতা মাপক যন্ত্রে নিচের উপাত্তগুলো সংগ্রহ করলেন:\n \n17°C, 18°C, 22°C, 23°C, 30°C, 31°C, 33°C এবং 34°C তাপমাত্রায় সম্পৃক্ত বাষ্পচাপ যথাক্রমে 14.56 mm, 15.48 mm, 19.83 mm, 21.11 mm, 31.85 mm, 33.75 mm, 37.78 mm এবং 39.90 mm পারদ চাপ।",
+    "images": [
+     "data/media/hsc-phy1/fig-136-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-10-cq-0073-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "কৃত্রিম উপগ্রহ কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-10-cq-0073-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কেপলারের ২য় সূত্র ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-10-cq-0073-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "ঢাকার শিশিরাঙ্ক নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-10-cq-0073-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের স্থান দুটির মধ্যে কোথায় ভেজা কাপড় দ্রুত শুকাবে তা গাণিতিক যুক্তিসহ বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-10-cq-0074",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "কোন একদিনের তিনটি ভিন্ন স্থানের হাইগ্রোমিটারের শুষ্ক ও সিক্ত বাল্বের পাঠ এবং আপেক্ষিক আর্দ্রতা−\n \n30°C, 28°C, 24°C, 22°C, 18°C, 16°C এবং 14°C তাপমাত্রায় সম্পৃক্ত বাষ্পচাপ যথাক্রমে 31.83, 28.35, 22.38, 19.83, 15.6, 13.63 এবং 11.99 mm Hg।",
+    "images": [
+     "data/media/hsc-phy1/fig-137-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-10-cq-0074-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "মহাকর্ষ বিভব কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-10-cq-0074-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "একই কক্ষপথে স্থাপিত দুটি ভিন্ন ভরের স্যাটেলাইটের বেগ কী একই হবে না ভিন্ন হবে? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-10-cq-0074-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "রাজশাহীর দিনের তাপমাত্রা কমে 14.7°C হলে কত অংশ জলীয় বাষ্প ঘণীভূত হবে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-10-cq-0074-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক মতে ঢাকা ও খুলনার মধ্যে কোন স্থানের আবহাওয়া বেশি স্বস্তিবোধ হবে? গাণিতিক বিশ্লেষণ দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-10-cq-0075",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "কোন একটি আবদ্ধ স্থানের বায়ুর তাপমাত্রা ১৫°C এবং শিশিরাংক ৪°C। ঐ স্থানের তাপমাত্রা ৫°C কমে গেলে বায়ুর অবস্থায় পরিবর্তন পরিলক্ষিত হলো: বিভিন্ন তাপমাত্রায় সম্পৃক্ত জলীয় বাষ্প চাপ ছকে দেওয়া হল:",
+    "images": [
+     "data/media/hsc-phy1/fig-154-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-10-cq-0075-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "গড়মুক্ত পথ কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-10-cq-0075-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ভূ-পৃষ্ঠের বায়ুপূর্ণ বেলুন উর্ধ্বাকাশে অক্ষত থাকে না কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-10-cq-0075-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "তাপমাত্রার পরিবর্তনের ফলে ঐ স্থানে স্থির চাপে 5L গ্যাসের আয়তনের পরিবর্তন নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-10-cq-0075-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উক্ত স্থানে বসবাসের জন্য কেমন আরামদায়ক মনে হবে তা যুক্তিসহ বিশ্লেষণ কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-10-cq-0076",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "কোন এক দিনের যশোর শহরের আবহাওয়ার তথ্য নিম্নরূপঃ",
+    "images": [
+     "data/media/hsc-phy1/fig-157-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-10-cq-0076-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "শিশিরাঙ্ক কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-10-cq-0076-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "পরম তাপমাত্রা ও গরম শূণ্য তাপমাত্রার মধ্যে পার্থক্য ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-10-cq-0076-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "দুপুরের যশোরের সম্পৃক্ত জলীয় বাষ্প চাপ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-10-cq-0076-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উক্ত দিনে দুপুরের চেয়ে রাতে জনসাধারণের স্বস্থির কারণ গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-10-mcq-0201",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "স্থির তাপমাত্রায় নির্দিষ্ট ভরের গ্যাসের আয়তন ও চাপের লেখচিত্রটি কেমন?",
+   "options": {
+    "ক": "আয়তাকার অধিবৃত্ত",
+    "খ": "উভয়ই",
+    "গ": "পরাবৃত্ত",
+    "ঘ": "কোনোটিই নয়"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-10-mcq-0202",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "আদর্শ গ্যাসের ক্ষেত্রে P−T লেখচিত্রের আকৃতি কেমন?",
+   "options": {
+    "ক": "সরলরেখা",
+    "খ": "পরাবৃত্তাকার",
+    "গ": "অধিবৃত্তাকার",
+    "ঘ": "উপবৃত্তাকার"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-10-mcq-0203",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "স্থির তাপমাত্রায় নির্দিষ্ট ভরের আদর্শ গ্যাসের জন্য ঘনত্ব (ρ) বনাম চাপ (P) এর লেখচিত্র কোনটি?",
+   "options": {
+    "ক": "ক নং চিত্র",
+    "খ": "খ নং চিত্র",
+    "গ": "গ নং চিত্র",
+    "ঘ": "ঘ নং চিত্র"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-273-0.png"
+   ]
   }
  ]
 }

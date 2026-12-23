@@ -10211,6 +10211,463 @@
    "images": [
     "data/media/hsc-phy1/fig-231-0.png"
    ]
+  },
+  {
+   "id": "hsc-phy1-02-cq-0078",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "উপরের চিত্রটি লক্ষ করো :",
+    "images": [
+     "data/media/hsc-phy1/fig-30-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-02-cq-0078-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ব্যাসার্ধ ভেক্টর কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0078-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ট্রলি ব্যাগের হাতল লম্বা রাখা হয় কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0078-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "$\\overrightarrow{PQ}$এর সমান্তরাল একক ভেক্টর নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0078-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের আলোকে ∠POQ এবং ∠OPQ এর মান সমান কি-না? গাণিতিক বিশ্লেষণসহ যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-02-cq-0079",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\vec{A}$ = 2 $\\hat{i}$ + 3 $\\hat{j}$ + 5 $\\hat{k}$\n $\\vec{B}$ = − $\\hat{i}$ + 2 $\\hat{j}$ + 7 $\\hat{k}$\n এবং $\\vec{C}$ = $\\hat{i}$ + 7 $\\hat{j}$ − $\\hat{k}$ তিনটি ভেক্টর",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-02-cq-0079-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "অবস্থান ভেক্টর কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0079-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\hat{i}$·$\\hat{i}$ ≠ 0 কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0079-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "$\\vec{A}$ বরাবর $\\vec{B}$ এর অভিক্ষেপ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0079-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের ভেক্টর তিনটি একই সমতলে থাকবে কিনা– গাণিতিকভাবে যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-02-mcq-0233",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\hat{i}$× $\\left( \\hat{j} \\times \\hat{k}\\right)$= ?",
+   "options": {
+    "ক": "$\\hat{i}$",
+    "খ": "0",
+    "গ": "1",
+    "ঘ": "− $\\hat{i}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-02-mcq-0234",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\overrightarrow{OR}$ ভেক্টর নিচের কোনটি?",
+   "options": {
+    "ক": "2$\\hat{i}$+ 2$\\hat{j}$",
+    "খ": "2$\\hat{j}$ + 2$\\hat{k}$",
+    "গ": "2$\\hat{i}$+ 2$\\hat{k}$",
+    "ঘ": "2$\\hat{i}$ + 2$\\hat{j}$+ 2$\\hat{k}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-66-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-02-mcq-0235",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "OPQR ক্ষেত্রের ক্ষেত্রফল নিচের কোনটি?",
+   "options": {
+    "ক": "$\\frac{1}{4}$",
+    "খ": "$\\frac{1}{2}$",
+    "গ": "1",
+    "ঘ": "4"
+   },
+   "answer": "",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-67-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-02-mcq-0236",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "6 ms$^{-1}$ বেগে প্রবাহিত নদীতে 12 ms$^{-1}$ বেগে সাঁতার কাটতে সক্ষম সাঁতারু 1.2 km প্রশস্ত নদীতে সাঁতার কাটছে।\nসর্বনিম্ন কত সময়ে সাঁতারু নদী পাড়ি দিয়ে অপর পাড়ে পৌছাতে পারবে?",
+   "options": {
+    "ক": "89.44 s",
+    "খ": "100 s",
+    "গ": "115.47 s",
+    "ঘ": "200 s"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-02-mcq-0237",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "6 ms$^{-1}$ বেগে প্রবাহিত নদীতে 12 ms$^{-1}$ বেগে সাঁতার কাটতে সক্ষম সাঁতারু 1.2 km প্রশস্ত নদীতে সাঁতার কাটছে।\nসর্বনিম্ন পথে নদী পাড়ি দিতে স্রোতের সাথে কত কোণে সাঁতার কাটতে হবে?",
+   "options": {
+    "ক": "60°",
+    "খ": "90°",
+    "গ": "120°",
+    "ঘ": "150°"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-02-cq-0080",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\vec{A}$ = $\\hat{i}$ + $\\hat{j}$ − $\\hat{k}$ ও $\\vec{B}$ = 2$\\hat{i}$ − 2$\\hat{j}$ − 3$\\hat{k}$ দুটি ভেক্টর।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-02-cq-0080-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "অবস্থান ভেক্টর কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0080-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "একই জাতীয় দুটি ভেক্টরের যোগফল ও বিয়োগফল সমান হতে পারে কি? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0080-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে বর্ণিত ভেক্টরদ্বয় দ্বারা গঠিত চতুর্ভুজের ক্ষেত্রফল নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0080-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ভেক্টরদ্বয় পরস্পর লম্ব কিনা তা গাণিতিকভাবে যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-02-mcq-0238",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\vec{F}$= 2$\\hat{i}$ + 3$\\hat{j}$ − 4$\\hat{k}$ বলটির ZX সমতলে মান কত?",
+   "options": {
+    "ক": "$\\sqrt{13}$ N",
+    "খ": "$\\sqrt{20}$ N",
+    "গ": "$\\sqrt{25}$ N",
+    "ঘ": "$\\sqrt{29}$ N"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-02-mcq-0239",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "($\\hat{j}$ × $\\hat{k}$) × ($\\hat{j}$ × $\\hat{i}$) = ?",
+   "options": {
+    "ক": "0",
+    "খ": "− $\\hat{i}$",
+    "গ": "− $\\hat{j}$",
+    "ঘ": "− $\\hat{k}$"
+   },
+   "answer": "",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-02-cq-0081",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একজন কৃষকের একটি সামান্তরিক আকৃতির জমি রয়েছে যার দুইটি সংলগ্ন বাহু যথাক্রমে $\\vec{P}$ = 4$\\hat{i}$ − 4$\\hat{j}$ + $\\hat{k}$ এবং $\\vec{Q}$ = 2$\\hat{i}$ − 2$\\hat{j}$ − $\\hat{k}$। অন্যদিকে, এক ব্যক্তি তিনটি ভেক্টর যথাক্রমে $\\vec{A}$ = 3$\\hat{i}$ − 4$\\hat{j}$ + 5$\\hat{k}$ , $\\vec{B}$ = 2$\\hat{i}$ − $\\hat{j}$ + $\\hat{k}$ এবং $\\vec{C}$ = $\\hat{i}$ − 2$\\hat{j}$ − 3$\\hat{k}$ ব্যবহার করে একটি ত্রিমাত্রিক কাঠামো নির্মাণের পরিকল্পনা করলেন।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-02-cq-0081-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "কার্ল (Curl) কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0081-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "স্কেলার ক্ষেত্রকে ভেক্টর ক্ষেত্রে রূপান্তর করা সম্ভব? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0081-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "কর্ণের সাহায্যে কৃষকের জমির ক্ষেত্রফল নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0081-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ঐ ব্যক্তির পরিকল্পনাটি সফল হবে কি না? গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-02-mcq-0240",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি φ(x, y, z) = 3x$^{2}$y − y$^{3}$z$^{2}$ হয়, তবে (1, − 2, − 1) বিন্দুতে ∇φ নির্ণয় করো।",
+   "options": {
+    "ক": "− 12$\\hat{i}$ − 9$\\hat{j}$ − 16$\\hat{k}$",
+    "খ": "12$\\hat{i}$ − 9$\\hat{j}$ − 16$\\hat{k}$",
+    "গ": "− 12$\\hat{i}$ − 10$\\hat{j}$ − 16$\\hat{k}$",
+    "ঘ": "− 12$\\hat{i}$ − 9$\\hat{j}$ − 18$\\hat{k}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-02-mcq-0241",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো গতিশীল কণার কোন মুহূর্তের অবস্থান ভেক্টর $\\vec{r}$ = $\\hat{i}$cos5t + $\\hat{j}$sin5t\nউক্ত $\\vec{r}$ ভেক্টরের ক্ষেত্রটি হলো-\n i. সলিনয়ডাল\n ii. অঘূর্ণনশীল\n iii. ঘূর্ণনশীল\n নিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i",
+    "খ": "i ও ii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

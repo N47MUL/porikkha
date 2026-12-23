@@ -3719,6 +3719,192 @@
    "images": [
     "data/media/hsc-phy1/fig-287-0.png"
    ]
+  },
+  {
+   "id": "hsc-phy1-03-cq-0024",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-phy1/fig-146-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-03-cq-0024-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "প্রাসের বিচরণকাল কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0024-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "রৈখিক বেগ এবং কৌণিক বেগের মধ্যে সম্পর্ক কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0024-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "প্রাসটির পাল্লা নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0024-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রাসটির নিক্ষেপ বিন্দু থেকে X অক্ষ বরাবর 20m দূরে 25m উঁচু দেয়ালে আঘাত করতে পারবে কী? গাণিতিক বিশ্লেষণের মাধ্যমে তোমার মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0096",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ত্বরণ-সময় লেখচিত্রের নিচের ক্ষেত্রফল হলো কণার-",
+   "options": {
+    "ক": "সরণ",
+    "খ": "বেগ",
+    "গ": "বেগের পরিবর্তন",
+    "ঘ": "অতিক্রান্ত দূরত্ব"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0097",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "40 কেজি ভরের একটি ছেলে অনুভূমিকের সাথে 30° কোণে আনত একটি ওয়াটার স্লাইডের ওপর দিয়ে নিচে নামছে। উপরের দিকে ঘর্ষণ বলের মান 120 N, মাধ্যাকর্ষণ জনিত ত্বরণ 9.81 মিটার/সেকেন্ড$^{2}$।\nছেলেটির ত্বরণ কত?",
+   "options": {
+    "ক": "2.9 ms$^{-2}$",
+    "খ": "1.9 ms$^{-2}$",
+    "গ": "4.9 ms$^{-2}$",
+    "ঘ": "8.9 ms$^{-2}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0098",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সরলরেখা বরাবর গতিশীল কোনো কণার সরণ s এবং সময় t হলে−\n i. বেগ v = $\\frac{ds}{dt}$\n ii. ত্বরণ a = v $\\frac{dv}{ds}$\n iii. বেগ-সময় লেখচিত্রের ঢাল সরণ নির্দেশ করে\n নিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0099",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো গতিশীল কণার কোন মুহূর্তের অবস্থান ভেক্টর $\\vec{r}$ = $\\hat{i}$cos5t + $\\hat{j}$sin5t\nকণাটির তাৎক্ষণিক বেগ−",
+   "options": {
+    "ক": "5($\\hat{j}$cos5t − $\\hat{i}$sin5t)",
+    "খ": "($\\hat{j}$cos5t − $\\hat{i}$sin5t)",
+    "গ": "5($\\hat{i}$cos5t − $\\hat{j}$sin5t)",
+    "ঘ": "($\\hat{i}$cos5t − $\\hat{j}$sin5t)"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0100",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "S = $\\frac{1}{2}$at$^{2}$ সমীকরণের জন্য সমীকরণ অনুসারে নিচের কোন লেখচিত্রটি সঠিক?",
+   "options": {
+    "ক": "ক নং চিত্র",
+    "খ": "খ নং চিত্র",
+    "গ": "গ নং চিত্র",
+    "ঘ": "ঘ নং চিত্র"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-276-0.png"
+   ]
   }
  ]
 }

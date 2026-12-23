@@ -9259,6 +9259,145 @@
    "images": [
     "data/media/hsc-phy1/fig-248-0.png"
    ]
+  },
+  {
+   "id": "hsc-phy1-06-mcq-0225",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "মহাকর্ষীয় বিভবশক্তি ও উচ্চতার লেখচিত্রের ঢাল কী নির্দেশ করে?",
+   "options": {
+    "ক": "অভিকর্ষীয় বল",
+    "খ": "প্রত্যায়নী বল",
+    "গ": "মহাকর্ষীয় তীব্রতা",
+    "ঘ": "মহাকর্ষ বল"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-06-mcq-0226",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "পৃথিবীর অভ্যন্তরে কেন্দ্র হতে কোনো বিন্দুর দূরত্ব d বনাম অভিকর্ষজ ত্বরণ g′ এর লেখচিত্র–",
+   "options": {
+    "ক": "ক নং চিত্র",
+    "খ": "খ নং চিত্র",
+    "গ": "গ নং চিত্র",
+    "ঘ": "ঘ নং চিত্র"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-97-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-06-cq-0065",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দুটি গ্রহ P ও Q এর ব্যাসার্ধ ও ঘনত্ব নিম্নের সারণীতে দেওয়া হলো:",
+    "images": [
+     "data/media/hsc-phy1/fig-152-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-06-cq-0065-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ভূ-স্থির উপগ্রহ কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-06-cq-0065-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "মহাকর্ষীয় ক্ষেত্র প্রাবল্য 9.8 Nkg$^{-1}$ বলতে কী বুঝ?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-06-cq-0065-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "P গ্রহের পৃষ্ঠে 5 kg ভরের একটি বস্তুর ওজন কত হবে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-06-cq-0065-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "একটি রকেটকে মহাশূন্যে পাঠাতে হলে কোন গ্রহের পৃষ্ঠ হতে অধিক গতিশীল করতে হবে? গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-06-mcq-0227",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোন লেখচিত্রটি মহাকর্ষীয় বিভব (V) বনাম দূরত্বের (r) এর মধ্যে সম্পর্ক নির্দেশ করে?",
+   "options": {
+    "ক": "ক নং চিত্র",
+    "খ": "খ নং চিত্র",
+    "গ": "গ নং চিত্র",
+    "ঘ": "ঘ নং চিত্র"
+   },
+   "answer": "",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-258-0.png"
+   ]
   }
  ]
 }

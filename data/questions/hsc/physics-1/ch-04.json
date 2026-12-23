@@ -12009,6 +12009,279 @@
    "images": [
     "data/media/hsc-phy1/fig-271-0.png"
    ]
+  },
+  {
+   "id": "hsc-phy1-04-mcq-0299",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো গতিশীল বস্তুর গতিশক্তি (E$_{k}$) এবং ভরবেগ P হলে P বনাম E$_{k}$ লেখচিত্রটি কেমন হবে?",
+   "options": {
+    "ক": "পরাবৃত্ত",
+    "খ": "আয়তাকার পরাবৃত্ত",
+    "গ": "উপবৃত্ত",
+    "ঘ": "সরলরেখা"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-04-cq-0080",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি ফাপা গোলক এবং একটি নিরেট গোলক উভয়ের ভর 2kg এবং ব্যাসার্ধ 0.5m। উভয় গোলককে একটি আনত তল বেয়ে গড়িয়ে পরতে দেওয়া হলো। আনত তলের উচ্চতা 5m।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-04-cq-0080-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ব্যাসার্ধ ভেক্টর কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-04-cq-0080-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দরজা খুলতে কব্জা হতে দূরে না কাছে বল প্রয়োগ করতে হয় কেনো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-04-cq-0080-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "নিরেট গোলকটির কেন্দ্রগামী অক্ষের সাপেক্ষে জড়তার ভ্রামক নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-04-cq-0080-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ভূমিতে পৌঁছাতে কোন গোলকটির বেগ কম হবে? শক্তির নিত্যতা সূত্র ব্যবহার করে গাণিতিকভাবে ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-04-cq-0081",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "0.5kg[m$_{1}$] ভরের একটি ব্লক চিত্রানুযায়ী টেবিলের ওপর অবস্থিত [h$_{1}$ = 2.5m, h$_{2}$ = 2m] একটি মসৃণ আনত তলে ছেড়ে দিলে টেবিলে অবস্থিত 1kg[m$_{2}$] ভরের অপর একটি ব্লকের সাথে স্থিতিস্থাপক সংঘর্ষ ঘটে। সংঘর্ষের পরে m$_{2}$ টেবিল থেকে ভূমিতে পড়ে, m$_{1}$ বিপরীত দিকে কিছুটা যেয়ে পুনরায় আনত তল বেয়ে নেমে টেবিল হতে ভূমিতে পতিত হয়। টেবিলের ডান প্রান্ত থেকে X = 3m দূরত্বে 10cm ব্যাসার্ধের একটি ঝুড়ি রয়েছে।",
+    "images": [
+     "data/media/hsc-phy1/fig-131-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-04-cq-0081-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "স্পর্শ কোণ কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-04-cq-0081-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "নির্দিষ্ট বেগে নিক্ষিপ্ত প্রাসের অনুভূমিক পাল্লা সর্বোচ্চ হয়? 45° কোণে− কারণ ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-04-cq-0081-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "m$_{1}$ ভরের ব্লকটি সংঘর্ষের পরে কত উচ্চতায় ফিরে যাবে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-04-cq-0081-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ব্লক দুইটি ঝুড়িতে পড়বে কি-না– গাণিতিক বিশ্লেষণ করে মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-04-mcq-0300",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "40 কেজি ভরের একটি ছেলে অনুভূমিকের সাথে 30° কোণে আনত একটি ওয়াটার স্লাইডের ওপর দিয়ে নিচে নামছে। উপরের দিকে ঘর্ষণ বলের মান 120 N, মাধ্যাকর্ষণ জনিত ত্বরণ 9.81 মিটার/সেকেন্ড$^{2}$।\nতলের দিকে ছেলেটির ওপর কার্যকরী বল কত?",
+   "options": {
+    "ক": "76N",
+    "খ": "36 N",
+    "গ": "96 N",
+    "ঘ": "20 N"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-04-mcq-0301",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "রকেটের গতির ক্ষেত্রে−\n i. গ্যাসের আপেক্ষিক বেগ বেশি হলে ত্বরণ বেশি হবে\n ii. গ্যাস নির্গমনের হার বেশি হলে ত্বরণ বেশি হবে\n iii. রকেট যত উপরে উঠবে ত্বরণ তত কমবে;\n নিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-04-mcq-0302",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বস্তুসমূহ সমত্বরণে গতিশীল হলে 15kg ভরের উপর কার্যকর বল F$_{3}$ এর মান কত?",
+   "options": {
+    "ক": "50N",
+    "খ": "75N",
+    "গ": "125N",
+    "ঘ": "150N"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-257-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-04-mcq-0303",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "চিত্রে একটি নিরেট গোলক দেখানো হয়েছে, যার ভর = 1 kg।\nAB ভরকেন্দ্রগামী অক্ষের সাপেক্ষে চক্রগতির ব্যাসার্ধ হবে-",
+   "options": {
+    "ক": "$\\sqrt{\\frac{2}{3}}$ r",
+    "খ": "$\\sqrt{\\frac{3}{2}}$ r",
+    "গ": "$\\sqrt{\\frac{2}{5}}$ r",
+    "ঘ": "$\\sqrt{\\frac{5}{2}}$ r"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-277-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-04-mcq-0304",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "চিত্রে একটি নিরেট গোলক দেখানো হয়েছে, যার ভর = 1 kg।\nCD অক্ষের সাপেক্ষে জড়তার ভ্রামক হবে-",
+   "options": {
+    "ক": "$\\frac{2}{5}$ r$^{2}$",
+    "খ": "$\\frac{3}{3}$ r$^{2}$",
+    "গ": "$\\frac{5}{2}$ r$^{2}$",
+    "ঘ": "$\\frac{7}{2}$ r$^{2}$"
+   },
+   "answer": "",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-278-0.png"
+   ]
   }
  ]
 }

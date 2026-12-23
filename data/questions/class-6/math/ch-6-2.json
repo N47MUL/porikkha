@@ -411,60 +411,6 @@
       }
     },
     {
-      "id": "c6-math-6-2-cq-0008",
-      "class": 6,
-      "subject": "math",
-      "chapter": "ch-6-2",
-      "type": "cq",
-      "tags": [
-        "math",
-        "srijonshil",
-        "সমদ্বিবাহু ত্রিভুজ"
-      ],
-      "difficulty": "unrated",
-      "difficultySource": null,
-      "marks": 10,
-      "stimulus": {
-        "text": "EFGH আয়তের EG ও FH কর্ণদ্বয় O বিন্দুতে ছেদ করেছে।",
-        "images": [
-          "data/media/class-6/math/fig-6-2-24.png"
-        ]
-      },
-      "parts": [
-        {
-          "id": "c6-math-6-2-cq-0008-ka",
-          "label": "ক",
-          "level": "knowledge",
-          "marks": 2,
-          "difficulty": "unrated",
-          "text": "∠OFG ও ∠OFE এর মান কত?",
-          "modelAnswer": "30°, 60°।"
-        },
-        {
-          "id": "c6-math-6-2-cq-0008-kha",
-          "label": "খ",
-          "level": "comprehension",
-          "marks": 4,
-          "difficulty": "unrated",
-          "text": "প্রমাণ কর যে, OFG সমদ্বিবাহু ত্রিভুজ এবং এর কোণগুলোর মান কত?",
-          "modelAnswer": ""
-        },
-        {
-          "id": "c6-math-6-2-cq-0008-ga",
-          "label": "গ",
-          "level": "application",
-          "marks": 4,
-          "difficulty": "unrated",
-          "text": "EFGH আয়তে যে কয়টি সমদ্বিবাহু ত্রিভুজ আছে তাদের নাম এবং সমান বাহুগুলোর নাম লেখ।",
-          "modelAnswer": ""
-        }
-      ],
-      "source": "ষষ্ঠ শ্রেণি গণিত — অনুশীলনী ৬.২ — ত্রিভুজ ও চতুর্ভুজ",
-      "review": {
-        "status": "ok"
-      }
-    },
-    {
       "id": "c6-math-6-2-cq-0009",
       "class": 6,
       "subject": "math",

@@ -3725,6 +3725,2980 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0001",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-chem2/cq-chapter4-001.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0001-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ল্যাম্বার্টের সূত্রটি লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0001-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "পানি একটি উভধর্মী পদার্থ- ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0001-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "১নং পাত্রে 2amp বিদ্যুৎ 5min চালনা করলে দ্রবণের ঘনমাত্রা কত হবে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0001-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের ১ ও ২ উভয়ই কোষ হলেও এদের শক্তির রূপান্তরের ধরন ভিন্ন- বিশ্লেষণ কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0002",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "Fe + 2Ag⁺ → Fe²⁺ + 2Ag [Fe²⁺] = 0.1M, [Ag⁺] = 10⁻²M E°(Fe²⁺/Fe) = -0.44V, E°(Ag⁺/Ag) = 0.80V",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0002-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "রাসায়নিক তুল্যাংক কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0002-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ইলেকট্রনীয় পরিবাহী ও তড়িৎ বিশ্লেষ্য পরিবাহীর পার্থক্য লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0002-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উল্লেখিত বিক্রিয়ার সাহায্যে কোষ গঠন করে ক্রিয়াকৌশল ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0002-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উল্লেখিত কোষ বিক্রিয়াটি স্বতঃস্ফূর্ত কি না? গাণিতিকভাবে ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0003",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "এখানে, তাপমাত্রা = 25°C E⁰(Zn/Zn²⁺) = 0.76 V, E⁰(Cu/Cu²⁺) = - 0.34 V",
+    "images": [
+     "data/media/hsc-chem2/cq-chapter4-003.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0003-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "কার্বোক্যাটায়ন কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0003-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "BOD বলতে কী বুঝায়?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0003-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের B-পাত্রটি দস্তার তৈরি হলে উৎপন্ন কোষটির স্থায়িত্ব সম্পর্কে মতামত ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0003-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "কোষটির কোষ বিভব (emf) নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0004",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-chem2/cq-chapter4-004.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0004-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "মার্কনিকভ নীতি কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0004-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "CFC কিভাবে ওজোনস্তরকে ক্ষয় করে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0004-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের কোষটি উপস্থাপন করে অর্ধকোষ বিক্রিয়াসমূহ ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0004-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের প্রমাণ তড়িৎদ্বার দুটির বিভবের মান নির্ণয়ের ক্ষেত্রে প্রমাণ হাইড্রোজেন তড়িৎদ্বার এর ভূমিকা যুক্তিসহ বিশ্লেষণ কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0005",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-chem2/cq-chapter4-005.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0005-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "প্রমাণ তড়িৎদ্বার বিভব কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0005-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "লঘু $\\mathrm{H_{2}SO_{4}}$ এর সাথে Cu বিক্রিয়া করে না অথচ গাঢ় $\\mathrm{H_{2}SO_{4}}$ এর সাথে Cu বিক্রিয়া করে কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0005-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "খ এর গঠনপ্রণালী ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0005-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের অর্ধকোষ তিনটির সাহায্যে প্রমাণ কর যে, E⁰(Cu²⁺/Cu) = + 0.34 v এবং E⁰(Zn²⁺/Zn) = – 0.76 v",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0006",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি লোহার দণ্ডের উপর তড়িৎ বিশ্লেষণ প্রক্রিয়ায় সিলভারের প্রলেপ দেয়ার উদ্দেশ্যে নিচের চিত্রানুযায়ী একটি কোষপাত্রে অ্যানোড হিসাবে সিলভার পাত ও ক্যাথোড হিসাবে লোহার দণ্ড ব্যবহার করা হয় এবং কোষপাত্রে তড়িৎবিশ্লেষ্য হিসাবে সিলভার নাইট্রেট দ্রবণ নেয়া হয়। তড়িৎ প্রলেপণ সম্পন্ন করলে একটি বিদ্যুৎ উৎস হতে 6A বিদ্যুৎপ্রবাহ 1 hour যাবত চালনা করা হয়েছিল।",
+    "images": [
+     "data/media/hsc-chem2/cq-chapter4-006.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0006-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "লবণ সেতু কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0006-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "তড়িৎ বিশ্লেষণ কোষ ও গ্যালভানিক কোষের পার্থক্য লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0006-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে উল্লেখিত কোষে লোহার দণ্ডের গায়ে প্রলেপ হিসাবে কত গ্রাম সিলভার সঞ্চিত হবে তা নির্ণয় কর। সিলভারের পারমাণবিক ভর 108।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0006-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উপর্যুক্ত কোষটিতে যদি ক্যাথোড হিসাবে Zn(s)/Zn²⁺(aq) এবং অ্যানোড হিসাবে Fe(s)/Fe²⁺(aq) তড়িৎদ্বার ব্যবহার করা হয় তবে চিত্রের সাহায্যে কোষটির গঠন দেখাও এবং কোষটিতে যে জারণ ও বিজারণ অর্ধকোষ বিক্রিয়া ও কোষ বিক্রিয়া ঘটে তা লেখ এবং কোষের স্থিতিশীলতা ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0007",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "X(s)/X⁺(aq) [0.01M] ‖ Y²⁺(aq) [0.02M]/Y(s) এখানে, E°(X⁺/X) = +0.799V এবং E°(Y/Y²⁺) = +2.87V [Br এর পা.ভর. = 79.9]",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0007-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ETP কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0007-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "রেসিমিক মিশ্রণ আলোক নিষ্ক্রিয় কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0007-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "YBr2 এর গলিত দ্রবণে 1.26F বিদ্যুৎ প্রদান করা হলে অ্যানোডে কতটি অণু জমা হবে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0007-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রদত্ত বিক্রিয়া এবং তার বিপরীত বিক্রিয়ার ক্ষেত্রে emf এর কোন পরিবর্তন হবে কি? গাণিতিকভাবে বিশ্লেষণ কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0008",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "E°(Fe/Fe²⁺) = 0.44V; E°(Cu/Cu²⁺) = – 0.34V এবং t = 25°C",
+    "images": [
+     "data/media/hsc-chem2/cq-chapter4-008.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0008-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "Ceramic শব্দটির গ্রীক শব্দ কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0008-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "হফম্যান ক্ষুদ্রাংশকরণ বিক্রিয়া বলতে কী বুঝ?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0008-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের কোষটির তড়িৎচালক বল নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0008-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক অনুসারে যদি আয়রন পাত্রে $\\mathrm{CuSO_{4}}$ এবং কপার পাত্রে $\\mathrm{FeSO_{4}}$ থাকে তবে কী ধরনের পরিবর্তন হবে? কোষ বিভব নির্ণয় করে তা বর্ণনা কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0009",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিম্নোক্ত চিত্রটি লেড এসিড স্টোরেজ ব্যাটারির একটি কোষকে নির্দেশ করে।",
+    "images": [
+     "data/media/hsc-chem2/cq-chapter4-009.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0009-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ফ্যারাডের প্রথম সূত্রটি লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0009-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "হাইড্রোজেন ফুয়েল সেলে সংঘটিত বিক্রিয়া ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0009-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের কোষের রিচার্জ প্রক্রিয়ায় সংঘটিত বিক্রিয়াসহ ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0009-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের কোষের সুবিধা ও অসুবিধা বিশ্লেষণ কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0010",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "কোন পাত্র ‘A’ তে 0.05M $\\mathrm{CaCO_{3}}$ দ্রবণের মধ্যে Ca ধাতু রাখা আছে যেখানে E(Ca²⁺/Ca) = – 2.87V। অন্য পাত্র ‘B’ তে 0.05M DSO4 দ্রবণের মধ্যে D ধাতু রাখা আছে যেখানে, E(D/D²⁺) = – 0.28V লবণ সেতু হিসেবে KCl লবণের নল দ্বারা পাত্র দুটিকে সংযুক্ত করা হয়েছে।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0010-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "জারণ সংখ্যা কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0010-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "মোলার গ্যাস ধ্রুবক R এর মান S.I এককে নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0010-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "যদি A দ্রবণের মধ্যে দিয়ে 200mA বিদ্যুৎ 5 মিনিট ধরে প্রবাহিত করা হয় তবে ক্যাথোডে কতটি পরমাণু জমা হবে।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0010-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "A পাত্রের ধাতুকে B পাত্রে এবং B পাত্রের ধাতুকে A পাত্রে সংরক্ষণ করা সম্ভব। গাণিতিকভাবে ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0011",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "i) E⁰(Cu/Cu²⁺) = – 0.34V\nii) E⁰(Fe/Fe²⁺) = + 0.44V\niii) E⁰(Zn/Zn²⁺) = + 0.76V",
+    "images": [
+     "data/media/hsc-chem2/cq-chapter4-011.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0011-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "মার্কনীকভ নীতি কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0011-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "Fe²⁺ জারক ও বিজারক উভয় হিসেবে ক্রিয়া করে- ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0011-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে দ্রবণে 250mA বিদ্যুৎ 40min ধরে চালনা করলে ক্যাথোডে কতটি পরমাণু জমা হবে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0011-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের দ্রবণটিকে দস্তা ও তামার পাত্রদ্বয়ের কোনটিতে সংরক্ষণ করা যৌক্তিক? প্রদত্ত তথ্যের আলোকে তোমার মতামত বিশ্লেষণ কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0012",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-chem2/cq-chapter4-012.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0012-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "জারণ বিভব কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0012-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "Zn/Zn²⁺(aq) ‖ H⁺(aq)/$\\mathrm{H_{2}}$,pt; কোষটির অর্ধকোষ বিক্রিয়াগুলো লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0012-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "তড়িৎ বিশ্লেষ্যের ভিতর দিয়ে যদি 0.25A বিদ্যুৎ 30 মিনিট ধরে প্রবাহিত করা হয়, ক্যাথোডে কি পরিমাণ ধাতু জমা হবে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0012-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "কাঁচ পাত্রের পরিবর্তে যদি তড়িৎ বিশ্লেষ্যকে দস্তা পাত্রে রাখা হয় তবে কি ঘটবে- ব্যাখ্যা কর। [E⁰(Zn²⁺/Zn) = – 0.76V এবং E⁰(Cu²⁺/Cu) = 0.346V]",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0013",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দুই বন্ধুর ঘড়ির লোহার চেইনে পার্থক্য সৃষ্টির জন্য ১ম চেইনে ক্রোমিয়াম (III) এবং ২য় চেইনে নিকেল (II) প্রলেপ দেওয়ার জন্য এদের লবণের দ্রবণে 8 × 10³C বিদ্যুৎ চালনা করা হলো। Cr এবং Ni-এর পারমাণবিক সংখ্যা 24 এবং 28।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0013-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "COD কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0013-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সমগোত্রীয় কী? এর বৈশিষ্ট্যগুলো লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0013-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "ইলেকট্রোলাইটিক এবং ইলেকট্রনীয় পরিবাহির মধ্যে চিত্রসহ পার্থক্য কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0013-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "১ম এবং ২য় চেইনের মধ্যে কোন চেইনটি অধিকতর ভারী হবে তা পরিমাণ নির্ণয়সহ-বিশ্লেষণ কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0014",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-chem2/cq-chapter4-014.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0014-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তড়িৎ রাসায়নিক তুল্যাঙ্ক কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0014-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "বেনজিন একটি অ্যারোমেটিক যৌগ ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0014-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের গ্যালভানোমিটারের মধ্য দিয়ে 5 অ্যাম্পিয়ার মাত্রার বিদ্যুৎ 1 ঘণ্টা যাবৎ চালনা করা হল। এ সময় ক্যাথোডে কি পরিমাণ ধাতু জমা হবে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0014-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের কোষ বিক্রিয়াটির EMF হিসাব করে এর স্বতঃস্ফূর্ততা ব্যাখ্যা কর। (Zn/Zn²⁺ = 0.76V, Cu/Cu²⁺ = – 0.34V)",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0015",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "পরীক্ষাগারে একজন ছাত্র 250mL 0.2M $\\mathrm{FeSO_{4}}$ দ্রবণ প্রস্তুত করে দস্তার তৈরি পাত্রে রাখল।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0015-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "কোষের E.M.F কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0015-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ফ্যারাডের ১ম সূত্র ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0015-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের দ্রবণ প্রস্তুত করতে কত গ্রাম $\\mathrm{FeSO_{4}}$ সরবরাহ করতে হবে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0015-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "E(Zn²⁺/Zn) = - 0.76, E(Fe⁺²/Fe) = - 0.44 হলে $\\mathrm{FeSO_{4}}$ দ্রবণটির দস্তার পাত্রে রাখা সঠিক কিনা- যুক্তিসহ বিশ্লেষণ কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0016",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "M′ = 108, M′′⁺²/M′′ → + 0.337V M′′ = 63.5, M⁺/M′ → + 0.799V",
+    "images": [
+     "data/media/hsc-chem2/cq-chapter4-016.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0016-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ন্যানো কণা কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0016-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "NaCl যৌগটি জারণ-বিজারণ বিক্রিয়ার ফলে সৃষ্টি ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0016-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "নির্দিষ্ট পরিমাণ বিদ্যুৎ প্রবাহে যদি খ. পাত্রে 1.15g M′′ ধাতু সঞ্চিত হয় তবে ক. পাত্রে কতটুকু M′ ধাতু সঞ্চিত হবে।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0016-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "M′′ এর লবণ M′ পাত্রে রাখা যাবে কী না?",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0017",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "E°ox = 0.76V E°OX = - 0.80V",
+    "images": [
+     "data/media/hsc-chem2/cq-chapter4-017.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0017-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "জ্বালানী কোষ কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0017-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "প্রমাণ হাইড্রোজেন তড়িৎদ্বারের ব্যবহার লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0017-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "A নং পাত্রের ধাতব আয়নকে ক্যাথোডে সঞ্চিত করতে কত কুলম্ব চার্জ প্রয়োজন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0017-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "পাত্র দুটি দ্বারা পূর্ণ কোষ তৈরি হলে স্বতঃস্ফূর্তভাবে বিদ্যুৎ উৎপন্ন হবে কি না ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0018",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "i) E°(A/A²⁺)(0.001M) = + 2.3Volt\nii) E°(B/B²⁺)(0.0001M) = - 0.34Volt",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0018-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "বাহক গ্যাস কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0018-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "রিডক্স বিক্রিয়া ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0018-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "i ও ii অর্ধকোষ সমন্বয়ে গঠিত কোষের EMF নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0018-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ii নং পাত্রে $\\mathrm{ZnSO_{4}}$ দ্রবণ রাখা যাবে কী? বিশ্লেষণ কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0019",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A(s)/A²⁺ (0.1M) ‖ B⁺(0.2M)|B(s) 25°C তাপমাত্রায় E°(A/A²⁺) = 0.76V, E°(B/B⁺) = -0.77V",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0019-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "এসিড বৃষ্টি কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0019-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "বেনজিনকে অ্যারোমেটিক যৌগ বলা হয় কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0019-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক কোষের কোষ বিক্রিয়া সম্পন্ন করে দেখাও যে, কোষ বিক্রিয়াটি স্বতঃস্ফূর্তভাবে ঘটে।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0019-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে A²⁺ দ্রবণের ঘনমাত্রা পরিবর্তন 0.04M হলে কোষের e.m.f এর কিরূপ পরিবর্তন ঘটবে তা বিশ্লেষণ কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0020",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-chem2/cq-chapter4-020.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0020-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "বিয়ারের সূত্রটি লিখ",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0020-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সেলুলোজ β-D গ্লুকোজের পলিমার- ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0020-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "চিত্রের বাম অর্ধকোষকে তড়িৎ বিশ্লেষ্য কোষ রূপে বিবেচনা করে এর মধ্যে কত কুলম্ব বিদ্যুৎ চালনা করলে ক্যাথোডে 20 g আয়রন জমা হবে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0020-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ H-তড়িৎদ্বারের সাহায্যে উদ্দীপকের অর্ধকোষ দুটির বিভব নির্ণয় করা যাবে কী? বিশ্লেষণ কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0021",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-chem2/cq-chapter4-021.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0021-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "নির্দেশক কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0021-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কাঁচ উৎপাদনে অ্যানেলিং প্রয়োজনীয় কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0021-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের কোষটিতে X এর ভূমিকা- ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0021-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের কোষটি দ্বারা বিদ্যুৎ উৎপাদন সম্ভব কী? কোষ বিক্রিয়াসহ ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0022",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "E°(Fe²⁺/Fe) = –0.44V, E°(Cu²⁺/Cu) = + 0.34V T = 298 K",
+    "images": [
+     "data/media/hsc-chem2/cq-chapter4-022.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0022-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ETP কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0022-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ফরমিক এসিড একটি বিজারক- ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0022-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "কোষটির e. m. f নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0022-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "Q পাত্রটি লোহার নির্মিত হলে কোষটির দীর্ঘ সময় সংরক্ষণের ক্ষেত্রে তোমার মতামত উপস্থাপন কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0023",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "(E°(Fe⁺²/Fe) = - 0.44V; E°(Cu⁺²/Cu) = + 0.34V, T = 298K )",
+    "images": [
+     "data/media/hsc-chem2/cq-chapter4-023.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0023-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তড়িৎদ্বার বিভব কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0023-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "লবণ সেতু ব্যবহারের ভূমিকা লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0023-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "কোষটির e. m. f নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0023-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "B পাত্রটি আয়রন নির্মিত হলে কোষটির দীর্ঘ সময় সংরক্ষণের ক্ষেত্রে তোমার মতামত বিশ্লষণ কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0024",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "i. Cu(s) ∣ Cu²⁺(aq) E°(Cu/Cu²⁺) = - 0.34V\nii. Zn(s) ∣ Zn²⁺(aq) E°(Zn/Zn²⁺) = 0.76V\niii. Pt, $\\mathrm{H_{2}}$(g) (1 atm) ∣ H⁺(aq)(a = 1)",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0024-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "TNB এর IUPAC নাম লেখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0024-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কাঁচের পাইন দেওয়া বা Annealing বলতে কী বুঝায়?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0024-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "ক্যাথোড তড়িৎদ্বার হিসেবে উদ্দীপকের iii নং তড়িৎদ্বারটির গঠন ও কার্য প্রণালী ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0024-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "i ও ii নং তড়িৎদ্বার যথাক্রমে অ্যানোড ও ক্যাথোড হলে উৎপন্ন কোষটির কোষ বিক্রিয়া স্বতঃস্ফূর্ত হওয়ার শর্ত যুক্তিসহ ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0025",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-chem2/cq-chapter4-025.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0025-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "আয়োডোমিতি কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0025-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ইউট্রিফিকেশন কি এবং কেন ঘটে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0025-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের A পাত্রের দ্রবণের সাথে B পাত্রের দ্রবণ মিশ্রিত করে A পাত্রের দ্রবণের ঘনমাত্রা ppm এককে নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0025-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের A পাত্রে দ্রবণ সংরক্ষণ প্রক্রিয়া সঠিক হয়েছে কিনা, যুক্তিসহকারে বিশ্লেষণ কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0026",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A1, A²⁺; E⁰ = 0.44v ........ (i) $\\mathrm{B_{1}}$, B²⁺; E⁰ = – 0.34v ........ (ii) উল্লেখ্য প্রকৃত প্রতীক ব্যবহার করা হয় নাই। বরং কাল্পনিক প্রতীক ব্যবহার করা হয়েছে।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0026-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "আইসোবারিক রেখা কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0026-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "মিথান্যাল ক্যানিজারো বিক্রিয়া দিবে কী? ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0026-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের ডাটা ব্যবহার করে লবন সেতুর মাধ্যমে সংকেতসহ একটি পূর্ণাঙ্গ কোষ অংকন কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0026-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(i) ও (ii) নং একক কোষদ্বয়ের বিভব নির্ণয় করতে প্রমাণ তড়িৎদ্বারের ব্যবহার অপরিহার্য কী? যুক্তিসহ তোমার মতামত বিশ্লেষণ কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0027",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একজন ছাত্র 1.0 M $\\mathrm{FeSO_{4}}$ দ্রবণ দস্তার পাত্রে রেখে দিল। কিছুদিন পর পাত্রটি ক্ষয় হয়ে ছিদ্র হয়ে যায়। বিষয়টি শিক্ষককে বললে তা বুঝিয়ে দেন। E⁰(Fe²⁺/Fe) = – 0.44 v E⁰(Zn²⁺/Zn) = – 0.76v",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0027-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "অনুবধী ক্ষারক কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0027-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "–OH মূলক অর্থো-প্যারা নির্দেশক কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0027-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক থেকে কোষ গঠন কর এবং কোষ বিক্রিয়া লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0027-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দস্তার পাত্রটি ক্ষয় হওয়ার কারণ শিক্ষক কিভাবে বুঝিয়েছিলেন- তা বিশ্লেষণ কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0028",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-chem2/cq-chapter4-028.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0028-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "অনুবন্ধী ক্ষারক কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0028-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কার্বন মনোক্সাইডকে নীরব ঘাতক বলা হয় কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0028-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "B অর্ধকোষ থেকে C অর্ধকোষে 2 কুলম্ব বিদ্যুৎ প্রবাহিত হলে কত গ্রাম ধাতু সঞ্চিত হবে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0028-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের কোন দুইটি অর্ধকোষ দ্বারা গঠিত কোষের EMF সর্বাধিক- ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0029",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "Zn/Zn⁺⁺ ও Cu/Cu⁺⁺ অর্ধ বিক্রিয়া সহযোগে একটি তড়িৎ রাসায়নিক কোষ গঠন করা হলো। 25°C তাপমাত্রায় Zn/Zn⁺⁺ ও Cu/Cu⁺⁺ এর প্রমাণ বিভব যথাক্রমে- 0.76 V ও 0.34 V (Zn⁺⁺ ও Cu⁺⁺ ঘনমাত্রা 0.1 m ও 0.05 m)",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0029-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "একক তড়িৎ বিভব কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0029-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "তড়িৎ বিশ্লেষ্য কোষ ও তড়িৎ রাসায়নিক কোষের মধ্যে দুটি পার্থক্য লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0029-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের আলোকে লবণ সেতু ব্যবহার করে কোষ চিত্র ও কোষ বিক্রিয়া লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0029-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের ডাটা হতে উদ্ভাবিত কোষ বিক্রিয়া স্বতঃস্ফূর্তভাবে ঘটবে কি না?",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0030",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "Fe(s) + Cd²⁺(aq) → Fe²⁺(aq) + Cd (s) E⁰(Fe/Fe²⁺) = + 0.44 V এবং E⁰(Cd/Cd²⁺) = 0.40 V",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0030-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "BOD কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0030-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ফেনল থেকে প্যারাসিটামল তৈরির বিক্রিয়া সমীকরণসহ লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0030-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে প্রদত্ত অর্ধ-কোষ দ্বয়ের মাধ্যমে পূর্ণাঙ্গ কোষটি অঙ্কন পূর্বক এর তড়িচ্চালক বল নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0030-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের বিক্রিয়াটি স্বতঃস্ফূর্তভাবে ঘটবে কীনা তা ΔG⁰ এর সাপেক্ষে মূল্যায়ন কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0031",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "উদ্দীপক : A + $\\mathrm{H_{2}SO_{4}}$ (লঘু) → $\\mathrm{ZnSO_{4}}$ + গ্যাস B + $\\mathrm{H_{2}SO_{4}}$ (লঘু) → $\\mathrm{FeSO_{4}}$ + গ্যাস এখানে, E⁰(A/A²⁺) = 0.76 v এবং E⁰(B/B²⁺) = 0.44 v",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0031-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "পরম শূন্য তাপমাত্রা কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0031-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "Redox বিক্রিয়ায় $\\mathrm{MnO_{4}}$⁻ 5টি ইলেকট্রন গ্রহণ করে কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0031-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের বিক্রিয়ায় উৎপন্ন গ্যাসের তরলীকরণ দূরুহ কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0031-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "A/A²⁺(aq) ‖ B²⁺(aq)/B কোষ বিক্রিয়া স্বতঃস্ফূর্তভাবে ঘটবে কিনা বিশ্লেষণ কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0032",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-chem2/cq-chapter4-032.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0032-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ক্যাটিনেশন কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0032-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "SI পদ্ধতিতে R-এর মান নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0032-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের চিত্র-২ এর দ্রবণে দুটি তড়িৎদ্বার স্থাপন করে 5A তড়িৎ 5hr ধরে চালনা করলে তড়িৎদ্বারে কি পরিমাণ M জমা হবে নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0032-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "চিত্র-১ এর পাত্র M′ ধাতু নির্মিত, এ পাত্রে MSO4 দ্রবণ রাখা যাবে কি না উদ্দীপক বিশ্লেষণ করে ব্যাখ্যা কর। (M ও M′ ধাতুর পাঃ সংখ্যা ২৯ ও ৩০) এবং (E(M′²⁺/M′) = 0.76V ও E(M²⁺/M) = + 0.34V)",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0033",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-chem2/cq-chapter4-033.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0033-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "প্রমাণ তড়িৎদ্বার বিভব কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0033-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "জারণ সংখ্যা ও যোজনীর মধ্যে পার্থক্য লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0033-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের কোষদ্বয় 5A তড়িৎ 10min ধার প্রবাহিত হলে A কোষের ক্যাথোডে সঞ্চিত পরমাণু সংখ্যা হিসাব কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0033-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের প্রক্রিয়া কোন সূত্রকে সমর্থন করে যুক্তিসহ ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0034",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "মৌল X: পর্যায় ৩য়, বহিঃস্তরের ইলেকট্রন বিন্যাস ns¹ মৌল Y: পর্যায় ৪র্থ, বহিঃস্তরের ইলেকট্রন বিন্যাস (n–1)d¹⁰ns¹ মৌল Z: পর্যায় ৪র্থ, বহিঃস্তরের ইলেকট্রন বিন্যাস (n–1)d¹⁰ns²",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0034-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "নির্দেশক তড়িৎদ্বার কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0034-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "তামার পাত্রে $\\mathrm{MgSO_{4}}$ দ্রবণ রাখা যাবে কী? (দেওয়া আছে, E°(Cu²⁺/Cu) = 0.34volt. E°(Mg²⁺/Mg) = –2.3 volt)",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0034-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "YSO4 যৌগের তড়িৎ বিশ্লেষ্য কোষে 15 min সময় যাবৎ 5A বিদ্যুৎ প্রবাহ চালনা করলে ক্যাথোডে কী পরিমাণ Y জমা হবে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0034-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "Y এবং Z মৌলের সালফেটের দ্রবণে যথাক্রমে Y এবং Z মৌলের দুটি দণ্ড আংশিক নিমজ্জিত করে একটি তার দ্বারা সংযোগ করলে যে কোষ উৎপন্ন হয় তার চিত্র ও কোষ বিক্রিয়া ও কোষ সংকেত লিখ।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0035",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "E°(Zn²⁺/Zn) = – 0.76V ∴ E°(Cu²⁺/Cu) = 0.34V [Zn²⁺] = 0.25M [Cu²⁺] = 0.40M",
+    "images": [
+     "data/media/hsc-chem2/cq-chapter4-035.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0035-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "নাইট্রোজেন আবদ্ধকরণ কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0035-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ইউরিয়া উৎপাদনের মূলনীতি লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0035-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের C যন্ত্রের ভূমিকা লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0035-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের কোষ বিক্রিয়াটি স্বতঃস্ফূর্তভাবে ঘটবে কি না বিশ্লেষণ কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0036",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "Mg(s) + 2Ag⁺(aq) → Mg²⁺(aq) + 2Ag(s) [Mg²⁺] = 0.13 M ও [Ag⁺] = 1 × 10⁻⁴M 25°C এ E°(Ag⁺/Ag) = 0.8V ও E°(Mg²⁺/Mg) = –2.73V",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0036-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ক্যাথোড কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0036-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "Cu এর প্রমাণ তড়িৎ বিভব 0.34 V বলতে কি বুঝায়?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0036-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের কোষটির EMF গণনার কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0036-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "যদি Mg এর পরিবর্তে Cu অর্ধকোষ ([Cu²⁺] = 0.05 M, E°(Cu²⁺/Cu) = 0.34V) ব্যবহৃত হয় তাহলে EMF এর কিরূপ পরিবর্তন হবে? ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0037",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "Fe এবং M তড়িৎদ্বারের প্রমাণ জারণ বিভব যথাক্রমে 0.44 এবং –0.337 Volt, এদের সমন্বয়ে গঠিত কোষ নিম্নরূপ: Fe/Fe²⁺(0.1M) ‖ M²⁺ (0.01M)/M",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0037-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "বেনজিন চক্রে কয়টি π-ইলেকট্রন আছে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0037-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "এসিড বৃষ্টির প্রভাব কি ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0037-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "250A বিদ্যুৎ 50 মিনিট চালনা করলে কত গ্রাম ধাতু ক্যাথোডে সঞ্চিত হবে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0037-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "কোষটির কোষ বিক্রিয়া স্বতঃস্ফূর্তভাবে কি? ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0038",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-chem2/cq-chapter4-038.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0038-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "লবণ সেতু কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0038-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "জারণ অর্ধ বিক্রিয়া ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0038-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের দ্রবণে 5A বিদ্যুৎ 15 মি: ধরে চালনা করলে কি পরিমাণ Cu জমা পড়বে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0038-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের কোষটি সঠিক কি না গাণিতিকভাবে বিশ্লেষণ কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0039",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-chem2/cq-chapter4-039.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0039-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ফ্যারাডের প্রথম সূত্রটি লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0039-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ফুয়েল সেলে বিদ্যুৎ উৎপাদন প্রক্রিয়াটি ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0039-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের কোষটির তড়িচ্চালক বল হিসাব কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0039-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের কোষটি দীর্ঘ সময় সংরক্ষণের জন্য তোমার মতামত গাণিতিকভাবে বিশ্লেষণ কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0040",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-chem2/cq-chapter4-040.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0040-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "প্রমাণ একক তড়িৎদ্বার বিভব কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0040-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ফ্যারাডের ১ম সূত্রটি ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0040-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের কোষটির অর্ধকোষ বিক্রিয়াসমূহ উল্লেখ করে তড়িৎচালক বল নির্ণয় কর। (E°(M/M²⁺) = + 0.78V, E°(M′/M′²⁺) = +0.39 V)",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0040-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ হাইড্রোজেন তড়িৎদ্বারের সাথে সংযোগ করে M/M²⁺ এর বিভব নির্ণয়ের কৌশল চিত্র অঙ্কন করে প্রয়োজনীয় সমীকরণসহ ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0041",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "কয়েকটি ধাতুর প্রমাণ তড়িৎদ্বার বিভব এবং একটি কোষচিত্র নিম্নরূপ—\n(i) E°(Cu/Cu⁺²) = - 0.34 V\n(ii) E°(Fe/Fe⁺²) = + 0.44V\n(iii) E°(Zn/Zn⁺²) = 0.76V",
+    "images": [
+     "data/media/hsc-chem2/cq-chapter4-041.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0041-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "হেটারো অ্যারোমেটিক যৌগের উদাহরণ দাও।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0041-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "অনুবন্ধী অম্ল ও অনুবন্ধী ক্ষারক ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0041-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "250 A বিদ্যুৎ 20 মিনিট চালনা করলে কি পরিমাণ ধাতু ক্যাথোডে জমা হবে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0041-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের দ্রবণটি কপার পাত্র ও জিংক পাত্রে রাখা যাবে কি? ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0042",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "Fe/Fe²⁺; E⁰ =0.44V Cu/Cu²⁺; E⁰ = 0.344V",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0042-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "পেপটাইড বন্ধন কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0042-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "তড়িৎ রাসায়নিক কোষ এবং তড়িৎ বিশ্লেষ্য কোষের মধ্যে পার্থক্য লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0042-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের ডাটা ব্যবহার করে লবণ সেতুর মাধ্যমে কোষ সংকেতসহ একটি পূর্ণাঙ্গ কোষ আঁক।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0042-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের কোন ধাতুটি পাত্রের উপাদান হিসাবে ব্যবহার করলে অন্য ধাতুটির লবণের দ্রবণ উক্তপাত্রে রাখা যাবে? উত্তরের পক্ষে যুক্তি দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0043",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-chem2/cq-chapter4-043.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0043-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ন্যানো পার্টিকেল কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0043-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ফেনল অম্লধর্মী ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0043-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উপরের কোষটির তড়িৎ চালক বল কত হবে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0043-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক অনুসারে দ্রবণ দুটির স্থান পরিবর্তন করলে কি ধরণের পরিবর্তন হবে বিশ্লেষণ কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0044",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দুই সেট তড়িৎদ্বার -তড়িৎবিশ্লেষ্যের মধ্যে স্বতঃস্ফূর্ত রিডক্স বিক্রিয়া দ্বারা তড়িৎ দ্বার দুটির মধ্যে বাইরের বর্তনীতে বিদ্যুৎ প্রবাহের সৃষ্টি হয়। মূলত এ- ধারণা নিয়ে তড়িৎ রাসায়নিক কোষ তৈরী হয়। তবে ফুয়েল সেলের ক্ষেত্রে বাড়তি হিসেবে একটি জ্বালানি (প্রধানত $\\mathrm{H_{2}}$) ও প্রভাবক ব্যবহৃত হয়।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0044-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "কাইরাইল কার্বন কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0044-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "\"$\\mathrm{H_{2}O}$ একটি উভধর্মী পদার্থ” ব্রনস্টেড-লাউরী ধারণায় ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0044-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "Zn(s), $\\mathrm{ZnSO_{4}}$(aq) ও Cu(s),$\\mathrm{CuSO_{4}}$(aq) তড়িৎদ্বার -তড়িৎবিশ্লেষ্য দ্বারা গঠিত কোষের ডায়াগ্রাম, বিক্রিয়া ও বিভব হিসাবসহ লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0044-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "'$\\mathrm{H_{2}}$ ফুয়েল সেলে রিডক্স বিক্রিয়ার মাধ্যমে বিদ্যুৎ উৎপন্ন হয়” গঠন চিত্র সহ বিশ্লেষণ কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0045",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "কোষটির E°(Zn/Zn²⁺) = 0.76V E°(Cu/Cu²⁺) = – 0.34V",
+    "images": [
+     "data/media/hsc-chem2/cq-chapter4-045.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0045-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ভিনেগার কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0045-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কেন্দ্রকর্ষীযুত বিক্রিয়ায় মিথান্যাল প্রোপানোন অপেক্ষা বেশি সক্রিয় কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0045-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "দ্রবণে উপস্থিত Zn²⁺ এর সংখ্যা নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0045-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ক্যাথোড দ্রবণের ঘনমাত্রা 2.5M এর পরিবর্তন করলে বাল্বের আলোর উজ্জ্বলতার কোন পরিবর্তন ঘটবে কি? গাণিতিকভাবে বিশ্লেষণ কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0046",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "25°C তাপমাত্রায় একটি কোষ নিম্নরূপ : A/A³⁺(0.2M) ‖ B²⁺(0.1M)/B এবং E = 0.44V, E= +0.036V",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0046-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "কনফিগারেশন কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0046-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "জারণ-বিজারণ বিক্রিয়ায় $\\mathrm{K_{2}Cr_{2}O_{7}}$ ব্যবহারের সুবিধাসমূহ লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0046-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের কোষটির তড়িৎচালক বল হিসেব কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0046-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের বিজারণ অর্ধকোষে বিদ্যমান তড়িৎ বিশ্লেষ্য তামার পাত্রে রাখা যাবে কিনা গাণিতিক বিশ্লেষণ কর E= 0.337V।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0047",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-chem2/cq-chapter4-047.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0047-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ফ্যারাডের তড়িৎ বিশ্লেষণের প্রথম সূত্রটি লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0047-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "লোহার পাত্রে $\\mathrm{CuSO_{4}}$ দ্রবণ রাখা হয় না কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0047-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের সেলের অ্যানোড ও ক্যাথোড প্রান্তের প্রমাণ বিজারণ বিভব যথাক্রমে -0.76 volt এবং + 0.34 volt হলে Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s) বিক্রিয়াটি স্বতঃস্ফূর্তভাবে ঘটবে কি- ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0047-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের সেলটির ক্রিয়া কৌশল ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0048",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "Zn(s) + Cu²⁺ (aq) → Zn²⁺ (aq) + Cu(s)",
+    "images": [
+     "data/media/hsc-chem2/cq-chapter4-048.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0048-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তড়িৎদ্বার দ্বয়ের মধ্যে কোনটি ক্যাথোড ও কোনটি অ্যানোড?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0048-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কোষটিতে সংঘটিত জারণ অর্ধ বিক্রিয়া,বিজারণ অর্থ বিক্রিয়া ও কোষ বিক্রিয়া লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0048-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "E= +0.34V, E=-0.76V হলে কোষটির E এর মান কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0048-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের কোষটির গঠন এবং কোষ বিক্রিয়া স্বতঃস্ফুর্ত কিনা ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0049",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "i. Zn + Cu²⁺ → Zn²⁺ + Cu\nii. Cu + Zn²⁺ → Cu²⁺ + Zn\niii. Zn + Ni²⁺ → Zn²⁺ + Ni, E= + 0.51V এখানে, Cu²⁺ / Cu এবং Zn²⁺ /Zn এর বিজারণ বিভব যথাক্রমে + 0.34V এবং -0.76V",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0049-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "পোর্টল্যান্ড সিমেন্ট কি?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0049-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "10% NaOH দ্রবণের ঘনমাত্রা ppm এ প্রকাশ কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0049-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে অনুসারে Ni²⁺/Ni এর বিজারণ বিভব নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0049-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের (i) ও (ii) বিক্রিয়ার মধ্যে কোনটি স্বতঃস্ফুর্তভাবে সংঘটিত হবে? ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0050",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-chem2/cq-chapter4-050.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0050-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তড়িৎ রাসায়নিক সারি কি?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0050-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "প্রমাণ তড়িৎদ্বার বিভব বলতে কি বুঝ?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0050-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের কোষটির EMF বের কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0050-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের B পাত্রটি আয়রনের তৈরী হলে উৎপন্ন কোষটির স্থায়ীত্ব সম্পর্কে তোমার মতামত বিশ্লেষণ কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0051",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দেওয়া আছে, Zn ও Ag এর পারমানবিক ভর যথাক্রমে 63.5 ও 108",
+    "images": [
+     "data/media/hsc-chem2/cq-chapter4-051.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0051-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "প্রমাণ দ্রবণ কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0051-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "হাকেল নিয়মটি লেখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0051-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের পাত্র -১ এর ধাতব আয়নকে সম্পূর্ণরূপে তড়িৎদ্বারে সঞ্চিত করতে কত কুলম্ব চার্জ প্রয়োজন হয়েছে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0051-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "পাত্র ১ ও পাত্র -২ কে যথাক্রমে Zn ও Ag তড়িৎদ্বার ও লবণ সেতু দ্বারা সংযুক্ত করলে স্বত:স্ফূর্তভাবে বিদ্যুৎ উৎপাদন হবে কিনা বিশ্লেষণ কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-chem2-04-cq-0052",
+   "class": "hsc",
+   "subject": "chemistry-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "Zn + $\\mathrm{CuSO_{4}}$ → $\\mathrm{ZnSO_{4}}$ + Cu বিক্রিয়াটির জন্য দেওয়া আছে E= -0.761 V এবং E= 0.341 V E = -2.37V",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-chem2-04-cq-0052-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "pH কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0052-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ফ্যারাডের সূত্র থেকে একটি ইলেকট্রনের চার্জ গণনা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0052-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের কোষ বিক্রিয়া স্বতঃস্ফূর্তভাবে ঘটবে কি? ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-chem2-04-cq-0052-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের $\\mathrm{CuSO_{4}}$ এর পরিবর্তে $\\mathrm{MgSO_{4}}$ ব্যবহার করলে ফলাফল কি হবে। যুক্তিসহ বিশ্লেষণ কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

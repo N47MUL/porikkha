@@ -581,3 +581,6 @@ table.t th{background:var(--accent-soft);font-weight:700}
   .steps>span.on{flex:1 1 auto}
   .q-table{display:block;overflow-x:auto}
 }
+
+/* figures stay small on every screen */
+.q-img{max-width:min(100%,340px);max-height:180px;width:auto}

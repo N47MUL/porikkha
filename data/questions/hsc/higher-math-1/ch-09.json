@@ -116,7 +116,7 @@
      "marks": 2,
      "difficulty": "unrated",
      "text": "$\\lim_{x \\rightarrow 0}\\,\\frac{\\sqrt{1 + 7x} - \\sqrt{1 - 5x}}{x}$ এর মান নির্ণয় কর।",
-     "modelAnswer": "$\\lim_{x \\rightarrow 0}\\,\\frac{\\sqrt{1 + 7x} - \\sqrt{1 - 5x}}{x}$\n${= \\lim_{x \\rightarrow 0}\\,\\frac{\\left( \\sqrt{1 + 7x} + \\sqrt{1 - 5x} \\right)\\left( \\sqrt{1 + 7x} - \\sqrt{1 - 5x} \\right)}{x\\left( \\sqrt{1 + 7x} + \\sqrt{1 - 5x} \\right)}}{= \\lim_{x \\rightarrow 0}\\,\\frac{1 + 7x - (1 - 5x)}{x\\left( \\sqrt{1 + 7x} + \\sqrt{1 - 5x} \\right)}}{= \\lim_{x \\rightarrow 0}\\,\\frac{12x}{x\\left( \\sqrt{1 + 7x} + \\sqrt{1 - 5x} \\right)}}$\n$= \\frac{12}{\\sqrt{1 + 0} + \\sqrt{1 - 0}} = \\frac{12}{2} = 6$\nনির্নেয় মান $6$"
+     "modelAnswer": "$\\lim_{x \\rightarrow 0}\\,\\frac{\\sqrt{1 + 7x} - \\sqrt{1 - 5x}}{x}$\n${= \\lim_{x \\rightarrow 0}\\,\\frac{\\left( \\sqrt{1 + 7x} + \\sqrt{1 - 5x} \\right)\\left( \\sqrt{1 + 7x} - \\sqrt{1 - 5x} \\right)}{x\\left( \\sqrt{1 + 7x} + \\sqrt{1 - 5x} \\right)}}{= \\lim_{x \\rightarrow 0}\\,\\frac{1 + 7x - (1 - 5x)}{x\\left( \\sqrt{1 + 7x} + \\sqrt{1 - 5x} \\right)}}{= \\lim_{x \\rightarrow 0}\\,\\frac{12x}{x\\left( \\sqrt{1 + 7x} + \\sqrt{1 - 5x} \\right)}}$\n$= \\frac{12}{\\sqrt{1 + 0} + \\sqrt{1 - 0}} = \\frac{12}{2} = 6$\nনির্ণেয় মান $6$"
     },
     {
      "id": "hsc-hm1-09-cq-0003-kha",
@@ -133,8 +133,8 @@
      "level": "application",
      "marks": 4,
      "difficulty": "unrated",
-     "text": "যে সকল ব্যাবধিতে এ বর্ণিত ফাংশনটির মান বৃদ্ধি বা হ্রাস পায় তা নির্ণয় কর।",
-     "modelAnswer": "দেওয়া আছে, $f(x) = x^{3} - 6x^{2} + 9x + 5$\n$f^{'}(x) = 3x^{2} - 12x + 9$\nযে সকল ব্যাবধিতে $f(x)$ হ্রাস পায় সেখানে\n$f^{'}(x) < 0$বা, $3x^{2} - 12x + 9 < 0$\nবা, $x^{2} - 4x + 3 < 0$\nবা, $x^{2} - 3x - x + 3 < 0$\nবা, $x(x - 3) - 1(x - 3) < 0$\nবা, $(x - 3)(x - 1) < 0$\nline test হতে,\n[[img:data/media/hsc-hm1/ch09-image1.png]]\n$(i)$ নং অসমতাটি সত্য হবে যদি$1 < x < 3$ হয়।\nঅর্থাৎ, $1 < x < 3$ ব্যাবধিতে ফাংশনটি হ্রাস পায়\nএবং $x < 1$ অথবা= $x > 3$ ব্যাবধিতে ফাংশনটি বৃদ্ধি পায়।"
+     "text": "যে সকল ব্যবধিতে এ বর্ণিত ফাংশনটির মান বৃদ্ধি বা হ্রাস পায় তা নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = x^{3} - 6x^{2} + 9x + 5$\n$f^{'}(x) = 3x^{2} - 12x + 9$\nযে সকল ব্যবধিতে $f(x)$ হ্রাস পায় সেখানে\n$f^{'}(x) < 0$বা, $3x^{2} - 12x + 9 < 0$\nবা, $x^{2} - 4x + 3 < 0$\nবা, $x^{2} - 3x - x + 3 < 0$\nবা, $x(x - 3) - 1(x - 3) < 0$\nবা, $(x - 3)(x - 1) < 0$\nline test হতে,\n[[img:data/media/hsc-hm1/ch09-image1.png]]\n$(i)$ নং অসমতাটি সত্য হবে যদি$1 < x < 3$ হয়।\nঅর্থাৎ, $1 < x < 3$ ব্যবধিতে ফাংশনটি হ্রাস পায়\nএবং $x < 1$ অথবা= $x > 3$ ব্যবধিতে ফাংশনটি বৃদ্ধি পায়।"
     }
    ],
    "source": "যশোর বোর্ড ২০১৯",
@@ -180,8 +180,8 @@
      "level": "application",
      "marks": 4,
      "difficulty": "unrated",
-     "text": "দৃশ্যকল্প-২ এর বক্ররেখাটির $(10,4)$বিন্দুতে স্পর্শক ও অভিলম্ে্বও সমীকরণ নির্ণয় কর।",
-     "modelAnswer": "দেওয়া আছে, $x^{2} + y^{2} - 10x - 8y + 16 = 0$\nউভয়পক্ষকে $x$এর সাপেক্ষে অন্তরীকরণ করে পাই,\nবা, $2x + 2y\\frac{dy}{dx} - 10 - 8\\frac{dy}{dx} + 0 = 0$\nবা, $(2y - 8)\\frac{dy}{dx} = 10 - 2x$\nবা, $\\frac{dy}{dx} = \\frac{10 - 2x}{2y - 8} = \\frac{5 - x}{y - 4}$\n$(10,4)$ বিন্দুতে, $\\frac{dy}{dx} = \\frac{5 - 10}{4 - 4} = \\frac{1}{0}$\n$\\therefore$ স্পর্শকের ঢাল $= \\frac{1}{0}$\nঅভিলম্ে্বর ঢাল $= 0$\n$(10,4)$ বিন্দুতে স্পর্শকের সমীকরণ,\n$y - 4 = \\frac{1}{0}(x - 10)$বা, $x - 10 = 0$\n$(10,4)$ বিন্দুতে অভিলম্ে্বর সমীকরণ,\n$y - 4 = 0(x - 10)$বা$\\ y - 4 = 0$\nনির্নেয় স্পর্শকের সমীকরণ $x - 10 = 0$ এবং অভিলম্ে্বর সমীকরণ $y - 4 = 0$."
+     "text": "দৃশ্যকল্প-২ এর বক্ররেখাটির $(10,4)$বিন্দুতে স্পর্শক ও অভিলম্বেও সমীকরণ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $x^{2} + y^{2} - 10x - 8y + 16 = 0$\nউভয়পক্ষকে $x$এর সাপেক্ষে অন্তরীকরণ করে পাই,\nবা, $2x + 2y\\frac{dy}{dx} - 10 - 8\\frac{dy}{dx} + 0 = 0$\nবা, $(2y - 8)\\frac{dy}{dx} = 10 - 2x$\nবা, $\\frac{dy}{dx} = \\frac{10 - 2x}{2y - 8} = \\frac{5 - x}{y - 4}$\n$(10,4)$ বিন্দুতে, $\\frac{dy}{dx} = \\frac{5 - 10}{4 - 4} = \\frac{1}{0}$\n$\\therefore$ স্পর্শকের ঢাল $= \\frac{1}{0}$\nঅভিলম্বের ঢাল $= 0$\n$(10,4)$ বিন্দুতে স্পর্শকের সমীকরণ,\n$y - 4 = \\frac{1}{0}(x - 10)$বা, $x - 10 = 0$\n$(10,4)$ বিন্দুতে অভিলম্বের সমীকরণ,\n$y - 4 = 0(x - 10)$বা$\\ y - 4 = 0$\nনির্ণেয় স্পর্শকের সমীকরণ $x - 10 = 0$ এবং অভিলম্বের সমীকরণ $y - 4 = 0$."
     }
    ],
    "source": "কুমিল্লা বোর্ড ২০১৯",
@@ -368,8 +368,8 @@
      "level": "application",
      "marks": 4,
      "difficulty": "unrated",
-     "text": "$( - 1,2)$ব্যাবধিতে $g(x)$এর সর্বোচ্চ ও সবনিু মান নির্ণয় কর।",
-     "modelAnswer": "দেওয়া আছে, $g(u) = u^{4} - \\frac{2}{3}u^{3} - 2u^{2} + 2u$\n${\\therefore g(x) = x^{4} - \\frac{2}{3}x^{3} - 2x^{2} + 2x }{g^{'}(x) = 4x^{3} - 2x^{2} - 4x + 2}$\n$g^{''}(x) = 12x^{2} - 4x - 4$\nফাংশনটির সর্বোচ্চ ও সবনিু মানের জন্য,\n$g^{'}(x) = 0$বা, $4x^{3} - 2x^{2} - 4x + 2 = 0$\nবা, $2x^{3} - x^{2} - 2x + 1 = 0$\nবা, $x^{2}(2x - 1) - 1(2x - 1) = 0$\nবা, $(2x - 1)\\left( x^{2} - 1 \\right) = 0$\n$\\therefore x = - 1,\\frac{1}{2},1$\nকিন্তু $x = - 1$ গ্রহণযোগ্য না। কারণ $- 1 \\notin ( - 1,2)$\n$x = \\frac{1}{2}$ হলে, $g^{''}(x) = 12 \\times \\frac{1}{4} - 4 \\times \\frac{1}{2} = - 3 < 0$\n$\\therefore\\ x = \\frac{1}{2}$ এর জন্য ফাংশনটির মান সর্বোচ্চ হবে।\nআবার $x = 1$ হলে, $g^{''}(x) = 12 - 4 - 4 = 4 > 0$\n$\\therefore\\ x = 1$ এর জন্য ফাংশনটির মান সর্বনিু হবে।\n$\\therefore$সর্বোচ্চ মান $= \\left( \\frac{1}{2} \\right)^{4} - \\frac{2}{3}\\left( \\frac{1}{2} \\right)^{3} - 2\\left( \\frac{1}{2} \\right)^{2} + 2 \\times \\frac{1}{2}$\n$= \\frac{1}{16} - \\frac{1}{12} - \\frac{1}{2} + 1 = \\frac{23}{48}$\n$\\therefore$সর্বনিু মান $= 1 - \\frac{2}{3} - 2 + 2 = \\frac{1}{3}$\nনির্ণেয় সর্বোচ্চ মান $\\frac{23}{48}$ ও সবনিু মান $\\frac{1}{3}.$"
+     "text": "$( - 1,2)$ব্যবধিতে $g(x)$এর সর্বোচ্চ ও সর্বনিম্ন মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $g(u) = u^{4} - \\frac{2}{3}u^{3} - 2u^{2} + 2u$\n${\\therefore g(x) = x^{4} - \\frac{2}{3}x^{3} - 2x^{2} + 2x }{g^{'}(x) = 4x^{3} - 2x^{2} - 4x + 2}$\n$g^{''}(x) = 12x^{2} - 4x - 4$\nফাংশনটির সর্বোচ্চ ও সর্বনিম্ন মানের জন্য,\n$g^{'}(x) = 0$বা, $4x^{3} - 2x^{2} - 4x + 2 = 0$\nবা, $2x^{3} - x^{2} - 2x + 1 = 0$\nবা, $x^{2}(2x - 1) - 1(2x - 1) = 0$\nবা, $(2x - 1)\\left( x^{2} - 1 \\right) = 0$\n$\\therefore x = - 1,\\frac{1}{2},1$\nকিন্তু $x = - 1$ গ্রহণযোগ্য না। কারণ $- 1 \\notin ( - 1,2)$\n$x = \\frac{1}{2}$ হলে, $g^{''}(x) = 12 \\times \\frac{1}{4} - 4 \\times \\frac{1}{2} = - 3 < 0$\n$\\therefore\\ x = \\frac{1}{2}$ এর জন্য ফাংশনটির মান সর্বোচ্চ হবে।\nআবার $x = 1$ হলে, $g^{''}(x) = 12 - 4 - 4 = 4 > 0$\n$\\therefore\\ x = 1$ এর জন্য ফাংশনটির মান সর্বনিম্ন হবে।\n$\\therefore$সর্বোচ্চ মান $= \\left( \\frac{1}{2} \\right)^{4} - \\frac{2}{3}\\left( \\frac{1}{2} \\right)^{3} - 2\\left( \\frac{1}{2} \\right)^{2} + 2 \\times \\frac{1}{2}$\n$= \\frac{1}{16} - \\frac{1}{12} - \\frac{1}{2} + 1 = \\frac{23}{48}$\n$\\therefore$সর্বনিম্ন মান $= 1 - \\frac{2}{3} - 2 + 2 = \\frac{1}{3}$\nনির্ণেয় সর্বোচ্চ মান $\\frac{23}{48}$ ও সর্বনিম্ন মান $\\frac{1}{3}.$"
     }
    ],
    "source": "দিনাজপুর বোর্ড ২০১৯",
@@ -454,7 +454,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "$\\frac{2ln(g(x))}{\\{ g(x)\\}^{2}}$ ফাংশনের সর্বোচ্চ মান বের কর।",
-     "modelAnswer": "$\\frac{2ln(g(x))}{\\{ g(x)\\}^{2}} = \\frac{2ln\\sqrt{x}}{(\\sqrt{x})^{2}} = \\frac{2lnx^{\\frac{1}{2}}}{x} = \\frac{2 \\cdot \\frac{1}{2}lnx}{x} = \\frac{lnx}{x}$\nধরি, $y = \\frac{lnx}{x}$\nবা, $\\frac{dy}{dx} = \\frac{x \\cdot \\frac{1}{x} - lnx \\cdot 1}{x^{2}} = \\frac{1 - lnx}{x^{2}}$\nসর্বোচ্চ ও সবনিু মানের জন্য, $\\frac{dy}{dx} = 0$\nবা, $\\frac{1 - lnx}{x^{2}} = 0$\nবা, $1 - lnx = 0$\nবা, $lnx = 1 = lne$\n$\\therefore x = e$\nআবার, $\\frac{d^{2}y}{dx^{2}} = \\frac{x^{2}\\left( - \\frac{1}{x} \\right) - \\left( 1 - \\ln x \\right)2x}{\\left( x^{2} \\right)^{2}}$\n$= \\frac{- x - 2x + 2xlnx}{x^{2}} = \\frac{- 3x + 2xlnx}{x^{4}} = \\frac{- 3 + 2lnx}{x^{3}}$\nএখন, $x = e$বিন্দুতে,\n$\\frac{d^{2}y}{dx^{2}} = \\frac{- 3 + 2lnc}{e^{3}} = \\frac{- 3 + 2}{e^{3}} = - \\frac{1}{e^{3}} < 0$\n$\\therefore x = e$বিন্দুতে সর্বোচ্চ মান বিদ্যমান।\n$\\therefore$সর্বোচ্চ মান $= \\frac{\\ln e}{e} = \\frac{1}{e}$\nনির্ণেয় সর্বোচ্চ মান $\\frac{1}{e}$."
+     "modelAnswer": "$\\frac{2ln(g(x))}{\\{ g(x)\\}^{2}} = \\frac{2ln\\sqrt{x}}{(\\sqrt{x})^{2}} = \\frac{2lnx^{\\frac{1}{2}}}{x} = \\frac{2 \\cdot \\frac{1}{2}lnx}{x} = \\frac{lnx}{x}$\nধরি, $y = \\frac{lnx}{x}$\nবা, $\\frac{dy}{dx} = \\frac{x \\cdot \\frac{1}{x} - lnx \\cdot 1}{x^{2}} = \\frac{1 - lnx}{x^{2}}$\nসর্বোচ্চ ও সর্বনিম্ন মানের জন্য, $\\frac{dy}{dx} = 0$\nবা, $\\frac{1 - lnx}{x^{2}} = 0$\nবা, $1 - lnx = 0$\nবা, $lnx = 1 = lne$\n$\\therefore x = e$\nআবার, $\\frac{d^{2}y}{dx^{2}} = \\frac{x^{2}\\left( - \\frac{1}{x} \\right) - \\left( 1 - \\ln x \\right)2x}{\\left( x^{2} \\right)^{2}}$\n$= \\frac{- x - 2x + 2xlnx}{x^{2}} = \\frac{- 3x + 2xlnx}{x^{4}} = \\frac{- 3 + 2lnx}{x^{3}}$\nএখন, $x = e$বিন্দুতে,\n$\\frac{d^{2}y}{dx^{2}} = \\frac{- 3 + 2lnc}{e^{3}} = \\frac{- 3 + 2}{e^{3}} = - \\frac{1}{e^{3}} < 0$\n$\\therefore x = e$বিন্দুতে সর্বোচ্চ মান বিদ্যমান।\n$\\therefore$সর্বোচ্চ মান $= \\frac{\\ln e}{e} = \\frac{1}{e}$\nনির্ণেয় সর্বোচ্চ মান $\\frac{1}{e}$."
     },
     {
      "id": "hsc-hm1-09-cq-0010-ga",
@@ -463,7 +463,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "প্রমাণ কর যে, $g(x) + g(y) = g(b)$ বক্ররেখার $(x_{1},y_{1})$ বিন্দুতে অঙ্কিত স্পর্শক কর্তৃক অক্ষদ্বয় হতে কর্তিত অংশের যোগফল $b$.",
-     "modelAnswer": "দেওয়া আছে, $g(x) + g(y) = g(b)$\n$\\therefore\\sqrt{x} + \\sqrt{y} = \\sqrt{b}\\ldots\\ldots\\ldots(1)$\n$x$ এর সাপেক্ষে অন্তরিকরন করে পাই,\nবা, $\\frac{1}{2\\sqrt{x}} + \\frac{1}{2\\sqrt{y}}\\frac{dy}{dx} = 0$\nবা, $\\frac{1}{2\\sqrt{y}}\\frac{dy}{dx} = - \\frac{1}{2\\sqrt{x}}$\nবা, $\\frac{dy}{dx} = - \\frac{1}{2\\sqrt{x}} \\times \\frac{2\\sqrt{y}}{1}$\nবা, $\\frac{dy}{dx} = - \\frac{\\sqrt{y}}{\\sqrt{x}}$\n$\\therefore$ যেকোনো বিন্দু $(x_{1},y_{1})$ এ স্পর্শকের সমীকরণ,\n$y - y_{1} = - \\frac{\\sqrt{y_{1}}}{\\sqrt{x_{1}}}\\left( x - x_{1} \\right)$বা, ${\\sqrt{x}}_{1}y - \\sqrt{x_{1}}y_{1} = - \\sqrt{y_{1}}x + \\sqrt{y_{1}}x_{1}$\nবা, ${\\sqrt{y}}_{1}x + \\sqrt{x_{1}}y = \\sqrt{x_{1}}y_{1} + \\sqrt{y_{1}}x_{1}$\nবা, $\\frac{\\sqrt{y}x + \\sqrt{x_{1}}y}{\\sqrt{x_{1}}\\sqrt{y_{1}}} = \\frac{\\sqrt{x_{1}}y_{1} + \\sqrt{y_{1}}x_{1}}{\\sqrt{x_{1}}\\sqrt{y_{1}}}$\nবা, $\\frac{x}{\\sqrt{x_{1}}} + \\frac{y}{\\sqrt{y_{1}}} = \\frac{y_{1}}{\\sqrt{y_{1}}} + \\frac{x_{1}}{\\sqrt{x_{1}}}$\nবা, $\\frac{x}{\\sqrt{x_{1}}} + \\frac{y}{\\sqrt{y_{1}}} = \\sqrt{y_{1}} + \\sqrt{x_{1}}$\nবা, $\\frac{x}{\\sqrt{x_{1}}} + \\frac{y}{\\sqrt{y_{1}}} = \\sqrt{b}$\n$\\therefore\\ \\frac{x}{\\sqrt{bx_{1}}} + \\frac{y}{\\sqrt{by_{1}}} = 1$\n$\\therefore x$ও $y$ অক্ষ দ্বারা কর্তিত অংশের পরিমাণ যথাক্রমে,\n$\\sqrt{bx_{1}}$এবং $\\sqrt{by_{1}}$\n$\\therefore$কর্তিত অংশ দুইটির যোগফল $= \\sqrt{bx_{1}} + \\sqrt{by_{1}}$\n$= \\sqrt{b}(\\sqrt{x_{1}} + \\sqrt{y_{1}})$\n$= \\sqrt{b}.\\sqrt{b} = b$ (প্রমাণিত)"
+     "modelAnswer": "দেওয়া আছে, $g(x) + g(y) = g(b)$\n$\\therefore\\sqrt{x} + \\sqrt{y} = \\sqrt{b}\\ldots\\ldots\\ldots(1)$\n$x$ এর সাপেক্ষে অন্তরীকরণ করে পাই,\nবা, $\\frac{1}{2\\sqrt{x}} + \\frac{1}{2\\sqrt{y}}\\frac{dy}{dx} = 0$\nবা, $\\frac{1}{2\\sqrt{y}}\\frac{dy}{dx} = - \\frac{1}{2\\sqrt{x}}$\nবা, $\\frac{dy}{dx} = - \\frac{1}{2\\sqrt{x}} \\times \\frac{2\\sqrt{y}}{1}$\nবা, $\\frac{dy}{dx} = - \\frac{\\sqrt{y}}{\\sqrt{x}}$\n$\\therefore$ যেকোনো বিন্দু $(x_{1},y_{1})$ এ স্পর্শকের সমীকরণ,\n$y - y_{1} = - \\frac{\\sqrt{y_{1}}}{\\sqrt{x_{1}}}\\left( x - x_{1} \\right)$বা, ${\\sqrt{x}}_{1}y - \\sqrt{x_{1}}y_{1} = - \\sqrt{y_{1}}x + \\sqrt{y_{1}}x_{1}$\nবা, ${\\sqrt{y}}_{1}x + \\sqrt{x_{1}}y = \\sqrt{x_{1}}y_{1} + \\sqrt{y_{1}}x_{1}$\nবা, $\\frac{\\sqrt{y}x + \\sqrt{x_{1}}y}{\\sqrt{x_{1}}\\sqrt{y_{1}}} = \\frac{\\sqrt{x_{1}}y_{1} + \\sqrt{y_{1}}x_{1}}{\\sqrt{x_{1}}\\sqrt{y_{1}}}$\nবা, $\\frac{x}{\\sqrt{x_{1}}} + \\frac{y}{\\sqrt{y_{1}}} = \\frac{y_{1}}{\\sqrt{y_{1}}} + \\frac{x_{1}}{\\sqrt{x_{1}}}$\nবা, $\\frac{x}{\\sqrt{x_{1}}} + \\frac{y}{\\sqrt{y_{1}}} = \\sqrt{y_{1}} + \\sqrt{x_{1}}$\nবা, $\\frac{x}{\\sqrt{x_{1}}} + \\frac{y}{\\sqrt{y_{1}}} = \\sqrt{b}$\n$\\therefore\\ \\frac{x}{\\sqrt{bx_{1}}} + \\frac{y}{\\sqrt{by_{1}}} = 1$\n$\\therefore x$ও $y$ অক্ষ দ্বারা কর্তিত অংশের পরিমাণ যথাক্রমে,\n$\\sqrt{bx_{1}}$এবং $\\sqrt{by_{1}}$\n$\\therefore$কর্তিত অংশ দুইটির যোগফল $= \\sqrt{bx_{1}} + \\sqrt{by_{1}}$\n$= \\sqrt{b}(\\sqrt{x_{1}} + \\sqrt{y_{1}})$\n$= \\sqrt{b}.\\sqrt{b} = b$ (প্রমাণিত)"
     }
    ],
    "source": "কুমিল্লা বোর্ড ২০১৮",
@@ -492,7 +492,7 @@
      "marks": 2,
      "difficulty": "unrated",
      "text": "$y = \\sec x$ হলে, প্রমাণ কর যে, $y_{2} = y(2y^{2} - 1)$",
-     "modelAnswer": "দেওয়া আছে, $y = \\sec x$\n$x$ এর সাপেক্ষে অন্তরিকরন করে পাই, $y_{1} = \\sec x\\tan x$\nআবার $x$ এর সাপেক্ষে অন্তরীকরন করে পাই,\n${y_{2} = \\sec x \\cdot \\sec^{2}x + \\sec{{xtan}x} \\cdot \\tan x }{= y.y^{2} + y\\left( \\tan^{2}x \\right) }{= y^{3} + y\\left( \\sec^{2}x - 1 \\right) }{= y^{3} + y\\left( y^{2} - 1 \\right) = y^{3} + y^{3} - y = 2y^{3} - y}$\n$\\therefore y_{2} = y(2y^{2} - 1)$"
+     "modelAnswer": "দেওয়া আছে, $y = \\sec x$\n$x$ এর সাপেক্ষে অন্তরীকরণ করে পাই, $y_{1} = \\sec x\\tan x$\nআবার $x$ এর সাপেক্ষে অন্তরীকরণ করে পাই,\n${y_{2} = \\sec x \\cdot \\sec^{2}x + \\sec{{xtan}x} \\cdot \\tan x }{= y.y^{2} + y\\left( \\tan^{2}x \\right) }{= y^{3} + y\\left( \\sec^{2}x - 1 \\right) }{= y^{3} + y\\left( y^{2} - 1 \\right) = y^{3} + y^{3} - y = 2y^{3} - y}$\n$\\therefore y_{2} = y(2y^{2} - 1)$"
     },
     {
      "id": "hsc-hm1-09-cq-0011-kha",
@@ -500,8 +500,8 @@
      "level": "comprehension",
      "marks": 4,
      "difficulty": "unrated",
-     "text": "দৃশ্যকল্প-১ এর বক্ররেখাটি যে বিন্দুতে অক্ষকে ছেদ করে ঐ বিন্দুতে স্পর্শক ও অভিলম্ে্বর সমীকরণ নির্ণয় কর।",
-     "modelAnswer": "দৃশ্যকল্প-১ হতে পাই,\n$y(x + 1)(x + 2) - x + 4 = 0$\nছেদবিন্দুতে $y$ স্থানাঙ্ক $0$\nঅতএব $- x + 4 = 0$\nবা, $x = 4$\n$\\therefore$ ছেদবিন্দু স্থানাঙ্ক $(4,0)$\nআবার, $y(x + 1)(x + 2) - x + 4 = 0$\nবা,$y\\left( x^{2} + 2x + x + 2 \\right) - x + 4 = 0$\nবা, $y\\left( x^{2} + 3x + 2 \\right) - x + 4 = 0$\n$x$ এর সাপেক্ষে অন্তরীকরন করে পাই,\n$\\frac{dy}{dx}\\left( x^{2} + 3x + 2 \\right) + y(2x + 3) - 1 = 0$\n$(4,0)$ বিন্দুতে $\\frac{dy}{dx}$ এর মান,\n$\\frac{dy}{dx}(16 + 12 + 2) + 0 - 1 = 0$বা, $\\frac{dy}{dx} = \\frac{1}{30}$\nঅতএব $(4,0)$বিন্দুতে স্পর্শকের সমীকরণ,\n$y - 0 = \\frac{1}{30}(x - 4)$\nবা, $30y = x - 4$\nবা, $x - 30y - 4 = 0$\nনির্ণেয় স্পর্শকের সমীকরণ, $x - 30y - 4 = 0$\nএবং $(4,0)$ বিন্দুতে অভিলম্ে্ব সমীকরণ,\n$y - 0 = - 30(x - 4)$বা, $y = - 30x + 120$\nবা, $30x + y - 120 = 0$\nনির্ণেয় অভিলম্ে্বর সমীকরণ, $30x + y - 120 = 0$"
+     "text": "দৃশ্যকল্প-১ এর বক্ররেখাটি যে বিন্দুতে অক্ষকে ছেদ করে ঐ বিন্দুতে স্পর্শক ও অভিলম্বের সমীকরণ নির্ণয় কর।",
+     "modelAnswer": "দৃশ্যকল্প-১ হতে পাই,\n$y(x + 1)(x + 2) - x + 4 = 0$\nছেদবিন্দুতে $y$ স্থানাঙ্ক $0$\nঅতএব $- x + 4 = 0$\nবা, $x = 4$\n$\\therefore$ ছেদবিন্দু স্থানাঙ্ক $(4,0)$\nআবার, $y(x + 1)(x + 2) - x + 4 = 0$\nবা,$y\\left( x^{2} + 2x + x + 2 \\right) - x + 4 = 0$\nবা, $y\\left( x^{2} + 3x + 2 \\right) - x + 4 = 0$\n$x$ এর সাপেক্ষে অন্তরীকরণ করে পাই,\n$\\frac{dy}{dx}\\left( x^{2} + 3x + 2 \\right) + y(2x + 3) - 1 = 0$\n$(4,0)$ বিন্দুতে $\\frac{dy}{dx}$ এর মান,\n$\\frac{dy}{dx}(16 + 12 + 2) + 0 - 1 = 0$বা, $\\frac{dy}{dx} = \\frac{1}{30}$\nঅতএব $(4,0)$বিন্দুতে স্পর্শকের সমীকরণ,\n$y - 0 = \\frac{1}{30}(x - 4)$\nবা, $30y = x - 4$\nবা, $x - 30y - 4 = 0$\nনির্ণেয় স্পর্শকের সমীকরণ, $x - 30y - 4 = 0$\nএবং $(4,0)$ বিন্দুতে অভিলম্বে সমীকরণ,\n$y - 0 = - 30(x - 4)$বা, $y = - 30x + 120$\nবা, $30x + y - 120 = 0$\nনির্ণেয় অভিলম্বের সমীকরণ, $30x + y - 120 = 0$"
     },
     {
      "id": "hsc-hm1-09-cq-0011-ga",
@@ -539,7 +539,7 @@
      "marks": 2,
      "difficulty": "unrated",
      "text": "মান নির্ণয় কর : $\\lim_{x \\rightarrow 2}\\,\\frac{4 - x^{2}}{3 - \\sqrt{x^{2} - 5}}$",
-     "modelAnswer": "$\\lim_{x \\rightarrow 2}\\,\\frac{4 - x^{2}}{3 - \\sqrt{x^{2} - 5}} = \\lim_{x \\rightarrow 2}\\,\\frac{\\left( 4 - x^{2} \\right)\\left( 3 + \\sqrt{x^{2} + 5} \\right)}{\\left( 3 - \\sqrt{x^{2} + 5} \\right)\\left( 3 + \\sqrt{x^{2} + 5} \\right)}$\n$= \\lim_{x \\rightarrow 2}\\,\\frac{\\left( 4 - x^{2} \\right)\\left( 3 + \\sqrt{x^{2} + 5} \\right)}{9 - x^{2} - 5}$\n$= \\lim_{x \\rightarrow 2}\\,\\frac{\\left( 4 - x^{2} \\right)\\left( 3 + \\sqrt{x^{2} + 5} \\right)}{4 - x^{2}}$\n$= \\lim_{x \\rightarrow 2}\\,\\left( 3 + \\sqrt{x^{2} + 5} \\right)$\n$= 3 + \\sqrt{4 + 5} = 3 + \\sqrt{9} = 3 + 3 = 6$\nজঊ নির্ণেয় মান :$6$"
+     "modelAnswer": "$\\lim_{x \\rightarrow 2}\\,\\frac{4 - x^{2}}{3 - \\sqrt{x^{2} - 5}} = \\lim_{x \\rightarrow 2}\\,\\frac{\\left( 4 - x^{2} \\right)\\left( 3 + \\sqrt{x^{2} + 5} \\right)}{\\left( 3 - \\sqrt{x^{2} + 5} \\right)\\left( 3 + \\sqrt{x^{2} + 5} \\right)}$\n$= \\lim_{x \\rightarrow 2}\\,\\frac{\\left( 4 - x^{2} \\right)\\left( 3 + \\sqrt{x^{2} + 5} \\right)}{9 - x^{2} - 5}$\n$= \\lim_{x \\rightarrow 2}\\,\\frac{\\left( 4 - x^{2} \\right)\\left( 3 + \\sqrt{x^{2} + 5} \\right)}{4 - x^{2}}$\n$= \\lim_{x \\rightarrow 2}\\,\\left( 3 + \\sqrt{x^{2} + 5} \\right)$\n$= 3 + \\sqrt{4 + 5} = 3 + \\sqrt{9} = 3 + 3 = 6$\n∴ নির্ণেয় মান :$6$"
     },
     {
      "id": "hsc-hm1-09-cq-0012-kha",
@@ -595,7 +595,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "$f(x)$ ও $g(x)$ এর অন্তরজ নির্ণয় কর।",
-     "modelAnswer": "দেওয়া আছে, $f(x) = x^{\\tan^{- 1}x}$\nধরি, $y = f(x)\\ ;y = x^{\\tan^{- 1}x}$\nতাহলে, $\\ln y = \\tan^{- 1}x\\ln x$\n$x$ এর সাপেক্ষে অন্তরীকরণ কেও পাই,\n$\\frac{1}{y} \\cdot \\frac{dy}{dx} = lnx\\frac{d}{dx}\\left( \\tan^{- 1}x \\right) + \\tan^{- 1}x\\frac{d}{dx}(lnx)$বা, $\\frac{1}{y} \\cdot \\frac{dy}{dx} = lnx \\cdot \\frac{1}{1 + x^{2}} + \\tan^{- 1}x \\cdot \\left( \\frac{1}{x} \\right)$\n${\\therefore\\frac{dy}{dx} = y\\left\\{ \\frac{lnx}{1 + x^{2}} + \\frac{1}{x}\\tan^{- 1}x \\right\\} }{\\frac{dy}{dx} = x^{\\tan^{- 1}x}\\left\\{ \\frac{lnx}{1 + x^{2}} + \\frac{1}{x}\\tan^{- 1}x \\right\\} }{\\therefore f(x) = x^{\\tan^{- 1}x}\\left\\{ \\frac{lnx}{1 + x^{2}} + \\frac{1}{x}\\tan^{- 1}x \\right\\}}$\nএবং $g(x) = \\log_{x}a = \\log_{c}a \\times \\log_{x}e = \\log_{e}a \\times \\frac{1}{\\log_{e}x} = lna \\times \\frac{1}{lnx}$\n$\\therefore g^{'}(x) = lna \\times \\frac{- 1}{(lnx)^{2}} \\cdot \\frac{1}{x} = \\frac{- lna}{x(lnx)^{2}}$\nডন নির্ণেয় $f(x)$ এর অন্তরজ $x^{\\tan^{- 1}x}\\left\\{ \\frac{lnx}{1 + x^{2}} + \\frac{1}{x}\\tan^{- 1}x \\right\\}$ এবং $g(x)$ এর অন্তরজ $\\frac{- lna}{x(lnx)^{2}}$."
+     "modelAnswer": "দেওয়া আছে, $f(x) = x^{\\tan^{- 1}x}$\nধরি, $y = f(x)\\ ;y = x^{\\tan^{- 1}x}$\nতাহলে, $\\ln y = \\tan^{- 1}x\\ln x$\n$x$ এর সাপেক্ষে অন্তরীকরণ করে পাই,\n$\\frac{1}{y} \\cdot \\frac{dy}{dx} = lnx\\frac{d}{dx}\\left( \\tan^{- 1}x \\right) + \\tan^{- 1}x\\frac{d}{dx}(lnx)$বা, $\\frac{1}{y} \\cdot \\frac{dy}{dx} = lnx \\cdot \\frac{1}{1 + x^{2}} + \\tan^{- 1}x \\cdot \\left( \\frac{1}{x} \\right)$\n${\\therefore\\frac{dy}{dx} = y\\left\\{ \\frac{lnx}{1 + x^{2}} + \\frac{1}{x}\\tan^{- 1}x \\right\\} }{\\frac{dy}{dx} = x^{\\tan^{- 1}x}\\left\\{ \\frac{lnx}{1 + x^{2}} + \\frac{1}{x}\\tan^{- 1}x \\right\\} }{\\therefore f(x) = x^{\\tan^{- 1}x}\\left\\{ \\frac{lnx}{1 + x^{2}} + \\frac{1}{x}\\tan^{- 1}x \\right\\}}$\nএবং $g(x) = \\log_{x}a = \\log_{c}a \\times \\log_{x}e = \\log_{e}a \\times \\frac{1}{\\log_{e}x} = lna \\times \\frac{1}{lnx}$\n$\\therefore g^{'}(x) = lna \\times \\frac{- 1}{(lnx)^{2}} \\cdot \\frac{1}{x} = \\frac{- lna}{x(lnx)^{2}}$\n∴ নির্ণেয় $f(x)$ এর অন্তরজ $x^{\\tan^{- 1}x}\\left\\{ \\frac{lnx}{1 + x^{2}} + \\frac{1}{x}\\tan^{- 1}x \\right\\}$ এবং $g(x)$ এর অন্তরজ $\\frac{- lna}{x(lnx)^{2}}$."
     },
     {
      "id": "hsc-hm1-09-cq-0013-ga",
@@ -604,7 +604,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "$y = h(x)$ হলে, দেখাও যে $2y\\frac{d^{2}y}{dx^{2}} + 2\\left( \\frac{dy}{dx} \\right)^{2} + y^{2} = a$.",
-     "modelAnswer": "দেওয়া আছে, $h(x) = \\sqrt{a + b\\cos x}$\n$y = h(x)$ হলে, $y = \\sqrt{a + b\\cos x}$\nবা, $y^{2} = a + b\\cos x$\n$x$ এর সাপেক্ষে অন্তরীকরন করে পাই, $2y_{1}y_{1} = - b\\sin x$\nআবার $x$ এর সাপেক্ষে অন্তরীকরণ করে পাই,\n$2y_{1}y_{1} + 2y \\cdot y_{2} = - bcosx$বা, $2y_{1}^{2} + 2yy_{2} = a - y^{2}$\nবা, $2yy_{2} + 2y_{1}^{2} + y^{2} = a$\n$\\therefore 2y\\frac{d^{2}y}{dx^{2}} + 2\\left( \\frac{dy}{dx} \\right)^{2} + y^{2} = a$(দেখানো হলো)"
+     "modelAnswer": "দেওয়া আছে, $h(x) = \\sqrt{a + b\\cos x}$\n$y = h(x)$ হলে, $y = \\sqrt{a + b\\cos x}$\nবা, $y^{2} = a + b\\cos x$\n$x$ এর সাপেক্ষে অন্তরীকরণ করে পাই, $2y_{1}y_{1} = - b\\sin x$\nআবার $x$ এর সাপেক্ষে অন্তরীকরণ করে পাই,\n$2y_{1}y_{1} + 2y \\cdot y_{2} = - bcosx$বা, $2y_{1}^{2} + 2yy_{2} = a - y^{2}$\nবা, $2yy_{2} + 2y_{1}^{2} + y^{2} = a$\n$\\therefore 2y\\frac{d^{2}y}{dx^{2}} + 2\\left( \\frac{dy}{dx} \\right)^{2} + y^{2} = a$(দেখানো হলো)"
     }
    ],
    "source": "যশোর বোর্ড ২০১৭",
@@ -698,7 +698,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "দৃশ্যকল্পের আলোকে প্রমাণ কর যে,\n$\\left( 1 - p^{2} \\right)y_{2} - py_{1} + m^{2}y = 0.$",
-     "modelAnswer": "দেওয়া আছে, $y = \\cos{(m\\sin^{- 1}p)}$\n$x$ এর সাপেক্ষে অন্তরীকরণ কেও পাই,\n$y_{1} = \\frac{d}{dx}\\left\\{ cos\\left( m\\sin^{- 1}p \\right) \\right\\}$বা, $y_{1} = - sin\\left( m\\sin^{- 1}p \\right) \\cdot \\frac{m}{\\sqrt{1 - p^{2}}}$\nবা, $y_{1}\\sqrt{1 - p^{2}} = - msin\\left( m\\sin^{- 1}p \\right)$\nবা, $y_{1}^{2}\\left( 1 - p^{2} \\right) = m^{2}\\sin^{2}\\left( m\\sin^{- 1}p \\right)$\nবা, $y_{1}^{2}\\left( 1 - p^{2} \\right) = m^{2}\\left\\{ 1 - \\cos^{2}\\left( m\\sin^{- 1}p \\right) \\right\\}$\nবা, $y_{1}^{2}\\left( 1 - p^{2} \\right) = m^{2}\\left( 1 - y^{2} \\right)$\nবা, $\\left( 1 - p^{2} \\right)2y_{1} \\cdot y_{2} - 2py_{1}^{2} = - 2m^{2}y \\cdot y_{1}$\n$\\therefore\\left( 1 - p^{2} \\right)y_{2} - py_{1} + m^{2}y = 0.$ (প্রমাণিত)"
+     "modelAnswer": "দেওয়া আছে, $y = \\cos{(m\\sin^{- 1}p)}$\n$x$ এর সাপেক্ষে অন্তরীকরণ করে পাই,\n$y_{1} = \\frac{d}{dx}\\left\\{ cos\\left( m\\sin^{- 1}p \\right) \\right\\}$বা, $y_{1} = - sin\\left( m\\sin^{- 1}p \\right) \\cdot \\frac{m}{\\sqrt{1 - p^{2}}}$\nবা, $y_{1}\\sqrt{1 - p^{2}} = - msin\\left( m\\sin^{- 1}p \\right)$\nবা, $y_{1}^{2}\\left( 1 - p^{2} \\right) = m^{2}\\sin^{2}\\left( m\\sin^{- 1}p \\right)$\nবা, $y_{1}^{2}\\left( 1 - p^{2} \\right) = m^{2}\\left\\{ 1 - \\cos^{2}\\left( m\\sin^{- 1}p \\right) \\right\\}$\nবা, $y_{1}^{2}\\left( 1 - p^{2} \\right) = m^{2}\\left( 1 - y^{2} \\right)$\nবা, $\\left( 1 - p^{2} \\right)2y_{1} \\cdot y_{2} - 2py_{1}^{2} = - 2m^{2}y \\cdot y_{1}$\n$\\therefore\\left( 1 - p^{2} \\right)y_{2} - py_{1} + m^{2}y = 0.$ (প্রমাণিত)"
     }
    ],
    "source": "ঢাকা বোর্ড ২০১৭",
@@ -792,7 +792,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "দেখাও যে, $\\frac{g(2x)}{x}$ ফাংশনের সর্বোচ্চ মান $\\frac{2}{e}.$",
-     "modelAnswer": "দেওয়া আছে, $g(u) = \\ln u$\n$g(x) = \\ln{(2x)}$\nধরি, $y = \\frac{g(x)}{x} = \\frac{\\ln{(2x)}}{x}$\nবা, $\\frac{dy}{dx} = \\frac{x\\frac{d}{dx}\\left( \\ln{2x} \\right) - \\ln{2x\\frac{d}{dx}(x)}}{x^{2}}$\n$= \\frac{x \\cdot \\frac{1}{2x} \\cdot 2 - ln2x}{x^{2}} = \\frac{1 - ln2x}{x^{2}}$\nবা, $\\frac{d^{2}y}{dx^{2}} = \\frac{x^{2}\\frac{d}{dx}\\left( 1 - \\ln{2x} \\right) - \\left( 1 - \\ln{2x} \\right)\\frac{d}{dx}\\left( x^{2} \\right)}{x^{4}}$\n$= \\frac{x^{2}\\left( 0 - \\frac{2}{2x} \\right) - 2x(1 - ln2x)}{x^{4}}$\n$\\therefore\\frac{d^{2}y}{dx^{2}} = \\frac{2xln2x - 3x}{x^{4}}$\nসর্বোচ্চ ও সর্বনিু মানের জন্য $\\frac{dy}{dx} = 0$\nবা, $\\frac{1 - ln2x}{x^{2}} = 0$\nবা, $1 - ln2x = 0$\nবা, $ln2x = 1$\nবা, $ln2x = lne$\nবা, $2x = e$\n$\\therefore x = \\frac{e}{2}$\n$x = \\frac{e}{2}$হলে, $\\frac{d^{2}y}{dx^{2}} = \\frac{2 \\cdot \\frac{e}{2}ln2 \\cdot \\frac{e}{2} - 3 \\cdot \\frac{e}{2}}{\\left( \\frac{e}{2} \\right)^{4}}$\n$= \\frac{{eln}e - \\frac{3e}{2}}{\\frac{e^{4}}{16}} = \\frac{e - \\frac{3e}{2}}{\\frac{e^{4}}{16}} = \\frac{2e - 3e}{2} \\times \\frac{16}{e^{4}} = \\frac{- e}{2} \\times \\frac{16}{e^{4}}$\n$= - \\frac{8}{e^{3}} < 0$\n$x = \\frac{e}{2}$ বিন্দুতে ফাংশনের সর্বোচ্চ মান বিদ্যমান\nসর্বোচ্চ মান $= \\frac{\\ln 2\\ .\\ \\frac{e}{2}}{\\frac{e}{2}} = \\frac{\\ln e}{\\frac{e}{2}} = \\frac{1}{\\frac{e}{2}} = \\frac{2}{e}$. (দেখানো হলো)"
+     "modelAnswer": "দেওয়া আছে, $g(u) = \\ln u$\n$g(x) = \\ln{(2x)}$\nধরি, $y = \\frac{g(x)}{x} = \\frac{\\ln{(2x)}}{x}$\nবা, $\\frac{dy}{dx} = \\frac{x\\frac{d}{dx}\\left( \\ln{2x} \\right) - \\ln{2x\\frac{d}{dx}(x)}}{x^{2}}$\n$= \\frac{x \\cdot \\frac{1}{2x} \\cdot 2 - ln2x}{x^{2}} = \\frac{1 - ln2x}{x^{2}}$\nবা, $\\frac{d^{2}y}{dx^{2}} = \\frac{x^{2}\\frac{d}{dx}\\left( 1 - \\ln{2x} \\right) - \\left( 1 - \\ln{2x} \\right)\\frac{d}{dx}\\left( x^{2} \\right)}{x^{4}}$\n$= \\frac{x^{2}\\left( 0 - \\frac{2}{2x} \\right) - 2x(1 - ln2x)}{x^{4}}$\n$\\therefore\\frac{d^{2}y}{dx^{2}} = \\frac{2xln2x - 3x}{x^{4}}$\nসর্বোচ্চ ও সর্বনিম্ন মানের জন্য $\\frac{dy}{dx} = 0$\nবা, $\\frac{1 - ln2x}{x^{2}} = 0$\nবা, $1 - ln2x = 0$\nবা, $ln2x = 1$\nবা, $ln2x = lne$\nবা, $2x = e$\n$\\therefore x = \\frac{e}{2}$\n$x = \\frac{e}{2}$হলে, $\\frac{d^{2}y}{dx^{2}} = \\frac{2 \\cdot \\frac{e}{2}ln2 \\cdot \\frac{e}{2} - 3 \\cdot \\frac{e}{2}}{\\left( \\frac{e}{2} \\right)^{4}}$\n$= \\frac{{eln}e - \\frac{3e}{2}}{\\frac{e^{4}}{16}} = \\frac{e - \\frac{3e}{2}}{\\frac{e^{4}}{16}} = \\frac{2e - 3e}{2} \\times \\frac{16}{e^{4}} = \\frac{- e}{2} \\times \\frac{16}{e^{4}}$\n$= - \\frac{8}{e^{3}} < 0$\n$x = \\frac{e}{2}$ বিন্দুতে ফাংশনের সর্বোচ্চ মান বিদ্যমান\nসর্বোচ্চ মান $= \\frac{\\ln 2\\ .\\ \\frac{e}{2}}{\\frac{e}{2}} = \\frac{\\ln e}{\\frac{e}{2}} = \\frac{1}{\\frac{e}{2}} = \\frac{2}{e}$. (দেখানো হলো)"
     }
    ],
    "source": "সিলেট বোর্ড ২০১৭",
@@ -904,7 +904,7 @@
    "difficultySource": null,
    "marks": 10,
    "stimulus": {
-    "text": "অতিরিক্ত প্রশ\n$(i)f(x) = 5^{2x}(ii)g(x) = 2x^{3} - 24x + 11.$",
+    "text": "অতিরিক্ত প্রশ্ন\n$(i)f(x) = 5^{2x}(ii)g(x) = 2x^{3} - 24x + 11.$",
     "images": []
    },
    "parts": [
@@ -932,7 +932,7 @@
      "level": "application",
      "marks": 4,
      "difficulty": "unrated",
-     "text": "যে সকল ব্যাবধিতে $g(x)$ ক্রমবর্ধমান তা নির্ণয় কর।",
+     "text": "যে সকল ব্যবধিতে $g(x)$ ক্রমবর্ধমান তা নির্ণয় কর।",
      "modelAnswer": "এখানে, $g(x) = 2x^{3} - 24x + 11$\n$\\therefore g^{'}(x) = 6x^{2} - 24$\n$g(x)$ ক্রমবর্ধমান ফাংশন হলে,\n$g^{'}(x) > 0$\nবা, $6x^{2} - 24 > 0$\nবা, $6\\left( x^{2} - 4 \\right) > 0$\nবা, $x^{2} - 4 > 0$\nবা, $x^{2} > 4$\nঅসমতাটি সত্য হবে যদি $x < - 2$ অথবা $x > 2$ হয়।\n$x < - 2$ অথবা $x > 2$ ব্যবধিতে $g(x)$ ক্রমবর্ধমান হবে।\nনির্ণেয় ব্যবধি : $x < - 2$ অথবা $x > 2$"
     }
    ],
@@ -951,7 +951,7 @@
    "difficultySource": null,
    "marks": 10,
    "stimulus": {
-    "text": "অতিরিক্ত প্রশ\n$f(x) = 1 - \\cos x\\ ;g(x,y) = x^{2} + y^{2} - 4x - 6y + 11\\ ;h(x) = 3x^{3} - 6x^{2} - 5x - 2$",
+    "text": "অতিরিক্ত প্রশ্ন\n$f(x) = 1 - \\cos x\\ ;g(x,y) = x^{2} + y^{2} - 4x - 6y + 11\\ ;h(x) = 3x^{3} - 6x^{2} - 5x - 2$",
     "images": []
    },
    "parts": [
@@ -980,7 +980,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "$x$ এর কোন মানের জন্য $h(x)$সর্বোচ্চ হবে।",
-     "modelAnswer": "দেওয়া আছে,\n$h(x) = 3x^{3} - 6x^{2} - 5x + 2$\nউভয়পক্ষকে $x$ সাপেক্ষে অন্তরীকরণ করে পাই,\n$h^{'}(x) = 9x^{2} - 12x - 5$\nপুনরায় উভয়পক্ষকে $x$ সাপেক্ষে অন্তরীকরণ করে পাই,\n$h^{''}(x) = 18x - 12$\nসর্বোচ্চ ও সবনিু মানের জন্য, $h' = 0$\nবা, $9x^{2} - 12x - 5 = 0$\nবা, $9x^{2} - 15x + 3x - 5 = 0$\nবা, $3x(3x - 5) + 1(3x - 5) = 0$\nবা, $(3x - 5)(3x + 1) = 0$\nহয়, $3x - 5 = 0$\nবা, $x = \\frac{5}{3}$\nঅথবা, $3x + 1 = 0$\nবা, $x = - \\frac{1}{3}$\nএখন $x = \\frac{5}{3}$হলে, $h^{''}\\left( \\frac{5}{3} \\right) = 18.\\frac{5}{3} - 12 = 18 > 0$\n$\\therefore x = \\frac{5}{3}$ হলে $h(x)$এর মান সর্বনিু হবে।\n$x = \\frac{1}{3}$ হলে, $h^{''}\\left( - \\frac{1}{3} \\right) = 18.\\frac{- 1}{3} - 12 = - 18 < 0$\n$\\therefore x = - \\frac{1}{3}$ হলে $h(x)$এর মান সর্বোচ্চ হবে।\nনির্ণেয় মান : $x = - \\frac{1}{3}$"
+     "modelAnswer": "দেওয়া আছে,\n$h(x) = 3x^{3} - 6x^{2} - 5x + 2$\nউভয়পক্ষকে $x$ সাপেক্ষে অন্তরীকরণ করে পাই,\n$h^{'}(x) = 9x^{2} - 12x - 5$\nপুনরায় উভয়পক্ষকে $x$ সাপেক্ষে অন্তরীকরণ করে পাই,\n$h^{''}(x) = 18x - 12$\nসর্বোচ্চ ও সর্বনিম্ন মানের জন্য, $h' = 0$\nবা, $9x^{2} - 12x - 5 = 0$\nবা, $9x^{2} - 15x + 3x - 5 = 0$\nবা, $3x(3x - 5) + 1(3x - 5) = 0$\nবা, $(3x - 5)(3x + 1) = 0$\nহয়, $3x - 5 = 0$\nবা, $x = \\frac{5}{3}$\nঅথবা, $3x + 1 = 0$\nবা, $x = - \\frac{1}{3}$\nএখন $x = \\frac{5}{3}$হলে, $h^{''}\\left( \\frac{5}{3} \\right) = 18.\\frac{5}{3} - 12 = 18 > 0$\n$\\therefore x = \\frac{5}{3}$ হলে $h(x)$এর মান সর্বনিম্ন হবে।\n$x = \\frac{1}{3}$ হলে, $h^{''}\\left( - \\frac{1}{3} \\right) = 18.\\frac{- 1}{3} - 12 = - 18 < 0$\n$\\therefore x = - \\frac{1}{3}$ হলে $h(x)$এর মান সর্বোচ্চ হবে।\nনির্ণেয় মান : $x = - \\frac{1}{3}$"
     }
    ],
    "source": "",
@@ -998,7 +998,7 @@
    "difficultySource": null,
    "marks": 10,
    "stimulus": {
-    "text": "অতিরিক্ত প্রশ\n$y = f(x) = \\frac{3(x^{2} - 1)}{2x - 1}$ একটি বক্ররেখা।",
+    "text": "অতিরিক্ত প্রশ্ন\n$y = f(x) = \\frac{3(x^{2} - 1)}{2x - 1}$ একটি বক্ররেখা।",
     "images": []
    },
    "parts": [
@@ -1026,8 +1026,8 @@
      "level": "application",
      "marks": 4,
      "difficulty": "unrated",
-     "text": "$x = 1$ বিন্দুতে স্পর্শক া অভিলম্ে্বর সমীকরণ নির্ণয় কর।",
-     "modelAnswer": "এখানে, বক্ররেখার সমীকরণ, $y = f(x) = \\frac{3(x^{2} - 1)}{2x - 1}$\n$'$খ$'$ হতে প্রাপ্ত, $\\frac{dy}{dx} = f(x) = \\frac{6x^{2} - 6x + 6}{4x^{2} - 4x + 1}$\n$x = 1$ বিন্দুতে $\\left( \\frac{dy}{dx} \\right)_{x = 1} = f^{'}(1) = 1$\n$\\therefore x = 1$ বিন্দুতে স্পর্শকের সমীকরণ,\n$y - 0 = 6.(x - 1)$\nবা, $y - 0 = 6x - 6$\nবা, $6x - y - 6 = 0$\n$x = 1$ বিন্দুতে অভিলম্ে্বর সমীকরণ,\n$(x - 1) + 6.(y - 0) = 0$ প\nবা, $x - 1 + 6y = 0$\nবা, $x + 6y - 1 = 0$\nনির্ণেয় স্পর্শকের সমীকরণ $6x - y - 6 = 0$\nনির্ণেয় অভিলম্ে্বর সমীকরণ $x + 6y - 1 = 0$"
+     "text": "$x = 1$ বিন্দুতে স্পর্শক ও অভিলম্বের সমীকরণ নির্ণয় কর।",
+     "modelAnswer": "এখানে, বক্ররেখার সমীকরণ, $y = f(x) = \\frac{3(x^{2} - 1)}{2x - 1}$\n$'$খ$'$ হতে প্রাপ্ত, $\\frac{dy}{dx} = f(x) = \\frac{6x^{2} - 6x + 6}{4x^{2} - 4x + 1}$\n$x = 1$ বিন্দুতে $\\left( \\frac{dy}{dx} \\right)_{x = 1} = f^{'}(1) = 1$\n$\\therefore x = 1$ বিন্দুতে স্পর্শকের সমীকরণ,\n$y - 0 = 6.(x - 1)$\nবা, $y - 0 = 6x - 6$\nবা, $6x - y - 6 = 0$\n$x = 1$ বিন্দুতে অভিলম্বের সমীকরণ,\n$(x - 1) + 6.(y - 0) = 0$ প\nবা, $x - 1 + 6y = 0$\nবা, $x + 6y - 1 = 0$\nনির্ণেয় স্পর্শকের সমীকরণ $6x - y - 6 = 0$\nনির্ণেয় অভিলম্বের সমীকরণ $x + 6y - 1 = 0$"
     }
    ],
    "source": "",
@@ -1045,7 +1045,7 @@
    "difficultySource": null,
    "marks": 10,
    "stimulus": {
-    "text": "অতিরিক্ত প্রশ\n$y = e^{p} + x^{p}$ যেখানে $p = x^{2}$",
+    "text": "অতিরিক্ত প্রশ্ন\n$y = e^{p} + x^{p}$ যেখানে $p = x^{2}$",
     "images": []
    },
    "parts": [
@@ -1056,7 +1056,7 @@
      "marks": 2,
      "difficulty": "unrated",
      "text": "$\\sin^{- 1}\\left( 2\\sqrt{p - p^{2}} \\right)$ কে $x$ এর সাপেক্ষে অন্তরীকরণ কর।",
-     "modelAnswer": "এখানে, $p = x^{2}$\nধরি, $y = \\sin^{- 1}\\left( 2\\sqrt{p - p^{2}} \\right)$\n$= \\sin^{- 1}\\left( 2\\sqrt{x^{2} - \\left( x^{2} \\right)^{2}} \\right)$\n$= \\sin^{- 1}\\left( 2\\sqrt{x^{2}\\left( 1 - x^{2} \\right)} \\right)$\nএখন, $2\\sqrt{p - p^{2}} = \\sin^{- 1}\\left( 2x\\sqrt{1 - x^{2}} \\right)$\n$x = \\sin\\theta$ বসিয়ে পাই,\n$\\therefore y = \\sin^{- 1}\\left( 2sin\\theta\\sqrt{1 - \\sin^{2}\\theta} \\right)$\n$= \\sin^{- 1}(2sin\\theta cos\\theta)$\n$= \\sin^{- 1}sin2\\theta = 2\\theta = 2\\sin^{- 1}x$\n$x$-এর সাপেক্ষে অন্তরীকরণ কেও পাই,\n$\\frac{dy}{dx} = \\frac{d}{dx}\\left( 2\\sin^{- 1}x \\right) = \\frac{2}{\\sqrt{1 - x^{2}}}$"
+     "modelAnswer": "এখানে, $p = x^{2}$\nধরি, $y = \\sin^{- 1}\\left( 2\\sqrt{p - p^{2}} \\right)$\n$= \\sin^{- 1}\\left( 2\\sqrt{x^{2} - \\left( x^{2} \\right)^{2}} \\right)$\n$= \\sin^{- 1}\\left( 2\\sqrt{x^{2}\\left( 1 - x^{2} \\right)} \\right)$\nএখন, $2\\sqrt{p - p^{2}} = \\sin^{- 1}\\left( 2x\\sqrt{1 - x^{2}} \\right)$\n$x = \\sin\\theta$ বসিয়ে পাই,\n$\\therefore y = \\sin^{- 1}\\left( 2sin\\theta\\sqrt{1 - \\sin^{2}\\theta} \\right)$\n$= \\sin^{- 1}(2sin\\theta cos\\theta)$\n$= \\sin^{- 1}sin2\\theta = 2\\theta = 2\\sin^{- 1}x$\n$x$-এর সাপেক্ষে অন্তরীকরণ করে পাই,\n$\\frac{dy}{dx} = \\frac{d}{dx}\\left( 2\\sin^{- 1}x \\right) = \\frac{2}{\\sqrt{1 - x^{2}}}$"
     },
     {
      "id": "hsc-hm1-09-cq-0023-kha",
@@ -1092,7 +1092,7 @@
    "difficultySource": null,
    "marks": 10,
    "stimulus": {
-    "text": "অতিরিক্ত প্রশ\n$y = \\frac{x^{2} - 7x + 6}{x - 1}$",
+    "text": "অতিরিক্ত প্রশ্ন\n$y = \\frac{x^{2} - 7x + 6}{x - 1}$",
     "images": []
    },
    "parts": [
@@ -1139,7 +1139,7 @@
    "difficultySource": null,
    "marks": 10,
    "stimulus": {
-    "text": "অতিরিক্ত প্রশ\n$h(x) = x^{2} - 4$ এবং $g(x) = 2x^{3} - 3x^{2} - 12x + 1$",
+    "text": "অতিরিক্ত প্রশ্ন\n$h(x) = x^{2} - 4$ এবং $g(x) = 2x^{3} - 3x^{2} - 12x + 1$",
     "images": []
    },
    "parts": [
@@ -1158,8 +1158,8 @@
      "level": "comprehension",
      "marks": 4,
      "difficulty": "unrated",
-     "text": "$h(x)$ বক্ররেখা ও $x$ অক্ষের ধনাতক দিকের ছেদবিন্দুতে স্পর্শকের সমীকরণ নির্ণয় কর।",
-     "modelAnswer": "দেওয়া আছে, $h(x) = x^{2} - 4$\nধরি, $y = h(x) = x^{2} - 4$\n$\\therefore\\ \\frac{dy}{dx} = h^{'}(x) = 2x$\n$x$ অক্ষের ধনাতক দিকের ছেদবিন্দুতে $y = 0$\nএক্ষেত্রে, $x^{2} - 4 = 0$\nবা, $x^{2} = 4$\nবা, $x^{2} = ( \\pm 2)^{2}$বা, $x = \\pm 2$\nযেহেতু $x$-অক্ষের ধনাতক দিকের ছেদবিন্দুতে $x$-এর মান ধনাতক সেহেত $x = 2$\n$\\therefore$ ছেদবিন্দুর স্থানাঙ্ক $(2,0)$\n$(2,0)$ বিন্দুতে, $\\frac{dy}{dx} = 2.2 = 4$\n$(2,0)$ বিন্দুতে স্পর্শকের সমীকরণ, $y - 0 = 4.(x - 2)$\nবা, $y = 4x - 8$ বা,$\\ 4x - y - 8 = 0$\nনির্ণেয় স্পর্শকের সমীকরণ $4x - y - 8 = 0$"
+     "text": "$h(x)$ বক্ররেখা ও $x$ অক্ষের ধনাত্মক দিকের ছেদবিন্দুতে স্পর্শকের সমীকরণ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $h(x) = x^{2} - 4$\nধরি, $y = h(x) = x^{2} - 4$\n$\\therefore\\ \\frac{dy}{dx} = h^{'}(x) = 2x$\n$x$ অক্ষের ধনাত্মক দিকের ছেদবিন্দুতে $y = 0$\nএক্ষেত্রে, $x^{2} - 4 = 0$\nবা, $x^{2} = 4$\nবা, $x^{2} = ( \\pm 2)^{2}$বা, $x = \\pm 2$\nযেহেতু $x$-অক্ষের ধনাত্মক দিকের ছেদবিন্দুতে $x$-এর মান ধনাত্মক সেহেতু $x = 2$\n$\\therefore$ ছেদবিন্দুর স্থানাঙ্ক $(2,0)$\n$(2,0)$ বিন্দুতে, $\\frac{dy}{dx} = 2.2 = 4$\n$(2,0)$ বিন্দুতে স্পর্শকের সমীকরণ, $y - 0 = 4.(x - 2)$\nবা, $y = 4x - 8$ বা,$\\ 4x - y - 8 = 0$\nনির্ণেয় স্পর্শকের সমীকরণ $4x - y - 8 = 0$"
     },
     {
      "id": "hsc-hm1-09-cq-0025-ga",
@@ -1186,7 +1186,7 @@
    "difficultySource": null,
    "marks": 10,
    "stimulus": {
-    "text": "অতিরিক্ত প্রশ\n$y = {(\\cos^{- 1}x)}^{2}$ এবং $(ii)\\frac{x}{\\ln x}$.",
+    "text": "অতিরিক্ত প্রশ্ন\n$y = {(\\cos^{- 1}x)}^{2}$ এবং $(ii)\\frac{x}{\\ln x}$.",
     "images": []
    },
    "parts": [
@@ -1214,8 +1214,8 @@
      "level": "application",
      "marks": 4,
      "difficulty": "unrated",
-     "text": "দেখাও যে $(ii)$ নং রাশির সর্বনিু মান $= e$",
-     "modelAnswer": "$(ii)$ নং এ প্রদত্ত রাশি $= \\frac{x}{\\ln x}$\nধরি, $z = \\frac{x}{\\ln x}$\nবা, $\\frac{dz}{dx} = \\frac{lnx \\cdot 1 - x \\cdot \\frac{1}{x}}{(lnx)^{2}}$\nবা, $\\frac{dz}{dx} = \\frac{lnx - 1}{(lnx)^{2}}$\nবা, $\\frac{d^{2}z}{dx^{2}} = \\frac{(lnx)^{2} \\cdot \\frac{1}{x}}{-}\\frac{- (lnx - 1)(2lnx)\\frac{1}{x}}{(lnx)^{4}}$\nবৃহত্তম ও ক্ষুদ্রতম মানের জন্য, $\\frac{dz}{dx} = 0$\nবা, $\\frac{lnx - 1}{(lnx)^{2}} = 0$\n$lnx - 1 = 0$,বা, $lnx = 1$\n$\\therefore x = e$.\nযখন $x = e$ তখন $\\frac{d^{2}z}{{dx}^{2}} = \\frac{\\frac{1}{e} \\cdot 1 - 0 \\cdot \\left( \\frac{1}{e} \\right)}{(1)^{4}}$\n$\\therefore\\frac{d^{2}z}{{dx}^{2}} = \\frac{1}{e} > 1$\nসুতরাং ফাংশনটি ক্ষুদ্রতম।\n$\\therefore(ii)$ নং রাশির সর্বনিু মান $= e$"
+     "text": "দেখাও যে $(ii)$ নং রাশির সর্বনিম্ন মান $= e$",
+     "modelAnswer": "$(ii)$ নং এ প্রদত্ত রাশি $= \\frac{x}{\\ln x}$\nধরি, $z = \\frac{x}{\\ln x}$\nবা, $\\frac{dz}{dx} = \\frac{lnx \\cdot 1 - x \\cdot \\frac{1}{x}}{(lnx)^{2}}$\nবা, $\\frac{dz}{dx} = \\frac{lnx - 1}{(lnx)^{2}}$\nবা, $\\frac{d^{2}z}{dx^{2}} = \\frac{(lnx)^{2} \\cdot \\frac{1}{x}}{-}\\frac{- (lnx - 1)(2lnx)\\frac{1}{x}}{(lnx)^{4}}$\nবৃহত্তম ও ক্ষুদ্রতম মানের জন্য, $\\frac{dz}{dx} = 0$\nবা, $\\frac{lnx - 1}{(lnx)^{2}} = 0$\n$lnx - 1 = 0$,বা, $lnx = 1$\n$\\therefore x = e$.\nযখন $x = e$ তখন $\\frac{d^{2}z}{{dx}^{2}} = \\frac{\\frac{1}{e} \\cdot 1 - 0 \\cdot \\left( \\frac{1}{e} \\right)}{(1)^{4}}$\n$\\therefore\\frac{d^{2}z}{{dx}^{2}} = \\frac{1}{e} > 1$\nসুতরাং ফাংশনটি ক্ষুদ্রতম।\n$\\therefore(ii)$ নং রাশির সর্বনিম্ন মান $= e$"
     }
    ],
    "source": "",
@@ -1233,7 +1233,7 @@
    "difficultySource": null,
    "marks": 10,
    "stimulus": {
-    "text": "অতিরিক্ত প্রশ\n$f(x) = \\lim_{x \\rightarrow 0}\\,\\frac{cos2x - cos3x}{x^{2}}$ এবং $g(x) = \\lim_{x \\rightarrow a}\\frac{x^{\\frac{5}{2}} - a^{\\frac{5}{2}}}{\\sqrt{x} - \\sqrt{a}}$",
+    "text": "অতিরিক্ত প্রশ্ন\n$f(x) = \\lim_{x \\rightarrow 0}\\,\\frac{cos2x - cos3x}{x^{2}}$ এবং $g(x) = \\lim_{x \\rightarrow a}\\frac{x^{\\frac{5}{2}} - a^{\\frac{5}{2}}}{\\sqrt{x} - \\sqrt{a}}$",
     "images": []
    },
    "parts": [
@@ -1244,7 +1244,7 @@
      "marks": 2,
      "difficulty": "unrated",
      "text": "$\\lim_{x \\rightarrow 0}\\,\\frac{ln(1 + x)}{x}$ নির্ণয় কর",
-     "modelAnswer": "$\\lim_{x \\rightarrow 0}\\,\\frac{\\ln(1 + x)}{x}$\n$= \\lim_{x \\rightarrow 0}\\,\\frac{\\left( x - \\frac{x^{2}}{2} + \\frac{x^{3}}{3} - \\frac{x^{4}}{4} + \\ldots \\right)}{x}$\n$= \\lim_{x \\rightarrow 0}\\,(1 - \\frac{x}{2} + \\frac{x^{2}}{3} - \\frac{x^{3}}{4} + \\ldots x$এর উচ্চঘাত সংবলিত পদসমুহ$)$\n$= 1$"
+     "modelAnswer": "$\\lim_{x \\rightarrow 0}\\,\\frac{\\ln(1 + x)}{x}$\n$= \\lim_{x \\rightarrow 0}\\,\\frac{\\left( x - \\frac{x^{2}}{2} + \\frac{x^{3}}{3} - \\frac{x^{4}}{4} + \\ldots \\right)}{x}$\n$= \\lim_{x \\rightarrow 0}\\,(1 - \\frac{x}{2} + \\frac{x^{2}}{3} - \\frac{x^{3}}{4} + \\ldots x$এর উচ্চঘাত সংবলিত পদসমূহ$)$\n$= 1$"
     },
     {
      "id": "hsc-hm1-09-cq-0027-kha",
@@ -1280,7 +1280,7 @@
    "difficultySource": null,
    "marks": 10,
    "stimulus": {
-    "text": "অতিরিক্ত প্রশ\n$(i){Lt}_{x \\rightarrow 0}\\frac{1 - \\cos{7x}}{x^{2}}(ii){Lt}_{x \\rightarrow 0}\\frac{\\tan x - \\sin x}{x^{3}}$",
+    "text": "অতিরিক্ত প্রশ্ন\n$(i){Lt}_{x \\rightarrow 0}\\frac{1 - \\cos{7x}}{x^{2}}(ii){Lt}_{x \\rightarrow 0}\\frac{\\tan x - \\sin x}{x^{3}}$",
     "images": []
    },
    "parts": [
@@ -1327,7 +1327,7 @@
    "difficultySource": null,
    "marks": 10,
    "stimulus": {
-    "text": "অতিরিক্ত প্রশ\n$f(x)\\mathbf{=}\\frac{\\tan x - \\sin x}{x^{3}}$ এবং $g(\\theta) = \\frac{\\sec^{3}\\theta - \\tan^{3}\\theta}{\\tan\\theta}$",
+    "text": "অতিরিক্ত প্রশ্ন\n$f(x)\\mathbf{=}\\frac{\\tan x - \\sin x}{x^{3}}$ এবং $g(\\theta) = \\frac{\\sec^{3}\\theta - \\tan^{3}\\theta}{\\tan\\theta}$",
     "images": []
    },
    "parts": [
@@ -1374,7 +1374,7 @@
    "difficultySource": null,
    "marks": 10,
    "stimulus": {
-    "text": "অতিরিক্ত প্রশ\n$g(x) = \\frac{\\cos x - \\cos{2x}}{1 - \\cos x}$ এবং $y = {(\\cos^{- 1}x)}^{2}$",
+    "text": "অতিরিক্ত প্রশ্ন\n$g(x) = \\frac{\\cos x - \\cos{2x}}{1 - \\cos x}$ এবং $y = {(\\cos^{- 1}x)}^{2}$",
     "images": []
    },
    "parts": [
@@ -1421,7 +1421,7 @@
    "difficultySource": null,
    "marks": 10,
    "stimulus": {
-    "text": "অতিরিক্ত প্রশ\n$(i)x^{y} = y^{x}$ এবং $(ii)y = x^{2} + \\sqrt{{1 - x}^{2}}$",
+    "text": "অতিরিক্ত প্রশ্ন\n$(i)x^{y} = y^{x}$ এবং $(ii)y = x^{2} + \\sqrt{{1 - x}^{2}}$",
     "images": []
    },
    "parts": [
@@ -1440,7 +1440,7 @@
      "level": "comprehension",
      "marks": 4,
      "difficulty": "unrated",
-     "text": "$(i)$ নং ব্যবহার কেও দেখাও যে, $\\frac{dy}{dx} = \\frac{y(x\\ln y - y)}{x\\ (y\\ln y - x)}$",
+     "text": "$(i)$ নং ব্যবহার করে দেখাও যে, $\\frac{dy}{dx} = \\frac{y(x\\ln y - y)}{x\\ (y\\ln y - x)}$",
      "modelAnswer": "$(i)$ নং এ প্রদত্ত সমীকরণ, $x^{y} = y^{x}$\nবা, $lnx^{y} = lny^{x}$\nবা, $ylnx = x$ lny\nবা, $\\frac{d}{dx}(ylnx) = \\frac{d}{dx}(xlny)$\nবা, $y\\frac{1}{x} + lnx \\cdot \\frac{dy}{dx} = lny + x\\frac{1}{y}\\frac{dy}{dx}$\nবা, $\\frac{dy}{dx}(lnx) + \\frac{y}{x} = lny + \\frac{x}{y}\\frac{dy}{dx}$\nবা, $\\frac{dy}{dx}\\left( lnx - \\frac{x}{y} \\right) = lny - \\frac{y}{x}$\nবা, $\\frac{dy}{dx}\\left( \\frac{ylnx - x}{y} \\right) = \\left( \\frac{xlny - y}{x} \\right)$\n$\\therefore\\ \\frac{dy}{dx} = \\frac{y}{x}\\left( \\frac{xlny - y}{ylnx - x} \\right)$(দেখানো হলো)"
     },
     {
@@ -1468,7 +1468,7 @@
    "difficultySource": null,
    "marks": 10,
    "stimulus": {
-    "text": "অতিরিক্ত প্রশ\n$\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{=}\\mathbf{e}^{\\mathbf{x}}$ এবং $\\mathbf{g}\\left( \\mathbf{x} \\right)\\mathbf{= cos\\ x.}$",
+    "text": "অতিরিক্ত প্রশ্ন\n$\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{=}\\mathbf{e}^{\\mathbf{x}}$ এবং $\\mathbf{g}\\left( \\mathbf{x} \\right)\\mathbf{= cos\\ x.}$",
     "images": []
    },
    "parts": [
@@ -1515,7 +1515,7 @@
    "difficultySource": null,
    "marks": 10,
    "stimulus": {
-    "text": "অতিরিক্ত প্রশ\n$\\varphi:R\\mathbb{\\rightarrow R}$ এবং $\\psi:R \\rightarrow \\mathbb{R}$ ফাংশন দুটি $\\varphi(x) = \\sin x$ এবং $\\psi(x) = \\cos x$ দ্বারা সংজ্ঞায়িত।",
+    "text": "অতিরিক্ত প্রশ্ন\n$\\varphi:R\\mathbb{\\rightarrow R}$ এবং $\\psi:R \\rightarrow \\mathbb{R}$ ফাংশন দুটি $\\varphi(x) = \\sin x$ এবং $\\psi(x) = \\cos x$ দ্বারা সংজ্ঞায়িত।",
     "images": []
    },
    "parts": [
@@ -1534,8 +1534,8 @@
      "level": "comprehension",
      "marks": 4,
      "difficulty": "unrated",
-     "text": "মুল নিয়মে $\\psi(2x)$ এর অন্তরীকরণ কর।",
-     "modelAnswer": "দেওয়া আচ্ছে, $\\psi(x) = \\cos x$\n$\\therefore\\ \\psi(2x) = \\cos{2x}$\nধরি, $f(x) = \\psi(2x) = \\cos{2x}$\nসংজ্ঞানুসারে, $\\frac{d}{dx}\\{ f(x)\\} = \\lim_{h \\rightarrow 0}\\,\\frac{f(x + h) - f(x)}{h}$\n$\\therefore\\frac{d}{dx}\\left( \\cos{2x} \\right) = \\lim_{h \\rightarrow 0}\\,\\frac{\\cos{2(x + h)} - \\cos{2x}}{h}$\n$= \\lim_{h \\rightarrow 0}\\,\\frac{\\cos(2x + 2h) - \\cos{2x}}{h}$\n$= \\lim_{h \\rightarrow 0}\\,\\frac{2\\sin{\\left( \\frac{2x + 2h + 2x}{2} \\right)\\sin\\left( \\frac{2x - 2h - 2x}{2} \\right)}}{h}$\n$= \\lim_{h \\rightarrow 0}\\,\\frac{1}{h} \\cdot 2\\left\\lbrack \\sin{\\frac{4x + 2h}{2}\\sin\\left( \\frac{- 2h}{2} \\right)} \\right\\rbrack$\n$= \\lim_{h \\rightarrow 0}\\,\\frac{2}{h}\\left\\lbrack - \\sin(2x + h) \\cdot \\sin h \\right\\rbrack$\n$= \\lim_{h \\rightarrow 0}\\,\\left\\lbrack - 2\\sin(2x + h)\\frac{\\sin h}{h} \\right\\rbrack$\n$= - 2\\left\\lbrack \\lim_{h \\rightarrow 0}\\,\\sin(2x + h) \\times \\lim_{h \\rightarrow 0}\\,\\frac{\\sin h}{h} \\right\\rbrack$\n$= - 2\\sin{2x} \\times 1 = - 2\\sin{2x}$\n$\\therefore\\ \\frac{d}{dx}\\{\\psi(2x)\\} = - 2\\sin{2x}$\nনির্ণেয় অন্তররজ $- 2\\sin{2x}$"
+     "text": "মূল নিয়মে $\\psi(2x)$ এর অন্তরীকরণ কর।",
+     "modelAnswer": "দেওয়া আছে, $\\psi(x) = \\cos x$\n$\\therefore\\ \\psi(2x) = \\cos{2x}$\nধরি, $f(x) = \\psi(2x) = \\cos{2x}$\nসংজ্ঞানুসারে, $\\frac{d}{dx}\\{ f(x)\\} = \\lim_{h \\rightarrow 0}\\,\\frac{f(x + h) - f(x)}{h}$\n$\\therefore\\frac{d}{dx}\\left( \\cos{2x} \\right) = \\lim_{h \\rightarrow 0}\\,\\frac{\\cos{2(x + h)} - \\cos{2x}}{h}$\n$= \\lim_{h \\rightarrow 0}\\,\\frac{\\cos(2x + 2h) - \\cos{2x}}{h}$\n$= \\lim_{h \\rightarrow 0}\\,\\frac{2\\sin{\\left( \\frac{2x + 2h + 2x}{2} \\right)\\sin\\left( \\frac{2x - 2h - 2x}{2} \\right)}}{h}$\n$= \\lim_{h \\rightarrow 0}\\,\\frac{1}{h} \\cdot 2\\left\\lbrack \\sin{\\frac{4x + 2h}{2}\\sin\\left( \\frac{- 2h}{2} \\right)} \\right\\rbrack$\n$= \\lim_{h \\rightarrow 0}\\,\\frac{2}{h}\\left\\lbrack - \\sin(2x + h) \\cdot \\sin h \\right\\rbrack$\n$= \\lim_{h \\rightarrow 0}\\,\\left\\lbrack - 2\\sin(2x + h)\\frac{\\sin h}{h} \\right\\rbrack$\n$= - 2\\left\\lbrack \\lim_{h \\rightarrow 0}\\,\\sin(2x + h) \\times \\lim_{h \\rightarrow 0}\\,\\frac{\\sin h}{h} \\right\\rbrack$\n$= - 2\\sin{2x} \\times 1 = - 2\\sin{2x}$\n$\\therefore\\ \\frac{d}{dx}\\{\\psi(2x)\\} = - 2\\sin{2x}$\nনির্ণেয় অন্তরজ $- 2\\sin{2x}$"
     },
     {
      "id": "hsc-hm1-09-cq-0033-ga",
@@ -1572,7 +1572,7 @@
      "level": "knowledge",
      "marks": 2,
      "difficulty": "unrated",
-     "text": "$y = x^{2} + \\sqrt{1 - x^{2}}$ বক্ররেখাটির উপর যে সকল বিন্দুতে স্পর্শক $x$-অক্ষের উপর লম্ব, তাদেও স্থানাঙ্ক নির্ণয় কর।",
+     "text": "$y = x^{2} + \\sqrt{1 - x^{2}}$ বক্ররেখাটির উপর যে সকল বিন্দুতে স্পর্শক $x$-অক্ষের উপর লম্ব, তাদের স্থানাঙ্ক নির্ণয় কর।",
      "modelAnswer": "সৃজনশীল প্রশ্ন ৩১(গ) নং সমাধান দ্রষ্টব্য।"
     },
     {
@@ -1628,7 +1628,7 @@
      "level": "comprehension",
      "marks": 4,
      "difficulty": "unrated",
-     "text": "মুল নিয়মে $f(x)$ এর অন্তরক সহগ নির্ণয় কর।",
+     "text": "মূল নিয়মে $f(x)$ এর অন্তরক সহগ নির্ণয় কর।",
      "modelAnswer": "ধরি, $f(x) = \\cos x$\n$\\therefore f(x + h) = \\cos{(x + h)}$\nসংজ্ঞানুযায়ী, $f^{'}(x) = \\frac{d}{dx}\\left\\{ f(x) \\right\\} = \\lim_{h \\rightarrow 0}\\frac{f(x + h) - f(x)}{h}$\n$\\therefore\\frac{d}{dx}\\left( \\cos x \\right) = \\lim_{h \\rightarrow 0}\\,\\frac{\\cos(x + h) - \\cos x}{h}$\n$= \\lim_{h \\rightarrow 0}\\,\\frac{2\\sin{\\frac{x + h + x}{2}\\sin\\frac{x - h - x}{2}}}{h}$\n$\\left\\lbrack \\because\\cos C - \\cos D = \\sin\\frac{C + D}{2} \\cdot \\sin\\frac{C - D}{2} \\right\\rbrack$\n$= \\lim_{h \\rightarrow 0}\\,\\frac{2\\sin{\\frac{2x + h}{2}\\sin\\left( \\frac{- h}{2} \\right)}}{h}$\n$= - \\lim_{h \\rightarrow 0}\\,\\sin\\left( x + \\frac{h}{2} \\right) \\times \\lim_{\\frac{h}{2} \\rightarrow 0}\\,\\frac{\\sin\\frac{h}{2}}{\\frac{h}{2}}$\n$= - \\sin(x + 0) \\times 1 = - \\sin x$\n$\\therefore\\frac{d}{dx}\\left( \\cos x \\right) = - \\sin x$"
     },
     {
@@ -1685,7 +1685,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "প্রমাণ কর যে, $g(x)$ এর ক্ষুদ্রতম মান $24.$",
-     "modelAnswer": "এখানে, $g(x) = 9e^{x} + 16\\ e^{- x}$\nঅর ধরি, $p = g(x) = 9e^{x} + 16\\ e^{- x}$\n$\\frac{dp}{dx} = 0$ হলে, $g(x)$ এর ক্ষুদ্রতম মান থাকবে\n${\\therefore\\ \\frac{d}{dx}\\left( 9e^{x} + 16e^{- x} \\right) = 0 }{\\therefore 9e^{x} - 16e^{- x} = 0 }{\\therefore\\frac{e^{x}}{e^{- x}} = \\frac{16}{9}\\therefore e^{2x} = \\frac{16}{9} }$বা, $\\left( e^{x} \\right)^{2} = \\left( \\frac{4}{3} \\right)^{2}$\n$e^{x} = \\frac{4}{3}$বা,$x = ln\\frac{4}{3}$\n$\\frac{d^{2}p}{dx^{2}} = 9e^{x} + 16e^{- x} = 9 \\times \\frac{4}{3} + 16 \\times \\frac{3}{4} = 24 > 0$\n$\\therefore x = \\ln\\frac{4}{3}$ বিন্দুতে $g(x)$ এর ক্ষুদ্রতম মান বিদ্যমান,\n$\\therefore\\ g(x)$ এর ক্ষুদ্রতম মান$= 9e^{\\ln\\frac{4}{3}} + 16e^{- (\\ln{4/3)}}$\n$= 9 \\times \\frac{4}{3} + 16 \\times \\frac{3}{4} = 12 + 12 = 24$\n$\\therefore\\ g(x)$ এর ক্ষুদ্রতম মান $24$."
+     "modelAnswer": "এখানে, $g(x) = 9e^{x} + 16\\ e^{- x}$\nআর ধরি, $p = g(x) = 9e^{x} + 16\\ e^{- x}$\n$\\frac{dp}{dx} = 0$ হলে, $g(x)$ এর ক্ষুদ্রতম মান থাকবে\n${\\therefore\\ \\frac{d}{dx}\\left( 9e^{x} + 16e^{- x} \\right) = 0 }{\\therefore 9e^{x} - 16e^{- x} = 0 }{\\therefore\\frac{e^{x}}{e^{- x}} = \\frac{16}{9}\\therefore e^{2x} = \\frac{16}{9} }$বা, $\\left( e^{x} \\right)^{2} = \\left( \\frac{4}{3} \\right)^{2}$\n$e^{x} = \\frac{4}{3}$বা,$x = ln\\frac{4}{3}$\n$\\frac{d^{2}p}{dx^{2}} = 9e^{x} + 16e^{- x} = 9 \\times \\frac{4}{3} + 16 \\times \\frac{3}{4} = 24 > 0$\n$\\therefore x = \\ln\\frac{4}{3}$ বিন্দুতে $g(x)$ এর ক্ষুদ্রতম মান বিদ্যমান,\n$\\therefore\\ g(x)$ এর ক্ষুদ্রতম মান$= 9e^{\\ln\\frac{4}{3}} + 16e^{- (\\ln{4/3)}}$\n$= 9 \\times \\frac{4}{3} + 16 \\times \\frac{3}{4} = 12 + 12 = 24$\n$\\therefore\\ g(x)$ এর ক্ষুদ্রতম মান $24$."
     }
    ],
    "source": "অতিরিক্ত প্রশ্ন",
@@ -1722,7 +1722,7 @@
      "level": "comprehension",
      "marks": 4,
      "difficulty": "unrated",
-     "text": "মুল নিয়মে দেখাও যে, $\\frac{d}{dx}\\left\\{ f(x) \\right\\} = \\frac{1}{x}.$",
+     "text": "মূল নিয়মে দেখাও যে, $\\frac{d}{dx}\\left\\{ f(x) \\right\\} = \\frac{1}{x}.$",
      "modelAnswer": "এখানে, $f(x) = \\cos x\\therefore f(x + h) = \\cos{(x + h)}$\nসংজ্ঞানুযায়ী, $f^{'}(x) = \\frac{d}{dx}\\left\\{ f(x) \\right\\} = \\lim_{h \\rightarrow 0}\\frac{f(x + h) - f(x)}{h}$\n$\\frac{d}{dx}\\left( \\ln x \\right) = \\lim_{h \\rightarrow 0}\\,\\frac{\\ln(x + h) - \\ln x}{h}$\n${= \\lim_{h \\rightarrow 0}\\,\\frac{1}{h}\\ln{\\left( \\frac{x + h}{x} \\right)\\left\\lbrack \\because\\ln\\left( \\frac{a}{b} \\right) = \\ln a - \\ln b \\right\\rbrack} }{= \\lim_{h \\rightarrow 0}\\,\\frac{1}{h}\\ln\\left( 1 + \\frac{h}{x} \\right)}$\n${= \\lim_{h \\rightarrow 0}\\,\\frac{1}{h}\\left( \\frac{\\frac{h}{x}}{1} - \\frac{\\left( \\frac{h}{x} \\right)^{2}}{2} + \\frac{\\left( \\frac{h}{x} \\right)^{2}}{3} - \\ldots\\ldots\\ldots \\right)}{= \\lim_{h \\rightarrow 0}\\,\\frac{1}{h}\\left( \\frac{h}{x} - \\frac{1}{2} \\cdot \\frac{h^{2}}{x^{2}} + \\frac{1}{3} \\cdot \\frac{h^{3}}{x^{3}} - \\ldots\\ldots\\ldots \\right)}$\n$= \\lim_{h \\rightarrow 0}\\,\\left( \\frac{1}{x} - \\frac{1}{2} \\cdot \\frac{h}{x^{2}} + \\frac{1}{3} \\cdot \\frac{h^{2}}{x^{3}} - \\ldots\\ldots\\ldots \\right) = \\frac{1}{x}$\n$\\therefore\\frac{d}{dx}\\left\\{ f(x) \\right\\} = \\frac{1}{x}$(দেখানো হলো)"
     },
     {
@@ -1761,7 +1761,7 @@
      "marks": 2,
      "difficulty": "unrated",
      "text": "$\\ln{(xy)} = x + y$ হলে $\\frac{dy}{dx}$ নির্ণয় কর।",
-     "modelAnswer": "এখানে, $\\ln{(xy)} = x + y$\nবা, $\\ln x + \\ln y = x + y$\nউভয়পক্ষে $x$ এর সাপেক্ষে অন্তরীকরণ কেও পাই,\n$\\frac{1}{x} + \\frac{1}{y}\\frac{dy}{dx} = 1 + \\frac{dy}{dx}$\nবা, $\\frac{1}{y}\\frac{dy}{dx} - \\frac{dy}{dx} = 1 - \\frac{1}{x}$\nবা, $\\frac{dy}{dx}\\left( \\frac{1}{y} - 1 \\right) = 1 - \\frac{1}{x}$\nবা, $\\frac{dy}{dx}\\frac{1 - y}{y} = \\frac{x - 1}{x}$\n$\\therefore\\frac{dy}{dx} = \\frac{y}{x}\\left( \\frac{x - 1}{1 - y} \\right)$\nনির্ণেয় অন্তরজ $\\frac{dy}{dx} = \\frac{y}{x}\\left( \\frac{x - 1}{1 - y} \\right)$"
+     "modelAnswer": "এখানে, $\\ln{(xy)} = x + y$\nবা, $\\ln x + \\ln y = x + y$\nউভয়পক্ষে $x$ এর সাপেক্ষে অন্তরীকরণ করে পাই,\n$\\frac{1}{x} + \\frac{1}{y}\\frac{dy}{dx} = 1 + \\frac{dy}{dx}$\nবা, $\\frac{1}{y}\\frac{dy}{dx} - \\frac{dy}{dx} = 1 - \\frac{1}{x}$\nবা, $\\frac{dy}{dx}\\left( \\frac{1}{y} - 1 \\right) = 1 - \\frac{1}{x}$\nবা, $\\frac{dy}{dx}\\frac{1 - y}{y} = \\frac{x - 1}{x}$\n$\\therefore\\frac{dy}{dx} = \\frac{y}{x}\\left( \\frac{x - 1}{1 - y} \\right)$\nনির্ণেয় অন্তরজ $\\frac{dy}{dx} = \\frac{y}{x}\\left( \\frac{x - 1}{1 - y} \\right)$"
     },
     {
      "id": "hsc-hm1-09-cq-0038-kha",
@@ -1769,7 +1769,7 @@
      "level": "comprehension",
      "marks": 4,
      "difficulty": "unrated",
-     "text": "মুল নিয়মে $x$-এর সাপেক্ষে $g(x)$এর অন্তরজ নির্ণয় কর।",
+     "text": "মূল নিয়মে $x$-এর সাপেক্ষে $g(x)$এর অন্তরজ নির্ণয় কর।",
      "modelAnswer": "এখানে, $g(x) = \\ln{2x}$\n$\\therefore g(x + h) = \\ln\\left\\{ 2(x + h) \\right\\}$\nসংজ্ঞানুযায়ী, $g'(x) = \\frac{d}{dx}\\left\\{ g(x) \\right\\} = \\lim_{h \\rightarrow 0}\\frac{g(x + h) - g(x)}{h}$\n$\\frac{d}{dx}\\left( \\ln{2x} \\right) = \\lim_{h \\rightarrow 0}\\,\\frac{\\ln\\left\\{ 2(x + h) \\right\\} - \\ln{2x}}{h}$\n${= \\lim_{h \\rightarrow 0}\\,\\frac{1}{h}\\ln\\left\\{ \\frac{2(x + h)}{2x} \\right\\} = \\lim_{h \\rightarrow 0}\\,\\frac{1}{h}\\ln\\left( 1 + \\frac{h}{x} \\right) }{= \\lim_{h \\rightarrow 0}\\,\\frac{1}{h}\\left\\{ \\frac{\\frac{1}{x}}{1} - \\frac{\\left( \\frac{h}{x} \\right)^{2}}{2} + \\frac{\\left( \\frac{h}{x} \\right)^{3}}{3}\\ldots\\ldots\\ldots. \\right\\} }{= \\lim_{h \\rightarrow 0}\\,\\frac{1}{h}\\left( \\frac{h}{x} - \\frac{1}{2}\\frac{h^{2}}{x^{2}} + \\frac{1}{3} \\cdot \\frac{h^{3}}{x^{3}} - \\ldots\\ldots\\ldots \\right) }{= \\lim_{h \\rightarrow 0}\\,\\left( \\frac{1}{x} - \\frac{1}{2} \\cdot \\frac{h}{x^{2}} + \\frac{1}{3} \\cdot \\frac{h^{2}}{x^{3}} - \\ldots\\ldots\\ldots. \\right) = \\frac{1}{x}}$\nনির্ণেয় অন্তরজ $\\frac{1}{x}$"
     },
     {
@@ -1778,8 +1778,8 @@
      "level": "application",
      "marks": 4,
      "difficulty": "unrated",
-     "text": "$\\mathbf{(i)}$নং বক্ররেখার $(1, - 1)$বিন্দুতে স্পর্শক ও অভিলম্ে্বর সমীকরণ নির্ণয় কর।",
-     "modelAnswer": "এখানে,\n$x^{3} + xy^{2} - 3x^{2} + 4x + 5y + + 22 = 0\\ldots.(i)$\n$x$এর সাপেক্ষে অন্তরীকরণ করে পাই,\n$3x^{2} + x \\cdot 2y\\frac{dy}{dx} + y^{2} - 6x + 4 + 5\\frac{dy}{dx} = 0$বা, $(2xy + 5)\\frac{dy}{dx} = \\left( - y^{2} - 3x^{2} + 6x - 4 \\right)$\n$\\therefore\\frac{dy}{dx} = \\frac{- y^{2} - 3x^{2} + 6x - 4}{2xy + 5}$\n$(1, - 1)$বিন্দুতে\n$\\frac{dy}{dx} = \\frac{- ( - 1)^{2} - 3(1)^{2} + 6(1) - 4}{2(1)( - 1) + 5}$\n$= \\frac{- 1 - 3 + 6 - 4}{- 2 + 5} = \\frac{- 2}{3}$\nএখন, $(1, - 1)$ বিন্দুতে স্পর্শকের সমীকরণ,\n$y - ( - 1) = - \\frac{2}{3}(x - 1)$বা, $3(y + 1) = - 2(x - 1)$\n$\\therefore 2x + 3y + 1 = 0$\n$( - 1,1)$ বিন্দুতে অভিলম্ে্বও সমীকরণ,\n$(x - 1) + \\left( - \\frac{2}{3} \\right)\\left\\{ y - ( - 1) \\right\\} = 0$\nবা, $(x - 1) + \\left( - \\frac{2}{3} \\right)(y + 1) = 0$\nবা, $3x - 3 - 2y - 2 = 0$\n$\\therefore\\ 3x - 2y - 5 = 0$\nনাদ্বক নির্ণেয় স্পর্শকে সমীকরণ, $2x + 3y + 1 = 0$ এবং অভিলম্ে্বর সমীকরণ, $3x - 2y - 5 = 0$."
+     "text": "$\\mathbf{(i)}$নং বক্ররেখার $(1, - 1)$বিন্দুতে স্পর্শক ও অভিলম্বের সমীকরণ নির্ণয় কর।",
+     "modelAnswer": "এখানে,\n$x^{3} + xy^{2} - 3x^{2} + 4x + 5y + + 22 = 0\\ldots.(i)$\n$x$এর সাপেক্ষে অন্তরীকরণ করে পাই,\n$3x^{2} + x \\cdot 2y\\frac{dy}{dx} + y^{2} - 6x + 4 + 5\\frac{dy}{dx} = 0$বা, $(2xy + 5)\\frac{dy}{dx} = \\left( - y^{2} - 3x^{2} + 6x - 4 \\right)$\n$\\therefore\\frac{dy}{dx} = \\frac{- y^{2} - 3x^{2} + 6x - 4}{2xy + 5}$\n$(1, - 1)$বিন্দুতে\n$\\frac{dy}{dx} = \\frac{- ( - 1)^{2} - 3(1)^{2} + 6(1) - 4}{2(1)( - 1) + 5}$\n$= \\frac{- 1 - 3 + 6 - 4}{- 2 + 5} = \\frac{- 2}{3}$\nএখন, $(1, - 1)$ বিন্দুতে স্পর্শকের সমীকরণ,\n$y - ( - 1) = - \\frac{2}{3}(x - 1)$বা, $3(y + 1) = - 2(x - 1)$\n$\\therefore 2x + 3y + 1 = 0$\n$( - 1,1)$ বিন্দুতে অভিলম্বেও সমীকরণ,\n$(x - 1) + \\left( - \\frac{2}{3} \\right)\\left\\{ y - ( - 1) \\right\\} = 0$\nবা, $(x - 1) + \\left( - \\frac{2}{3} \\right)(y + 1) = 0$\nবা, $3x - 3 - 2y - 2 = 0$\n$\\therefore\\ 3x - 2y - 5 = 0$\n∴ নির্ণেয় স্পর্শকে সমীকরণ, $2x + 3y + 1 = 0$ এবং অভিলম্বের সমীকরণ, $3x - 2y - 5 = 0$."
     }
    ],
    "source": "অতিরিক্ত প্রশ্ন",
@@ -1863,7 +1863,7 @@
      "level": "comprehension",
      "marks": 4,
      "difficulty": "unrated",
-     "text": "মুলনিয়মে $x$এর সাপেক্ষে $f(x)$ফাংশনের অন্তরজ নির্ণয় কর।",
+     "text": "মূলনিয়মে $x$এর সাপেক্ষে $f(x)$ফাংশনের অন্তরজ নির্ণয় কর।",
      "modelAnswer": "দেওয়া আছে, $f(u) = \\ln u$\n$\\therefore f(x) = \\ln x$\nএবং $\\therefore f(x + h) = \\ln{(u + h)}$\nসংজ্ঞানুযায়ী, $f'(x) = \\frac{d}{dx}\\left\\{ f(x) \\right\\} = \\lim_{h \\rightarrow 0}\\frac{f(x + h) - f(x)}{h}$\n$\\frac{d}{dx}\\left( \\ln x \\right) = \\lim_{h \\rightarrow 0}\\,\\frac{\\ln(x + h) - \\ln x}{h}$\n${= \\lim_{h \\rightarrow 0}\\,\\frac{1}{h}\\ln{\\left( \\frac{x + h}{x} \\right)\\left\\lbrack \\because\\ln\\left( \\frac{a}{b} \\right) = \\ln a - \\ln b \\right\\rbrack}}{= \\lim_{h \\rightarrow 0}\\,\\frac{1}{h}\\ln\\left( 1 + \\frac{h}{x} \\right)}$\n$= \\lim_{h \\rightarrow 0}\\,\\frac{1}{h}\\left( \\frac{\\frac{h}{x}}{1} - \\frac{\\left( \\frac{h}{x} \\right)^{2}}{2} + \\frac{\\left( \\frac{h}{x} \\right)^{2}}{3} - \\ldots\\ldots.. \\right)$\n$= \\lim_{h \\rightarrow 0}\\,\\frac{1}{h}\\left( \\frac{h}{x} - \\frac{1}{2} \\cdot \\frac{h^{2}}{x^{2}} + \\frac{1}{3} \\cdot \\frac{h^{3}}{x^{3}} - \\ldots\\ldots. \\right)$\n$= \\lim_{h \\rightarrow 0}\\,\\left( \\frac{1}{x} - \\frac{1}{2} \\cdot \\frac{h}{x^{2}} + \\frac{1}{3} \\cdot \\frac{h^{2}}{x^{3}} - \\ldots\\ldots\\ldots \\right) = \\frac{1}{x}$\nনির্ণেয় অন্তরজ $= \\frac{1}{x}$"
     },
     {
@@ -1920,7 +1920,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "দেখাও যে, $\\frac{\\varphi(x)}{x}$ এর সর্বোচ্চ মান $\\frac{1}{e}$",
-     "modelAnswer": "দেওয়া আছে, $\\ \\varphi(x) = ln\\ x$ধরি, $y = \\frac{\\varphi(x)}{x}$\nবা ,$y = \\frac{lnx}{x}$\nবা ,$\\frac{dy}{dx} = \\frac{x \\cdot \\frac{1}{x} - lnx.1}{x^{2}}$\nবা ,$\\frac{dy}{dx} = \\frac{1 - lnx}{x^{2}}$\nবা ,$\\frac{d^{2}y}{dx^{2}} = \\frac{x^{2} \\cdot \\left( - \\frac{1}{x} \\right) - (1 - lnx) \\cdot 2x}{x^{4}}$\nবা ,$\\frac{d^{2}y}{dx^{2}} = \\frac{- x - 2x + 2xlnx}{x^{4}}$\nবা ,$\\frac{d^{2}y}{dx^{2}} = \\frac{2xlnx - 3x}{x^{4}}$\nসর্বোচ্চ ও সর্বনিু মান মানের জন্য, $\\frac{dy}{dx} = 0$\nবা, $\\frac{1 - lnx}{x^{2}} = 0$\nবা, $1 - \\ln x = 0$\nবা, $lnx = 1$\nবা, $\\ln x = lne$\nবা, $x = e$\n$x = e$হলে,$\\frac{d^{2}y}{dx^{2}} = \\frac{2elne - 3e}{e^{4}}$\n$= \\frac{2e \\cdot 1 - 3e}{e^{4}} = \\frac{2e - 3e}{e^{4}} = \\frac{- e}{e^{4}} = - \\frac{1}{e^{3}} < 0$\n$\\therefore x = e$ বিন্দুতে $y$ এর সর্বোচ্চ মান বিদ্যমান\n$\\therefore y$ এর সর্বোচ্চ মান $= \\frac{\\ln e}{e} = \\frac{1}{e}$\n$\\therefore\\frac{\\varphi(x)}{x}$ এর সর্বোচ্চ মান $\\frac{1}{e}$. (দেখানো হল)"
+     "modelAnswer": "দেওয়া আছে, $\\ \\varphi(x) = ln\\ x$ধরি, $y = \\frac{\\varphi(x)}{x}$\nবা ,$y = \\frac{lnx}{x}$\nবা ,$\\frac{dy}{dx} = \\frac{x \\cdot \\frac{1}{x} - lnx.1}{x^{2}}$\nবা ,$\\frac{dy}{dx} = \\frac{1 - lnx}{x^{2}}$\nবা ,$\\frac{d^{2}y}{dx^{2}} = \\frac{x^{2} \\cdot \\left( - \\frac{1}{x} \\right) - (1 - lnx) \\cdot 2x}{x^{4}}$\nবা ,$\\frac{d^{2}y}{dx^{2}} = \\frac{- x - 2x + 2xlnx}{x^{4}}$\nবা ,$\\frac{d^{2}y}{dx^{2}} = \\frac{2xlnx - 3x}{x^{4}}$\nসর্বোচ্চ ও সর্বনিম্ন মান মানের জন্য, $\\frac{dy}{dx} = 0$\nবা, $\\frac{1 - lnx}{x^{2}} = 0$\nবা, $1 - \\ln x = 0$\nবা, $lnx = 1$\nবা, $\\ln x = lne$\nবা, $x = e$\n$x = e$হলে,$\\frac{d^{2}y}{dx^{2}} = \\frac{2elne - 3e}{e^{4}}$\n$= \\frac{2e \\cdot 1 - 3e}{e^{4}} = \\frac{2e - 3e}{e^{4}} = \\frac{- e}{e^{4}} = - \\frac{1}{e^{3}} < 0$\n$\\therefore x = e$ বিন্দুতে $y$ এর সর্বোচ্চ মান বিদ্যমান\n$\\therefore y$ এর সর্বোচ্চ মান $= \\frac{\\ln e}{e} = \\frac{1}{e}$\n$\\therefore\\frac{\\varphi(x)}{x}$ এর সর্বোচ্চ মান $\\frac{1}{e}$. (দেখানো হল)"
     }
    ],
    "source": "অতিরিক্ত প্রশ্ন",
@@ -1957,7 +1957,7 @@
      "level": "comprehension",
      "marks": 4,
      "difficulty": "unrated",
-     "text": "প্রদত্ত বক্ররেখা $(4,3)$বিন্দুতে স্পর্শকের সমীকরণ নির্নয় কর।",
+     "text": "প্রদত্ত বক্ররেখা $(4,3)$বিন্দুতে স্পর্শকের সমীকরণ নির্ণয় কর।",
      "modelAnswer": "ধরি, $f(x) = y = x^{3} - 5x^{2} + 3x + 2$\n$x$ এর সাপেক্ষে অন্তরীকরণ করে পাই, $\\frac{dy}{dx} = 3x^{2} - 10x + 3$\n$(4,3)$ বিন্দুতে স্পর্শকের ঢাল,\n$\\frac{dy}{dx} = 3(4)^{2} - 10 \\cdot (4) + 3 = 48 - 40 + 3$\n$= 51 - 40 = 11$\n$(4,3)$বিন্দুতে স্পর্শকের সমীকরণ,\n$y - 3 = 11(x - 4)$বা, $y - 3 = 11x - 44$\nবা, $11x - 44 = y - 3$\nবা, $11x - y - 44 + 3 = 0$\n$\\therefore 11x - y - 41 = 0$\nনির্ণেয় স্পর্শকের সমীকরণ, $11x - y - 41 = 0$"
     },
     {
@@ -2005,7 +2005,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "$x$ এর কোন মানের জন্য $f(x)$ফাংশনটির মান সর্বোচ্চ ?",
-     "modelAnswer": "দেওয়া আছে, $f(x) = 3x^{3} - 6x^{2} - 5x + 2$\n$x$ এর সাপেক্ষে অন্তরীকরণ করে পাই,\n$f'(x) = 9x^{2} - 12x - 5$\nআবার, $f^{''}(x) = 18x - 12$\nসর্বোচ্চ ও সর্বনিু মান মানের জন্য, $f'(x) = 0$\n$9x^{2} - 12x - 5 = 0$বা, $9x^{2} - 15x + 3x - 5 = 0$\nবা, $9x^{2} - 15x + 3x - 5 = 0$\nবা, $3x(3x - 5) + 1(3x - 5) = 0$\nবা, $(3x - 5)(3x + 1) = 0$\nবা, $x = \\frac{5}{3},\\frac{- 1}{3}$\n$x = \\frac{5}{3}$হলে,$f^{''}(x) = 18 \\cdot \\frac{5}{3} - 12 = 30 - 12 = 18 > 0$\n$\\therefore x = \\frac{5}{3}$এর জন্য $f(x)$ এর মান সর্বনিু\n$x = \\frac{- 1}{3}$হলে,$f^{''}(x) = 18 \\cdot \\left( \\frac{- 1}{3} \\right) - 12 = - 6 - 12 = - 18 < 0$\n$x = \\frac{- 1}{3}$ এর জন্য $f(x)$ এর মান সর্বোচ্চ\nনির্ণেয় মান $\\frac{- 1}{3}$"
+     "modelAnswer": "দেওয়া আছে, $f(x) = 3x^{3} - 6x^{2} - 5x + 2$\n$x$ এর সাপেক্ষে অন্তরীকরণ করে পাই,\n$f'(x) = 9x^{2} - 12x - 5$\nআবার, $f^{''}(x) = 18x - 12$\nসর্বোচ্চ ও সর্বনিম্ন মান মানের জন্য, $f'(x) = 0$\n$9x^{2} - 12x - 5 = 0$বা, $9x^{2} - 15x + 3x - 5 = 0$\nবা, $9x^{2} - 15x + 3x - 5 = 0$\nবা, $3x(3x - 5) + 1(3x - 5) = 0$\nবা, $(3x - 5)(3x + 1) = 0$\nবা, $x = \\frac{5}{3},\\frac{- 1}{3}$\n$x = \\frac{5}{3}$হলে,$f^{''}(x) = 18 \\cdot \\frac{5}{3} - 12 = 30 - 12 = 18 > 0$\n$\\therefore x = \\frac{5}{3}$এর জন্য $f(x)$ এর মান সর্বনিম্ন\n$x = \\frac{- 1}{3}$হলে,$f^{''}(x) = 18 \\cdot \\left( \\frac{- 1}{3} \\right) - 12 = - 6 - 12 = - 18 < 0$\n$x = \\frac{- 1}{3}$ এর জন্য $f(x)$ এর মান সর্বোচ্চ\nনির্ণেয় মান $\\frac{- 1}{3}$"
     },
     {
      "id": "hsc-hm1-09-cq-0043-ga",
@@ -2014,7 +2014,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "$(1,2)$ বিন্দুতে $g(x,y) = 0$ এর স্পর্শকের সমীকরণ নির্ণয় কর।",
-     "modelAnswer": "দেওয়া আছে, $g(x) = x^{2} + y^{2} - 4x - 6y + 11$\nএখানে, $g(x,y) = 0$\nবা, $x^{2} + y^{2} - 4x - 6y + 11 = 0$\n$x$ এর সাপেক্ষে অন্তরীকরণ করে পাই,\n$2x + 2y\\frac{dy}{dx} - 4 - 6\\frac{dy}{dx} = 0$বা, $(2y - 6)\\frac{dy}{dx} = 4 - 2x$\nবা, $\\frac{dy}{dx} = \\frac{4 - 2x}{2y - 6}$\nবা, $\\frac{dy}{dx} = \\frac{2(2 - x)}{2(y - 3)}$\nবা, $\\frac{dy}{dx} = \\frac{2 - x}{y - 3}$\n$(1,2)$বিন্দুতে, $\\frac{dy}{dx} = \\frac{2 - 1}{2 - 3} = \\frac{1}{- 1} = - 1$\n$(1,2)$বিন্দুতে স্পর্শকের সমীকরণ,\n$y - 2 = - 1(x - 1)$বা, $y - 2 = - x + 1$\nবা, $y - 2 + x - 1 = 0$\nবা, $x + y - 3 = 0$\nনির্ণেয় স্পশকের সমীকরণ $x + y - 3 = 0.$"
+     "modelAnswer": "দেওয়া আছে, $g(x) = x^{2} + y^{2} - 4x - 6y + 11$\nএখানে, $g(x,y) = 0$\nবা, $x^{2} + y^{2} - 4x - 6y + 11 = 0$\n$x$ এর সাপেক্ষে অন্তরীকরণ করে পাই,\n$2x + 2y\\frac{dy}{dx} - 4 - 6\\frac{dy}{dx} = 0$বা, $(2y - 6)\\frac{dy}{dx} = 4 - 2x$\nবা, $\\frac{dy}{dx} = \\frac{4 - 2x}{2y - 6}$\nবা, $\\frac{dy}{dx} = \\frac{2(2 - x)}{2(y - 3)}$\nবা, $\\frac{dy}{dx} = \\frac{2 - x}{y - 3}$\n$(1,2)$বিন্দুতে, $\\frac{dy}{dx} = \\frac{2 - 1}{2 - 3} = \\frac{1}{- 1} = - 1$\n$(1,2)$বিন্দুতে স্পর্শকের সমীকরণ,\n$y - 2 = - 1(x - 1)$বা, $y - 2 = - x + 1$\nবা, $y - 2 + x - 1 = 0$\nবা, $x + y - 3 = 0$\nনির্ণেয় স্পর্শকের সমীকরণ $x + y - 3 = 0.$"
     }
    ],
    "source": "অতিরিক্ত প্রশ্ন",
@@ -2042,7 +2042,7 @@
      "level": "knowledge",
      "marks": 2,
      "difficulty": "unrated",
-     "text": "মুল নিয়মে $\\cot x$ এর অন্তরজ নির্ণয় কর।",
+     "text": "মূল নিয়মে $\\cot x$ এর অন্তরজ নির্ণয় কর।",
      "modelAnswer": "ধরি, $f(x) = \\cot x$\n$\\therefore f(x + h) = \\cot(x + h)$\nসংজ্ঞানুযায়ী, $f^{'}(x) = \\frac{d}{dx}\\left\\{ f(x) \\right\\} = \\lim_{h \\rightarrow 0}\\frac{f(x + h) - f(x)}{h}$\n$\\frac{d}{dx}\\left( \\cot x \\right) = \\lim_{h \\rightarrow 0}\\,\\frac{\\cot(x + h) - \\cot x}{h}$\n$= \\lim_{h \\rightarrow 0}\\,\\frac{\\frac{\\cos(x + h)}{\\sin(x + h)} - \\frac{\\cos x}{\\sin x}}{h}$\n$= \\lim_{h \\rightarrow 0}\\,\\frac{\\sin{{xcos}(x + h)} - \\cos{{xsin}(x + h)}}{{hsin}(x + h)\\sin x}$\n$= \\lim_{h \\rightarrow 0}\\,\\frac{\\sin(x - x - h)}{{hsin}(x + h)\\sin x}$\n$\\left\\lbrack \\because\\sin{{Acos}B} - \\cos{{Asin}B} = \\sin(A - B) \\right\\rbrack$\n$= \\lim_{h \\rightarrow 0}\\,\\frac{\\sin( - h)}{{hsin}(x + h)\\sin x}$\n$= - \\lim_{h \\rightarrow 0}\\,\\frac{\\sin h}{h}x\\lim_{h \\rightarrow 0}\\,\\frac{1}{\\sin(x + h) \\cdot \\sin x}$\n$= - 1 \\times \\frac{1}{\\sin x \\cdot \\sin x}\\left\\lbrack \\because\\lim_{h \\rightarrow 0}\\,\\frac{\\sin\\theta}{\\theta} = 1 \\right\\rbrack$\n$= \\frac{- 1}{\\sin^{2}x} = - {cosec}^{2}x$\nনির্ণেয় অন্তরজ $= - {cosec}^{2}x$"
     },
     {
@@ -2060,7 +2060,7 @@
      "level": "application",
      "marks": 4,
      "difficulty": "unrated",
-     "text": "দেখাও যে, $g(x)$ এর সর্বোচ্চ অথবা সর্বনিু মান নেই।",
+     "text": "দেখাও যে, $g(x)$ এর সর্বোচ্চ অথবা সর্বনিম্ন মান নেই।",
      "modelAnswer": "দেওয়া আছে, $g(x) = x^{3} - 3x^{2} + 6x + 3$\nধরি $y = g(x) = x^{3} - 3x^{2} + 6x + 3$\n$x$ এর সাপেক্ষে অন্তরীকরণ করে পাই,\n$\\begin{aligned} \\frac{dy}{dx} & = 3x^{2} - 6x + 6 = 3\\left( x^{2} - 2x + 2 \\right) \\\\ & = 3\\left\\{ x^{2} - 2x + 1 + 1 \\right\\} = 3(x - 1)^{2} + 3 \\end{aligned}$\n$x$-এর বাস্তব মানের জন্য যা কখনো শূন্য হতে পারে না। কিন্তু যেকোনো ফাংশনের ক্ষুদ্রতম ও বৃহত্তম মানের জন্য$\\frac{dy}{dx} = 0$\nসুতরাং $g(x)$ এর কোন বৃহত্তম ও ক্ষুদ্রতম মান নেই।(দেখানো হলো)"
     }
    ],
@@ -2089,7 +2089,7 @@
      "level": "knowledge",
      "marks": 2,
      "difficulty": "unrated",
-     "text": "$\\lim_{x \\rightarrow 0}\\,\\frac{sin7x - sinx}{sin6x}$ এর মান নিনয় কর।",
+     "text": "$\\lim_{x \\rightarrow 0}\\,\\frac{sin7x - sinx}{sin6x}$ এর মান নির্ণয় কর।",
      "modelAnswer": "$\\lim_{x \\rightarrow 0}\\,\\frac{\\sin{7x} - \\sin x}{\\sin{6x}}$\n$= \\lim_{x \\rightarrow 0}\\,\\frac{2\\cos{4x\\sin{3x}}}{2\\sin{3x\\cos{3x}}} = \\lim_{x \\rightarrow 0}\\, \\cdot \\frac{\\cos{4x}}{\\cos{3x}} = \\frac{1}{1} = 1$"
     },
     {
@@ -2107,7 +2107,7 @@
      "level": "application",
      "marks": 4,
      "difficulty": "unrated",
-     "text": "বক্ররেখার যেসব বিন্দুতে স্পর্শকগুলি অক্ষদ্বয়ের সাথে সমান সমান কোণ উৎপন্ন কেও, তাদের ভুজ নির্ণয় কর।",
+     "text": "বক্ররেখার যেসব বিন্দুতে স্পর্শকগুলি অক্ষদ্বয়ের সাথে সমান সমান কোণ উৎপন্ন করে, তাদের ভুজ নির্ণয় কর।",
      "modelAnswer": "দেওয়া আছে, $y = x^{3} - 3x^{2} - 2x + 1$\n$\\therefore\\frac{dy}{dx}\\mathbf{=}3x^{2} - 6x - 2$\nযেহেতু স্পর্শক অক্ষদ্বয়ের সাথে সমান সমান কোণ উৎপন্ন করে\n$\\therefore\\frac{dy}{dx} = \\pm 1$\nএখন $\\frac{dy}{dx} = 1$ হলে, $3x^{2} - 6x - 2 = 1$\nবা, $3x^{2} - 6x - 3 = 0$\nবা, $x^{2} - 2x - 1 = 0$\n$\\therefore x = \\frac{2 \\pm \\sqrt{( - 2)^{2} - 4.1 \\cdot ( - 1)}}{2.1} = \\frac{2 \\pm \\sqrt{4 + 4}}{2}$\n$= 1 \\pm \\sqrt{2}$\nআবার, $\\frac{dy}{dx} = - 1$ হলে, $3x^{2} - 6x - 2 = - 1$\nবা, $3x^{2} - 6x - 1 = 0$\n$\\therefore x = \\frac{6 \\pm \\sqrt{36 + 12}}{6} = \\frac{6 \\pm 4\\sqrt{3}}{6} = 1 \\pm \\frac{2}{\\sqrt{3}}$\nনির্ণেয় ভুজ : $1 \\pm \\sqrt{2},\\ 1 \\pm \\frac{2}{\\sqrt{3}}$."
     }
    ],
@@ -2145,7 +2145,7 @@
      "level": "comprehension",
      "marks": 4,
      "difficulty": "unrated",
-     "text": "$(1, - 1)$বিন্দুতে স্পর্শকের সমীকরণ নিনয় কর।",
+     "text": "$(1, - 1)$বিন্দুতে স্পর্শকের সমীকরণ নির্ণয় কর।",
      "modelAnswer": "‘ক’ হতে পাই, $\\frac{dy}{dx} = \\frac{- y^{2} - 3x^{2} + 6x - 4}{2xy + 5}$\n$(1, - 1)$বিন্দুতে,\n$\\frac{dy}{dx} = \\frac{- ( - 1)^{2} - 3 \\times 1^{2} + 6 \\times 1 - 4}{2 \\times 1 \\times ( - 1) + 5} = \\frac{- 1 - 3 + 6 - 4}{- 2 + 5} = - \\frac{2}{3}$\nএখন, $(1, - 1)$বিন্দুতে স্পর্শকের সমীকরণ,\n$y - ( - 1) = - \\frac{2}{3}(x - 1)$\nবা, $3(y + 1) = - 2x + 2$\nবা, $2x + 3y + 3 - 2 = 0$\n$\\therefore\\ 2x + 3y + 1 = 0$\nনির্ণেয় স্পর্শকের সমীকরণ $2x + 3y + 1 = 0$"
     },
     {
@@ -2154,8 +2154,8 @@
      "level": "application",
      "marks": 4,
      "difficulty": "unrated",
-     "text": "$(0, - 1)$বিন্দুতে অভিলম্ে্বর সমীকরণ নির্ণয় কর।",
-     "modelAnswer": "‘ক’ হতে পাই, $\\frac{dy}{dx} = \\frac{- y^{2} - 3x^{2} + 6x - 4}{2xy + 5}$\n$(0, - 1)$ বিন্দুতে,\n$\\frac{dy}{dx} = \\frac{- ( - 1)^{2} - 3 \\times 0^{2} + 6 \\times 0 - 4}{2 \\times 0 \\times ( - 1) + 5} = \\frac{- 1 - 4}{5} = \\frac{- 5}{5} = - 1$\n$\\therefore(0, - 1)$ বিন্দুতে অভিলম্ে্বও সমীকরণ,\n$(x - 0) + ( - 1)(y + 1) = 0$বা, $x - y - 1 = 0$\nনির্ণেয় অভিলম্ে্বও সমীকরণ $x - y - 1 = 0$"
+     "text": "$(0, - 1)$বিন্দুতে অভিলম্বের সমীকরণ নির্ণয় কর।",
+     "modelAnswer": "‘ক’ হতে পাই, $\\frac{dy}{dx} = \\frac{- y^{2} - 3x^{2} + 6x - 4}{2xy + 5}$\n$(0, - 1)$ বিন্দুতে,\n$\\frac{dy}{dx} = \\frac{- ( - 1)^{2} - 3 \\times 0^{2} + 6 \\times 0 - 4}{2 \\times 0 \\times ( - 1) + 5} = \\frac{- 1 - 4}{5} = \\frac{- 5}{5} = - 1$\n$\\therefore(0, - 1)$ বিন্দুতে অভিলম্বেও সমীকরণ,\n$(x - 0) + ( - 1)(y + 1) = 0$বা, $x - y - 1 = 0$\nনির্ণেয় অভিলম্বেও সমীকরণ $x - y - 1 = 0$"
     }
    ],
    "source": "অতিরিক্ত প্রশ্ন",
@@ -2201,7 +2201,7 @@
      "level": "application",
      "marks": 4,
      "difficulty": "unrated",
-     "text": "দ্বিতীয় সমীকরণের যে সকল বিন্দুতে স্পর্শকগুলো লম্ব তাদেও স্থানাঙ্ক নির্ণয় কর।",
+     "text": "দ্বিতীয় সমীকরণের যে সকল বিন্দুতে স্পর্শকগুলো লম্ব তাদের স্থানাঙ্ক নির্ণয় কর।",
      "modelAnswer": "এখানে, $x^{2} + 2ax + y^{2} = 0\\ldots\\ldots(1)$\n$y$ এর সাপেক্ষে অন্তরীকরণ করে পাই,\n$2x\\frac{dy}{dx} + 2a\\frac{dy}{dx} + 2y = 0$\n$\\therefore(x + a)\\frac{dx}{dy} = - y\\ldots\\ldots..(2)$\n$(2)$নং হতে পাই,\n$(x + a).0 = - y$\nবা, $y = 0$\nসমীকরণ $(1)$ নং এ $y$-এর মান বসিয়ে পাই,\n$x^{2} + 2ax + 0 = 0$\nবা, $x(x + 2a) = 0$\n$\\therefore x = 0,\\ x = - 2a$\nনির্ণেয় স্থানাঙ্ক $(0,0),\\ ( - 2a,0).$"
     }
    ],
@@ -2239,7 +2239,7 @@
      "level": "comprehension",
      "marks": 4,
      "difficulty": "unrated",
-     "text": "মূল নিয়মে $f(2x)$এর অন্তররজ নির্ণয় কর।",
+     "text": "মূল নিয়মে $f(2x)$এর অন্তরজ নির্ণয় কর।",
      "modelAnswer": "দেওয়া আছে, $f(x) = sin\\ x$\n$\\therefore f(2x) = \\sin{2x}$\n. ধরি, $g(x) = \\sin{2x}$\n$\\therefore g(x + h) = \\sin{(x + h)}$\nসংজ্ঞানুযায়ী, $\\frac{d}{dx}\\left\\{ g(x) \\right\\} = \\lim_{h \\rightarrow 0}\\frac{g(x + h) - g(x)}{h}$\n$\\frac{d}{dx}\\left( \\sin{2x} \\right) = \\lim_{h \\rightarrow 0}\\,\\frac{\\sin{2(x + h)} - \\sin{2x}}{h}$\n$= \\lim_{h \\rightarrow 0}\\,\\frac{2\\cos{\\left( \\frac{2x + 2h + 2x}{2} \\right)\\sin\\left( \\frac{2x + 2h - 2x}{2} \\right)}}{h}$\n$= \\lim_{h \\rightarrow 0}\\,\\frac{2\\cos(2x + h)\\sin h}{h}$\n$= 2 \\times \\lim_{h \\rightarrow 0}\\,\\cos(2x + h) \\times \\lim_{h \\rightarrow 0}\\,\\frac{\\sin h}{h}$\n$= 2 \\times cos2x \\times 1 = 2cos2x$\nনির্ণেয় অন্তরজ $2cos2x$"
     },
     {
@@ -2277,7 +2277,7 @@
      "level": "knowledge",
      "marks": 2,
      "difficulty": "unrated",
-     "text": "$x$ এর সাপেক্ষে $x^{\\sin x}$ এর অন্তরজ নির্ণয়য় কর।",
+     "text": "$x$ এর সাপেক্ষে $x^{\\sin x}$ এর অন্তরজ নির্ণয় কর।",
      "modelAnswer": "ধরি, $z = x^{\\sin x}$\nউভয়পক্ষে $\\ln$ নিয়ে পাই, $lnz = lnx^{\\sin x}$\n$x$ এর সাপেক্ষে অন্তরীকরণ করে পাই,\n$\\frac{1}{z} \\cdot \\frac{dz}{dx} = sinx \\cdot \\frac{1}{x} \\cdot 1 + lnx \\cdot cosx$বা, $\\frac{dz}{dx} = z\\left( \\frac{sinx}{x} + cosxlnx \\right)$\nবা, $\\frac{dz}{dx} = x^{sinx}\\left( \\frac{sinx}{x} + coslnx \\right)$\nঅন্তরজ $x^{sinx}\\left( \\frac{sinx}{x} + coslnx \\right)$"
     },
     {

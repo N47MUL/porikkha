@@ -176,7 +176,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "$y = 90{^\\circ}$ হলে, $P$-এর লেখচিত্র অঙ্কন কর।",
-     "modelAnswer": "ক হতে পাই, $P = \\frac{sinx}{cosx + cosy}$\n$y = 90{^\\circ}$ হলে, $P = \\frac{\\sin x}{\\cos x + \\cos{90{^\\circ}}}\\frac{\\sin x}{\\cos x + 0}$\n$\\therefore P = \\tan x$\n$P = \\tan x$ এর লেখচিত্র : $x$ অক্ষ বরাবর $10{^\\circ}$ অন্–র $x$ এর কতগুলি যোগবোধক ও বিয়োগবোধক মান ধরি এবং $Scientific$ ক্যালকুলেটর ব্যবহার কেও $\\tan x$ এর প্রাপ্ত মানগুলি নিুরূপে ছকে সাজাই।\n[[img:data/media/hsc-hm1/ch07-image3.png]]\n$x$ অক্ষ বরাবর ছোট বর্গক্ষেত্রের $1$বাহু $= 10{^\\circ}$ এবং $y$ অক্ষ বরাবর $2$বাহু $= 1$ একক ধরে স্কেল নির্বাচন করে উপরোক্ত বিন্দুগুলোর সাহায্যে লেখচিত্র অঙ্কন করি।\n$\\tan x$ এর অনুষঙ্গিক মান নিয়ে প্রাপ্ত বিন্দুগুলি প্রতিস্থাপন করি। ঐ বিন্দুগুলি পেন্সিল দিয়ে সংযুক্ত করলে নির্ণেয় লেখচিত্র পাওয়া যাবে।\n[[img:data/media/hsc-hm1/ch07-image4.png]]\nট্যানজেন্ট লেখচিত্রের বৈশিষ্ট:\n$(i)$লেখচিত্র অবিচ্ছিন্ন নয়। এঁা পৃথক পৃথক শাখায় বিভক্ত। $x$ এর মান যখন $90{^\\circ}$এর বিজোড় গুণিতক হয়, তখনই লেখচিত্রটি বিচ্ছিন্ন।\n$(ii)x$ এর মান যখন বাম থেকে ডানে $90{^\\circ}$ অতিক্রম করে তখন $\\tan x$ এর মান হঠাৎ বামে বৃহৎ যোগবোধক সংখ্যা থেকে ডানে বৃহৎ যোগবোধক সংখ্যায় পরিবর্তিত হয়।\n$(iii)$ যেহেতু $\\tan{(n\\pi + x)} = \\tan{n\\pi}.$ সুতরাং $- \\frac{\\pi}{2}$ হতে $\\frac{\\pi}{2}$ পর্যন্– অঙ্কিত লেখচিত্রগুলি প্রত্যেকটি অপরটির পুনরাবৃত্তি।\n$(iv)90{^\\circ}$ এর বিজোড় গুণিতক সমান কোণের জন্য $y$ অক্ষের সমান্–রাল কেও অঙ্কিত রেখাগুলির ও লেখচিত্রের মধ্যবর্তী দূরত্ব ক্রমশ কমতে থাকে কিন্তু তারা কখনই একে অপরকে স্পর্শ করে না। এ ধরনের রেখাকে অসীমতট রেখা বলে।"
+     "modelAnswer": "ক হতে পাই, $P = \\frac{sinx}{cosx + cosy}$\n$y = 90{^\\circ}$ হলে, $P = \\frac{\\sin x}{\\cos x + \\cos{90{^\\circ}}}\\frac{\\sin x}{\\cos x + 0}$\n$\\therefore P = \\tan x$\n$P = \\tan x$ এর লেখচিত্র : $x$ অক্ষ বরাবর $10{^\\circ}$ অন্তর $x$ এর কতগুলি যোগবোধক ও বিয়োগবোধক মান ধরি এবং $Scientific$ ক্যালকুলেটর ব্যবহার করে $\\tan x$ এর প্রাপ্ত মানগুলি নিম্নরূপে ছকে সাজাই।\n[[img:data/media/hsc-hm1/ch07-image3.png]]\n$x$ অক্ষ বরাবর ছোট বর্গক্ষেত্রের $1$বাহু $= 10{^\\circ}$ এবং $y$ অক্ষ বরাবর $2$বাহু $= 1$ একক ধরে স্কেল নির্বাচন করে উপরোক্ত বিন্দুগুলোর সাহায্যে লেখচিত্র অঙ্কন করি।\n$\\tan x$ এর অনুষঙ্গিক মান নিয়ে প্রাপ্ত বিন্দুগুলি প্রতিস্থাপন করি। ঐ বিন্দুগুলি পেন্সিল দিয়ে সংযুক্ত করলে নির্ণেয় লেখচিত্র পাওয়া যাবে।\n[[img:data/media/hsc-hm1/ch07-image4.png]]\nট্যানজেন্ট লেখচিত্রের বৈশিষ্ট্য:\n$(i)$লেখচিত্র অবিচ্ছিন্ন নয়। এটা পৃথক পৃথক শাখায় বিভক্ত। $x$ এর মান যখন $90{^\\circ}$এর বিজোড় গুণিতক হয়, তখনই লেখচিত্রটি বিচ্ছিন্ন।\n$(ii)x$ এর মান যখন বাম থেকে ডানে $90{^\\circ}$ অতিক্রম করে তখন $\\tan x$ এর মান হঠাৎ বামে বৃহৎ যোগবোধক সংখ্যা থেকে ডানে বৃহৎ যোগবোধক সংখ্যায় পরিবর্তিত হয়।\n$(iii)$ যেহেতু $\\tan{(n\\pi + x)} = \\tan{n\\pi}.$ সুতরাং $- \\frac{\\pi}{2}$ হতে $\\frac{\\pi}{2}$ পর্যন্ত অঙ্কিত লেখচিত্রগুলি প্রত্যেকটি অপরটির পুনরাবৃত্তি।\n$(iv)90{^\\circ}$ এর বিজোড় গুণিতক সমান কোণের জন্য $y$ অক্ষের সমান্তরাল করে অঙ্কিত রেখাগুলির ও লেখচিত্রের মধ্যবর্তী দূরত্ব ক্রমশ কমতে থাকে কিন্তু তারা কখনই একে অপরকে স্পর্শ করে না। এ ধরনের রেখাকে অসীমতট রেখা বলে।"
     },
     {
      "id": "hsc-hm1-07-cq-0004-ga",
@@ -215,8 +215,8 @@
      "level": "knowledge",
      "marks": 2,
      "difficulty": "unrated",
-     "text": "পৃথিবীর ব্যাসার্ধ $6371$কি.মি। ঢাকা ও দিলি­ পৃথিবীর পৃষ্টের দুটি স্থান। ঢাকা ও দিলি­র মধ্যবর্তী দূরত্ব $1882$কি.মি. হলে, স্থান দুইটি পৃথিবীর কেন্দ্রে কত ডিগ্রি কোণ উৎপন্ন করবে?",
-     "modelAnswer": "এখানে, পৃথিবীর ব্যাসার্ধ, $R = 6371$কি.মি\n$= (6371 \\times 1000)$মি.\nঢাকা ও দিলি­র মধ্যবর্তী দূরত্ব, $S = 1882$ কি.মি\n$= (1882 \\times 1000)$মি.\nকেন্দ্রস্থ কোণ, $\\theta = ?$\nআমরা জানি, $S = r\\theta$\nবা, $\\theta = \\frac{s}{r} = \\frac{1882 \\times 1000}{6371 \\times 1000} = (0.2954)^{C}$\nনির্ণেয় কোণের মান $0.2954$রেডিয়ান।"
+     "text": "পৃথিবীর ব্যাসার্ধ $6371$কি.মি। ঢাকা ও দিলি পৃথিবীর পৃষ্ঠের দুটি স্থান। ঢাকা ও দিল্লির মধ্যবর্তী দূরত্ব $1882$কি.মি. হলে, স্থান দুইটি পৃথিবীর কেন্দ্রে কত ডিগ্রি কোণ উৎপন্ন করবে?",
+     "modelAnswer": "এখানে, পৃথিবীর ব্যাসার্ধ, $R = 6371$কি.মি\n$= (6371 \\times 1000)$মি.\nঢাকা ও দিল্লির মধ্যবর্তী দূরত্ব, $S = 1882$ কি.মি\n$= (1882 \\times 1000)$মি.\nকেন্দ্রস্থ কোণ, $\\theta = ?$\nআমরা জানি, $S = r\\theta$\nবা, $\\theta = \\frac{s}{r} = \\frac{1882 \\times 1000}{6371 \\times 1000} = (0.2954)^{C}$\nনির্ণেয় কোণের মান $0.2954$রেডিয়ান।"
     },
     {
      "id": "hsc-hm1-07-cq-0005-kha",
@@ -518,7 +518,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "দৃশ্যকল্প-২ হতে প্রমাণ কর যে, cosec(A-B) = ±3",
-     "modelAnswer": "দেওয়া আছে, √2 cos A – cos B = $cos^{3}$ B\n$\\therefore\\sqrt{2}\\cos A = \\cos B + \\cos^{3}B\\ldots\\ldots\\ldots..(1)$এবং$\\sqrt{2}\\sin A + \\sin^{3}B = \\sin B$\n$\\therefore\\sqrt{2}\\sin A = \\sin B - \\sin^{3}B\\ldots\\ldots\\ldots\\ldots..(2)$\n(1) (2) কে বর্গ কেও যোগ করে পাই,\n$2\\left( \\cos^{2}A + \\sin^{2}A \\right) = \\cos^{2}B + \\sin^{2}B +$\n2($cos^{4}$B-$sin^{4}$ B)+ $cos^{6}$B+$sin^{6}$B\nবা, $2 \\cdot 1 = 1 + 2\\left\\{ \\left( \\cos^{2}B \\right)^{2} - (sin \\right.$ $^{2}$ $B)^{2}$}+($cos^{2}$ $B)^{3}$+($sin^{2}$ $)^{3}$\nবা, $2 = 1 + 2\\left( \\cos^{2}B + \\sin^{2}B \\right)$ ($cos^{2}$B - $sin^{2}$B)\n+($cos^{2}$B + $sin^{2}$ $B)^{3}$ – 3 $cos^{2}$B.$sin^{2}$B($cos^{2}$B + $sin^{2}$B)\nবা, 1= 2.1 ($cos^{2}$B – $sin^{2}$B)+ $1^{3 –}$ $3cos^{2}$B.$sin^{2}$B\nবা, 3 $cos^{2}$B(1-$cos^{2}$B)-2($cos^{2}$B-1+$cos^{2}$B) = 0\nবা, 3 $cos^{2}$B – 3 $cos^{4}$B-2 $cos^{2}$B+2-$2cos^{2}$B= 0\nবা, 3 $cos^{4}$B+ $cos^{2}$B – 2= 0\nবা, 3 $cos^{4}$B - $2cos^{2}$B+ 3 $cos^{2}$B – 2= 0\nবা, $cos^{2}$B($3cos^{2}$B-2) + 1($3cos^{2}$B-2)= 0\nবা, ($3cos^{2}$B – 2) ($cos^{2}$B + 1)= 0\nবা,$3\\cos^{2}B - 2 = 0\\left\\lbrack \\because\\cos^{2} \\cdot B + 1 \\neq 0 \\right\\rbrack$\nবা, $3\\cos^{2}B = 2$\nবা, $\\cos^{2}B = \\frac{2}{3}$\n$\\therefore cosB = \\pm \\sqrt{\\frac{2}{3}}$এখন, $\\sin(A - B) = \\sin{{Acos}B} - \\cos A\\sin B$\n$= cosB \\cdot \\frac{1}{\\sqrt{2}}\\left( sinB - \\sin^{3}B \\right) - sinB\\frac{1}{\\sqrt{2}}$ $\\left( \\cos B + \\cos^{3}B \\right)\\lbrack(i)(ii)$থেকে]\n${= - \\frac{1}{\\sqrt{2}}\\cos B\\sin^{3}B - \\frac{1}{\\sqrt{2}}\\sin B\\cos^{3}B }{= - \\frac{1}{\\sqrt{2}}\\sin BcosB\\left( \\sin^{2}B + \\cos^{2}B \\right) }{= - \\frac{1}{\\sqrt{2}}\\sin BcosB \\times 1 = - \\frac{1}{\\sqrt{2}}cosB\\sqrt{1 - \\cos^{2}B} }$ $= - \\frac{1}{\\sqrt{2}}\\left( \\pm \\sqrt{\\frac{2}{3}} \\right)\\sqrt{1 - \\left( \\pm \\sqrt{\\frac{2}{3}} \\right)^{2}}$[cos B- এর মান বসিয়ে]\n$= \\pm \\frac{1}{\\sqrt{2}} \\cdot \\frac{\\sqrt{2}}{\\sqrt{3}} \\cdot \\frac{1}{\\sqrt{3}} = \\pm \\frac{1}{3}$বা,$sin(A - B) = \\pm \\frac{1}{3}$\nবা, $\\frac{1}{cosec(A - B)} = \\pm \\frac{1}{3}$\n$\\therefore cosec\\ (A - B) = \\  \\pm 3$(প্রমাণিত)"
+     "modelAnswer": "দেওয়া আছে, √2 cos A – cos B = $cos^{3}$ B\n$\\therefore\\sqrt{2}\\cos A = \\cos B + \\cos^{3}B\\ldots\\ldots\\ldots..(1)$এবং$\\sqrt{2}\\sin A + \\sin^{3}B = \\sin B$\n$\\therefore\\sqrt{2}\\sin A = \\sin B - \\sin^{3}B\\ldots\\ldots\\ldots\\ldots..(2)$\n(1) (2) কে বর্গ করে যোগ করে পাই,\n$2\\left( \\cos^{2}A + \\sin^{2}A \\right) = \\cos^{2}B + \\sin^{2}B +$\n2($cos^{4}$B-$sin^{4}$ B)+ $cos^{6}$B+$sin^{6}$B\nবা, $2 \\cdot 1 = 1 + 2\\left\\{ \\left( \\cos^{2}B \\right)^{2} - (sin \\right.$ $^{2}$ $B)^{2}$}+($cos^{2}$ $B)^{3}$+($sin^{2}$ $)^{3}$\nবা, $2 = 1 + 2\\left( \\cos^{2}B + \\sin^{2}B \\right)$ ($cos^{2}$B - $sin^{2}$B)\n+($cos^{2}$B + $sin^{2}$ $B)^{3}$ – 3 $cos^{2}$B.$sin^{2}$B($cos^{2}$B + $sin^{2}$B)\nবা, 1= 2.1 ($cos^{2}$B – $sin^{2}$B)+ $1^{3 –}$ $3cos^{2}$B.$sin^{2}$B\nবা, 3 $cos^{2}$B(1-$cos^{2}$B)-2($cos^{2}$B-1+$cos^{2}$B) = 0\nবা, 3 $cos^{2}$B – 3 $cos^{4}$B-2 $cos^{2}$B+2-$2cos^{2}$B= 0\nবা, 3 $cos^{4}$B+ $cos^{2}$B – 2= 0\nবা, 3 $cos^{4}$B - $2cos^{2}$B+ 3 $cos^{2}$B – 2= 0\nবা, $cos^{2}$B($3cos^{2}$B-2) + 1($3cos^{2}$B-2)= 0\nবা, ($3cos^{2}$B – 2) ($cos^{2}$B + 1)= 0\nবা,$3\\cos^{2}B - 2 = 0\\left\\lbrack \\because\\cos^{2} \\cdot B + 1 \\neq 0 \\right\\rbrack$\nবা, $3\\cos^{2}B = 2$\nবা, $\\cos^{2}B = \\frac{2}{3}$\n$\\therefore cosB = \\pm \\sqrt{\\frac{2}{3}}$এখন, $\\sin(A - B) = \\sin{{Acos}B} - \\cos A\\sin B$\n$= cosB \\cdot \\frac{1}{\\sqrt{2}}\\left( sinB - \\sin^{3}B \\right) - sinB\\frac{1}{\\sqrt{2}}$ $\\left( \\cos B + \\cos^{3}B \\right)\\lbrack(i)(ii)$থেকে]\n${= - \\frac{1}{\\sqrt{2}}\\cos B\\sin^{3}B - \\frac{1}{\\sqrt{2}}\\sin B\\cos^{3}B }{= - \\frac{1}{\\sqrt{2}}\\sin BcosB\\left( \\sin^{2}B + \\cos^{2}B \\right) }{= - \\frac{1}{\\sqrt{2}}\\sin BcosB \\times 1 = - \\frac{1}{\\sqrt{2}}cosB\\sqrt{1 - \\cos^{2}B} }$ $= - \\frac{1}{\\sqrt{2}}\\left( \\pm \\sqrt{\\frac{2}{3}} \\right)\\sqrt{1 - \\left( \\pm \\sqrt{\\frac{2}{3}} \\right)^{2}}$[cos B- এর মান বসিয়ে]\n$= \\pm \\frac{1}{\\sqrt{2}} \\cdot \\frac{\\sqrt{2}}{\\sqrt{3}} \\cdot \\frac{1}{\\sqrt{3}} = \\pm \\frac{1}{3}$বা,$sin(A - B) = \\pm \\frac{1}{3}$\nবা, $\\frac{1}{cosec(A - B)} = \\pm \\frac{1}{3}$\n$\\therefore cosec\\ (A - B) = \\  \\pm 3$(প্রমাণিত)"
     }
    ],
    "source": "বরিশাল বোর্ড ২০১৮",
@@ -557,8 +557,8 @@
      "level": "comprehension",
      "marks": 4,
      "difficulty": "unrated",
-     "text": "দৃশ্যকল্প- I হতে bএবং c এর মান নির্নয় কর |",
-     "modelAnswer": ". এখানে,A= Ø;B = 2Ø;C =120°;AB=c;AC=b;BC=2\nABC ত্রিভুজে, $A + B + C = 180^{\\circ}$\nবা, $Ø + 2Ø + 120^{\\circ} = 180^{\\circ}$\nবা, $3Ø = 180^{\\circ} - 120^{\\circ}$\nবা, $3Ø = 60^{\\circ}$\nবা, $Ø = \\frac{60^{\\circ}}{3} = 20^{\\circ}$\n${A = 20^{\\circ} }{B = {2.20}^{\\circ} = 40^{\\circ}}$\nআবার, ABC ত্রিভুজে,$\\frac{BC}{sinA} = \\frac{AC}{sinB} = \\frac{AB}{sin\\ C}$\nবা, $\\frac{2}{sin20^{\\circ}} = \\frac{b}{sin40^{\\circ}} = \\frac{c}{sin120^{\\circ}}$\n$\\therefore\\frac{2}{sin20^{\\circ}} = \\frac{b}{sin40^{\\circ}}$বা, $b = \\frac{2sin40^{\\circ}}{sin20^{\\circ}}$\nবা, $b = \\frac{2 \\cdot 2sin20^{\\circ}cos20^{\\circ}}{sin20^{\\circ}}$\n= 4 cos 20°= 4 x 0.939692 = 3.76 (প্রায়)এবং\n$\\frac{2}{\\sin 20^{\\circ}} = \\frac{c}{\\sin 120^{\\circ}}$\nবা, c = $\\frac{2\\sin{120{^\\circ}}}{sin20^{\\circ}} = \\frac{2\\ x\\ \\frac{\\sqrt{}3}{2}}{0.34202} = 5.06$(প্রায়)\nনির্ণেয়মান : b = 3.76 (প্রায়) এবংc = 5.06 (প্রায়) ।"
+     "text": "দৃশ্যকল্প- I হতে bএবং c এর মান নির্ণয় কর |",
+     "modelAnswer": ". এখানে,A= Ø;B = 2Ø;C =120°;AB=c;AC=b;BC=2\nABC ত্রিভুজে, $A + B + C = 180^{\\circ}$\nবা, $Ø + 2Ø + 120^{\\circ} = 180^{\\circ}$\nবা, $3Ø = 180^{\\circ} - 120^{\\circ}$\nবা, $3Ø = 60^{\\circ}$\nবা, $Ø = \\frac{60^{\\circ}}{3} = 20^{\\circ}$\n${A = 20^{\\circ} }{B = {2.20}^{\\circ} = 40^{\\circ}}$\nআবার, ABC ত্রিভুজে,$\\frac{BC}{sinA} = \\frac{AC}{sinB} = \\frac{AB}{sin\\ C}$\nবা, $\\frac{2}{sin20^{\\circ}} = \\frac{b}{sin40^{\\circ}} = \\frac{c}{sin120^{\\circ}}$\n$\\therefore\\frac{2}{sin20^{\\circ}} = \\frac{b}{sin40^{\\circ}}$বা, $b = \\frac{2sin40^{\\circ}}{sin20^{\\circ}}$\nবা, $b = \\frac{2 \\cdot 2sin20^{\\circ}cos20^{\\circ}}{sin20^{\\circ}}$\n= 4 cos 20°= 4 x 0.939692 = 3.76 (প্রায়)এবং\n$\\frac{2}{\\sin 20^{\\circ}} = \\frac{c}{\\sin 120^{\\circ}}$\nবা, c = $\\frac{2\\sin{120{^\\circ}}}{sin20^{\\circ}} = \\frac{2\\ x\\ \\frac{\\sqrt{}3}{2}}{0.34202} = 5.06$(প্রায়)\nনির্ণেয় মান : b = 3.76 (প্রায়) এবংc = 5.06 (প্রায়) ।"
     },
     {
      "id": "hsc-hm1-07-cq-0012-ga",
@@ -596,7 +596,7 @@
      "marks": 2,
      "difficulty": "unrated",
      "text": "প্রমাণ কর যে,tan 75°= 2 + √3.",
-     "modelAnswer": ":\n(ক) বামপক্ষ্ম = tan 75°\n= tan (45° + 30°)\n= $\\frac{\\tan{45{^\\circ} + \\tan{30{^\\circ}}}}{1 - tan45{^\\circ}.\\tan{30{^\\circ}}}$\n= $\\frac{1 + \\ \\frac{1}{\\sqrt{3}}}{1 - 1\\frac{1}{\\sqrt{3}}.}$\n${= \\frac{\\frac{\\sqrt{3} + 1}{\\sqrt{3}}}{\\frac{\\sqrt{3} - 1}{\\sqrt{3}}} }{= \\frac{\\sqrt{3} + 1}{\\sqrt{3} - 1} }{= \\frac{(\\sqrt{3} + 1)(\\sqrt{3} + 1)}{(\\sqrt{3} - 1)(\\sqrt{3} + 1)} }{= \\frac{3 + 2\\sqrt{3} + 1}{3 - 1} }$ $= \\frac{4 + 2\\sqrt{3}}{2} = \\frac{2(2 + \\sqrt{3})}{2} = 2 + \\sqrt{3} =$ডানপক্ষ্ম\n$\\therefore\\tan{75{^\\circ} = 2 + \\ \\sqrt{}3.}$(প্রমাণিত)"
+     "modelAnswer": ":\n(ক) বামপক্ষ = tan 75°\n= tan (45° + 30°)\n= $\\frac{\\tan{45{^\\circ} + \\tan{30{^\\circ}}}}{1 - tan45{^\\circ}.\\tan{30{^\\circ}}}$\n= $\\frac{1 + \\ \\frac{1}{\\sqrt{3}}}{1 - 1\\frac{1}{\\sqrt{3}}.}$\n${= \\frac{\\frac{\\sqrt{3} + 1}{\\sqrt{3}}}{\\frac{\\sqrt{3} - 1}{\\sqrt{3}}} }{= \\frac{\\sqrt{3} + 1}{\\sqrt{3} - 1} }{= \\frac{(\\sqrt{3} + 1)(\\sqrt{3} + 1)}{(\\sqrt{3} - 1)(\\sqrt{3} + 1)} }{= \\frac{3 + 2\\sqrt{3} + 1}{3 - 1} }$ $= \\frac{4 + 2\\sqrt{3}}{2} = \\frac{2(2 + \\sqrt{3})}{2} = 2 + \\sqrt{3} =$ডানপক্ষ\n$\\therefore\\tan{75{^\\circ} = 2 + \\ \\sqrt{}3.}$(প্রমাণিত)"
     },
     {
      "id": "hsc-hm1-07-cq-0013-kha",
@@ -605,7 +605,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "দৃশ্যকল্প- ১ এর আলোকে দেখাও যে, ত্রিভুজটি সমকোণী ।",
-     "modelAnswer": "দেওয়া আছে,cos X = sin Y – cos Z\nবা,$\\cos X + \\cos Z = \\sin Y$\nবা, $\\cos X + \\cos\\left\\{ \\pi - (X + Y) \\right\\} = \\sin{Y\\lbrack\\because X + Y + Z = \\pi\\rbrack}$\nবা, $cosX - cos(X + Y) = sinY$\nবা, $2sin\\frac{2X + Y}{2}sin\\frac{Y}{2} = 2sin\\frac{Y}{2}cos\\frac{Y}{2}$\nবা, $sin\\left( X + \\frac{Y}{2} \\right) = cos\\frac{Y}{2} = sin\\left( \\frac{\\pi}{2} - \\frac{Y}{2} \\right)$\n$\\therefore X + \\frac{Y}{2} = \\frac{\\pi}{2} - \\frac{Y}{2}$বা, $X + Y = \\frac{\\pi}{2}$\n$\\therefore Z = \\frac{\\pi}{2}$র্\nঅর্থাৎ ∆XYZ সমকোণী । (দেখানো হলো)."
+     "modelAnswer": "দেওয়া আছে,cos X = sin Y – cos Z\nবা,$\\cos X + \\cos Z = \\sin Y$\nবা, $\\cos X + \\cos\\left\\{ \\pi - (X + Y) \\right\\} = \\sin{Y\\lbrack\\because X + Y + Z = \\pi\\rbrack}$\nবা, $cosX - cos(X + Y) = sinY$\nবা, $2sin\\frac{2X + Y}{2}sin\\frac{Y}{2} = 2sin\\frac{Y}{2}cos\\frac{Y}{2}$\nবা, $sin\\left( X + \\frac{Y}{2} \\right) = cos\\frac{Y}{2} = sin\\left( \\frac{\\pi}{2} - \\frac{Y}{2} \\right)$\n$\\therefore X + \\frac{Y}{2} = \\frac{\\pi}{2} - \\frac{Y}{2}$বা, $X + Y = \\frac{\\pi}{2}$\n$\\therefore Z = \\frac{\\pi}{2}$\nঅর্থাৎ ∆XYZ সমকোণী । (দেখানো হলো)."
     },
     {
      "id": "hsc-hm1-07-cq-0013-ga",
@@ -642,8 +642,8 @@
      "level": "knowledge",
      "marks": 2,
      "difficulty": "unrated",
-     "text": "tan β = $\\frac{1}{3}$ হলে, sin 2β এর মান নির্নয় কর ।",
-     "modelAnswer": ":\n(ক) এখানে, tan β = $\\frac{1}{3}$\nপ্রদত্ত রাশি, = sin 2β\n${= \\frac{2tan\\beta}{1 + \\tan^{2}\\beta} }{= \\frac{2 \\cdot \\frac{1}{3}}{1 + \\left( \\frac{1}{3} \\right)^{2}} }{= \\frac{\\frac{2}{3}}{1 + \\frac{1}{9}} }{= \\frac{\\frac{2}{3}}{\\frac{9 + 1}{9}} = \\frac{\\frac{2}{3}}{\\frac{10}{9}} = \\frac{2}{3} \\times \\frac{9}{10} = \\frac{3}{5}.}$\nনির্ণেয়মান :$\\frac{3}{5}.$"
+     "text": "tan β = $\\frac{1}{3}$ হলে, sin 2β এর মান নির্ণয় কর ।",
+     "modelAnswer": ":\n(ক) এখানে, tan β = $\\frac{1}{3}$\nপ্রদত্ত রাশি, = sin 2β\n${= \\frac{2tan\\beta}{1 + \\tan^{2}\\beta} }{= \\frac{2 \\cdot \\frac{1}{3}}{1 + \\left( \\frac{1}{3} \\right)^{2}} }{= \\frac{\\frac{2}{3}}{1 + \\frac{1}{9}} }{= \\frac{\\frac{2}{3}}{\\frac{9 + 1}{9}} = \\frac{\\frac{2}{3}}{\\frac{10}{9}} = \\frac{2}{3} \\times \\frac{9}{10} = \\frac{3}{5}.}$\nনির্ণেয় মান :$\\frac{3}{5}.$"
     },
     {
      "id": "hsc-hm1-07-cq-0014-kha",
@@ -652,7 +652,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "দেখাও যে, 2 sin ( π + $\\frac{F}{4}$) = - $\\sqrt{2 - \\sqrt{2}} + \\sqrt{}2$",
-     "modelAnswer": ". এখানে, $\\angle$E + $\\angle F = 65{^\\circ}$\nবা, $\\angle$E = 65° - $\\angle F$\nএবং$\\angle F - \\ \\angle$E = 25°\nবা, $\\angle F - 65{^\\circ} + \\ \\angle F = 25{^\\circ}$\nবা, 2$\\angle F$ = 25° + 65°\nবা, 2$\\angle F$ =90°\nবা, $\\angle F = \\frac{90{^\\circ}}{2}$ = 45°\nবামপক্ষ্ম $= 2sin\\left( \\pi + \\frac{F}{4} \\right)$\n${= 2sin\\left( \\pi + \\frac{45^{\\circ}}{4} \\right) }{= 2sin\\left( \\pi + \\frac{\\frac{\\pi}{4}}{4} \\right) }{= 2sin\\left( \\pi + \\frac{\\pi}{16} \\right) }{= - 2sin\\frac{\\pi}{16} }{= - \\sqrt{4\\sin^{2}\\frac{\\pi}{16}} }{= - \\sqrt{2.2\\sin^{2}\\frac{\\pi}{16}} }{= - \\sqrt{2\\left( 1 - cos\\frac{\\pi}{8} \\right)}}$\n= $- \\sqrt{2 - 2cos}\\frac{\\pi}{8}$\n$= - \\sqrt{2 - \\sqrt{4\\cos^{2}\\frac{\\pi}{8}}}$\n= $- \\sqrt{2 - \\sqrt{2.2\\cos^{2}\\frac{\\pi}{8}}}$\n=$\\  - \\sqrt{2 - \\sqrt{2 - (1 + cos\\frac{\\pi}{4}}}$)\n=$\\  - \\sqrt{2 - \\sqrt{2(1 + \\frac{1}{\\sqrt{}2}}}$)\n= $- \\sqrt{2 - \\sqrt{2 + \\sqrt{2} = \\ }}$ডানপক্ষ্ম\n$\\therefore 2\\ sin\\left( \\pi + \\frac{F}{4} \\right)$= $- \\sqrt{2 - \\sqrt{2 + \\sqrt{2}}}$(দেখানো হলো)."
+     "modelAnswer": ". এখানে, $\\angle$E + $\\angle F = 65{^\\circ}$\nবা, $\\angle$E = 65° - $\\angle F$\nএবং$\\angle F - \\ \\angle$E = 25°\nবা, $\\angle F - 65{^\\circ} + \\ \\angle F = 25{^\\circ}$\nবা, 2$\\angle F$ = 25° + 65°\nবা, 2$\\angle F$ =90°\nবা, $\\angle F = \\frac{90{^\\circ}}{2}$ = 45°\nবামপক্ষ $= 2sin\\left( \\pi + \\frac{F}{4} \\right)$\n${= 2sin\\left( \\pi + \\frac{45^{\\circ}}{4} \\right) }{= 2sin\\left( \\pi + \\frac{\\frac{\\pi}{4}}{4} \\right) }{= 2sin\\left( \\pi + \\frac{\\pi}{16} \\right) }{= - 2sin\\frac{\\pi}{16} }{= - \\sqrt{4\\sin^{2}\\frac{\\pi}{16}} }{= - \\sqrt{2.2\\sin^{2}\\frac{\\pi}{16}} }{= - \\sqrt{2\\left( 1 - cos\\frac{\\pi}{8} \\right)}}$\n= $- \\sqrt{2 - 2cos}\\frac{\\pi}{8}$\n$= - \\sqrt{2 - \\sqrt{4\\cos^{2}\\frac{\\pi}{8}}}$\n= $- \\sqrt{2 - \\sqrt{2.2\\cos^{2}\\frac{\\pi}{8}}}$\n=$\\  - \\sqrt{2 - \\sqrt{2 - (1 + cos\\frac{\\pi}{4}}}$)\n=$\\  - \\sqrt{2 - \\sqrt{2(1 + \\frac{1}{\\sqrt{}2}}}$)\n= $- \\sqrt{2 - \\sqrt{2 + \\sqrt{2} = \\ }}$ডানপক্ষ\n$\\therefore 2\\ sin\\left( \\pi + \\frac{F}{4} \\right)$= $- \\sqrt{2 - \\sqrt{2 + \\sqrt{2}}}$(দেখানো হলো)."
     },
     {
      "id": "hsc-hm1-07-cq-0014-ga",
@@ -661,7 +661,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "দেখাও যে, tan $\\angle$E.tan 2$\\angle$E.tan 3$\\angle$E.tan 4$\\angle$E=3.",
-     "modelAnswer": ". খ হতে প্রাপ্ত, $\\angle F = 45{^\\circ}$\nএখানে, $\\angle$E + $\\angle F = 65{^\\circ}$\nবা, $\\angle$E + 45° = 65°\nবা, $\\angle$E = 65° - 45°\nবা,$\\ \\angle$E = 20°\nবামপক্ষ্ম = $\\angle$E.tan 2$\\angle$E.tan 3$\\angle$E.tan 4$\\angle$E\n= tan 20°. tan (2 . 20°). tan (3 . 20°) . tan (4 . 20°)\n= tan 20° . tan 40° . tan 60° . tan 80°\n= tan 60°. tan 20° . tan (60° - 20°) . tan (60° + 20°)\n${= \\sqrt{3} \\cdot tan20^{\\circ} \\cdot \\frac{tan60^{\\circ} - tan20^{\\circ}}{1 + tan60^{\\circ} \\cdot tan20^{\\circ}} \\cdot \\frac{tan60^{\\circ} - tan20^{\\circ}}{1 - tan60^{\\circ} \\cdot tan20^{\\circ}} }{= \\sqrt{3} \\cdot tan20^{\\circ} \\cdot \\frac{\\sqrt{3} - tan20^{\\circ}}{1 + \\sqrt{3} \\cdot tan20^{\\circ}} \\cdot \\frac{\\sqrt{3} + tan20^{\\circ}}{1 - \\sqrt{3} \\cdot tan20^{\\circ}} }{= \\sqrt{3} \\cdot tan20^{\\circ} \\cdot \\frac{3 - \\tan^{2}20^{\\circ}}{1 - 3\\tan^{2}20^{\\circ}} }{= \\sqrt{3} \\cdot \\frac{3tan20^{\\circ} - \\tan^{3}20^{\\circ}}{1 - 3\\tan^{2}20^{\\circ}} }{= \\sqrt{3} \\cdot tan\\left( 3 \\cdot 20^{\\circ} \\right) }$ $= \\sqrt{3} \\cdot tan60^{\\circ} = \\sqrt{3} \\cdot \\sqrt{3} = 3 =$ডানপক্ষ্ম\n$\\therefore\\tan{\\ \\angle\\ E\\ .\\tan 2}\\angle\\ E\\ .\\tan 3\\angle\\ E\\ .\\tan 4\\angle\\ E = 3$\n(দেখানো হলো)."
+     "modelAnswer": ". খ হতে প্রাপ্ত, $\\angle F = 45{^\\circ}$\nএখানে, $\\angle$E + $\\angle F = 65{^\\circ}$\nবা, $\\angle$E + 45° = 65°\nবা, $\\angle$E = 65° - 45°\nবা,$\\ \\angle$E = 20°\nবামপক্ষ = $\\angle$E.tan 2$\\angle$E.tan 3$\\angle$E.tan 4$\\angle$E\n= tan 20°. tan (2 . 20°). tan (3 . 20°) . tan (4 . 20°)\n= tan 20° . tan 40° . tan 60° . tan 80°\n= tan 60°. tan 20° . tan (60° - 20°) . tan (60° + 20°)\n${= \\sqrt{3} \\cdot tan20^{\\circ} \\cdot \\frac{tan60^{\\circ} - tan20^{\\circ}}{1 + tan60^{\\circ} \\cdot tan20^{\\circ}} \\cdot \\frac{tan60^{\\circ} - tan20^{\\circ}}{1 - tan60^{\\circ} \\cdot tan20^{\\circ}} }{= \\sqrt{3} \\cdot tan20^{\\circ} \\cdot \\frac{\\sqrt{3} - tan20^{\\circ}}{1 + \\sqrt{3} \\cdot tan20^{\\circ}} \\cdot \\frac{\\sqrt{3} + tan20^{\\circ}}{1 - \\sqrt{3} \\cdot tan20^{\\circ}} }{= \\sqrt{3} \\cdot tan20^{\\circ} \\cdot \\frac{3 - \\tan^{2}20^{\\circ}}{1 - 3\\tan^{2}20^{\\circ}} }{= \\sqrt{3} \\cdot \\frac{3tan20^{\\circ} - \\tan^{3}20^{\\circ}}{1 - 3\\tan^{2}20^{\\circ}} }{= \\sqrt{3} \\cdot tan\\left( 3 \\cdot 20^{\\circ} \\right) }$ $= \\sqrt{3} \\cdot tan60^{\\circ} = \\sqrt{3} \\cdot \\sqrt{3} = 3 =$ডানপক্ষ\n$\\therefore\\tan{\\ \\angle\\ E\\ .\\tan 2}\\angle\\ E\\ .\\tan 3\\angle\\ E\\ .\\tan 4\\angle\\ E = 3$\n(দেখানো হলো)."
     }
    ],
    "source": "যশোর বোর্ড ২০১৭",
@@ -690,7 +690,7 @@
      "marks": 2,
      "difficulty": "unrated",
      "text": "প্রমাণ কর যে,cos 2p = $\\frac{1 - \\tan^{2}p}{1 + \\ \\tan^{2}p}$",
-     "modelAnswer": ":\n(ক). বামপক্ষ্ম = cos 2p\n= $cos^{2}$ p – $sin^{2}$ p\n= $cos^{2}$ p$\\left( 1 - \\frac{\\mathbf{\\sin}\\mathbf{2}\\mathbf{\\ p}}{\\mathbf{\\cos}\\mathbf{2\\ }\\mathbf{p}} \\right)$\n=$\\frac{\\mathbf{1}}{\\mathbf{\\sec}\\mathbf{2\\ }\\mathbf{p}}$( 1 – $tan^{2}$ p)\n= $\\frac{1 - \\tan 2\\ p}{1 + \\tan^{2}p}$ = ডানপক্ষ্ম\n$\\therefore\\cos{2p =}\\frac{1 - \\tan 2\\ p}{1 + \\tan^{2}p}$(প্রমাণিত)"
+     "modelAnswer": ":\n(ক). বামপক্ষ = cos 2p\n= $cos^{2}$ p – $sin^{2}$ p\n= $cos^{2}$ p$\\left( 1 - \\frac{\\mathbf{\\sin}\\mathbf{2}\\mathbf{\\ p}}{\\mathbf{\\cos}\\mathbf{2\\ }\\mathbf{p}} \\right)$\n=$\\frac{\\mathbf{1}}{\\mathbf{\\sec}\\mathbf{2\\ }\\mathbf{p}}$( 1 – $tan^{2}$ p)\n= $\\frac{1 - \\tan 2\\ p}{1 + \\tan^{2}p}$ = ডানপক্ষ\n$\\therefore\\cos{2p =}\\frac{1 - \\tan 2\\ p}{1 + \\tan^{2}p}$(প্রমাণিত)"
     },
     {
      "id": "hsc-hm1-07-cq-0015-kha",
@@ -698,8 +698,8 @@
      "level": "comprehension",
      "marks": 4,
      "difficulty": "unrated",
-     "text": "উদ্দিপকের আলোকে ,প্রমাণ কর যে,16 cos A cos 2A cos 4A cos 7A = 1.",
-     "modelAnswer": ". এখানে, A = $\\frac{2\\pi}{15}$\nবামপক্ষ্ম = 16 cos A cos 2A cos 4A cos 7A\n= 16 cos $\\frac{2\\pi}{15}$ . cos $\\frac{2.2\\pi}{15}$ . cos $\\frac{4.2\\pi}{15}$ . cos $\\frac{7.2\\pi}{15}$\n= 16 cos $\\frac{2\\pi}{15}$ .cos $\\frac{4\\pi}{15}$ . cos $\\frac{8\\pi}{15}$ . cos $\\frac{14\\pi}{15}$\n${= \\frac{8\\left( 2sin\\frac{2\\pi}{15}cos\\frac{2\\pi}{15} \\right) \\cdot cos\\frac{4\\pi}{15} \\cdot cos\\frac{8\\pi}{15} \\cdot cos\\frac{14\\pi}{15}}{sin\\frac{2\\pi}{15}} }{= \\frac{4 \\cdot \\left( 2sin\\frac{4\\pi}{15}cos\\frac{4\\pi}{15} \\right) \\cdot cos\\frac{8\\pi}{15} \\cdot cos\\frac{14\\pi}{15}}{sin\\frac{2\\pi}{15}} }{= \\frac{2 \\cdot \\left( 2sin\\frac{8\\pi}{15}cos\\frac{8\\pi}{15} \\right) \\cdot cos\\frac{14\\pi}{15}}{sin\\frac{2\\pi}{15}} }{= \\frac{2sin\\frac{16\\pi}{15}cos\\frac{14\\pi}{15}}{2sin\\frac{\\pi}{15}cos\\frac{\\pi}{15}} }{= \\frac{sin\\left( \\pi + \\frac{\\pi}{15} \\right) \\cdot cos\\left( \\pi - \\frac{\\pi}{15} \\right)}{sin\\frac{\\pi}{15}cos\\frac{\\pi}{15}} }{= \\frac{\\left( - sin\\frac{\\pi}{15} \\right) \\cdot \\left( - cos\\frac{\\pi}{15} \\right)}{sin\\frac{\\pi}{15}cos\\frac{\\pi}{15}} }{= \\frac{sin\\frac{\\pi}{15}cos\\frac{\\pi}{15}}{sin\\frac{\\pi}{15}cos\\frac{\\pi}{15}}}$\n= 1 = ডানপক্ষ্ম\n$\\therefore\\mathbf{16\\ cos\\ A\\ cos\\ 2A\\ cos\\ 4A\\ cos\\ 7A = 1\\ }$(প্রমাণিত)"
+     "text": "উদ্দীপকের আলোকে ,প্রমাণ কর যে,16 cos A cos 2A cos 4A cos 7A = 1.",
+     "modelAnswer": ". এখানে, A = $\\frac{2\\pi}{15}$\nবামপক্ষ = 16 cos A cos 2A cos 4A cos 7A\n= 16 cos $\\frac{2\\pi}{15}$ . cos $\\frac{2.2\\pi}{15}$ . cos $\\frac{4.2\\pi}{15}$ . cos $\\frac{7.2\\pi}{15}$\n= 16 cos $\\frac{2\\pi}{15}$ .cos $\\frac{4\\pi}{15}$ . cos $\\frac{8\\pi}{15}$ . cos $\\frac{14\\pi}{15}$\n${= \\frac{8\\left( 2sin\\frac{2\\pi}{15}cos\\frac{2\\pi}{15} \\right) \\cdot cos\\frac{4\\pi}{15} \\cdot cos\\frac{8\\pi}{15} \\cdot cos\\frac{14\\pi}{15}}{sin\\frac{2\\pi}{15}} }{= \\frac{4 \\cdot \\left( 2sin\\frac{4\\pi}{15}cos\\frac{4\\pi}{15} \\right) \\cdot cos\\frac{8\\pi}{15} \\cdot cos\\frac{14\\pi}{15}}{sin\\frac{2\\pi}{15}} }{= \\frac{2 \\cdot \\left( 2sin\\frac{8\\pi}{15}cos\\frac{8\\pi}{15} \\right) \\cdot cos\\frac{14\\pi}{15}}{sin\\frac{2\\pi}{15}} }{= \\frac{2sin\\frac{16\\pi}{15}cos\\frac{14\\pi}{15}}{2sin\\frac{\\pi}{15}cos\\frac{\\pi}{15}} }{= \\frac{sin\\left( \\pi + \\frac{\\pi}{15} \\right) \\cdot cos\\left( \\pi - \\frac{\\pi}{15} \\right)}{sin\\frac{\\pi}{15}cos\\frac{\\pi}{15}} }{= \\frac{\\left( - sin\\frac{\\pi}{15} \\right) \\cdot \\left( - cos\\frac{\\pi}{15} \\right)}{sin\\frac{\\pi}{15}cos\\frac{\\pi}{15}} }{= \\frac{sin\\frac{\\pi}{15}cos\\frac{\\pi}{15}}{sin\\frac{\\pi}{15}cos\\frac{\\pi}{15}}}$\n= 1 = ডানপক্ষ\n$\\therefore\\mathbf{16\\ cos\\ A\\ cos\\ 2A\\ cos\\ 4A\\ cos\\ 7A = 1\\ }$(প্রমাণিত)"
     },
     {
      "id": "hsc-hm1-07-cq-0015-ga",
@@ -707,8 +707,8 @@
      "level": "application",
      "marks": 4,
      "difficulty": "unrated",
-     "text": "উদ্দিপক থেকে দেখাও যে, tan ɑ = tanβ + tan γ.",
-     "modelAnswer": ". এখানে, ɑ + β + γ = π\nবা, ɑ = π – ( β + γ )\nএবংcos ɑ = cos β cos γ\nবামপক্ষ্ম = tan ɑ\n${= \\frac{sinɑ}{cosɑ} = \\frac{sin\\{\\pi - (\\beta + \\gamma)\\}}{cos\\beta cos\\gamma} }{= \\frac{sin(\\beta + \\gamma)}{cos\\beta cos\\gamma} }{= \\frac{sin\\beta cos\\gamma + \\cos\\beta sin\\gamma}{\\cos\\beta cos\\gamma} }{= \\frac{\\sin\\beta cos\\gamma}{\\cos\\beta cos\\gamma} + \\frac{\\cos\\beta sin\\gamma}{\\cos\\beta cos\\gamma} }{= \\frac{sin\\beta}{cos\\beta} + \\frac{sin\\gamma}{cos\\gamma} }$ $= \\tan\\beta + \\tan\\gamma =$ডানপক্ষ্ম\n$\\therefore$tan ɑ = tanβ + tan γ (দেখানো হলো)."
+     "text": "উদ্দীপক থেকে দেখাও যে, tan ɑ = tanβ + tan γ.",
+     "modelAnswer": ". এখানে, ɑ + β + γ = π\nবা, ɑ = π – ( β + γ )\nএবংcos ɑ = cos β cos γ\nবামপক্ষ = tan ɑ\n${= \\frac{sinɑ}{cosɑ} = \\frac{sin\\{\\pi - (\\beta + \\gamma)\\}}{cos\\beta cos\\gamma} }{= \\frac{sin(\\beta + \\gamma)}{cos\\beta cos\\gamma} }{= \\frac{sin\\beta cos\\gamma + \\cos\\beta sin\\gamma}{\\cos\\beta cos\\gamma} }{= \\frac{\\sin\\beta cos\\gamma}{\\cos\\beta cos\\gamma} + \\frac{\\cos\\beta sin\\gamma}{\\cos\\beta cos\\gamma} }{= \\frac{sin\\beta}{cos\\beta} + \\frac{sin\\gamma}{cos\\gamma} }$ $= \\tan\\beta + \\tan\\gamma =$ডানপক্ষ\n$\\therefore$tan ɑ = tanβ + tan γ (দেখানো হলো)."
     }
    ],
    "source": "কুমিল্লা বোর্ড ২০১৭",
@@ -736,8 +736,8 @@
      "level": "knowledge",
      "marks": 2,
      "difficulty": "unrated",
-     "text": "যদি ∆PQRএর তিনটি বাহুর দৈর্ঘ্য যথাক্রমে p, q, rএবং$p^{2}$+$q^{2}$- $r^{2}$=√2 pq হয় তবে R কোণের মান নির্নয় কর.",
-     "modelAnswer": ":\n(ক) এখানে ,∆PQR এর QR, PR ও PQবাহুরদৈর্ঘ্যযথাক্রমে p, qও rএবং$p^{2}$+$q^{2}$- $r^{2}$=√2 pq.\n[[img:data/media/hsc-hm1/ch07-image8.png]]\nএখন, ∆PQR-এ ,\ncos R = $\\frac{p2 + q2 - \\ r2}{2pq}$\n= $\\frac{\\sqrt{2}pq}{2pq}$\n= $\\frac{1}{\\sqrt{}2}$\n= cos $\\frac{\\pi}{4}$\nবা, R = $\\frac{\\pi}{4}$\nনির্ণেয়মান$\\frac{\\pi}{4}$"
+     "text": "যদি ∆PQRএর তিনটি বাহুর দৈর্ঘ্য যথাক্রমে p, q, rএবং$p^{2}$+$q^{2}$- $r^{2}$=√2 pq হয় তবে R কোণের মান নির্ণয় কর.",
+     "modelAnswer": ":\n(ক) এখানে ,∆PQR এর QR, PR ও PQবাহুর দৈর্ঘ্য যথাক্রমে p, qও rএবং$p^{2}$+$q^{2}$- $r^{2}$=√2 pq.\n[[img:data/media/hsc-hm1/ch07-image8.png]]\nএখন, ∆PQR-এ ,\ncos R = $\\frac{p2 + q2 - \\ r2}{2pq}$\n= $\\frac{\\sqrt{2}pq}{2pq}$\n= $\\frac{1}{\\sqrt{}2}$\n= cos $\\frac{\\pi}{4}$\nবা, R = $\\frac{\\pi}{4}$\nনির্ণেয় মান$\\frac{\\pi}{4}$"
     },
     {
      "id": "hsc-hm1-07-cq-0016-kha",
@@ -745,8 +745,8 @@
      "level": "comprehension",
      "marks": 4,
      "difficulty": "unrated",
-     "text": "দৃশ্যকল্প-১এর আলোকেcos (x + y)এর মান নির্নয় কর.",
-     "modelAnswer": ". এখানে , sin x + sin y = a\nবা, 2 sin $\\frac{x + y}{2}$ cos $\\frac{x - y}{2}$=a……….(i)\nএবংcos x + cos y = b\nবা, 2 cos $\\frac{x + y}{2}$cos $\\frac{x - y}{2}$ = b………….(ii)\n(ii) নং কে (i) নং দ্বারা ভাগ করে পাই,\n$\\frac{\\cos\\frac{x + y}{2}}{\\sin\\frac{x + y}{2}}$ = $\\frac{b}{a}$\nবা,$\\frac{{cos2}\\frac{x + y}{2}}{sin2\\frac{x + y}{2}} = \\ \\frac{b2\\ }{a^{2}}$[বর্গ করে]\n${\\frac{\\cos^{2}\\frac{x + y}{2} + \\sin^{2}\\frac{x + y}{2}}{\\cos^{2}\\frac{x + y}{2} - \\sin^{2}\\frac{x + y}{2}} = \\frac{b2 + a^{2}}{{bb}^{2} - a^{2}} }{\\frac{1}{cos(x + y)} = \\frac{{bb}^{2} + a^{2}}{{bb}^{2} - a^{2}} }{\\therefore cos(x + y) = \\frac{{bb}^{2} - a^{2}}{{bb}^{2} + a^{2}}}$\nনির্ণেয়মান, $\\frac{{bb}^{2} - a^{2}}{{bb}^{2} + a^{2}}$."
+     "text": "দৃশ্যকল্প-১এর আলোকেcos (x + y)এর মান নির্ণয় কর.",
+     "modelAnswer": ". এখানে , sin x + sin y = a\nবা, 2 sin $\\frac{x + y}{2}$ cos $\\frac{x - y}{2}$=a……….(i)\nএবংcos x + cos y = b\nবা, 2 cos $\\frac{x + y}{2}$cos $\\frac{x - y}{2}$ = b………….(ii)\n(ii) নং কে (i) নং দ্বারা ভাগ করে পাই,\n$\\frac{\\cos\\frac{x + y}{2}}{\\sin\\frac{x + y}{2}}$ = $\\frac{b}{a}$\nবা,$\\frac{{cos2}\\frac{x + y}{2}}{sin2\\frac{x + y}{2}} = \\ \\frac{b2\\ }{a^{2}}$[বর্গ করে]\n${\\frac{\\cos^{2}\\frac{x + y}{2} + \\sin^{2}\\frac{x + y}{2}}{\\cos^{2}\\frac{x + y}{2} - \\sin^{2}\\frac{x + y}{2}} = \\frac{b2 + a^{2}}{{bb}^{2} - a^{2}} }{\\frac{1}{cos(x + y)} = \\frac{{bb}^{2} + a^{2}}{{bb}^{2} - a^{2}} }{\\therefore cos(x + y) = \\frac{{bb}^{2} - a^{2}}{{bb}^{2} + a^{2}}}$\nনির্ণেয় মান, $\\frac{{bb}^{2} - a^{2}}{{bb}^{2} + a^{2}}$."
     },
     {
      "id": "hsc-hm1-07-cq-0016-ga",
@@ -754,8 +754,8 @@
      "level": "application",
      "marks": 4,
      "difficulty": "unrated",
-     "text": "দৃশ্যকল্প-২ হতে প্রমান কর যে,\n$Sin^{2}$ A – $sin^{2}$ B + $sin^{2}$ C = 2sin A cos B sin C",
-     "modelAnswer": ". এখানে , ∆ABCএ, A+B+C = π\nবামপক্ষ্ম\n${= \\sin^{2}A - \\sin^{2}B + \\sin^{2}C }{= (sinA + sinB)(sinA - sinB) + \\sin^{2}C }{= \\left( 2sin\\frac{A + B}{2}cos\\frac{A - B}{2} \\right) \\cdot \\left( 2cos\\frac{A + B}{2}sin\\frac{A - B}{2} \\right) + \\sin^{2}C }{= \\left( 2sin\\frac{A + B}{2}cos\\frac{A + B}{2} \\right) \\cdot \\left( 2sin\\frac{A - B}{2}cos\\frac{A - B}{2} \\right) + \\sin^{2}C }{= sin(A + B)sin(A - B) + \\sin^{2}C }{= sin(\\pi - C)sin(A - B) + \\sin^{2}C\\lbrack\\because A + B + C = \\pi\\rbrack }{= \\sin Csin(A - B) + \\sin^{2}C }{= sinC\\{ sin(A - B) + sinC\\} }{= sinC\\lbrack sin(A - B) + sin\\{\\pi - (A + B)\\}\\rbrack\\lbrack\\because A + B + C = \\pi\\rbrack }{= sinC\\{ sin(A - B) + sin(A + B)\\} }{= sinC \\cdot 2\\sin AcosB }{= 2\\sin A\\cos BsinC}$\n= ডানপক্ষ্ম\n$\\therefore$ $Sin^{2}$ A – $sin^{2}$ B + $sin^{2}$ C = 2sin A cos B sin C (প্রমাণিত)"
+     "text": "দৃশ্যকল্প-২ হতে প্রমাণ কর যে,\n$Sin^{2}$ A – $sin^{2}$ B + $sin^{2}$ C = 2sin A cos B sin C",
+     "modelAnswer": ". এখানে , ∆ABCএ, A+B+C = π\nবামপক্ষ\n${= \\sin^{2}A - \\sin^{2}B + \\sin^{2}C }{= (sinA + sinB)(sinA - sinB) + \\sin^{2}C }{= \\left( 2sin\\frac{A + B}{2}cos\\frac{A - B}{2} \\right) \\cdot \\left( 2cos\\frac{A + B}{2}sin\\frac{A - B}{2} \\right) + \\sin^{2}C }{= \\left( 2sin\\frac{A + B}{2}cos\\frac{A + B}{2} \\right) \\cdot \\left( 2sin\\frac{A - B}{2}cos\\frac{A - B}{2} \\right) + \\sin^{2}C }{= sin(A + B)sin(A - B) + \\sin^{2}C }{= sin(\\pi - C)sin(A - B) + \\sin^{2}C\\lbrack\\because A + B + C = \\pi\\rbrack }{= \\sin Csin(A - B) + \\sin^{2}C }{= sinC\\{ sin(A - B) + sinC\\} }{= sinC\\lbrack sin(A - B) + sin\\{\\pi - (A + B)\\}\\rbrack\\lbrack\\because A + B + C = \\pi\\rbrack }{= sinC\\{ sin(A - B) + sin(A + B)\\} }{= sinC \\cdot 2\\sin AcosB }{= 2\\sin A\\cos BsinC}$\n= ডানপক্ষ\n$\\therefore$ $Sin^{2}$ A – $sin^{2}$ B + $sin^{2}$ C = 2sin A cos B sin C (প্রমাণিত)"
     }
    ],
    "source": "কুমিল্লা বোর্ড ২০১৭",
@@ -773,7 +773,7 @@
    "difficultySource": null,
    "marks": 10,
    "stimulus": {
-    "text": "দৃশ্যকল্প : ABC ত্রিভুজেরপরিসীমা2s",
+    "text": "দৃশ্যকল্প : ABC ত্রিভুজের পরিসীমা2s",
     "images": []
    },
    "parts": [
@@ -783,8 +783,8 @@
      "level": "knowledge",
      "marks": 2,
      "difficulty": "unrated",
-     "text": "$\\frac{\\cos{75{^\\circ} + \\cos{15{^\\circ}}}}{\\cos{75{^\\circ} - \\cos{15{^\\circ}}}}$এর মান নির্নয় কর",
-     "modelAnswer": ":\n(ক). প্রদত্ত রাশি,\n${= \\frac{cos75^{\\circ} + cos15^{\\circ}}{cos75^{\\circ} - cos15^{\\circ}} }{= \\frac{cos75^{\\circ} + cos15^{\\circ}}{- \\left( cos15^{\\circ} - cos75^{\\circ} \\right)} }{= \\frac{2cos45^{\\circ}cos30^{\\circ}}{- 2sin45^{\\circ}sin30^{\\circ}} }{= \\frac{2 \\cdot \\frac{1}{\\sqrt{2}} \\cdot \\frac{\\sqrt{3}}{2}}{- 2 \\cdot \\frac{1}{\\sqrt{2}} \\cdot \\frac{1}{2}} = \\frac{\\frac{\\sqrt{3}}{2}}{- \\frac{1}{\\sqrt{2}}} = - \\sqrt{3}}$\nনির্ণেয়মান, $- \\sqrt{3}$."
+     "text": "$\\frac{\\cos{75{^\\circ} + \\cos{15{^\\circ}}}}{\\cos{75{^\\circ} - \\cos{15{^\\circ}}}}$এর মান নির্ণয় কর",
+     "modelAnswer": ":\n(ক). প্রদত্ত রাশি,\n${= \\frac{cos75^{\\circ} + cos15^{\\circ}}{cos75^{\\circ} - cos15^{\\circ}} }{= \\frac{cos75^{\\circ} + cos15^{\\circ}}{- \\left( cos15^{\\circ} - cos75^{\\circ} \\right)} }{= \\frac{2cos45^{\\circ}cos30^{\\circ}}{- 2sin45^{\\circ}sin30^{\\circ}} }{= \\frac{2 \\cdot \\frac{1}{\\sqrt{2}} \\cdot \\frac{\\sqrt{3}}{2}}{- 2 \\cdot \\frac{1}{\\sqrt{2}} \\cdot \\frac{1}{2}} = \\frac{\\frac{\\sqrt{3}}{2}}{- \\frac{1}{\\sqrt{2}}} = - \\sqrt{3}}$\nনির্ণেয় মান, $- \\sqrt{3}$."
     },
     {
      "id": "hsc-hm1-07-cq-0017-kha",
@@ -802,7 +802,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "দৃশ্যকল্পএর আলোকে4s (s – b) = 3ca হলে,$\\ \\angle$B এর মান কত?",
-     "modelAnswer": ". এখানে ,ABC ত্রিভুজেরপরিসীমা2s\nঅর্থাৎ 2s = a+b+c\nবা,$s = \\frac{a + b + c}{2}$\n$4s(s - b) = 3ca$বা,$4 \\cdot \\frac{a + b + c}{2} \\cdot \\left( \\frac{a + b + c}{2} - b \\right) = 3ca$\nবা,$2(a + b + c)\\left( \\frac{a + b + c - 2b}{2} \\right) = 3ca$\nবা,, $(a + b + c)(a - b + c) = 3ca$\nবা,$a2 - ab + ca + ab - b^{2} + bc + ca - bc + c^{2} = 3ca$\nবা,$a2 + c^{2} - b^{2} = 3ca - 2ca$\nবা,$a2 + c^{2} - b^{2} = ca$\nবা, $\\frac{a^{2} + c^{2} - b^{2}}{2ca} = \\frac{ca}{2ca}$\nবা, $\\cos B = \\frac{1}{2} = cos60^{\\circ}$\nবা, $B = 60^{\\circ}$\n$\\therefore\\angle$B এর মান $60^{\\circ}$"
+     "modelAnswer": ". এখানে ,ABC ত্রিভুজের পরিসীমা2s\nঅর্থাৎ 2s = a+b+c\nবা,$s = \\frac{a + b + c}{2}$\n$4s(s - b) = 3ca$বা,$4 \\cdot \\frac{a + b + c}{2} \\cdot \\left( \\frac{a + b + c}{2} - b \\right) = 3ca$\nবা,$2(a + b + c)\\left( \\frac{a + b + c - 2b}{2} \\right) = 3ca$\nবা,, $(a + b + c)(a - b + c) = 3ca$\nবা,$a2 - ab + ca + ab - b^{2} + bc + ca - bc + c^{2} = 3ca$\nবা,$a2 + c^{2} - b^{2} = 3ca - 2ca$\nবা,$a2 + c^{2} - b^{2} = ca$\nবা, $\\frac{a^{2} + c^{2} - b^{2}}{2ca} = \\frac{ca}{2ca}$\nবা, $\\cos B = \\frac{1}{2} = cos60^{\\circ}$\nবা, $B = 60^{\\circ}$\n$\\therefore\\angle$B এর মান $60^{\\circ}$"
     }
    ],
    "source": "কুমিল্লা বোর্ড ২০১৭",
@@ -833,7 +833,7 @@
      "marks": 2,
      "difficulty": "unrated",
      "text": "cos 74° 33° cos 14°33’ + cos 75°27’cos15°27’ এর মান বের কর ।",
-     "modelAnswer": ":\n(ক). প্রদত্ত রাশি = cos 74°33’ cos 14°33’ + cos 75°27’ cos 15° 27’\n${= cos74^{\\circ}33^{'}cos14^{\\circ}33^{'} + cos\\left( 90^{\\circ} - 14^{\\circ}33^{'} \\right)cos\\left( 90^{\\circ} - 74^{\\circ}33^{\\circ} \\right) }{= cos74^{\\circ}33^{'}cos14^{\\circ}33^{'} + sin14^{\\circ}33^{'}sin74^{\\circ}33^{'} }{= cos74^{\\circ}33^{'}cos14^{\\circ}33^{'} + sin74^{\\circ}33^{'}sin14^{\\circ}33^{'} }{= cos\\left( 74^{\\circ}33^{'} - 14^{\\circ}33^{'} \\right) = cos60^{\\circ} = \\frac{1}{2}}$\nনির্ণেয়মান, $\\frac{1}{2}$."
+     "modelAnswer": ":\n(ক). প্রদত্ত রাশি = cos 74°33’ cos 14°33’ + cos 75°27’ cos 15° 27’\n${= cos74^{\\circ}33^{'}cos14^{\\circ}33^{'} + cos\\left( 90^{\\circ} - 14^{\\circ}33^{'} \\right)cos\\left( 90^{\\circ} - 74^{\\circ}33^{\\circ} \\right) }{= cos74^{\\circ}33^{'}cos14^{\\circ}33^{'} + sin14^{\\circ}33^{'}sin74^{\\circ}33^{'} }{= cos74^{\\circ}33^{'}cos14^{\\circ}33^{'} + sin74^{\\circ}33^{'}sin14^{\\circ}33^{'} }{= cos\\left( 74^{\\circ}33^{'} - 14^{\\circ}33^{'} \\right) = cos60^{\\circ} = \\frac{1}{2}}$\nনির্ণেয় মান, $\\frac{1}{2}$."
     },
     {
      "id": "hsc-hm1-07-cq-0018-kha",
@@ -841,7 +841,7 @@
      "level": "comprehension",
      "marks": 4,
      "difficulty": "unrated",
-     "text": "উদ্দিপক-১ এ যদি cos X = sin Y - cos Z হয় তাহলে প্রমান কর যে $\\angle X + \\angle Y = \\angle Z$",
+     "text": "উদ্দীপক-১ এ যদি cos X = sin Y - cos Z হয় তাহলে প্রমাণ কর যে $\\angle X + \\angle Y = \\angle Z$",
      "modelAnswer": ". এখানে ,XYZত্রিভুজে\nY$= 15^{\\circ}$\n$X + Y + Z = 180^{\\circ}$বা,$X + 15^{\\circ} + Z = 180^{\\circ}$\nবা,$X + Z = 180^{\\circ} - 15^{\\circ}$\nবা,$X + Z = 165^{\\circ}\\ldots\\ldots\\ldots\\ldots(i)$\n$cosX = sinY - cosZ$\nবা,$cosX + cosY = sin15^{\\circ}$\nবা,$2cos\\frac{X + Z}{2}cos\\frac{X - Z}{2} = 2sin\\frac{15^{\\circ}}{2}cos\\frac{15^{\\circ}}{2}$\nবা,$cos\\left( 90^{\\circ} - \\frac{15^{\\circ}}{2} \\right)cos\\frac{X - Z}{2} = 2sin\\frac{15^{\\circ}}{2}cos\\frac{15^{\\circ}}{2}$\nবা,$sin\\frac{15^{\\circ}}{2}cos\\frac{X - Z}{2} = sin\\frac{15^{\\circ}}{2}cos\\frac{15^{\\circ}}{2}$\nবা,$cos\\frac{X - Z}{2} = cos\\frac{15^{\\circ}}{2}$\nবা, $\\frac{X - Z}{2} = \\frac{15^{\\circ}}{2}$\nবা,, $X - Z = 15^{\\circ}\\ldots\\ldots\\ldots\\ldots$(ii)\n(i) ও (ii) নং যোগ করে পাই,\n2Z = 180°\nবা, Z = $\\frac{{180}^{\\circ}}{2}$= 90°\n(i) নং এ Z মান বসিয়ে পাই,\n90° + Z = 165°\nবা, X = 165 - 90°\nবা, X = 75°\nএখন, X + Y = 75° + 15 ° = 90 = Z\n$\\therefore\\angle X + \\angle Y = \\angle Z$(প্রমাণিত)"
     },
     {
@@ -851,7 +851,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "দৃশ্যকল্প ২ অনুসারে $ƒ(2\\pi\\  - \\ 4\\theta)$এর লেখচিত্র অঙ্কন কর। যেখানে $- 2\\pi \\leq \\theta \\leq 2\\pi$",
-     "modelAnswer": "এখানে , ƒ(x) = $\\frac{1}{2}\\sin\\frac{x}{2}$\n$\\begin{matrix} ƒ(2\\pi - 4Ø) & = \\frac{1}{2}sin\\left( \\frac{2\\pi - 4Ø}{2} \\right) \\\\ & = \\frac{1}{2}sin(\\pi - 2Ø) = \\frac{1}{2}sin2Ø \\end{matrix}$\nধরি, $y = f(2\\pi - 4\\theta) = \\frac{1}{2}\\sin{2\\theta}$\n$- 2\\pi \\leq \\theta \\leq 2\\pi$ ব্যবধিতে θ এর বিভিন্ন মানের জন্য $y$-এর সংশি­ষ্ট মান নির্ণয় করি।\n[[img:data/media/hsc-hm1/ch07-image10.png]]\nছক কাগজে $X$-অক্ষ বরাবর ক্ষুদ্রতম বর্গের বাহুর দৈর্ঘ্য $= \\frac{\\pi}{18}$ একক এবং $Y$-অক্ষ বরাবর ক্ষুদ্রতম $20$বর্গের বাহুর দৈর্ঘ্য $= 1$ একক ধরে প্রাপ্ত বিন্দুগুলি স্থাপন করে ক্রমান্বয়ে যোগ যোগ করে লেখচিত্র অঙ্কন করি।\n[[img:data/media/hsc-hm1/ch07-image11.png]]"
+     "modelAnswer": "এখানে , ƒ(x) = $\\frac{1}{2}\\sin\\frac{x}{2}$\n$\\begin{matrix} ƒ(2\\pi - 4Ø) & = \\frac{1}{2}sin\\left( \\frac{2\\pi - 4Ø}{2} \\right) \\\\ & = \\frac{1}{2}sin(\\pi - 2Ø) = \\frac{1}{2}sin2Ø \\end{matrix}$\nধরি, $y = f(2\\pi - 4\\theta) = \\frac{1}{2}\\sin{2\\theta}$\n$- 2\\pi \\leq \\theta \\leq 2\\pi$ ব্যবধিতে θ এর বিভিন্ন মানের জন্য $y$-এর সংশ্লিষ্ট মান নির্ণয় করি।\n[[img:data/media/hsc-hm1/ch07-image10.png]]\nছক কাগজে $X$-অক্ষ বরাবর ক্ষুদ্রতম বর্গের বাহুর দৈর্ঘ্য $= \\frac{\\pi}{18}$ একক এবং $Y$-অক্ষ বরাবর ক্ষুদ্রতম $20$বর্গের বাহুর দৈর্ঘ্য $= 1$ একক ধরে প্রাপ্ত বিন্দুগুলি স্থাপন করে ক্রমান্বয়ে যোগ যোগ করে লেখচিত্র অঙ্কন করি।\n[[img:data/media/hsc-hm1/ch07-image11.png]]"
     }
    ],
    "source": "সিলেট বোর্ড ২০১৭",
@@ -938,7 +938,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "$f(x) + f(y) = p$ এবং $g(x) + g(y) = q$ হলে, প্রমাণ কর যে, $f\\left( \\frac{x - y}{2} \\right) = \\pm \\frac{1}{2}\\sqrt{4 - p^{2} - q^{2}}$",
-     "modelAnswer": "এখানে, $f(x) = \\sin x$\n∴$f(y) = siny$\n${f\\left( \\frac{x - y}{2} \\right) = sin\\left( \\frac{x - y}{2} \\right) }{g(x) = cosx }$∴$g(y) = cosy$\n$f(x) + f(y) = p$বা, $sinx + siny = p$\nবা, $2sin\\frac{x + y}{2}cos\\frac{x - y}{2} = p$\nবা, $4\\sin^{2}\\frac{x + y}{2}\\cos^{2}\\frac{x - y}{2} = p^{2}\\ldots\\ldots\\ldots(i)$\n$g(x) + g(y) = q$বা, $cosx + cosy = q$\nবা, $2cos\\frac{x + y}{2}cos\\frac{x - y}{2} = q$\nবা, $4\\cos^{2}\\frac{x + y}{2}\\cos^{2}\\frac{x - y}{2} = q^{2}\\ldots\\ldots\\ldots\\ldots(ii)$\n$(i)$নং এবং $(ii)$নং যোগ কেও পাই,\n$4\\cos^{2}\\frac{x - y}{2}\\left( \\sin^{2}\\frac{x + y}{2} + \\cos^{2}\\frac{x + y}{2} \\right) = p^{2} + q^{2}$বা, $4\\left( 1 - \\sin^{2}\\frac{x - y}{2} \\right) \\cdot 1 = p^{2} + q^{2}$\nবা, $4 - 4\\sin^{2}\\frac{x - y}{2} = p^{2} + q^{2}$\nবা, $4\\sin^{2}\\frac{x - y}{2} = 4 - p^{2} - q^{2}$\nবা, $\\sin^{2}\\frac{x - y}{2} = \\frac{1}{4}\\left( 4 - p^{2} - q^{2} \\right)$\nবা, $sin\\frac{x - y}{2} = \\pm \\sqrt{\\frac{1}{4}\\left( 4 - p^{2} - q^{2} \\right)}$\nবা, $sin\\frac{x - y}{2} = \\pm \\frac{1}{2}\\sqrt{4 - p^{2} - q^{2}}$\n∴$\\ f\\left( \\frac{x - y}{2} \\right) = \\pm \\frac{1}{2}\\sqrt{4 - p^{2} - q^{2}}$ (প্রমাণিত)"
+     "modelAnswer": "এখানে, $f(x) = \\sin x$\n∴$f(y) = siny$\n${f\\left( \\frac{x - y}{2} \\right) = sin\\left( \\frac{x - y}{2} \\right) }{g(x) = cosx }$∴$g(y) = cosy$\n$f(x) + f(y) = p$বা, $sinx + siny = p$\nবা, $2sin\\frac{x + y}{2}cos\\frac{x - y}{2} = p$\nবা, $4\\sin^{2}\\frac{x + y}{2}\\cos^{2}\\frac{x - y}{2} = p^{2}\\ldots\\ldots\\ldots(i)$\n$g(x) + g(y) = q$বা, $cosx + cosy = q$\nবা, $2cos\\frac{x + y}{2}cos\\frac{x - y}{2} = q$\nবা, $4\\cos^{2}\\frac{x + y}{2}\\cos^{2}\\frac{x - y}{2} = q^{2}\\ldots\\ldots\\ldots\\ldots(ii)$\n$(i)$নং এবং $(ii)$নং যোগ করে পাই,\n$4\\cos^{2}\\frac{x - y}{2}\\left( \\sin^{2}\\frac{x + y}{2} + \\cos^{2}\\frac{x + y}{2} \\right) = p^{2} + q^{2}$বা, $4\\left( 1 - \\sin^{2}\\frac{x - y}{2} \\right) \\cdot 1 = p^{2} + q^{2}$\nবা, $4 - 4\\sin^{2}\\frac{x - y}{2} = p^{2} + q^{2}$\nবা, $4\\sin^{2}\\frac{x - y}{2} = 4 - p^{2} - q^{2}$\nবা, $\\sin^{2}\\frac{x - y}{2} = \\frac{1}{4}\\left( 4 - p^{2} - q^{2} \\right)$\nবা, $sin\\frac{x - y}{2} = \\pm \\sqrt{\\frac{1}{4}\\left( 4 - p^{2} - q^{2} \\right)}$\nবা, $sin\\frac{x - y}{2} = \\pm \\frac{1}{2}\\sqrt{4 - p^{2} - q^{2}}$\n∴$\\ f\\left( \\frac{x - y}{2} \\right) = \\pm \\frac{1}{2}\\sqrt{4 - p^{2} - q^{2}}$ (প্রমাণিত)"
     },
     {
      "id": "hsc-hm1-07-cq-0020-ga",
@@ -946,8 +946,8 @@
      "level": "application",
      "marks": 4,
      "difficulty": "unrated",
-     "text": "$- \\frac{\\pi}{2} \\leq x \\leq \\pi$ ব্যবধিতে $f(2x)$ এর লেখচিত্র অঙ্কন করে এর একটি বৈশিষ্ট লিখ।",
-     "modelAnswer": "এখানে, $f(x) = \\sin x$\n∴$f(2x) = \\sin{2x}$\nধরি, $y = f(2x) = \\sin{2x}$\n$- \\frac{\\pi}{2} \\leq x \\leq \\pi$ ব্যবধিতে $x$ এর বিভিন্ন মানের জন্য $y$ এর সংশি­ষ্ট মান নির্ণয় করি।\n[[img:data/media/hsc-hm1/ch07-image13.png]]\nছক কাগজে $X$-অক্ষ বরাবর ক্ষুদ্রতম বর্গের বাহুর দৈর্ঘ্য $= \\frac{\\pi}{18}$ একক এবং $Y$-অক্ষ বরাবর ক্ষুদ্রতম $20$বর্গের বাহুর দৈর্ঘ্য $= 1$ একক ধরে প্রাপ্ত বিন্দুগুলি স্থাপন করে ক্রমান্বয়ে যোগ যোগ করে লেখচিত্র অঙ্কন করি।\n[[img:data/media/hsc-hm1/ch07-image14.png]]\nলেখচিত্র হতে দেখা যায়, লেখচিত্রটি মুল্বিন্দগামী।"
+     "text": "$- \\frac{\\pi}{2} \\leq x \\leq \\pi$ ব্যবধিতে $f(2x)$ এর লেখচিত্র অঙ্কন করে এর একটি বৈশিষ্ট্য লিখ।",
+     "modelAnswer": "এখানে, $f(x) = \\sin x$\n∴$f(2x) = \\sin{2x}$\nধরি, $y = f(2x) = \\sin{2x}$\n$- \\frac{\\pi}{2} \\leq x \\leq \\pi$ ব্যবধিতে $x$ এর বিভিন্ন মানের জন্য $y$ এর সংশ্লিষ্ট মান নির্ণয় করি।\n[[img:data/media/hsc-hm1/ch07-image13.png]]\nছক কাগজে $X$-অক্ষ বরাবর ক্ষুদ্রতম বর্গের বাহুর দৈর্ঘ্য $= \\frac{\\pi}{18}$ একক এবং $Y$-অক্ষ বরাবর ক্ষুদ্রতম $20$বর্গের বাহুর দৈর্ঘ্য $= 1$ একক ধরে প্রাপ্ত বিন্দুগুলি স্থাপন করে ক্রমান্বয়ে যোগ যোগ করে লেখচিত্র অঙ্কন করি।\n[[img:data/media/hsc-hm1/ch07-image14.png]]\nলেখচিত্র হতে দেখা যায়, লেখচিত্রটি মূলবিন্দুগামী।"
     }
    ],
    "source": "দিনাজপুর বোর্ড ২০১৭",
@@ -965,7 +965,7 @@
    "difficultySource": null,
    "marks": 10,
    "stimulus": {
-    "text": "চিত্রটি লক্ষ কর এবং নিচের প্রশ্নগুলর উত্তর দাও:",
+    "text": "চিত্রটি লক্ষ কর এবং নিচের প্রশ্নগুলোর উত্তর দাও:",
     "images": [
      "data/media/hsc-hm1/ch07-image15.png"
     ]
@@ -1081,7 +1081,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "$P = 20{^\\circ},Q = 50{^\\circ},\\ R = 10{^\\circ}$ হলে দেখাও যে, $S = \\sqrt{3}$.",
-     "modelAnswer": "দেওয়া আছে, $S = \\tan P\\cot Q\\cot R$\nএখানে, $P = 20{^\\circ},Q = 50{^\\circ},\\ R = 10{^\\circ}$\nবাম্পক্ষ $= S$\n${= \\tan{{Pcot}{{Qcot}R}} }{= \\tan{20^{\\circ}\\cot{50^{\\circ}\\cot 10^{\\circ}}} }{= \\tan{20^{\\circ}\\cot{\\left( 90^{\\circ} - 40^{\\circ} \\right)\\cot\\left( 90^{\\circ} - 80^{\\circ} \\right)}} }{= \\tan{20^{\\circ}\\tan{40^{\\circ}\\tan 80^{\\circ}}} }{= \\tan{20^{\\circ}\\tan{\\left( 60^{\\circ} - 20^{\\circ} \\right)\\tan\\left( 60^{\\circ} + 20^{\\circ} \\right)}} }{= \\tan{20^{\\circ}\\frac{\\tan 60^{\\circ} - \\tan 20^{\\circ}}{1 + \\tan{60^{\\circ}\\tan 20^{\\circ}}}} \\cdot \\frac{\\tan 60^{\\circ} + \\tan 20^{\\circ}}{1 - \\tan{60^{\\circ}\\tan 20^{\\circ}}} }{= \\tan{20^{\\circ}\\frac{\\sqrt{3} - \\tan 20^{\\circ}}{1 + \\sqrt{3}\\tan 20^{\\circ}}} \\cdot \\frac{\\sqrt{3} + \\tan 20^{\\circ}}{1 - \\sqrt{3}\\tan 20^{\\circ}} }{= \\tan{20^{\\circ}\\frac{3 - \\tan^{2}20^{\\circ}}{1 - 3\\tan^{2}20^{\\circ}}} }{= \\frac{3\\tan 20^{\\circ} - \\tan^{3}20^{\\circ}}{1 - 3\\tan^{2}20^{\\circ}} = \\tan 3 \\cdot 20^{\\circ} = \\tan 60^{\\circ}}$\n$= \\sqrt{3} =$ডানপক্ষ\n∴$S = \\sqrt{3}$ (দেখানো হলো)"
+     "modelAnswer": "দেওয়া আছে, $S = \\tan P\\cot Q\\cot R$\nএখানে, $P = 20{^\\circ},Q = 50{^\\circ},\\ R = 10{^\\circ}$\nবামপক্ষ $= S$\n${= \\tan{{Pcot}{{Qcot}R}} }{= \\tan{20^{\\circ}\\cot{50^{\\circ}\\cot 10^{\\circ}}} }{= \\tan{20^{\\circ}\\cot{\\left( 90^{\\circ} - 40^{\\circ} \\right)\\cot\\left( 90^{\\circ} - 80^{\\circ} \\right)}} }{= \\tan{20^{\\circ}\\tan{40^{\\circ}\\tan 80^{\\circ}}} }{= \\tan{20^{\\circ}\\tan{\\left( 60^{\\circ} - 20^{\\circ} \\right)\\tan\\left( 60^{\\circ} + 20^{\\circ} \\right)}} }{= \\tan{20^{\\circ}\\frac{\\tan 60^{\\circ} - \\tan 20^{\\circ}}{1 + \\tan{60^{\\circ}\\tan 20^{\\circ}}}} \\cdot \\frac{\\tan 60^{\\circ} + \\tan 20^{\\circ}}{1 - \\tan{60^{\\circ}\\tan 20^{\\circ}}} }{= \\tan{20^{\\circ}\\frac{\\sqrt{3} - \\tan 20^{\\circ}}{1 + \\sqrt{3}\\tan 20^{\\circ}}} \\cdot \\frac{\\sqrt{3} + \\tan 20^{\\circ}}{1 - \\sqrt{3}\\tan 20^{\\circ}} }{= \\tan{20^{\\circ}\\frac{3 - \\tan^{2}20^{\\circ}}{1 - 3\\tan^{2}20^{\\circ}}} }{= \\frac{3\\tan 20^{\\circ} - \\tan^{3}20^{\\circ}}{1 - 3\\tan^{2}20^{\\circ}} = \\tan 3 \\cdot 20^{\\circ} = \\tan 60^{\\circ}}$\n$= \\sqrt{3} =$ডানপক্ষ\n∴$S = \\sqrt{3}$ (দেখানো হলো)"
     },
     {
      "id": "hsc-hm1-07-cq-0023-ga",
@@ -1367,7 +1367,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "$b:c$ নির্ণয় কর।",
-     "modelAnswer": "দেওয়া আছে, $ABC$ ত্রিভুজে $\\angle A = 45{^\\circ},\\ \\angle B = 75{^\\circ}$\n(ক) হতে প্রাপ্ত, $\\angle C = 60^{\\circ}$\nআমারা জানি, $\\frac{b}{sinB} = \\frac{c}{sinC}$\nবা, $\\frac{b}{c} = \\frac{sinB}{sinC}$\nবা, $\\frac{b}{c} = \\frac{sin75^{\\circ}}{sin60^{\\circ}}$\nবা, $\\frac{b}{c} = \\frac{\\frac{\\sqrt{3} + 1}{2\\sqrt{2}}}{\\frac{\\sqrt{3}}{2}}$\n${\\frac{b}{c} = \\frac{\\sqrt{3} + 1}{2\\sqrt{2}} \\times \\frac{2}{\\sqrt{3}} = \\frac{\\sqrt{3} + 1}{\\sqrt{6}} }{\\therefore b:c = (\\sqrt{3} + 1):\\sqrt{6}}$"
+     "modelAnswer": "দেওয়া আছে, $ABC$ ত্রিভুজে $\\angle A = 45{^\\circ},\\ \\angle B = 75{^\\circ}$\n(ক) হতে প্রাপ্ত, $\\angle C = 60^{\\circ}$\nআমরা জানি, $\\frac{b}{sinB} = \\frac{c}{sinC}$\nবা, $\\frac{b}{c} = \\frac{sinB}{sinC}$\nবা, $\\frac{b}{c} = \\frac{sin75^{\\circ}}{sin60^{\\circ}}$\nবা, $\\frac{b}{c} = \\frac{\\frac{\\sqrt{3} + 1}{2\\sqrt{2}}}{\\frac{\\sqrt{3}}{2}}$\n${\\frac{b}{c} = \\frac{\\sqrt{3} + 1}{2\\sqrt{2}} \\times \\frac{2}{\\sqrt{3}} = \\frac{\\sqrt{3} + 1}{\\sqrt{6}} }{\\therefore b:c = (\\sqrt{3} + 1):\\sqrt{6}}$"
     },
     {
      "id": "hsc-hm1-07-cq-0029-ga",
@@ -1405,7 +1405,7 @@
      "marks": 2,
      "difficulty": "unrated",
      "text": "দুইটি কোণের যোগফলের সাইন ও কোসাইনের সূত্র লিখ।",
-     "modelAnswer": "দুইটি কোণের যোগফলের সাইন ও কোসাইনের সুত্র হলো $A$ ও $B$ কোণদ্বয় ধনাতক ও সূক্ষ্মকোণ এবং $(A + B) < 90{^\\circ}$ হলে,\n$\\sin{(A + B)} = \\sin A\\cos B + \\cos A\\sin B$\nএবং $\\cos{(A + B)} = \\cos A\\cos B - \\sin A\\sin B$"
+     "modelAnswer": "দুইটি কোণের যোগফলের সাইন ও কোসাইনের সূত্র হলো $A$ ও $B$ কোণদ্বয় ধনাত্মক ও সূক্ষ্মকোণ এবং $(A + B) < 90{^\\circ}$ হলে,\n$\\sin{(A + B)} = \\sin A\\cos B + \\cos A\\sin B$\nএবং $\\cos{(A + B)} = \\cos A\\cos B - \\sin A\\sin B$"
     },
     {
      "id": "hsc-hm1-07-cq-0030-kha",
@@ -1519,7 +1519,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "প্রমাণ কর যে $\\sin^{2}(\\theta + \\alpha) + \\sin^{2}\\alpha + \\sin^{2}(\\theta - \\alpha) = \\frac{3}{2}$",
-     "modelAnswer": "উদ্দিপকের চিত্র হতে পাই, $\\theta + \\frac{2\\pi}{3}$\nবা, $\\theta = \\pi - \\frac{2\\pi}{3}$\nবা, $\\theta = \\frac{3\\pi - 2\\pi}{3} = \\frac{\\pi}{3}$\n$\\therefore\\theta = \\frac{5}{3}\\pi$বা, $60^{\\circ}.$\nবামপক্ষ $= \\sin^{2}(\\theta + \\alpha) + \\sin^{2}\\alpha + \\sin^{2}(\\theta - \\alpha)$\n${= \\sin^{2}\\left( 60^{\\circ} + \\alpha \\right) + \\sin^{2}\\alpha + \\sin^{2}\\left( 60^{\\circ} - \\alpha \\right) }{= \\frac{1}{2}\\left\\{ 2\\sin^{2}\\left( 60^{\\circ} + \\alpha \\right) + 2\\sin^{2}\\alpha + 2\\sin^{2}\\left( 60^{\\circ} - \\alpha \\right) \\right\\}}{= \\frac{1}{2}\\left\\{ 1 - cos2\\left( 60^{\\circ} + \\alpha \\right) + 1 - cos2\\alpha + 1 - cos2\\left( 60^{\\circ} - \\alpha \\right) \\right\\}}{= \\frac{1}{2}(3 - cos2\\alpha) - \\frac{1}{2}\\left\\{ cos\\left( 120^{\\circ} + 2\\alpha \\right) + cos\\left( 120^{\\circ} - 2\\alpha \\right) \\right\\}}{= \\frac{3}{2} - \\frac{1}{2}cos2\\alpha - \\frac{1}{2} \\cdot 2cos120^{\\circ} \\cdot cos2\\alpha}{= \\frac{3}{2} - \\frac{1}{2}cos2\\alpha - \\frac{1}{2} \\cdot 2 \\cdot \\left( - \\frac{1}{2} \\right) \\cdot cos2\\alpha}$\n$= \\frac{3}{2} - \\frac{1}{2}cos2\\alpha + \\frac{1}{2}cos2\\alpha = \\frac{3}{2} =$ডানপক্ষ\n$\\therefore\\sin^{2}(\\theta + \\alpha) + \\sin^{2}\\alpha + \\sin^{2}(\\theta - \\alpha) = \\frac{3}{2}$\n(প্রমাণিত)"
+     "modelAnswer": "উদ্দীপকের চিত্র হতে পাই, $\\theta + \\frac{2\\pi}{3}$\nবা, $\\theta = \\pi - \\frac{2\\pi}{3}$\nবা, $\\theta = \\frac{3\\pi - 2\\pi}{3} = \\frac{\\pi}{3}$\n$\\therefore\\theta = \\frac{5}{3}\\pi$বা, $60^{\\circ}.$\nবামপক্ষ $= \\sin^{2}(\\theta + \\alpha) + \\sin^{2}\\alpha + \\sin^{2}(\\theta - \\alpha)$\n${= \\sin^{2}\\left( 60^{\\circ} + \\alpha \\right) + \\sin^{2}\\alpha + \\sin^{2}\\left( 60^{\\circ} - \\alpha \\right) }{= \\frac{1}{2}\\left\\{ 2\\sin^{2}\\left( 60^{\\circ} + \\alpha \\right) + 2\\sin^{2}\\alpha + 2\\sin^{2}\\left( 60^{\\circ} - \\alpha \\right) \\right\\}}{= \\frac{1}{2}\\left\\{ 1 - cos2\\left( 60^{\\circ} + \\alpha \\right) + 1 - cos2\\alpha + 1 - cos2\\left( 60^{\\circ} - \\alpha \\right) \\right\\}}{= \\frac{1}{2}(3 - cos2\\alpha) - \\frac{1}{2}\\left\\{ cos\\left( 120^{\\circ} + 2\\alpha \\right) + cos\\left( 120^{\\circ} - 2\\alpha \\right) \\right\\}}{= \\frac{3}{2} - \\frac{1}{2}cos2\\alpha - \\frac{1}{2} \\cdot 2cos120^{\\circ} \\cdot cos2\\alpha}{= \\frac{3}{2} - \\frac{1}{2}cos2\\alpha - \\frac{1}{2} \\cdot 2 \\cdot \\left( - \\frac{1}{2} \\right) \\cdot cos2\\alpha}$\n$= \\frac{3}{2} - \\frac{1}{2}cos2\\alpha + \\frac{1}{2}cos2\\alpha = \\frac{3}{2} =$ডানপক্ষ\n$\\therefore\\sin^{2}(\\theta + \\alpha) + \\sin^{2}\\alpha + \\sin^{2}(\\theta - \\alpha) = \\frac{3}{2}$\n(প্রমাণিত)"
     }
    ],
    "source": "অতিরিক্ত প্রশ্ন",
@@ -1693,7 +1693,7 @@
      "marks": 2,
      "difficulty": "unrated",
      "text": "$tan\\ \\theta + sec\\ \\theta = \\frac{x}{y}$হলে দেখাও যে, $sin\\ \\theta = \\frac{x^{2} - y^{2}}{x^{2}{+ y}^{2}}$",
-     "modelAnswer": "দেওয়াআছে, $tan\\theta + sec\\theta = \\frac{x}{y}$\nবা, $\\frac{\\sin\\theta}{\\cos\\theta} + \\frac{1}{\\cos\\theta} = \\frac{x}{y}$\nবা, $\\frac{\\sin\\theta + 1}{\\cos\\theta} = \\frac{x}{y}$\nবা, $\\frac{(\\sin\\theta + 1)^{2}}{\\cos^{2}\\theta} = \\frac{x^{2}}{y^{2}}$\nবা, $\\frac{(\\sin\\theta + 1)^{2}}{1 - \\sin^{2}\\theta} = \\frac{x^{2}}{y^{2}}$\nবা, $\\frac{\\sin\\theta + 1}{1 - \\sin\\theta} = \\frac{x^{2}}{y^{2}}$\nবা, $\\frac{\\sin\\theta + 1 - 1 + \\sin\\theta}{\\sin\\theta + 1 + 1 - \\sin\\theta} = \\frac{x^{2} - y^{2}}{x^{2} + y^{2}}$\nবা, $\\frac{2\\sin\\theta}{2} = \\frac{x^{2} - y^{2}}{x^{2} + y^{2}}$\nবা, $\\sin\\theta = \\frac{x^{2} - y^{2}}{x^{2} + y^{2}}$\n$\\therefore\\ sin\\theta = \\frac{x^{2} - y^{2}}{x^{2} + y^{2}}$(দেখানো হলো)"
+     "modelAnswer": "দেওয়া আছে, $tan\\theta + sec\\theta = \\frac{x}{y}$\nবা, $\\frac{\\sin\\theta}{\\cos\\theta} + \\frac{1}{\\cos\\theta} = \\frac{x}{y}$\nবা, $\\frac{\\sin\\theta + 1}{\\cos\\theta} = \\frac{x}{y}$\nবা, $\\frac{(\\sin\\theta + 1)^{2}}{\\cos^{2}\\theta} = \\frac{x^{2}}{y^{2}}$\nবা, $\\frac{(\\sin\\theta + 1)^{2}}{1 - \\sin^{2}\\theta} = \\frac{x^{2}}{y^{2}}$\nবা, $\\frac{\\sin\\theta + 1}{1 - \\sin\\theta} = \\frac{x^{2}}{y^{2}}$\nবা, $\\frac{\\sin\\theta + 1 - 1 + \\sin\\theta}{\\sin\\theta + 1 + 1 - \\sin\\theta} = \\frac{x^{2} - y^{2}}{x^{2} + y^{2}}$\nবা, $\\frac{2\\sin\\theta}{2} = \\frac{x^{2} - y^{2}}{x^{2} + y^{2}}$\nবা, $\\sin\\theta = \\frac{x^{2} - y^{2}}{x^{2} + y^{2}}$\n$\\therefore\\ sin\\theta = \\frac{x^{2} - y^{2}}{x^{2} + y^{2}}$(দেখানো হলো)"
     },
     {
      "id": "hsc-hm1-07-cq-0036-kha",
@@ -1729,7 +1729,7 @@
    "difficultySource": null,
    "marks": 10,
    "stimulus": {
-    "text": "নিচের চিত্রে,$ABC$ একটিত্রিভুজ।",
+    "text": "নিচের চিত্রে,$ABC$ একটি ত্রিভুজ।",
     "images": [
      "data/media/hsc-hm1/ch07-image24.png"
     ]
@@ -1741,7 +1741,7 @@
      "level": "knowledge",
      "marks": 2,
      "difficulty": "unrated",
-     "text": "ত্রিভুজের বাহু তিনটি $a = 3$একক, $b = 5$একক $c = 7$একক হলে, এর পরিব্যাসার্ধ নিনয় কর।",
+     "text": "ত্রিভুজের বাহু তিনটি $a = 3$একক, $b = 5$একক $c = 7$একক হলে, এর পরিব্যাসার্ধ নির্ণয় কর।",
      "modelAnswer": "এখানে ত্রিভুজের বাহু তিনটি, $a = 3$একক, $b = 5$একক এবং\n$c = 7$একক\n$\\therefore$ ত্রিভুজের অর্ধপরিসীমা, $S = \\frac{3 + 5 + 7}{2}$একক$= 7.5$একক\n$\\therefore$ ত্রিভুজের ক্ষেত্রফল, $A = \\sqrt{s(s - a)(s - b)(s - c)}$একক\n$= \\sqrt{7.5\\ (7.5 - 3)(7.5 - 5)(7.5 - 7)}\\ \"$\n$= \\sqrt{7.5 \\times 4.5 \\times 2.5 \\times 0.5}\"$\n$= 6.5$ বর্গ একক\n$\\therefore$ ত্রিভুজের পরিব্যাসার্ধ, $R = \\frac{abc}{4A} = \\frac{3 \\times 5 \\times 7}{4 \\times 6.5} = 4.04$বর্গ একক।"
     },
     {
@@ -1800,7 +1800,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "বর্গ সে.মি. এ ${AD}^{2}$এর প্রকৃত মান নির্ণয় কর।",
-     "modelAnswer": "$\\mathbf{ADC}$ত্রিভুজে কোসাইন সুত্র প্রয়োগ করে পাই,\n${AD}^{2} = {AC}^{2} + {CD}^{2} - 2AC.\\ \\ CD\\ cos\\ x{^\\circ}$\n$= \\left( 5^{2} + 2^{2} - 2 \\times 5 \\times 2 \\times \\frac{3}{5} \\right)$ বর্গ সে.মি.\n$= (25 + 4 - 12)$বর্গ সে.মি.\n$= 17$ বর্গ সে.মি.\nঅতএব ${AD}^{2}$এর প্রকৃত মান $17$বর্গ সে.মি. ।"
+     "modelAnswer": "$\\mathbf{ADC}$ত্রিভুজে কোসাইন সূত্র প্রয়োগ করে পাই,\n${AD}^{2} = {AC}^{2} + {CD}^{2} - 2AC.\\ \\ CD\\ cos\\ x{^\\circ}$\n$= \\left( 5^{2} + 2^{2} - 2 \\times 5 \\times 2 \\times \\frac{3}{5} \\right)$ বর্গ সে.মি.\n$= (25 + 4 - 12)$বর্গ সে.মি.\n$= 17$ বর্গ সে.মি.\nঅতএব ${AD}^{2}$এর প্রকৃত মান $17$বর্গ সে.মি. ।"
     },
     {
      "id": "hsc-hm1-07-cq-0038-ga",
@@ -1809,7 +1809,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "বর্গ সে.মি. এ $ABCD$চতুর্ভুজের ক্ষেত্রফল নির্ণয় কর।",
-     "modelAnswer": "$\\mathbf{ABCD}$চতুর্ভতৎ ক্ষেত্রের ক্ষেত্রফল $= ABC$ত্রিভুজ ক্ষেত্রের ক্ষেত্রফল$+ ACD$ত্রিভুজক্ষেত্রের ক্ষেত্রফল ।\n$= \\frac{1}{2}(AB \\times BC) + \\frac{1}{2}(AC \\times CDsinx{^\\circ})$\n$= \\{\\frac{1}{2}(4 \\times 3) + \\frac{1}{2}\\left( 5 \\times 2 \\times \\frac{4}{5} \\right)\\}$ বর্গ সেমি\n$= (6 + 4)$বর্গ সেমি\n$= 10$ বর্গ সেমি\nঅতএব, $ABCD$ চতুর্ভুজ ক্ষেত্রের ক্ষেত্রফল $10$ বর্গ সেমি।"
+     "modelAnswer": "$\\mathbf{ABCD}$চতুর্ভুজ ক্ষেত্রের ক্ষেত্রফল $= ABC$ত্রিভুজ ক্ষেত্রের ক্ষেত্রফল$+ ACD$ত্রিভুজক্ষেত্রের ক্ষেত্রফল ।\n$= \\frac{1}{2}(AB \\times BC) + \\frac{1}{2}(AC \\times CDsinx{^\\circ})$\n$= \\{\\frac{1}{2}(4 \\times 3) + \\frac{1}{2}\\left( 5 \\times 2 \\times \\frac{4}{5} \\right)\\}$ বর্গ সেমি\n$= (6 + 4)$বর্গ সেমি\n$= 10$ বর্গ সেমি\nঅতএব, $ABCD$ চতুর্ভুজ ক্ষেত্রের ক্ষেত্রফল $10$ বর্গ সেমি।"
     }
    ],
    "source": "অতিরিক্ত প্রশ্ন",
@@ -1849,7 +1849,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "চিত্রের ছায়াঘেরা অংশের ক্ষেত্রফল নির্ণয় কর।",
-     "modelAnswer": "[[img:data/media/hsc-hm1/ch07-image26.png]]\n$\\Delta ODE$-এর শীর্ষবিন্দু $D$হতে $OE$এর উপর $DF$লম্ব অঙ্কন করি।\nএখন, $ODF$সমকোণী ত্রিভুজে, $sin\\ 30{^\\circ} = \\frac{DF}{OD} = \\frac{DF}{7}$\nবা, $\\frac{1}{2} = \\frac{DF}{7}$\n$\\therefore\\ DF = \\frac{7}{2} = 3.5$ সেমি\nআবার, ${OF}^{2} = {OD}^{2} - {DF}^{2}$\n$= (7)^{2} - (3.5)^{2}$\n$= 36.75$\n$\\therefore\\ OF = \\sqrt{36.75} = 6.06$ সেমি\nআবার, $DEF$ সমকোণী ত্রিভুজে,\n${EF}^{2} = {DE}^{2} - {DF}^{2} = (14)^{2} - (3.5)^{2} = 183.75$\n$\\therefore\\ EF = \\sqrt{183.75} = 13.56$ সেমি\n$\\therefore\\ OE = OF + EF = 6.06 + 13.56 = 19.92$ সেমি\n$\\therefore\\ \\Delta ODE$এর ক্ষেত্রফল $= \\frac{1}{2} \\times OE \\times DF$ বর্গ একক\n$= \\frac{1}{2} \\times 19.62 \\times 3.5$ বগ সেমি\n$= 34.335$ বর্গ সেমি\nআবার, বৃত্তকলা $ODF$এর ক্ষেত্রফল $= \\frac{\\theta}{360} \\times \\pi \\times {OD}^{2}$বর্গ সেমি\n$= \\frac{30}{360} \\times 3.1416 \\times 7^{2}$বর্গ সেমি\n$= 12.828$ বর্গ সেমি\n$\\therefore$ ছায়াঘেরা অংশের ক্ষেত্রফল\n$= \\Delta ODE$এর ক্ষেত্রফল$-$বৃত্তকলা $ODF$ এর ক্ষেত্রফল\n$= (34.335 - 12.828)$ বর্গ সেমি\n$= 21.507$ বর্গ সেমি (প্রায়)\nনির্ণেয় ছায়াঘেরা অংশের ক্ষেত্রফল $21.507$ বর্গ সেমি (প্রায়)"
+     "modelAnswer": "[[img:data/media/hsc-hm1/ch07-image26.png]]\n$\\Delta ODE$-এর শীর্ষবিন্দু $D$হতে $OE$এর উপর $DF$লম্ব অঙ্কন করি।\nএখন, $ODF$সমকোণী ত্রিভুজে, $sin\\ 30{^\\circ} = \\frac{DF}{OD} = \\frac{DF}{7}$\nবা, $\\frac{1}{2} = \\frac{DF}{7}$\n$\\therefore\\ DF = \\frac{7}{2} = 3.5$ সেমি\nআবার, ${OF}^{2} = {OD}^{2} - {DF}^{2}$\n$= (7)^{2} - (3.5)^{2}$\n$= 36.75$\n$\\therefore\\ OF = \\sqrt{36.75} = 6.06$ সেমি\nআবার, $DEF$ সমকোণী ত্রিভুজে,\n${EF}^{2} = {DE}^{2} - {DF}^{2} = (14)^{2} - (3.5)^{2} = 183.75$\n$\\therefore\\ EF = \\sqrt{183.75} = 13.56$ সেমি\n$\\therefore\\ OE = OF + EF = 6.06 + 13.56 = 19.92$ সেমি\n$\\therefore\\ \\Delta ODE$এর ক্ষেত্রফল $= \\frac{1}{2} \\times OE \\times DF$ বর্গ একক\n$= \\frac{1}{2} \\times 19.62 \\times 3.5$ বর্গ সেমি\n$= 34.335$ বর্গ সেমি\nআবার, বৃত্তকলা $ODF$এর ক্ষেত্রফল $= \\frac{\\theta}{360} \\times \\pi \\times {OD}^{2}$বর্গ সেমি\n$= \\frac{30}{360} \\times 3.1416 \\times 7^{2}$বর্গ সেমি\n$= 12.828$ বর্গ সেমি\n$\\therefore$ ছায়াঘেরা অংশের ক্ষেত্রফল\n$= \\Delta ODE$এর ক্ষেত্রফল$-$বৃত্তকলা $ODF$ এর ক্ষেত্রফল\n$= (34.335 - 12.828)$ বর্গ সেমি\n$= 21.507$ বর্গ সেমি (প্রায়)\nনির্ণেয় ছায়াঘেরা অংশের ক্ষেত্রফল $21.507$ বর্গ সেমি (প্রায়)"
     },
     {
      "id": "hsc-hm1-07-cq-0039-ga",
@@ -1858,7 +1858,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "চিত্রের সাহায্যে প্রমাণ কর যে,\n${cos\\ }^{2}\\alpha + \\cos^{2}\\beta + \\cos^{2}\\lambda - 2cos\\alpha\\ cos\\beta\\ cos\\lambda = 1.$",
-     "modelAnswer": "চিত্রে্$\\alpha,\\beta,\\lambda$ হলো $ABC$ত্রিভুজের বহিঃস্থ কোণ।\nঅতএব, $\\alpha + \\beta + \\lambda = 2\\pi$\n$\\therefore\\ \\alpha + \\beta = 2\\pi - \\lambda$\nবামপক্ষ$= \\cos^{2}\\alpha + \\cos^{2}\\beta + \\cos^{2}\\lambda - 2cos\\alpha cos\\beta cos\\lambda$\n${= \\frac{1}{2}(1 + cos2\\alpha + 1 + cos2\\beta) + \\cos^{2}\\lambda - 2cos\\alpha cos\\beta cos\\lambda }{= 1 + \\frac{1}{2} \\cdot 2cos(\\alpha + \\beta)cos(\\alpha - \\beta) + \\cos^{2}\\lambda - 2cos\\alpha cos\\beta cos\\lambda }{= 1 + cos(2\\pi - \\lambda)cos(\\alpha - \\beta) + \\cos^{2}\\lambda - 2cos\\alpha cos\\beta cos\\lambda }{= 1 + cos\\lambda cos(\\alpha - \\beta) + \\cos^{2}\\delta - 2cos\\alpha cos\\beta cos\\lambda }{= 1 + cos\\lambda\\{ cos(\\alpha - \\beta) + cos\\lambda\\} - 2cos\\alpha cos\\beta cos\\lambda }{= 1 + cos\\lambda\\lbrack cos(\\alpha - \\beta) + cos\\{ 2\\pi - (\\alpha + \\beta)\\}\\rbrack - 2cos\\alpha cos\\beta cos\\lambda }{= 1 + cos\\lambda\\{ cos(\\alpha - \\beta) + cos(\\alpha + \\beta)\\} - 2cos\\alpha cos\\beta cos\\lambda }{= 1 + cos\\lambda.2cos\\alpha cos\\beta - 2cos\\alpha cos\\beta cos\\lambda}$\n$= 1 =$ডানপক্ষ\n$\\therefore\\ {cos\\ }^{2}\\alpha + \\cos^{2}\\beta + \\cos^{2}\\lambda - 2cos\\alpha\\ cos\\beta\\ cos\\lambda = 1.$\n(প্রমাণিত)"
+     "modelAnswer": "চিত্রে$\\alpha,\\beta,\\lambda$ হলো $ABC$ত্রিভুজের বহিঃস্থ কোণ।\nঅতএব, $\\alpha + \\beta + \\lambda = 2\\pi$\n$\\therefore\\ \\alpha + \\beta = 2\\pi - \\lambda$\nবামপক্ষ$= \\cos^{2}\\alpha + \\cos^{2}\\beta + \\cos^{2}\\lambda - 2cos\\alpha cos\\beta cos\\lambda$\n${= \\frac{1}{2}(1 + cos2\\alpha + 1 + cos2\\beta) + \\cos^{2}\\lambda - 2cos\\alpha cos\\beta cos\\lambda }{= 1 + \\frac{1}{2} \\cdot 2cos(\\alpha + \\beta)cos(\\alpha - \\beta) + \\cos^{2}\\lambda - 2cos\\alpha cos\\beta cos\\lambda }{= 1 + cos(2\\pi - \\lambda)cos(\\alpha - \\beta) + \\cos^{2}\\lambda - 2cos\\alpha cos\\beta cos\\lambda }{= 1 + cos\\lambda cos(\\alpha - \\beta) + \\cos^{2}\\delta - 2cos\\alpha cos\\beta cos\\lambda }{= 1 + cos\\lambda\\{ cos(\\alpha - \\beta) + cos\\lambda\\} - 2cos\\alpha cos\\beta cos\\lambda }{= 1 + cos\\lambda\\lbrack cos(\\alpha - \\beta) + cos\\{ 2\\pi - (\\alpha + \\beta)\\}\\rbrack - 2cos\\alpha cos\\beta cos\\lambda }{= 1 + cos\\lambda\\{ cos(\\alpha - \\beta) + cos(\\alpha + \\beta)\\} - 2cos\\alpha cos\\beta cos\\lambda }{= 1 + cos\\lambda.2cos\\alpha cos\\beta - 2cos\\alpha cos\\beta cos\\lambda}$\n$= 1 =$ডানপক্ষ\n$\\therefore\\ {cos\\ }^{2}\\alpha + \\cos^{2}\\beta + \\cos^{2}\\lambda - 2cos\\alpha\\ cos\\beta\\ cos\\lambda = 1.$\n(প্রমাণিত)"
     }
    ],
    "source": "অতিরিক্ত প্রশ্ন",
@@ -1895,7 +1895,7 @@
      "level": "comprehension",
      "marks": 4,
      "difficulty": "unrated",
-     "text": "উদ্দিপকের সাহায্যে দেখাও যে, $cos\\ A = \\frac{b^{2} + c^{2} - a^{2}}{2bc}.$",
+     "text": "উদ্দীপকের সাহায্যে দেখাও যে, $cos\\ A = \\frac{b^{2} + c^{2} - a^{2}}{2bc}.$",
      "modelAnswer": "এখানে, $a = bcosC + ccosB\\ldots\\ldots(1)$\nআমরা জানি, $b = c\\ cos\\ A + a\\ cos\\ C$\nবা, $a\\ cos\\ C = b - c\\ cos\\ A$\n$\\therefore cosC = \\frac{1}{a}(b - cosA)\\ldots..(2)$\nএবং$c = acosB + bcosA$\nবা, $acos\\beta = c - bcosA$\nবা, $cosB = \\frac{1}{a}(c - bcosA)\\ldots...(3)$\n$(2)$নং ও $(3)$নং এর সাহায্যে $(1)$নং হতে পাই,\n$a = b.\\frac{1}{a}(b - c\\ cosA) + c \\cdot \\frac{1}{a}(c - b\\ cosA)$বা, $a^{2} = b(b - c\\ cosA) + c(c - b\\ cosA)$\nবা, $a^{2} = b^{2} - bc\\ cosA + c^{2} - bc\\ cosA$\nবা, $a^{2} = b^{2} + c^{2} - 2bc\\ cosA$\nবা, $2bc\\ cosA = b^{2} + c^{2} - a^{2}$\n$\\therefore\\ cos\\ A = \\frac{b^{2} + c^{2} - a^{2}}{2bc}$. (দেখানো হলো)"
     },
     {
@@ -1951,8 +1951,8 @@
      "level": "application",
      "marks": 4,
      "difficulty": "unrated",
-     "text": "সমাধান কর : $10\\cos^{4}\\theta - 10\\cos^{2}\\theta + 1 = 0.$\n$(0 < \\theta < \\frac{\\pi}{2})\\theta$ এর মান $2$দশমিক স্থান পর্যন্–।",
-     "modelAnswer": "এখানে, $10\\cos^{4}\\theta - 10\\cos^{2}\\theta + 1 = 0$\nসমীকরণটিকে দ্বিঘাত সমিকরণ বিবেচনা করে পাই,\n$\\cos^{2}\\theta = \\frac{10 \\pm \\sqrt{(10)^{2} - 4 \\times 10 \\times 1}}{2 \\times 10}$\n$= \\frac{10 \\pm \\sqrt{100 - 40}}{20}$\n$= \\frac{10 \\pm \\sqrt{60}}{20}$\n$\\therefore\\cos^{2}\\theta = \\frac{10 + \\sqrt{60}}{20}$\nবা, $cos\\theta = 0.942$\nবা, $\\theta = {19.62}^{\\circ}$\nঅথবা, $\\cos^{2}\\theta = \\frac{10 - \\sqrt{60}}{20}$\nবা,$cos\\theta = 0.336$\nবা, $\\theta = {70.38}^{\\circ}$\nনির্ণেয় সমাধান : $\\theta = {19.62}^{\\circ}$, $\\theta = {70.38}^{\\circ}$"
+     "text": "সমাধান কর : $10\\cos^{4}\\theta - 10\\cos^{2}\\theta + 1 = 0.$\n$(0 < \\theta < \\frac{\\pi}{2})\\theta$ এর মান $2$দশমিক স্থান পর্যন্ত।",
+     "modelAnswer": "এখানে, $10\\cos^{4}\\theta - 10\\cos^{2}\\theta + 1 = 0$\nসমীকরণটিকে দ্বিঘাত সমীকরণ বিবেচনা করে পাই,\n$\\cos^{2}\\theta = \\frac{10 \\pm \\sqrt{(10)^{2} - 4 \\times 10 \\times 1}}{2 \\times 10}$\n$= \\frac{10 \\pm \\sqrt{100 - 40}}{20}$\n$= \\frac{10 \\pm \\sqrt{60}}{20}$\n$\\therefore\\cos^{2}\\theta = \\frac{10 + \\sqrt{60}}{20}$\nবা, $cos\\theta = 0.942$\nবা, $\\theta = {19.62}^{\\circ}$\nঅথবা, $\\cos^{2}\\theta = \\frac{10 - \\sqrt{60}}{20}$\nবা,$cos\\theta = 0.336$\nবা, $\\theta = {70.38}^{\\circ}$\nনির্ণেয় সমাধান : $\\theta = {19.62}^{\\circ}$, $\\theta = {70.38}^{\\circ}$"
     }
    ],
    "source": "অতিরিক্ত প্রশ্ন",

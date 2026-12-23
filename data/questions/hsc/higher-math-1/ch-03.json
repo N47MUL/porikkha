@@ -4823,7 +4823,7 @@
    "difficultySource": null,
    "marks": 10,
    "stimulus": {
-    "text": "AB রেকাংশের সমীকরণ 3x –7 +7 = 0",
+    "text": "AB রেখাংশের সমীকরণ 3x – y + 7 = 0",
     "images": [
      "data/media/hsc-hm1/x-cq3-image113.png"
     ]
@@ -4999,46 +4999,6 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "ABC ত্রিভুজের ভরকেন্দ্র ও বৃত্তের কেন্দ্রের মধ্যবর্তী দূরত্ব নির্ণয় কর।",
-     "modelAnswer": ""
-    }
-   ],
-   "source": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
-   "id": "hsc-hm1-03-cq-0055",
-   "class": "hsc",
-   "subject": "higher-math-1",
-   "chapter": "ch-03",
-   "type": "cq",
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 6,
-   "stimulus": {
-    "text": "AB সরলরেখার সমীকরণ 3x – y + 7= 0.",
-    "images": [
-     "data/media/hsc-hm1/x-cq3-image116.png"
-    ]
-   },
-   "parts": [
-    {
-     "id": "hsc-hm1-03-cq-0055-ka",
-     "label": "ক",
-     "level": "knowledge",
-     "marks": 2,
-     "difficulty": "unrated",
-     "text": "AB রেখাংশকে বর্গের বাহু ধরে বর্গের ক্ষেত্রফল নির্ণয় কর।",
-     "modelAnswer": ""
-    },
-    {
-     "id": "hsc-hm1-03-cq-0055-kha",
-     "label": "খ",
-     "level": "comprehension",
-     "marks": 4,
-     "difficulty": "unrated",
-     "text": "রেখাটির সাথে $45^{০ কোণ উৎপন্ন করে এবং (-১, ২) বিন্দুগামী এরূপ রেখাদ্বয়ের সমীকরণ নির্ণয় কর।}$",
      "modelAnswer": ""
     }
    ],

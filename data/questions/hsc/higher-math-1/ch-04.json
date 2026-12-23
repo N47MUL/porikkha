@@ -5120,53 +5120,6 @@
    }
   },
   {
-   "id": "hsc-hm1-04-cq-0056",
-   "class": "hsc",
-   "subject": "higher-math-1",
-   "chapter": "ch-04",
-   "type": "cq",
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 10,
-   "stimulus": {
-    "text": "3x+4y–9=0 রেখাটি $x^{2}$+$y^{2}$–2x+2y =2 বৃত্তের একটি স্পর্শক।",
-    "images": []
-   },
-   "parts": [
-    {
-     "id": "hsc-hm1-04-cq-0056-ka",
-     "label": "ক",
-     "level": "knowledge",
-     "marks": 2,
-     "difficulty": "unrated",
-     "text": "দেখাও যে, স্পর্শক হতে বৃত্তটির কেন্দ্রের দূরত্ব বৃত্তটির ব্যাসার্ধের সমান।",
-     "modelAnswer": ""
-    },
-    {
-     "id": "hsc-hm1-04-cq-0056-kha",
-     "label": "খ",
-     "level": "comprehension",
-     "marks": 4,
-     "difficulty": "unrated",
-     "text": "এরূপ স্পর্শকের সমীকরণ নির্ণয় কর যা উল্লেখিত স্পর্শকের উপর লম্ব।",
-     "modelAnswer": ""
-    },
-    {
-     "id": "hsc-hm1-04-cq-0056-ga",
-     "label": "গ",
-     "level": "application",
-     "marks": 4,
-     "difficulty": "unrated",
-     "text": "(4,–3) বিন্দু থেকে বৃত্তটির উপর অঙ্কিত স্পর্শকের দৈর্ঘ্য এবং সমীকরণ নির্ণয় কর।",
-     "modelAnswer": ""
-    }
-   ],
-   "source": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
    "id": "hsc-hm1-04-cq-0057",
    "class": "hsc",
    "subject": "higher-math-1",
@@ -6113,6 +6066,1206 @@
     "ঘ": "i, ii ও iii"
    },
    "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0123",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি বিন্দু বৃত্তের সমীকরণ?",
+   "options": {
+    "ক": "$x^{2} + y^{2} + 4x - 8y + 20 = 0$",
+    "খ": "$\\ x^{2} + y^{2} + 4x - 8y - 20 = 0$",
+    "গ": "$\\ x^{2} - 4x + y^{2} = 0$",
+    "ঘ": "$\\ x^{2} + 2 + y^{2} = 0$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0124",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(2,\\ 3)$ কেন্দ্র বিশিষ্ট বৃত্তটি$\\ x$-অক্ষকে স্পর্শ করলে বৃত্তটির ব্যাসার্ধ কত?",
+   "options": {
+    "ক": "$2$",
+    "খ": "$3$",
+    "গ": "$\\sqrt{13}$",
+    "ঘ": "$5$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0125",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x^{2} + y^{2} = 20$ বৃত্তের $(2,\\ 4)$ বিন্দুতে স্পর্শকের সমীকরণ কোনটি?",
+   "options": {
+    "ক": "$\\ x + 2y - 10 = 0$",
+    "খ": "$\\ 2x + y - 10 = 0$",
+    "গ": "$\\ 2x - y + 10 = 0$",
+    "ঘ": "$\\ 2x - y - 10 = 0$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0126",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$r + 4\\cos\\theta = 0$ বৃত্তটির–\n$(i)$ কেন্দ্রের স্থানাঙ্ক $( - 2,\\ 0)$\n$(ii)$ ব্যাসার্ধ $2$ একক\n$(iii)$ ক্ষেত্রফল $6.28$ বর্গ একক\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "$\\ (i)$ ও $(ii)$",
+    "খ": "$\\ (i)$ ও $(iii)$",
+    "গ": "$\\ (ii)$ ও $(iii)$",
+    "ঘ": "$\\ (i),\\ (ii)$ ও $(iii)$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0127",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x^{2} + y^{2} - 8x + 10y = 0$ বৃত্তের–\n$(i)$ কেন্দ্র $( - 4,\\ 5)$\n$(ii)x$-অক্ষের খন্ডিতাংশ $8$ একক\n$(iii)y$-অক্ষের খন্ডিতাংশ $10$ একক\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "$\\ (i)$ ও $(ii)$",
+    "খ": "$\\ (i)$ ও $(iii)$",
+    "গ": "$\\ (ii)$ ও $(iii)$",
+    "ঘ": "$\\ (i),\\ (ii)$ ও $(iii)$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0128",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $x^{2} + y^{2} - 4x - 6y + c = 0$ বৃত্তটি $x$ অক্ষকে স্পর্শ করে।\n$c$ এর মান কত?",
+   "options": {
+    "ক": "$2$",
+    "খ": "$3$",
+    "গ": "$4$",
+    "ঘ": "$5$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0129",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $x^{2} + y^{2} - 4x - 6y + c = 0$ বৃত্তটি $x$ অক্ষকে স্পর্শ করে।\nস্পর্শ বিন্দুর স্থানাঙ্ক কত?",
+   "options": {
+    "ক": "$(2,\\ 0)$",
+    "খ": "$(0,\\ 2)$",
+    "গ": "$(5.236,\\ \\ 0)$",
+    "ঘ": "$(0.76,\\ \\ 0)$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0130",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $x^{2} + y^{2} - 6x + 4y - 12 = 0$\nনিচের কোন বিন্দুটি প্রদত্ত বৃত্তের বাইরে অবস্থিত?",
+   "options": {
+    "ক": "$(1,\\ 1)$",
+    "খ": "$( - 2,\\ \\ 2)$",
+    "গ": "$(3,\\ 3)$",
+    "ঘ": "$(7,\\ - 5)$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0131",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $x^{2} + y^{2} - 6x + 4y - 12 = 0$\nবৃত্তটির উপর $(7,\\ - 5)$ বিন্দুতে অঙ্কিত স্পর্শকের সমীকরণ নিচের কোনটি?",
+   "options": {
+    "ক": "$\\ 4x + 3y - 43 = 0$",
+    "খ": "$\\ 4x - 3y + 43 = 0$",
+    "গ": "$\\ 4x - 3y - 43 = 0$",
+    "ঘ": "$\\ 4x + 3y + 43 = 0$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0132",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $x^{2} + y^{2} - 6x + 4y - 12 = 0$\nবৃত্তটির $(3,\\ 3)$ বিন্দুগামী ব্যাসের অপর প্রান্তের স্থানাঙ্ক কত?",
+   "options": {
+    "ক": "$(3,\\ - 7)$",
+    "খ": "$(3,\\ 7)$",
+    "গ": "$( - 3,\\ \\ 7)$",
+    "ঘ": "$( - 3,\\ - 7)$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0133",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x^{2} + y^{2} - 2x - 4y - 4 = 0$ বৃত্তের যে ব্যাসটি $3x - 4y + 5 = 0$ রেখার উপর লম্ব তার সমীকরণ",
+   "options": {
+    "ক": "$\\ 4x + 3y - 10 = 0$",
+    "খ": "$\\ 4x + 3y + 10 = 0$",
+    "গ": "$\\ 4x + 3y - 25 = 0$",
+    "ঘ": "$\\ 4x + 3y + 20 = 0$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0134",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বৃত্ত $x$ অক্ষকে স্পর্শ করে । বৃত্তটির সমীকরণ–",
+   "options": {
+    "ক": "$\\ x^{2} + y^{2} + 4x + 2y - 4 = 0$",
+    "খ": "$\\ x^{2} + y^{2} - 4x + 2y + 2 = 0$",
+    "গ": "$\\ x^{2} + y^{2} - 6x + 4y - 9 = 0$",
+    "ঘ": "$\\ x^{2} + y^{2} - 2x - 4y + 1 = 0$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0135",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x^{2} + y^{2} - 4x + 2y + 4 = 0$ এবং $x^{2} + y^{2} - 8x + 6y + 16 = 0$ বৃত্ত দুইটির সাধারণ জ্যা-এর সমীকরণ–",
+   "options": {
+    "ক": "$\\ x + y - 2 = 0$",
+    "খ": "$\\ x - y - 3 = 0$",
+    "গ": "$\\ 2x + y - 3 = 0$",
+    "ঘ": "$\\ x + 2y + 1 = 0$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0136",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x^{2} + y^{2} - 6x + 9 = 0$ বৃত্তের ব্যাসার্ধ–",
+   "options": {
+    "ক": "$0$",
+    "খ": "$1$",
+    "গ": "$2$",
+    "ঘ": "$3$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0137",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$( - 4,\\ 3)$ও $(12,\\ - 1)$ বিন্দুদ্বয়ের সংযোগরেখাকে ব্যাস ধরে অঙ্কিত বৃত্তের সমীকরণ–",
+   "options": {
+    "ক": "$\\ x^{2} + y^{2} - 8x - 2y + 51 = 0$",
+    "খ": "$\\ x^{2} + y^{2} + 8x + 2y - 51 = 0$",
+    "গ": "$\\ x^{2} + y^{2} + 8x - 2y - 51 = 0$",
+    "ঘ": "$\\ x^{2} + y^{2} - 8x - 2y - 51 = 0$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0138",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বৃত্ত $x$-অক্ষকে $(4,\\ 0)$ বিন্দুতে স্পর্শ করে এবং এর কেন্দ্রে$\\ 2x - y - 5 = 0$ রেখার উপর অবস্থিত। বৃত্তটির সমীকরণ–",
+   "options": {
+    "ক": "$\\ x^{2} + y^{2} - 8x - 6y + 16 = 0$",
+    "খ": "$\\ x^{2} + y^{2} + 8x + 6y + 16 = 0$",
+    "গ": "$\\ x^{2} + y^{2} + 8x - 6y + 16 = 0$",
+    "ঘ": "$\\ x^{2} + y^{2} - 8x + 6y + 16 = 0$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0139",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(4,\\ - 8)$ কেন্দ্রবিশিষ্ট একটি বৃত্ত $y$-অক্ষকে স্পর্শ করে তার সমীকরণ–",
+   "options": {
+    "ক": "$\\ x^{2} + y^{2} - 8x - 16y + 64 = 0$",
+    "খ": "$\\ x^{2} + y^{2} - 8x + 16y + 64 = 0$",
+    "গ": "$\\ x^{2} + y^{2} - 8x + 16y + 16 = 0$",
+    "ঘ": "কোনটিই নয়"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0140",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(4,\\ 3)$ কেন্দ্রবিশিষ্ট একটি বৃত্ত $x^{2} + y^{2} = 9$ বৃত্তকে বহিঃস্থভাবে স্পর্শ করে। বৃত্তটির সমীকরণ–",
+   "options": {
+    "ক": "$\\ x^{2} + y^{2} - 8x - 6y + 21 = 0$",
+    "খ": "$\\ x^{2} + y^{2} + 8x + 6y + 21 = 0$",
+    "গ": "$\\ x^{2} + y^{2} - 8x + 6y + 25 = 0$",
+    "ঘ": "$\\ x^{2} + y^{2} + 8x - 6y + 25 = 0$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0141",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$k$ এর কোন মানের জন্য ${(x - y + 3)}^{2} + (kx + 2)(y - 1) = 0$ একটি বৃত্ত সূচিত করে?",
+   "options": {
+    "ক": "$1$",
+    "খ": "$2$",
+    "গ": "$3$",
+    "ঘ": "$- 2$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0142",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(1,\\ 2)$ কেন্দ্রবিশিষ্ট একটি বৃত্ত $x$-অক্ষকে স্পর্শ করে। $y$-অক্ষ থেকে বৃত্তটি দ্বারা খন্ডিত অংশের পরিমাণ–",
+   "options": {
+    "ক": "$\\sqrt{3}$",
+    "খ": "$2\\sqrt{2}$",
+    "গ": "$\\ 2\\sqrt{3}$",
+    "ঘ": "$3$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0143",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x^{2} + y^{2} - 6x + 4y - 36 = 0$ বৃত্তের কেন্দ্র এবং ব্যাসার্ধ",
+   "options": {
+    "ক": "$( - 6,\\ 4),\\ 6$",
+    "খ": "$( - 3,\\ 2),\\ \\sqrt{13}$",
+    "গ": "$(3,\\ - 2),\\ 7$",
+    "ঘ": "$( - 3,\\ - 2),\\ 7$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0144",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$( - 3,\\ 2)$ কেন্দ্র এবং $7$ ব্যাসার্ধবিশিষ্ট বৃত্তের সমীকরণ",
+   "options": {
+    "ক": "$\\ x^{2} + y^{2} + 6x - 4y - 36 = 0$",
+    "খ": "$\\ x^{2} + y^{2} - 6x + 2y + 7 = 0$",
+    "গ": "$\\ x + y - 6x + 4y - 36 = 0$",
+    "ঘ": "$\\ x + y + 3x + 2y + 7 = 0$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0145",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( {x_{1}},\\ {y_{1}} \\right)$ বিন্দু হতে $x^{2} + y^{2} = a^{2}$ বৃত্তে স্পর্শকের সমীকরণ–",
+   "options": {
+    "ক": "${x_{1}}^{2} + {y_{1}}^{2} = a^{2}$",
+    "খ": "$\\ xx_{1} + yy_{1} = 0$",
+    "গ": "$\\ xx_{1} + yy_{1} + a^{2} = 0$",
+    "ঘ": "$\\ xx_{1} + yy_{1} = a^{2}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0146",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x^{2} + y^{2} = 25$ বৃত্তের $( - 3,\\ - 4)$ বিন্দুতে স্পর্শকের সমীকরণ",
+   "options": {
+    "ক": "$\\ 3x + 4y + 25 = 0$",
+    "খ": "$\\ 3x + 4y - 25 = 0$",
+    "গ": "$\\ 4x + 3y + 25 = 0$",
+    "ঘ": "$\\ 4x + 3y - 25 = 0$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0147",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$( - 2,\\ 3)$ বিন্দু থেকে $x^{2} + y^{2} = 4$ বৃত্তে অঙ্কিত স্পর্শকের দৈর্ঘ্য",
+   "options": {
+    "ক": "$9$ একক",
+    "খ": "$3$ একক",
+    "গ": "$5$ একক",
+    "ঘ": "$1$ একক"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0148",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনটি বৃত্তের সমীকরণ?",
+   "options": {
+    "ক": "$\\ x^{2} + {2y}^{2} = a^{2}$",
+    "খ": "$\\ {2x}^{2} + {3y}^{2} = b^{2}$",
+    "গ": "$\\ {3x}^{2} + {3y}^{2} = 5$",
+    "ঘ": "$\\ x^{2} - {2y}^{2} = 7$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0149",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x^{2} + y^{2} + 14x + 2y + 34 = 0$ বৃত্তের কেন্দ্র ও ব্যাসার্ধ কোনটি?",
+   "options": {
+    "ক": "$(7,\\ 1),\\ 3$",
+    "খ": "$(7,\\ - 1),\\ 4$",
+    "গ": "$( - 7,\\ - 1),\\ 4$",
+    "ঘ": "$(1,\\ 7),\\ 5$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0150",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(3,\\ - 3)$ বিন্দু হতে $x^{2} + y^{2} + 8x + 4y - 5 = 0$ বৃত্তে স্পর্শকের দৈর্ঘ্য কোনটি?",
+   "options": {
+    "ক": "$3$ একক",
+    "খ": "$2$ একক",
+    "গ": "$5$ একক",
+    "ঘ": "$4$ একক"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0151",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x^{2} + y^{2} - 2x + 4y - 20 = 0$ বৃত্তের স্পর্শক $3x + 4y + 30 = 0$ এর স্পর্শবিন্দু কোনটি?",
+   "options": {
+    "ক": "$( - 6,\\ - 3)$",
+    "খ": "$( - 2,\\ - 6)$",
+    "গ": "$(3,\\ - 6)$",
+    "ঘ": "$(6,\\ - 2)$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0152",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$k$ এর মান কত হলে, $x^{2} + y^{2} + 2kx + 2y + 25 = 0$ বৃত্তটি$\\ x$ অক্ষকে স্পর্শ করবে?",
+   "options": {
+    "ক": "$5$",
+    "খ": "$10$",
+    "গ": "$12$",
+    "ঘ": "$8$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0153",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(i)$ বৃত্তের সমীকরণে $x^{2}$ ও $y^{2}$ এর সহগ পরস্পর সমান\n$(ii)$ বৃত্তের সমীকরণ $xy$ পদ বর্জিত\n$(iii)$ বৃত্তের সমীকরণ দ্বিঘাতবিশিষ্ট\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "(i) ও (ii)",
+    "খ": "(ii) ও (iii)",
+    "গ": "(i) ও (iii)",
+    "ঘ": "(i), (ii) ও (iii)"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0154",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x^{2} + y^{2} + 2gx + 2fy + c = 0$ বৃত্তে,\n$(i)c = 0$ হলে, বৃত্তটি মূল বিন্দুগামী\n$(ii)$ যদি $f = 0$ হয়, তবে বৃত্তের কেন্দ্র $x$-অক্ষের উপর অবস্থিত\n$(iii)$ বৃত্তটির ব্যাসার্ধ $\\sqrt{g^{2} + f^{2} + c}$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "(i) ও (ii)",
+    "খ": "(ii) ও (iii)",
+    "গ": "(i) ও (iii)",
+    "ঘ": "(i), (ii) ও (iii)"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0155",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বৃত্তটির কেন্দ্র $x$-অক্ষের উপর অবস্থিত হলে,",
+   "options": {
+    "ক": "$\\ c = 0$",
+    "খ": "$\\ g = 0$",
+    "গ": "$\\ f = 0$",
+    "ঘ": "$\\ g = c$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0156",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বৃত্তটি উভয় অক্ষকে স্পর্শ করলে,",
+   "options": {
+    "ক": "$\\ g = \\pm f$",
+    "খ": "$\\ f^{2} = c$",
+    "গ": "$\\ g^{2} = c$",
+    "ঘ": "$\\ g = 0,\\ \\ f = 0$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0157",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$( - 4,\\ 3)$ বিন্দু হতে $x^{2} + y^{2} - 4x - 6y - 12 = 0$ বৃত্তের অঙ্কিত স্পর্শকের দৈর্ঘ্য কত?",
+   "options": {
+    "ক": "$\\sqrt{11}$ একক",
+    "খ": "$12$ একক",
+    "গ": "$\\ \\sqrt{12}$ একক",
+    "ঘ": "$11$ একক"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0158",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বৃত্তটির $( - 2,\\ 1)$ বিন্দুতে অভিলম্বের সমীকরণ হলো–",
+   "options": {
+    "ক": "$\\ x + 2y - 3 = 0$",
+    "খ": "$\\ x - 2y + 4 = 0$",
+    "গ": "$\\ 2x - y + 3 = 0$",
+    "ঘ": "$\\ 2x + 3y + 4 = 0$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0159",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$( - 2,\\ 1)$ বিন্দুতে বৃত্তটির অভিলম্ব বৃত্তটিকে অপর কোন বিন্দুতে ছেদ করে?",
+   "options": {
+    "ক": "$(6,\\ 5)$",
+    "খ": "$(3,\\ \\ 5)$",
+    "গ": "$(5,\\ 3)$",
+    "ঘ": "$(1,\\ 5)$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0160",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "মূল বিন্দু থেকে $( - 2,\\ 1)$ বিন্দুতে অভিলম্বের দূরত্ব কত?",
+   "options": {
+    "ক": "$\\pm \\sqrt{5}$ একক",
+    "খ": "$\\ \\pm \\frac{3}{\\sqrt{5}}$ একক",
+    "গ": "$\\ \\pm \\frac{4}{\\sqrt{5}}$ একক",
+    "ঘ": "$\\ \\pm \\frac{2}{\\sqrt{5}}$ একক"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0161",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোন শর্তে $ax^{2} + 2hxy + by^{2} + 2gx + 2fy + c = 0$একটি বৃত্তের সমীকরণ নির্দেশ করবে?",
+   "options": {
+    "ক": "$a = b,\\ h \\neq 0$",
+    "খ": "$\\ a \\neq b,\\ h = 0$",
+    "গ": "$\\ a = b,\\ h = 0$",
+    "ঘ": "$\\ a \\neq b,\\ h \\neq 0$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0162",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(4,\\ 3)$ কেন্দ্র বিশিষ্ট বৃত্ত $x$ অক্ষকে স্পর্শ করলে, বৃত্তের ব্যাসার্ধ কত?",
+   "options": {
+    "ক": "$- 4$",
+    "খ": "$- 3$",
+    "গ": "$\\ 3$",
+    "ঘ": "$4$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0163",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোন শর্তে $y = mx + c$ রেখাটি $x^{2} + y^{2} = a^{2}$ বৃত্তকে স্পর্শ করবে?",
+   "options": {
+    "ক": "$c = a\\sqrt{1 + m^{2}}$",
+    "খ": "$\\ c = - a\\sqrt{1 + m^{2}}$",
+    "গ": "$\\ c = \\pm \\sqrt{1 + m^{2}}$",
+    "ঘ": "$\\ c = \\pm a\\sqrt{1 + m^{2}}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0164",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $2x^{2} + 2y^{2} + 12x - 20y - 1 = 0$\nবৃত্তটির কেন্দ্র কত?",
+   "options": {
+    "ক": "$(3,\\ - 5)$",
+    "খ": "$( - 3,\\ 5)$",
+    "গ": "$( - 3,\\ - 5)$",
+    "ঘ": "$( - 6,\\ 10)$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0165",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $2x^{2} + 2y^{2} + 12x - 20y - 1 = 0$\n$x$-অক্ষের খন্ডিতাংশের দৈর্ঘ্য কত?",
+   "options": {
+    "ক": "$\\sqrt{8}$",
+    "খ": "$\\ \\sqrt{3}$",
+    "গ": "$\\ \\sqrt{83}$",
+    "ঘ": "$\\ \\sqrt{38}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0166",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $2x^{2} + 2y^{2} + 12x - 20y - 1 = 0$\n$y$-অক্ষের খন্ডিতাংশের দৈর্ঘ্য কত?",
+   "options": {
+    "ক": "$\\sqrt{101}$",
+    "খ": "$\\ \\sqrt{3}$",
+    "গ": "$\\ \\sqrt{83}$",
+    "ঘ": "$\\ \\sqrt{102}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0167",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$xy = 1$ বক্ররেখাটি $x^{2} + y^{2} = 2$ বৃত্তটিকে কয়টি বিন্দুতে ছেদ করে?",
+   "options": {
+    "ক": "$1$টি",
+    "খ": "$2$টি",
+    "গ": "$3$টি",
+    "ঘ": "$4$টি"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0168",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x^{2} + y^{2} - 8x - 4y + c = 0$ বৃত্তের সমীকরণের ব্যাসের এক প্রান্তের স্থানাঙ্ক $( - 3,\\ 2)$ এবং অপর প্রান্তের স্থানাঙ্ক কত?",
+   "options": {
+    "ক": "$(5,\\ 3)$",
+    "খ": "$(6,\\ 2)$",
+    "গ": "$(1,\\ - 8)$",
+    "ঘ": "$(11,\\ 2)$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0169",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(1,3)$ বিন্দু দিয়ে $2x^{2} + 2y^{2} = 9$ বৃত্তের স্পর্শকের দৈর্ঘ্য হবে–",
+   "options": {
+    "ক": "$\\frac{11}{2}$",
+    "খ": "$\\sqrt{\\frac{11}{2}}$",
+    "গ": "$\\frac{\\sqrt{10}}{2}$",
+    "ঘ": "$\\ \\frac{\\sqrt{12}}{2}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0170",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বৃত্তের সমীকরণ $x^{2} + y^{2} + 8x + 10y + 2 = 0$\n$(i)$ কেন্দ্র $( - 4,\\ - 5)$\n$(ii)$ ব্যাসার্ধ $\\sqrt{39}$\n$(iii)x$-অক্ষের খন্ডিত অংশের পরিমাণ $2\\sqrt{14}$ একক\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "(i) ও (ii)",
+    "খ": "(ii) ও (iii)",
+    "গ": "(i) ও (iii)",
+    "ঘ": "(i), (ii) ও (iii)"
+   },
+   "answer": "ঘ",
    "explanation": "",
    "source": "",
    "review": {

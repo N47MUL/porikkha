@@ -386,53 +386,6 @@
    }
   },
   {
-   "id": "hsc-hm1-07-cq-0009",
-   "class": "hsc",
-   "subject": "higher-math-1",
-   "chapter": "ch-07",
-   "type": "cq",
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 10,
-   "stimulus": {
-    "text": "$X = \\sin\\alpha - \\cos\\alpha,\\ Y = \\cos\\beta - \\sin\\beta$ যেখানে $\\alpha \\neq \\beta$\n$P = cosec\\ 20{^\\circ},\\ Q = \\sec{20{^\\circ}}$",
-    "images": []
-   },
-   "parts": [
-    {
-     "id": "hsc-hm1-07-cq-0009-ka",
-     "label": "ক",
-     "level": "knowledge",
-     "marks": 2,
-     "difficulty": "unrated",
-     "text": "$\\theta = \\cos^{- 1}\\frac{1}{3}$ হলে, $cos3\\theta$ এর মান নির্ণয় কর।",
-     "modelAnswer": "সৃজনশীল প্রশ্ন ৮নং সমাধান দ্রষ্টব্য।"
-    },
-    {
-     "id": "hsc-hm1-07-cq-0009-kha",
-     "label": "খ",
-     "level": "comprehension",
-     "marks": 4,
-     "difficulty": "unrated",
-     "text": "$X = Y$ হলে, দেখাও যে, $2(\\alpha + \\beta) = \\pi$.",
-     "modelAnswer": ""
-    },
-    {
-     "id": "hsc-hm1-07-cq-0009-ga",
-     "label": "গ",
-     "level": "application",
-     "marks": 4,
-     "difficulty": "unrated",
-     "text": "প্রমাণ কর যে, $P + 3Q = 4\\tan{50{^\\circ}}.$",
-     "modelAnswer": ""
-    }
-   ],
-   "source": "দিনাজপুর বোর্ড ২০১৯",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
    "id": "hsc-hm1-07-cq-0010",
    "class": "hsc",
    "subject": "higher-math-1",
@@ -1614,55 +1567,6 @@
      "difficulty": "unrated",
      "text": "একটি ত্রিভুজের বাহুগুলি $a,b,c$ হলে, $(ii)$থেকে $\\angle A$ নির্ণয় কর।",
      "modelAnswer": "দেওয়া আছে,\nবা, $(a + b + c)(b + c - a) = 3bc$\nবা, $(b + c)^{2} - a^{2} = 3bc$\nবা, $b^{2} + c^{2} + 2bc - a^{2} = 3bc$\nবা, $b^{2} + c^{2} - a^{2} = 3bc - 2bc$\nবা, $b^{2} + c^{2} - a^{2} = bc$\nবা, $\\frac{b^{2} + c^{2} - a^{2}}{2bc} = \\frac{1}{2}$\nবা, $cosA = cos60^{\\circ}$\nবা, $A = 60^{\\circ}$\n$\\therefore\\angle A = 60^{\\circ}$"
-    }
-   ],
-   "source": "অতিরিক্ত প্রশ্ন",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
-   "id": "hsc-hm1-07-cq-0035",
-   "class": "hsc",
-   "subject": "higher-math-1",
-   "chapter": "ch-07",
-   "type": "cq",
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 10,
-   "stimulus": {
-    "text": "",
-    "images": [
-     "data/media/hsc-hm1/ch07-image22.png"
-    ]
-   },
-   "parts": [
-    {
-     "id": "hsc-hm1-07-cq-0035-ka",
-     "label": "ক",
-     "level": "knowledge",
-     "marks": 2,
-     "difficulty": "unrated",
-     "text": "প্রমাণ কর যে, $2\\sin^{2}(\\beta + \\gamma) + \\ cos2\\ \\alpha = 1$.",
-     "modelAnswer": "বামপক্ষ $= 2\\sin^{2}\\ (\\beta + \\gamma) + cos\\ 2\\alpha$\n$= \\ 2\\ {\\{ sin(\\beta + \\gamma)\\}}^{2} + cos2\\ \\alpha$\n$= \\ 2\\ {\\{ sin(\\pi - \\alpha)\\}}^{2} + cos2\\ \\alpha\\lbrack\\because\\alpha + \\beta + \\gamma = \\pi$]\n$= 2\\ \\sin^{2}\\alpha + cos2\\ \\alpha$\n$= 1 - cos2\\ \\alpha + cos2\\ \\alpha = 1 =$ডানপক্ষ\n$\\therefore 2\\sin^{2}(\\beta + \\gamma) + \\ cos2\\ \\alpha = 1$(প্রমাণিত)"
-    },
-    {
-     "id": "hsc-hm1-07-cq-0035-kha",
-     "label": "খ",
-     "level": "comprehension",
-     "marks": 4,
-     "difficulty": "unrated",
-     "text": "প্রমাণ কর : $\\cos^{2}\\delta - \\sin^{2}\\alpha - \\sin^{2}\\beta = 2cos\\delta\\ cos\\alpha\\ cos\\beta - 1$",
-     "modelAnswer": "বামপক্ষ$= \\cos^{2}\\delta - \\sin^{2}\\alpha - \\sin^{2}\\beta$\n${= \\cos^{2}\\delta - \\frac{1}{2}\\left( 2\\sin^{2}\\alpha + 2\\sin^{2}\\beta \\right) }{= \\cos^{2}\\delta - \\frac{1}{2}(1 - cos2\\alpha + 1 - cos2\\beta) }{= \\cos^{2}\\delta - \\frac{1}{2}(2 - cos2\\alpha - cos2\\overset{˙}{\\beta}) }{= \\cos^{2}\\delta - 1 + \\frac{1}{2}(cos2\\alpha + cos2\\beta) }{= \\cos^{2}\\delta - 1 + \\frac{1}{2}\\{ 2 \\cdot cos(\\alpha + \\beta) \\cdot cos(\\alpha - \\beta)\\} }{= \\cos^{2}\\delta + cos(\\alpha + \\beta)cos(\\alpha - \\beta) - 1 }{= \\cos^{2}\\delta + cos(\\pi - \\delta)cos(\\alpha - \\beta) - 1\\lbrack\\because\\alpha + \\beta + \\delta = \\pi\\rbrack }{= \\cos^{2}\\delta - \\cos^{2}\\delta \\cdot cos(\\alpha - \\beta) - 1 }{= cos\\delta\\{ cos\\delta - cos(\\alpha - \\beta)\\} - 1 }{= cos\\delta\\{ - cos(\\alpha + \\beta) - cos(\\alpha - \\beta)\\} - 1 }{= - cos\\delta \\cdot \\{ cos(\\alpha + \\beta) + cos(\\alpha - \\beta)\\} - 1 }{= - cos\\delta \\cdot 2cos\\alpha \\cdot cos\\beta - 1 }{= - 2cos\\delta \\cdot cos\\alpha \\cdot cos\\beta - 1}$\n$=$ডানপক্ষ\n$\\therefore\\cos^{2}\\delta - \\sin^{2}\\alpha - \\sin^{2}\\beta = 2cos\\delta\\ cos\\alpha\\ cos\\beta - 1$\n(প্রমাণিত)"
-    },
-    {
-     "id": "hsc-hm1-07-cq-0035-ga",
-     "label": "গ",
-     "level": "application",
-     "marks": 4,
-     "difficulty": "unrated",
-     "text": "প্রমাণ কর : ${(2s - c)}^{2} + 4ab\\ \\cos^{2}\\frac{\\delta}{2} = c^{2} + 4ab.$",
-     "modelAnswer": "বামপক্ষ $= (2s - c)^{2} + 4ab\\cos^{2}\\frac{\\delta}{2}$\n${= (a + b + c - c)^{2} + 4ab\\cos^{2}\\frac{\\delta}{2} }{= (a + b)^{2} + 4ab\\cos^{2}\\frac{\\delta}{2} }{= a^{2} + 2ab + b^{2} + 2ab \\cdot 2\\cos^{2}\\frac{\\delta}{2} }{= a^{2} + 2ab + b^{2} + 2ab(1 + coss) }{= a^{2} + 2ab + b^{2} + 2ab + 2abcoss }{= a^{2} + b^{2} + 4ab + 2abcos(\\pi - \\delta) }{= a^{2} + b^{2} + 4ab - 2abcos\\delta }{= a^{2} + b^{2} + 4ab - 2ab \\cdot \\left( \\frac{a^{2} + b^{2} - c^{2}}{2ab} \\right) }{= a^{2} + b^{2} + 4ab - \\left( a^{2} + b^{2} - c^{2} \\right) }{= a^{2} + b^{2} + 4ab - a^{2} - b^{2} + c^{2} }$ $= c^{2} + 4ab =$ডানপক্ষ\n$\\therefore{(2s - c)}^{2} + 4ab\\ \\cos^{2}\\frac{\\delta}{2} = c^{2} + 4ab.$(প্রমাণিত)"
     }
    ],
    "source": "অতিরিক্ত প্রশ্ন",
@@ -4627,53 +4531,6 @@
    }
   },
   {
-   "id": "hsc-hm1-07-cq-0047",
-   "class": "hsc",
-   "subject": "higher-math-1",
-   "chapter": "ch-07",
-   "type": "cq",
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 10,
-   "stimulus": {
-    "text": "A = $75^{০,}$ B=$15^{০ এবং ত্রিকোণমিতিক সমীকরণ:}$ y=sin 2x……………(i)",
-    "images": []
-   },
-   "parts": [
-    {
-     "id": "hsc-hm1-07-cq-0047-ka",
-     "label": "ক",
-     "level": "knowledge",
-     "marks": 2,
-     "difficulty": "unrated",
-     "text": "যদি cosec 2 P+cosec Q+cosec R = 0 হয় তবে দেখাও যে, (sin $P)^{2}$ = $sin^{2}$P",
-     "modelAnswer": ""
-    },
-    {
-     "id": "hsc-hm1-07-cq-0047-kha",
-     "label": "খ",
-     "level": "comprehension",
-     "marks": 4,
-     "difficulty": "unrated",
-     "text": "(i) এর লেখচিত্র অঙ্কন কর, যখন 0 x $180^{০৪}$",
-     "modelAnswer": ""
-    },
-    {
-     "id": "hsc-hm1-07-cq-0047-ga",
-     "label": "গ",
-     "level": "application",
-     "marks": 4,
-     "difficulty": "unrated",
-     "text": "এর মান নির্ণয় কর।",
-     "modelAnswer": ""
-    }
-   ],
-   "source": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
    "id": "hsc-hm1-07-cq-0048",
    "class": "hsc",
    "subject": "higher-math-1",
@@ -4896,6 +4753,31 @@
      "modelAnswer": ""
     }
    ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-mcq-0098",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$0 \\leq x \\leq \\frac{\\pi}{2}$ব্যবধিতে${\\ sin}x - \\cos x = 0$ সমীকরণের সমাধান কত?",
+   "options": {
+    "ক": "$\\pi$",
+    "খ": "$\\frac{\\pi}{4}$",
+    "গ": "$\\ \\frac{5\\pi}{6}$",
+    "ঘ": "$\\ \\frac{\\pi}{3}$"
+   },
+   "answer": "খ",
+   "explanation": "",
    "source": "",
    "review": {
     "status": "ok"

@@ -4629,53 +4629,6 @@
    }
   },
   {
-   "id": "hsc-hm1-08-cq-0044",
-   "class": "hsc",
-   "subject": "higher-math-1",
-   "chapter": "ch-08",
-   "type": "cq",
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 10,
-   "stimulus": {
-    "text": "$f:IR\\to IR,$ যেখানে $f\\left( x \\right) =x^{2}$",
-    "images": []
-   },
-   "parts": [
-    {
-     "id": "hsc-hm1-08-cq-0044-ka",
-     "label": "ক",
-     "level": "knowledge",
-     "marks": 2,
-     "difficulty": "unrated",
-     "text": "$f^{-1}\\left( a^{2} \\right)$ নির্ণয় করো।",
-     "modelAnswer": "দেওয়া আছে, $f\\left( x \\right) =x^{2}$\nধরি, $y=x^{2}$\nবা, $x=\\sqrt{y}$\nবা, $f^{-1}\\left( y \\right) =\\sqrt{y}$\nবা, $f^{-1}\\left( x \\right) =\\sqrt{x}$\n$\\therefore f^{-1}(a^{2})=\\sqrt{a^{2}}=a(Ans.)$"
-    },
-    {
-     "id": "hsc-hm1-08-cq-0044-kha",
-     "label": "খ",
-     "level": "comprehension",
-     "marks": 4,
-     "difficulty": "unrated",
-     "text": "যদি h(x)=In(sinx) এবং g(x)=In(cosx) হয়, দেখাও যে, $e^{2g\\left( a \\right) }-e^{2h\\left( a \\right) }=e^{g\\left( 2a \\right) }$",
-     "modelAnswer": "দেওয়া আছে, h(x) = In (sin x)\n$\\therefore$ h(a) = In (sin a)\nএবং g(x) = In (cos x)\n$\\therefore$ g(a) = In (cos a)\n$\\therefore$ g(2a)= In (cos 2a)\nএখন, $e^{2g\\left( a \\right) }-e^{2h\\left( a \\right) }=e^{2In\\left( cosa \\right) }-e^{2In\\left( sina \\right) }$\n$\\begin{matrix}=e^{In\\left( cosa \\right) ^{2}}-e^{In\\left( sina \\right) ^{2}} \\\\ =e^{In\\text{ পড়ং}^{\\text{২}}\\text{ ধ}}\\text{- ব}^{\\text{ওহ ংরহ}^{\\text{২}}\\text{ ধ}}\\ \\\\ =\\text{পড়ং}^{\\text{২}}a-sin^{2}a=cos\\text{ ২ধ} \\\\ \\therefore \\text{ব}^{\\text{২}\\left( \\text{মধ} \\right) }-e^{2h\\left( a \\right) }=cos\\text{ ২ধ........(র)}\\end{matrix}$\nআবার, $e^{g\\left( 2a \\right) }=e^{In\\left( cos2a \\right) }$\n$\\therefore e^{g\\left( 2a \\right) }=cos2a........(ii)$\nএখন (i) ও (ii) নং হতে পাই,\n$\\text{ব}^{\\text{২}\\left( \\text{মধ} \\right) }-e^{2h\\left( a \\right) }=e^{g\\left( 2a \\right) }$ (দেখানো হলো)"
-    },
-    {
-     "id": "hsc-hm1-08-cq-0044-ga",
-     "label": "গ",
-     "level": "application",
-     "marks": 4,
-     "difficulty": "unrated",
-     "text": "f(x) এর গ্রাফ আঁক।",
-     "modelAnswer": "দেওয়া আছে, $f\\left( x \\right) =x^{2}$\nx এর কয়েকটি মানের জন্য f(x) এর অনূরূপ মান নির্ণয় করি।\n<TABLE>{\"head\": [], \"rows\": [[\"x\", \"-2\", \"-1\", \"0\", \"1\", \"2\"], [\"f(x)\", \"4\", \"1\", \"0\", \"1\", \"4\"]]}\n[[img:data/media/hsc-hm1/x-cq8-image64.png]]\nবিন্দুগুলো ছক কাগজে স্থাপন করে এর গ্রাফ নিচে আঁকা হলো:\nস্কেল: x ও y অক্ষ বরাবর প্রতি 5 বর্গ = ২ একক\nপ্র্যাকটিস অংশঃ সৃজনশীল রচনামূলক প্রশ্নঃ"
-    }
-   ],
-   "source": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
    "id": "hsc-hm1-08-cq-0045",
    "class": "hsc",
    "subject": "higher-math-1",
@@ -5235,6 +5188,181 @@
     "ঘ": "y = – cox"
    },
    "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0118",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "মূলবিন্দুগামী ফাংশন কোনটি?",
+   "options": {
+    "ক": "$\\cot x$",
+    "খ": "$\\sec x$",
+    "গ": "$\\cos x$",
+    "ঘ": "$\\sin x$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0119",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\tan x$ ফাংশনের ডোমেন–",
+   "options": {
+    "ক": "$R$",
+    "খ": "$R\\backslash\\text{\\{}n\\pi:n \\in Z\\}$",
+    "গ": "$\\ R\\backslash\\text{\\{}(2n + 1)\\frac{\\pi}{2};n\\epsilon Z\\ \\}$",
+    "ঘ": "$z$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0120",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$y = \\left| \\sin{2x} \\right|$ এর ক্ষেত্রে তিনটি উক্তিঃ\n$(i)$ লেখচিত্রটি $x$-অক্ষের উর্ধ্বে এবং নিম্নে উভয় স্থানে অবস্থান করবে\n$(ii)$ এটি $y$-অক্ষ বা তার সমান্তরাল রেখার সাপেক্ষে প্রতিসম হবে\n$(iii)\\left( \\frac{\\pi}{2},\\ 0 \\right)$ বিন্দুটি লেখচিত্রের উপর অবস্থান করবে।\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "$\\ (i)$ ও $(ii)$",
+    "খ": "$\\ (i)$ ও $(iii)$",
+    "গ": "$\\ (ii)$ ও $(iii)$",
+    "ঘ": "$\\ (i),(ii)$ ও $(iii)$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0121",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: [[img:data/media/hsc-hm1/t-o4-image2.png]]\nলেখচিত্রে বর্ণিত ফাংশনটির পর্যায় কত?",
+   "options": {
+    "ক": "$2\\pi$",
+    "খ": "$\\frac{2\\pi}{2}$",
+    "গ": "$\\ \\pi$",
+    "ঘ": "$\\ 4\\pi$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0122",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: [[img:data/media/hsc-hm1/t-o4-image2.png]]\n$P$ বিন্দুটির স্থানাঙ্ক কত?",
+   "options": {
+    "ক": "$(0{^\\circ},\\ \\ 1)$",
+    "খ": "$\\ (90{^\\circ},\\ \\ 1)$",
+    "গ": "$\\ ( - 90{^\\circ},\\ \\ 1)$",
+    "ঘ": "কোনটিই নয়"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0123",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$y = \\cos x$ ত্রিকোণমিতি ফাংশনের লেখচিত্র হলো–\n$(i)$ ফাংশনটি $y$-অক্ষের সাপেক্ষে প্রতিসম।\n$(ii)$ ফাংশনটি একটি অবিচ্ছিন্ন বক্ররেখা নির্দেশ করে।\n$(iii)x$-অক্ষের সমান্তরাল রেখা লেখচিত্রকে একাধিক বিন্দুতে ছেদ করায় ফাংশনটি এক-এক নয়।\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "$\\ (i)$ ও $(ii)$",
+    "খ": "$\\ (i)$ ও $(iii)$",
+    "গ": "$\\ (ii)$ ও $(iii)$",
+    "ঘ": "$\\ (i),(ii)$ ও $(iii)$ মোহাম্মদ মনিরুজ্জামান স্যারের বই"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0124",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\lbrack 0,\\ 5\\pi\\rbrack$ ব্যবধির মধ্যে $y = \\sin x$ এর লেখচিত্র $x$-অক্ষকে কতটি বিন্দুতে ছেদ করে?",
+   "options": {
+    "ক": "$3$",
+    "খ": "$5$",
+    "গ": "$4$",
+    "ঘ": "$6$"
+   },
+   "answer": "ঘ",
    "explanation": "",
    "source": "",
    "review": {

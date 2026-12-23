@@ -4559,53 +4559,6 @@
    }
   },
   {
-   "id": "hsc-hm1-01-cq-0045",
-   "class": "hsc",
-   "subject": "higher-math-1",
-   "chapter": "ch-01",
-   "type": "cq",
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 10,
-   "stimulus": {
-    "text": "A = $\\left[ \\begin{matrix}1 & 1 & 1 \\\\ 1 & 2 & 1 \\\\ 1 & 1 & 2\\end{matrix} \\right]$; B= $\\left[ \\begin{matrix}1 & -2 & 2 \\\\ -2 & 0 & -2 \\\\ 2 & -2 & 0\\end{matrix} \\right]$; C = $\\left[ \\begin{matrix}1 \\\\ 2 \\\\ 0\\end{matrix} \\right]$; P = $\\left[ \\begin{matrix}x \\\\ y \\\\ z\\end{matrix} \\right]$",
-    "images": []
-   },
-   "parts": [
-    {
-     "id": "hsc-hm1-01-cq-0045-ka",
-     "label": "ক",
-     "level": "knowledge",
-     "marks": 2,
-     "difficulty": "unrated",
-     "text": "যদি A+B = S হয় তবে দেখাও যে S একটি প্রতিসম ম্যাট্রিক্স।",
-     "modelAnswer": ""
-    },
-    {
-     "id": "hsc-hm1-01-cq-0045-kha",
-     "label": "খ",
-     "level": "comprehension",
-     "marks": 4,
-     "difficulty": "unrated",
-     "text": "$B^{2}$+5A–21 এর মান নির্ণয় কর।",
-     "modelAnswer": ""
-    },
-    {
-     "id": "hsc-hm1-01-cq-0045-ga",
-     "label": "গ",
-     "level": "application",
-     "marks": 4,
-     "difficulty": "unrated",
-     "text": "AP=C হলে, নির্ণায়কের সাহায্যে সমাধান কর।",
-     "modelAnswer": ""
-    }
-   ],
-   "source": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
    "id": "hsc-hm1-01-cq-0046",
    "class": "hsc",
    "subject": "higher-math-1",
@@ -6830,6 +6783,706 @@
     "ঘ": "$12$"
    },
    "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0146",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\begin{bmatrix} 3 & 2 \\\\ 2 & 1 \\end{bmatrix}$ এর বিপরীত ম্যাট্রিক্স নিচের কোনটি?",
+   "options": {
+    "ক": "$\\ \\begin{bmatrix} 1 & - 2 \\\\ - 2 & 3 \\end{bmatrix}$",
+    "খ": "$\\ \\begin{bmatrix} - 1 & 2 \\\\ 2 & - 3 \\end{bmatrix}$",
+    "গ": "$\\ \\begin{bmatrix} 1 & 3 \\\\ 2 & 2 \\end{bmatrix}$",
+    "ঘ": "$\\ \\begin{bmatrix} - 3 & 2 \\\\ 2 & - 1 \\end{bmatrix}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0147",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি সমঘাতি ম্যাট্রিক্স?",
+   "options": {
+    "ক": "$\\ \\begin{bmatrix} - 2 & - 2 \\\\ - 2 & - 1 \\end{bmatrix}$",
+    "খ": "$\\ \\begin{bmatrix} - 2 & 1 \\\\ - 2 & - 1 \\end{bmatrix}$",
+    "গ": "$\\ \\begin{bmatrix} 2 & 1 \\\\ - 2 & - 1 \\end{bmatrix}$",
+    "ঘ": "$\\ \\begin{bmatrix} 2 & 1 \\\\ - 2 & 1 \\end{bmatrix}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0148",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি $A$ এবং $B$ ম্যাট্রিক্স হয়, তবে ${(AB)}^{t} = ?$",
+   "options": {
+    "ক": "$B^{t}A^{t}$",
+    "খ": "$\\ A^{t}B^{t}$",
+    "গ": "$\\ AB$",
+    "ঘ": "$\\ BA$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0149",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$A = \\begin{bmatrix} 1 & - 2 \\\\ 0 & 5 \\end{bmatrix};B = \\begin{bmatrix} 1 & 0 \\\\ - 2 & 5 \\end{bmatrix};\\ \\ C = \\begin{bmatrix} - 1 & 0 \\\\ 2 & - 5 \\end{bmatrix}$ হলে–\n$(i)A$ ও $B$ পরস্পর প্রতিসম\n$(ii)A$ ও $C$ পরস্পর বিপ্রতিসম\n$(iii)B$ ও $C$ পরস্পর বিপরীত\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "$\\ (i)$ ও $(ii)$",
+    "খ": "$\\ (i)$ ও $(iii)$",
+    "গ": "$\\ (ii)$ ও $(iii)$",
+    "ঘ": "$\\ (i),(ii)$ ও $(iii)$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0150",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $A = \\begin{bmatrix} - 1 \\\\ 2 \\\\ 1 \\end{bmatrix};\\ \\ B = \\begin{bmatrix} 2 & 3 & - 4 \\end{bmatrix};\\ C = \\begin{bmatrix} 1 & - 4 & 6 \\\\ 2 & 0 & - 7 \\\\ 3 & 5 & 0 \\end{bmatrix}$\nনিচের কোনটি নির্ণয় করা সম্ভব?",
+   "options": {
+    "ক": "$\\ AB$",
+    "খ": "$\\ B + A$",
+    "গ": "$\\ AC$",
+    "ঘ": "$\\ CB$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0151",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $A = \\begin{bmatrix} - 1 \\\\ 2 \\\\ 1 \\end{bmatrix};\\ \\ B = \\begin{bmatrix} 2 & 3 & - 4 \\end{bmatrix};\\ C = \\begin{bmatrix} 1 & - 4 & 6 \\\\ 2 & 0 & - 7 \\\\ 3 & 5 & 0 \\end{bmatrix}$\n$BC$ এর ক্রম হবে?",
+   "options": {
+    "ক": "$1 \\times 1$",
+    "খ": "$1 \\times 3$",
+    "গ": "$3 \\times 1$",
+    "ঘ": "$3 \\times 3$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0152",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$2P$ নিচের কোনটি?",
+   "options": {
+    "ক": "$\\begin{bmatrix} 2 & 4 & 3 \\\\ 6 & 0 & 2 \\\\ 1 & 2 & 10 \\end{bmatrix}$",
+    "খ": "$\\begin{bmatrix} 2 & 4 & 6 \\\\ 6 & 0 & 4 \\\\ 2 & 4 & 10 \\end{bmatrix}$",
+    "গ": "$\\begin{bmatrix} 2 & 2 & 6 \\\\ 6 & 0 & 4 \\\\ 2 & 2 & 5 \\end{bmatrix}$",
+    "ঘ": "$\\begin{bmatrix} 2 & 2 & 3 \\\\ 3 & 0 & 2 \\\\ 1 & 2 & 10 \\end{bmatrix}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0153",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$P - 2I = $কত?",
+   "options": {
+    "ক": "$\\begin{bmatrix} 1 & 2 & 1 \\\\ 3 & 0 & 1 \\\\ 1 & 2 & 3 \\end{bmatrix}$",
+    "খ": "$\\begin{bmatrix} - 1 & 2 & 1 \\\\ 3 & 0 & 1 \\\\ 1 & 2 & 1 \\end{bmatrix}$",
+    "গ": "$\\begin{bmatrix} - 1 & 2 & 3 \\\\ 3 & - 2 & 2 \\\\ 1 & 2 & 3 \\end{bmatrix}$",
+    "ঘ": "$\\begin{bmatrix} - 1 & 2 & 3 \\\\ 3 & 0 & 2 \\\\ 1 & 2 & - 3 \\end{bmatrix}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0154",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "শূন্যঘাতি ম্যাট্রিক্স নিচের কোনটি?",
+   "options": {
+    "ক": "$\\begin{bmatrix} 2 & - 2 \\\\ 2 & 2 \\end{bmatrix}$",
+    "খ": "$\\ \\begin{bmatrix} 2 & - 2 \\\\ 2 & - 2 \\end{bmatrix}$",
+    "গ": "$\\ \\begin{bmatrix} - 2 & - 2 \\\\ 2 & - 2 \\end{bmatrix}$",
+    "ঘ": "$\\ \\begin{bmatrix} - 2 & - 2 \\\\ - 2 & - 2 \\end{bmatrix}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0155",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি অভেদঘাতি ম্যাট্রিক্স?",
+   "options": {
+    "ক": "$\\begin{bmatrix} - 2 & - 3 \\\\ - 1 & - 2 \\end{bmatrix}$",
+    "খ": "$\\ \\begin{bmatrix} - 2 & 3 \\\\ - 1 & 2 \\end{bmatrix}$",
+    "গ": "$\\ \\begin{bmatrix} - 2 & - 3 \\\\ 1 & 2 \\end{bmatrix}$",
+    "ঘ": "$\\ \\begin{bmatrix} 2 & 3 \\\\ - 1 & - 2 \\end{bmatrix}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0156",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি প্রতিসম ম্যাট্রিক্স?",
+   "options": {
+    "ক": "$\\begin{bmatrix} - 1 & 0 & 1 \\\\ 2 & 3 & 0 \\\\ 4 & 1 & 3 \\end{bmatrix}$",
+    "খ": "$\\begin{bmatrix} 2 & 0 & - 1 \\\\ 0 & 3 & 1 \\\\ - 1 & 1 & 4 \\end{bmatrix}$",
+    "গ": "$\\begin{bmatrix} - 1 & 0 & 1 \\\\ - 2 & 3 & 0 \\\\ 4 & 1 & 3 \\end{bmatrix}$",
+    "ঘ": "$\\begin{bmatrix} 2 & 0 & - 1 \\\\ 0 & 3 & 1 \\\\ - 1 & 0 & 4 \\end{bmatrix}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0157",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$A = \\begin{bmatrix} - 1 & 0 & 1 \\\\ 2 & 3 & 0 \\\\ 4 & 1 & 3 \\end{bmatrix}$ হলে, $A$ ম্যাট্রিক্সের ট্রান্সপোজ ম্যাট্রিক্স নিচের কোনটি?",
+   "options": {
+    "ক": "$\\begin{bmatrix} - 1 & 2 & 4 \\\\ 0 & 3 & 1 \\\\ 1 & 0 & 3 \\end{bmatrix}$",
+    "খ": "$\\ \\begin{bmatrix} - 1 & 1 & 0 \\\\ 2 & 0 & 3 \\\\ 4 & 3 & 1 \\end{bmatrix}$",
+    "গ": "$\\ \\begin{bmatrix} 0 & - 1 & 1 \\\\ 3 & 2 & 0 \\\\ 1 & 4 & 3 \\end{bmatrix}$",
+    "ঘ": "$\\ \\begin{bmatrix} 1 & - 1 & 0 \\\\ 0 & 2 & 3 \\\\ 3 & 4 & 1 \\end{bmatrix}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0158",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\lbrack\\begin{matrix} 1 & 2 & 5 \\end{matrix}\\rbrack$ ও $\\begin{bmatrix} 3 \\\\ 9 \\\\ 0 \\end{bmatrix}$ এর গুণফল কত?",
+   "options": {
+    "ক": "$\\begin{bmatrix} 3 & 6 & 15 \\\\ 9 & 18 & 45 \\\\ 0 & 0 & 0 \\end{bmatrix}$",
+    "খ": "$\\begin{bmatrix} 24 \\\\ 72 \\\\ 0 \\end{bmatrix}$",
+    "গ": "$\\lbrack 21\\rbrack$",
+    "ঘ": "অনির্ণেয়"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0159",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$A = (2\\ \\ 1)$ এবং $B = \\begin{pmatrix} 1 & - 2 & 0 \\\\ 4 & 5 & - 3 \\end{pmatrix}$ হলে $AB = ?$",
+   "options": {
+    "ক": "$\\begin{pmatrix} 6 & 1 & - 3 \\end{pmatrix}$",
+    "খ": "$\\begin{pmatrix} 6 & 4 & - 3 \\end{pmatrix}$",
+    "গ": "$(\\begin{matrix} 2 & 1 & 3 \\end{matrix})$",
+    "ঘ": "$(\\begin{matrix} 1 & 1 & - 2 \\end{matrix})$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0160",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি $AX\\ = \\begin{bmatrix} 0 & 1 \\\\ - 1 & 0 \\end{bmatrix}\\ \\begin{bmatrix} x \\\\ y \\end{bmatrix} = \\begin{bmatrix} y \\\\ - x \\end{bmatrix}$ হয় তবে $XA^{2}$ এর মান কত হবে?",
+   "options": {
+    "ক": "$\\begin{bmatrix} - x \\\\ - y \\end{bmatrix}$",
+    "খ": "$\\ \\begin{bmatrix} x \\\\ - y \\end{bmatrix}$",
+    "গ": "$\\ \\begin{bmatrix} - y \\\\ - x \\end{bmatrix}$",
+    "ঘ": "অনির্ণেয়"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0161",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| \\begin{matrix} 1 & 2 & 3 \\\\ 4 & 5 & 6 \\\\ 7 & 8 & 9 \\end{matrix} \\right| =$ কত?",
+   "options": {
+    "ক": "$0$",
+    "খ": "$1$",
+    "গ": "$2$",
+    "ঘ": "$4$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0162",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| \\begin{matrix} p & q & r \\\\ 0 & x & y \\\\ 0 & 0 & z \\end{matrix} \\right|$ নির্ণায়কের মান কত?",
+   "options": {
+    "ক": "$xyz\\ $",
+    "খ": "$\\ pqr$",
+    "গ": "$\\ pxz$",
+    "ঘ": "$\\ pxy$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0163",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| \\begin{matrix} \\log x & \\log y & \\log z \\\\ \\log{2x} & \\log{2y} & \\log{2z} \\\\ \\log{3x} & \\log{3y} & \\log{3z} \\end{matrix} \\right|$ এর মান কত হবে?",
+   "options": {
+    "ক": "$0$",
+    "খ": "$\\log\\frac{2}{3}$",
+    "গ": "$\\log\\frac{3}{2}$",
+    "ঘ": "$I$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0164",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| \\begin{matrix} 1 & bc & bc(b + c) \\\\ 1 & ca & ca(c + a) \\\\ 1 & ab & ab(a + b) \\end{matrix} \\right|$ এর মান কত?",
+   "options": {
+    "ক": "$abc\\ (a + b + c)$",
+    "খ": "$4abc$",
+    "গ": "$1$",
+    "ঘ": "$0$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0165",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| \\begin{matrix} 3 & x \\\\ 2 & 1 \\end{matrix} \\right|$ নির্ণায়কটির মান $( - 1)$ হলে $x$ এর মান কত?",
+   "options": {
+    "ক": "$- 2$",
+    "খ": "$0$",
+    "গ": "$2$",
+    "ঘ": "$4$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0166",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| \\begin{matrix} 1 + x & 0 & 0 \\\\ 0 & (1 + x)^{2} & 0 \\\\ 0 & 0 & (1 + x)^{3} \\end{matrix} \\right| = 0$ হলে $x$ এর মান কত?",
+   "options": {
+    "ক": "$- 1$",
+    "খ": "$0$",
+    "গ": "$1$",
+    "ঘ": "$3$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0167",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$A = \\begin{pmatrix} \\cos\\theta & - \\sin\\theta \\\\ \\sin\\theta & \\cos\\theta \\end{pmatrix}$ হয় তবে $|A|$ এর মান কত?",
+   "options": {
+    "ক": "$- 1$",
+    "খ": "$0$",
+    "গ": "$1$",
+    "ঘ": "$2$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0168",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$A = \\begin{bmatrix} \\cos\\theta & - \\sin\\theta \\\\ \\sin\\theta & \\cos\\theta \\end{bmatrix}$ এবং $\\left| A^{2} \\right| = 1$ হয়, তবে $\\theta$ এর মান কত?",
+   "options": {
+    "ক": "$0{^\\circ},\\ \\ 30{^\\circ}$",
+    "খ": "$\\ 30{^\\circ},\\ \\ 45{^\\circ}$",
+    "গ": "$\\ 0{^\\circ},\\ \\ 45{^\\circ}$",
+    "ঘ": "$\\ 45{^\\circ},\\ \\ 60{^\\circ}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0169",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি ব্যতিক্রমী ম্যাট্রিক্স?",
+   "options": {
+    "ক": "$\\begin{bmatrix} 4 & 6 \\\\ - 2 & 3 \\end{bmatrix}$",
+    "খ": "$\\ \\begin{bmatrix} - 4 & 6 \\\\ 2 & 3 \\end{bmatrix}$",
+    "গ": "$\\ \\begin{bmatrix} 4 & - 6 \\\\ - 2 & - 3 \\end{bmatrix}$",
+    "ঘ": "$\\ \\begin{bmatrix} - 4 & - 6 \\\\ - 2 & - 3 \\end{bmatrix}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0170",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোন ম্যাট্রিক্সটি অব্যতিক্রমী?",
+   "options": {
+    "ক": "$\\ \\begin{bmatrix} 7 & 8 \\\\ 2 & 3 \\end{bmatrix}$",
+    "খ": "$\\ \\begin{bmatrix} 8 & 10 \\\\ 4 & 5 \\end{bmatrix}$",
+    "গ": "$\\ \\begin{bmatrix} 6 & 5 \\\\ 6 & 5 \\end{bmatrix}$",
+    "ঘ": "$\\ \\begin{bmatrix} 4 & 16 \\\\ 2 & 8 \\end{bmatrix}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0171",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\begin{bmatrix} m - 2 & 6 \\\\ 2 & m - 3 \\end{bmatrix}$ ম্যাট্রিক্সটি ব্যতিক্রমী হবে যখন $m =$ কত?",
+   "options": {
+    "ক": "$- 1,\\ 6$",
+    "খ": "$\\ 1,\\ - 6$",
+    "গ": "$\\ 6,\\ - 1$",
+    "ঘ": "$\\ - 1,\\ - 6$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0172",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix}$ ম্যাট্রিক্সটি–\n$(i)$ স্কেলার ম্যাট্রিক্স\n$(ii)$ অভেদঘাতি\n$(iii)$ বিপ্রতিসম ম্যাট্রিক্স\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "$\\ (i)$ ও $(ii)$",
+    "খ": "$\\ (i)$ ও $(iii)$",
+    "গ": "$\\ (ii)$ ও $(iii)$",
+    "ঘ": "$\\ (i),(ii)$ ও $(iii)$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0173",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$A = \\begin{pmatrix} - 2 & 3 \\\\ - 2 & 4 \\end{pmatrix}$ হয় তাহলে–\n$(i)|A| = - 2$\n$(ii)|A + 2I| = 6$\n$(iii)A^{2} = \\begin{pmatrix} - 2 & 6 \\\\ - 4 & 10 \\end{pmatrix}$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "$\\ (i)$ ও $(ii)$",
+    "খ": "$\\ (i)$ ও $(iii)$",
+    "গ": "$\\ (ii)$ ও $(iii)$",
+    "ঘ": "$\\ (i),(ii)$ ও $(iii)$"
+   },
+   "answer": "ঘ",
    "explanation": "",
    "source": "",
    "review": {

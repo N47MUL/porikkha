@@ -1109,103 +1109,6 @@
    }
   },
   {
-   "id": "hsc-hm1-06-cq-0018",
-   "class": "hsc",
-   "subject": "higher-math-1",
-   "chapter": "ch-06",
-   "type": "cq",
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 10,
-   "stimulus": {
-    "text": "$\\left( \\mathbf{i} \\right)\\mathbf{sin\\ }\\mathbf{\\theta + cosec\\ \\theta =}\\frac{5}{2}\\mathbf{\\ ;}\\left( \\mathbf{ii} \\right)\\mathbf{y = sin}\\mathbf{2}\\mathbf{x}$",
-    "images": []
-   },
-   "parts": [
-    {
-     "id": "hsc-hm1-06-cq-0018-ka",
-     "label": "ক",
-     "level": "knowledge",
-     "marks": 2,
-     "difficulty": "unrated",
-     "text": "$sec\\ \\theta = \\frac{5}{2}$হলে,প্রমাণ কর যে,$cot^{2}$ $\\theta$ + $cosec^{2}$ $\\ \\theta$= $\\frac{29}{21}$.",
-     "modelAnswer": "এখানে, $sec\\ \\theta = \\frac{5}{2}$\nবা,$\\frac{1}{\\cos\\theta} = \\frac{5}{2}$\nবা, $cos\\ \\theta = \\frac{2}{5}$\nএখন, $sin^{2}$ $\\ \\theta$ = 1 - $cos^{2}$ $\\ \\theta$ = 1 – ($\\frac{2}{5}$ $)^{2}$ = $\\frac{21}{25}$\nবা, $sin\\theta = \\sqrt{\\frac{21}{25}} = \\frac{\\sqrt{21}}{5}$\nএবং $cot\\theta = \\frac{cos\\theta}{sin\\theta} = \\frac{\\frac{2}{5}}{\\frac{\\sqrt{21}}{5}} = \\frac{2}{\\sqrt{21}}$\nআবার, $cosec\\theta = \\frac{1}{sin\\theta} = \\frac{1}{\\frac{\\sqrt{21}}{5}} = \\frac{5}{\\sqrt{21}}$\nবামপক্ষ = $\\cot^{2}\\theta + {cosec}^{2}\\theta$\n=$\\left( \\frac{2}{\\sqrt{21}} \\right)^{2} + \\left( \\frac{5}{\\sqrt{21}} \\right)^{2} = \\frac{4}{21} + \\frac{25}{21} = \\frac{4 + 25}{21} = \\frac{29}{21} =$ডানপক্ষ\n$\\therefore$ $cot^{2}$ $\\theta$ + $cosec^{2}$ $\\ \\theta$= $\\frac{29}{21}$. (প্রমাণিত)"
-    },
-    {
-     "id": "hsc-hm1-06-cq-0018-kha",
-     "label": "খ",
-     "level": "comprehension",
-     "marks": 4,
-     "difficulty": "unrated",
-     "text": "$\\left( \\mathbf{i} \\right)$এর আলোকে প্রমাণ কর যে,\n$cosec^{n}$ $\\theta$ + $sin^{n}$ $\\ \\theta$ = $2^{n}$ + $2^{-n}$.",
-     "modelAnswer": "দেওয়া আছে,\n$sin\\theta + cosec\\theta = \\frac{5}{2}$\nবা, $sin\\theta + \\frac{1}{sin\\theta} = \\frac{5}{2}$\nবা, $\\frac{\\sin^{2}\\theta + 1}{sin\\theta} = \\frac{5}{2}$\nবা, $2\\sin^{2}\\theta + 2 = 5sin\\theta$\nবা, $2\\sin^{2}\\theta - 5sin\\theta + 2 = 0$\nবা, $2\\sin^{2}\\theta - sin\\theta - 4sin\\theta + 2 = 0$\nবা, $sin\\theta(2sin\\theta - 1) - 2(2sin\\theta - 1) = 0$\nবা, $(2sin\\theta - 1)(sin\\theta - 2) = 0$\nহয় $2\\sin\\theta - 1 = 0$অথবা, $\\sin\\theta - 2 = 0$\nবা,$2\\sin\\theta = 1$বা$\\sin\\theta = 2:$ যা গ্রহণযোগ্য নয়\nবা,$\\sin\\theta = \\frac{1}{2}$\n$\\therefore cosec\\theta = \\frac{1}{sin\\theta} = \\frac{1}{\\frac{1}{2}} = 2$\nবামপক্ষ$= {cosec}^{n}\\theta + \\sin^{n}\\theta$\n$= 2^{\\pi} + \\left( \\frac{1}{2} \\right)^{n} = 2^{n} + \\frac{1}{2^{n}} = 2^{n} + 2^{- n} =$ডানপক্ষ (প্রমাণিত)"
-    },
-    {
-     "id": "hsc-hm1-06-cq-0018-ga",
-     "label": "গ",
-     "level": "application",
-     "marks": 4,
-     "difficulty": "unrated",
-     "text": "$- \\pi \\leq x \\leq \\pi$ব্যবধিতে $(ii)$ এর লেখচিত্র অঙ্কন করো ।",
-     "modelAnswer": "দেওয়া আছে, $y = sin2x$ ($- \\pi \\leq x \\leq \\pi$)\nএখন $- \\pi \\leq x \\leq \\pi$ অর্থাৎ $- 180\\mathbf{{^\\circ}} \\leq x \\leq 180\\mathbf{{^\\circ}}$ ব্যবধিতে থেকে $x$ এবং $y$ এর মানগুলো নিচের ছকে লিপিবদ্ধ\n$x$অক্ষ বরাবর ছোট বর্গক্ষেত্রের $1$বাহু $= 10{^\\circ}$ এবং $y$ অক্ষ বরাবর ছোট বর্গ ক্ষেত্রের $10$বাহু $= 1$ একক ধরে উপরোক্ত বিন্দুগুলির সাহায্যে লেখচিত্র অঙ্কন করি।\n[[img:data/media/hsc-hm1/ch06-image30.png]]",
-     "answerTables": [
-      {
-       "head": [
-        "X",
-        "-180",
-        "-150",
-        "-120",
-        "-135",
-        "-90",
-        "-60",
-        "-45",
-        "-30"
-       ],
-       "rows": [
-        [
-         "Y",
-         "0",
-         "0.87",
-         "0.87",
-         "1",
-         "0",
-         "-0.87",
-         "-1",
-         "-0.87"
-        ],
-        [
-         "0",
-         "30",
-         "45",
-         "60",
-         "90",
-         "120",
-         "135",
-         "150",
-         "180"
-        ],
-        [
-         "0",
-         "0.87",
-         "1",
-         "0.87",
-         "0",
-         "-0.87",
-         "-1",
-         "-.87",
-         "0"
-        ]
-       ]
-      }
-     ]
-    }
-   ],
-   "source": "অতিরিক্ত প্রশ্ন",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
    "id": "hsc-hm1-06-cq-0019",
    "class": "hsc",
    "subject": "higher-math-1",
@@ -4752,31 +4655,6 @@
    }
   },
   {
-   "id": "hsc-hm1-06-mcq-0086",
-   "class": "hsc",
-   "subject": "higher-math-1",
-   "chapter": "ch-06",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "[[img:data/media/hsc-hm1/mcq-c6-79.png]]\nθএর মান কত?",
-   "options": {
-    "ক": "30°",
-    "খ": "60°",
-    "গ": "45°",
-    "ঘ": "90°"
-   },
-   "answer": "ক",
-   "explanation": "sin θ = $\\frac{1}{2}$ ∴θ = 30°",
-   "source": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
    "id": "hsc-hm1-06-mcq-0087",
    "class": "hsc",
    "subject": "higher-math-1",
@@ -5602,6 +5480,906 @@
      "modelAnswer": ""
     }
    ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-mcq-0101",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{\\pi}{2} \\leq \\theta \\leq \\pi$ এবং $\\sin\\theta = \\frac{12}{13}$ হলে $\\tan\\theta =$ কত?",
+   "options": {
+    "ক": "$- \\frac{5}{13}$",
+    "খ": "$- \\frac{12}{5}$",
+    "গ": "$\\frac{12}{5}$",
+    "ঘ": "$\\frac{12}{13}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-mcq-0102",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\sin{\\ (4x + 1)}$ পর্যায় কোনটি?",
+   "options": {
+    "ক": "$2\\pi$",
+    "খ": "$\\frac{2\\pi}{3}$",
+    "গ": "$\\ \\pi$",
+    "ঘ": "$\\frac{\\pi}{2}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-mcq-0103",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{\\pi}{2} \\leq \\theta \\leq \\pi$ এবং $\\sin\\theta = \\frac{4}{5}$ হলে–\n$(i)$ কোণ উৎপাদনকারী রেখার অবস্থান দ্বিতীয় চতুর্ভাগে\n$(ii)\\cos\\theta = \\frac{3}{5}$\n$(iii)\\tan^{2}\\theta = \\frac{16}{9}$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "$\\ (i)$ ও $(ii)$",
+    "খ": "$\\ (i)$ ও $(iii)$",
+    "গ": "$\\ (ii)$ ও $(iii)$",
+    "ঘ": "$\\ (i),(ii)$ ও $(iii)$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-mcq-0104",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$f(x) = 2\\cos x$ফাংশনটির–\n$(i)$ রেঞ্জ $R_{f} = \\lbrack - 2,\\ 2\\rbrack$\n$(ii)$ পর্যায়কাল, $2\\pi$\n$(iii)$ লেখচিত্র $y$-অক্ষের সাপেক্ষে প্রতিসম\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "$\\ (i)$ ও $(ii)$",
+    "খ": "$\\ (i)$ ও $(iii)$",
+    "গ": "$\\ (ii)$ ও $(iii)$",
+    "ঘ": "$\\ (i),(ii)$ ও $(iii)$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-mcq-0105",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: একটি ত্রিভুজের তিনটি কোণের অনুপাত $3:4:5$। অনুপাতের সাধারণ রাশি $x$।\n$x$-এর মান কত?",
+   "options": {
+    "ক": "$30$",
+    "খ": "$18$",
+    "গ": "$15$",
+    "ঘ": "$12$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-mcq-0106",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: একটি ত্রিভুজের তিনটি কোণের অনুপাত $3:4:5$। অনুপাতের সাধারণ রাশি $x$।\nবৃহত্তর কোণটির বৃত্তীয় মান কত?",
+   "options": {
+    "ক": "$\\frac{{7\\pi}^{c}}{12}$",
+    "খ": "$\\ \\frac{{5\\pi}^{c}}{12}$",
+    "গ": "$\\ \\frac{\\pi^{c}}{3}$",
+    "ঘ": "$\\ \\frac{\\pi^{c}}{4}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-mcq-0107",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: [[img:data/media/hsc-hm1/t-o4-image1.png]]\n$\\theta =$ কত রেডিয়ান?",
+   "options": {
+    "ক": "$\\frac{3}{2}$",
+    "খ": "$\\frac{2}{3}$",
+    "গ": "$\\frac{1}{2}$",
+    "ঘ": "$2$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-mcq-0108",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: [[img:data/media/hsc-hm1/t-o4-image1.png]]\n$OA =$ কত সে.মি.?",
+   "options": {
+    "ক": "$8$",
+    "খ": "$9$",
+    "গ": "$12$",
+    "ঘ": "$18$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-mcq-0109",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: [[img:data/media/hsc-hm1/t-o4-image1.png]]\n$OAB$ বৃত্তকলার ক্ষেত্রফল কত বর্গ সে.মি.?",
+   "options": {
+    "ক": "$15$",
+    "খ": "$21$",
+    "গ": "$27$",
+    "ঘ": "$54$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-mcq-0110",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\sin\\theta = \\frac{12}{13}$ হলে, $\\tan\\theta$এর মান–",
+   "options": {
+    "ক": "$\\frac{12}{3}$",
+    "খ": "$\\frac{5}{12}$",
+    "গ": "$\\pm \\frac{12}{5}$",
+    "ঘ": "$\\pm \\frac{5}{12}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-mcq-0111",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\cos\\theta + \\sin{\\theta = \\sqrt{2}}\\cos\\theta$হলে, $\\cos{\\theta - \\sin\\theta}$ এর মান হবে–",
+   "options": {
+    "ক": "$\\pm \\sqrt{2}\\sin\\theta$",
+    "খ": "$\\ {2\\ sin}\\theta$",
+    "গ": "$\\ {\\sqrt{2}\\ sin}\\theta$",
+    "ঘ": "$\\ \\sqrt{{2\\ sin}\\theta}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-mcq-0112",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\sin A = \\frac{1}{2}$ এবং $\\cos B = \\frac{1}{\\sqrt{3}}$ হলে, $\\tan A\\tan B$ এর মান হবে–",
+   "options": {
+    "ক": "$\\frac{2}{3}$",
+    "খ": "$\\frac{\\sqrt{2}}{\\sqrt{3}}$",
+    "গ": "$\\frac{\\sqrt{3}}{\\sqrt{2}}$",
+    "ঘ": "$\\frac{3}{2}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-mcq-0114",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "${cosec}^{2}\\ \\theta\\tan\\theta + \\sec^{2}\\theta\\cot\\theta$ এর মান হবে–",
+   "options": {
+    "ক": "$2\\sin\\theta\\cos\\theta$",
+    "খ": "$\\ \\sin\\theta\\cos\\theta$",
+    "গ": "$\\ 2\\sec\\theta{cosec}\\theta$",
+    "ঘ": "$\\ \\sec\\theta{cosec}\\theta$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-mcq-0115",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\tan\\theta = \\frac{3}{4}$ হলে, $\\frac{\\sin\\theta - \\cos\\theta}{\\sin{\\theta + \\cos\\theta}}$ এর মান–",
+   "options": {
+    "ক": "$7$",
+    "খ": "$\\frac{1}{7}$",
+    "গ": "$- \\frac{1}{7}$",
+    "ঘ": "$- 7$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-mcq-0116",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\tan{90{^\\circ}}$ এর মান–",
+   "options": {
+    "ক": "$0$",
+    "খ": "$1$",
+    "গ": "$\\frac{1}{2}$",
+    "ঘ": "অনির্ণেয়"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-mcq-0117",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি মিথ্যা?",
+   "options": {
+    "ক": "$\\cot{( - \\theta)} = - \\cot\\theta$",
+    "খ": "$\\ \\sin{( - \\theta)} = - \\sin\\theta$",
+    "গ": "$\\ \\cos{( - \\theta)} = \\cos\\theta$",
+    "ঘ": "$\\ \\tan{( - \\theta)} = - \\tan\\theta$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-mcq-0118",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\tan\\theta = \\sqrt{3}$ হলে$\\ \\theta$ এর মান কত?",
+   "options": {
+    "ক": "$30{^\\circ}$",
+    "খ": "$\\ 45{^\\circ}$",
+    "গ": "$\\ 60{^\\circ}$",
+    "ঘ": "$\\ 90{^\\circ}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-mcq-0119",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\sin\\theta = \\frac{1}{\\sqrt{2}}$হলে, $\\sec\\theta$ এর মান–",
+   "options": {
+    "ক": "$0$",
+    "খ": "$\\frac{1}{2}$",
+    "গ": "$\\sqrt{2}$",
+    "ঘ": "$\\frac{\\sqrt{3}}{2}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-mcq-0120",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\tan\\theta = \\frac{a}{b}$ হলে, $\\cos\\theta$ এর মান কত?",
+   "options": {
+    "ক": "$\\frac{a}{a^{2} + b^{2}}$",
+    "খ": "$\\ \\frac{a}{\\sqrt{a^{2} + b^{2}}}$",
+    "গ": "$\\ \\frac{b}{a}$",
+    "ঘ": "$\\ \\frac{b}{\\sqrt{a^{2} + b^{2}}}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-mcq-0121",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\cos A = \\frac{12}{13}$ হয়, তবে $\\tan A$ এর মান–",
+   "options": {
+    "ক": "$\\pm \\frac{12}{15}$",
+    "খ": "$\\pm \\frac{5}{12}$",
+    "গ": "$\\pm \\frac{15}{12}$",
+    "ঘ": "$\\pm \\frac{13}{12}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-mcq-0122",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দেওয়া আছে,\n$(i)$ রেডিয়ান একটি ধ্রুব কোণ।\n$(ii)$ কোণ পরিমাপের ক্ষেত্রে রেডিয়ানকে বৃত্তীয় একক বলা হয়।\n$(iii)$ ত্রিকোণমিতিক কোণ ধনাত্মক বা ঋণাত্মক হতে পারে।\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "$\\ (i)$ ও $(ii)$",
+    "খ": "$\\ (i)$ ও $(iii)$",
+    "গ": "$\\ (ii)$ ও $(iii)$",
+    "ঘ": "$\\ (i),(ii)$ ও $(iii)$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-mcq-0123",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি $\\tan\\theta = \\frac{5}{12}$ এবং $\\cos\\theta$ ঋণাত্মক হয়, তবে $\\frac{\\sin\\theta + \\cos( - \\theta)}{\\sec( - \\theta) + \\tan\\theta}$ এর মান কত?",
+   "options": {
+    "ক": "$\\frac{26}{51}$",
+    "খ": "$\\frac{51}{26}$",
+    "গ": "$\\frac{15}{26}$",
+    "ঘ": "$\\frac{26}{15}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-mcq-0124",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি $\\tan\\theta = \\frac{5}{12}$ এবং $\\cos\\theta$ ঋণাত্মক হয়, তবে$\\ \\frac{\\sin\\theta + \\cos\\theta}{\\sec\\theta + \\tan\\theta}$ এর মান কত?",
+   "options": {
+    "ক": "$\\frac{24}{39}$",
+    "খ": "$\\frac{34}{39}$",
+    "গ": "$\\frac{51}{26}$",
+    "ঘ": "$\\frac{43}{39}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-mcq-0125",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি $\\sin\\theta = \\frac{5}{13}$ এবং $\\frac{\\pi}{2} < \\theta < \\pi$ হয়, তবে $\\frac{\\tan\\theta + \\sec( - \\theta)}{\\cot\\theta + cosec\\ ( - \\theta)}$ এর মান কত?",
+   "options": {
+    "ক": "$\\frac{3}{10}$",
+    "খ": "$\\frac{5}{7}$",
+    "গ": "$\\frac{5}{12}$",
+    "ঘ": "$\\frac{7}{10}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-mcq-0126",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "রেডিয়ান একটি–",
+   "options": {
+    "ক": "কোণের মৌলিক একক",
+    "খ": "সমকোণ",
+    "গ": "যৌগিক কোণ",
+    "ঘ": "ষাটমূলক কোণ"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-mcq-0127",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি কোনো একটি সমকোণী ত্রিভুজের কোণগুলি সমান্তর প্রগমনে থাকে তবে ক্ষুদ্রতম কোণের মান কোনটি?",
+   "options": {
+    "ক": "$\\frac{\\pi^{c}}{8}$",
+    "খ": "$\\ \\frac{\\pi^{c}}{4}$",
+    "গ": "$\\ \\frac{\\pi^{c}}{2}$",
+    "ঘ": "$\\ \\pi^{c}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-mcq-0128",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$r$ ব্যাসার্ধ বিশিষ্ট বৃত্তের–\n$(i)$ পরিধি হলো $2\\pi r$\n$(ii)$ ক্ষেত্রফল হলো $\\pi r^{2}$\n$(iii)s$ দৈর্ঘ্যের কোনো চাপ কেন্দ্রে $\\theta$ রেডিয়ান কোণ উৎপন্ন করলে $s = r\\theta$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "$\\ (i)$ ও $(ii)$",
+    "খ": "$\\ (i)$ ও $(iii)$",
+    "গ": "$\\ (ii)$ ও $(iii)$",
+    "ঘ": "$\\ (i),(ii)$ ও $(iii)$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-mcq-0129",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোন ত্রিভুজের দুইটি কোণ যথাক্রমে $\\frac{\\pi}{6}$ এবং $150^{g}$ হলে তৃতীয় কোণটি হবে–\n$(i)16\\frac{2^{g}}{3}$\n$(ii)66\\frac{2^{g}}{3}$\n$(iii)\\frac{\\pi}{12}$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "$\\ (i)$ ও $(ii)$",
+    "খ": "$\\ (i)$ ও $(iii)$",
+    "গ": "$\\ (ii)$ ও $(iii)$",
+    "ঘ": "$\\ (i),(ii)$ ও $(iii)$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-mcq-0130",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি সমকোণী ত্রিভুজের একটি সূক্ষ্মকোণ $\\theta$ এবং $\\sin\\theta = \\frac{3}{5}$ হলে, $\\cos\\theta$ এর মান কত?",
+   "options": {
+    "ক": "$\\frac{5}{3}$",
+    "খ": "$\\frac{4}{3}$",
+    "গ": "$\\frac{5}{4}$",
+    "ঘ": "$\\frac{4}{5}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-mcq-0131",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোণের ডিগ্রি ও রেডিয়ান পরিমাপের ক্ষেত্রে–\n$(i)1$রেডিয়ান $1$ সমকোণ অপেক্ষা বড়\n$(ii)1$রেডিয়ান $1{^\\circ}$ অপেক্ষা বড়\n$(iii)1$রেডিয়ান $1$ সমকোণ অপেক্ষা ছোট\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "$\\ (i)$ ও $(ii)$",
+    "খ": "$\\ (i)$ ও $(iii)$",
+    "গ": "$\\ (ii)$ ও $(iii)$",
+    "ঘ": "$\\ (i),(ii)$ ও $(iii)$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-mcq-0132",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি ত্রিভুজের তিনটি কোণের অনুপাত $3:4:5$ ক্ষুদ্রতর কোণটি কত ডিগ্রি?",
+   "options": {
+    "ক": "$60{^\\circ}$",
+    "খ": "$\\ 90{^\\circ}$",
+    "গ": "$\\ 45{^\\circ}$",
+    "ঘ": "$\\ 75{^\\circ}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-mcq-0133",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি চাকার ব্যাসার্ধ $0.47$ মিটার এবং চাকাটি প্রতি সেকেন্ডে $5$ বার ঘুরলে–\n$(i)$ চাকাটির পরিধি $2.95$ মিটার (প্রায়)\n$(ii)$ প্রতি সেকেন্ডে চাকাটি $14.75$ মিটার দূরত্ব অতিক্রম করে\n$(iii)$ চাকাটির গতিবেগ ঘন্টায় $15.83$ মিটার।\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "$\\ (ii)$ ও $(iii)$",
+    "খ": "$\\ (i)$ ও $(iii)$",
+    "গ": "$\\ (i)$ ও $(ii)$",
+    "ঘ": "$\\ (i),(ii)$ ও $(iii)$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-mcq-0134",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি জ্যামিতিক কোণ?",
+   "options": {
+    "ক": "$- \\frac{\\pi}{3}$",
+    "খ": "$\\frac{5\\pi}{3}$",
+    "গ": "$\\ \\frac{7\\pi}{3}$",
+    "ঘ": "$\\ \\pi$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-mcq-0135",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(i)$ চাপ $AB = r$ হলে, $\\theta = I^{c}$\n$(ii)\\pi^{c} = 180{^\\circ}$\n$(iii)BP\\bot OA\\sec{\\theta =}\\frac{OB}{BP}$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "$\\ (ii)$ ও $(iii)$",
+    "খ": "$\\ (i)$ ও $(iii)$",
+    "গ": "$\\ (i)$ ও $(ii)$",
+    "ঘ": "$\\ (i),(ii)$ ও $(iii)$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-mcq-0136",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$(i)\\tan^{2}\\ \\theta = 1 - \\sec^{2}\\ \\theta$\n$(ii)cosec\\frac{\\pi}{3} = \\frac{2}{\\sqrt{3}}$\n$(iii)\\sec\\theta \\geq 1$অথবা $\\sec\\theta \\leq - 1$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "$\\ (i)$ ও $(ii)$",
+    "খ": "$\\ (i)$ ও $(iii)$",
+    "গ": "$\\ (ii)$ ও $(iii)$",
+    "ঘ": "$\\ (i),(ii)$ ও $(iii)$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-mcq-0137",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোণ $90{^\\circ}$ থেকে বেড়ে $180{^\\circ}$ হলে ${\\ cos}\\theta$ এর মানের ক্ষেত্রে কোনটি প্রযোজ্য হবে?",
+   "options": {
+    "ক": "$0$ থেকে কমে $- 1$ হবে",
+    "খ": "$0$ থেকে বেড়ে $1$ হবে",
+    "গ": "ক ও খ উভয়ই হবে",
+    "ঘ": "কোনটিই হবে না"
+   },
+   "answer": "ক",
+   "explanation": "",
    "source": "",
    "review": {
     "status": "ok"

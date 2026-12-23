@@ -3769,6 +3769,664 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-hm2-09-cq-0021",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "বার্ষিক ক্রিড়া প্রতিযোগিতায় লৌহ গোলক নিক্ষেপ ইভেন্টে একজন খেলোয়াড় u বেগে অনুভূমিকের সাথে $\\alpha$ কোণে লৌহ গোলক নিক্ষেপ করে। গোলকটি সর্বাধিক H উচ্চতায় উঠে এবং R দূরত্বে ভূমিতে পতিত হয়।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-09-cq-0021-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "গোলকটির সর্বাধিক উচ্চতায় পৌছানোর সময় বের কর।",
+     "modelAnswer": "ধরি, কোনো গোলকটি $O$ বিন্দু থেকে $u$ আদিবেগে অনুভূমিকের সাথে $\\alpha$ কোণে প্রক্ষিপ্ত হলো। $O$ বিন্দুতে $u$ বেগের অনুভূমিক লম্বাংশ $ucos\\alpha$ এবং উলম্ব লম্বাংশ $usin\\alpha$ এবং বস্তুকণাটি সর্বাধিক H উচ্চতায় পৌছে।\n[[img:data/media/hsc-hm2x/ch09-image11.jpg]]\nসর্বাধিক উচ্চতায় পৌছানোর সময় $T_{1}$ হলে,\n$T_{1}$ সময়ে বস্তুকণাটির বেগের উল্লম্ব লম্বাংশ 0 হবে।\n$\\therefore 0=usin\\alpha -gT_{1}$\nবা, $T_{1}=\\frac{u}{g}sin\\alpha \\left( Ans. \\right)$"
+    },
+    {
+     "id": "hsc-hm2-09-cq-0021-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, গোলকটির অনুভূমিক পাল্লা $R=\\frac{u^{2}}{g}sin2\\alpha$ এবং $R_{max}=\\frac{u^{2}}{g}$",
+     "modelAnswer": "মনে করি কোনো বস্তুকণা $O$ বিন্দু থেকে $u$ আদিবেগে অনুভূমিকের সাথে $\\alpha$ কোণে প্রক্ষিপ্ত হলো। $O$ বিন্দুতে $u$ এর অনুভূমিক উপাংশ $ucos\\alpha$ এবং উল্লম্ব উপাংশ $usin\\alpha$। অভিকর্ষজ ত্বরণ $g$ নিম্নদিকে উল্লম্বভাবে বিধায় $ucos\\alpha$ এর উপর $g$ এর কোন প্রভাব থাকবে না। বস্তুকণাটি T সময় পর অনুভূমিক তলে ফিরে আসলে লম্বিক সরণ শূন্য হবে।\n[[img:data/media/hsc-hm2x/ch09-image26.jpg]]$\\therefore 0=usin\\alpha .T-\\frac{1}{2}gT^{2}$ বা, $0=2usin\\alpha .T-gT^{2}$\nবা, $gT^{2}-usin\\alpha .T=0$\nবা, $T(gT-2sin\\alpha )=0$\n$\\therefore gT-2usin\\alpha =0\\ [\\because T\\neq 0]$\nবা, $T=\\frac{2u}{g}sin\\alpha$\nঅনুভূমিক পাল্লা R হলে,\n$R=ucos\\alpha .T=ucox\\alpha .\\frac{2u}{g}sin\\alpha$\n$=\\frac{u^{2}}{g}(2sin\\alpha cos\\alpha )=\\frac{u^{2}}{g}sin2\\alpha$\n$\\therefore R=\\frac{u^{2}}{g}sin2\\alpha$ (প্রমাণিত)\nপাল্লা সর্বাধিক হবে যখন $sin2\\alpha$ এর মান সর্বাধিক হবে। অর্থাৎ ..\n$\\begin{matrix}sin2\\alpha =1 \\\\ \\Rightarrow sin2\\alpha =sin90^\\circ  \\\\ \\Rightarrow 2\\alpha =90^\\circ  \\\\ \\Rightarrow \\alpha =45^\\circ \\end{matrix}$\nসুতরাং সর্বাধিক পাল্লার জন্য,\n$R_{max}=\\frac{u^{2}}{g}sin(2\\times 45^\\circ )=\\frac{u^{2}}{g}$\n$\\therefore R_{max}=\\frac{u^{2}}{g}$ (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm2-09-cq-0021-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "গাণিতিক বিশ্লেষণের মাধ্যমে গোলকটির গতিপথ কেমন হবে তা নিরূপণ কর।",
+     "modelAnswer": "গোলকটি ভূমি থেকে $u$ অদিবেগে অনুভূমিকের সাথে $\\alpha$ কোণে নিক্ষেপ করলে যদি $t$ সময়ে $P(x,y)$ বিন্দুতে পৌছে তবে,\nঅনুভূমিক সরণ $x=ucos\\alpha .t\\text{  বা, }t=\\frac{x}{ucos\\alpha }$\nলম্বিক সরণ $y=sin\\alpha .t-\\frac{1}{2}gt^{2}$\n$\\begin{matrix}=usin\\alpha \\frac{x}{ucos\\alpha }=\\frac{1}{2}g\\frac{x^{2}}{u^{2}cos^{2}\\alpha } \\\\ =utan\\alpha -\\frac{gx^{2}}{2u^{2}cos^{2}\\alpha }\\end{matrix}$\n$u,\\alpha ,g$নির্দিষ্ট বলে এরা ধ্রুবক।\n$tan\\alpha =a$ এবং $\\frac{-g}{2u^{2}cos^{2}\\alpha }$ ধরে\n$y=ax+bx^{2}$\nএটি একটি পরাবৃত্তের সমীকরণ বোঝায়।\nসুতরাং গোলকটির গতিপথ একটি পরাবৃত্ত বা প্যারাবোলা হবে।"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-cq-0022",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$S_{t}=u+\\frac{1}{2}f(2t-1)$(সচরাচর প্রতীক)",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-09-cq-0022-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "একটি কণা সমত্বরণে চলে 8-তম ও 15-তম সেকেন্ড যথাক্রমে 540 সে.মি. এবং 960 সে.মি পথ অতিক্রম করল। কণাটি 20 সেকেন্ডে কত দূরত্ব অতিক্রম করবে ?",
+     "modelAnswer": "ধরি ত্বরণ $f$ সে.মি/সে${}^{2}$\n8 তম সেকেন্ডের জন্য\n$s_{t}=540$\nও $s_{t}=u+\\frac{1}{2}f(2t-1)$\nবা, $540=u+\\frac{15}{2}f.................................(i)$\n15 তম সেকেন্ডের জন্য\n$960=u+\\frac{1}{2f(15\\times 2-1)}$\nবা, $960=u+\\frac{29}{2}f.....................(ii)$\n$(i)`$ ও $(ii)$ নং সমাধান করে পাই,\n$u=90$ সে.মি./সে. $f=60$ সে.মি/সে.${}^{2}$\nআবার, $s=ut+\\frac{1}{2}t^{2}$\n20 সেকেন্ডে অতিক্রান্ত দূরত্ব $=90\\times 20+\\frac{1}{2}\\times 60\\times 20^{2}$\n$=13800$ সে.মি"
+    },
+    {
+     "id": "hsc-hm2-09-cq-0022-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "একটি কণা কোনো সরলরেখায় চলে কোনো এক সেকেন্ডে 3 মিটার পথ অতিক্রম করে এবং পরবর্তী 4 সেকেন্ডে 20 মিটার পথ গেল। তার ত্বরণ নির্ণয় কর।",
+     "modelAnswer": "মনে করি, কণাটি $u$ আদিবেগে যাত্রা করে $f$ সমত্বরণে $t$ তম সেকেন্ডে 3 মিটার পথ অতিক্রম করে।\nতাহলে, $3=u+\\frac{1}{2}f(2t-1)=u+ft-\\frac{1}{2}$বা, $u+ft=3+\\frac{1}{2}f$\n$\\begin{matrix}\\therefore 20=u(t+4)+\\frac{1}{2}f(t+4)^{2}-\\left( ut+\\frac{1}{2}ft^{2} \\right)  \\\\ =4u+4ft+8f==4(u+ft)+8f \\\\ =4\\left( 3+\\frac{1}{2}f \\right) +8f=12+10f\\end{matrix}$\nবা, $10f=8$\n$\\therefore$ $f=0.8$ মিটার/সে.${}^{2}$"
+    },
+    {
+     "id": "hsc-hm2-09-cq-0022-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "এট বস্তু p-তম, q-তম এবং r-তম সেকেন্ডে যথাক্রমে a,b,c দূরত্ব অতিক্রম করে, দেখাও যে, $a(q-r)+b(r-p)+c(p-q)=0$",
+     "modelAnswer": "ধরি, বস্তুটির আদিবেগ $u$ ও ত্বরণ $f.$\nসুতরাং P-তম সেকেন্ডে অতিক্রান্ত দূরত্ব $a=u+\\frac{1}{2}f(2p-1)...................(i)$\nq-তম ,, ,, ,, ,, $b=u+\\frac{1}{2}f(2q-1)........................(ii)$\nr-তম ,, ,, ,, ,, $c=u+\\frac{1}{2}f(2r-1).......................(iii)$\nএখন $(ii)$ থেকে $(iii)$ বিয়োগ করে,\n$b-c=u+\\frac{1}{2}f(2q-1)-u-\\frac{1}{2}f(2r-1)$\nবা, $\\frac{1}{2}f(2q-2r)$\nবা, $b-c=f(q-r)$\n$f=\\frac{b-c}{q-r}......................(iv)$\nঅনুরূপভাবে $(iii)$ থেকে $(i)$ বিয়োগ করে পাই,\n$r-p=\\frac{c-a}{f}\\Rightarrow f=\\frac{c-a}{r-p}........................(v)$\n$(iv)$ ও $(v)$হতে পাই,\n$\\frac{b-c}{q-r}=\\frac{c-a}{r-p}$\nবা, $(b-c)(r-p)=(q-r)(c-a)$\nবা, $br-cr+bp-cp=qc-cr-qa+ar$\nবা, $a(q-r)+b(r-p)+c(p-q)=0$ (দেখানো হলো)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-cq-0023",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "স্থির অবস্থান থেকে একটি গাড়ি 2 মি./সে.${}^{2}$ সমত্বরণে এবং এর 84 মিটার পশ্চাৎ হতে একজন সাইকেল চালক 20 মি./সে সমবেগ একসঙ্গে একই দিকে সরলপথে যাত্রা করল।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-09-cq-0023-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সমবেগ ও সমত্বরণের সংজ্ঞা দাও।",
+     "modelAnswer": "সমবেগ: কোনো বস্তুর বেগ যদি সময়ের সাথে সাথে অপরিবর্তিত থাকে, তাকে সমবেগ বলে।\nসমত্বরণ: বেগের পরিবর্তনের হার সুষম হলে অর্থাৎ সময়ের সাথে সাথে বেগের মান ও দিক অপরিবর্তিত থাকলে, তাকে বস্তুটির সমত্বরণ বলে।\n$ $"
+    },
+    {
+     "id": "hsc-hm2-09-cq-0023-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "কখন তারা মিলিত হবে।",
+     "modelAnswer": "[[img:data/media/hsc-hm2x/ch09-image99.jpg]]\nমনে করি, স্থিরাবস্থায় B বিন্দু থেকে একটি গাড়ি ছাড়ার সাথে সাথে একজন সাইকেল আরোহী একই দিকে যাত্রা করে t সময়ে C বিন্দুতে মিলিত হয়।\n$BC=0.t+\\frac{1}{2}.2t^{2}$ [$s=ut+\\frac{1}{2}t^{2}$ সূত্র থেকে]\n$=t^{2}$\n$AC=20t$ [s = vt সূত্র থেকে]\nবা, $AB+BC=20t$\nবা, $84+t^{2}=20t$ [$\\therefore$AB = 84 মি.]\nবা, $t^{2}-20t+84=0$\nবা, $(t-6)(t-14)=0$\n$ $ $\\therefore t=6,14$\n6 সেকেন্ড ও 14 সেকেন্ড সময়ে তারা মিলিত হবে।"
+    },
+    {
+     "id": "hsc-hm2-09-cq-0023-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দুইটি উত্তরের কারণ ব্যাখ্যা কর।",
+     "modelAnswer": "6 সেকেন্ডে গাড়ির গতিবেগ $u+ft=0+2\\times 6=12$ মিটার/সে. যা সাইকেল চালকের বেগ অপেক্ষা কম হওয়ায় আরোহী গাড়িটিকে পিছনে ফেলে চলে যাবে।\nআবার, 14 সেকেন্ডে গাড়ির বেগ $=0+2\\times 14=28$ মি./সে., যা সাইকেল চালকের বেগ অপেক্ষা বেশি। সুতরাং 14 সেকেন্ড পর গাড়িটি সাইকেল আরোহীকে পিছনে ফেলে চলে যাবে।"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-cq-0024",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "O বিন্দু হতে অনুভূমিক বরাবর একটি বস্তুকণা স্থির অবস্থা থেকে সমত্বরণে যাত্রা করে 16 সেকেন্ড পর $ums^{-1}$ বেগ প্রাপ্ত হয়। অতঃপর বস্তুকণাটি। $ums^{-1}$ সমবেগে চলে পরবর্তী আরো 32 সেকেন্ড এবং এই 48 সেকেন্ডে কণাটি P বিন্দুতে পৌছায়; যেখানে, OP= 320 মিটার।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-09-cq-0024-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "বস্তুকণাটির গতিপথকে বেগ সময় লেখচিত্র অঙ্কন করে দেখাও।",
+     "modelAnswer": "[[img:data/media/hsc-hm2x/ch09-image114.jpg]]"
+    },
+    {
+     "id": "hsc-hm2-09-cq-0024-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "u এর মান নির্ণয় কর।",
+     "modelAnswer": "প্রথম 16 সেকেন্ডে বস্তুকণাটির অতিক্রান্ত দূরত্ব $=\\left( \\frac{0+u}{2} \\right) 16$ [ $s=\\left( \\frac{v+u}{2} \\right) t$ সূত্র হতে]\n= 8u মিটার\nপরবর্তী 32 সেকেন্ড অতিক্রান্ত দূরত্ব = 32u মিটার [ s = vt সূত্র হতে]\n$\\therefore 48$ সেকেন্ড মোট অতিক্রান্ত দূরত্ব = 8u + 32u = 40u মিটার\nপ্রশ্নমতে, 40u = 320\n$\\therefore u=8ms^{-1}\\left( Ans. \\right)$"
+    },
+    {
+     "id": "hsc-hm2-09-cq-0024-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "বস্তুকণার গতিপথকে দূরত্ব-সময় লেখচিত্র অঙ্কন কর।",
+     "modelAnswer": "[[img:data/media/hsc-hm2x/ch09-image119.jpg]]"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-cq-0025",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "কোনো বিন্দুতে একই সময়ে$\\alpha$ কোণে ক্রিয়ারত $u$ও $v$বেগদ্বয়ের লীব্ধ$w$।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-09-cq-0025-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$w$ নির্ণয় কর যখন$u=3$ সে,মি /সে,$v=5$ = সে. মি/ সে এবং$\\alpha =60^{∘}$",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-09-cq-0025-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$u=v$হলে লব্ধির মান ও দিক$\\alpha$ এর মাধ্যমে প্রকাশ কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-09-cq-0025-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "লব্ধি বৃহত্তম ও ক্ষুদ্রতম হওয়ার শর্তে নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-cq-0026",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "কোনো বিন্দুতে ক্রিয়ারত$u$ ও$v$ বেগদ্বয়ের লব্ধি।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-09-cq-0026-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$u$ও $v$এর মধ্যবর্তী কোণ নির্ণয় কর যখন $u=v=w$",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-09-cq-0026-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$u$এর দিক বরাবর $w$এর লম্বাংশের পরিমাণ $v$হলে বেগ দুইটির অন্তর্গত কোণ ও লব্ধিকে$u$ ও $v$এর সাহায্যে প্রকাশ কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-09-cq-0026-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে,$u$ কে বিপরীতমুখী করে তার স্থলে$\\left( w^{2}-v^{2} \\right) /u$ বেগ প্রয়োগ করলে লব্ধির মান অপরিবর্তিত থাকবে।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-cq-0027",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একবন্দরে দুইটি জাহাজ স্থির অবস্থান করছিল। একটি জাহাজ উত্তর পূর্বে দিকে$27$ কি ,মি / ঘন্টা বেগে এবং অপর জাহাজটি $36$কি,মি / ঘন্টা বেগে দক্ষিণ পূর্ব দিকে যাত্রা শুরু করল। জাহাজ দুটির বেতার যন্ত্রের সর্বোচ্চ গ্রহণসীমা $450$কি,মি।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-09-cq-0027-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$3$ঘন্টায় জাহাজ দুটির অতিক্রান্ত দূরত্ব নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-09-cq-0027-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দ্বিতীয় জাহাজের আরোহীর সাপেক্ষে প্রথম জাহাজটির বেগের মান ও দিক নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-09-cq-0027-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $10$ঘন্টা পর তাদের যোগাযোগ বিচ্ছিন্ন হয়ে যাবে।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-cq-0028",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "এক ব্যক্তি একটি পাথরের টুকরা খাড়া উপরের দিকে নিক্ষেপ করল। টুকরাটি সর্বোচ্চ$39.2$ $\\begin{matrix} \\\\ \\end{matrix}$ মিটার উঠে ভূমিতে ফিরে আসে।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-09-cq-0028-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "একটি কণা স্থিরাবস্থা হতে সমত্বরণে প্রথম সেকেন্ডে $1$মিটার দূরত্ব অতিক্রম করে। পরবর্তী $1$মিটার দূরত্ব অতিক্রম করতে কত সময় লাগবে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-09-cq-0028-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "পাথরের টুকরাটি সর্বোচ্চ উচ্চতার অর্ধেক অতিক্রম করার সময় বেগ কত হবে।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-09-cq-0028-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "পাথরটি যদি$t_{1}$ ও$t_{2}$ সময়ে ভূমির$h$ উচ্চতায় অবস্থান করে তাহলে দেখাও যে,$2h=gt_{1}t_{2}$",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-cq-0029",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি বলকে একটি বেগে বিভিন্ন কোণে নিক্ষেপ করে বলটি আনুভূমিকভাবে কত দূরত্ব অতিক্রম করে তা পরিমাপ করা হয। বলটি সর্বোচ্চ$R_{max}$ দূরত্ব অতিক্রম করে।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-09-cq-0029-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\alpha$কোণে নিক্ষেপ করলে যদি $R$দূরত্ব অতিক্রম করে তাহলে$R$ ও$R_{max}$ এর সম্পর্ক নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-09-cq-0029-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "অনুভূমিক দূরত্ব ও সর্বোচ্চ উচ্চতা সমান হলে নিক্ষেপ কোণ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-09-cq-0029-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "যদি বলটি দুটি ভিন্ন পথে একই দূরত্ব অতিক্রম করে এবং ঐ পথ দুটিতে বৃহত্তম উচ্চতা $h_{1}$ও $h_{2}$হয় তাহলে প্রমাণ কর যে, $R_{max}$=$2\\left( h_{1}+h_{2} \\right)$",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-cq-0030",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "ঢাকা মেট্রো রেল শেওড়াপাড়া স্টেশনে থেকে যাত্রা শুরু করে সময়ে $s$দূরত্বে শাহবাগ স্টেশনে থামবে।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-09-cq-0030-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "একটি বস্তুকণার $v$বনাম $t$লেখ থেকে ত্বরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-09-cq-0030-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "মেট্রোরেলটি গতিপথের প্রথমাংশ $x$ সমত্বরণে এবং পরে সমমন্দনে চললে দেখাও যে, $\\frac{t^{2}}{2s}=\\frac{1}{x}+\\frac{1}{y}$",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-09-cq-0030-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "মেট্রোরেলটি প্রথম$\\frac{1}{m}$ অংশ সমত্বরণে শেষ $\\frac{1}{n}$অংশ সমমন্দনে এবং অবশিষ্টাংশ সমবেগে চললে প্রমাণ কর যে, সর্বোচ্চ বেগ ও গড়বেগের অনুপাত $\\left( 1+\\frac{1}{m}+\\frac{1}{n} \\right) :1$",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-cq-0031",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$A$বস্তুকে $193ms^{-1}$বেগে খাড়া উপরের দিকে নিক্ষেপ করা হলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-09-cq-0031-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কোন নির্দিষ্ট বেগের মান $10ms^{-1}$হলে তার দুই পাশে তার সাথে $30^{0}$ও $60^{0}$কোণে কার্যরত অংশকদ্বয় নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-09-cq-0031-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$A$বস্তু নিক্ষেপের $6$সে পরে কত বেগে$B$ বস্তুকে এক্ইদিকে নিক্ষেপ করা হলে এটি$A$ বস্তুর সর্বোচ্চ উচ্চতায় মিলিত হবে।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-09-cq-0031-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$A$বস্তুটিকে কত উচ্চতা থেকে বেগে ভূমির সমান্তরাল নিক্ষেপ করলে$5$ সে পর্ ভূমিকে পতিত হবে এবং পতন বেগ কত হবে।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-cq-0032",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি ট্রেন ঘন্টায় $40$ কিমি সমবেগে চলছে। ট্রেনটি$8$ কিমি দৈর্ঘ্যের একটি সুড়ঙ্গ প্রবেশ করার মুহূর্তে ট্রেন লাইনের সমান্তরাল একটি রাস্তা দিয়ে একটি ট্রাক ট্রেনটির $50$মিটার পেছনে থেকে ঘন্টায় $20$কিমি বেগে এবং $0.05m/s^{2}$সমত্বরণে সুড়ঙ্গের দিকে আসছিল। ট্রেনের দৈর্ঘ্য $200$মিটার এবং ট্রাকের দৈর্ঘ্য $10$মিটার।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-09-cq-0032-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$3$ কি.মি দূরত্ব অতিক্রম করতে ট্রেনটির কত সময় লাগবে।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-09-cq-0032-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$5$কি.মি দূরত্ব অতিক্রম করার মুহূর্তে ট্রাকটির বেগ কতহবে এবং কত সময়ে এ দূরত্ব অতিক্রম করবে।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-09-cq-0032-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ট্রেন অথবা ট্রাক কোনটি আগে সুড়ঙ্গ অতিক্রম করবে গাণিতিকভাবে ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-cq-0033",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একজন সাঁতারু$s$ মিটার প্রস্থি বশিষ্ট একটি পুকুর পার হতে$t$ মিনিট সময নেয়। সমান প্রস্থের একটি নদী সোজাসুজি পার হতে $t_{1}$মিনিট সময় নেয়। স্রোতের বেগ$u$ এবং সাঁতারুর বেগ$v$।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-09-cq-0033-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$s=600$মিটার  এবং$t=24$ মিনিট হলে সাঁতারুর বেগকত কিমি /ঘন্টা।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-09-cq-0033-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$v=2u$ হলে সোজাসুজি অপর পাড়ে পৌছাতে স্রোতের সাথে সাঁতারুর দিক নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-09-cq-0033-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে,$u=s\\sqrt{\\frac{1}{t^{2}}-\\frac{1}{t_{1}^{2}}}$ মিটার / মিনিট।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-09-cq-0034",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-09",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি উঁচু ভবনের ছাদ থেকে একখন্ড পাথর ছেড়ে দেয়া হল। বাধাহীনভাবে $1$সে পতনের পর পরর্বতী $4$সেকেন্ডে$98$ মিটার দূরত্ব অতিক্রম করল এবং পরবর্তী $4$সেকেন্ডে $h_{1}$দূরত্ব অতিক্রম করল।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-09-cq-0034-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ছেড়ে দেয়ার প্রথম সেকেন্ডে অতিক্রম দূরত্ব কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-09-cq-0034-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$h_{1}$নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-09-cq-0034-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "যদি পাথর খন্ডটি পতনের শেষ$t$ সেকেন্ডে$h$ দূরত্ব অতিক্রম করে তাহলে দেখাও যে, পতনের মোট সময় $=\\left( \\frac{t}{2}+\\frac{h}{gt} \\right)$সেকেন্ড।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

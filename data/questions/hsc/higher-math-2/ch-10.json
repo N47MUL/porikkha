@@ -5666,6 +5666,739 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-hm2-10-cq-0026",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "অনন্যা 12 প্রশ্নের মধ্যে 6টির উত্তর দিতে পারে। লামিসা ঐ 12টি প্রশ্নের মধ্যে 7টির উত্তর দিতে পারে। একটি প্রশ্ন দৈবভাবে নির্বাচন করা হলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-10-cq-0026-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "অনন্যা ও লামিসার উত্তর দেওয়ার সম্ভাবনা কত ?",
+     "modelAnswer": "ধরি, A = অনন্যা উত্তর দেওয়ার ঘটনা\nB = লামিসার উত্তর দেওয়ার ঘটনা\nঅনন্যার উত্তর দেওয়ার সম্ভাবনা, $P(A)=\\frac{6}{12}=\\frac{1}{2}$\nএবং লামিসার উত্তর দেওয়ার সম্ভাবনা, $P(B)=\\frac{7}{12}$"
+    },
+    {
+     "id": "hsc-hm2-10-cq-0026-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$(i)$ যে কোনো একজন উত্তর দেওয়ার সম্ভাবনা কত ? $(ii)$ কেউ না পারার সম্ভাবনা কত ?",
+     "modelAnswer": "এখানে, A ও B পরস্পর স্বাধীন।\n$\\therefore P\\left( A\\cap B \\right) =P\\left( A \\right) .P\\left( B \\right) =\\frac{1}{2}\\times \\frac{7}{12}=\\frac{7}{24}$\n$(i)$ যেকোনো একজনের উত্তর দেবার ঘটনা,\n$\\begin{matrix}P\\left( A\\cap B \\right) =P\\left( A \\right) +P\\left( B \\right) -P\\left( A\\cap B \\right)  \\\\ \\ =\\frac{1}{2}+\\frac{7}{12}-\\frac{7}{24}=\\frac{12+14-7}{24}=\\frac{19}{24}\\end{matrix}$\n$(ii)$ কেউ না পারার সম্ভাবনা,\n$P\\overline{\\left( A\\cap B \\right) }=1-P\\left( A\\cup B \\right) =1-\\frac{19}{24}=\\frac{5}{24}$"
+    },
+    {
+     "id": "hsc-hm2-10-cq-0026-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "শুধুমাত্র একজনের উত্তর দিতে পারার সম্ভাবনা কত ?",
+     "modelAnswer": "শুধুমাত্র একজনের উত্তর দিতে পারার সম্ভাবনা $=P\\left\\{ \\left( A\\cap \\overline{B} \\right) () \\right\\} \\{\\}$\n$=P\\left( A\\cap \\overline{B} \\right) ()+P\\left( A\\cap B \\right)$\n$=\\left\\{ P\\left( A \\right) -P\\left( A\\cap B \\right)  \\right\\} +\\left\\{ P\\left( B \\right) -P\\left( A\\cap B \\right)  \\right\\}$\n$=\\left( \\frac{6}{12}-\\frac{7}{24} \\right) +\\left( \\frac{7}{12}-\\frac{7}{24} \\right)$\n$=\\frac{12-7}{24}+\\frac{14-7}{24}=\\frac{5+7}{24}=\\frac{12}{24}=\\frac{1}{2}$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-cq-0027",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-hm2x/ch10-image15.jpg"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-10-cq-0027-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "বাছাই করার উপায় সংখ্যা নির্ণয়ে সমাবেশের সূত্রটি বিবৃত কর। বিন্যাস ও সমাবেশের মধ্যকার সম্পর্ক প্রতিষ্ঠা কর।",
+     "modelAnswer": "বাছাই করার উপায় সংখ্যা নির্ণয়ে সমাবেশের সূত্র: n সংখ্যক জিনিস হতে r সংখ্যক জিনিস বাছাই করার উপায় সংখ্যা\n${}^{n}C_{r}=\\frac{n!}{r!\\left( n-r \\right) !}$\nআমরা জানি, n সংখ্যক জিনিস হতে r সংখ্যক জিনিস নিয়ে গঠিত বিন্যাস সংখ্যা ${}^{n}P_{r}=\\frac{n!}{\\left( n-r \\right) !}$\n$r!\\times \\frac{n!}{r!\\left( n-r \\right) !}$ [লব ও হরকে .. দ্বারা গুন করে]\n$=r!{}^{n}C_{r}\\left[ \\because ^{n}C_{r}=\\frac{n!}{r!\\left( n-r \\right) !} \\right]$"
+    },
+    {
+     "id": "hsc-hm2-10-cq-0027-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রতিটি ঝুঁড়ি হতে একটি করে বল তুলে দেখাও যে দুইটি বলই সাদা হবার সম্ভাবনা $\\frac{1}{4}$আর বল দুইটি একই রঙের হবার সম্ভাবনা $\\frac{11}{24}$.",
+     "modelAnswer": "১ম বাক্সে সাদা বল = 4টি\nকালো বল = 2টি\nমোট বল = (4+2)টি = 6টি\n১ম বাক্স হতে একটি বল তুললে তা সাদা হবার সম্ভাবনা $=\\frac{{}^{4}C_{1}}{{}^{6}C_{1}}=\\frac{4}{6}=\\frac{2}{3}$\n২য় বাক্সে সাদা বল = 3টি\nকালো বল = 5টি\nমোট বল =(3+5)টি =8টি\n$\\therefore$২য় পাত্র হতে একটি বল টানলে তা সাদা হবার সম্ভাবনা $\\frac{{}^{3}C_{1}}{{}^{8}C_{1}}=\\frac{3}{8}$\nযেহেতু ঘটনা দুটি বিচ্ছিন্ন এবং স্বাধীন,\nসুতরাং দুইটি বলই সাদা হবার সম্ভাবনা $=\\frac{2}{3}\\times \\frac{3}{8}=\\frac{1}{4}$\nবল দুইটি একই রঙের হবার সম্ভাবনা = দুইটি বলই সাদা হবার সম্ভাবনা+দুটি বলই কালো হবার সম্ভাবনা\n$\\frac{{}^{4}C_{1}}{{}^{6}C_{1}}\\times \\frac{{}^{3}C_{1}}{{}^{8}C_{1}}+\\frac{{}^{2}C_{1}}{{}^{6}C_{1}}\\times \\frac{{}^{5}C_{1}}{{}^{8}C_{1}}=\\frac{11}{24}$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-10-cq-0027-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে বল দুইটির একটিও সাদা না হবার সম্ভাবনা $\\frac{4}{25}$হলে কমপক্ষে একটি বল সাদা হবার সম্ভাবনা $\\frac{19}{24}$বল দুইটিই ভিন্ন রঙের হবার সম্ভাবনা নির্ণয় কর।",
+     "modelAnswer": "বল দুইটির একটিও সাদা না হবার সম্ভাবনা-\n= ১ম বাক্সের বলটি কালো ও ২য় বাক্সের বলটিও কালো হবার সম্ভাবনা $=\\frac{{}^{2}C_{1}}{{}^{6}C_{1}}\\times \\frac{{}^{5}C_{1}}{{}^{8}C_{1}}=\\frac{5}{24}$\n[বি.দ্র. প্রশ্নে ভুল আছে]\nঅন্তত একটি বল সাদা হবার সম্ভাবনা = ১ম বাক্সের বলটি সাদা ও ২য় বাক্সের বলটি কালো হবার সম্ভাবনা + ১ম বাক্সের বলটি কালো ও ২য় বাক্সের বলটি সাদা হবার সম্ভাবনা + ১ম বাক্সের বলটি সাদা ও ২য় বাক্সের বলটিও সাদা হবার সম্বাবনা\n$\\begin{matrix}=\\frac{{}^{4}C_{1}}{{}^{6}C_{1}}\\times \\frac{{}^{5}C_{1}}{{}^{8}C_{1}}+\\frac{{}^{2}C_{1}}{{}^{6}C_{1}}\\times \\frac{{}^{5}C_{1}}{{}^{8}C_{1}}+\\frac{{}^{4}C_{1}}{{}^{6}C_{1}}\\times \\frac{{}^{3}C_{1}}{{}^{8}C}_{1} \\\\ =\\frac{4}{6}\\times \\frac{5}{8}+\\frac{2}{6}\\times \\frac{3}{8}+\\frac{4}{6}\\times \\frac{3}{8}\\end{matrix}$\n$=\\frac{5}{12}+\\frac{1}{8}+\\frac{1}{4}=\\frac{19}{24}$ (দেখানো হলো)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-cq-0028",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দেওয়া আছে, কোনো চলক x এর n সংখ্যক ধনাত্মক মানসমূহ যথাক্রমে $x_{1}$, $x_{2}$ ,$x_{3}$...$x_{n}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-10-cq-0028-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "প্রথম n সংখ্যক সংখ্যার ভেদাঙ্ক নির্ণয় কর।",
+     "modelAnswer": "কোনো ধারাব n সংখ্যক মান $x_{1}$, $x_{2}$...$x_{n}$ যাদের গড়\n$\\overline{x}^{2}$; সুতরাং ধারাটির ভেদাঙ্ক,\n$\\sigma ^{2}_{x}$=$\\frac{\\sum (x_{i}-\\overline{x}}{}n$; i=1, 2,....., n\n=$\\frac{\\sum x_{i}^{2}}{n}$- $\\left( \\frac{\\sum x_{i}^{2}}{n} \\right) ^{2}$\n=$\\frac{\\sum x_{i}^{2}}{n}$- $\\overline{x}^{2}$"
+    },
+    {
+     "id": "hsc-hm2-10-cq-0028-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, ব্যবধানাঙ্ক $V_{ck}$=100$\\sqrt{n-1}$",
+     "modelAnswer": "মনে করি, কোনো চলক x এর n সংখ্যা ধনাত্মক মান $x_{1}$, $x_{2}$...$x_{n}$ যাদের গড় $\\overline{x}$ এবং পরিমিত ব্যবধান S.\n$\\therefore$ $\\overline{x}$= $\\frac{\\sum I_{n}}{n}$\n$\\Rightarrow \\sum x_{i}=n$ $\\overline{x}$\nআবার, $S^{2}$= $\\frac{\\sum I_{n}}{n}$-$\\overline{x}^{2}$\nআমরা জানি, ($x_{1}$+$x_{x2}$+...$x_{n}$ $)^{2}$ =$x_{1}^{2}$+$x_{2}^{2}$ +..$x_{n}^{2}$+ 2($x_{1}$ $x_{2}$+ $x_{2}$ $x_{3}$+ $x_{1}$ $x_{3}$+....)\n$\\Rightarrow$ $\\left( \\sum_{i=1}^{n} x_{i} \\right) ^{2}$=$\\sum_{i=1}^{n} x_{i}^{2}$+2$\\sum_{i=1} x_{i}x_{j}$; i=1,...2...,n\nধনাত্মক হওয়ায তাদের গুণফলগুলোর যোগফল ধনাত্মক\n$\\Rightarrow (n\\overline{x})^{2}>\\sum x_{i}^{2}\\,\\,,\\,[i=1,2,3,\\,............n]$\n$\\Rightarrow n^{2}\\overline{x}^{2}>\\sum x_{i}^{2}$\n$\\Rightarrow n\\overline{x}^{2}>\\frac{\\sum x_{i}^{2}}{n}$\n$\\Rightarrow n\\overline{x}-\\overline{x}^{2}>\\frac{\\sum x_{i}^{2}}{n}-\\overline{x}^{2}$\n$\\Rightarrow \\overline{x}^{2}(n-1)>S^{2}$\n$\\Rightarrow x\\sqrt{n-1}>S$ (প্রমাণিত)\n$\\Rightarrow \\sqrt{n-1}>\\frac{S}{\\overline{x}}\\times 100$\n$\\therefore 100\\sqrt{n-1}>$ বিভেদাঙ্ক\n$[\\therefore$ বিভেদাঙ্ক= $\\frac{S}{\\overline{x}}\\times 100]$\n[বি:দ্র: প্রশ্নে ভুল আছে। প্রশ্নটি হবে প্রমাণ কর যে, ব্যবধানাঙ্ক বা বিভেদাঙ্ক বা বিভেদাঙ্ক $<100\\sqrt{n-1}]$"
+    },
+    {
+     "id": "hsc-hm2-10-cq-0028-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$x_{1}$=5, $x_{2}$ =6,$x_{3}$=9, $x_{4}$=12,গড় ব্যবধান নির্ণয় কর।",
+     "modelAnswer": "গ. দেওয়া আছে, $x_{1}=5,\\,\\,x_{2}=6,\\,\\,x_{3}=9,\\,\\,x_{4}=12$\n$\\therefore$গড় $\\overline{x}=\\frac{\\sum x_{i}}{n}=\\frac{5+6+9+2}{4}=8$\n$\\begin{matrix}4 \\\\ \\sum \\end{matrix}|x_{i}-\\overline{x}|$\n$\\therefore$ গড় ব্যবধান= $=\\frac{i=1}{n}$\n= $\\frac{|5-8|+|6-8|+|12-8|}{4}=\\frac{3+2+1+4}{4}=2.5$\nউত্তর: 2.5"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-cq-0029",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি শহরে মোট 50,000 জন জনসংখ্যার মধ্যে 28,000 জন ডেইলি স্টার পড়ে, 23,000 জন ইনডিপেনডেন্ট পড়ে এবং 4,000 জন উভয় পত্রিকাই পড়ে। একজনকে দৈবভাবে নির্বাচন করা হলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-10-cq-0029-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ঘটনা কী?",
+     "modelAnswer": "কোনো পরীক্ষায় প্রাপ্ত একটি নির্দিষ্ট বৈশিষ্ট্যের অনুকূল ফলাফলের সেটকে ঘটনা বলে।\n[[img:data/media/hsc-hm2x/ch10-image65.jpg]]\nউদাহরণ: একটি ছ°া নিক্ষেপে প্রাপ্ত জোড় সংখ্যার ঘটনাকে A দ্বারা চিহ্নিত করলে তা হবে A={2,4,6}"
+    },
+    {
+     "id": "hsc-hm2-10-cq-0029-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "সম্ভাবনা বলতে কী বুঝ?",
+     "modelAnswer": "কোনো ঘটনা সম্বন্ধে নিশ্চয়তার মাত্রার একটি গাণিতিক পরিমাপ হলো সম্ভাবনা। গণিতিকভাবে কোনো একটি দৈব পরীক্ষার মোট সম্ভাব্য ফলাফলের সংখ্যার সাথে কোনো একটি নির্দিষ্ট ঘটনার অনুকূল ফলাফলের সংখ্যার অনুপাতকে ঐ ঘটনা ঘটার সম্ভাবনা বলে।\nকোনো নমুনাক্ষেত্রের মোট ফলাফল সংখ্যা n এবং উহার কোনো ঘটনার অনুকূল ফলাফল সংখ্যা m হলে\nসম্ভাবনা= = $\\frac{n(A)}{n(S)}=\\frac{m}{n}$\nউদাহরণ: একটি মুদ্রা নিক্ষেপ পরীক্ষার নমুনাক্ষেত্র, S:{H, T}\n$\\therefore$মোট ফলাফল সংখ্যা, n(S)=2\nমনে করি, A একটি ঘটনা যা হেড পড়া নির্দেশ করে।\nসুতরাং A এর নমুনাবিন্দু {H}\n$\\therefore A$ এর অনুকূল ফলাফল সংখ্যা, n(A)=1\n$\\therefore$সম্ভাবনা, $P(A)=\\frac{n(A)}{n(S)}=\\frac{1}{2}$"
+    },
+    {
+     "id": "hsc-hm2-10-cq-0029-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "নির্বাচিত লোকটি ডেইলি স্টার বা ইনডিপেনডেন্ট এর কোনটাই না পড়ার সম্ভাবনা কত?",
+     "modelAnswer": "দেওয়া আছে,\nশহরের মোট জনসংখ্যা n(S)= 50,000\nডেইলি স্টার পড়ে, n(A)= 28,000\nইনডিপেনডেন্ট পড়ে, n(B)= 23,000 এবং $n(A\\cap B)=4000$\nযেকোনো একটি পত্রিকা পড়ে এমন লোকের সংখ্যা,\n$n(A\\cup B)=n(A)+(B)-n(A\\cap B)$\n= 28000+23000-4000=47000\n$\\therefore$কোনো পত্রিকাই পড়ে না এমন লোকের সংখ্যা\n= $n(S)-n(A\\cup B)$\n=50000-47000\n=3000\n$\\therefore$ নির্ধারিত লোকটি কোন পত্রিকাই পড়ে না তার\nসম্ভাবনা= $\\frac{3000}{50000}=0.06\\,\\,(Ans.)$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-cq-0030",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$15$জন শ্রমিকের দৈনিক খরচের উপাত্ত টাকায় দেওয়া হল\n$20,30,15,25,22,27,15,20,35,22,32,12,30,25,17$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-10-cq-0030-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "উপাত্তটির পরিসর কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-10-cq-0030-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "শ্রমিকদের খরচের চতুর্থক ব্যবধান নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-10-cq-0030-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "শ্রমিকদের খরচের পরিমিত ব্যবধান নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-cq-0031",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [],
+    "tables": [
+     {
+      "head": [],
+      "rows": [
+       [
+        "শ্রেণি ব্যপ্তি",
+        "200-300",
+        "300-400",
+        "400-500",
+        "500-700",
+        "600-700",
+        "700-800",
+        "800-900"
+       ],
+       [
+        "গণসংখ্যা",
+        "12",
+        "18",
+        "36",
+        "24",
+        "10",
+        "8",
+        "7"
+       ]
+      ]
+     }
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-10-cq-0031-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "প্রথম $n$স্বাভাবিক সংখ্যার গড় কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-10-cq-0031-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উপরের প্রথম $6$টি শ্রেণিব্যপ্তি ও গণসংখ্যা দ্বারা ভেদাঙ্ক নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-10-cq-0031-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উপরের উপাত্তটি দ্বারাগড় ব্যবধান নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-cq-0032",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দুইটি নিরপেক্ষ ছক্কা একত্রে শূন্যে একবার নিক্ষেপ করা হলো",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-10-cq-0032-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ছক্কা দুইটির নমুনাক্ষেত্র লিখে নমুনা বিন্দুর সংখ্যা কয়টি তা নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-10-cq-0032-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "নমুনা ক্ষেত্রের প্রাপ্ত সংখ্যাদ্বয়ের যোগফল $6$অথবা $7$পাবার সম্ভাবনা কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-10-cq-0032-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রাপ্ত সংখ্যাদ্বয়ের যোগফল বড়জোড় $3$পাবার সম্ভাব্যতা নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-cq-0033",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি মুদ্রা ও একটি ছক্কা একত্রে নিক্ষেপ করা হলো",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-10-cq-0033-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "তথ্যটির নমুনা ক্ষেত্র লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-10-cq-0033-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "মুদ্রায় টেল$T$ এবং ছক্কায় $3$দ্বারা বিভাজ্য সংখ্যার সম্ভব্যতা নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-10-cq-0033-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "মুদ্রা হতে হেড পাবার ঘটনা ও ছক্কা হতে জোড় সংখ্যা পাওয়ার ঘটনা কী স্বাধীন।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-cq-0034",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি বাক্সে$5$ টি সবুজ,$6$টি লাল ও $4$টি কালো বল আছে। বাক্সটি হতে $3$টি বল দৈবভাবে নেওয়া হল।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-10-cq-0034-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$2$টি লাল বল হবার সম্ভাবনা কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-10-cq-0034-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "সবগুলো বল ভিন্ন রঙের হওয়ার সম্ভব্যতা নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-10-cq-0034-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "কমপক্ষে $2$টি বল সবুজ হওয়ার সম্ভব্যতা নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-cq-0035",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি পাত্রে $20$টি বল আছে। বলগুলির যতটি সাদা তার তিনগুণ কালো। লাল বল আছে কালোর দ্বিগুণ পরিমাণ।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-10-cq-0035-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দৈবভাবে একটি বল নিলে বলটি সাদা হবার সম্ভাবনা কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-10-cq-0035-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "যদি একত্রে$3$ টি বল তুলে নেওয়া তবে কমপক্ষে দুইটি বল লাল সম্ভাবনা নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-10-cq-0035-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "যদি পরপর$3$ টি বল তুলে নেওয়া হয় তবে ১ম বলটি সাদা এবং শেষ বলটি কালো না হবার সম্ভাব্যতা নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-cq-0036",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি পাত্রে $4$টি লাল ও $5$টি কালো বল আছে। অন্য একটি পাত্রে$3$ টি লাল ও $4$টি কালো বল রয়েছে। প্রতিটি পাত্র থেকে$1$ টি বল দৈবভাবে তোলা হলো। বল দুইটি",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-10-cq-0036-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সাদা হবার সম্ভাবনা কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-10-cq-0036-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ভিন্ন রঙের হওয়ার সম্ভাব্যতা কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-10-cq-0036-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "একই রঙের হবার সম্ভাব্যতা কত?",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-cq-0037",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দশজন ছাত্রের রোল নং এবং পদার্থবিজ্ঞান ও রসায়নে প্রাপ্ত নম্বর নিম্নরূপ",
+    "images": [],
+    "tables": [
+     {
+      "head": [],
+      "rows": [
+       [
+        "রোল নং",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+       ],
+       [
+        "পদার্থ বিজ্ঞান",
+        "52",
+        "35",
+        "47",
+        "65",
+        "70",
+        "32",
+        "40",
+        "55",
+        "60",
+        "54"
+       ],
+       [
+        "রসায়ন",
+        "67",
+        "40",
+        "20",
+        "25",
+        "32",
+        "54",
+        "34",
+        "44",
+        "51",
+        "43"
+       ]
+      ]
+     }
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-10-cq-0037-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "একটি লটারী প্রতিযোগিতায় একটি পুরস্কারের জন্য$100$ টি টিকেট বিক্রি হয়। এদের মধ্যে তাকী ও তাসিন যথাক্রমে $5$টি ও $2$টি টিকেট কিনে। তাসিন অপেক্ষা তাকীর পুরস্কার পাওয়ার সম্ভাবনা কতটা বেশি তা নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-10-cq-0037-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "নিরপেক্ষভাবে একজন ছাত্র নির্বাচন করা হলে তার যেকোন একটি বিষয়ে পাসের সম্ভাবনা নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-10-cq-0037-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "কোন বিষয়ে ছাত্ররা বেশি দক্ষতা অর্জন করছে তা নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-cq-0038",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি তাসের প্যাকেট হতে$3$ টি তাস নির্বিচারে নেওয়া হলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-10-cq-0038-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "তাসটি হরতন হবার সম্ভাব্যতা কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-10-cq-0038-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "তাসটি কমপক্ষে একটি রাজা হবার সম্ভাবনা কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-10-cq-0038-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "তাসগুলো একই স্যুটের সম্ভাব্যতা নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-cq-0039",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "এক প্যাকেট তাস হতে পুনঃস্থাপন করে পরপর$2$ টি তাস নেওয়া হলো। তাস দুটি",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-10-cq-0039-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "পরপর না নিয়ে একবারে নিলে তাসদ্বয় টেক্কা হওয়ার সম্ভাব্যতা কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-10-cq-0039-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "একই রঙের রাণী হবার সম্ভাবনা কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-10-cq-0039-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "একই স্যুটের রাজা হওয়ার সম্ভাবনা কত?",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

@@ -6111,6 +6111,388 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0051",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "বিখ্যাত গ্রিক, গণিতবিদ Diophantus এমন একটি সমকোণী ত্রিভুজের বাহুর দৈর্ঘ্য নির্ণয়ের চেষ্টা করেন যার পরিসীমা 12 একক ক্ষেত্রফল 7 বর্গ একক।",
+    "images": [
+     "data/media/hsc-hm2x/ch03-image1.jpg"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0051-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "শর্তযুক্ত সমীকরণগুলি লিখ।",
+     "modelAnswer": "ত্রিভুজের ক্ষেত্রফল 7 বর্গ একক\nবা, $\\frac{1}{2}hx=7$\n;$hx=14$ $(Ans.)$\nএখন ত্রিভুজটির অতিভুজ= $\\sqrt{h^{2}+x^{2}}$ একক\nত্রিভুজটির পরিসীমা= 12 একক।\n: $h+x+\\sqrt{h^{2}+x^{2}=12\\,\\,(Ans.)}$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0051-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "Diophatus এর প্রাপ্ত $6x^{2}-43x+84=0$ সমীকরণটি বের কর।",
+     "modelAnswer": "’ক’ হতে, $h+x-=12=\\sqrt{h^{2}+x^{2}}$\nবা, $h+x-12=\\sqrt{h^{2}+x^{2}}$\nবা, $(x+h-12)^{2}=(-\\sqrt{h^{2}+x^{2}})^{2}$\nবা, $x^{2}+h^{2}+144+2xh(-12)+2(-12)x=h^{2}+x^{2}$\nবা, $x^{2}+2xh+h^{2}-24x-24h+144=h^{2}+x^{2}$\nবা, $2xh-24x-24+144=0$\nবা, $2x.\\frac{14}{x}-24x-24\\times \\frac{14}{x}+144=0$\nবা, $28-24x-\\frac{336}{x}+14=0$\nবা, $28x-24x^{2}-336+144=0$ $ $\nবা, $28x-24x^{2}-336+144x=0$\nবা, $24x^{2}-172x+336=0$\n; $6x^{2}-43x+84=0\\,\\,(Ans.)$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0051-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ত্রিভুজটির অস্তিত্ব সম্পর্কে তোমার মন্তব্য দাও।",
+     "modelAnswer": "Diophantus এর প্রাপ্ত সমীকরণ,\n$6x^{2}-43+84=0$\n$\\therefore x=\\frac{-(-43)\\pm \\sqrt{(-43)^{2}}-4\\times 6\\times 84}{2\\times 6}$\n= $\\frac{43\\pm \\sqrt{1849-2016}}{12}$ $ $\n= $\\frac{43\\pm \\sqrt{-167}}{12}$\nযেহেতু x এর মান অবাস্তব। সুতরাং ত্রিভুজটি অস্তিত্বহীন।"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0052",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-hm2x/ch03-image25.jpg"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0052-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "একের ঘনমূলগুলির মধ্যে কয়টি বাস্তব, কয়টি জটিল?",
+     "modelAnswer": "ঘনমূলগুলো হলো $1,\\,\\frac{1}{2}(-1+\\sqrt{3}),\\,\\frac{1}{2}(-1-i\\sqrt{3})$\n$\\therefore$ ঘনমূল তিনটির মধ্যে একটি বাস্তব এবং দুইটি জটিল।"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0052-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "একের জটিল ঘনমূলগুলিকে পোলার আকারে প্রকাশ কর।",
+     "modelAnswer": "একের জটিল ঘনমূল দুইটি হলো\n$\\frac{1}{2}(-1+i\\sqrt{3}),\\,\\frac{1}{2}(-1-i\\sqrt{3}).$\nধরি, $\\frac{1}{2}(-1+i\\sqrt{3})=x+iy$\nবাস্তব ও কাল্পনিক অংশের সহগ তুলনা করে পাই, $x=-\\frac{1}{2},\\,\\,y=\\frac{\\sqrt{3}}{2}$\n= $\\theta =tan^{-1}(\\frac{y}{x})=tan^{-1}(\\frac{\\frac{\\sqrt{3}}{2}}{-\\frac{1}{2}})=tan^{-1}(-\\sqrt{3})$\n= $tan^{-1}=(-tan\\frac{\\pi }{3})=tan^{-1}tan(\\pi -\\frac{\\pi }{3})=\\pi -\\frac{\\pi }{3}=\\frac{2\\pi }{3}$\nএবং $r=\\sqrt{x^{2}+y^{2}}=\\sqrt{(-\\frac{1}{2})+(\\frac{\\sqrt{3}}{2})}$\n= $\\sqrt{\\frac{1}{4}+\\frac{3}{4}}=\\sqrt{\\frac{4}{4}}=\\sqrt{1}=1$\n$\\therefore \\frac{1}{2}(-1+i\\sqrt{3})$ এর পোলার আকার\n=$r\\,(cos\\theta +i\\,sin\\theta )$\n= $1(cos\\frac{2\\pi }{3}+i\\,\\,sin\\frac{2r}{3})=cos\\,\\frac{2\\pi }{3}+\\,i\\,\\,sin\\,\\frac{2\\pi }{3}$\nআবার, ধরি, $\\frac{1}{2}(-1-\\,i\\sqrt{3})=x+iy$\nবাস্তব ও কাল্পনিক অংশ তুলনা করে পাই,\n$x=-\\frac{1}{2},\\,y=-\\frac{\\sqrt{3}}{2}$\n$\\therefore \\theta =tan^{-1}(\\frac{y}{x})$\n= $tan^{-1}(\\frac{-\\sqrt{3}}{2}-\\frac{1}{2})=tan^{-1}(\\sqrt{3})=tan^{-1}tan\\,(\\frac{\\pi }{3})=\\frac{\\pi }{3}$\nএবং $r=\\sqrt{x^{2}+y^{2}}=\\sqrt{(-\\frac{1}{2})^{2}+(-\\frac{\\sqrt{3}}{2})^{2}}$\n= $\\sqrt{\\frac{1}{4}+\\frac{3}{4}}=\\sqrt{\\frac{4}{4}}=\\sqrt{1}=1$\n$\\therefore \\frac{1}{2}(-1-i\\sqrt{3})$ এর পোলার আকার\n= $r(cos\\theta +i\\,\\,sin\\theta )=1(cos\\frac{\\pi }{3}+i\\,\\,sin\\frac{\\pi }{3})$\n= $cos\\frac{\\pi }{3}+i\\,\\,sin\\frac{\\pi }{3}\\,\\,(Ans.)$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0052-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ঘনমূলগুলির মধ্যকার সম্পর্কগুলি প্রতিষ্ঠা কর।",
+     "modelAnswer": "এককের ঘনমূলগুলির মধ্যে তিনটি সম্পর্ক পাওয়া যায়, নিম্নে সম্পর্কগুলি প্রতিষ্ঠা করা হলো:\n(i) একের ঘনমূল তিনটির সমষ্টি শূন্য।\n$1+\\frac{1}{2}(-1+i\\,\\,\\sqrt{3})+\\frac{1}{2}(-1-i\\,\\,\\sqrt{3})=1-\\frac{1}{2}+\\frac{\\sqrt{3}}{2}-\\frac{1}{2}-\\frac{\\sqrt{3}}{2}$\n= $1-\\frac{1}{2}-\\frac{1}{2}=1-1=0$\n(ii) একের জটিল ঘনমূল দুইটির একটি অপরটির বর্গ\n$[\\frac{1}{2}(-1+\\,i\\sqrt{3}]^{2}+\\frac{1}{4}(1-2\\,\\,i\\,\\,\\sqrt{3}-3)=\\frac{1}{2}(-1-\\,\\,i\\,\\,\\,\\sqrt{3})$\nএবং $[\\frac{1}{2}(-1+-i\\sqrt{3}]^{2}+\\frac{1}{4}(1+2\\,\\,i\\,\\,\\sqrt{3}-3)=\\frac{1}{2}(-1-+\\,i\\,\\,\\,\\sqrt{3})$\n(ররর) একর জটিল ঘনমূল দুইটির একটি অপরটির বিপরীত অর্থাৎ জটিল ঘনমূল দুইটির গুণফল 1.\n$\\frac{1}{2}(-1+i\\,\\,\\sqrt{3}).\\,\\frac{1}{2}(-1-i\\,\\sqrt{3})=\\frac{1}{4}\\,\\,\\{(-1)^{2}-(i\\sqrt{3})^{2}\\}$\n= $\\frac{1}{4}(1+3)=\\frac{1}{4}\\times 4=1$s"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0053",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0053-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$z=x+iy$ হলে, $|z|$ বলতে কি বুঝ?",
+     "modelAnswer": "z = x +iy হলে $\\left| z \\right|$ হলো z এর মডুলাস।\n$\\left| z \\right| =\\sqrt{x^{2}+y^{2}}=\\sqrt{(Rez)^{2}+(Imz)^{2}}$"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0053-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$z=x+iy$ এবং $|2z-1|=|z-2|$ হলে, প্রমাণ কর যে, $x^{2}+y^{2}=1.$",
+     "modelAnswer": "দেওয়া আছে, $\\left| 2z-1 \\right| =\\left| z-2 \\right|$\nবা, $\\left| 2(x+iy)-1 \\right| =\\left| x+iy-2 \\right|$\nবা, $\\left| (2x-1)+2iy \\right| =\\left| (x-2)+iy \\right|$\nবা $\\sqrt{\\left( 2x-1 \\right) ^{2}+(2y)^{2}=}$ $\\sqrt{(x-2)^{2}+y^{2}}$\nবা, $(2x-1)^{2}+4y^{2}=(x-2)^{2}+y^{2}$\nবা, $4x^{2}-4x+1+4y^{2}=x^{2}-4x+4+y^{2}$\nবা, $3x^{2}+3y^{2}=3$\n$x^{2}+y^{2}=1$ (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0053-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$(-1+\\sqrt{-3})^{4}+(-1-\\sqrt{-3})^{4}$ এবং $\\frac{i+i^{-1}}{i-i^{-1}}$ এর মান নির্ণয় কর।",
+     "modelAnswer": "$\\left( -1+\\sqrt{-3} \\right) ^{4}+\\left( -1-\\sqrt{-3} \\right) ^{4}$\nআমরা জানি, এককের কাল্পনিক ঘনমূলদ্বয়\n$\\omega =\\frac{-1+\\sqrt{-3}}{2}$ এবং$\\omega ^{2}=\\frac{-1-\\sqrt{-3}}{2}$\nঅর্থাৎ, $2\\omega =-1+\\sqrt{-3}$ এবং $2\\omega ^{2}=-1-\\sqrt{-3}$\nএখন, $\\left( -1+\\sqrt{-3} \\right) ^{4}+\\left( -1-\\sqrt{-3} \\right) ^{4}$\n$\\begin{matrix}=(2\\omega )^{4}+(2\\omega ^{2})^{4} \\\\ =2^{4}\\omega ^{4}+2^{4}\\omega ^{8} \\\\ =16(\\omega ^{3}.\\omega +\\omega ^{3}.\\omega ^{3}.\\omega ^{2}) \\\\ =16(\\omega +\\omega ^{2})\\end{matrix}$\n$=16(-1)\\,\\,\\,\\,\\,\\,\\,\\,\\,\\,\\,\\,\\,\\,\\,\\,[\\therefore 1+\\omega +\\omega ^{2}=0]$\n$=-16$\n$\\therefore \\left( -1+\\sqrt{-3} \\right) ^{4}+\\left( -1-\\sqrt{-3} \\right) ^{4}=-16\\,\\,\\,\\,\\,(Ans.)$\nএবং $\\frac{i+i^{-1}}{i-i^{-1}}=\\frac{i+\\frac{1}{i}}{i-\\frac{1}{i}}=\\frac{\\frac{i^{2}+1}{i}}{\\frac{i^{2}-1}{i}}=\\frac{i^{2}+1}{i^{2}-1}=\\frac{-1+1}{-1-1}=\\frac{0}{-2}=0$\n$Ans:-16$ এবং $0$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0054",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দেওয়া আছে, $\\sqrt[3]{a+ib=}$ $x+iy$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0054-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "জটিল সংখ্যা কী?",
+     "modelAnswer": "a ও b সংখ্যা দুইটি বাস্তব হলে a+ib কে জটিল সংখ্যা বলে। a+ib তে a বাস্তব অংশ এবং ib কাল্পনিক অংশ।"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0054-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, $\\sqrt[3]{a-ib=}$ $x-iy$",
+     "modelAnswer": "দেওয়া আছে, $\\sqrt[3]{a+ib=}$ $x+iy$ $ $\nবা, $a+ib=(x+iy)^{3}$ [উভয় পক্ষকে ঘন করে]\nবা, $a+ib=x^{3}+3x^{2}iy+3xi^{2}y^{2}+i^{3}y^{3}$\nবা, $a+ib=x^{3}+i3x^{2}y-3xy^{2}-iy^{3}\\,\\,\\,[\\therefore i^{2}=-1]$\n$\\therefore a+ib=x^{3}-3xy^{2}+i(3x^{2}y-y^{3})$\nএখন উভয় পক্ষকে হতে বাস্তব ও অবাস্তব অংশ সমীকৃত করে পাই,\n$a+x^{3}-3xy^{2}$এবং b=$3x^{2}$y-$y^{3}$\nএখন, a-ib =$x^{2}$-$3xy^{2}$-i($3x^{2}$y-$y^{3}$)\n$=x^{3}-3xy^{2}-i3x^{2}y+iy^{3}$\n$=x^{3}-i3x^{2}y-3xy^{2}-i^{3}y^{3\\,}\\,\\,\\,\\,\\,\\,\\,[i^{2}=-1]$\n$=(x)^{3}-3.x^{2.}.iy+3.x.(iy)^{2}-(iy)^{3}$\nবা, $a-ib=\\left( x-iy \\right) ^{3}$\n$\\therefore \\,\\,\\,\\sqrt[3]{a-ib=x-iy}$ (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm2-03-cq-0054-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, 4 ($x^{2}$-$y^{2}$)=$\\frac{a}{x}+\\frac{b}{y}$ $ $",
+     "modelAnswer": "দেওয়া আছে, $\\sqrt[3]{a+ib=x+iy}$\nবা,$a+ib=\\left( x+iy \\right) ^{3}$ [উভয় পক্ষকে ঘন করে]\nবা, $a+ib=x^{3}+3x^{2}iy+3xi^{2}y^{2}+i^{3}y^{3}$\n=$x^{3}$+$3x^{2}$iy-$3xy^{2}$-$iy^{3}$\n= $x^{3}$-$3xy^{2}$+$3x^{2}$yi-$iy^{3}$\n= $x^{3}$-$3xy^{2}$ +i($3x^{2}$y-$y^{3}$)\nএখন, বাস্তব ও অবাস্তব অংশ সমীকৃত করে পাই,\na=$x^{3}$-$3xy^{2}$ এবং b=$3x^{2}$y-$y^{3}$\nএখন, ডানপক্ষ = $\\frac{a}{x}+\\frac{b}{y}$\n$=\\frac{x^{3}-3xy^{2}}{x}+\\frac{3x^{2}y-y^{3}}{y}$\n$=x^{2}-3y^{2}+3x^{2}-y^{2}$\n=$4(x^{2}-y^{2})$\n= বামপক্ষ\n$\\therefore \\,\\,\\,4(x^{2}-y^{2})=\\frac{a}{x}+\\frac{b}{y}$(প্রমাণিত)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0055",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$z_{1}$= a + ib এবং $z_{2}$ = c + id দুইটি জটিল সংখ্যা।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0055-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "যদি $x^{2}$– px + q = 0 সমীকরণের মূলদ্বয় ক্রমিক পূর্ণসংখ্যা হয় তবে দেখাও যে, $p^{2}$ – 4q =0.",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-03-cq-0055-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\sqrt[3]{z_{1}}=\\,z_{2}$হলে, দেখাও যে, 4cd ($c^{2}$–$d^{2}$) = ad +bc.",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-03-cq-0055-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "x : y = $z_{1 :}$ $z_{2}$ হলে, প্রমাণ কর যে, ($c^{2}$+$d^{2}$) + ($a^{2}$+$b^{2}$) = 2(bd +ac)",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0056",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$z_{1}$= a + ib, $z_{2}$ = c+id এবং $z_{1}$ $z_{2}$=p+iq.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0056-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "প্রমাণ করে য, $x^{3}$–1=0 সমীকরণের জটিল মূলদ্বয়ের একটি অপরটির বিপরীত।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-03-cq-0056-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, ($c^{2}$+$d^{2}$ $)Z^{2}_{1}$–2(ac+bd) $Z_{1}$ $Z_{2}$+($a^{2}$+$b^{2}$) $Z^{2}_{2}$=0.8",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-03-cq-0056-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "a=b=I হলে, $z_{1}$ এর বর্গমূল নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0057",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "উদ্দীপকদ্বয় লক্ষ্য কর: ( i) z =z +iy, (ii) x = $\\sqrt[6]{-64}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0057-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "মুলদ সংখ্যার সংজ্ঞা দাও।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-03-cq-0057-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(i) নং উদ্দীপক থেকে প্রমাণ কর যে, $x^{2}$ + $y^{2}$ =1 যখন $\\left| 2z-1 \\right|$= $\\left| z-2 \\right|$",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-03-cq-0057-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(ii) নং উদ্দীপক থেকে x এর মানগুলো নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0058",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিচের চিত্রটি z এর একটি জ্যামিতিক প্রতিরূপ:",
+    "images": [
+     "data/media/hsc-hm2x/ch03-image151.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0058-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "z –$\\overline{z}$=?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-03-cq-0058-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "x = –64 এবং y = 0 হলে $\\sqrt{\\overline{z}}6$=?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-03-cq-0058-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\left| z\\,-4 \\right| \\,-\\,\\left| z\\,+4 \\right| \\,=10$হলে সঞ্চাপথের সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

@@ -5140,6 +5140,372 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0045",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "a ও b দুইটি সংখ্যা নিম্নোক্তভাবে সংজ্ঞায়িত।\n$a\\in$Q, b $\\in$R\\Q",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0045-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $\\left| a+b \\right|$ $\\leq \\left| a \\right| +\\left| b \\right|$",
+     "modelAnswer": "$\\left( \\left| a \\right| +\\left| b \\right|  \\right) ^{2}=\\left| a \\right| ^{2}+2\\left| a \\right| \\left| b \\right| +\\left| b \\right| ^{2}$\n$=a^{2}+2\\left| ab \\right| +b^{2}[\\therefore \\left| a \\right| ^{2}=a^{2},\\left| b \\right| ^{2}=b^{2},\\left| a \\right| \\left| b \\right| =\\left| ab \\right| ]$\n$\\Rightarrow \\left( \\left| a \\right| +\\left| b \\right| ^{2}\\geq a^{2}+2ab+b^{2}[\\therefore \\left| ab \\right| \\geq ab] \\right)$\n$\\Rightarrow \\left( \\left| a \\right| +\\left| b \\right| ^{2}\\geq a^{2}+2ab+b^{2}[\\therefore \\left| ab \\right| \\geq ab] \\right)$\n(দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0045-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "স্বীকার্যেও সাহায্যে প্রমাণ কর, $a+b\\in$ R\\Q",
+     "modelAnswer": "দেওয়া আছে, $a$∈ Q\nb$\\in$R\\Q\nধরি, $a+b\\in$Q\nবিপরীতকের অস্তিত্বশীলতার স্বীকার্য থেকে সকল $a\\in$Q এর জন্য একটি মাত্র $a\\in$Q পাওয়া যাবে যার জন্য $a+(-a)=0$ হবে।\n$\\therefore (-a)+(a+b)=(-a+a)+b$ [সংযোজন যোগ্যতা]\n$=0+b=b\\in$Q\nকিন্তু$b\\in$R\\Q [দেওয়া আছে]\n$\\therefore a+b\\,\\,∉$Q\n$\\therefore a+b\\in R$\\Q (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0045-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $ab$অমূলদ সংখ্যা।",
+     "modelAnswer": "দেওয়া আছে, $\\in$Q এবং $b\\in R-$Q\nতাহলে, বিপরীতকের অস্তিত্বশীলতার স্বীকার্য থেকে, সকল $a\\in$ Q এবং $a\\neq 0$ এর জন্য একটি মাত্র$a^{-1}\\,\\in$Q পাওয়া যাবে। যার জন্য $a^{-1}a=1$ হবে।\nধরি,$ab\\in$Q তাহলে $a^{-1}(ab)=(a^{-1}a)b=1.b=b\\in$Q$ $ $ $\nকিন্তু $b\\in R$\\Q [দেওয়া আছে]\n$\\therefore ab∉$Q\n$\\therefore ab\\in R\\,$\\Q (দেখানো হলো)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0046",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "সিলেট সিটি কর্পোরেশন নির্বাচনে মেয়র পদের একজন প্রার্থীর নির্বাচন-পূর্ব জরিপে দেখা গেল যে$43\\%$ভোটার তাকে ভোট দেবে। জরিপে ফলাফল$5\\%$কম-বেশি হতে পারে।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0046-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "‘পরম মান সব সময়ই ধনাত্মক অথবা শূন্য’–উক্তিটির তাৎপর্য বিশ্লেষণ কর।",
+     "modelAnswer": "পরম মানের সংজ্ঞা থেকে আমরা পাই,\n$\\left| a \\right| =$ $\\left\\{ \\begin{matrix}a\\text{,}\\,\\,\\text{যখন }\\,a>0 \\\\ -a,\\,\\text{যখন }\\,a<0 \\\\ 0,\\text{যখন }\\,a=0\\end{matrix} \\right.$\nউদাহরণস্বরূপ, $\\left| 7 \\right| =7,\\left| -7 \\right| =-(-7)=7$ এবং $\\left| 0 \\right| =0$\n$\\therefore$ দেখা যাচ্ছে যে, ধনাত্মক, ঋণাত্মক বা শূন্য যেকোনো সাংখ্যিক মানের জন্যই উহার পরম মান ধনাত্মক বা শূন্য অর্থাৎ $\\left| a \\right| \\geq 0.$\nপরম মানের জ্যামিতিক প্রতিরূপ: জ্যামিতিক দৃষ্টিকোণ থেকে বিচার করলে a-এর পরম মান হচ্ছে বাস্তব সংখ্যারেখায় 0 বিন্দু থেকে a বিন্দুর দূরত্ব। a> 0 হলে\n[[img:data/media/hsc-hm2x/ch01-image42.jpg]]\nহলে\nঅতএব,$\\left| a \\right| <5$ এর অর্থ, মূলবিন্দু 0 থেকে a বিন্দুর দূরত্ব 5 এর কম অর্থাৎ বাস্তব সংখ্যারেখায় a এর অবস্থান -5 এবং 5 এর মধ্যে।"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0046-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উপর্যুক্ত বর্ণনাকে পরম মান অসমতায় প্রকাশ কর এবংএর একটি জ্যামিতিক ব্যাখ্যা দাও।",
+     "modelAnswer": "মনে করি, মেয়র x সংখ্যক ভোট পায় এবং মোট ভোটার সংখ্যা100 জন।\nতাহলে, নির্ণয় পরম মান অসমতাটি, $\\left| x-\\frac{43}{100} \\right| \\leq \\frac{5\\,\\,\\,.}{100}$\n100 জন ভোটারের মধ্যে মেয়র $43\\%$ভোট পেতে পারেন অর্থাৎ $43\\%$= $\\frac{43}{100}$ জন ভোটার তাকে ভোট দেবেন। আবার, জরিপে ত্রুটির দরুন ফলাফল $5\\%$কম বেশি হতে পারে অর্থাৎ ত্রুটির পরিমাণ $5\\%$=$\\frac{5}{100\\,^{.}}$"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0046-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "অসমতাটি সমাধান করে কত সংখ্যাক ভোটার তাকে ভোট দেবে তা নির্ণয় কর। ‘ত্রুটির কারণে জরিপের ফলাফল অসঙ্গতিপূর্ণ হবে’–উক্তিটির পক্ষে যুক্তি উপস্থাপন কর।",
+     "modelAnswer": "[[img:data/media/hsc-hm2x/ch01-image49.jpg]]‘খ’ থেকে প্রাপ্ত অসমতাটি\n$\\left| x-\\frac{43}{100} \\right| \\leq \\frac{5}{100}$\n$\\Rightarrow$ $-\\frac{5}{100}\\leq x-\\frac{43}{100}\\leq \\frac{5}{100}$\n$\\Rightarrow -\\frac{5}{100}+\\frac{43}{100}\\leq x-\\frac{43}{100}+\\frac{43}{100}\\leq \\frac{5}{100}+\\frac{43}{100}$\n$\\Rightarrow \\,\\frac{-5+43}{100}\\leq x\\leq \\frac{5+43}{100}$\n$\\Rightarrow$ $\\frac{38}{100}\\leq x\\leq \\frac{48}{100}$\n$\\Rightarrow 38\\%\\leq x\\leq 48\\%$ $ $\nত্রুটির কারণে জরিপের ফলাফল অসঙ্গতিপূর্ণ হবে’- পক্ষের যুক্তি।\n১. ত্রুটির দরুন মেয়র সর্বনিম্ন $38\\%$ভোট পেতে পারেন যা তার নির্বাচনে নির্বাচিত হওয়ার সম্ভাবনা কমিয়ে দেয়।\n২. মেয়র সঠিক কতজন ভোটারের ভোট পাবেন তা সম্পর্কে অনিশ্চয়তা সৃষ্টি হয়।"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0047",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0047-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "মূলদ ও অমূলদ সংখ্যার পার্থক্য লিখ।",
+     "modelAnswer": "",
+     "answerTables": [
+      {
+       "head": [],
+       "rows": [
+        [
+         "",
+         "মূলদ সংখ্যা",
+         "অমূলদ সংখ্যা"
+        ],
+        [
+         "সংজ্ঞা",
+         "$\\frac{a}{b}$ আকারের সংখ্যাকে মূলদ সংখ্যা বলে যেখানে, $a,\\,\\,\\,b$ পূর্ণ সংখ্যা এবং $b\\neq 0$",
+         "যা $\\frac{a}{b}$ আকারেও প্রকাশ করা যায় না, তাই অমূলদ সংখ্যা।"
+        ],
+        [
+         "প্রকাশ",
+         "একে $Q$ দ্বারা প্রকাশ করা হয়।",
+         "একে$Q^{c}$ দ্বারা প্রকাশ করা যায়।"
+        ],
+        [
+         "উদাহরণ",
+         "$\\left\\{ ........-3,\\frac{1}{4},0,\\,\\frac{3}{7},1,\\frac{3}{2}....... \\right\\}$",
+         "$\\left\\{ \\pm \\pi ,\\pm \\sqrt{2,}\\pm \\sqrt{5,}\\pm \\sqrt{7.........} \\right\\}$"
+        ],
+        [
+         "দশমিকের মান",
+         "মূলদ সংখ্যার দশমিকের মান অনন্ত কিন্তু পৌন;পুনিক",
+         "অমূলদ সংখ্যার দশমিকের মান অনন্ত কিন্তু পৌণ:পুণিক নয়।"
+        ],
+        [
+         "",
+         "",
+         ""
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "hsc-hm2-01-cq-0047-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "পরম মান চিহ্নের সাহায্যে প্রকাশ কর: $-6\\leq x\\leq 2$",
+     "modelAnswer": "$-6\\leq x\\leq 2$\n$-6$এবং 2 এর গড় $\\frac{-6+2}{2}=\\frac{-4}{2}=-2$\n$\\therefore \\,\\,\\,-6\\leq x\\leq 2$\n$\\Rightarrow$ $-6-(-2)\\leq X-(-2)\\leq 2-(-2)$\n[সকল ক্ষেত্রে বিয়োগ করে]\n$\\Rightarrow -6+2\\leq x+2\\leq 4$\n$\\Rightarrow \\,-4\\leq x+2\\leq 4.$\n$\\therefore \\,\\,\\left| x+2 \\right| \\leq 4.$"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0047-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\left| 4-3x \\right| <\\,2$ এর সমাধান কর এবং সমাধান সেট সংখ্যারেখায় দেখাও।",
+     "modelAnswer": "$\\left| 4-3x<2 \\right|$\n$\\Rightarrow -2<4-3x<2$\n$\\Rightarrow -2-4<4-3x-4<2-4$ [সকল ক্ষেত্রে বিয়োগ করে]\n$\\Rightarrow \\,\\,\\,\\,-6<-3x<-2$\n$\\Rightarrow \\,-\\frac{6}{3}<\\frac{3x}{3}<-\\frac{2}{3}$ [ 3দ্বারা ভাগ করে]\n$\\Rightarrow \\,\\,-2<-x<-\\frac{2}{3}$\n$\\Rightarrow \\,\\,2>x>\\frac{2}{3}$ [ (-1) দ্বারা গুণ করে]\n$\\Rightarrow \\,\\,\\frac{2}{3}<x<2$\n$\\therefore$ নির্ণেয় সমাধান, $\\frac{2}{3}<x<2$\nসমাধান সেট, S = $\\left\\{ x\\in R:\\,\\frac{2}{3}<x<2 \\right\\}$ $$\nসংখ্যা রেখা :\n[[img:data/media/hsc-hm2x/ch01-image91.jpg]]"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0048",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "পাশে একটি অসমতা দেওয়া হলো :$\\left| x-5 \\right| <4$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0048-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "বাস্তব সংখ্যার উপসেট লিখ।",
+     "modelAnswer": "বাস্তব সংখ্যার উপসেট 4টি।\n$(i)$ মূলদ সংখ্যার সেট : Q =$\\left\\{ x:\\frac{p}{q},p\\in Z,q\\in N \\right\\}$\n$(ii)$ অমূলদ সংখ্যার সেট : Q = R/Q, R = Q $\\cup$Q.\n$(iii)$ স্বাভাবিক সংখ্যার সেট : N = $\\left\\{ 1,2\\,,3,........ \\right\\}$\n$(iv)$ পূর্ণসংখ্যার সেট:$Z\\,=\\,\\left\\{ .......,-3,\\,\\,-2\\,\\,-1,\\,\\,0,\\,1,2,........ \\right\\}$"
+    },
+    {
+     "id": "hsc-hm2-01-cq-0048-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "বাস্তব রেখার সাহায্যে সমাধান কর।",
+     "modelAnswer": "$\\left| x-5 \\right| <4$\n[[img:data/media/hsc-hm2x/ch01-image102.jpg]]\nএক্ষেত্রে বাস্তব রেখায় x ও 5 এর প্রতিরূপী বিন্দুর মধ্যবর্তী দূরত্ব 4 এর কম হবে।\n$(x-5)$ অঋণাত্মক হলে x-5<4\nবা, x <4+5 [উভয় পক্ষে 5 যোগ করে]\n$\\therefore x<9$\nএবং (x-5) ঋণাত্মক হলে\n$-(x-5)<4$\nবা, x -5 <- 4 [উভয় পক্ষে (-1) দ্বারা গুণ করে]\nবা, $x>5-4$ [উভয় পক্ষে 5 যোগ করে]\n[[img:data/media/hsc-hm2x/ch01-image107.jpg]]বা, x>1 $\\therefore \\,1<x<9$\nসংখ্যারেখা:\n$\\therefore \\,\\,$নির্ণেয় সমাধান: 1<x<9."
+    },
+    {
+     "id": "hsc-hm2-01-cq-0048-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "অসমতাটি সমাধান কর এবং সমাধান সেট সংখ্যারেখায় দেখাও।",
+     "modelAnswer": "$\\left| x-5 \\right| <4$\n$\\therefore \\,\\,\\,-4<x-5<4$\n$\\Rightarrow \\,\\,-4+5<x-5+5<4+5$ [উভয় পক্ষে যোগ করে]\n$\\Rightarrow \\,1<x<9$\n$\\therefore \\,\\,$নির্ণেয় সমাধান: $1<x<9.$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0049",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$f(X)=\\left| X-1 \\right| -\\frac{1}{3}$একটি পরমমান সংবলিত ফাংশন।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0049-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$f(X)$এর সর্বনিম্ন মান নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-01-cq-0049-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f(X)>0$এর সমাধান সংখ্যারেখার সাহায্যে দেখাও।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-01-cq-0049-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $f(X)<0$ হলে$\\left| X^{{}^{2}}-1 \\right| <\\frac{7}{9}$",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0050",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$f(X)=\\left| 4-7X \\right|$একটি সমাধান সংবলিত ফাংশন।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0050-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$f(X)$কে পরম মান মুক্ত করে প্রকাশ কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-01-cq-0050-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f(X)\\leq 18$হলে সমাধান সেট সংখ্যা রেখায় দেখাও।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-01-cq-0050-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "সংখ্যারেখার সাহায্যে $-3\\leq f(X)\\leq 18$অসমতাটি সমাধান কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-cq-0051",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$A=[-1,3),B=\\{2,4,6,8......\\}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-01-cq-0051-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$C=(-1,3]$সেটটিকে অসমতা চিহ্নের সাহায্যে প্রকাশ করে এর একটি ঊর্ধ্বসীমা নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-01-cq-0051-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "কারণ উল্লেখ সহ ­$A$সেটটি সীমিত কিনা তা যাচাই কর এবং বিদ্যমান থাকলে লঘিষ্ঠ ঊর্ধ্বসীমা ও গরিষ্ঠ নিম্নসীমা নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-01-cq-0051-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "কারণ উল্লেখপূর্বক­$B$ সেটটি সীমিত কিনা তা আলোচনা কর। বিদ্যমান থাকলে লঘিষ্ঠ ঊর্ধ্বসীমা ও গরিষ্ঠ নিম্নসীমা নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

@@ -5076,6 +5076,946 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0050",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\frac{x}{1.2}+\\frac{x^{2}}{2.3}+\\frac{x^{3}}{3.4}+\\frac{x^{4}}{4.5}+\\,..............$ একটি অসীম ধারা।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0050-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $\\begin{matrix}lim \\\\  \\\\ n\\to \\infty \\end{matrix}\\,\\,\\,\\,\\frac{u_{n+1}}{u_{n}}=x$",
+     "modelAnswer": "$\\frac{x}{1.2}+\\frac{x^{2}}{2.3}+\\frac{x^{3}}{3.4}+\\frac{x^{4}}{4.5}+\\,..........$ এর অসীম ধারা।\n$u_{n+1}\\frac{x^{n}}{n(n+1)}$\n$u_{n+1}=\\frac{x^{n+1}}{(n+1)(n+2)}$\n$\\therefore \\frac{u_{n+1}}{u_{n}}=\\frac{x^{n+1}}{(n+1)(n+2)}\\times \\frac{n(n+1)}{x^{n}}$\n$=\\frac{x^{n}.x}{n+2}.\\frac{n}{x^{n}}=\\frac{n}{n+2}.x=\\frac{1}{1+\\frac{2}{n}}x$ $ $ $ $ $ $\n$\\begin{matrix}lim \\\\ n\\to \\infty \\end{matrix}\\frac{u_{n+1}}{u_{n}}=\\begin{matrix}lim \\\\ n\\to \\infty \\end{matrix}\\frac{1}{1+\\frac{2}{n}}.x=x$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0050-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ধারাটির অভিসৃতি পরীক্ষা কর যখন $(i)x<1;\\,\\,(ii)\\,x=1$",
+     "modelAnswer": "$(i)$ সুতরাং, যেহেতু $x<1$ অর্থাৎ $\\begin{matrix}lim \\\\ n\\to \\infty \\end{matrix}\\frac{u_{n+1}}{u_{n}}=x<1$\nD´ Alembert অনুপাত পরীক্ষার সাহায্যে বলা যায়, ধারাটি অভিসৃত।\n$(ii)$ যখন $x=1$ তখন ধারাটি $\\frac{1}{1.2}+\\frac{1}{2.3}+\\frac{1}{3.4}$\nn তম পদ $u_{n}=\\frac{1}{n(n+1)}$\nধরি, $v_{n}=\\frac{1}{n^{2}}$\nযেখানে একটি অভিসৃত ধারার সাধারণ পদ[[img:data/media/hsc-hm2x/ch05-image20.png]]\nএখন, $\\begin{matrix}lim \\\\ n\\to \\infty \\end{matrix}\\frac{u_{n}}{v_{n}}=\\begin{matrix}lim \\\\ n\\to \\infty \\end{matrix}\\frac{n^{2}}{n^{2}+n}=\\begin{matrix}lim \\\\ n\\to \\infty \\end{matrix}\\frac{1}{1+\\frac{1}{n}}=1$[[img:data/media/hsc-hm2x/ch05-image22.png]]\nযা একটি সসীম সংখ্যা, অতএব তুলনামূলক পরীক্ষার সাহায্যে বলা যায় ধারাটি অভিসৃত।"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0050-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$x=1$ হলে ধারাটির অসীমতক সমষ্টি বিদ্যমান থাকলে নির্ণয় কর।",
+     "modelAnswer": "x = 1 বসিয়ে\nপ্রদত্ত ধারা $=\\frac{1}{1.2}+\\frac{1}{2.3}+\\frac{1}{3.2}+............$\n$=\\left( 1-\\frac{1}{2} \\right) +\\left( \\frac{1}{2}-\\frac{1}{3} \\right) +\\left( \\frac{1}{3}-\\frac{1}{4} \\right) ..............$\nx = 1 হলে ধারাটির অসীমতক মান বিদ্যমান এবং নির্ণেয় মান = 1"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0051",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\left( x-\\frac{1}{x} \\right) ^{2n}$ দ্বিপদী রাশির ক্ষেত্রে নিম্নের প্রশ্নগুলির উত্তর দাও।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0051-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "যদি .. ধনাত্মক পূর্ণসংখ্যা হয় তবে রাশির বিস্তারের পদসংখ্যা কত ?",
+     "modelAnswer": "$\\left( x-\\frac{1}{x} \\right) ^{2n}$ বিস্তৃতির ক্ষেত্রে,\nn যদি ধনাত্মক পূর্ণসংখ্যা হয়, তবে রাশিটির বিস্তারের পদসংখ্যা (2n + 1) টি।"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0051-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে মধ্যপদটি $x$ বর্জিত এবং পদটি $\\frac{1.4.5.....(2n-1)}{n!}(-2)^{n}$ যেখানে $n\\in N.$",
+     "modelAnswer": "$\\left( x-\\frac{1}{x} \\right) ^{2n}$ এর বিস্তৃতির পদ সংখ্যা (2n + 1) টি যা বিজোড় সংখ্যা।\nসুতরাং, এর মধ্যপদ হবে একটি অর্থাৎ $\\left( \\frac{2n}{2}+1 \\right)$ বা (n + 1) তম পদ।\n$\\therefore (n+1)\\text{ তম পদ }={}^{2n}C_{n}\\times {}^{2n-n}\\left( -\\frac{1}{x} \\right) ^{n}={}^{2n}C_{n}.x^{n}.\\left( -1 \\right) ^{n}.x^{-n}$\n$\\begin{matrix}=\\left( -1 \\right) ^{n}.{}^{2n}C_{n}=\\left( -1 \\right) ^{n}.\\frac{\\left( 2n \\right) !}{\\left( 2n-n \\right) !n!} \\\\ =\\left( -1 \\right) ^{n}.\\frac{2n.(2n-1)(2n-2)(2n-3)....4.3.2.1}{n!n!} \\\\ =\\left( -1 \\right) ^{n}.\\frac{1.2.3.4....(2n-3)(2n-2)(2n-1)2n}{n!n!}\\end{matrix}$\n$=\\left( -1 \\right) ^{n}.\\frac{\\left\\{ 1.3.5...(2n-3)(2n-1) \\right\\} \\left\\{ 2.4.6...(2n-2)2n \\right\\} }{n!n!}$\n$\\begin{matrix}\\left( -1 \\right) ^{n}.\\frac{\\left\\{ 1.3.5...(2n-3)(2n-1) \\right\\} 2^{n}\\left\\{ 1.2.3.4..(n-2).n \\right\\} }{n!n!} \\\\ =\\frac{\\left\\{ 1.3.5...(2n-1) \\right\\} \\left\\{ 1.2.3...n \\right\\} }{n!n!}(-1)^{n}2^{n} \\\\ =\\frac{\\left\\{ 1.3.5...(2n-1) \\right\\} n!}{n!n!}(-2)^{n} \\\\ =\\frac{1.3.5...(2n-1)}{n!}(-2)^{n}\\end{matrix}$\n[মধ্যপদটিতে কোনো x নেই, মধ্যপদটি x বর্জিত পদ হবে।]"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0051-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "যদি n = 6 হয় তবে $x^{6}$ এর সহগ নির্ণয় কর।",
+     "modelAnswer": "$\\left( x-\\frac{1}{x} \\right) ^{2n}$ দ্বিপদী রাশিটিতে n = 6 বসালে\n$\\left( x-\\frac{1}{x} \\right) ^{2\\times 6}=\\left( x-\\frac{1}{x} \\right) ^{12}$ এর বিস্তৃতি (r + 1) তম পদে $x^{6}$ এর সহগ বিদ্যমান (ধরি)\n$\\therefore (r+1)$ তমপদ $={}^{12}C_{r}(x)^{12-r}\\left( -\\frac{1}{x} \\right) ^{r}$\n$\\begin{matrix}=(-1)^{r}{}^{12}C_{r}x^{12-r}x^{-r} \\\\ =(-1)^{r}{}^{12}C_{r}x^{12-2r}\\end{matrix}$\nযেহেতু পদটিতে $x^{6}$ আছে,\n$\\therefore 12-2r=6$ বা $-2r=6-12$\nবা, [[img:data/media/hsc-hm2x/ch05-image44.png]]\nএর সহগ[[img:data/media/hsc-hm2x/ch05-image45.png]]$=(-1)^{3}{}^{12}C_{3}=-{}^{12}C_{3}$[[img:data/media/hsc-hm2x/ch05-image10.png]]\nউত্তরঃ $-{}^{12}C_{3}$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0052",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\frac{x}{(1-ax)(1-bx)}$ একটি দ্বিপদী।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0052-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "প্রদত্ত দ্বিপদীটির বিস্তারে $x^{n}$ এর সহগ নির্ণয় কর।",
+     "modelAnswer": "$\\left( 3x^{2}-\\frac{1}{2x} \\right) ^{10}$ এর\nশক্তিসূচক জোড় বলে একটি মধ্যপদ থাকবে।\n$\\therefore$ মধ্যপদটি $\\left( \\frac{10}{2}+1 \\right)$ বা, (5 + 1) তম পদ\n$\\therefore$(5 + 1) তম পদ $={}^{10}C_{5}(3x^{2})^{10-5}\\left( -\\frac{1}{2x} \\right) ^{5}$\n$={}^{10}C_{5}.3^{5}.x^{10}(-1)^{5}\\frac{1}{2^{5}.x^{5}}$\n$\\begin{matrix}=-{}^{10}C_{5}.3^{5}.2^{-5}.x^{10-5} \\\\ =-{}^{10}C_{5}.3^{5}.2^{-5}.x^{5}\\end{matrix}$\n$=-\\frac{15309}{8}x^{5}\\left( Ans. \\right)$"
+    },
+    {
+     "id": "hsc-hm2-05-cq-0052-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রদত্ত দ্বিপদীটিতে $a=4,b=5$ লিখে বিস্তার কর।",
+     "modelAnswer": "$\\left( 3x^{2}-\\frac{1}{2x} \\right) ^{10}$ এর বিস্তৃতির\n(r + 1) তম পদ $={}^{10}C_{r}(3x^{2})^{10-r}\\left( -\\frac{1}{2x} \\right) ^{r}$\n$\\begin{matrix}={}^{10}C_{r}3^{10-r}x^{20-2r}(-1)^{r}2^{-r}x^{-r} \\\\ ={}^{10}C_{r}3^{10-r}x^{20-3r}(-1)^{r}2^{-r}\\end{matrix}$\nআমরা জানি, (r + 1) তম পদে x বর্জিত পদ $x^{0}$ আছে।\n$\\therefore$20 – 3r = 0\nবা, 3r = 20\n$\\therefore$r = $\\frac{20}{3}$\nযেহেতু r এর মান পূর্ণসংখ্যা নয় সুতরাং প্রদত্ত বিস্তৃতিতে x বর্জিত পদ নেই। .."
+    },
+    {
+     "id": "hsc-hm2-05-cq-0052-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "বিস্তৃতি থেকে $x^{5}$ এর সহগ নির্ণয় কর।",
+     "modelAnswer": "(r + 1) তম পদ $={}^{10}C_{r}3^{10-r}x^{20-3r}(-1)^{r}2^{-r}$ [‘খ’ হতে]\nমনে করি, (r + 1) তম পদে $x^{5}$ আছে।\n$\\therefore$5 = 20 – 3r\nবা, 3r = 20 - 5\nবা, 3r = 15\n$\\therefore$r = 5\n$\\therefore$ $x^{5}$ এর সহগ $={}^{10}C_{r}3^{10-5}(-1)^{5}2^{-5}$\n$={}^{10}C_{r}3^{5}.\\frac{1}{2^{5}}=-\\frac{15309}{8}\\left( Ans. \\right)$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0053",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\left( p-3x \\right) ^{k}$ একটি দ্বিপদী রাশি।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0053-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\left( x-\\frac{1}{x} \\right) ^{16}$এর বিস্তৃতি থেকে মধ্যপদটি নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-05-cq-0053-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\left( p-3x \\right) ^{k}$এর বিস্তৃতিতে প্রথম তিনটি পদ যথাক্রমে $q\\frac{-21}{2}qx$ও $\\frac{189}{4}qx^{2}$হলে p, q ও k এর মান নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-05-cq-0053-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের দ্বিপদী রাশিটিতে p=1 ও k=$\\frac{1}{2}$হলে, দেখাও যে, (p–$3x)^{k}$ এর বিস্তৃতিতে $x^{n}$ এর সহগ $\\frac{(2n)!}{(n!)^{2}}\\,\\left( \\frac{3}{4} \\right) ^{n}$",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0054",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$X=(1+a)^{44},\\,Y=\\left( 2a+\\frac{2}{6a} \\right) ^{10},\\,Z=\\left( 3+\\frac{a}{2} \\right) ^{n}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0054-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "X এর বিস্তৃতিতে 21 তম এবং 22 তম পদ সমান হলে, a এর মান নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-05-cq-0054-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "Y এর বিস্তৃতিতে a মুক্ত পদটি নির্ণয় কর এবং পদটির মান নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-05-cq-0054-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "Z এর বিস্তৃতিতে $a^{7}$ ও $a^{8}$ এর সহগ সমান হলে n এর মান নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0055",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$f(t)=\\,t^{n},$যেখানে n একটি যোগাবোধক পূর্ণসংখ্যা।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0055-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$f\\left( 3+\\frac{t}{2} \\right)$এর বিস্তৃতির ১ম চারটি পদ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-05-cq-0055-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f\\left( 3+\\frac{t}{2} \\right)$এর বিস্তৃতিতে $t^{7}$ এবং $t^{8}$ এর সহগ সমান হলে n এর মান নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-05-cq-0055-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, $f(1+t)^{2}$এর বিস্তৃতিতে মধ্যপদ $\\frac{1.3.5.........(2n-1)}{n!}2^{n}.t^{n}$",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0056",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "( i) $\\left( x-\\frac{1}{x} \\right) ^{2n}$(ii) (1–5x+$6x^{2}$ $)^{–1}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0056-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$x^{2}$–5x+c=0 সমীকরণের একটি মূল 1 হলে অন্যটি কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-05-cq-0056-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, (i) নং এর বিস্তৃতিতে মধ্যপদ $\\frac{1.3.5.........(2n-1)}{n!}$(–$2)^{n}$ যেখানে nN.",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-05-cq-0056-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, (ii) নং বিস্তৃতিতে $x^{r}$ এর সহগ $3^{r+1}$–$2^{r+1}$",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0057",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১: X =1– 4y\nদৃশ্যকল্প-২: Y= –81",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0057-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সমাধান কর: $\\sqrt{3}$(tan x+tan 2x)+tan x+tan 2x=1.",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-05-cq-0057-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-১ অনুসারে দেখাও যে, $\\frac{1}{\\sqrt{x}}$এর বিস্তৃতিতে $y^{r}$ এর সহগ $\\frac{(2r)!}{(r!)^{2}}$",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-05-cq-0057-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-২ অনুসারে $Y^{1/4}$ এর মান নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0058",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\left( 2x^{2}+\\frac{p}{x} \\right) ^{20}$একটি রাশি।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0058-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "– i এর বর্গমূল নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-05-cq-0058-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$x^{13}$ এবং $x^{16}$ এর সহগদ্বয়ের অনুপাত সমান হলে, p এর মান নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-05-cq-0058-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "p এর মান ব্যবহার করে, বিস্তৃতিটির মধ্যপদ নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0059",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "(a+$p)^{n}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0059-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "x এর শক্তির ঊর্ধ্বক্রম অনুসারে ৪র্থ পদ পর্যন্ত বিস্তার কর যেখানে a=1, n = – $\\frac{1}{3}$, p = –2x.",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-05-cq-0059-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "p=3x এবং বিস্তৃতির ১ম তিনটি পদ যথাক্রমে $b,\\frac{21}{2}bx,\\,\\frac{189}{4}\\,bx^{2}$ হলে b এর মান কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-05-cq-0059-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "a=1, p = – 8x, n = – $\\frac{1}{2}$হলে $x^{r}$ এর সহগ $\\frac{2(2r)!}{(r!)^{2}}$",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0060",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "উদ্দীপকের আলোকে নিম্নে প্রশ্নগুলির উত্তর দাও:\n(i) P=$\\left( \\frac{x^{2}}{y^{2}}+\\frac{y^{2}}{x^{2}}+2 \\right) ^{2}$(ii) $Q=\\frac{1}{\\sqrt{1-2x}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0060-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "P এর বিস্তৃতিতে কত তম পদটি মধ্য পদ?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-05-cq-0060-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "P এর বিস্তৃতিতে $\\frac{x}{y}$বর্জিত পদটি নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-05-cq-0060-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, Q এর বিস্তৃতিতে (r+1) তম পদের সহগ $\\frac{(2r)!}{2^{r}(r!)^{2}}$",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0061",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১: $\\left( x-\\frac{1}{2} \\right) ^{2n}$একটি দ্বিপদী রাশি যেখানে nN.\nদৃশ্যকল্প-২: (1–5x+$6x^{2}$ $)^{–1}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0061-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দ্বিপদী উপপাদ্যটি (সসীম ও অসাম ক্ষেত্রে) উল্লেখ কর। প্রযোজ্য ক্ষেত্রে ব্যবহৃত প্রতীকগুলোর শর্ত উল্লেখ করতে হবে।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-05-cq-0061-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, দৃশ্যকল্প-১ এ বর্ণিত দ্বিপদীটির বিস্তৃতিতে মধ্যপদের মান = $\\frac{1.3.5..........(2n-1)}{n!}\\left( -2 \\right) ^{n}$",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-05-cq-0061-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, দৃশ্যকল্প-২ এ উল্লেখিত রাশিটির বিস্তৃতিতে $x^{n}$ এর সহগ $3^{n+1}$–$2^{n+1}$",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0062",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১, ( 1+$x)^{n}$ একটি দ্বিপদী রাশি।\nদৃশ্যকল্প-২, $32x^{3}-48x^{2}+22x-3=0$একটি বহুপদী সমীকরণ যার মূলগলো সমান্তর প্রগমনে আছে।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0062-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "যদি $\\left( 1+x \\right) ^{n}=c_{0}+c_{1}x+c_{2}x^{2}+.........c_{n}x^{n}$হয়, তাবে প্রমাণ কর যে, $c_{0}+c_{2}+c_{4}+...........=2^{n-1}$",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-05-cq-0062-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "যদি (1+$x)^{n}$ এর বিস্তৃতিতে ৬ষ্ঠ, ৭ম, ৮ম ও ৯ম পদ যথাক্রমে a, b, c, d হয়, তবে প্রমাণ কর যে, $\\frac{b^{2}-ac}{c^{2}-bd}=\\frac{4a}{3c}$",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-05-cq-0062-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-২ এ বর্ণিত সমীকরণটির মূলগুলো নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0063",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "( i) (a+$3x)^{n}$ একটি দ্বিপদী রাশি, যেখানে, a বাস্তব সংখ্যা\n(ii) (1–5x+$6x^{2}$ $)^{–1}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0063-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "(i) এ বর্ণিত বিস্তৃতির সাধারণ পদটি লেখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-05-cq-0063-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(i) এ বর্ণিত বিস্তৃতির প্রথম তিনটি পদ $b,\\frac{21}{2}bx$ও $\\frac{189}{4}bx^{2}$হলে a, b ও n এর মান নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-05-cq-0063-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(ii) এ বর্ণিত বিস্তৃতিটিকে অসীম ধারায় প্রকাশ করে $x^{r}$ এর সহগ নির্ণয় করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0064",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "P= (1+$2y)^{6}$; Q=$(x-\\frac{1}{2})^{2n}$এবং R=1–5x+$6x^{2}$ হলে নিচের প্রশ্নগুলোর উত্তর দাও।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0064-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "প্যাসকেলের ত্রিভুজের সাহায্যে P এর বিস্তৃতি নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-05-cq-0064-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\frac{1}{R}$এর বিস্তৃতিতে $x^{n}$ এর বিস্তৃতি নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-05-cq-0064-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "Q এর বিস্তৃতিতে মর্ধপদ = $\\frac{1.3.5........(2n-1}{n!}\\left( -2 \\right) n.$",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0065",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিম্নে দ্বিপদ রাশি দুইটি লক্ষ্য কর-\n(i) (a+$2x)^{n}$ (ii) $\\frac{5x-7}{(x-1)\\,(x-2)}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0065-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\left( 3x-\\frac{5}{x^{2}} \\right) ^{15}$এর বিস্তৃতিতে সাধারণ পদ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-05-cq-0065-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "( i) এর বিস্তৃতিতে প্রথম তিনটি পদ যথাক্রমে p, $\\frac{10}{3}px$ ও $\\frac{40}{9}$ $px^{2}$ হলে a, p, n এর মান নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-05-cq-0065-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(ii) এর বিস্তৃতিতে $x^{n}$ এর সহগ নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0066",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$27x^{2}+6x-(p+2)=0$একটি দ্বিঘাত সমীকরণ এবং $\\left( x-\\frac{1}{x} \\right)$একটি দ্বিপদী রাশি।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0066-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\left( 2x-\\frac{1}{4x^{2}} \\right) ^{12}$এর বিস্তৃতিতে x বর্জিত পদটি নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-05-cq-0066-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের সমীকরণটির একটি মূল অপরটির বর্গের সমান হলে p এর মান নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-05-cq-0066-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "রাশিটির মধ্যপদ নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0067",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প: $fi(x)=\\left( 1+x \\right) ^{n},\\,n\\in \\,N$এবং $f_{2}(y)=2(1+y)^{n},\\,n\\,\\in \\,N$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0067-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "প্যাসকেলের ত্রিভুজের সাহায্যে (1+$x)^{5}$ কে বিস্তৃত কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-05-cq-0067-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f_{i}\\left( \\frac{x}{2} \\right)$ এর বিস্তৃতিতে $x^{2}$ এর সহগ 7 হলে n এর মান নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-05-cq-0067-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f_{2}\\left( y \\right)$ কে (1–y) দ্বারা ভাগ করলে দেখাও যে, বিস্তৃতিতে $y^{n}$ এর সহগ হবে $2^{n+t}$।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0068",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\left( x-\\frac{1}{x} \\right) ^{2n}$একটি বীজগাণিতিক রাশি যেখানে n একটি স্বাভাবিক সংখ্যা।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0068-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "প্রদত্ত রাশিটির বিস্তৃতিতে ১ম তিনটি পদ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-05-cq-0068-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "n=10 হলে রাশিটির বিস্তৃতিতে ধ্রুব পদ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-05-cq-0068-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, রাশিটির বিস্তৃতিতে মধ্যপদটি হবে $\\frac{1.3.5.....(2n-1)}{n!}$",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-05-cq-0069",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "a, b বাস্তব সংখ্যা, $a^{2}+b^{2}=1$এবং $\\left( 1-2x \\right) ^{-\\frac{1}{2}}$একটি দ্বিপদী রাশি।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-05-cq-0069-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ab=1হলে $\\left( a-b \\right) ^{2}$এর মান নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-05-cq-0069-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$27x^{2}-6x-p-2(a^{2}+b^{2})=0$সমীকরণের একটি মূল অপরটির বর্গ হলে p এর মান নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-05-cq-0069-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, প্রদত্ত দ্বিপদী রাশিটির (r+1) তম পদের সহগ $\\frac{\\left( 2r \\right) !}{2^{r}(r!)^{2}}$",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

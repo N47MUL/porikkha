@@ -5087,6 +5087,1265 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-hm2-06-cq-0043",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি অধিবৃত্তের অসীমতটের সমীকরণ\n$4Y+8=\\pm (3x-3)$ এবং উপকেন্দ্র $(-9,-2),(11,-2)$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-06-cq-0043-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "অধিবৃত্তের অসীমতট রেখা কয়টি ? একটি সমীকরণের মাধ্যমে সবগুলি অসীমতট রেখাকে প্রকাশ কর।",
+     "modelAnswer": "অধিবৃত্তের অসীমতট রেখা দুইটি।\nদেওয়া আছে, অধিবৃত্তের অসীমতটের সমীকরণ $4y+8=\\pm (3x-3)$\n$\\therefore$ প্রদত্ত অধিবৃত্তের অসীমতটের সমীকরণ,\n$4y+8=(3x-3)$ বা $3x+4y-11=0\\left( Ans. \\right)$\nএবং $4y+8=-(3x-3)$ বা, $3x+4y+5=0\\left( Ans. \\right)$"
+    },
+    {
+     "id": "hsc-hm2-06-cq-0043-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "অধিবৃত্তটির কর্তেসীয় ও পরামিতিক সমীকরণ নির্ণয় কর।",
+     "modelAnswer": "অধিবৃত্তটির অসীমতটের সমীকরণ,\n$4y+8=\\pm (3x-3)$\nবা, $4(y+2)=\\pm 3(x-1)$ বা, $(y+2)=\\pm \\frac{3}{4}(x-1)$\n$\\therefore \\frac{b}{a}=\\frac{3}{4}$\n$\\therefore$ উৎকেন্দ্রিকতা, $e=\\sqrt{1+\\frac{b^{2}}{a^{2}}}==\\sqrt{1+\\frac{9}{16}}=\\frac{5}{4}$\nআবার, উপকেন্দ্র $(-9,-2)$ এবং $(11,-2)$\nঅধিবৃত্তের কেন্দ্রের স্থানাঙ্ক $\\equiv \\left( \\frac{-9+11}{2},\\frac{-2-2}{2} \\right)$\nবা, $(1,-2)$\n$\\therefore$ উপকেন্দ্রদ্বয়ের দূরত্ব $=\\sqrt{(-9-11)^{2}+(-2+2)^{2}}=20$\n$\\therefore 2ae=20$\nবা, $2a.\\frac{5}{4}=20$ বা, $a=8\\therefore b=6$\n$\\therefore$ অধিবৃত্তটির কার্তেসীয় সমীকরণ,\n$\\frac{(x-1)^{2}}{8^{2}}-\\frac{(y+2)^{2}}{6^{2}}=1...........(i)\\left( Ans. \\right)$\n$(i)$ নং সমীকরণে $8sec\\theta +1$ বা, $x-14=8sec\\theta$ বসিয়ে পাই,\n$\\frac{8^{2}sec^{2}\\theta }{8^{2}}-\\frac{(y+2)^{2}}{6^{2}}$\nবা, $(y+2)^{2}=6^{2}(sec^{2}\\theta -1)$\nবা, $y+2=6tan\\theta$\n$\\therefore y=6tan\\theta -2$\n$\\therefore$ পরামিতিক সমীকরণ, $x=8sec\\theta +1,y=6tan\\theta -2\\left( Ans. \\right)$"
+    },
+    {
+     "id": "hsc-hm2-06-cq-0043-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "অধিবৃত্তটির $(i)$ কেন্দ্র ; $(ii)$ শীর্ষ; $(iii)$ নিয়ামকের সমীরকরণ নির্ণয় কর।",
+     "modelAnswer": "‘খ’ হতে পাই, অধিবৃত্তটির সমীরকণ,\n$\\frac{(x-1)^{2}}{8^{2}}-\\frac{(y+2)^{2}}{6^{2}}=1$\nঅধিবৃত্তের সাধারণ সমীকরণ, $\\frac{X^{2}}{a^{2}}-\\frac{Y^{2}}{b^{2}}=1$ এর সাথে তুলনা করে পাই,\n$X=x-1,Y=y+2,a=8\\text{ এবং }b=6$\nঅধিবৃত্তের কেন্দ্র $(X,Y)=(0,0)$\nবা, $(x-1,y+2)=(0,0)$\nবা, $(x,y)=(1,-2)\\left( Ans. \\right)$\nশীর্ষবিন্দুর স্থানাঙ্ক $(X,Y)=(\\pm a,0)$\n$=(\\pm 8,0)\\left( Ans. \\right)$\nবা, $(x-1,y+2)=(\\pm 8,0)$\nবা, $(x,y)=(1\\pm 8,-2)=(-7,-2),(9,-2)\\left( Ans.0 \\right)$\nনিয়ামকের সমীকরণ , $X=\\pm \\frac{a}{e}$\nবা, $x-1=\\pm \\frac{8}{\\frac{5}{4}}=\\pm \\frac{32}{5}$\n$\\therefore x=1+\\frac{32}{5}$ বা, $5x=37\\left( Ans. \\right)$\nএবং $x=1-\\frac{32}{5}$ বা, $5x=-27\\left( Ans. \\right)$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-cq-0044",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$px^{2}+qy^{2}=32$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-06-cq-0044-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "উপবৃত্তটি (3,1) ও (2,-2) বিন্দুগামী। এর উপকেন্দ্রের স্থানাঙ্ক নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত পরাবৃত্ত $px^{2}+qy^{2}=32$\nপরাবৃত্তটি (3,1) ও (2,-2) বিন্দুগামী\nবা, $p(3^{2})+q(1)^{2}=32$\n$9p+q(1)^{2}=32..............................(i)$\nআবার, $p(2^{2})+q(-2)^{2}=32$\nবা, $4p+4q=32...........................(ii)$\n$(i)$ ও $(ii)$ নং সমীকরণ সমাধান করে পাই,\n$p=3;q=5$\nসমীকরণটি হলো $\\frac{x^{2}}{(32/3)}+\\frac{y^{2}}{(32/5)}=1$\n$\\begin{matrix}a=4\\sqrt{\\frac{3}{2}};b=4\\sqrt{\\frac{2}{5}};a>b \\\\ e=\\sqrt{1-\\frac{b^{2}}{a^{2}}}=\\sqrt{1-\\frac{32\\times 3}{5\\times 32}=\\sqrt{\\frac{2}{5}}}\\end{matrix}$\nউপকেন্দ্র বা ফোকাসের স্থানাঙ্ক $=(\\pm ae,0)$\n$\\begin{matrix}=(\\pm 4\\sqrt{\\frac{2}{3}}\\times \\sqrt{\\frac{2}{5}},0 \\\\ =\\left( \\pm \\frac{8}{\\sqrt{15}},0 \\right) \\left( Ans. \\right) \\end{matrix}$"
+    },
+    {
+     "id": "hsc-hm2-06-cq-0044-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রদত্ত উপবৃত্তটিতে p = 2 এবং q = 14 লিখে প্রাপ্ত উপবৃত্তটি অঙ্কন কর।",
+     "modelAnswer": "এখানে, $P=2,q=14$\n$2x^{2}+14y^{2}=32$\nবা, $\\frac{2x^{2}}{32}+\\frac{14y^{2}}{32}=1$ বা, $\\frac{x^{2}}{16}+\\frac{y^{2}}{\\left( \\frac{16}{7} \\right) }=1$\n$a=4,b=\\frac{4}{\\sqrt{7}}$\nআবার, $x^{2}+7y^{2}=16$\n$x=\\sqrt{16-7y^{2}}..........................(i)$\n$(i)$ নং সমীকরণ থেকে $x$ ও $ $Gi K‡qKwU gvb wbY©q Kwi|\nপ্রাপ্ত মানগুলোকে ছক কাগজে বসিয়ে পাই,\n[[img:data/media/hsc-hm2x/ch06-image87.jpg]]\nতাহলে ইহাই নির্ণেয় উপবৃত্ত।",
+     "answerTables": [
+      {
+       "head": [],
+       "rows": [
+        [
+         "x",
+         "$\\pm 4$",
+         "0",
+         "$\\pm$3",
+         "$\\pm$3.78",
+         "$\\pm$1",
+         "$\\pm$2"
+        ],
+        [
+         "y",
+         "0",
+         "$\\pm$1.5",
+         "$\\pm$1",
+         "$\\pm$0.5",
+         "$\\pm$1.5",
+         "$\\pm$1.3"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "hsc-hm2-06-cq-0044-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "‘খ’ এ প্রাপ্ত চিত্রটি থেকে নিয়ামকরেখার সমীকরণ লেখ।",
+     "modelAnswer": "উপবৃত্তটির সমীকরণ, $\\frac{x^{2}}{4^{2}}+\\frac{y^{2}}{\\left( \\frac{4}{\\sqrt{7}} \\right) ^{2}}=1$\n$a=4;b=\\frac{4}{\\sqrt{7}};e=\\sqrt{1+\\frac{b^{2}}{a^{2}}}=\\sqrt{1-\\frac{4^{2}}{7}\\times \\frac{1}{4^{2}}=\\sqrt{\\frac{6}{7}}}$\nদিকাক্ষ বা নিয়ামকের সমীকরণ, $x=\\pm \\frac{a}{e}=\\pm 4\\times \\sqrt{\\frac{7}{6}}$\n$\\therefore x=\\pm 4\\sqrt{\\frac{7}{6}}\\left( Ans. \\right)$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-cq-0045",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দেয়া আছে, $\\frac{x^{2}}{25}-\\frac{y^{2}}{16}=1$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-06-cq-0045-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "পরাবৃত্তের সমীকরণ নির্ণয় কর যার উপকেন্দ্র $(0,-4)$ এবং নিয়ামক $y-4=0$",
+     "modelAnswer": "মনে করি, পরাবৃত্তের উপর $(x,y)$ যেকোনো একটি বিন্দু।\nঅতএব এই বিন্দু থেকে উপকেন্দ্র ও নিয়ামকের দূরত্ব পরস্পর সমান।\n$\\therefore \\sqrt{(x-0)^{2}+(y+4)^{2}=\\frac{y-4}{\\sqrt{1^{2}}}}$\nবা, $x^{2}+(y+4)^{2}=(y-4)^{2}$ [বর্গ করে]\nবা, $x^{2}+y^{2}+8y+16=y^{2}-8y+16$\n$\\therefore x^{2}=-16y$\n$\\therefore$ নির্ণেয় পরাবৃত্তের সমীকরণ, $x^{2}=-16y\\left( Ans. \\right)$"
+    },
+    {
+     "id": "hsc-hm2-06-cq-0045-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\frac{x^{2}}{35}+\\frac{y^{2}}{16}=1$ উৎকেন্দ্রিকতা, উপকেন্দ্রিক লম্বের দৈর্ঘ্য এবং নিয়ামকের সমীকরণ নির্ণয় কর।",
+     "modelAnswer": "$\\frac{x^{2}}{35}+\\frac{y^{2}}{16}=1$ বা, $\\frac{x^{2}}{\\left( \\sqrt{35} \\right) ^{2}}+\\frac{y^{2}}{(4)^{2}}=1$\nযা, $\\frac{x^{2}}{a^{2}}+\\frac{y^{2}}{b^{2}}$ আকারের যেখানে, $a=\\sqrt{35}$ এবং $b=4,a>5$ $ $\nযেহেতু উৎকেন্দ্রিকতা $e^{2}=\\frac{a^{2}-b^{2}}{a^{2}}$\n$=\\frac{\\left( \\sqrt{35} \\right) ^{2}-(4)}{\\left( \\sqrt{35} \\right) ^{2}}^{2}=\\frac{35-16}{35}=\\frac{19}{35}$\n$\\therefore e=\\sqrt{\\frac{19}{35}}$\nউপকেন্দ্রিক লম্বের দৈর্ঘ্য $=\\frac{2b^{2}}{a}=\\frac{2.16}{\\sqrt{35}}=\\frac{32}{\\sqrt{35}}$\nনিয়ামকের সমীকরণ, $x=\\pm \\frac{a}{e}=\\pm \\frac{\\sqrt{35}}{\\sqrt{\\frac{19}{35}}}=\\pm \\sqrt{35}\\times \\frac{\\sqrt{35}}{\\sqrt{19}}=\\pm \\frac{35}{\\sqrt{19}}$\n$\\therefore x=\\pm \\frac{35}{\\sqrt{19}}\\left( Ans. \\right)$"
+    },
+    {
+     "id": "hsc-hm2-06-cq-0045-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উপরোক্ত সমীকরণ হতে অধিবৃত্তের কেন্দ্রের স্থানাঙ্ক, শীর্ষবিন্দুর স্থানাঙ্ক, উৎকেনিদ্রকতা ও উপকেন্দ্রদ্বয়ের স্থানাঙ্ক নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত অধিবৃত্তের সমীকরণ, $\\frac{x^{2}}{25}-\\frac{y^{2}}{16}=1$ বা, $\\frac{x^{2}}{5^{2}}-\\frac{y^{2}}{4^{2}}=1$\nএখানে, $a=5$ এবং $b=4$\nকেন্দ্রের স্থানাঙ্ক $(0,0)\\left( Ans. \\right)$\n$\\therefore$ শীর্ষবিন্দু $(\\pm a,0)\\equiv (\\pm 5,0)\\left( Ans. \\right)$\nউৎকেন্দ্রিকতা, $e^{2}=1+\\frac{b^{2}}{a^{2}}=1+\\frac{16}{25}=\\frac{25+16}{25}=\\frac{41}{25}$\n$\\therefore e=\\frac{\\sqrt{41}}{5}\\left( Ans. \\right)$\nউপকেন্দ্রদ্বয়ের স্থানাঙ্ক, $(\\pm ae,0)\\equiv \\left( \\pm 5.\\frac{\\sqrt{41}}{5},0 \\right)$\n$\\equiv \\left( \\pm \\sqrt{41},0 \\right) \\left( Ans. \\right)$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-cq-0046",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি উপবৃত্তের উপকেন্দ্রের স্থানাঙ্ক $(1,-1)$ নিয়ামকের সমীকরণ $x-y+2=0$ এবং উৎকেন্দ্রিকতা $\\frac{1}{\\sqrt{2}}.$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-06-cq-0046-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "একটি কণিক কখন উপবৃত্ত হয়।",
+     "modelAnswer": "$0<e<1$ হলে একটি কণিক উপবৃত্ত হবে। যেখানে $e$ হলো উৎকেন্দ্রিকতা।"
+    },
+    {
+     "id": "hsc-hm2-06-cq-0046-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উপবৃত্তটি সমীকরণ নির্ণয় কর।",
+     "modelAnswer": "ধরি $P(x,y)$ উপবৃত্তের উপর যে কোন বিন্দু $S(1,-1)$ উপবৃত্তের উপকেন্দ্র এবং PM তার দিকাক্ষ $x-y+2=0$ এর উপর লম্ব সংজ্ঞানুসারে, SP=e.PM\nবা, $\\sqrt{(x-1)^{2}+(y+1)^{2}}=\\frac{1}{\\sqrt{2}}\\left( \\frac{s-y+2}{\\sqrt{1^{2}+(-1)^{2}}} \\right)$\nবা, $\\sqrt{(x-1)^{2}+(y+1)^{2}}=\\frac{1}{\\sqrt{2}}\\left( \\frac{x-y+2}{\\sqrt{2}} \\right)$\nবা, $(x-1)^{2}+(y+1)^{2}=\\frac{(x-y+2)^{2}}{4}$ [বর্গ করে]\nবা, $4(x^{2}-2x+1+y^{2}+2y+1)=x^{2}+y^{2}+4-2xy+4x-4y$\nবা, $4x^{2}-8x+4+4y^{2}+8y+4-x^{2}-y^{2}-4+2xy-4x+4y=0$\nবা, $3x^{2}+3y^{2}+2xy-12x+12y+4=0$\nএটিই উপবৃত্তের সমীকরণ। $\\left( Ans. \\right)$"
+    },
+    {
+     "id": "hsc-hm2-06-cq-0046-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উপবৃত্তটির উকেন্দ্রিক লম্বের দৈর্ঘ্য নির্ণয় কর।",
+     "modelAnswer": "উপকেন্দ্রিকতা লম্ব $LL'=2e.SZ$ $ $\nএখন, $S(1,-1)$ বিন্দু থেকে $x-y+2=0$\nরেখার লম্ব দূরত্ব\n$SZ=\\frac{1-(-1)+2}{\\sqrt{1^{2}+(-1)^{2}}}=\\frac{1+1+2}{\\sqrt{1^{2}+1^{2}}}=\\frac{4}{\\sqrt{2}}=2\\sqrt{2}$\n$\\therefore LL'=2e.SZ=2.\\frac{1}{\\sqrt{2}}.2\\sqrt{2}=4$\n$\\therefore$ উপকেন্দ্রিক লম্বের দৈর্ঘ্য 4 $\\left( Ans. \\right)$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-cq-0047",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "( i) ABC ত্রিভুজের অন্তঃকেন্দ্র O তে P, Q, R মানের তিনটি বল যথাক্রমে OA, OB ও OC বরাবর ক্রিয়া করে।\n(ii) (1, –1) উপকেন্দ্রবিশিষ্ট উপবৃত্তের নিয়ামকের সমীকরণ x–y+2=0 এবং উৎকেন্দ্রিতা $\\frac{1}{\\sqrt{2}}$.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-06-cq-0047-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "একজন ব্যক্তি কোন স্থানে যাওয়ার সময় ঘন্টায় 4 মাইল বেগে যায় এবং আসার সময় 5 মাইল বেগে ফিরে আসে। তার গড় গতিবেগ কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-06-cq-0047-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(i) এ উল্লেখিত বলগুলো সাম্যবস্থায় থাকলে, প্রমাণ কর যে, $P:Q;R\\,=\\,cos\\,\\frac{A}{2}\\,=\\,cos\\,\\frac{B}{2}\\,:cos\\,\\frac{C}{2}$",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-06-cq-0047-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(ii) এর আলোকে উপবৃত্তের সমীকরণ নির্ণয় কর এবং এর উপকেন্দ্রিক লম্বের দৈর্ঘ্য ও প্রস্থ নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-cq-0048",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-hm2x/ch06-image149.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-06-cq-0048-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$y^{2}$=6x পরাবৃত্তটির উপকেন্দ্রিক লম্বের দৈর্ঘ্য নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-06-cq-0048-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-১ এ, $e\\,=\\,\\frac{1}{3}$হলে P বিন্দুর সঞ্চারপথের সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-06-cq-0048-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-২ এর কণিকটির উপকেন্দ্রের স্থানাঙ্ক নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-cq-0049",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A=x, B=y, a=2, b=3.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-06-cq-0049-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "শীর্ষ (–2, 1) এবং উপকেন্দ্র (1,1) বিশিষ্ট পরাবৃত্তের নিয়ামকের সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-06-cq-0049-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\frac{A^{2}}{a^{2}}+\\frac{B^{2}}{b^{2}}=b-a$উপবৃত্তটির উপকেন্দ্রিক লম্ব নির্ণয় কর। (চিত্র আবশ্যক)",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-06-cq-0049-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(–a, b) উপকেন্দ্র, উৎকেন্দ্রিকতা $\\sqrt{a}$এবং aA–bB = ab নিয়ামক বিশিষ্ট অধিবৃত্তের সমীকরণ নির্ণয় কর। (চিত্র আবশ্যক)",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-cq-0050",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "উদ্দীপক:১- উপকেন্দ্র (0, 4) ও উৎকেন্দ্রিকতা = $\\frac{4}{5}$\nউদ্দীপক:২- $f(x,y)=x^{2}-3y^{2}-2x-8$.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-06-cq-0050-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "একটি পরাবৃত্তের উপকেন্দ্র (3, 4) এবং শীর্ষবিন্দু (0, 0)। পরাবৃত্তটির নিয়ামক রেখার সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-06-cq-0050-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক-১ এ বর্ণিত তথ্যের সাহায্যে কণিকাটির সমীকরণ নির্ণয় করে অক্ষরেখার সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-06-cq-0050-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f(x,\\,y)\\,=0$কণিকাটির নাম উল্লেখপূর্বক উহার উৎকেন্দ্রিকতা, কেন্দ্র ও উপকেন্দ্র নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-cq-0051",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "পরাবৃত্তের শীর্ষ (0, 2) এবং উপকেন্দ্র (2, 5)",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-06-cq-0051-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$x^{2}$–$y^{2}$=2 অধিবৃত্তের উপকেন্দ্রিক লম্বের দৈর্ঘ্য নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-06-cq-0051-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের পরাবৃত্তের দিকাক্ষের সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-06-cq-0051-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\frac{1}{\\sqrt{2}}$এবং নিয়ামকের সমীকরণ, x–y+2=0 উপবৃত্তের সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-cq-0052",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-06-cq-0052-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$x^{2}$= – 16y পরাবৃত্তের উপকেন্দ্রিক লম্বের প্রান্তদ্বয় নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-06-cq-0052-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "একটি উপবৃত্তের সমীকরণ নির্ণয় কর যার উপকেন্দ্র (0,–2) এবং নিয়ামক রেখা y = 4 এবং উৎকেন্দ্রিকতা = $\\frac{1}{2}$উপবৃত্তটির উপকেন্দ্রিক লম্বের দৈর্ঘ্য নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-06-cq-0052-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উপকেন্দ্র দুইটির স্থানাঙ্ক (2,4) ও (2,8) এবং উৎকেন্দ্রিকতা 2। অধিবৃত্তের সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-cq-0053",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "১ম পরাবৃত্ত, y=$ax^{2}$+bx+c\n২য় পরাবৃত্ত, $y^{2}$ = 4ax\n$8x^{2}$+$py^{2}$=100 একটি উপবৃত্ত এবং\nmx+ny+l = 0 একটি সরলরেখা।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-06-cq-0053-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "যে শর্ত সাপেক্ষে, ২য় পরাবৃত্ত রেখাটিকে স্পর্শ করে তা নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-06-cq-0053-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "১ম পরাবৃত্তের শীর্ষ (–2, 3) এবং এটি (0,5) বিন্দুগামী হলে b,c এর মান কত? পরাবৃত্তটির স্কেচ কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-06-cq-0053-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উপবৃত্তটির উপকেন্দ্র অক্ষ দুটির দৈর্ঘ্য এবং নিয়ামকের সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-cq-0054",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$y^{2}$=$ax^{2}$+bx+c",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-06-cq-0054-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কনিকের সংজ্ঞা দাও এবং প্রদত্ত সমীকরণটির নামকরণ কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-06-cq-0054-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রদত্ত উদ্দীপকের শীর্ষবিন্দু (–2, 3) এবং এটি (0, 5) বিন্দুগামী হলে a,b,c এর মান নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-06-cq-0054-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "একটি অধিবৃত্তের সমীকরণ নির্ণয় কর যার উপকেন্দ্র (1, 1), উৎকেন্দ্রিকত $\\sqrt{3}$, নিয়ামক রেখার সমীকরণ 2x+y–1=0.",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-cq-0055",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "উদ্দীপক: ( i) $ax^{2}$+$by^{2}$+2gx+2fy+c=0, (ii) S (1,1) (iii) 3x=4y+10",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-06-cq-0055-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক (i) এর পরাবৃত্তের সমীকরণ নির্দেশ করার শর্ত লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-06-cq-0055-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক (ii) ও (iii) অনুসারে একটি অধিবৃত্তের সমীকরণ নির্ণয় কর। যার উৎকেন্দ্রিকতা $\\sqrt{5}$.",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-06-cq-0055-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "a=2, b=l, g= – 4, f = –1, c=1 হলে উদ্দীপক (i) যে কণিকের সমীকরণ নির্দেশ করে তার উপকেন্দ্র ও সিকাক্ষের সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-cq-0056",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "উদ্দীপক: চিত্রে MZ দ্বিকাক্ষ, A শীর্ষবিন্দু, S উপকেন্দ্র এবং P চলমান বিন্দু।",
+    "images": [
+     "data/media/hsc-hm2x/ch06-image162.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-06-cq-0056-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কণিক বলতে কি বোঝায়?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-06-cq-0056-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "P বিন্দুর সঞ্চারপথ পরাবৃত্ত হলে, দ্বিকাক্ষ, অক্ষ, উপকেন্দ্রিক লম্বের সমীকরণ এবং উপকেন্দ্রিক লম্বের দৈর্ঘ্য উদ্দীপকের আলোকে নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-06-cq-0056-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\frac{SP}{PM}=\\frac{2}{3}$হলে, উদ্দীপকের P বিন্দুর সঞ্চারপথ যে কণিক নির্দেশ করে তার সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-cq-0057",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "(i) $x^{2}$+$5y^{2}$–16x+10+1=0 একটি কণিকের সমীকরণ।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-06-cq-0057-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কণিকের সংজ্ঞা দাও।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-06-cq-0057-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$y^{2}$=16x পরাবৃত্তের উপরস্থ কোনো বিন্দুর উপকেন্দ্রিক দূরত্ব 6; ঐ বিন্দুর স্থানাঙ্ক নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-06-cq-0057-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক (র) নং এর সাহায্যে উৎকেন্দ্রিকতা, উপকেন্দ্রিক লম্বের দৈর্ঘ্য নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-cq-0058",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১: px+qy+r = 0. দৃশ্যকল্প\nদৃশ্যকল্প-২:",
+    "images": [
+     "data/media/hsc-hm2x/ch06-image164.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-06-cq-0058-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "e=3p+1 হলে p এর উপর কী শর্ত আরোপ হলে কণিকটি উপবৃত্ত হবে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-06-cq-0058-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-০১ এ বর্ণিত সরলরেখাটি $y^{2}$=4ax পরাবৃত্তকে স্পর্শ করলে দেখাও যে, pr=$aq^{2}$।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-06-cq-0058-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-২ এ বর্ণিত চিত্রে ss=8 e = $\\sqrt{2}$হলে কণিকের সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-cq-0059",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "(i) $\\frac{(x+1)^{2}}{36}\\,-\\,\\frac{(y-1)^{2}}{25}\\,=\\,1$একটি অধিবৃত্তের (ii) $4x^{2}$+24x+3y+51=0 একটি পরাবৃত্তের এবং (iii) x–y+3=0 একটি সরলরেখার সমীকরণ।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-06-cq-0059-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে বর্ণিত অধিবৃত্তের উপকেন্দ্র নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-06-cq-0059-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে বর্ণিত পরাবৃত্তটির শীর্ষবিন্দু ও উপকেন্দ্রের স্থানাঙ্ক এবং নিয়ামক রেখার সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-06-cq-0059-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\frac{1}{2}$উৎকেন্দ্রিকতাবিশিষ্ট একটি উপবৃত্তের সমীকরণ নির্ণয় কর যার উপকেন্দ্র উদ্দীপকে উল্লেখিত অধিবৃত্তের কেন্দ্র এবং উদ্দীপকে বর্ণিত রেখাটি তার নিয়ামক রেখার সমীকরণ।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-cq-0060",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি কণিকের সমীকরণ $y^{2}$=4y+4x–8 এবং একটি সরলরেখার সমীকরণ x–y+3=0.",
+    "images": [
+     "data/media/hsc-hm2x/ch06-image179.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-06-cq-0060-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের কণিকটির উপকেন্দ্রিক লম্বের দৈর্ঘ্য নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-06-cq-0060-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "একটি পরাবৃত্তের নিয়ামকরেখার সমীকরণ নির্ণয় কর যার উপকেন্দ্র $S_{1}$ এবং শীর্ষবিন্দু O.",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-06-cq-0060-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "একটি উপবৃত্তের সমীকরণ নির্ণয় কর যার উপকেন্দ্র $S_{2}$, নিয়ামক রেখা উদ্দীপকের সরলরেখা এবং উৎকেন্দ্রিকতা $\\frac{1}{2}$",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-cq-0061",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "উদ্দীপকের আলোকে নিম্নে প্রশ্নগুলোর উত্তর দাও:\n(i) A=lx+my+n এবং $y^{2}$=4ax. (ii) B = $25x^{2}$+$16y^{2}$–400.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-06-cq-0061-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কনিক কোন শর্তে পরাবৃত্ত, উপবৃত্ত ও অধিকত্ত হয়?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-06-cq-0061-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "A = 0 রেখা (i) পরাবৃত্তকে স্পর্শ করলে দেখাও যে, ln=$am^{2}$",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-06-cq-0061-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "B=0 কিসের সমীকরণ। এর উৎকেন্দ্রিকতা, উপকেন্দ্র, উপকেন্দ্রিক লম্বের সমীকরণ ও দৈর্ঘ্য, নিয়ামকের সমীকরণ, বৃহদাক্ষ ও ক্ষুদ্রাক্ষের দৈর্ঘ্য নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-cq-0062",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "( i) একটি নিয়ামকের সমীকরণ x+y+1=0 এবং উপকেন্দ্র (–1, 1)\n(ii) একটি উপবৃত্তের সমীকরণ $\\frac{x^{2}}{P}+\\frac{y^{2}}{25}=1$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-06-cq-0062-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "উপকেন্দ্র (a,0), নিয়ামক x = – a হলে দেখাও যে, পরাবৃত্তের সমীকরণ $y^{2}$=4ax.",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-06-cq-0062-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(i) নং ব্যবহার করে দেখাও যে, (x–$y)^{2}$+2x–6y+3=0 একটি পরাবৃত্তের সমীকরণ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-06-cq-0062-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(ii) নং উপবৃত্তটি (6, 4) বিন্দুগামী হলে, P এর মান নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-cq-0063",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১: একটি পরাবৃত্তের উপকেন্দ্র ( –1, 1) এবং নিয়ামক রেখার সমীকরণ x+y+1=0\nদৃশ্যকল্প-২: একটি উপবৃত্তের উপকেন্দ্রদ্বয়ের মধ্যবর্তী দূরত্ব 8 একক এবং নিয়ামক রেখাদ্বয়ের মধ্যবর্তী দূরত্ব 18 একক।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-06-cq-0063-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$3x^{2}$–$5y^{2}$=7 অধিবৃত্তের (3, –2) বিন্দুতে স্পর্শকের সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-06-cq-0063-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-১ এ বর্ণিত পরাবৃত্তের সমীকরণ, এর অক্ষের সমীকরণ এবং উপকেন্দ্রিক লম্বের দৈর্ঘ্য ও এর সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-06-cq-0063-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-২ এ বর্ণিত উপবৃত্তের বৃহৎ ক্ষুদ্র অক্ষকে যথাক্রমে x ও y অক্ষ ধরে এর সমীকরণ নির্ণয় কর। এর পরামিতিক স্থানাঙ্ক কত?",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-cq-0064",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$x^{2}$+4y–4=0 একটি পরাবৃত্ত",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-06-cq-0064-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "x=2 হলে y এর মান কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-06-cq-0064-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, পরাবৃত্তটির উপকেন্দ্রের স্থানাঙ্ক মূলবিন্দুতে।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-06-cq-0064-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "পরাবৃত্তটির শীর্ষবিন্দুর স্থানাঙ্ক, অক্ষ রেখার সমীকরণ এবং দিকাক্ষের সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-cq-0065",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$5x^{2}$+$9y^{2}$–30x=0 একটি উপবৃত্তের সমীকরণ।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-06-cq-0065-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "x=0 হলে, y = কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-06-cq-0065-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উপবৃত্তটির কেন্দ্র নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-06-cq-0065-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উপবৃত্তটির উপকেন্দ্রিক লম্বের দৈর্ঘ্য এবং উপকেন্দ্রের স্থানাঙ্ক নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-cq-0066",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-hm2x/ch06-image185.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-06-cq-0066-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$8x^{2}$+$9y^{2}$=72 উপবৃত্তটির উৎকেন্দ্রিকতা নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-06-cq-0066-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "১ম চিত্রে, PS=8 হলে P বিন্দুর স্থানাঙ্ক নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-06-cq-0066-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "২য় চিত্রে SS=16 এবং $e=\\sqrt{2}$হলে অধিবৃত্তটির সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-cq-0067",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-hm2x/ch06-image187.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-06-cq-0067-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$9x^{2}$–$25y^{2}$=225 অধিবৃত্তের উৎকেন্দ্রিকতা নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-06-cq-0067-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "চিত্র-১ এর পরাবৃত্তটির সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-06-cq-0067-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "চিত্র-২ এ, SS=8 এবং ZZ=18 হলে উপবৃত্তটির সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-06-cq-0068",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দুটি বিন্দু P(3, 1), Q(2, 2) এবং একটি অধিবৃত্তের সমীকরণ\n$7x^{2}$–$9y^{2}$–14x–36y–92=0",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-06-cq-0068-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, px+qy+r=0 সরল রেখাটি $y^{2}$=4cx পরাবৃত্তকে স্পর্শ করবে যদি pr=$cq^{2}$ হয়।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-06-cq-0068-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উপবৃত্তের অক্ষ দুটিকে x এবং y অক্ষ ধরে P এবং Q বিন্দুগামী উপবৃত্তের সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-06-cq-0068-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে উল্লেখিত অধিবৃত্তের কেন্দ্র, উপকেন্দ্র এবং দিকাক্ষের সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

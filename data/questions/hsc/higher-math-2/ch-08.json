@@ -3834,6 +3834,471 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-hm2-08-cq-0021",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "মনুমিয়া একজন ফেরিওয়ালা, বাড়ি বাড়ি গিয়ে আম বিক্রি করেন। তিনি অনুভূমিকভাবে 2 মিটার লম্বা একটি সুষম লাঠির একপ্রান্ত হাত রেখে অপরপ্রান্তে W ওজনের আমের ঝুড়ি বহন করেন।",
+    "images": [
+     "data/media/hsc-hm2x/ch08-image1.jpg"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-08-cq-0021-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "B বিন্দুতে 200N বল কাজ করলে এবং BC= 1.2 মিটার হলে P=?",
+     "modelAnswer": "BC=1.2 মিটার\n$\\therefore AC=(2-1.2)$ মিটার= $.8$ মিটার\n$\\therefore 200.BC=P.AC$\nবা, $200\\times 1.2=P\\times .8$\n$\\therefore P=300N$"
+    },
+    {
+     "id": "hsc-hm2-08-cq-0021-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, লোকটির কাঁধের উপর চাপ, হাত ও কাঁধের দূরত্বের ব্যস্তানুপাতিক।",
+     "modelAnswer": "মনে করি, AB লাঠির B প্রান্তে W ওজনের বোঝাটি খাড়া নিচের দিকে ক্রিয়াশীল। A বিন্দুতে হাতের চাপ P খাড়া নিচের দিকে ক্রিয়া করে এবং C বিন্দুতে লোকটির কাঁধের ওপর চাপ R ক্রিয়া করে।\n$\\therefore R=P+W$\nমনে করি, লোকটির হাত হতে কাঁধের দূরত্ব = $x.$\n$AB=2$ মিটার। AC= X মিটার।\n$BC=(2-x)$ মিটার।\nসাম্যাবস্থার জন্য P ও W এর লব্ধি R এর সমান ও বিপরীত মুখী হবে।\n$P.AC=W.BC$\nবা, $Px=W.(2-x)$\nবা, $Px=2w-Wx$\nবা, $(P+W)x=2W$\nবা, $R.x=2W$ $[\\therefore P+W=T]$\nবা, $R=\\frac{2W}{x}$\nলাঠির দৈর্ঘ্য 2 মিটার ও বোঝাটির ওজন W নির্দিষ্ট বলে $R\\alpha \\frac{1}{x}$\nঅতএব x এর মান বৃহত্তম হলে $R$ এর মান ন্যূনতম হবে।\n$\\therefore$লোকটির কাঁধের ওপর চাপ দৈর্ঘ্যের ব্যবস্তনুপাতিক। (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-08-cq-0021-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "কাঁধ হতে আমের ঝুড়ি ও হাতের দূরত্ব যথাক্রমে a ও x হলে দেখাও যে, কাঁধের ওপর চাপ $W(1+\\frac{a}{x})$",
+     "modelAnswer": "ধরি, B বিন্দুতে ওজন $W,\\,A$ বিন্দুতে চাপ P এবং কাঁধের উপর C বিন্দুতে চাপ R\n$\\therefore R=P+W\\,..............(i)$\nআবার, P ও W বলদ্বয়ের লব্ধি R\n$\\therefore P.AC=W.BC$\n$P.x=W.a$\n$\\therefore P=\\frac{W}{x}.a$\n(i) নং হতে, $R=P+W$\n$=\\frac{W}{x}a+W=W(1+\\frac{a}{x})$ (দেখানো হলো)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-cq-0022",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি রিকশার চাকার মধ্যে সমদূরত্বে বৃত্তাকার পথে মোট ছয়টি স্পোক (Spoke) রয়েছে। কেন্দ্র হতে প্রতিটি স্পোক বরাবর ক্রিয়াশীল বলগুলির মধ্যে পরপর চারটি বল যথাক্রমে $10N,\\,\\,12N,\\,\\,15N$ এবং $18N$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-08-cq-0022-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "চিত্র অঙ্কন করে বলগুলি দেখাও।",
+     "modelAnswer": "[[img:data/media/hsc-hm2x/ch08-image31.jpg]]"
+    },
+    {
+     "id": "hsc-hm2-08-cq-0022-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "চাকাটি যেহেতু ভারসাম্য আছে সেহেতু পঞ্চম এবং ষষ্ঠ স্পোক বরাবর কার্যরত বলের মান নির্ণয় কর।",
+     "modelAnswer": "যেহেতু বৃত্তাকার চাকাটিতে ৬টি স্পোক রয়েছে, তাই স্পোক গুলোর মধ্যবর্তী কোণ= $\\frac{360^{0}}{6}=60^{0}=\\theta$\nমনে করি, অপর দুইটি বল P ও Q.\nএবার X অক্ষ বরাবর বলগুলোর অংশক বিভাজন করলে পাই-\n$10cos0^{0}+12cos60^{0}+15cos120^{0}+18cos\\,\\,180^{0}+P\\,\\,cos\\,\\,240^{0}+Q\\,\\,cos300^{0}=0$\nবা, $10+6+(-7.5)+(-18)-\\frac{P}{2}+\\frac{Q}{2}=0$\nবা, $-9.5-\\frac{1}{2}(P-Q)=0$\nবা, $\\frac{1}{2}(P-Q)=9.5$\n$\\therefore P-Q=19\\,.....................\\,(i)$\ny অক্ষ বরাবর বলগুলোর অংশক বরাবর বিভাজন করে পাই-\n$10\\,sin\\,\\,0^{0}+12\\,\\,sin\\,\\,60^{0}+15\\,\\,sin\\,\\,120^{0}+18\\,\\,sin\\,\\,180^{0}+P\\,\\,sing\\,\\,240^{0}+\\,Q\\,\\,sin\\,\\,300^{0}=0$\nবা, $0+10.39+12.99+0-\\frac{\\sqrt{3}}{2}P-\\frac{\\sqrt{3}}{2}=Q=0$\nবা, $23.38=\\frac{\\sqrt{3}}{2}(P+Q)$\nবা, $P+Q=26.99\\,\\,...................(ii)$\n$(i)$ ও $(ii)$ নং সমীকরণ সমাধান করে\n$Q=22.995≅23N$\n$P=3.995≅4N$\n$\\therefore$ অপর বল দুইটি 23 N এবং 4N (প্রায়)"
+    },
+    {
+     "id": "hsc-hm2-08-cq-0022-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "যদি চতুর্থ স্পোকটি ভেঙ্গে যায় তবে দেখাও যে পঞ্চম স্পোক বরাবর কার্যকর বল যে পরিমাণ বৃদ্ধি পায়, ষষ্ঠ স্পোক বরাবর কার্যরত বল সে পরিমাণ হ্রাস পায় এবং তা ভেঙ্গে যাওয়া স্পোকে কার্যরত বলের সমান।",
+     "modelAnswer": "যদি চতুর্থ স্পোক ভেঁঙে যায়,\nমনে করি, পঞ্চম স্পৌক এবং ষষ্ঠ স্পৌকে যথাক্রমে $x$নিউটন বলে বৃদ্ধি এবং $x$ নিউটন বল হ্রাস পায়,\n$10cos0^{0}+12cos60^{0}+15cos120^{0}+0cos180^{0}+(4+x)cos\\,240^{0}+(23-x)cos\\,300^{0}=0$\nবা, $10+6-7.5-0\\frac{4+x}{2}+\\frac{(23-x)}{2}=0$\nবা, $-8.5=\\frac{23-x}{2}-\\frac{4+x}{2}$\nবা, $\\frac{23-x-4-x}{2}=8.5$\nবা, $-2x+19=-17$\nবা, $-2x=-17-19=-36$\n$\\therefore x=18$\n$\\therefore$ পঞ্চম স্পোকে 18N হ্রাস পায় এবং ষষ্ঠ স্পোকে 18N বৃদ্ধি পায়।"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-cq-0023",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দেওয়া আছে P ও Q দুইটি অসদৃশ সমান্তরাল বল (P>Q) এবং যথাক্রমে A ও B বিন্দুতে ক্রিয়াশীল।",
+    "images": [
+     "data/media/hsc-hm2x/ch08-image57.jpg"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-08-cq-0023-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "যদি P ও Q এর ক্রিয়ারেখা বরাবর যথাক্রমে (P+3) এবং (Q+5) মানের বল প্রয়োগ করা হলেও তাদের ক্রিয়াবিন্দুর অবস্থান অপরিবর্তিত থাকে তবে দেখাও যে, 5P=3Q.",
+     "modelAnswer": "P ও Q বলের ক্রিয়াবিন্দু C হলে, $P\\times BC=Q\\times AC$\n[[img:data/media/hsc-hm2x/ch08-image62.jpg]]\nবা, $P\\times BC=Q\\times (AB+BC)$\nবা, $BC=\\frac{Q.AB}{P-Q}$\nআবার, $(P+3)$ ও $(Q+5)$ বলের ক্রিয়াবিন্দু C।\n$\\therefore BC=\\frac{(Q+5)AB}{(P+3)-(Q+5)}$\nসুতরাং $\\frac{Q}{P-Q}=\\frac{Q+5}{P-Q-2}$\nবা, $PQ-Q^{2}-2Q=PQ-Q^{2}-5Q+5P$\n$\\therefore 5P=3Q$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-08-cq-0023-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "P ও Q উভয়ের মানকে যদি 5 নিউটন পরিমাণ বাড়ানো হয় তবে এদের লব্ধির প্রয়োগ বিন্দু x দূরত্বে সরে যায়। প্রমাণ কর যে, $x=\\frac{5\\,AB}{P-Q}.$",
+     "modelAnswer": "P ও Q বলের ক্রিয়াবিন্দু C হলে\n$P\\times BC=Q\\times AC$\nবা, $P\\times BC=Q\\times (AB+BC)$\n[[img:data/media/hsc-hm2x/ch08-image73.jpg]]$BC=\\frac{Q.AB}{P-Q}$\nআবার, $(P+5),\\,\\,\\,(Q+5)$ বলের ক্রিয়াবিন্দু D হলে\n$BD=\\frac{(Q+5)AB}{P-Q}$\n$\\therefore x=BD-BC=\\frac{(Q+5)AB}{P-Q}-\\frac{Q.\\,\\,AB}{P-Q}=\\frac{5.\\,\\,AB}{P-Q}$ (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm2-08-cq-0023-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "P ও Q বলের লব্ধি C বিন্দুতে ক্রিয়াশীল। P ও Q যদি পরস্পর স্থান পরিবর্তন করে তবে তাদের লব্ধি $C'$বিন্দুতে ক্রিয়াশীল। $CC'$ এর মান নির্ণয় কর।",
+     "modelAnswer": "P ও Q বলের ক্রিয়াবিন্দু C হলে\n$Q\\times AC=P\\times BC$\n$Q\\times (AB+BC)=P\\times BC$\n$BC=\\frac{A.\\,\\,AB}{P-Q}$\n[[img:data/media/hsc-hm2x/ch08-image81.jpg]]\nআবার, P ও Q বলদ্বয় স্থান বিনিময় করলে P ও Q বলের ক্রিয়াবিন্দু $C'$\n[[img:data/media/hsc-hm2x/ch08-image83.jpg]]\n$P\\times AC'=Q\\times BC'$\n$P\\times (BC'-AB)=Q\\times BC'$\n$BC'=\\frac{P\\,\\,.AB}{P-Q}$\n$\\therefore CC'=BC+BC'$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-cq-0024",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$l$ দৈর্ঘ্যের একটি সুতার দুই প্রান্ত একই অনুভূমিক রেখার a দূরত্বে $(l>a)$ অবস্থিত A ও B বিন্দুতে বাঁধা আছে। W ওজনের একটি মসৃণ আংটা সূতার ওপর দিয়ে অবাধে চলাচল করতে পারে। P মানের একটি অনুভূমিক বল আংটাটিকে টেনে B বিন্দুর খাড়া নিচে স্থির রাখে।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-08-cq-0024-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "টান ও ওজনের সংজ্ঞা দাও।",
+     "modelAnswer": "কোনো বস্তুকে একটি সুতা বা দন্ডের সাহায্যে টানা হলে ঐ সুতা বা দন্ড বরাবর বস্তুর উপর ক্রিয়াশীল বলকে টান বলে। যে বলে পৃথিবী কোনো বস্তুকে আকর্ষণ করে তাকে ওজন বলা হয়। বস্তুর ওজন W ভর এবং অভিকর্ষজ ত্বরণ g হলে W=mg = বস্তুর ভর × অভিকর্ষজ ত্বরণ।"
+    },
+    {
+     "id": "hsc-hm2-08-cq-0024-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "অনুভূমিক বল P এর মান নির্ণয় কর।",
+     "modelAnswer": "[[img:data/media/hsc-hm2x/ch08-image91.jpg]]একই অনুভূমিক রেখার a দূরত্বে অবস্থিত A ও B বিন্দুতে l দৈর্ঘ্যবিশিষ্ট একটি মসৃণ সূতার প্রান্তদ্বয় আবদ্ধ আছে। B বিন্দুর খাড়া নিচে W ওজনের একটি বস্তুকে অনুভূমিক দিকে প্রযুক্ত P বলের সাহায্যে স্থিরবস্থায় রাখা হয়েছে। মনে করি, রশির টান T এবং $\\angle ACB=\\theta$\n$AC\\times CB=l$\nমনে করি, তাহলে $AC=x$ যেহেতু $CB=l-x$ বিন্দুতে C এবং P, W, T বল চারটি ভাসসাম্যে আছে, সুতরাং যেকোনো দিকে তাদের লম্বাংশের বীজগাণিতিক সমষ্টি শূন্য হবে। অনুভূমিক দিকে বিভাজিত করে, $P+Tcos(90^\\circ +\\theta )=0$\nবা, $P=Tsin\\theta$\nআবার উল্লম্ব দিকে বিভাজিত করে,\n$Wsin270^\\circ +Psin0^\\circ +Tsin90^\\circ +Tsin(90^\\circ +\\theta )=0$\nবা, $T(1+cos\\theta )-W=0$\nবা, $T(1+cos\\theta )=W$\nবা, $T=\\frac{W}{1+cos\\theta }=\\frac{W}{1+\\frac{l-x}{x}}=\\frac{Wx}{l}$\nকিন্তু $x^{2}=a^{2}+(l-x)^{2}=a^{2}+l^{2}-2lx$\nবা, $a^{2}+l^{2}=2lx$ বা, $x=\\frac{a^{2}+l^{2}}{2l}$\n$\\therefore T=\\frac{W}{l}x=\\frac{W}{l}\\left( \\frac{a^{2}+l^{2}}{2l^{2}} \\right) =\\frac{W(a^{2}+l^{2})}{2l^{2}}$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-08-cq-0024-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, সূতার টান $T=\\frac{W(a^{2}+l^{2})}{2l^{2}}$",
+     "modelAnswer": "$P=Tsin\\theta =\\frac{W(a^{2}+l^{2})}{2l^{2}}.\\frac{a}{x}=\\frac{W(a^{2}+l^{2})}{2l^{2}}.\\frac{2al}{a^{2}+l^{2}}=\\frac{Wa}{l}\\left( Ans. \\right)$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-cq-0025",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি হেলানো তলের উপর ভূমি ওদৈর্ঘ্যের সমান্তরালে ক্রিয়াশীল যথাক্রমে $s$ ও $T$দুইটি পৃথক বল এর প্রত্যেক একাকী $W$ওজনের কোন বস্তুকে সমতলের উপর স্থিরভাবে ধরে রাখতে পারে। [ $R$হলো প্রতিক্রিয়া বল]",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-08-cq-0025-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "হেলানো তলের কোণ $\\alpha$ হলে $S$ও $W$ বলের অনুপাত নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-08-cq-0025-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$W$ কে $S$ ও $T$এর মাধ্যমে প্রকাশ কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-08-cq-0025-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$S$ ও $T$ বলদ্বয় একসাথে ক্রিয়া করলে দেখাও যে, $S^{2}-T^{2}=R^{2}-W^{2}$",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-cq-0026",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একজন ক্রিকেট ব্যাটসম্যান তার ব্যাটিং প্রাক্টিসের জন্য $15$ইঞ্চি একটি সুতার – $A$ও $B$ প্রান্তদ্বয়কে ছাদের $12$ ইঞ্চি দূরত্বে অবস্থিত দুটি ভিন্ন অনুভূমিক বিন্দুতে বেধে দিলেন। এর পর একটি মসৃণ ওজনহীন আংটার সাহায্যে $W$ ওজনের একটি বলকে ঐ সুতা থেকে ঝুলিয়ে দিলেন।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-08-cq-0026-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ছাদ থেকে আংটার সর্বনিম্ন বিন্দুর দূরত্ব নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-08-cq-0026-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$W=6N$হলে সুতার টান নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-08-cq-0026-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "বলটিকে যদি $AB$ সূতার যে কোন বিন্দু $C$তে গিট দিয়ে ঝুলিয়ে দেওয়া হয় তবে দেখাও যে $CA$অংশের টান $\\frac{W.AC}{4.AB.\\Delta }(AB^{2}+BC^{2}-CA^{2})$ যেখানে$\\Delta$ হল$ABC$ ত্রিভুজের ক্ষেত্রফল।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-cq-0027",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "মহাশূন্যে অবস্থিত দুটি বৃহৎ বস্তু $A$ ও $B$ বিন্দু থেকে $C$ বিন্দুতে অবস্থিত অপেক্ষাকৃত ক্ষুদ্র একটি বস্তুকে নিজের দিকে আকর্ষণ করছে। এই আকর্ষণ বলের মান যথাক্রমে $cosA$ ও$cosB$ এর সমানুপাতিক।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-08-cq-0027-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ক্ষুদ্রতর বস্তুটি $A$ও $B$বস্তুদ্বয়ের কেন্দ্র সংযোগকারী সরলরেখার উপর একটি নির্দিষ্ট বিন্দুতে অবস্থিত হলে এর উপর প্রযুক্ত বলদ্বয়ের লব্ধি নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-08-cq-0027-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ক্ষুদ্রতম বস্তুর উপর প্রযুক্ত বলদ্বয়ের লব্ধি ও কোণের মধ্যে বিদ্যমান সম্পর্কটি নির্ণয়কর।[[img:data/media/hsc-hm2x/ch08-image150.png]]",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-08-cq-0027-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, ক্ষুদ্রতর বস্তুটির উপর প্রযুক্ত বলদ্বয়ের লব্ধির দিক কোণকে এবং অংশে বিভক্ত করে।[[img:data/media/hsc-hm2x/ch08-image151.png]][[img:data/media/hsc-hm2x/ch08-image152.png]]",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-cq-0028",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি বস্তুকণার উপর $\\sqrt{3.2}$ এবং$1$ একক মানের তিনটি বল কার্যরত।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-08-cq-0028-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "বলগুলির বৃহত্তম ও ক্ষুদ্রতম বলদ্বয়ের বৃহত্তম ও ক্ষুদ্রতম লব্ধি নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-08-cq-0028-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "বলগুলি সাম্যাবস্থায় থাকলে মধ্যবর্তী কোণ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-08-cq-0028-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "বলগুলি পরস্পরের সাথে $120^{∘}$ কোণ উৎপন্ন করলে লব্ধির মান ও দিক নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-cq-0029",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$R,S,T$ বল তিনটি একটি বিন্দুতে ক্রিয়ারত থেকে ভারসাম্য সৃষ্টি করেছে।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-08-cq-0029-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কী শর্তে একই বিন্দুতে ক্রিয়ারত তিনটি বল সাম্যাবস্থার সৃষ্টি করবে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-08-cq-0029-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$R$ও $S$এর অন্তর্গত কোণ $R$ ও $T$ এর অন্তর্গত কোণের দ্বিগুন হলে প্রমাণ কর যে, $S^{2}=T^{2}+RS$ $ $",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-08-cq-0029-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "বল তিনটি যথাক্রমে $\\Delta ABC$ এর পরিকেন্দ্র – $O$বিন্দুতে $OA,OB$এবং $OC$বরাবর ক্রিয়ারত হলে দেখাও যে, যদি $BC=1,CA=m,AB=n$ হয় তবে$R:S:T=1^{2}(m^{2}+n^{2}-1^{2}):m^{2}(n^{2}+1^{2}-m^{2}):n^{2}(1^{2}+m^{2}-n^{2})$",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-cq-0030",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 6,
+   "stimulus": {
+    "text": "উদ্দীপক:$P_{1},P_{2,}P_{3}$ সদৃশ সমান্তরাল বলত্রয় যথাক্রমে $ABC$ত্রিভুজের$A,B,C$ বিন্দুতে ক্রিয়া করছে।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-08-cq-0030-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "এক বিন্দুতে ক্রিয়ারত দুটি বলের একটি অপরটির দ্বিগুণ এবং এদের লব্ধি ক্ষুদ্র বলটির ক্রিয়ারেখার উপর লম্ব হলে বলদ্বয়ের মধ্যকার কোণ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-08-cq-0030-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের বলগুলোর লব্ধি লম্ব কেন্দ্র ক্রিয়ারত হলে দেখাও যে, $P_{1}cotA=P_{2}cotB=P_{3}cotC$",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

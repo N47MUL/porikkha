@@ -855,7 +855,7 @@
         {
           "id": "chemistry-2",
           "name": "রসায়ন ২য় পত্র",
-          "questionTypes": {"mcq": "বহুনির্বাচনি"},
+          "questionTypes": {"mcq": "বহুনির্বাচনি", "cq": "সৃজনশীল"},
           "chapters": [
             {"id": "ch-01", "name": "পরিবেশ রসায়ন", "file": "data/questions/hsc/chemistry-2/ch-01.json"},
             {"id": "ch-02", "name": "জৈব রসায়ন", "file": "data/questions/hsc/chemistry-2/ch-02.json"},

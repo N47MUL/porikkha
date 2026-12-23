@@ -437,7 +437,7 @@
    "difficulty": "unrated",
    "difficultySource": null,
    "marks": 1,
-   "text": "দশা পার্থক্য ও পথ পার্থক্যের অনুপাত@",
+   "text": "দশা পার্থক্য ও পথ পার্থক্যের অনুপাত–",
    "options": {
     "ক": "$\\frac{2π}{λ}$",
     "খ": "$\\frac{λ}{2π}$",
@@ -462,7 +462,7 @@
    "difficulty": "unrated",
    "difficultySource": null,
    "marks": 1,
-   "text": "ইয়ং এর দ্বিচিড় পরীক্ষায় ডোরার প্রস্থ β$_{1}$। সমগ্র পরীক্ষণটিকে n প্রতিসরাঙ্কের তরলে সম্পন্ন করলে ডোরার প্রস্থ হবে@",
+   "text": "ইয়ং এর দ্বিচিড় পরীক্ষায় ডোরার প্রস্থ β$_{1}$। সমগ্র পরীক্ষণটিকে n প্রতিসরাঙ্কের তরলে সম্পন্ন করলে ডোরার প্রস্থ হবে–",
    "options": {
     "ক": "nβ",
     "খ": "$\\frac{β}{n + 1}$",
@@ -512,7 +512,7 @@
    "difficulty": "unrated",
    "difficultySource": null,
    "marks": 1,
-   "text": "একটি তরঙ্গমুখের উপরস্থ বিন্দুগুলোর দশা পার্থক্য@",
+   "text": "একটি তরঙ্গমুখের উপরস্থ বিন্দুগুলোর দশা পার্থক্য–",
    "options": {
     "ক": "0°",
     "খ": "90°",
@@ -537,7 +537,7 @@
    "difficulty": "unrated",
    "difficultySource": null,
    "marks": 1,
-   "text": "সমবর্তন কোণ 60° হলে ঐ মাধ্যমের প্রতিসরাংক@",
+   "text": "সমবর্তন কোণ 60° হলে ঐ মাধ্যমের প্রতিসরাংক–",
    "options": {
     "ক": "$\\frac{1}{\\sqrt{2}}$",
     "খ": "$\\frac{1}{2}$",
@@ -937,7 +937,7 @@
    "difficulty": "unrated",
    "difficultySource": null,
    "marks": 1,
-   "text": "গঠনমূলক ব্যতিচারের শর্ত হলো@",
+   "text": "গঠনমূলক ব্যতিচারের শর্ত হলো–",
    "options": {
     "ক": "(2n − 1)$\\frac{λ}{2}$",
     "খ": "(2n + 1)$\\frac{λ}{2}$",
@@ -987,7 +987,7 @@
    "difficulty": "unrated",
    "difficultySource": null,
    "marks": 1,
-   "text": "কোনো তরঙ্গমুখের কণাগুলোর দশা পার্থক্য@",
+   "text": "কোনো তরঙ্গমুখের কণাগুলোর দশা পার্থক্য–",
    "options": {
     "ক": "270°",
     "খ": "180°",
@@ -1237,7 +1237,7 @@
    "difficulty": "unrated",
    "difficultySource": null,
    "marks": 1,
-   "text": "অপবর্তন গ্রেটিং এ চরমের শর্ত হলো@\ni. dsinθ$_{n}$ = nλ ii. dsinθ$_{n}$ = (2n + 1)$\\frac{\\lambda}{2}$\niii. (a+b) sinθ$_{n}$ = nλ\nনিচের কোনটি সঠিক?",
+   "text": "অপবর্তন গ্রেটিং এ চরমের শর্ত হলো–\ni. dsinθ$_{n}$ = nλ ii. dsinθ$_{n}$ = (2n + 1)$\\frac{\\lambda}{2}$\niii. (a+b) sinθ$_{n}$ = nλ\nনিচের কোনটি সঠিক?",
    "options": {
     "ক": "i ও ii",
     "খ": "i ও iii",
@@ -6188,6 +6188,531 @@
      "modelAnswer": ""
     }
    ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-mcq-0147",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ব্যতিচারের ডোরার প্রস্থ নির্ভর করে–\ni. তরঙ্গদৈর্ঘ্যের উপর\nii. ডোরার ক্রমের উপর\niii. উৎস ও পর্দার মধ্যবর্তী দূরত্বের উপর\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-mcq-0148",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "পর্দার দূরত্ব 20 cm বৃদ্ধি করে একই প্রস্থের ডোরা পেতে হলে−\ni. আলোর তরঙ্গদৈর্ঘ্য বেশি হতে হবে\nii. চিড়ের দূরত্ব বৃদ্ধি করতে হবে\niii. আলোর তরঙ্গদৈর্ঘ্য কম হতে হবে\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-mcq-0149",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "আলোর অপবর্তনের ক্ষেত্রে–\ni. কেন্দ্রীয় উজ্জ্বল পল্লির তীব্রতা সর্বাধিক\nii. পূর্ণ অন্ধকার বিন্দু সৃষ্টি হয় না\niii. ডোরাগুলোর প্রস্থ সমান\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-mcq-0150",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ইয়ংয়ের দ্বিচিড় পরীক্ষায় চিড়দ্বয়ের দূরত্ব তিনগুণ করে ডোরার প্রস্থ অপরিবর্তনীয় রাখতে হলে চিড়দ্বয় থেকে পর্দার দূরত্বের পরিবর্তন কীরূপ হবে?",
+   "options": {
+    "ক": "এক-তৃতীয়াংশ",
+    "খ": "অর্ধেক",
+    "গ": "তিনগুণ",
+    "ঘ": "নয়গুণ"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-mcq-0151",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "আলোর ব্যতিচার ঝালরের প্রস্থ−\ni. পর্দার অবস্থানের উপর নির্ভর করে না\nii. উৎসদ্বয়ের মধ্যবর্তী দূরত্ব কমলে এটি বাড়ে\niii. আলোর তরঙ্গদৈর্ঘ্যর উপর নির্ভর করে\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-mcq-0152",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ব্যতিচারের ক্ষেত্রে−\ni. আলোর উৎস দুটি সুসংগত হতে হবে\nii. উৎসগুলো খুব কাছাকাছি অবস্থিত হতে হবে\niii. উৎসগুলো খুব সূক্ষ্ম হতে হবে\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-mcq-0153",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "অপবর্তন গ্রেটিং এর সাহায্যে–\ni. তরঙ্গ দৈর্ঘ্যের সাপেক্ষে অপবর্তন কোণের পরিবর্তনের হার নির্ণয় করা যায়।\nii. তীক্ষ্ম বর্ণালী সৃষ্টি করা যায়।\niii. নির্দিষ্ট দিকে আপতিত আলোক রশ্মিকে একত্রিত করা যায়।\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-mcq-0154",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তরঙ্গমুখের বৈশিষ্ট্য হলো→\ni. তরঙ্গমুখের প্রতিটি কণা একই দশায় থাকে\nii. তরঙ্গমুখের সাথে অঙ্কিত অভিলম্ব আলোক রশ্মির দিক নির্দেশ করে\niii. নির্দিষ্ট তরঙ্গের তরঙ্গমুখ সর্বদা সমান্তরাল হবে\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-mcq-0155",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তড়িৎ চৌম্বক তরঙ্গ–\ni. অতিদ্রুত গতিসম্পন্ন তরঙ্গ\nii. শূন্য মাধ্যমে সঞ্চালনযোগ্য\niii. ত্বরণে গতিশীল চার্জ হতে নির্গত\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-mcq-0156",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তড়িৎচৌম্বক তরঙ্গ প্রবাহের দিক−\ni. পয়েন্টিং ভেক্টরের দিকে\nii. → × → এর দিকে\niii. → ও → উভয়ের সাথে লম্ব বরাবর\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-mcq-0157",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "আলোর সমবর্তন (Polarization) ও ব্রুস্টারের সূত্রের ক্ষেত্রে−\ni. সমবর্তন প্রমাণ করে আলো একটি দীর্ঘল তরঙ্গ\nii. ব্রুস্টার কোণে আপতিত হলে প্রতিফলিত ও প্রতিসূত রর্িশ্ম পরস্পর লম্ব হয়\niii. ম্যালাস-এর সূত্রানুসারে তীব্রতা Iα cosθ\nনিচের কোনটি সঠিক নয়?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-mcq-0158",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "আলোর ব্যতিচারের শর্ত−\ni. উৎস দুটি সুসংগত হতে হবে\nii. উৎস দুটি খুব সূক্ষ্ম হতে হবে\niii. উৎস দুটি দূরে থাকতে হবে\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-mcq-0159",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "পর্দার দূরত্ব 20cm বৃদ্ধি করে একই প্রস্থের ডোরা পেতে হলে−\ni. আলোর তরঙ্গদৈর্ঘ্য বেশি হতে হবে\nii. চিরের দূরত্ব বৃদ্ধি করতে হবে\niii. আলোর তরঙ্গদৈর্ঘ্য কম হতে হবে\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-mcq-0160",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "অপবর্তন গ্রেটিং এর সাহায্যে−\ni. তরঙ্গদৈর্ঘ্যের সাপেক্ষে অপবর্তন কোণের পরিবর্তনের হার নির্ণয় করা যায়\nii. তীক্ষè বর্ণালি সৃষ্টি করা যায়\niii. নির্দিষ্ট দিকে আপতিত আলোকরশ্মিকে একত্রিত করা যায়\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-mcq-0161",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দুটি সুসঙ্গত উৎস হতে নির্গত সমান কম্পাঙ্ক ও সমান বিস্তারের দুটি আলোক তরঙ্গের উপরি পাতনের ফলে কোনো বিন্দুতে গঠনমূলক ব্যতিচার সৃষ্টি হবে যখন−\ni. তরঙ্গদ্বয় সমদশায়মিলিত হয়\nii. তরঙ্গদ্বয়ের পথ পার্থক্য $\\frac{\\lambda}{2}$ এ জোড় গুণিতক হয়\niii. তরঙ্গদ্বয়ের দশাপার্থক্য π সরল গুণিতক হয়\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-mcq-0162",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ব্যাতিচারের ডোরার প্রস্থ নির্ভর করে−\ni. তরঙ্গদৈর্ঘ্যের উপর\nii. ডোরার ক্রমের উপর\niii. উৎস ও পর্দার মধ্যবর্তী দূরত্বের উপর\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-mcq-0163",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "হাইগেনের আলোক তত্ত্বের সাহায্যে ব্যাখ্যা করা যায়−\ni. আলোর ব্যতিচার\nii. আলোর সমবর্তন\niii. আলোর প্রতিসরণ\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-mcq-0164",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "আলোর অপবর্তনের ক্ষেত্রে−\ni. ডোরা প্রস্থ সমান হয়\nii. ডোরার উজ্জ্বলতা সমান হয় না\niii. অন্ধকার ডোরা সম্পূর্ণ অন্ধকার হয় না\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-mcq-0165",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "আলোর ব্যতিচারের ক্ষেত্রে প্রযোজ্য−\ni. একাধিক তরঙ্গ মুখ\nii. সুসঙ্গত আলো\niii. তরঙ্গ উৎসের পথ পার্থক্য\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-mcq-0166",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "অপবর্তন গ্রেটিং-এ উজ্জ্বল ডোরার শর্ত-\ni. d sinθ = nλ\nii. (a + b) sinθ = nλ\niii. d sinθ = (2n + 1) $\\frac{\\lambda}{2}$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-mcq-0167",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ডোরার প্রস্থ নির্ভর করে-\ni. তরঙ্গদৈর্ঘ্যের ওপর\nii. ডোরার ক্রমের ওপর\niii. উৎস ও পর্দার মধ্যবর্তী দূরত্বের ওপর\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
    "source": "",
    "review": {
     "status": "ok"

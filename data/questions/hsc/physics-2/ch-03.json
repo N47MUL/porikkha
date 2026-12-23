@@ -637,7 +637,7 @@
    "difficulty": "unrated",
    "difficultySource": null,
    "marks": 1,
-   "text": "কোন নির্দিষ্ট উপাদানের তারকে টেনে তিনগুণ ও প্রস্থচ্ছেদ এক তৃতীয়াংশ করা হলে, তারটির আপেক্ষিক রোধ হবে@",
+   "text": "কোন নির্দিষ্ট উপাদানের তারকে টেনে তিনগুণ ও প্রস্থচ্ছেদ এক তৃতীয়াংশ করা হলে, তারটির আপেক্ষিক রোধ হবে–",
    "options": {
     "ক": "তিনগুণ",
     "খ": "নয়গুণ",
@@ -962,7 +962,7 @@
    "difficulty": "unrated",
    "difficultySource": null,
    "marks": 1,
-   "text": "একটি তারকে কেটে দুই ভাগ করলে@",
+   "text": "একটি তারকে কেটে দুই ভাগ করলে–",
    "options": {
     "ক": "রোধ একই থাকে",
     "খ": "আপেক্ষিক রোধ একই থাকে",
@@ -1087,7 +1087,7 @@
    "difficulty": "unrated",
    "difficultySource": null,
    "marks": 1,
-   "text": "ভোল্টমিটার একটি উচ্চরোধ বিশিষ্ট@",
+   "text": "ভোল্টমিটার একটি উচ্চরোধ বিশিষ্ট–",
    "options": {
     "ক": "অ্যামিটার",
     "খ": "গ্যালভানোমিটার",
@@ -5749,7 +5749,7 @@
      "level": "comprehension",
      "marks": 2,
      "difficulty": "unrated",
-     "text": "পরিবাহীর রোধ তাপমাত্রা উপর নির্ভরশীল@ ব্যাখ্যা করো।",
+     "text": "পরিবাহীর রোধ তাপমাত্রা উপর নির্ভরশীল— ব্যাখ্যা করো।",
      "modelAnswer": ""
     },
     {
@@ -6639,6 +6639,963 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0135",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের চিত্র অনুযায়ী ১৭ ও ১৮ নং প্রশ্নের উত্তর দাও:\nবর্তনীর মূল প্রবাহ কত?",
+   "options": {
+    "ক": "1 A",
+    "খ": "2.22 A",
+    "গ": "4A",
+    "ঘ": "5 A"
+   },
+   "answer": "",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy2/board-2325-image7.png"
+   ]
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0136",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক অনুসারে ১৪ এবং ১৫নং প্রশ্নের উত্তর দাও:\nA\nউদ্দীপকের তুল্য রোধ কত?",
+   "options": {
+    "ক": "13.84Ω",
+    "খ": "4.51Ω",
+    "গ": "0.072Ω",
+    "ঘ": "0.23Ω"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy2/board-2325-image10.png"
+   ]
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0137",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক অনুযায়ী−\ni. অ্যামিটারের সর্বোচ্চ ও সর্বনিম্ন পাঠের অনুপাত\n1.589 : 0.144\nii. উদ্দীপকের তড়িৎ প্রবাহ দ্বিগুণ করলে উৎপন্ন\nতাপ 2 গুণ হবে\niii. উদ্দীপকে\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy2/board-2325-image11.png"
+   ]
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0138",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের উদ্দীপক অনুসারে ১৪ ও ১৫ নং প্রশ্নের উত্তর দাও:\nবর্তনীর তুল্য রোধ–",
+   "options": {
+    "ক": "3.2Ω",
+    "খ": "2.3Ω",
+    "গ": "1.3Ω",
+    "ঘ": "1.2Ω"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy2/board-2325-image21.png"
+   ]
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0139",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তোমার বাসার বিদ্যুৎ লাইনের সাথে যুক্ত 100W এর একটি বাতি সরিয়ে 25W এর একটি বাতি যুক্ত করলে কী হবে?\ni. বিদ্যুৎ খরচ কমবে\nii. জাতীয় গ্রিডে উপকার হবে\niii. লোডশেডিং কমাতে সহযোগিতা হবে\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0140",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের বর্তনী হতে ১৬ ও ১৭ নং প্রশ্নের উত্তর দাও:\n$I_{1}$-এর মান কত?",
+   "options": {
+    "ক": "1.72 Amp",
+    "খ": "3.43 Amp",
+    "গ": "5.14 Amp",
+    "ঘ": "6.00 Amp"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy2/board-2325-image48.png"
+   ]
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0141",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো বাড়ির মেইন মিটারে 220 V − 100 Ω লেখা আছে। বাড়িতে 44W এর কতটি বাতি নিরাপত্তার সাথে ব্যবহার করা যাবে?",
+   "options": {
+    "ক": "11",
+    "খ": "22",
+    "গ": "44",
+    "ঘ": "500"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0142",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "চিত্রে−\ni. S = 2.02Ω\nii. ে এবং S এর দু’প্রান্তে বিভব পার্থক্য\nসমান নয়\niii. শান্টের গুণক 100\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy2/board-2325-image62.png"
+   ]
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0143",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "প্রদত্ত বর্তনীর A ও B এর মধ্যবর্তী তুল্যরোধ কোনটি?",
+   "options": {
+    "ক": "0.625 Ω",
+    "খ": "2.62 Ω",
+    "গ": "2.18 Ω",
+    "ঘ": "1.60 Ω"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy2/board-2325-image82.png"
+   ]
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0144",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের উদ্দীপকটি অনুযায়ী ২০ ও ২১ নং প্রশ্নের উত্তর দাও:\n[এখানে, E = 3V, $E_{1}$ = 6V, r = 1Ω এবং\n$r_{1}$ = 2Ω]\nচাবি K বন্ধ অবস্থায় A ও B অংশের কার্যকর EMF কত?",
+   "options": {
+    "ক": "0V",
+    "খ": "3V",
+    "গ": "6V",
+    "ঘ": "12V"
+   },
+   "answer": "",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy2/board-2325-image83.png"
+   ]
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0145",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বা্বের গায়ে 110V − 20W লেখা আছে। তড়িৎ প্রবাহ হবে−",
+   "options": {
+    "ক": "0.18A",
+    "খ": "0.20A",
+    "গ": "5.0A",
+    "ঘ": "5.5A"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0146",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "‘ভোল্ট’ এককটি ব্যবহৃত হয়−\ni. কোষের তড়িচ্চালক শক্তি পরিমাপে\nii. রোধকের দুই প্রান্তের বিভব পার্থক্য পরিমাপে\niii. তারের আপেক্ষিক রোধ নির্ণয়ে\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0147",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "240 W এর একটি TV সেট 1 hr এবং 1200 W এর একটি ইস্ত্রি 10 min চালনা করলে−\ni. ইস্ত্রি কর্তৃক ব্যয়িত শক্তি 0.2 kWh\nii. ইস্ত্রির রোধ বেশি\niii. TV সেট বেশি শক্তি ব্যয় করবে\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0148",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বর্তনীটিতে শুধু রোধের মান পরিবর্তন করা হলে উৎপন্ন তাপের পরিবর্তন নিচের কোন লেখচিত্রটি সমর্থন করে?",
+   "options": {
+    "ক": "[[img:data/media/hsc-phy2/board-2325-image116.png]]",
+    "খ": "[[img:data/media/hsc-phy2/board-2325-image117.png]]",
+    "গ": "[[img:data/media/hsc-phy2/board-2325-image118.png]]",
+    "ঘ": "[[img:data/media/hsc-phy2/board-2325-image119.png]]"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy2/board-2325-image115.png"
+   ]
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0149",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের বর্তনীটি লক্ষ করো এবং ২৩ ও ২৪ নং প্রশ্নের উত্তর দাও:\nবর্তনীর তুল্যরোধ কত?",
+   "options": {
+    "ক": "0.04 Ω",
+    "খ": "22.50 Ω",
+    "গ": "26.67 Ω",
+    "ঘ": "27.50 Ω"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy2/board-2325-image124.png"
+   ]
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0150",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "P ও Q বিন্দুর তুল্য রোধ কত?",
+   "options": {
+    "ক": "0Ω",
+    "খ": "1Ω",
+    "গ": "2Ω",
+    "ঘ": "4Ω"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy2/board-2325-image147.png"
+   ]
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0151",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপকের আলোকে ৯ ও ১০ নং প্রশ্নের উত্তর দাও:\nবর্তনীতে তড়িৎ প্রবাহের পরিমাণ কত?",
+   "options": {
+    "ক": "1.904 A",
+    "খ": "0.987 A",
+    "গ": "0.493 A",
+    "ঘ": "0.110 A"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy2/board-2325-image161.png"
+   ]
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0152",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোষের অভ্যন্তরীণ রোধ−\ni. কোষে ব্যবহৃত তরলের উপর নির্ভর করে\nii. কম হলে অধিক তড়িৎ প্রবাহ পাওয়া যাবে\niii. সুক্রত বিভব সৃষ্টি করে\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0153",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিম্নের উদ্দীপকের আলোকে ২৪ ও ২৫ নং প্রশ্নের উত্তর দাও :\nবর্তনীতে $I_{1}$ -এর মান কত?",
+   "options": {
+    "ক": "0.27 A",
+    "খ": "0.30 A",
+    "গ": "0.55 A",
+    "ঘ": "0.60 A"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy2/board-2325-image179.png"
+   ]
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0154",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "চিত্র-১ এ প্রদর্শিত বর্তনীতে 9 Ω রোধটিতে ব্যয়িত ক্ষমতা 36 W হলে 2 Ω রোধটির দুই প্রান্তের বিভব পার্থক্য নিচের কোনটি?",
+   "options": {
+    "ক": "2 V",
+    "খ": "4 V",
+    "গ": "8 V",
+    "ঘ": "10 V"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy2/board-2325-image186.png"
+   ]
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0155",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপকের AB অংশে গতীয় রোধ কত?",
+   "options": {
+    "ক": "0.75Ω",
+    "খ": "1.33Ω",
+    "গ": "2.66Ω",
+    "ঘ": "4Ω"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy2/board-2325-image200.png"
+   ]
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0156",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "চিত্রের A ও B বিন্দুর মধ্যকার তড়িচ্চালক শক্তি কত?",
+   "options": {
+    "ক": "27 V",
+    "খ": "9 V",
+    "গ": "6 V",
+    "ঘ": "3 V"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy2/board-2325-image202.png"
+   ]
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0157",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "60W − 220 V এবং 60 W − 110V লেখা বাল্ব দুটির রোধের অনুপাত কত?",
+   "options": {
+    "ক": "1:1",
+    "খ": "2:1",
+    "গ": "1:4",
+    "ঘ": "4:1"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0158",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যখন বর্তনী খোলা অবস্থায় থাকে তখন তড়িচ্চালক শক্তি (E) ও দুই প্রান্তের বিভব পার্থক্যের (V) কোন সম্পর্কটি সঠিক?",
+   "options": {
+    "ক": "E > V",
+    "খ": "V > E",
+    "গ": "E = V",
+    "ঘ": "E ∞ V"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0159",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো বাড়ির মেইন মিটারে 220V − 100 Ω লেখা আছে। বাড়িতে 22w এর কতটি বাতি নিরাপত্তার সাথে ব্যবহার করা যাবে?",
+   "options": {
+    "ক": "11",
+    "খ": "22",
+    "গ": "44",
+    "ঘ": "500"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0160",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ব্যাটারির তড়িতচালক বলের মান কত?",
+   "options": {
+    "ক": "2V",
+    "খ": "5V",
+    "গ": "12V",
+    "ঘ": "22V\nO\nI\nC\nF\nB\nA\nE"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0161",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি তারকে কেটে দুই ভাগ করলে−",
+   "options": {
+    "ক": "রোধ একই থাকে",
+    "খ": "আপেক্ষিক রোধ একই থাকে",
+    "গ": "রোধ পূর্বের রোধের এক-চতুর্থাংশ হয়",
+    "ঘ": "আপেক্ষিক রোধ অর্ধেক হয়\n5Ω\nM\n10Ω\nN\n10Ω\n5Ω\n10Ω"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0162",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "পোস্ট অফিস বক্স যে কাজে ব্যবহার হয়−",
+   "options": {
+    "ক": "পোস্ট অফিসে বিল সংগ্রহে",
+    "খ": "কোষের তড়িচ্চালক বল নির্ণয়ে",
+    "গ": "পরিবাহির অজানা রোধ নির্ণয়ে",
+    "ঘ": "বর্তনীর প্রবাহমাত্রা নির্ণয়ে"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0163",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের উদ্দীপকটি পড় এবং ৪ ও ৫ নং প্রশ্নের উত্তর দাও :\nএকটি বৈদ্যুতিক মোটরের গায়ে লেখা আছে 220V − 1000W। মোটরটি দুই ঘণ্টা চালানো হলো।\nমোটরটির রোধ কত?",
+   "options": {
+    "ক": "0.22 Ω",
+    "খ": "4.55 Ω",
+    "গ": "48.4 Ω",
+    "ঘ": "484 Ω"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0164",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "মোটরটিতে ব্যয়িত শক্তি-\ni. 2 kWh\nii. 2. B.O.T.\niii. 7.2 × $10^{6}$ J\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0165",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তারের আপেক্ষিক রোধ নির্ভর করে যার উপর-\ni. তারের দৈর্ঘ্য\nii. তারের তাপমাত্রা\niii. তারের চাপ\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i",
+    "খ": "ii ও iii",
+    "গ": "i ও ii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0166",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি মেইন মিটারে '6A − 220 V' লেখা আছে। সেখানে 90W এর কয়টি বাল্ব নিরাপদে ব্যবহার করা যাবে?",
+   "options": {
+    "ক": "11",
+    "খ": "22",
+    "গ": "33",
+    "ঘ": "44"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0167",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "শান্ট ব্যবহার করা হয়-\ni. সমান্তরালে\nii. গ্যালভানোমিটারকে রক্ষা করতে\niii. যাতে তড়িৎ প্রবাহের কার্যকর পরিবর্তন না ঘটে\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0168",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের উদ্দীপকটি পড়ো এবং ৯ ও ১০ নং প্রশ্নের উত্তর দাও:\nবর্তনীর তুল্য রোধ−",
+   "options": {
+    "ক": "$\\frac{3}{4}$R",
+    "খ": "$\\frac{4}{3}$R",
+    "গ": "2R",
+    "ঘ": "4R"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy2/partb-mcq-image5.png"
+   ]
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0169",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের উদ্দীপকটি পড়ো এবং ৯ ও ১০ নং প্রশ্নের উত্তর দাও:\nI এর মান কত?",
+   "options": {
+    "ক": "2A",
+    "খ": "4A",
+    "গ": "6A",
+    "ঘ": "9A"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy2/partb-mcq-image6.png"
+   ]
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0170",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের উদ্দীপকটি পড়ো এবং ১২ ও ১৩ নং প্রশ্নের উত্তর দাও:\nXY দূরত্ব কী নির্দেশ করে?",
+   "options": {
+    "ক": "তরঙ্গ দৈর্ঘ্যের অর্ধেক",
+    "খ": "কম্পাঙ্কের অর্ধেক",
+    "গ": "বিস্তারের অর্ধেক",
+    "ঘ": "পর্যায়কালের অর্ধেক"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy2/partb-mcq-image8.png"
+   ]
   }
  ]
 }

@@ -487,7 +487,7 @@
    "difficulty": "unrated",
    "difficultySource": null,
    "marks": 1,
-   "text": "ট্রানজিস্টরের মৌলিক বিন্যাস@",
+   "text": "ট্রানজিস্টরের মৌলিক বিন্যাস–",
    "options": {
     "ক": "2 টি",
     "খ": "3 টি",
@@ -512,7 +512,7 @@
    "difficulty": "unrated",
    "difficultySource": null,
    "marks": 1,
-   "text": "জাংশন ডায়োড সাধারণত ব্যবহৃত হয়@",
+   "text": "জাংশন ডায়োড সাধারণত ব্যবহৃত হয়–",
    "options": {
     "ক": "সুইচ হিসাবে",
     "খ": "বিবর্ধক হিসেবে",
@@ -537,7 +537,7 @@
    "difficulty": "unrated",
    "difficultySource": null,
    "marks": 1,
-   "text": "পূর্ণ তরঙ্গ একমুখীকারকে আউটপুটের কম্পাংক A.C ইনপুটের@",
+   "text": "পূর্ণ তরঙ্গ একমুখীকারকে আউটপুটের কম্পাংক A.C ইনপুটের–",
    "options": {
     "ক": "অর্ধেক",
     "খ": "সমান",
@@ -4315,7 +4315,7 @@
      "level": "comprehension",
      "marks": 2,
      "difficulty": "unrated",
-     "text": "অর্ধপরিবাহীকে তাপ দিলে পরিবাহীর ন্যায় আচরণ করে@ ব্যাখ্যা করো।",
+     "text": "অর্ধপরিবাহীকে তাপ দিলে পরিবাহীর ন্যায় আচরণ করে— ব্যাখ্যা করো।",
      "modelAnswer": ""
     },
     {
@@ -4333,7 +4333,7 @@
      "level": "higher",
      "marks": 4,
      "difficulty": "unrated",
-     "text": "উদ্দীপকের বা্বটি হতে সর্বাধিক উজ্জ্বলতা পাওয়া যাবে কিনা@ গাণিতিক বিশেদ্দষণসহ যাচাই করো।",
+     "text": "উদ্দীপকের বা্বটি হতে সর্বাধিক উজ্জ্বলতা পাওয়া যাবে কিনা— গাণিতিক বিশেদ্দষণসহ যাচাই করো।",
      "modelAnswer": ""
     }
    ],
@@ -4561,7 +4561,7 @@
      "level": "higher",
      "marks": 4,
      "difficulty": "unrated",
-     "text": "উদ্দীপকে ভোল্টেজ গেইন 100 অপেক্ষা বেশি@ যাচাই করো।",
+     "text": "উদ্দীপকে ভোল্টেজ গেইন 100 অপেক্ষা বেশি— যাচাই করো।",
      "modelAnswer": ""
     }
    ],
@@ -4889,7 +4889,7 @@
      "level": "comprehension",
      "marks": 2,
      "difficulty": "unrated",
-     "text": "তাপমাত্রা বৃদ্ধিতে অর্ধপরিবাহীর রোধ কমে@ ব্যাখ্যা করো।",
+     "text": "তাপমাত্রা বৃদ্ধিতে অর্ধপরিবাহীর রোধ কমে— ব্যাখ্যা করো।",
      "modelAnswer": ""
     },
     {
@@ -4967,6 +4967,518 @@
      "modelAnswer": ""
     }
    ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-mcq-0108",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ট্রানজিস্টরকে যে হিসেবে ব্যবহার করা হয়–\ni. রেকটিফায়ার\nii. অ্যামপ্লিফায়ার\niii. সুইচ\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-mcq-0109",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "চিত্রে প্রদত্ত লজিক গেটের সমবায়টির আউটপুট কোনটি?",
+   "options": {
+    "ক": "A.A.B",
+    "খ": "A.B + A",
+    "গ": "A + A + B",
+    "ঘ": "A. A+B"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy2/board-2325-image43.png"
+   ]
+  },
+  {
+   "id": "hsc-phy2-10-mcq-0110",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উপরের একটি ডায়োডের I ~ V লেখচিত্র দেখানো হলো। ডায়োডের গতীয় রোধ কত?",
+   "options": {
+    "ক": "0.5 Ω",
+    "খ": "2 Ω",
+    "গ": "5.7 Ω",
+    "ঘ": "15 Ω"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy2/board-2325-image133.png"
+   ]
+  },
+  {
+   "id": "hsc-phy2-10-mcq-0111",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বিমুখী ঝোঁকের বৈশিষ্ট্য−\ni. বিভব প্রাচীর বৃদ্ধি পায়\nii. রোধ উচ্চ মানের হয়\niii. প্রাথমিক পর্যায়ে প্রবাহ পাওয়া যায় না\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-mcq-0112",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের উদ্দীপকটি লক্ষ করো এবং ৬ ও ৭ নং প্রশ্নের উত্তর দাও:\nচিত্র-১ এর লজিক গেইটটির নাম কী?",
+   "options": {
+    "ক": "OR গেইট",
+    "খ": "AND গেইট",
+    "গ": "NOR গেইট",
+    "ঘ": "NAND গেইট"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy2/board-2325-image185.png"
+   ]
+  },
+  {
+   "id": "hsc-phy2-10-mcq-0113",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ট্রানজিস্টর ব্যবহার করা যায়–\ni. সুইচ হিসেবে\nii. রেকটিফায়ার হিসেবে\niii. অ্যামপ্লিফায়ার হিসেবে\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-mcq-0114",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের উদ্দীপক অনুসারে ২২ ও ২৩নং প্রশ্নের উত্তর দাও:\nবিশুদ্ধ অর্ধপরিবাহীর সাথে ত্রিযোজী ও পঞ্চযোজী মৌল ডোপিং করে যথাকক্রমে X ও Y এক্সট্রিন্সিক (বহির্জাত) অর্ধপরিবাহী তৈরি করা হয়।\nডোপায়নকৃত অর্ধপরিবাহী–\ni. X-ধনাত্মক চার্জে চার্জিত হয়\nii. Y-এর সংখ্যালঘু বাহক হোল\niii. Z-এর সংখ্যা গুরুবাহক ইলেকট্রন\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-mcq-0115",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "চিত্রের লজিক বর্তনীর আউটপুট কোনটি?",
+   "options": {
+    "ক": "$\\vec{A}$B",
+    "খ": "A$\\vec{B}$",
+    "গ": "A + $\\vec{B}$",
+    "ঘ": "$\\vec{A}$ + B"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy2/board-2325-image232.png"
+   ]
+  },
+  {
+   "id": "hsc-phy2-10-mcq-0116",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "p-টাইপ সেমিকন্ডাক্টর হচ্ছে−\ni. অ্যালুমিনিয়াম ডোপায়িত সিলিকন\nii. বোরন ডোপায়িত জার্মেনিয়াম\niii. ফসফরাস ডোপায়িত জার্মেনিয়াম\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-mcq-0117",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বিশুদ্ধ অর্ধপরিবাহীর পরিবাহিতা বৃদ্ধি পাবে যদি−\ni. এর তাপমাত্রা বৃদ্ধি করা হয়\nii. এতে ত্রিযোজী মৌল মিশানো হয়\niii. এতে পঞ্চযোজী মৌল মিশানো হয়\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-mcq-0118",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "পূর্ণ তরঙ্গ একমুখী করণ (Full. Wave Rectification) এ−\ni. ইনপুট কম্পাঙ্ক 50Hz হলে আউটপুট এর কম্পাঙ্ক 100Hz হয়\nii. দুটি ডায়োড ব্যবহার করে এটি তৈরি করা যায়\niii. এর কর্মদক্ষতা (Efficiency) অর্ধ তরঙ্গের চেয়ে কম\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-mcq-0119",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বিশুদ্ধ অর্ধপরিবাহী (Intrinsic Semiconductor) ও ব্যান্ড তত্ত্ব সম্পর্কে−\ni. পরম শূন্য তাপমাত্রায় এটি অন্তরক হিসেবে কাজ করে।\nii. তাপমাত্রা বাড়লে এর যোজন ব্যান্ডের ইলেক্ট্রন পরিবহন ব্যান্ডে যায়।\niii. এর নিষিদ্ধ শক্তি ব্যবধান (Energy Gap) 1.1eV এর চেয়ে অনেক বেশি হয়।\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-mcq-0120",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "পরমশূন্য তাপমাত্রায় অর্ধ-পরিবাহীতে−\ni. যোজন ব্যান্ড সম্পূর্ণ পূর্ণ থাকে\nii. পরিবহন ব্যান্ড সম্পূর্ণ পূর্ণ থাকে\niii. পরিবহন ব্যান্ড সম্পূর্ণ খালি থাকে\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-mcq-0121",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ট্রানজিস্টরের ব্যবহারিক প্রয়োগ−\ni. বিবর্ধক হিসেবে (Amplifier)\nii. সুইচ হিসেবে (Swithc)\niii. আলোক নিঃসারক হিসেবে\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-mcq-0122",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের উদ্দীপকটি পড়ো এবং ১৮ ও ১৯ নং প্রশ্নের উত্তর দাও:\nএকটি ট্রানজিস্টরের সংগ্রাহক প্রবাহ 5mA এবং ভূমি প্রবাহ 100μA।\nনিঃসারক প্রবাহ কত mA?",
+   "options": {
+    "ক": "5.0001",
+    "খ": "2.001",
+    "গ": "5.01",
+    "ঘ": "5.1"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-mcq-0123",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের উদ্দীপকটি পড়ো এবং ২১ ও ২২ নং প্রশ্নের উত্তর দাও:\nএকটি কমন ইমিটার n-p-n ট্রানজিস্টরের সংগ্রাহক প্রবাহ 10 mA এবং ভূমি প্রবাহ 100 μA\nট্রানজিস্টরটির−\ni. নিঃসারক প্রবাহ 10.1mA\nii. কারেন্ট গেইন 100\niii. ইনপুটে সম্মুখী বায়াস দেওয়া হয়\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-mcq-0124",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তাপমাত্রা বাড়লে−\ni. অর্ধপরিবাহীর পরিবাহীতা বাড়ে\nii. পরিবাহীর পরিবাহীতা বাড়ে\niii. পরিবাহীর রোধকত্ব কমে\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও iii",
+    "খ": "i",
+    "গ": "i ও ii",
+    "ঘ": "ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-mcq-0125",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ট্রানজিস্টর ব্যবহার করা যায়-\ni. সুইচ হিসেবে\nii. রেক্টিফায়ার হিসেবে\niii. অ্যামপ্লিফায়ার হিসেবে\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-mcq-0126",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ট্রানজিস্টর ব্যবহৃত হয়-\ni. সুইচ হিসেবে\nii. এমপ্লিফায়ার হিসেবে\niii. একমুখীকারক হিসেবে\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-mcq-0127",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের উদ্দীপকটি পড়ো এবং ১৯ ও ২০ নং প্রশ্নের উত্তর দাও:\n($9F)_{16}$\nসংখ্যাটির বাইনারী মান কত?",
+   "options": {
+    "ক": "11111001",
+    "খ": "10011111",
+    "গ": "10010111",
+    "ঘ": "00010111"
+   },
+   "answer": "খ",
+   "explanation": "",
    "source": "",
    "review": {
     "status": "ok"

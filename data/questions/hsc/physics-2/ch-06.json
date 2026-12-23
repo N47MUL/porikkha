@@ -4158,6 +4158,64 @@
    "images": [
     "data/media/hsc-phy2/top-mcq-image144.png"
    ]
+  },
+  {
+   "id": "hsc-phy2-06-cq-0031",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-phy2/hsc-phy2-crop-top-cq-p22-300-91.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-06-cq-0031-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "বিবর্ধন কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-06-cq-0031-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "একটি জটিল অণুবীক্ষন যন্ত্রের চিহ্নিত চিত্র অঙ্কন করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-06-cq-0031-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "ABC প্রিজমে আলোক রশ্মির নূ্যনতম বিচু্যতি কোণ কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-06-cq-0031-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "AB তলে আলোক লম্বভাবে আপতিত হলে AC তল হতে কিভাবে নির্গত হবে? গাণিতিক বিশ্লেষণের মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

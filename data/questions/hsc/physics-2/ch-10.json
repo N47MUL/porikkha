@@ -5857,6 +5857,64 @@
    "images": [
     "data/media/hsc-phy2/top-mcq-image151.png"
    ]
+  },
+  {
+   "id": "hsc-phy2-10-cq-0041",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্র: একটি লজিক গেইট।",
+    "images": [
+     "data/media/hsc-phy2/hsc-phy2-crop-top-cq-p8-281-506.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-10-cq-0041-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ডোপিং কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0041-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দুটি ডায়োড দিয়ে পূর্ণ তরঙ্গ রেকটিফায়ার বর্তনীটি অঁাক এবং ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0041-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "সত্যক সারণীর সাহায্যে y = 1 শর্তটি নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0041-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "কি ব্যবস্থা গ্রহণ করলে উক্ত গেইটকে সার্বজনীন গেইট-এর রূপান্তর সম্ভব? প্রয়োজনীয় যুক্তিসহ (সত্যক সারণী এবং সার্কিট) উপস্থাপন করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

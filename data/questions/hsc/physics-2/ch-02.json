@@ -9631,6 +9631,352 @@
    "images": [
     "data/media/hsc-phy2/top-mcq-image172.png"
    ]
+  },
+  {
+   "id": "hsc-phy2-02-mcq-0252",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "প্রদত্ত বর্তনীর তুল্য ধারকত্ব কত (μF)?",
+   "images": [
+    "data/media/hsc-phy2/hsc-phy2-crop-cadet-mcq-p4-220-508.png"
+   ],
+   "options": {
+    "ক": "1",
+    "খ": "2",
+    "গ": "2.2",
+    "ঘ": "3"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-mcq-0253",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের নেটওয়ার্কটির তুল্য ধারকত্ব (equivalent capacitacne) কত হবে?",
+   "images": [
+    "data/media/hsc-phy2/hsc-phy2-crop-cadet-mcq-p8-60-700.png"
+   ],
+   "options": {
+    "ক": "5 μF",
+    "খ": "10 μF",
+    "গ": "15 μF",
+    "ঘ": "20 μF"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0059",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "উপরের A ও B উভয় বিন্দুতে 150 C চার্জ আছে।",
+    "images": [
+     "data/media/hsc-phy2/hsc-phy2-crop-top-cq-p31-281-430.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0059-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "আধানের কোয়ান্টায়ন কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0059-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "2m ব্যবধানের অবস্থিত ২টি বিপরীত চার্জের মাঝে যেকোনো অবস্থানে একটি এক ঋণাত্মক আধান স্থাপন করলে যে তড়িৎক্ষেত্র তৈরি হবে, তার বলরেখার দিক কেমন হবে ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0059-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "C বিন্দুতে প্রাবল্যের মান কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0059-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "C বিন্দুতে প্রাবল্যের দিক নির্ণয় করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0060",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিচের চিত্রে বিভিন্ন আকৃতির দু’টি গোলক যাদের ব্যাসার্ধ যথাক্রমে 4 সে.মি. ও 2 সে.মি. এবং চার্জ 20C ও 12C মধ্যবর্তী দূরত্ব 10cm।",
+    "images": [
+     "data/media/hsc-phy2/hsc-phy2-crop-top-cq-p35-60-311.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0060-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "স্বকীয় আবেশ গুণাঙ্ক কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0060-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "অ্যামিটারকে কেন শ্রেণিতে যুক্ত করা হয় ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0060-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে বর্ণিত গোলকদ্বয়ের সংযোগ রেখার মধ্যবিন্দুর লব্ধি প্রাবল্য নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0060-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের গোলকদ্বয়কে একটি পরিবাহী তার দ্বারা সংযোগ দিলে চার্জ কোন দিকে প্রবাহিত হবে বলে তুমি মনে করো? গাণিতিক যুক্তি দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0061",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিচের উদ্দীপকটি লক্ষ্য করো:\nচিত্রে O, AB এর মধ্যবিন্দু।",
+    "images": [
+     "data/media/hsc-phy2/hsc-phy2-crop-board-2325-p1-60-326.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0061-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তড়িৎ দ্বিমেরু ভ্রামক কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0061-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "তড়িৎ প্রবাহের ফলে বর্তনীতে তাপ উৎপন্ন হয় কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0061-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের P বিন্দুতে তড়িৎ প্রাবল্য নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0061-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের P ও Q বিন্দুর সংযোজক রেখা বরাবর আধান গতিশীল হওয়ার সম্ভাবনা আছে কি-না–গাণিতিক যুক্তিসহ ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0062",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিচের উদ্দীপকটি লক্ষ করো এবং প্রশ্নগুলোর উত্তর দাও:\nচিত্রে 2m বাহুবিশিষ্ট একটি সমবাহু ত্রিভুজের দুইটি কৌণিক বিন্দু P ও Q তে যথাক্রমে +2C ও − 2C আধান আছে।",
+    "images": [
+     "data/media/hsc-phy2/hsc-phy2-crop-board-2325-p13-60-296.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0062-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "আধানের কোয়ান্টায়ন কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0062-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "চার্জিত গোলাকার পরিবাহীর কেন্দ্রের তড়িৎ প্রাবল্য শূন্য হয় কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0062-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "P বিন্দুতে স্থাপিত চার্জের জন্য Q বিন্দুতে প্রাবল্য নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0062-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের R বিন্দুতে একটি হিলিয়াম নিউক্লিয়াস স্থাপন করলে সেটি কোন দিকে কত বল অনুভব করবে?",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0063",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "1m বাহুবিশিষ্ট ABCD বর্গক্ষেত্রের A, B ও C বিন্দুতে যথাক্রমে 2C, −2C ও 2C চার্জ আছে।",
+    "images": [
+     "data/media/hsc-phy2/hsc-phy2-crop-board-2325-p9-126-370.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0063-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "পরাবৈদু্যতিক ধ্রুবক কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0063-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "গোলাকার পরিবাহির ধারকত্ব ব্যাসার্ধের উপর নির্ভরশীল− ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0063-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "D বিন্দুতে বিভব নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0063-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "D বিন্দুতে প্রাবল্য বের করে এর দিক বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

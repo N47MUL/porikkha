@@ -33,3 +33,7 @@
   main{padding:0}.wrap{max-width:none;padding:0}
   .paper{box-shadow:none;border:0;padding:0;max-width:none;margin:0}
 }
+
+/* figures print small so they do not eat up the page */
+.paper .q-img{max-width:min(100%,75mm);max-height:32mm;width:auto;height:auto;margin:3px 0;border:0;border-radius:0}
+@media print{.paper .p-cols .p-q{display:block}}

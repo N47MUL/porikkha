@@ -5,7 +5,7 @@
     try {
       const blob = await (await fetch(P.base + src)).blob();
       const bmp = await createImageBitmap(blob);
-      const w = Math.min(maxW, bmp.width), h = Math.round((bmp.height * w) / bmp.width);
+      const k = Math.min(1, Math.min(maxW, 280) / bmp.width, 130 / bmp.height), w = Math.round(bmp.width * k), h = Math.round(bmp.height * k); // small figures save page space
       const c = document.createElement('canvas'); c.width = bmp.width; c.height = bmp.height; c.getContext('2d').drawImage(bmp, 0, 0);
       const png = await new Promise((r) => c.toBlob(r, 'image/png'));
       return new docx.ImageRun({ data: new Uint8Array(await png.arrayBuffer()), transformation: { width: w, height: h } });

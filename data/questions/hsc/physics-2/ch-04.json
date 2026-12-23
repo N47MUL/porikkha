@@ -3934,6 +3934,374 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-phy2-04-mcq-0083",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তড়িৎ চুম্বকীয় তরঙ্গের ক্ষেত্রে—\ni. এটি অনুপ্রস্থ তরঙ্গ\nii. তড়িৎ ক্ষেত্র $^{→}$ এবং চৌম্বকক্ষেত্র $^{→}$ পরস্পর\nলম্ব\niii. তড়িৎক্ষেত্র $^{→}$ এবং চৌম্বকক্ষেত্র $^{→}$ এর\nপারস্পরিক ক্রিয়ায় গঠিত হয়\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii\n($E_{max}$)\nA\nO\nB\n$f_{o}$\nf\nকম্পাংক ( f )\n5 × $10^{15}$Hz, 1.2eV"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-04-mcq-0084",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তাড়িত চৌম্বকীয় বিকিরণের ক্ষেত্রে তীব্রতা ও দূরত্বের মধ্যে নিচের কোন সম্পর্কটি সঠিক?",
+   "options": {
+    "ক": "E ∝ $r^{2}$",
+    "খ": "E ∝ $\\frac{1}{r}$",
+    "গ": "E ∝ $\\frac{1}{r^{2}}$",
+    "ঘ": "E ∝ $\\frac{1}{\\sqrt{r}}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-04-mcq-0085",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো পরিবাহীর ভিতর দিয়ে I তড়িৎ প্রবাহের জন্য পরিবাহীর নিকট কোনো বিন্দুতে সৃষ্ট চৌম্বক ক্ষেত্র−",
+   "options": {
+    "ক": "B ∝ $I^{2}$",
+    "খ": "B ∝ I",
+    "গ": "B ∝ $\\frac{1}{I}$",
+    "ঘ": "B ∝ $\\frac{1}{I^{2}}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-04-mcq-0086",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "হল বিভব−\ni. $V_{H}$ = Bvd ii. $V_{H}$ = $\\frac{BI}{ntq}$\niii. $V_{H}$ = $\\frac{BI}{qt}$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-04-mcq-0087",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি অসীম দৈর্ঘ্যের তড়িৎবাহী তারের নিকটস্থ কোন বিন্দুতে চৌম্বক ক্ষেত্র−",
+   "options": {
+    "ক": "B = $\\frac{\\mu _{0}I}{2\\pi a}$",
+    "খ": "B = $\\frac{\\mu _{0}II}{2a}$",
+    "গ": "B = $\\frac{\\mu _{0}a}{2\\pi}$",
+    "ঘ": "B = $\\frac{\\mu _{0}I}{2\\pi a^{2}}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-04-mcq-0088",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো স্থানের ভূ-চৌম্বক ক্ষেত্রের অনুভূমিক উপাংশের রাশিমালা হচ্ছে−\ni. H = B cosδ ii. H = V cotδ\niii. H = $\\sqrt{B^{2} + V^{2}}$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-04-mcq-0089",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তড়িৎবাহী একটি লম্বা তারে a লম্ব দূরত্বে কোনো বিন্দুতে চুম্বক ক্ষেত্রে মান কত হবে?",
+   "options": {
+    "ক": "B = $\\frac{h_{0}}{2\\pi a}$",
+    "খ": "$\\frac{h_{0}\\pi}{2a}$",
+    "গ": "$\\frac{h^{2}_{0}\\pi}{2a}$",
+    "ঘ": "$\\frac{h_{0}i}{2\\pi}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-04-mcq-0090",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তড়িৎবাহী বৃত্তাকার কুণ্ডলীর কেন্দ্রে সৃষ্ট চৌম্বক ক্ষেত্র−",
+   "options": {
+    "ক": "B = $\\frac{\\mu _{0}iN}{2r}$",
+    "খ": "B = $\\frac{\\mu _{0}N}{2r}$",
+    "গ": "B = $\\frac{\\mu _{0}i}{2\\pi a}$",
+    "ঘ": "B = $\\frac{\\mu _{0}iN}{2\\pi}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-04-mcq-0091",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "অর্ধবৃত্তাকার কুণ্ডলী দুইটির সাধারণ কেন্দ্র O-তে চুম্বক ক্ষেত্রের মান কত?",
+   "options": {
+    "ক": "0",
+    "খ": "$\\frac{\\mu _{0}I}{4}$ $\\left(\\frac{1}{R_{1}}-\\frac{1}{R_{2}}\\right)$",
+    "গ": "$\\frac{\\mu _{0}I}{4}$ $\\left(\\frac{1}{R_{1}}+\\frac{1}{R_{2}}\\right)$",
+    "ঘ": "$\\frac{\\mu _{0}I}{4}$($R_{1}$ + $R_{2}$)"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy2/top-mcq-image5.png"
+   ]
+  },
+  {
+   "id": "hsc-phy2-04-mcq-0092",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "গতিশীল চার্জটি চুম্বক ক্ষেত্রে প্রবেশ করে কত সময়ে চুম্বক ক্ষেত্র হতে বের হয়ে আসবে?",
+   "options": {
+    "ক": "∞",
+    "খ": "$\\frac{qB}{\\pi m}$",
+    "গ": "$\\frac{\\pi B}{\\pi m}$",
+    "ঘ": "$\\frac{\\pi m}{qB}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy2/top-mcq-image6.png"
+   ]
+  },
+  {
+   "id": "hsc-phy2-04-mcq-0093",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের উদ্দীপকটি পড়ো এবং ২২ ও ২৩ নং প্রশ্নের উত্তর দাও:\nচুম্বক দন্ডটি কুন্ডলীর নিকটে নিলে, উৎপন্ন হবে−",
+   "options": {
+    "ক": "উত্তর মেরু, ঘড়ির কাঁটার দিকে বৈদ্যুতিক প্রবাহ",
+    "খ": "উত্তর মেরু, ঘড়ির কাঁটার বিপরীত দিকে বৈদ্যুতিক প্রবাহ",
+    "গ": "দক্ষিণ মেরু, ঘড়ির কাঁটার দিকে বৈদ্যুতিক প্রবাহ",
+    "ঘ": "দক্ষিণ মেরু, ঘড়ির কাঁটার বিপরীত দিকে বৈদ্যুতিক প্রবাহ"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy2/top-mcq-image30.png"
+   ]
+  },
+  {
+   "id": "hsc-phy2-04-mcq-0094",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "'O' বিন্দুতে চৌম্বক ক্ষেত্রের মান−",
+   "options": {
+    "ক": "$\\frac{\\mu _{0}I}{2\\pi r}$",
+    "খ": "$\\frac{\\mu _{0}I}{2r}$",
+    "গ": "$\\frac{\\mu _{0}}{2r}$",
+    "ঘ": "$\\frac{\\mu _{0}}{2\\pi r}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy2/top-mcq-image47.png"
+   ]
+  },
+  {
+   "id": "hsc-phy2-04-mcq-0095",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের চিত্রটি লক্ষ্য করো এবং নিম্নোক্ত প্রশ্নের উত্তর দাও:\nবৃত্তের পরিধি = বর্গক্ষেত্রের পরিসীমা চৌম্বকক্ষেত্রে স্থাপিত বৃত্তকে বর্গক্ষেত্রে পরিণত করা হলে−\ni. চৌম্বক ফ্লাক্স বাড়বে\nii. চৌম্বক ফ্লাক্স কমবে\niii. আবিষ্ট তড়িচ্চালক শক্তি বাড়বে\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i",
+    "খ": "ii",
+    "গ": "i ও iii",
+    "ঘ": "ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy2/top-mcq-image48.png"
+   ]
+  },
+  {
+   "id": "hsc-phy2-04-mcq-0096",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "O ও P বিন্দুতে সৃষ্ট চৌম্বকক্ষেত্রের অনুপাত কত?",
+   "options": {
+    "ক": "31.4",
+    "খ": "3.14",
+    "গ": "0.314",
+    "ঘ": "0.0314"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy2/top-mcq-image167.png"
+   ]
   }
  ]
 }

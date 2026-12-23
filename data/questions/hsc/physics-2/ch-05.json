@@ -1952,6 +1952,90 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-phy2-05-mcq-0061",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "B তে পৌঁছাতে প্রবাহের কত সময় লাগবে?",
+   "options": {
+    "ক": "0.0125s",
+    "খ": "0.025s",
+    "গ": "0.037s",
+    "ঘ": "0.049s"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy2/top-mcq-image147.png"
+   ]
+  },
+  {
+   "id": "hsc-phy2-05-mcq-0062",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের চিত্রে B বিন্দুতে পরবর্তী প্রবাহের অতিবাহিত সময় কত?",
+   "options": {
+    "ক": "$\\frac{T}{4}$",
+    "খ": "$\\frac{T}{2}$",
+    "গ": "$\\frac{3T}{4}$",
+    "ঘ": "$\\frac{3T}{2}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy2/top-mcq-image157.png"
+   ]
+  },
+  {
+   "id": "hsc-phy2-05-mcq-0063",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপকের আলোকে ২০ ও ২১ প্রশ্নের উত্তর দাও।\n$N_{p}$ এর মান কত?",
+   "options": {
+    "ক": "1050",
+    "খ": "1150",
+    "গ": "1250",
+    "ঘ": "1350"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy2/top-mcq-image186.png"
+   ]
   }
  ]
 }

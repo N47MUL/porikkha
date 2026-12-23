@@ -825,6 +825,81 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-phy2-11-mcq-0034",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-11",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোন সমীকরণটি Schwarzschild radius প্রকাশ করে?",
+   "options": {
+    "ক": "c = $\\sqrt{\\frac{GM}{R_{S}}}$",
+    "খ": "c = $\\sqrt{\\frac{GM}{2R_{S}}}$",
+    "গ": "c = $\\sqrt{\\frac{2GM}{R_{S}}}$",
+    "ঘ": "c = $\\sqrt{\\frac{2GM}{5R_{S}}}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-11-mcq-0035",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-11",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ঘটনা দিগন্তের ব্যাসার্ধের সমীকরণ কোনটি?",
+   "options": {
+    "ক": "R = $\\frac{GM}{2c^{2}}$",
+    "খ": "R = $\\frac{GM}{c^{2}}$",
+    "গ": "R = $\\frac{c^{2}}{2GM}$",
+    "ঘ": "R = $\\frac{2GM}{c^{2}}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-11-mcq-0036",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-11",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি শোয়াজশিì ব্যাসার্ধ?",
+   "options": {
+    "ক": "$R_{s}$ = $\\frac{2GM}{c^{2}}$",
+    "খ": "$R_{s}$ = $\\sqrt{\\frac{2GM}{c^{2}}}$",
+    "গ": "$R_{s}$ = $\\frac{2GM^{2}}{c^{2}}$",
+    "ঘ": "$R_{s}$ = $\\frac{2GM^{2}}{c}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

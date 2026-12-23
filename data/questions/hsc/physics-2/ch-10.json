@@ -5483,6 +5483,380 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-phy2-10-mcq-0128",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ব্যান্ড তত্ত্বের আলোকে যোজন ব্যান্ড ও পরিবহন ব্যান্ডের মধ্যে শক্তি ব্যবধান না থাকলে পদার্থটি হবে→",
+   "options": {
+    "ক": "অতিপরিবাহী",
+    "খ": "পরিবাহী",
+    "গ": "অর্ধপরিবাহী",
+    "ঘ": "অন্তরক"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-mcq-0129",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "p-n জাংশন ডায়োডে সম্মুখ ঝোঁক (Forward Bias) প্রয়োগ করলে−\ni. নিঃশোষিত স্তর (Depletion Layer) এর প্রস্থ হাস পায়\nii. বিভব প্রাচীর (Potenial Barrier) এর উচ্চতা বৃদ্ধি পায়\niii. তড়িৎ প্রবাহের মান মিলি-অ্যাম্পিয়ার রেঞ্জে পাওয়া যায়\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-mcq-0130",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তাপমাত্রা বৃদ্ধিতে অর্ধপরিবাহীর আপেক্ষিক রোধ−",
+   "options": {
+    "ক": "বৃদ্ধি পায়",
+    "খ": "হাস পায়",
+    "গ": "অর্ধেক হয়",
+    "ঘ": "অপরিবর্তিত থাকে"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-mcq-0131",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ডায়োডকে বিমুখী বায়াস করলে নিঃশেষিত স্তরের কী হয়?",
+   "options": {
+    "ক": "বিলুপ্ত হয়",
+    "খ": "হাস পায়",
+    "গ": "একই থাকে",
+    "ঘ": "বৃদ্ধি পায়"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-mcq-0132",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি ট্রানজিস্টরে নিঃসারক, ভূমি ও সংগ্রাহকে ডোপিং এর মাত্রা যথাকক্রমে De, $D_{b}$ ও $D_{c}$ হলে সম্পর্কটি হবে−",
+   "options": {
+    "ক": "$D_{e}$ = $D_{b}$ = $D_{c}$",
+    "খ": "$D_{e}$ < $D_{b}$ = $D_{c}$",
+    "গ": "$D_{e}$ > $D_{b}$ > $D_{c}$",
+    "ঘ": "$D_{e}$ > $D_{c}$ > $D_{b}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-mcq-0133",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বুলিয়ান ফাংশন F = (A + B) (A + $\\overline{B}$) হলে, F এর সরলীকৃত মান কোনটি?",
+   "options": {
+    "ক": "A",
+    "খ": "$\\overline{A}$",
+    "গ": "B",
+    "ঘ": "$\\overline{B}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-mcq-0134",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "চিত্রে দেখানো I − V বৈশিষ্ট্য নিচের কোনটি নির্দেশ করে?",
+   "options": {
+    "ক": "ওহমীয় পরিবাহী",
+    "খ": "অ-ওহমীয় পরিবাহী",
+    "গ": "অন্তরক",
+    "ঘ": "অতিপরিবাহী"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy2/cadet-mcq-image6.png"
+   ]
+  },
+  {
+   "id": "hsc-phy2-10-mcq-0135",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উপরের চিত্রটি কোন গেইট নির্র্দেশ করে?",
+   "options": {
+    "ক": "OR গেট",
+    "খ": "NOR গেট",
+    "গ": "NOT গেট",
+    "ঘ": "AND গেট"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy2/top-mcq-image19.png"
+   ]
+  },
+  {
+   "id": "hsc-phy2-10-mcq-0136",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের উদ্দীপকটি পড়ো এবং ২২ ও ২৩ নং প্রশ্নের উত্তর দাও:\nউক্ত ট্রানজিস্টরের ক্ষেত্রে সঠিক নয়?",
+   "options": {
+    "ক": "এটি npn transistor",
+    "খ": "এটি pnp transistor",
+    "গ": "এটি সুইচ হিসেব ব্যবহৃত হয়",
+    "ঘ": "এটি IC তে ব্যবহৃত হয়"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy2/top-mcq-image44.png"
+   ]
+  },
+  {
+   "id": "hsc-phy2-10-mcq-0137",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপকের লজিক বর্তনীটির আউটপুট (X) কোনটি?",
+   "options": {
+    "ক": "A −",
+    "খ": "− B",
+    "গ": "অ + −",
+    "ঘ": "− + ই"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy2/top-mcq-image112.png"
+   ]
+  },
+  {
+   "id": "hsc-phy2-10-mcq-0138",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের উদ্দীপকটি পড়ো এবং ১৮ ও ১৯ নং প্রশ্নের উত্তর দাও:\nযেখানে ডায়োডটি আদর্শ ডায়োড।\nযখন ডায়োডে বিপরীতমুখী ঝোঁক প্রদান করা হয় তখন B ও C এর দুই প্রান্তে বিভব পার্থক্য প্রায়−",
+   "options": {
+    "ক": "0 V",
+    "খ": "0.7 V",
+    "গ": "3V",
+    "ঘ": "5V"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy2/top-mcq-image132.png"
+   ]
+  },
+  {
+   "id": "hsc-phy2-10-mcq-0139",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "চিত্রে Y =?",
+   "options": {
+    "ক": "Y = A + B",
+    "খ": "Y = $\\vec{AB}$",
+    "গ": "Y = $\\vec{\\vec{A + B}}$",
+    "ঘ": "Y = AB"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy2/top-mcq-image145.png"
+   ]
+  },
+  {
+   "id": "hsc-phy2-10-mcq-0140",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "P কত নম্বর পিন−",
+   "options": {
+    "ক": "4",
+    "খ": "11",
+    "গ": "7",
+    "ঘ": "12"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy2/top-mcq-image148.png"
+   ]
+  },
+  {
+   "id": "hsc-phy2-10-mcq-0141",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বর্তনীটি কোন লজিক গেইট প্রকাশ করে?",
+   "options": {
+    "ক": "OR",
+    "খ": "AND",
+    "গ": "NOR",
+    "ঘ": "NOT"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy2/top-mcq-image151.png"
+   ]
   }
  ]
 }

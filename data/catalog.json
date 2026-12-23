@@ -853,6 +853,43 @@
           ]
         },
         {
+          "id": "chemistry-1",
+          "name": "রসায়ন ১ম পত্র",
+          "questionTypes": {
+            "mcq": "বহুনির্বাচনি",
+            "cq": "সৃজনশীল",
+            "gyan": "জ্ঞানমূলক",
+            "onudhabon": "অনুধাবনমূলক"
+          },
+          "chapters": [
+            {
+              "id": "ch-01",
+              "name": "ল্যাবরেটরির নিরাপদ ব্যবহার",
+              "file": "data/questions/hsc/chemistry-1/ch-01.json"
+            },
+            {
+              "id": "ch-02",
+              "name": "গুণগত রসায়ন",
+              "file": "data/questions/hsc/chemistry-1/ch-02.json"
+            },
+            {
+              "id": "ch-03",
+              "name": "মৌলের পর্যায়বৃত্ত ধর্ম ও রাসায়নিক বন্ধন",
+              "file": "data/questions/hsc/chemistry-1/ch-03.json"
+            },
+            {
+              "id": "ch-04",
+              "name": "রাসায়নিক পরিবর্তন",
+              "file": "data/questions/hsc/chemistry-1/ch-04.json"
+            },
+            {
+              "id": "ch-05",
+              "name": "কর্মমুখী রসায়ন",
+              "file": "data/questions/hsc/chemistry-1/ch-05.json"
+            }
+          ]
+        },
+        {
           "id": "chemistry-2",
           "name": "রসায়ন ২য় পত্র",
           "questionTypes": {"mcq": "বহুনির্বাচনি", "cq": "সৃজনশীল", "gyan": "জ্ঞানমূলক", "onudhabon": "অনুধাবনমূলক"},

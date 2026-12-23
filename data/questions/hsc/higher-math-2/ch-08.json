@@ -513,7 +513,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "দেখাও যে, $P$ এবং $Q$ দুইট সদৃশ সমান্তরাল বলের $Q$ কে $\\frac{P^{2}}{Q}$ তে পরিবর্তন করে। $P$ এর সাথে স্থান পরিবর্তন করলে এদের লব্ধির অবস্থান একই থাকে।",
-     "modelAnswer": "সৃজনশীল প্রশ্ন ২৩(গ)নং এর সমাধান দ্রষ্টব্য।"
+     "modelAnswer": ""
     },
     {
      "id": "hsc-hm2-08-cq-0011-ga",
@@ -522,7 +522,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "$P$ এবং $Q(P > Q)$ দুইটি বিসদৃশ সমান্তরাল বলদ্বয়কে সমপরিমাণে বৃদ্ধি করা হলে, দেখাও যে, নতুন লব্ধির ক্রিয়াবিন্দু $P$ বল থেকে আরও দূরে সরে যাবে।",
-     "modelAnswer": "সৃজনশীল প্রশ্ন ২৪(গ)নং এর সমাধান দ্রষ্টব্য।"
+     "modelAnswer": ""
     }
    ],
    "source": "অনুশীলনীর প্রশ্ন ১",
@@ -862,53 +862,6 @@
    }
   },
   {
-   "id": "hsc-hm2-08-cq-0019",
-   "class": "hsc",
-   "subject": "higher-math-2",
-   "chapter": "ch-08",
-   "type": "cq",
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 10,
-   "stimulus": {
-    "text": "",
-    "images": []
-   },
-   "parts": [
-    {
-     "id": "hsc-hm2-08-cq-0019-ka",
-     "label": "ক",
-     "level": "knowledge",
-     "marks": 2,
-     "difficulty": "unrated",
-     "text": "কোন বিন্দুতে ক্রিয়ারত P, Q বলদ্বয়ের লব্ধি তাদের সমষ্টির এক-তৃতীয়াংশ হলে প্রমাণ কর যে, বলদ্বয়ের অন্তর্গত কোণ a = $\\cos^{- 1}$ $\\frac{PQ - 4(P^{2}\\  + \\ Q^{2})}{9PQ}$ |",
-     "modelAnswer": "প্রশ্নমতে, $\\left( \\frac{P + 2}{3} \\right)^{2}$== $p^{2}$+$Q^{2}$+2PQ cos a\nবা, cos a = $\\frac{{(P\\  + \\ Q)\\ }^{2}\\  - 9(P^{2} + Q^{2})}{18PQ} = \\frac{2pQ - 8\\left( p^{2} + Q^{2} \\right)}{18\\ PQ}$\n$\\therefore\\ a\\  = \\ \\cos^{- 1}\\ \\frac{PQ - 4(p^{2} + Q^{2})}{9pQ}$"
-    },
-    {
-     "id": "hsc-hm2-08-cq-0019-kha",
-     "label": "খ",
-     "level": "comprehension",
-     "marks": 4,
-     "difficulty": "unrated",
-     "text": "উদ্দীপকে উল্লেখিত সমবিন্দুগামী বলগুলো ত্রিভুজ ABC এর অন্তঃকেন্দ্র 0 তে সাম্যাবস্থার সৃষ্টি করলে প্রমাণ কর যে, P:Q: R = cos$\\frac{A}{2}$ :cos:$\\frac{B}{2}$ cos$\\frac{C}{2}$",
-     "modelAnswer": ".\n[[img:data/media/hsc-hm2/ch08-image37.png]]\nABC ত্রিভুজের অন্ত ঃ কেন্দ্র O। OA, OB, OC রেখাএয় যথাক্রমে, A,B,C কোণকে সমদ্বিখন্ডিত করেছে।\nOA, OB, OC বরাবর P, Q, R বলত্রয় ভারসাম্য আছে।\nলামির সূত্রানুসারে পাই,\n$\\frac{P}{sin\\ BOC\\ }$ = $\\frac{\\ Q\\ \\ }{sin\\ COA}$ = $\\frac{\\ R.}{\\ sin\\ AOB}$\nএখন, $\\angle$B0C =$\\pi$-$\\ \\frac{b}{2} - \\frac{c}{2}$=$\\ \\ \\pi$-$\\ \\left( \\frac{B}{2} + \\frac{C}{2} \\right)$\n= $\\ \\pi - \\frac{\\pi}{2} - \\frac{A}{2}$\n$\\ \\ \\ \\therefore A + B + C = \\pi$\n=$\\frac{\\pi}{2} + \\frac{A}{2}$\nবা,$\\frac{B}{2} + \\frac{C}{2} = \\frac{\\pi}{2} = \\frac{A}{2}$\n$\\therefore\\frac{P}{\\sin\\left( \\frac{\\pi}{2} + \\frac{A}{2} \\right)} = \\frac{Q}{\\sin\\left( \\frac{\\pi}{2} + \\frac{B}{2} \\right)} = \\frac{R}{\\sin\\left( \\frac{\\pi}{2} + \\frac{C}{2} \\right)}$\nবা, $\\frac{\\mathbf{P}}{\\mathbf{\\cos}\\frac{\\mathbf{A}}{\\mathbf{2}}}\\mathbf{=}\\frac{\\mathbf{Q}}{\\mathbf{\\cos}\\frac{\\mathbf{B}}{\\mathbf{2}}}\\mathbf{=}\\frac{\\mathbf{R}}{\\mathbf{\\cos}\\frac{\\mathbf{C}}{\\mathbf{2}}}$\n$\\therefore$ $P\\ :\\ Q\\ :\\ R\\  = \\ cos\\frac{A}{2}\\ :\\ cos\\ \\frac{B}{2}\\ :cos\\ \\frac{C}{2}$ (প্রমাণিত)"
-    },
-    {
-     "id": "hsc-hm2-08-cq-0019-ga",
-     "label": "গ",
-     "level": "application",
-     "marks": 4,
-     "difficulty": "unrated",
-     "text": "উদ্দীপকে উল্লেখিত সদৃশ্য সমান্তরাল বলগুলোর লন্ধি ত্রিভুজ ABC এর পরিকেন্দ্র 0 তে ক্রিয়াশীল হলে প্রমাণ কর যে, $\\mathcal{l}$: m : n = sin 2A : sin 2B : sin 2C.",
-     "modelAnswer": "ধরি, ABC ত্রিভুজের পরিকেন্দ্র O। A এবং O যোগ করি যেন BC রেখার উপর D বিন্দু পর্যন্ত বর্ধিত হয়।\nযেহেতু, $\\mathcal{l}$ m, n সদৃশ সমান্তরাল বল তিনটির লব্ধি O বিন্দুগামী এবং বল $\\mathcal{\\ l}$ , A বিন্দুগামী। সেহেতু B ও C বিন্দুগামী ক্রিয়াশীল m ও n. বলের লব্বি (m + n) অবশ্যই BC রেখা ও বর্ধিত AO রখার ছেদবিন্দু D বিন্দুগামী হবে।\n.:. m. BD = n. CD\nবা,$\\mathbf{\\ .}\\frac{\\mathbf{m}}{\\mathbf{n}}\\mathbf{\\ }$= $\\frac{\\ CD}{BD}$ =$\\ \\frac{CD/sin\\ \\angle COD\\ }{OD/sin\\ \\angle OCD}$\nবা, $\\frac{m}{n} = \\frac{CD/OD\\ }{BD/oD} = \\frac{BD/sin\\ \\angle BOD}{OD/sin\\angle oBD}$\nবা, $\\frac{m}{n} = \\frac{sin\\angle COD/Sin\\angle OCD}{sin\\angle BOD/Sin\\angle OBD}$\nবা, $\\frac{m}{n} = \\frac{sin\\  < COD}{sin\\angle BOD}$ [$\\therefore OC = OB\\angle OCD = \\angle OBD\\rbrack$\nবা,$\\ \\frac{m}{n} = \\frac{sin\\{\\pi - < AOC\\}}{sin\\{\\pi - < AOB\\}}$\nবা, $\\frac{\\mathbf{m}}{\\mathbf{n}}\\mathbf{\\ }$= $\\frac{\\sin < AOC}{\\sin < AOB}$ [$\\therefore < AOC = 2B < A)B = 2C\\rbrack$\nবা, $\\frac{m}{n} = \\ \\frac{sin2B}{sin2C}$\nঅর্থাৎ একই বৃত্তচাপের উপর কেন্দ্রস্থ কোণ = 2 (পরিধিস্থ কোণ)\nm : n = sin 2B : sin 2C\nঅনুরূপে $\\mathcal{l}$ : m = sin 2A : sin 2A : sin2b\n$\\mathcal{l:}$ m $\\mathcal{l}$ n = sin 2A $:$ sin 2B $:$ sin 2C. (প্রমাণিত)"
-    }
-   ],
-   "source": "অনুশীলনীর প্রশ্ন ৯",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
    "id": "hsc-hm2-08-cq-0020",
    "class": "hsc",
    "subject": "higher-math-2",
@@ -931,7 +884,7 @@
      "marks": 2,
      "difficulty": "unrated",
      "text": "বলের ত্রিভুজ সূত্রটি লিখ।",
-     "modelAnswer": "বলের ত্রিভুজ সূত্রটি হলো- যদি । এক বিন্দুতে দুইটি বলের মান এবং\nদিক কোনো ত্রিভুজের একই ক্রমে গৃহীত দুইটি বাহু দ্বারা সূচিত করা যায়, তাহলে এদের লব্বির মান এবং দিক ত্রিভুজের বিপরীতক্রমে গৃহীত । তৃতীয় বাহু দ্বারা সূচিত হবে।\nঅর্থাৎ লব্দি $\\overrightarrow{OC} = \\overrightarrow{OA} + \\ \\overrightarrow{AC}.$\n[[img:data/media/hsc-hm2/ch08-image39.png]]\nমনে করি, ABC ত্রিভুজের BA ও BC বাহুদ্বয় বরাবর যথাক্রমে Q = k cos এবং P = cos C বলদ্বয় ক্রিয়ারত। তাদের অন্তর্গত কোণ B ধরি, লন্ধি R এবং তা BA এর সাথে $\\theta$ কোণ উৎপন্ন করে।\nতাহলে $R^{2}$=$\\ k^{2}$ ($\\cos^{2}$ A + $\\cos^{2}$ C + 2 cos A cos B cos C)\n= $k^{2}$(1 - $\\cos^{2}$ B) [AABC এর A + B + C = 180° হলো ]\n${COS}^{2}$A + $\\cos^{2}$B + $\\cos^{2}$C + 2 cos A cos B cos C=1]\n=$k^{2}\\ \\sin^{2}\\ B$\n$\\therefore\\ R\\  = \\ \\ \\ k\\ sin\\ \\ B$\nএবং লব্ধি বল sin B এর সমানুপাতিক ।\nআবার, tan$\\theta = \\frac{k\\ \\ cos\\ C\\ \\ \\ sinB}{k\\ \\ \\ \\ cosA + k\\ cosB\\ \\ cos\\ C}$\n$= \\ \\frac{\\cos{C\\sin B}}{\\cos\\left\\{ \\pi - (B + C) \\right\\} + \\cos{B\\cos C}}$\n$= \\frac{cos\\ C\\ sin\\ B}{- cos\\ \\{ - \\pi\\ (B + C)\\}\\  + \\ cos\\ B\\ cos\\ C}$ =$\\ \\frac{\\cos{Csin\\ B}}{\\sin{B\\ sinC}}$\n$\\therefore\\ \\lbrack cos\\ (A + B) = cosA\\ cos\\ B - sinAsin\\ B\\rbrack$\n= cot C = tan ( $\\frac{\\pi}{2} -$c)\n= tan ($\\frac{A\\  + \\ B + C}{2}$-c) $\\lbrack\\ \\therefore A\\  + \\ B + C = \\ \\pi\\rbrack$\n= tan ($\\frac{B\\  + \\ A - C}{2}$),\n$\\therefore\\theta =$($\\frac{B\\  + \\ A - C}{2}$),\nঅতএব, লঙ্খি BA রেখা রেখার সাথে $\\frac{1}{2}$(B + A - C) কোণ উৎপন্ন করে।"
+     "modelAnswer": "বলের ত্রিভুজ সূত্রটি হলো- যদি । এক বিন্দুতে দুইটি বলের মান এবং\nদিক কোনো ত্রিভুজের একই ক্রমে গৃহীত দুইটি বাহু দ্বারা সূচিত করা যায়, তাহলে এদের লব্বির মান এবং দিক ত্রিভুজের বিপরীতক্রমে গৃহীত । তৃতীয় বাহু দ্বারা সূচিত হবে।\nঅর্থাৎ লব্দি $\\overrightarrow{OC} = \\overrightarrow{OA} + \\ \\overrightarrow{AC}.$"
     },
     {
      "id": "hsc-hm2-08-cq-0020-kha",
@@ -940,7 +893,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "P ও Q বলদ্বয় যথাক্রমে cos C ও cos A এর সমানুপাতিক। প্রমাণ কর যে, ইহাদের লব্বি R, sin B এর সমানুপাতিক এবং লব্ধির ক্রিয়ারেখা BA এর সাথে ; $\\frac{1}{2}$(B+ A -C) কোণ উৎপন্ন করে।",
-     "modelAnswer": ""
+     "modelAnswer": "[[img:data/media/hsc-hm2/ch08-image39.png]]\nমনে করি, ABC ত্রিভুজের BA ও BC বাহুদ্বয় বরাবর যথাক্রমে Q = k cos এবং P = cos C বলদ্বয় ক্রিয়ারত। তাদের অন্তর্গত কোণ B ধরি, লন্ধি R এবং তা BA এর সাথে $\\theta$ কোণ উৎপন্ন করে।\nতাহলে $R^{2}$=$\\ k^{2}$ ($\\cos^{2}$ A + $\\cos^{2}$ C + 2 cos A cos B cos C)\n= $k^{2}$(1 - $\\cos^{2}$ B) [AABC এর A + B + C = 180° হলো ]\n${COS}^{2}$A + $\\cos^{2}$B + $\\cos^{2}$C + 2 cos A cos B cos C=1]\n=$k^{2}\\ \\sin^{2}\\ B$\n$\\therefore\\ R\\  = \\ \\ \\ k\\ sin\\ \\ B$\nএবং লব্ধি বল sin B এর সমানুপাতিক ।\nআবার, tan$\\theta = \\frac{k\\ \\ cos\\ C\\ \\ \\ sinB}{k\\ \\ \\ \\ cosA + k\\ cosB\\ \\ cos\\ C}$\n$= \\ \\frac{\\cos{C\\sin B}}{\\cos\\left\\{ \\pi - (B + C) \\right\\} + \\cos{B\\cos C}}$\n$= \\frac{cos\\ C\\ sin\\ B}{- cos\\ \\{ - \\pi\\ (B + C)\\}\\  + \\ cos\\ B\\ cos\\ C}$ =$\\ \\frac{\\cos{Csin\\ B}}{\\sin{B\\ sinC}}$\n$\\therefore\\ \\lbrack cos\\ (A + B) = cosA\\ cos\\ B - sinAsin\\ B\\rbrack$\n= cot C = tan ( $\\frac{\\pi}{2} -$c)\n= tan ($\\frac{A\\  + \\ B + C}{2}$-c) $\\lbrack\\ \\therefore A\\  + \\ B + C = \\ \\pi\\rbrack$\n= tan ($\\frac{B\\  + \\ A - C}{2}$),\n$\\therefore\\theta =$($\\frac{B\\  + \\ A - C}{2}$),\nঅতএব, লঙ্খি BA রেখা রেখার সাথে $\\frac{1}{2}$(B + A - C) কোণ উৎপন্ন করে।"
     },
     {
      "id": "hsc-hm2-08-cq-0020-ga",

@@ -255,7 +255,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "দৃশ্যকল্প-১ হতে লেখচিত্রের সাহায্যে এর সর্বোচ্চ মান নির্ণয় কর।",
-     "modelAnswer": "অভীষ্ট ফাংশন, $z = 3x + 4y$\nশর্তসমূহ: $\\mathbf{x + y \\leq 450}$\n$2x + y \\leq 600$\n$y \\leq 400$\n$x,y \\geq 0$\nঅসমতাগুলিকে সমতা ধরে সমাধানযোগ্য সমীকরণসমূহ হতে কয়েকটি বিন্দুর স্থানাঙ্ক নির্ণয় করি:\n$x + y = 450$\nবা, $\\frac{x}{450} + \\frac{y}{450} = 1\\ldots\\ldots\\ldots\\ldots(1)$\nঅর্থাৎ $A\\ (450,0)B(0,450)$\n$2x + y = 600$\n$\\frac{2x}{300} + \\frac{y}{600} = 1\\ldots\\ldots\\ldots\\ldots(2)$\nঅর্থাৎ $C\\ (300,0)B(0,600)$\n$y = 400\\ldots\\ldots\\ldots\\ldots(3)$ যা সর্বদাই অক্ষের $x$ সমান্তরাল\n$x = 0\\ldots\\ldots\\ldots\\ldots(4)$\nএবং $y = 0\\ldots\\ldots\\ldots\\ldots(5)$\n$x$ ও $y$ অক্ষকে বরাবর ক্ষুদ্রতম বর্গের বাহুর দৈর্ঘ্য $25$ একক ধরে ছক কাগজে লেখচিত্র অঙ্কন করে সমাধান এলাকা চিহ্নিত করি।\n[[img:data/media/hsc-hm2/ch03-image4.png]]\nলেখচিত্র হতে পাই, সমাধান এলাকা $OCEFG$ ।\n$E,F,G$বিন্দুর স্থানাঙ্ক যথাক্রমে $(150,300),(50,400),(0,400)$\nএখানে $O(0,0)$ বিন্দুতে $z = 0 + 0 = 0$\n$C(300,0)$বিন্দুতে $z = 3 \\times 300 + 4 \\times 0 = 900$\n$E(150,300)$ বিন্দুতে $z = 3 \\times 150 + 4 \\times 300 = 1650$\n$F(50,400)$ বিন্দুতে $z = 3 \\times 50 + 4 \\times 400 = 1750$\n$G(0,400)$ বিন্দুতে $z = 3 \\times 0 + 4 \\times 400 = 1600$\nদেখা যাচ্ছে যে $F(50,400)$ বিন্দুতে z এর মান 1750 যা সর্বোচ্চ।\nনির্ণেয় সর্বোচ্চমান $1750$\nঘ. দৃশ্যকল্প-২ এর সমীকরণ, $y^{2} + y + 1 = 0$\nবা, $y = \\frac{- 1 \\pm \\sqrt{1^{2} - 4.1.1}}{2.1}$\n$= \\frac{- 1 \\pm \\sqrt{- 3}}{2}$\n$= \\frac{- 1 \\pm \\sqrt{3i}}{2}\\ \\ \\ \\ \\ \\ \\left\\lbrack i = \\sqrt{- 1} \\right\\rbrack$\n$= \\frac{- 1 + \\sqrt{3i}}{2}, = \\frac{- 1 - \\sqrt{3i}}{2} = \\omega,\\omega^{2}$\nসমীকরণটির মূলদ্বয় $p = \\omega$ এবং $q = \\omega^{2}$\nএখন, $p^{m} + q^{m} = \\ \\omega^{m} + \\left( \\omega^{2} \\right)^{m} = \\omega^{m} + \\omega^{2m}$\nএখানে, $m = 3n$ হলে,\n$p^{m} + q^{m} = \\ \\omega^{3n} + \\left( \\omega^{2} \\right)^{3n}$\n$= \\left( \\omega^{3} \\right)^{n} + \\left( \\omega^{3} \\right)^{2n} = 1 + 1\\ \\ \\ \\ \\ \\ \\ \\ \\left\\lbrack \\omega^{3} = 1 \\right\\rbrack$\n$= 2$\n$m = 3n + 1$ হলে,\n$p^{m} + q^{m} = \\ \\omega^{3n + 1} + \\left( \\omega^{2} \\right)^{3n + 1}$\n$= \\left( \\omega^{3} \\right)^{n}.\\omega + \\left( \\omega^{3} \\right)^{2n}.\\omega^{2}$\n$= \\omega + \\omega^{2}\\ \\ \\ \\ \\ \\left\\lbrack \\omega^{3} = 1 \\right\\rbrack$\n$= - 1\\ \\ \\ \\ \\ \\ \\ \\ \\ \\left\\lbrack 1 + \\omega + \\omega^{2} = 0 \\right\\rbrack$\n$m = 3n + 2$ হলে,\n$p^{m} + q^{m} = \\ \\omega^{3n + 2} + \\left( \\omega^{2} \\right)^{3n + 2}$\n$= \\left( \\omega^{3} \\right)^{n}.\\omega^{2} + \\left( \\omega^{3} \\right)^{2n}.\\omega^{3}.\\omega$\n$= \\omega^{2} + \\omega\\ \\ \\ \\ \\ \\left\\lbrack \\omega^{3} = 1 \\right\\rbrack$\n$= - 1\\ \\ \\ \\ \\ \\ \\ \\ \\ \\left\\lbrack 1 + \\omega + \\omega^{2} = 0 \\right\\rbrack$\nঅর্থাৎ m এর মান 3 দ্বারা বিভাজ্য হলে$\\ p^{m} + q^{m}$ এর মান 2 এবং m এর মান অপর যেকোনো পূর্ণসংখ্যা হলে $p^{m} + q^{m}$ এর মান -1.\n$\\therefore \\,\\,\\,p^{m}+q^{m}=\\left\\{ {}_{-1,\\,\\text{যখন স অপর কোনো সংখ্যা}}^{2,\\,\\,\\text{যখন স এর মান দ্বারা বিভাজন্য}} \\right.$ (দেখানো হলো)"
+     "modelAnswer": "অভীষ্ট ফাংশন, $z = 3x + 4y$\nশর্তসমূহ: $\\mathbf{x + y \\leq 450}$\n$2x + y \\leq 600$\n$y \\leq 400$\n$x,y \\geq 0$\nঅসমতাগুলিকে সমতা ধরে সমাধানযোগ্য সমীকরণসমূহ হতে কয়েকটি বিন্দুর স্থানাঙ্ক নির্ণয় করি:\n$x + y = 450$\nবা, $\\frac{x}{450} + \\frac{y}{450} = 1\\ldots\\ldots\\ldots\\ldots(1)$\nঅর্থাৎ $A\\ (450,0)B(0,450)$\n$2x + y = 600$\n$\\frac{2x}{300} + \\frac{y}{600} = 1\\ldots\\ldots\\ldots\\ldots(2)$\nঅর্থাৎ $C\\ (300,0)B(0,600)$\n$y = 400\\ldots\\ldots\\ldots\\ldots(3)$ যা সর্বদাই অক্ষের $x$ সমান্তরাল\n$x = 0\\ldots\\ldots\\ldots\\ldots(4)$\nএবং $y = 0\\ldots\\ldots\\ldots\\ldots(5)$\n$x$ ও $y$ অক্ষকে বরাবর ক্ষুদ্রতম বর্গের বাহুর দৈর্ঘ্য $25$ একক ধরে ছক কাগজে লেখচিত্র অঙ্কন করে সমাধান এলাকা চিহ্নিত করি।\n[[img:data/media/hsc-hm2/ch03-image4.png]]\nলেখচিত্র হতে পাই, সমাধান এলাকা $OCEFG$ ।\n$E,F,G$বিন্দুর স্থানাঙ্ক যথাক্রমে $(150,300),(50,400),(0,400)$\nএখানে $O(0,0)$ বিন্দুতে $z = 0 + 0 = 0$\n$C(300,0)$বিন্দুতে $z = 3 \\times 300 + 4 \\times 0 = 900$\n$E(150,300)$ বিন্দুতে $z = 3 \\times 150 + 4 \\times 300 = 1650$\n$F(50,400)$ বিন্দুতে $z = 3 \\times 50 + 4 \\times 400 = 1750$\n$G(0,400)$ বিন্দুতে $z = 3 \\times 0 + 4 \\times 400 = 1600$\nদেখা যাচ্ছে যে $F(50,400)$ বিন্দুতে z এর মান 1750 যা সর্বোচ্চ।\nনির্ণেয় সর্বোচ্চমান $1750$"
     },
     {
      "id": "hsc-hm2-03-cq-0005-ga",
@@ -263,8 +263,8 @@
      "level": "application",
      "marks": 4,
      "difficulty": "unrated",
-     "text": "দৃশ্যকল্প-২ এর সমীকরণটির মূলদ্বয় হলে দেখাও যে $p^{m}+q^{m}=\\left\\{ {}_{-1,\\,\\text{যখন স অপর কোনো পূণ}©\\text{সংখ্যা}}^{2,\\,\\,\\text{যখন স এর মান দ্বারা বিভাজন্য}} \\right.$",
-     "modelAnswer": ""
+     "text": "দৃশ্যকল্প-২ এর সমীকরণটির মূলদ্বয় $p, q$ হলে দেখাও যে, $p^{m}+q^{m}=\\begin{cases}2, & \\text{যখন } m \\text{ এর মান } 3 \\text{ দ্বারা বিভাজ্য}\\\\ -1, & \\text{যখন } m \\text{ অপর কোনো পূর্ণসংখ্যা}\\end{cases}$",
+     "modelAnswer": "দৃশ্যকল্প-২ এর সমীকরণ, $y^{2} + y + 1 = 0$\nবা, $y = \\frac{- 1 \\pm \\sqrt{1^{2} - 4.1.1}}{2.1}$\n$= \\frac{- 1 \\pm \\sqrt{- 3}}{2}$\n$= \\frac{- 1 \\pm \\sqrt{3}i}{2}\\ \\ \\ \\ \\ \\ \\left\\lbrack i = \\sqrt{- 1} \\right\\rbrack$\n$= \\frac{- 1 + \\sqrt{3}i}{2}, = \\frac{- 1 - \\sqrt{3}i}{2} = \\omega,\\omega^{2}$\nসমীকরণটির মূলদ্বয় $p = \\omega$ এবং $q = \\omega^{2}$\nএখন, $p^{m} + q^{m} = \\ \\omega^{m} + \\left( \\omega^{2} \\right)^{m} = \\omega^{m} + \\omega^{2m}$\nএখানে, $m = 3n$ হলে,\n$p^{m} + q^{m} = \\ \\omega^{3n} + \\left( \\omega^{2} \\right)^{3n}$\n$= \\left( \\omega^{3} \\right)^{n} + \\left( \\omega^{3} \\right)^{2n} = 1 + 1\\ \\ \\ \\ \\ \\ \\ \\ \\left\\lbrack \\omega^{3} = 1 \\right\\rbrack$\n$= 2$\n$m = 3n + 1$ হলে,\n$p^{m} + q^{m} = \\ \\omega^{3n + 1} + \\left( \\omega^{2} \\right)^{3n + 1}$\n$= \\left( \\omega^{3} \\right)^{n}.\\omega + \\left( \\omega^{3} \\right)^{2n}.\\omega^{2}$\n$= \\omega + \\omega^{2}\\ \\ \\ \\ \\ \\left\\lbrack \\omega^{3} = 1 \\right\\rbrack$\n$= - 1\\ \\ \\ \\ \\ \\ \\ \\ \\ \\left\\lbrack 1 + \\omega + \\omega^{2} = 0 \\right\\rbrack$\n$m = 3n + 2$ হলে,\n$p^{m} + q^{m} = \\ \\omega^{3n + 2} + \\left( \\omega^{2} \\right)^{3n + 2}$\n$= \\left( \\omega^{3} \\right)^{n}.\\omega^{2} + \\left( \\omega^{3} \\right)^{2n}.\\omega^{3}.\\omega$\n$= \\omega^{2} + \\omega\\ \\ \\ \\ \\ \\left\\lbrack \\omega^{3} = 1 \\right\\rbrack$\n$= - 1\\ \\ \\ \\ \\ \\ \\ \\ \\ \\left\\lbrack 1 + \\omega + \\omega^{2} = 0 \\right\\rbrack$\nঅর্থাৎ m এর মান 3 দ্বারা বিভাজ্য হলে$\\ p^{m} + q^{m}$ এর মান 2 এবং m এর মান অপর যেকোনো পূর্ণসংখ্যা হলে $p^{m} + q^{m}$ এর মান -1.\n$\\therefore$ $p^{m}+q^{m}=\\begin{cases}2, & \\text{যখন } m \\text{ এর মান } 3 \\text{ দ্বারা বিভাজ্য}\\\\ -1, & \\text{যখন } m \\text{ অপর কোনো পূর্ণসংখ্যা}\\end{cases}$ (দেখানো হলো)"
     }
    ],
    "source": "",
@@ -840,7 +840,7 @@
      "marks": 2,
      "difficulty": "unrated",
      "text": "$7 - 30\\sqrt{- 2}$ কে পোলার আকৃতিতে প্রকাশ কর।",
-     "modelAnswer": ""
+     "modelAnswer": "$7-30\\sqrt{-2}=7-30\\sqrt{2}\\,i$\n$r=\\sqrt{7^{2}+{(30\\sqrt{2})}^{2}}=\\sqrt{49+1800}=\\sqrt{1849}=43$\nবিন্দুটি চতুর্থ চতুর্ভাগে, তাই $\\theta=-\\tan^{-1}\\frac{30\\sqrt{2}}{7}$\n$\\therefore$ পোলার আকৃতি: $43\\left(\\cos\\theta+i\\sin\\theta\\right)$, যেখানে $\\theta=-\\tan^{-1}\\frac{30\\sqrt{2}}{7}$"
     },
     {
      "id": "hsc-hm2-03-cq-0017-kha",
@@ -849,7 +849,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "প্রমাণ কর যে, $\\sqrt{\\frac{c}{2x}} - \\frac{d}{2y} = i\\sqrt{x^{2} + y^{2}}.$",
-     "modelAnswer": "দেওয়া আছে, $x + iy = \\sqrt[3]{c + id}$\nবা, $(x + iy)^{3} = \\left( \\sqrt[3]{c + id} \\right)^{3}$\nবা, $x^{3} + 3x^{2}iy + 3{xi}^{2}y^{2} + i^{3}y^{3} = c + id$\nবা, $x^{3} + 3x^{2}iy - 3xy^{2} - y^{3} = c + id\\ \\lbrack\\because i^{2} = - 1\\rbrack$\nবা, $\\left( x^{3} - 3xy^{2} \\right) + i\\left( 3x^{2}y - y^{3} \\right) = c + id$\nউভয় পক্ষ হতে বাস্তব ও কাল্পনিক অংশ সমীকৃত করে পাই,\n$c = x^{3} - 3xy^{2}$ ও $d = 3x^{2}y - y^{3}$\nবামপক্ষ = $\\sqrt{\\frac{c}{2x} - \\frac{d}{2y}}$\n= $\\sqrt{\\frac{x^{3} - 3xy^{2}}{2x} - \\frac{3x^{2}y - y^{3}}{2y}}$\n= $\\sqrt{\\frac{x(x^{2} - 3y)}{2x} - \\frac{y(3x^{2} - y^{2})}{2y}}$\n= $\\sqrt{\\frac{(x^{2} - 3y)}{2} - \\frac{(3x^{2} - y^{2})}{2}}$\n= $\\sqrt{\\frac{x^{2} - 3y^{2} - 3x^{2} - y^{2}}{2}}$\n= $\\sqrt{\\frac{- 2x^{2} - {2y}^{2}}{2}}$\n= $\\sqrt{\\frac{- 2(x^{2} - y^{2})}{2}}$\n= $\\sqrt{\\frac{c}{2x} - \\frac{d}{2y}} = r\\sqrt{x^{2} - y^{2}.}$ ডানপক্ষ\n$\\therefore\\sqrt{\\frac{c}{2x} - \\frac{d}{2y}} = r\\sqrt{x^{2} - y^{2}.}$ (প্রমাণিত)"
+     "modelAnswer": "দেওয়া আছে, $x + iy = \\sqrt[3]{c + id}$\nবা, $(x + iy)^{3} = \\left( \\sqrt[3]{c + id} \\right)^{3}$\nবা, $x^{3} + 3x^{2}iy + 3{xi}^{2}y^{2} + i^{3}y^{3} = c + id$\nবা, $x^{3} + 3x^{2}iy - 3xy^{2} - y^{3} = c + id\\ \\lbrack\\because i^{2} = - 1\\rbrack$\nবা, $\\left( x^{3} - 3xy^{2} \\right) + i\\left( 3x^{2}y - y^{3} \\right) = c + id$\nউভয় পক্ষ হতে বাস্তব ও কাল্পনিক অংশ সমীকৃত করে পাই,\n$c = x^{3} - 3xy^{2}$ ও $d = 3x^{2}y - y^{3}$\nবামপক্ষ = $\\sqrt{\\frac{c}{2x} - \\frac{d}{2y}}$\n= $\\sqrt{\\frac{x^{3} - 3xy^{2}}{2x} - \\frac{3x^{2}y - y^{3}}{2y}}$\n$=\\sqrt{\\frac{x^{2}-3y^{2}}{2}-\\frac{3x^{2}-y^{2}}{2}}$\n$=\\sqrt{\\frac{-2x^{2}-2y^{2}}{2}}$\n$=\\sqrt{-(x^{2}+y^{2})}$\n$=i\\sqrt{x^{2}+y^{2}}$ = ডানপক্ষ\n$\\therefore\\sqrt{\\frac{c}{2x}-\\frac{d}{2y}}=i\\sqrt{x^{2}+y^{2}}$ (প্রমাণিত)"
     },
     {
      "id": "hsc-hm2-03-cq-0017-ga",
@@ -1319,7 +1319,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "$\\sqrt[3]{a + ib} = z$ হলে, প্রমাণ কর যে, $\\frac{a}{x} + \\frac{b}{y} = 4\\left( x^{2} - y^{2} \\right).$",
-     "modelAnswer": "সৃজনশীল প্রশ্ন ১৯(গ) নং এর সমাধান দ্রষ্টব্য।"
+     "modelAnswer": ""
     }
    ],
    "source": "",
@@ -1677,7 +1677,7 @@
      "marks": 2,
      "difficulty": "unrated",
      "text": "সমাধান কর: $\\sqrt{3}\\sin{x - \\cos{x = 2}}$",
-     "modelAnswer": "$\\sqrt{3}\\sin x - \\cos x = 2$\nবা,$\\frac{\\sqrt{3}}{2}\\sin x - \\frac{1}{2}\\cos x = 1$\nবা,$\\sin x \\cdot \\cos\\frac{\\pi}{6} - \\cos x \\cdot \\sin\\frac{\\pi}{6} = 1$\nবা,$\\sin\\left( x - \\frac{\\pi}{6} \\right) = 1$\nবা,$x - \\frac{\\pi}{6} = (4n + 1)\\frac{\\pi}{2};\\text{‡hLv‡b }n \\in Z$\n∴$(4n + 1)\\frac{\\pi}{2} - \\frac{\\pi}{6}$\nনির্ণেয় সমাধান : $x = (4x + 1)\\frac{\\pi}{2} - \\frac{\\pi}{6}$"
+     "modelAnswer": "$\\sqrt{3}\\sin x - \\cos x = 2$\nবা,$\\frac{\\sqrt{3}}{2}\\sin x - \\frac{1}{2}\\cos x = 1$\nবা,$\\sin x \\cdot \\cos\\frac{\\pi}{6} - \\cos x \\cdot \\sin\\frac{\\pi}{6} = 1$\nবা,$\\sin\\left( x - \\frac{\\pi}{6} \\right) = 1$\nবা,$x - \\frac{\\pi}{6} = (4n + 1)\\frac{\\pi}{2};\\text{যেখানে }n \\in Z$\n∴$(4n + 1)\\frac{\\pi}{2} - \\frac{\\pi}{6}$\nনির্ণেয় সমাধান : $x = (4x + 1)\\frac{\\pi}{2} - \\frac{\\pi}{6}$"
     },
     {
      "id": "hsc-hm2-03-cq-0035-kha",

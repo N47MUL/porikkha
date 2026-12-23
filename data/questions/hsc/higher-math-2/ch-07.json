@@ -975,7 +975,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "প্রমাণ কর যে, $f^{- 1}\\left( \\sqrt{2}\\sin\\theta \\right) + f^{1}\\left( \\sqrt{\\cos{2\\theta}} \\right) = \\frac{\\pi}{2}$",
-     "modelAnswer": "সৃজনশীল প্রশ্ন ৪৬(খ)নং দ্রষ্টব্য।"
+     "modelAnswer": ""
     },
     {
      "id": "hsc-hm2-07-cq-0021-ga",
@@ -984,7 +984,7 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "$y = f^{- 1}(x)$ লেখচিত্র অঙ্কন কর, যখন $x \\in \\lbrack - 1,\\ 1\\rbrack$",
-     "modelAnswer": "সৃজনশীল প্রশ্ন ৪৫(খ)নং দ্রষ্টব্য।"
+     "modelAnswer": ""
     }
    ],
    "source": "অনুশীলনীর প্রশ্ন ১",
@@ -1253,7 +1253,7 @@
      "marks": 2,
      "difficulty": "unrated",
      "text": "প্রমাণ কর যে, $\\tan^{- 1}\\frac{2}{3} + \\sec^{- 1}\\frac{\\sqrt{13}}{2} = \\frac{\\pi}{2}$",
-     "modelAnswer": "বামপক্ষ $= \\tan^{- 1}\\frac{2}{3} + \\sec^{- 1}\\frac{\\sqrt{13}}{2}$\n$= \\tan^{- 1}\\frac{2}{3} + \\tan^{- 1}\\frac{3}{2}$\n$= \\tan^{- 1}\\frac{\\frac{2}{3} + \\frac{3}{2}}{1 - \\frac{2}{3}.\\frac{3}{2}} = \\tan^{- 1}\\frac{\\frac{13}{6}}{1 - 1}$\n$= \\tan^{- 1}{\\tan\\frac{\\pi}{2}} = \\frac{\\pi}{2} =$ ডানপক্ষ\n$\\therefore$ $\\tan^{- 1}\\frac{2}{3} + \\sec^{- 1}\\frac{\\sqrt{13}}{2} = \\frac{\\pi}{2}$ (প্রমাণিত)\n$= \\sin{\\cos^{- 1}{\\tan{\\sec^{- 1}\\left( \\cot\\theta \\right)}}}$\n[ঢা. বো. ’১৯]খ. বামপক্ষ\n$= \\sin{\\cos^{- 1}{\\tan{\\sec^{- 1}\\frac{x}{y}}}}$\n$= \\sin{\\cos^{- 1}{\\tan{\\tan^{- 1}\\frac{\\sqrt{x^{2} - y^{2}}}{y}}}}$\n$= \\sin{\\sin^{- 1}\\frac{\\sqrt{2y^{2} - x^{2}}}{y}}$\n$= \\frac{\\sqrt{2y^{2} - x^{2}}}{y}$\nডানপক্ষ $= \\sqrt{2 - {{co}^{2}t}\\theta}$\n$= \\sqrt{2 - \\frac{x^{2}}{y^{2}}}$\n$= \\sqrt{\\frac{2y^{2} - x^{2}}{y^{2}}}$\n$= \\frac{\\sqrt{2y^{2} - x^{2}}}{y}$\n$\\therefore$ . $\\sin{\\cos^{- 1}{\\tan{\\sec^{- 1}\\left( \\cot\\theta \\right)}}} = \\sqrt{2 - {{co}^{2}t}\\theta}$ (প্রমাণিত)"
+     "modelAnswer": "বামপক্ষ $= \\tan^{- 1}\\frac{2}{3} + \\sec^{- 1}\\frac{\\sqrt{13}}{2}$\n$= \\tan^{- 1}\\frac{2}{3} + \\tan^{- 1}\\frac{3}{2}$\n$= \\tan^{- 1}\\frac{\\frac{2}{3} + \\frac{3}{2}}{1 - \\frac{2}{3}.\\frac{3}{2}} = \\tan^{- 1}\\frac{\\frac{13}{6}}{1 - 1}$\n$= \\tan^{- 1}{\\tan\\frac{\\pi}{2}} = \\frac{\\pi}{2} =$ ডানপক্ষ\n$\\therefore$ $\\tan^{- 1}\\frac{2}{3} + \\sec^{- 1}\\frac{\\sqrt{13}}{2} = \\frac{\\pi}{2}$ (প্রমাণিত)"
     },
     {
      "id": "hsc-hm2-07-cq-0027-kha",
@@ -1261,8 +1261,8 @@
      "level": "comprehension",
      "marks": 4,
      "difficulty": "unrated",
-     "text": "$\\sin{\\cos^{- 1}{\\tan{\\sec^{- 1}\\left( \\cot\\theta \\right)}}} = \\sqrt{2 - {{co}^{2}t}\\theta}$",
-     "modelAnswer": ""
+     "text": "প্রমাণ কর যে, $\\sin{\\cos^{-1}{\\tan{\\sec^{-1}\\left( \\cot\\theta \\right)}}} = \\sqrt{2 - \\cot^{2}\\theta}$",
+     "modelAnswer": "বামপক্ষ\n$= \\sin{\\cos^{- 1}{\\tan{\\sec^{- 1}\\frac{x}{y}}}}$\n$= \\sin{\\cos^{- 1}{\\tan{\\tan^{- 1}\\frac{\\sqrt{x^{2} - y^{2}}}{y}}}}$\n$= \\sin{\\sin^{- 1}\\frac{\\sqrt{2y^{2} - x^{2}}}{y}}$\n$= \\frac{\\sqrt{2y^{2} - x^{2}}}{y}$\nডানপক্ষ $= \\sqrt{2 - \\cot^{2}\\theta}$\n$= \\sqrt{2 - \\frac{x^{2}}{y^{2}}}$\n$= \\sqrt{\\frac{2y^{2} - x^{2}}{y^{2}}}$\n$= \\frac{\\sqrt{2y^{2} - x^{2}}}{y}$\n$\\therefore$ . $\\sin{\\cos^{- 1}{\\tan{\\sec^{- 1}\\left( \\cot\\theta \\right)}}} = \\sqrt{2 - \\cot^{2}\\theta}$ (প্রমাণিত)"
     },
     {
      "id": "hsc-hm2-07-cq-0027-ga",

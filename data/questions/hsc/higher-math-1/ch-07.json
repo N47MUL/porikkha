@@ -4384,6 +4384,522 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-hm1-07-cq-0042",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-hm1/x-cq7-image1.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-07-cq-0042-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $\\sqrt{3}\\text{ ন }=\\text{ ২ধ ংরহ ই}$",
+     "modelAnswer": "ত্রিভুজের সাইন সূত্র অনুসারে,\n$\\frac{a}{sinA}=\\frac{B}{sinB}$\nবা, $a\\text{ ংরহই}=\\text{ন ংরহ ১২০}^{\\text{০}}$\nবা, $a\\text{ ংরহই}=b.\\frac{\\sqrt{3}}{2}$\nবা, $\\text{২ধ ংরহই}=\\sqrt{\\text{৩}}b$\n$\\therefore \\sqrt{\\text{৩}}b=\\text{২ধ ংরহই}$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm1-07-cq-0042-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, $b-c=\\text{২ধ ংরহ}\\frac{\\text{ই-ঈ}}{\\text{২}}$",
+     "modelAnswer": "আমরা পাই,\n$\\frac{b-c}{a}cos\\frac{A}{2}=\\frac{2RsinB-2RsinC}{2RsinA}cps\\frac{A}{2}\\left[ \\because \\frac{a}{sinA}=\\frac{B}{sinB}=\\frac{C}{sinC}=2R \\right]$\n$\\begin{matrix}=\\frac{sinB-sinC}{sinA}cos\\frac{A}{2} \\\\ =\\frac{2cos\\frac{B+C}{2}sin\\frac{B-C}{2}}{2sin\\frac{A}{2}cos\\frac{A}{2}}cos\\frac{A}{2} \\\\ =\\frac{cos\\left( \\frac{\\pi }{2}-\\frac{A}{2} \\right) sin\\frac{B-C}{2}}{sinA}\\left[ \\because A+B+C=\\pi \\therefore \\frac{B+C}{2}=\\frac{r}{2}-\\frac{A}{2} \\right] \\\\ =\\frac{sin\\frac{A}{2}sin\\frac{B-C}{2}}{sin\\frac{A}{2}}=sin\\frac{B-C}{2}\\end{matrix}$\nসুতরাং $sin\\frac{B-C}{2}=\\frac{b-c}{a}cos\\frac{A}{2}$\nবা, $sin\\frac{B-C}{2}=\\frac{b-c}{a}cos\\frac{120^{0}}{2}$\nবা, $sin\\frac{B-C}{2}=\\frac{b-c}{a}cos60^{0}$\nবা, $sin\\frac{B-C}{2}=\\frac{b-c}{a}.\\frac{1}{2}$\n$\\therefore 2asin\\frac{B-C}{2}=b-c$ (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm1-07-cq-0042-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, $sin^{2}A+sin^{2}B-sin^{2}C=\\text{২ংরহ অ ংরহই পড়ংঈ}$",
+     "modelAnswer": "বামপক্ষ =$sin^{2}A+sin^{2}B-sin^{2}C$\n$\\begin{matrix}=\\frac{1}{2}\\left\\{ 2sin^{2}A+2sin^{2}B \\right\\} -sin^{2}C \\\\ =\\frac{1}{2}\\left\\{ 1-cos2A+1-cos2B \\right\\} -sin^{2}C \\\\ =\\frac{1}{2}\\left\\{ 2-\\left( cos2A+cos2B \\right) \\right\\} -sin^{2}C \\\\ =\\frac{1}{2}\\left[ 2-\\left\\{ 2cos\\left( A+B \\right) cos\\left( A-B \\right) \\right\\} \\right] -sin^{2}C \\\\ =1-cos\\left( \\pi -C \\right) cos\\left( A-B \\right) -sin^{2}C\\left[ \\because A+B+C=\\pi \\right] \\\\ =1+cosCcos\\left( A-B \\right) -sin^{2}C \\\\ =cos^{2}C+cosCcos\\left( A-B \\right) \\\\ =cosC\\left\\{ cosC+cos\\left( A-B \\right) \\right\\} \\\\ =cosC\\left[ -cos\\left\\{ x-\\left( A+B \\right) \\right\\} +cos\\left( A+B \\right) \\right] \\\\ =cosC\\left[ -cos\\left( A+B \\right) +cos\\left( A-B \\right) \\right] \\\\ =cosC.2sinA.sinB\\end{matrix}$\n$=2sinAsinBcosC$(প্রমাণিত)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-cq-0043",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "ABC এ coaA=sinB-cosC এবং $a^{4}+b^{4}+c^{4}=2c^{2}(a^{2}+b^{2})$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-07-cq-0043-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দেখাও যে,\n(b + c)cosA + (c + a) cosB + (a + b) cosC=a + b + c",
+     "modelAnswer": "বামপক্ষ $=\\left( b+c \\right) cosA+\\left( c+a \\right) cosB+\\left( a+b \\right) cosC$\n=b cos A + c cos A +c cos B + a cos B + a cos C + b cos C\n=a + b + c [সূত্র প্রয়োগ করে] = ডানপক্ষ\n$\\therefore \\left( b+c \\right) cosA+\\left( c+a \\right) cosB+\\left( a+b \\right) cosC=a+b+c$(প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm1-07-cq-0043-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে ত্রিভুজটি সমকোণী।",
+     "modelAnswer": "দেওয়া আছে,cos A = sin B – cos C\nবা, cos A + cos C = sin B\nবা, 2cos$\\frac{A+C}{2}cos\\frac{A-C}{2}=2sin\\frac{B}{2}cos\\frac{B}{2}$\nবা, $ $ $ $ $in\\frac{B}{2}cos\\frac{B}{2}$\n$\\begin{matrix}\\left[ \\because A+B+C=\\pi \\right] \\\\ \\left[ \\because cos\\frac{A+C}{2}=cos\\left( \\frac{\\pi }{2}-\\frac{B}{2} \\right) =sin\\frac{B}{2} \\right] \\end{matrix}$\nবা,$cos\\frac{A-C}{2}=cos\\frac{B}{2}$\nবা, $\\frac{A-C}{2}=\\frac{B}{2}$ [$\\because B\\neq 0,$অর্থাৎ$sin\\frac{B}{2}\\neq 0]$\nবা, A – C = B\n$\\therefore$ A = B + C\nসুতরাং ত্রিভুজের একটি কোণ সমকোণ হবে।\n$\\therefore$ত্রিভুজটি সমকোণী ত্রিভুজ। (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm1-07-cq-0043-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে $c=45^{0}$ অথবা $135^{0}$।",
+     "modelAnswer": "দেওয়া আছে,\nবা, $a^{4}+b^{4}+c^{4}=2c^{2}\\left( a^{2}+b^{2} \\right)$\nবা, $a^{4}+b^{4}+c^{4}-2c^{2}a^{2}-2c^{2}b^{2}=0$\nবা, $a^{4}+b^{4}+c^{4}+2a^{2}b^{2}-2b^{2}c^{2}-2c^{2}a^{2}=2a^{2}b^{2}$\n$\\left[ \\because \\left( a+b+c \\right) ^{2}=a^{2}+b^{2}+c^{2}+2ab+2bc+2ca \\right]$\nবা,$\\left( a^{2}+b^{2}-c^{2} \\right) ^{2}=2a^{2}b^{2}$\nবা, $a^{2}+b^{2}-c^{2}=\\pm \\sqrt{2ab}$ [উভয় পক্ষকে$2ab$ দ্বারা ভাগ করে]\nবা, $cosC=\\pm \\frac{1}{\\sqrt{2}}=\\pm cos45^{0}=cos45^{0}$ [ ‘+’ চিহ্ন নিয়ে]\nঅথবা, $cos\\left( 180^{0}-45^{0} \\right)$ [‘-’ চিহ্ন নিয়ে]\n$\\therefore c=45^{0}$অথবা $135^{0}$ (দেখানো হলো)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-cq-0044",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\theta =cot^{-1}\\frac{12}{5}$ এবং",
+    "images": [
+     "data/media/hsc-hm1/x-cq7-image47.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-07-cq-0044-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "sin15${}^{0}$ এর মান নির্ণয় কর।",
+     "modelAnswer": "sin15${}^{0}$= $sin\\left( 45^{0}-30^{0} \\right) =sin45^{0}cos30^{0}-cos45^{0}sin30^{0}$\n= $\\frac{1}{\\sqrt{2}}.\\frac{\\sqrt{3}}{2}-\\frac{1}{\\sqrt{2}}.\\frac{1}{2}=\\frac{\\sqrt{3}-1}{2\\sqrt{2}}$"
+    },
+    {
+     "id": "hsc-hm1-07-cq-0044-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$sin\\theta \\frac{tan\\left( -\\theta \\right) +sin\\theta }{cot\\theta +sec\\left( -\\theta \\right) }$ ঋণাত্মক হলে এর মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $\\theta =cot^{-1}\\frac{12}{5}$\nবা, $cot\\theta =\\frac{12}{5}$\n$\\therefore tan=\\frac{5}{12}$\nএবং $sin\\theta$ ঋণাত্মক, কাজেই $cos\\theta$ ও $sec\\theta$ ঋণাত্মক হবে।\nএখন, $tan^{2}\\theta =\\frac{25}{144}\\Rightarrow sec^{2}\\theta -1=\\frac{25}{144}\\Rightarrow sec^{2}\\theta =\\frac{25}{144}+1$\n$\\therefore sec\\theta =\\pm \\sqrt{\\frac{169}{144}}=\\frac{-13}{12}$ [$\\because sec\\theta$ঋণাত্মক] সুতরাং $cos\\theta \\frac{-12}{13}$\nএবং $sin\\theta =\\pm \\sqrt{1-cos^{2}\\theta }=\\pm \\sqrt{1-\\frac{144}{169}}=\\pm \\sqrt{\\frac{25}{169}}=\\frac{5}{13}$\n[$\\because sin\\theta$ ঋণাত্মক]\nএখন, $\\frac{tan\\left( -0 \\right) +sin\\theta }{cot+sec\\left( -\\theta \\right) }=\\frac{tan\\theta +sin\\theta }{cot\\theta +sec\\theta }$\n$\\begin{matrix}=\\frac{-\\frac{5}{12}-\\frac{5}{13}}{\\frac{12}{5}-\\frac{13}{12}}=\\frac{-\\frac{65+60}{156}}{\\frac{144-65}{60}} \\\\ =\\left( \\frac{125}{156}\\times \\frac{60}{79} \\right) =\\frac{1875}{3081}=-\\frac{625}{1027}(Ans.)\\end{matrix}$"
+    },
+    {
+     "id": "hsc-hm1-07-cq-0044-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "a এর মান ব্যবহার করে $\\Delta ABC$ এর ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "এখানে, $b=\\sqrt{3}+1$\nc = $\\sqrt{3}-1$\n$\\angle A=55^{0}$\nএখন, cosA =$\\frac{\\left( \\sqrt{3}+1 \\right) ^{2}+\\left( \\sqrt{3}-1 \\right) ^{2}-a^{2}}{2\\left( \\sqrt{3}+1 \\right) \\left( \\sqrt{3}-1 \\right) }$\nবা, cos55${}^{0}=\\frac{2\\left( 3+1 \\right) -a^{2}}{4}$\nবা, $4cos55^{0}=8-a^{2}$\nবা, $a^{2}=8-4cos55^{0}$\nবা, $a^{2}=5.71$\n$\\therefore a=2.39$\nত্রিভুজের অর্ধপরিসীমা, $S=\\frac{\\sqrt{3}+1+\\sqrt{3}-1+2.39}{2}$\n= 2.93 একক\n$\\therefore$ ত্রিভুজের ক্ষেত্রফল $=\\sqrt{s\\left( s-a \\right) \\left( s-b \\right) \\left( s-c \\right) }$\n$=\\sqrt{2.93\\left( 2.93-2.39 \\right) \\left( 2.93-\\sqrt{3-1} \\right) \\left( 2.93-\\sqrt{3}+1 \\right) }$\n= 0.83 বর্গ একক (Ans.)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-cq-0045",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্য- ২",
+    "images": [
+     "data/media/hsc-hm1/x-cq7-image81.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-07-cq-0045-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, $\\frac{cos10^{0}-sin10^{0}}{cos10^{0}+sin10^{0}}=tan35^{0}$",
+     "modelAnswer": "বামপক্ষ = $\\frac{cos10^{0}-sin10^{0}}{cos10^{0}+sin10^{0}}$\n$=\\frac{1-tan10^{0}}{1+tan10^{0}}$ [লব ও হরকে দ্বারা ভাগ করে]\n$\\begin{matrix}=\\frac{tan45^{0}-tan10^{0}}{1+tan45^{0}tan10^{0}}[\\because tan45^{0}=1] \\\\ =tan\\left( 45^{0}-10^{0} \\right) \\\\ =tan35^{0}\\end{matrix}$\n= ডানপক্ষ\n$\\therefore \\frac{cos10^{0}-sin10^{0}}{cos10^{0}+sin10^{0}}=tan35^{0}$ (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm1-07-cq-0045-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্য-১ এ AB চাপের দৈর্ঘ্য ও বৃত্তকলার ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $\\angle AOB=45^{0}=\\frac{\\pi }{4}$ রেডিয়ান $=\\theta$\nধরি, ব্যাসার্ধ, OA = OB = r আমরা জানি, বৃত্তচাপের দৈর্ঘ্য, S$=r\\theta$\n$\\therefore$ AB চাপের দৈর্ঘ্য, S$=r\\theta$=r.$\\frac{\\pi }{4}=\\frac{\\pi r}{4}$ একক (Ans.)\nআবার, আমরা জানি,\nবৃত্তকলার ক্ষেত্রফল $\\frac{1}{2}r^{2}\\theta =\\frac{1}{2}r^{2}\\frac{\\pi }{4}=\\frac{\\pi r^{2}}{8}$ বর্গ একক (Ans.)"
+    },
+    {
+     "id": "hsc-hm1-07-cq-0045-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্য-২ এ বৃহত্তম কোণ নির্ণয় করে এর সাহায্যে $\\Delta PQR$ এর ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত দৃশ্য-২ অনুযায়ী, PQR ত্রিভুুজের PQ = r = 5, QR = p = 7 এবং PR = q = 3\n$\\therefore$ r = 5, q = 3 এবং p = 7\nআমরা জানি, ত্রিভুজের বৃহত্তম বাহুর বিপরীত কোণ বৃহত্তম।\nত্রিভুজের কোসাইন সূত্র অনুযায়ী,\n$cosP=\\frac{r^{2}+q^{2}-p^{2}}{2rq}=\\frac{5^{2}+3^{2}-7^{2}}{2.5.3}=\\frac{25+9-49}{30}=\\frac{-15}{30}$\nবা, cosP = $\\frac{1}{2}$\n$\\therefore$ P = cos${}^{-1}\\left( -\\frac{1}{2} \\right) =120^{0}(Ans.)$\nএখন $\\Delta PQR$ এর ক্ষেত্রফল = $\\frac{1}{2}.PR.PQ.sinP$\n$\\begin{matrix}=\\frac{1}{2}.3.5sin120^{0} \\\\ =\\frac{15}{2}.\\frac{\\sqrt{3}}{2}=\\frac{15\\sqrt{3}}{4}\\end{matrix}$\n$=6.495$বর্গ একক (প্রায়) (Ans.)\nপ্র্যাকটিস অংশঃ সৃজনশীল প্রশ্ন:"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-cq-0046",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "ABC-এ a =$\\sqrt{3}$+1, b=$\\sqrt{3}$–1",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-07-cq-0046-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, ত্রিভুজটির ক্ষেত্রফল sin C এর সমান",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-07-cq-0046-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে $cos^{2}$A+$cos^{2}$B+$cos^{2}$C+2 cos A cos B cos C=1",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-07-cq-0046-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "C=$60^{০ হলে ত্রিভুজটি সমাধান কর।৪}$",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-cq-0047",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A = $75^{০,}$ B=$15^{০ এবং ত্রিকোণমিতিক সমীকরণ:}$ y=sin 2x……………(i)",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-07-cq-0047-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "যদি cosec 2 P+cosec Q+cosec R = 0 হয় তবে দেখাও যে, (sin $P)^{2}$ = $sin^{2}$P",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-07-cq-0047-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(i) এর লেখচিত্র অঙ্কন কর, যখন 0 x $180^{০৪}$",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-07-cq-0047-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "এর মান নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-cq-0048",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$f(x)\\,=cos\\,x$ এবং P = $cos^{2}$A+$cos^{2}$ B+$cos^{2}$ C",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-07-cq-0048-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$f(x)\\,$এবং P= $cos^{2}$A+$cos^{2}$B+$cos^{2}$C",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-07-cq-0048-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f(x)$এর পর্যায়কাল নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-07-cq-0048-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ABC এ P–$2cos^{2}$ C=1+q হলে, q এর মান কত?",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-cq-0049",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-hm1/x-cq7-image125.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-07-cq-0049-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "cos C =cos A cos B হলে tan A–tan B–tan C এর মান নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-07-cq-0049-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "sin B= cos A+cos C হলে A কোণের মান রেডিয়ানে প্রকাশ কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-07-cq-0049-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "cot A + cot B=$\\sqrt{3}$– cot C হলে A, B, C এর মধ্যে সম্পর্ক নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-cq-0050",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "ABC ত্রিভুজে BC, CA, AB বাহু তিনটির দৈর্ঘ্য যথাক্রমে a, b, c একক। A+B+C=, P = $cos^{2}$ A+$cos^{2}$B $cos^{2}$ C এবং R = $a^{4}$+$b^{4}$+$c^{4}$.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-07-cq-0050-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "cos A+cos B cos C হলে দেখাও যে, tan A= tan A+ tan C.",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-07-cq-0050-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, P=1–2 cos A cos B cos C.",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-07-cq-0050-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "R = $2c^{2}$ ($a^{2}$+$b^{2}$) হলে দেখাও যে, c = $45^{০ অথবা}$ $135^{০৪}$",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-cq-0051",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি ত্রিভুজের কোণগুলোর অনুপাত 1:2:3",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-07-cq-0051-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ত্রিভুজটির বাহুগুলোর অনুপাত নির্ণয়ের প্রয়োজনীয় সূত্রিটি লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-07-cq-0051-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ত্রিভুজের কোণগুলির পরিমাপ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-07-cq-0051-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, ত্রিভুজের বাহুগুলোর অনুপাত 1: $\\sqrt{3}:\\sqrt{2}$",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-07-cq-0052",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 6,
+   "stimulus": {
+    "text": "যদি ABC ত্রিভুজের ক্ষেত্রে $a^{4}$+$b^{4}$+$c^{4}$=$2c^{2}$($a^{2}$+$b^{2}$)\nযদি A+B+C=0 এবং cot A+ cot B+ cot C = $\\sqrt{3}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-07-cq-0052-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, – $\\frac{\\sqrt{3}}{cos\\,10^{∘}}\\,=4$",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-07-cq-0052-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "১ম উদ্দীপকের আলোকে প্রমাণ কর যে, c=$45^{০ বা}$ $135^{০৪}$\n[[img:data/media/hsc-hm1/x-cq7-image132.png]] গ. ২য় উদ্দীপকের আলোকে প্রমাণ কর যে, A=B=C।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

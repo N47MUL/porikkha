@@ -4258,6 +4258,1866 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-hm1-04-cq-0038",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-hm1/x-cq4-image1.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-04-cq-0038-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "C কেন্দ্র বিশিষ্ট বৃত্তে AB জ্যা হলে বৃত্তের সমীকরণ নির্ণয় কর",
+     "modelAnswer": "দেওয়া আছে, C কেন্দ্রবিশিষ্ট বৃত্তের AB ব্যাসের প্রান্তবিন্দুদ্বয়ের স্থানাঙ্ক যথাক্রমে\nA(- 4, 3) এবং B(12, – 1)\n$\\therefore$বৃত্তের সমীকরণ,\n( x + 4 ) ( x - 12 ) + ( y - 3 ) ( y + 1 ) = 0\nবা, $x^{2}+4x-12x-48+y^{2}-3y+y-3=0$\nবা, $x^{2}+y^{2}-8x-2y-51=0(Ans.)$"
+    },
+    {
+     "id": "hsc-hm1-04-cq-0038-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "A,B ও মূলবিন্দুগামী বৃত্তের সমীকরণ নির্ণয় কর এবং বৃত্তিটির x ও y অক্ষে ছেদিত অংশের পরিমাণ নির্ণয় কর।",
+     "modelAnswer": "ধরি, বৃত্তটির সমীকরণ, $x^{2}+y^{2}+2gy+2fy+2=0.....(i)$\n$(i)$ নং মূলবিন্দুগামী, $0^{2}+0^{2}+2g\\left( 0 \\right) +2f\\left( 0 \\right) +c=0\\therefore c=0$\n$(i)$ নং A(-4,3) বিন্দুগামী।\n(-4)${}^{2}+3^{2}+2g(-4)+2f(3)=0$\nবা, $16+9-8g+6f=0$\n8g - 6f - 25 = 0……(ii)\n(i) নং B(12, -1) বিন্দুগামী।\n$12^{2}+\\left( -1 \\right) ^{2}+2g\\times 12+2f\\left( -1 \\right) =0$\nবা, $144+1+24g-2f=0$\n$\\therefore 24g-2+145=0........(iii)$\n(ii) নং কে 3 দ্বারা গুণ করে (iii) নং বিয়োগ করে পাই,\n24g - 18f - 75 - 24 g + 2f - 145 = 0\nবা, -16f -220 = 0 বা, $f=\\frac{220}{-16}\\therefore f=\\frac{55}{4}$\n$f$ এর মান (ii) নং এ বসিয়ে পাই,\n$8g-6\\times \\left( -\\frac{55}{4} \\right) -25=0$ বা, 8g+$\\frac{330}{4}-25=0$\nবা,8g=$\\frac{230}{4}\\therefore g=\\frac{-115}{16}$\n$\\therefore$ বৃত্তটির সমীকরণ, $x^{2}+y^{2}+2\\left( \\frac{-115}{16} \\right) x+2\\left( \\frac{-55}{4} \\right) y=0$\nবা, 16x${}^{2}+16y^{2}-230x-440y=0(Ans.)$\nএখন, $g=-\\frac{115}{16},f=\\frac{55}{4},c=0$\n$\\therefore x-$অক্ষের খন্ডিতাংশের পরিমাণ, $2\\sqrt{g^{2}-c}$\n$=2\\sqrt{\\left( -\\frac{115}{16} \\right) ^{2}-0}$\n$=\\frac{115}{8}(Ans.)$\nএবং $y-$অক্ষের খন্ডিতাংশ, $2\\sqrt{f^{2}-c}=2\\sqrt{\\left( -\\frac{55}{4} \\right) ^{2}-0}=\\frac{55}{2}(Ans.)$"
+    },
+    {
+     "id": "hsc-hm1-04-cq-0038-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(8, 1) বিন্দুগামী এবং AB রেখার উপর লম্বের পাদবিন্দুর স্থানাঙ্ক নির্ণয় কর।",
+     "modelAnswer": "A(- 4, 3), B(12, -1)\n$\\therefore$ AB রেখার সমীকরণ $\\frac{y+1}{-1-3}=\\frac{x-12}{12+4}$\nবা, $\\frac{y+1}{-4}=\\frac{x-12}{16}$\nবা, 4y + 4 = - x + 12\nবা, x + 4y – 8 = 0…….(i)\n(i) নং রেখার লম্ব রেখার সমীকরণ,\n4x – y + k = 0\nযা,(8, 1) বিন্দুগামী\n$\\therefore$32 – 1 + k = 0\nবা, k = - 31\n$\\therefore$ লম্ব রেখা, 4x – y – 31 ……(ii)\n(ii) কে 4 গুণ করে (i) এর সাথে যোগ করে পাই,\nX + 4y – 8 + 16 – 4y – 124 = 0\nবা, 17x = 132\n$\\therefore$x = $\\frac{132}{17}$\nx = $\\frac{132}{17}$ (i) এ বসিয়ে পাই, $y=\\frac{1}{17}$\n$\\therefore$ পাদবিন্দুর স্থানাঙ্ক ($\\frac{132}{17}$,$\\frac{1}{17}$)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-cq-0039",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$x^{2}$+$y^{2}$–2x+2y = 2 বৃত্তের একটি স্পর্শক রেখার সমীকরণ 3x + 4y – 9 = 0",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-04-cq-0039-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, স্পর্শ বিন্দু হতে কেন্দ্রের দূরত্ব ঐ বৃত্তের ব্যাসার্ধের সমান",
+     "modelAnswer": "$x^{2}$+$y^{2}$–2x+2y = 2 ..........(i)\nবা, $x^{2}$ + $y^{2}$ + 2 (-1) x + 2 (1) y - 2 = 0\n$\\therefore$ g = - 1\nf = 1\nc = - 2\n$\\therefore$ কেন্দ্র (1, - 1)ও ব্যাসার্ধ = $\\sqrt{(-1)^{2}+1^{2}-(-2)}=\\sqrt{1+1+2}=2$\nআবার, 3x + 4y – 9 = 0 ........(ii)\nকেন্দ্র থেকে (1, - 1) নং (ii) রেখার দূরত্ব,\n$\\begin{matrix}=\\left| \\frac{3.1+4\\left( -1 \\right) -9}{\\sqrt{3^{2}+4^{2}}} \\right| \\\\ =\\left| \\frac{3-4-9}{5} \\right| \\\\ =\\left| \\frac{-10}{5} \\right| \\end{matrix}$\n= ২ যা ব্যাসার্ধ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm1-04-cq-0039-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "এরূপ দুইটি স্পর্শকের সমীকরণ নির্ণয় কর যা উল্লেখিত রেখার উপর লম্ব।",
+     "modelAnswer": "ধরি,\n3x + 4y – 9 = 0 রেখার উপর লম্ব এরূপ রেখার সমীকরণ:\n4x – 3y + k = 0.... (i)\nকেন্দ্র (1, - 1)\n(1, - 1) থেকে (i) নং রেখা লম্ব দূরত্ব = $\\left| \\frac{4.1-3(-1)+k}{\\sqrt{16+9}} \\right|$\n$=\\left| \\frac{7+k}{5} \\right|$\n$\\therefore$ $\\left| \\frac{7+k}{5} \\right|$ = 2\nবা, 7 + k =$\\pm 10$\n$\\therefore$ k = 3, -17\n$\\therefore$ নির্ণেয় সমীকণ: $\\left. \\begin{matrix}4x\\ -\\ 3y\\ +\\ 3\\ =\\ 0 \\\\ 4x\\ -\\ 3y\\ -\\ 17\\ =\\ 0\\end{matrix} \\right\\} (Ans.)$"
+    },
+    {
+     "id": "hsc-hm1-04-cq-0039-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রদত্ত বৃত্তের সাপেক্ষে (4,–3) বিন্দুর অবস্থান নির্ণয় কর এবং উক্ত বিন্দু থেকে বৃত্তটির উপর অঙ্কিত স্পর্শকের দৈর্ঘ্য ও সমকিরণ নির্ণয় কর।",
+     "modelAnswer": "বৃত্তের কেন্দ্র (1, -1)\nপ্রদত্ত বিন্দু (4, -3)\nমধ্যবর্তী দূরত্ব = $\\sqrt{(1-4)^{2}+(-1+3)^{2}}=\\sqrt{9+4}=\\sqrt{13}>2$\n$\\therefore$বিন্দুটি বৃত্তের বাইরে অবস্থিত।\nএখন, (4, - 3) হতে স্পর্শকের দৈর্ঘ্য,\n$\\begin{matrix}=\\sqrt{4^{2}+\\left( -3 \\right) ^{2}+2.4\\left( -1 \\right) +2(-3)1-2} \\\\ =\\sqrt{16+9-8-6-2} \\\\ =\\sqrt{25-16}\\end{matrix}$\n=3 একক (Ans.)\nধরি, (4, - 3) বিন্দুগামী স্পর্শকের সমীকরণ,\ny + 3 = m$\\left( x-4 \\right)$\nবা, y + 3 = mx – 4m\nবা, mx – 4m – y – 3 = 0\nবা, mx – y – (4m + 3) = 0 ......(i)\nকেন্দ্র (1, -1) থেকে (i) নং দূরত্ব = ব্যাসার্ধ\nবা, $\\left| \\frac{1.m-\\left( -1 \\right) -\\left( 4m+3 \\right) }{\\sqrt{m^{2}+1}} \\right| =2$\nবা,$\\left| \\frac{m+1-4m-3}{\\sqrt{m^{2}+1}} \\right| =2$\nবা, $\\frac{\\left( -3m-2 \\right) ^{2}}{m^{2}+1}=4$\nবা, 9m${}^{2}+12m+4=4m^{2}+4$\nবা, $9m^{2}+12m+4-4m^{2}-4=0$\nবা, $5m^{2}+12m=0$\nবা, m(5m + 12) = 0\n$\\therefore$m=0 বা, $-\\frac{12}{5}$\nএখন m এর মান (i) নং এ বসিয়ে পাই,\n0 – y - (0 + 3) = 0\nবা, y + 3 = 0\nএবং $-\\frac{12}{5}x-y-4\\left( -\\frac{12}{5} \\right) -3=0$\nবা, $-\\frac{12}{5}x-y+\\frac{48}{5}-3=0$\nবা, $-12x-5y+48-15=0$\nবা, 12x + 5y – 33 = 0\nসুতরাং স্পর্শকদ্বয়ের সমীকরণ, y+3=0 12x+5y-33=0 (Ans)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-cq-0040",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "AB রেখার সমীকরণ x + 2y – 3 = 0",
+    "images": [
+     "data/media/hsc-hm1/x-cq4-image55.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-04-cq-0040-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$x^{2}+y^{2}-4x+6y-1=0$ বৃত্তটি দ্বারা y- অক্ষের খন্ডিত অংশের দৈর্ঘ্য নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত বৃত্তের সমীকাণ,\n$x^{2}+y^{2}-4x+6y-1=0$ .........।(i)\n(i) নং কে $x^{2}+y^{2}$+ 2gx + 2fy + c = 0 এর সাথে তুলনা করে পাই,\ng = - 2, f = 3, c = -1\n$\\therefore y-$ অক্ষ থেকে খন্ডিত অংশের দৈর্ঘ্য\n$=2\\sqrt{f^{2}-c}=2\\sqrt{3^{2}-\\left( -1 \\right) }=2\\sqrt{9+1}=2\\sqrt{10}$ একক (Ans.)"
+    },
+    {
+     "id": "hsc-hm1-04-cq-0040-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "AB রেখাংশের মধ্যবিন্দু সাথে মূলবিন্দুর সংযোগ রেখার সমীকরণ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, AB রেখার সমীকরণ,\nx + 2y – 3 = 0 বা, x + 2y = 3 $\\therefore \\frac{x}{3}+\\frac{y}{\\frac{3}{2}}=1$\nযা x ও y অক্ষকে যথাক্রমে A ও B বিন্দুতে ছেদ করে।\nA ও B বিন্দুর স্থানাঙ্ক যথাক্রমে (3, 0) ও $\\left( 0,\\frac{3}{2} \\right)$\nসুতরাং AB রেখাংশের মধ্যবিন্দুর স্থানাঙ্ক $\\left( \\frac{3+0}{2},\\frac{0+\\frac{3}{2}}{2} \\right)$ বা, $\\left( \\frac{3}{2},\\frac{3}{4} \\right)$\nএখন $\\left( \\frac{3}{2},\\frac{3}{4} \\right)$ ও (0, 0) বিন্দুর সংযোগ রেখার সমীকরণ,\n$\\frac{x-\\frac{3}{2}}{\\frac{3}{2}-0}=\\frac{y-\\frac{3}{4}}{\\frac{3}{4}-0}$ বা, $\\frac{x-\\frac{3}{2}}{\\frac{3}{2}}=\\frac{y-\\frac{3}{4}}{\\frac{3}{4}}$\nবা, $x-\\frac{3}{2}=2y-\\frac{3}{2}$\n$\\therefore x-2y=0(Ans)$"
+    },
+    {
+     "id": "hsc-hm1-04-cq-0040-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "P কেন্দ্রবিশিষ্ট বৃত্তটির সমীকরণ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, AB রেখার সমীকরণ x + 2y - 3 = 0\nপ্রদত্ত চিত্রানুযায়ী p -তে কেন্দ্রবিশিষ্ট বৃত্তটি x ও y অক্ষকে স্পর্শ করে। মনে করি, P(a, a) বৃত্তের কেন্দ্র এবং ব্যাসার্ধ = a একক।\nযেহেতু P(a, a), AB এর উপর অবস্থিত। তাহলে, a + 2a – 3 = 0 বা, 3a = 3 $\\therefore a=1$\n$\\therefore$ বৃত্তের কেন্দ্র (1, 1) এবং ব্যাসার্ধ 1 একক\nসুতরাং বৃত্তের সমীকরণ, $\\left( x-1 \\right) ^{2}+\\left( y-1 \\right) ^{2}=1^{2}$\nবা, $x^{2}-2x+1+y^{2}-2y+1=1$\n$\\therefore x^{2}+y^{2}-2x-2y+1=0(Ans)$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-cq-0041",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$x^{2}+y^{2}+4x-6y-12=0$ একটি বৃত্তের সমীকরণ এবং $lx+mx=1$ একটি সলেরেখার সমীকরণ।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-04-cq-0041-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "বৃত্তের কেন্দ্র ও ব্যাসার্ধ নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত বৃত্তের সমীকরণ:\n$x^{2}+y^{2}+4x-6y-12=0$..... (i)\n(i) নং সমীকরণটিকে বৃত্তের সাধারণ সমীকরণের সাথে তুলনা করে পাই, g = 2, f = - 3, c = - 12\nপ্রদত্ত বৃত্তের কেন্দ্র (-g, -f)$\\equiv \\left( -2,3 \\right)$\nব্যাসার্ধ $=\\sqrt{g^{2}+f^{2}-c}$\nএকক $=\\sqrt{2^{2}+\\left( -3 \\right) ^{2}-\\left( -12 \\right) }$\n$=\\sqrt{25}=5$ (Ans.)"
+    },
+    {
+     "id": "hsc-hm1-04-cq-0041-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "এরূপ বৃত্তের সমীকরণ নির্ণয় করো যার কেন্দ্র (4, 5) এবং যা প্রদত্ত বৃত্তের কেন্দ্র দিয়ে যায়।",
+     "modelAnswer": "মনে করি, নতুন বৃত্তটির সমীকরণ, $x^{2}+y^{2}+2gx+2fy+c=0$\nযেহেতু বৃত্তটির কেন্দ্র (4, 5) বিন্দুতে অবস্থিত,\n-g = 4 এবং –f = 5\n$\\therefore g=-4,\\therefore f=-5$\ng ও f এর মান (ii) নং এ বসিয়ে পাই, $x^{2}+y^{2}-8x-10+c=0$\nবৃত্তটি (-2, 3) বিন্দু দিয়ে যায় বলে,\n(-2)${}^{2}+3^{2}-8.\\left( -2 \\right) -10.3+c=0$\nবা, 4 + 9 + 16 -30 + c = 0\nবা, c -1 = 0 $\\therefore c=1$\nc এর মান (iii) নং এ বসিয়ে পাই, $x^{2}+y^{2}-8x-10+1=0(Ans.)$"
+    },
+    {
+     "id": "hsc-hm1-04-cq-0041-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, প্রদত্ত রেখাটি $x^{2}+y^{2}-2ax=0$ বৃত্তকে স্পর্শ করবে যদি $a^{2}m^{2}+2al=1$ হয়।",
+     "modelAnswer": "দেওয়া আছে, বৃত্তটির সমীকরণ,\n$x^{2}+y^{2}-2ax=0$\nবা, $x^{2}+y^{2}+2\\left( -a \\right) x+2\\left( 0 \\right) y+0=0$\n$\\therefore$ কেন্দ্র (a, 0) এবং ব্যাসার্ধ =$\\sqrt{a^{2}+0+0}=a.$\nএখন, $ℓx+my-1=0$ রেখাটি প্রদত্ত বৃত্তের স্পর্শক হলে স্পর্শকের শর্তানুসারে,\n$a=\\pm \\frac{aℓ-1}{\\sqrt{ℓ^{2}+m^{2}}}$\nবা, $a\\sqrt{ℓ^{2}+m^{2}}=\\pm \\left( aℓ-1 \\right)$\nবা, $a^{2}\\left( l^{2}+m^{2} \\right) =\\left( aℓ-1 \\right) ^{2}$ [বর্গ করে]\nবা, $a^{2}ℓ^{2}+a^{2}m^{2}=a^{2}ℓ^{2}-2aℓ+1$\n$\\therefore a^{2}m^{2}+2aℓ=1,$ ইহাই নির্ণেয় শর্ত। (দেখানো হলো)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-cq-0042",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "বৃত্তের সমীকরণ $x^{2}+y^{2}+4x-6y-12=0......(i)$\nএবং $x^{2}+y^{2}-8x-2y+4=0.......(ii)$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-04-cq-0042-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$x^{2}+y^{2}-2ay=0$ বৃত্তকে পোলার সমীকরণে প্রকাশ কর।",
+     "modelAnswer": "দেওয়া আছে, $x^{2}+y^{2}-2ay=0$\nবা, $r^{2}-2arsin\\theta =0$\nবা, $r^{2}=2arsin\\theta$\n$\\therefore r=2a$ $rsin\\theta$ $[r\\neq 0](Ans.)$"
+    },
+    {
+     "id": "hsc-hm1-04-cq-0042-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "একটি বৃত্তের সমীকরণ নির্ণয় কর যার কেন্দ্র (4, 5) বিন্দুতে অবস্থিত এবং যা (i) নং বৃত্তের কেন্দ্র দিয়ে যায়।",
+     "modelAnswer": "প্রদত্ত বৃত্ত, $x^{2}+y^{2}+4x-6y-12=0$\nবা, $\\left( x+2 \\right) ^{2}+\\left( y-3 \\right) ^{2}=25$\n$\\therefore$ বৃত্তটির কেন্দ্র (-2 3)\nতাহলে (-2, 3) বিন্দুগামী এবং (4, 5) কেন্দ্রবিশিষ্ট বৃত্তই নির্ণেয় বৃত্ত হবে।\n$\\therefore$ নির্ণেয় বৃত্তের ব্যাসার্ধ $=\\sqrt{\\left( 4+2 \\right) ^{2}+\\left( 5-3 \\right) ^{2}}=2\\sqrt{10}$\n$\\therefore$ নির্ণে বৃত্তের সমীকরণ, $\\left( x-4 \\right) ^{2}+\\left( y-5 \\right) ^{2}=\\left( 2\\sqrt{10} \\right) ^{2}$\n$\\therefore$ $x^{2}+y^{2}-8x-10y+1=0(Ans.)$"
+    },
+    {
+     "id": "hsc-hm1-04-cq-0042-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "3x + by - 1 = 0 রেখাটি উদ্দীপকে উল্লেখিত (ii) নং বৃত্তকে স্পর্শ করে। b এর মান নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত বৃত্তের সমীকরণ, $x^{2}+y^{2}-8x-2y+4=0$\nবা, $x^{2}+y^{2}$+ 2 (- 4) x + 2 (- 1) y + 4 = 0\n$\\therefore$ কেন্দ্র (4, 1) ও ব্যাসার্ধ $\\sqrt{16+1-4}=\\sqrt{13}$\nএখন, 3x + by – 1 = 0 রেখাটি প্রদত্ত বৃত্তকে স্পর্শ করলে স্পর্শকের শর্তানুসারে পাই,\n$\\frac{\\left| 3.4+b.1-1 \\right| }{\\sqrt{3^{2}+b^{2}}}\\sqrt{13}$\nবা, $\\frac{\\left| 12-1+b \\right| }{\\sqrt{9+b^{2}}}=\\sqrt{13}$\nবা, (11+b)${}^{2}=13\\left( 9+b^{2} \\right)$\nবা, $121+22b+b^{2}=117+13b^{2}$\nবা, 12$b^{2}$- 22b - 4 = 0\nবা, 6$b^{2}$- 11b - 2 = 0\nবা, 6$b^{2}$ - 12b + b – 2 = 0\nবা, 6b(b – 2) + 1(b - 2) = 0\n$\\therefore$ (b – 2)(6b + 1) = 0\n$\\therefore$ b = 2 অথবা, b = - $\\frac{1}{6}(Ans.)$\nপ্র্যাকটিস অংশঃ সৃজনশীল প্রশ্নঃ"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-cq-0043",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A(4,0) একটি বিন্দু এবং x + 3y –12 = 0 একটি সরলরেখা।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-04-cq-0043-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "a এর মান কত হলে $a\\hat{i}-2\\hat{j}$এবং $2a\\hat{i}-2\\hat{j}$",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-04-cq-0043-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে উল্লেখিত সরলরেখার অক্ষদ্বয়ের মধ্যবর্তী খন্ডিত অংশকে সমান তিনভাগে বিভক্ত করে এমন বিন্দুদ্বয়ের সাথে মূলবিন্দুর সংযোগ রেখার সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-04-cq-0043-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "একটি বৃত্ত x- অক্ষেকে A বিন্দুতে স্পর্শ করে, A- অক্ষ থেকে 6 একক দীর্ঘ একটি জ্যা খন্ডিত করে। বৃত্তটির সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-cq-0044",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "(i) $x^{2}$ + $y^{2}$ – 8x – 10y = 8.\n(ii) 4x + 3y + 5 = 0, 15x – 8y +3 =0.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-04-cq-0044-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "A ও B এর দ্বিমাত্রিক স্থানাঙ্ক যথাক্রমে (1,3) ও (–2,1) হলে AB কে y অক্ষেরেখা যে অনুপাতে বিভক্ত করে তা নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-04-cq-0044-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(ii) হতে প্রাপ্ত রেখাদ্বয়ের অন্তর্ভুক্ত কোণের সমদ্বিখন্ডক দুইটি অক্ষকে P ও Q বিন্দুতে ছেদ করে। PQ এর দূরত্ব নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-04-cq-0044-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(i) নং বৃত্তে অঙ্কিত স্পর্শক 4x + 3y + 3 = 0 রেখার সমান্তরাল স্পর্শকের সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-cq-0045",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-hm1/x-cq4-image126.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-04-cq-0045-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ABC এর শীর্ষবিন্দু A(–3,–2), B(–3,9) এবং C(5,–8) হলে ত্রিভুজটির ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-04-cq-0045-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের বৃত্তটিরর সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-04-cq-0045-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "বৃত্তের যে জ্যা এর মধ্যবিন্দু (১,২) তার সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-cq-0046",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "(4,1) ও (3,1) দুইটি নির্দিষ্ট বিন্দু। $x^{2}$ + $y^{2}$–2y+1= 0 একটি বৃত্তের সমীকরণ।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-04-cq-0046-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "y = g(x)= হয়, তবে দেখাও যে, x = g(y)",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-04-cq-0046-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "একটি বৃত্তের সমীকরণ নির্ণয় কর যা উদ্দীপকের বিন্দু দুইটি দিয়ে অতিক্রম করে এবং x অক্ষকে স্পর্শ করে।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-04-cq-0046-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(4,1) বিন্দু থেকে উদ্দীপকে উল্লেখিত বৃত্তে অংকিত স্পকের সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-cq-0047",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিচের চিত্রের আলোকে প্রশ্নগুলোর উত্তর দাও।\nAB রেখার সমীকরণ 2X+2Y–3=0",
+    "images": [
+     "data/media/hsc-hm1/x-cq4-image128.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-04-cq-0047-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$x^{2}$+$y^{2}$–4x+6y–1= 0 বৃত্তটি দ্বারা y অক্ষের খন্ডিত অংশের দৈর্ঘ্য নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-04-cq-0047-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "AB রেখাংশের মধ্যবিন্দুর সাথে মূলবিন্দুর সংযোগ রেখার সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-04-cq-0047-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "P কেন্দ্রবিশিষ্ট বৃত্তটির সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-cq-0048",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-hm1/x-cq4-image129.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-04-cq-0048-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "AB এর দৈর্ঘ্য নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-04-cq-0048-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "একটি সরলরেখার সমীকরণ নির্ণয় কর যা AB এর উপর লম্ব এবং (5,3) বিন্দুগামী।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-04-cq-0048-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "একটি বৃত্তের সমীকরণ নির্ণয় কর যার কেন্দ্র O এবং যা AB সরলরেখাকে স্পর্শ করে।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-cq-0049",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "2x –y+1= 0, x–2y_4=0",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-04-cq-0049-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "A (2,3–4) ও B (4,–3,2) দুইটি বিন্দু $\\left| AB \\right|$নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-04-cq-0049-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের সমীকরণদ্বয় y অক্ষকে যথাক্রমে P ও Q বিন্দুতে ছেদ করে। PQ দূরত্ব নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-04-cq-0049-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের রেখাদ্বয়ের ছেদ বিন্দুগামী এবং $x^{2}$+$y^{2}$–4x–6y+1= 0 বৃত্তের সাথে এককেন্দ্রিক এরূপ বৃত্তের সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-cq-0050",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-hm1/x-cq4-image131.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-04-cq-0050-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$x^{2}$+$y^{2}$–6y+c = 0 বৃত্তটি y অক্ষকে স্পর্শ করলে c এর মান নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-04-cq-0050-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রথম উদ্দীপকের AB জ্যা এবং AB জ্যা-এর উপর অঙ্কিত লম্বদ্বিখন্ডক CD এর সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-04-cq-0050-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "২য় উদ্দীপকের চিত্রানুসারে b এর মান নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-cq-0051",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-hm1/x-cq4-image132.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-04-cq-0051-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "বৃত্তের সাধারণ সমীকাণটি লিখ। ইহার বৈশিষ্ট্যগুলি কি কি?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-04-cq-0051-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "চিত্রে বৃত্তটির কেন্দ্র 2x–y =3 রেখার উপর অবস্থিত, এবং ইহা (3,–2) ও (–2,0) বিন্দুগামী ইহার সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-04-cq-0051-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$x^{2}$+$y^{2}$=20 বৃত্তের ‘2’ ভুজবিশিষ্ট বিন্দুতে স্পর্শকের সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-cq-0052",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\frac{1}{2}\\sqrt{3}$ব্যাসার্ধ বিশিষ্ট একটি বৃত্ত (1,1) বিন্দু দিয়ে যায় এবং তার কেন্দ্র y = 3x –7 রেখার ওপর অবস্থিত এবং $x^{2}$+$y^{2}$–2x–4y–4=0 অপর একটি বৃত্তের সমীকরণ",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-04-cq-0052-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "(1,1) বিন্দু থেকে y = 3x –7 রেখার লম্ব দূরত্ব কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-04-cq-0052-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "বৃত্তটির সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-04-cq-0052-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে উল্লেখিত বৃত্তটির স্পর্শকের সমীকরণ নির্ণয় কর যা 3x–4y+5=0 রেখার ওপর লম্ব।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-cq-0053",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "(–4,3) ও (12,–1) বিন্দদ্বয়ের সংযোজক সরলরেখাকে ব্যাস ধরে একটি বৃত্ত গঠন করা হলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-04-cq-0053-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "বিন্দু দ্বয়ের সংযোজক রেখাংশের সমদ্বিখন্ডন বিন্দু নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-04-cq-0053-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "বৃত্তটির সমীকরণ ও ব্যাসার্ধ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-04-cq-0053-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "বৃত্তটি দ্বারা x অক্ষ ও y অক্ষের খন্ডিত অংশের দৈর্ঘ্য নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-cq-0054",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "AB সরলরেখার সমীকরণ 3x–y+10=0",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-04-cq-0054-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "AB রেখাংশ দ্বারা অক্ষদ্বয়ের মধ্যবর্তী খন্ডিতাংশের দৈর্ঘ্য নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-04-cq-0054-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(–1,2) বিন্দুগামী রেখাটি AB এর সাথে $45^{০ কোণ উৎপন্ন করলে রেখার সমীকরণ নির্ণয় কর।৪}$",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-04-cq-0054-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$x^{2}$+$y^{2}$–4x–6y+30=0 বৃত্তের স্পর্শক রেখার সমীকরণ নির্ণয় কর যা AB এর উপর লম্ব।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-cq-0055",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$x^{2}$+$y^{2}$+6x+4y+8=………………..(i)\n$x^{2}$+$y^{2}$+6x+12y+8=………………..(ii)",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-04-cq-0055-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "একটি সরলরেখার সমীকরণ নির্ণয় কর যা (i) ও (ii) নং বৃত্তের কেন্দ্র দিয়ে যায়।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-04-cq-0055-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(i) নং বৃত্তের স্পর্শকের সমীকরণ নির্ণয় কর যা 3x +2y–6=0 রেখার উপর লম্ব।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-04-cq-0055-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "একটি বৃত্তের সমীকরণ নির্ণয় কর যা ব্যাস নং (i) ও (ii) বৃত্তের সাধারণ জ্যা।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-cq-0056",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "3x+4y–9=0 রেখাটি $x^{2}$+$y^{2}$–2x+2y =2 বৃত্তের একটি স্পর্শক।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-04-cq-0056-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, স্পর্শক হতে বৃত্তটির কেন্দ্রের দূরত্ব বৃত্তটির ব্যাসার্ধের সমান।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-04-cq-0056-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "এরূপ স্পর্শকের সমীকরণ নির্ণয় কর যা উল্লেখিত স্পর্শকের উপর লম্ব।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-04-cq-0056-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(4,–3) বিন্দু থেকে বৃত্তটির উপর অঙ্কিত স্পর্শকের দৈর্ঘ্য এবং সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-cq-0057",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "y = 3x–7……………(i)\n$x^{2}$+$y^{2}$–10x+20 = 0………(ii)",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-04-cq-0057-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "(–6,2) এবং (–7,5) বিন্দদ্বয়ের সংযোগ রেখাংশকে ২:৩ অনুপাতে বহির্বিভক্ত করে এমন বিন্দুর স্থানাঙ্ক নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-04-cq-0057-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "একটি বৃত্তের সমীকরণ নির্ণয় কর যা, (১,১) বিন্দুগামী, যার ব্যাসার্ধ$\\sqrt{\\frac{5}{2}}$এবং কেন্দ্র (i) নং রেখার উপর অবস্থিত।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-04-cq-0057-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "মূল বিন্দু হতে (ii) নং বৃত্তের উপর অঙ্কিত স্পর্শকের সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-cq-0058",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$x^{2}$+$y^{2}$–6x+4y+8 = 0………(i)\n$x^{2}$+$y^{2}$+6x–12y+8 = 0………(ii)",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-04-cq-0058-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "(1,–2) কেন্দ্রবিশিষ্ট একটি বৃত্ত x অক্ষকে স্পর্শ করলে বৃত্তের সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-04-cq-0058-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(i) নং বৃত্তের এরূপ স্পর্শকের সমীকরণ নির্ণয় কর যা 3x+2y–6=0 রেখার উপর লম্ব।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-04-cq-0058-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(i) ও (ii) নং বৃত্তের সাধারণ জ্যা যে বৃত্তের ব্যাস তার সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-cq-0059",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$x^{2}$+$y^{2}$–8x–2y+4 = 0………(i)\n$x^{2}$+$y^{2}$–2x–4y+4 = 0………(ii)",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-04-cq-0059-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "বৃত্তের কেন্দ্র (4,–8) এবং তা y অক্ষকে স্পর্শ করে এরূপ বৃত্তের সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-04-cq-0059-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "যদি (i) নং বৃত্তকে 3x+ay–1=0 রেখাটি স্পর্শ করে, তবে a এর মান নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-04-cq-0059-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(ii) নং বৃত্তের স্পশৃকের সমীকরণ নির্ণয় কর যা 3x–4y+5=0 রেখার উপর লম্ব।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-cq-0060",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-hm1/x-cq4-image135.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-04-cq-0060-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "বৃত্তের সাধারণ সমীকরণ লিখে x ও y অক্ষের ছেদকে অংশ লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-04-cq-0060-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "মূলবিন্দু এবং PQ রেখার মধ্যবিন্দুর সরলরেখার সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-04-cq-0060-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "C কেন্দ্রে বিশিষ্ট বৃত্তের সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-cq-0061",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "a = $\\sqrt{10}$একক, B (1,1) এবং y=3x–7 একটি রেখা।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-04-cq-0061-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "বিন্দুবৃত্ত ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-04-cq-0061-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "a পরিমাণ ব্যাসার্ধবিশিষ্ট বৃত্ত যা B বিন্দুগামী এবং কেন্দ্র প্রদত্ত রেখার উপর অবস্থিত বৃত্তটির সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-04-cq-0061-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "মূল বিন্দুগামী B কেন্দ্রবিশিষ্ট বৃত্তের সমীকরণসহ বৃত্তটি দ্বারা উভয় অক্ষের ছেদিত অংশের পরিমাণ নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-cq-0062",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\sqrt{10}$ব্যাসার্ধের একটি বৃত্ত (1, 1) বিন্দু দিয়ে যায় এবং কেন্দ্র y = 3x–7 রেখার উপর অবস্থিত।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-04-cq-0062-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "বৃত্তটির ব্যাস কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-04-cq-0062-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "বৃত্তটির সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-04-cq-0062-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "এমন একটি বৃত্তের সমীকরণ নির্ণয় কর যার কেন্দ্র (-2,-3) বিন্দুতে অবস্থিত এবং যা প্রদত্ত বৃত্তের কেন্দ্র দিয়ে যায়।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-cq-0063",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$x^{2}$+$y^{2}$+8x+6y+1 = 0………(i)\n$x^{2}$+$y^{2}$+8x+6y+7 = 0………(ii)",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-04-cq-0063-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "(i) বৃত্তটি কর্তৃক x অক্ষের খন্ডিতাংশের পরিমাণ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-04-cq-0063-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(i) ও (ii) নং বৃত্তেদ্বয়ের সাধারণ জ্যা যে বৃত্তের ব্যাস তার সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-04-cq-0063-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "মূল বিন্দু থেকে (i) নং বৃত্তের উপর অংকিত স্পর্শকের সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-cq-0064",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$x^{2}$+$y^{2}$+4x+6y–12 = 0 একটি বৃত্তের সমীকরণ এবং A বিন্দুর স্থানাঙ্ক (1, 1)",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-04-cq-0064-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, A বিন্দুটি প্রদত্ত বৃত্তটির উপর অবস্থিত",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-04-cq-0064-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "A বিন্দুগামী ব্যাসের অপর প্রাপ্ত বিন্দুর স্থানাঙ্ক নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-04-cq-0064-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "A বিন্দুতে স্পর্শক ও অভিলম্বের সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0100",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "(x–$4)^{2}$+(y–$3)^{2}$ = $r^{2}$ বৃত্তটি মূলবিন্দুগামী",
+   "options": {
+    "ক": "5",
+    "খ": "7",
+    "গ": "15",
+    "ঘ": "25"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0101",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x^{2}$+$y^{2}$+6x–8y–11=0 বৃত্তে অন্তলিখিত সমবাহু ত্রিভুজের ক্ষেত্রফল কত?",
+   "options": {
+    "ক": "3$\\sqrt{3}$",
+    "খ": "27$\\sqrt{3}$",
+    "গ": "32$\\sqrt{3}$",
+    "ঘ": "43$\\sqrt{3}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0102",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "চিত্রে প্রদর্শিত বৃত্তটির সমীকরণ কোনটি?\n[[img:data/media/hsc-hm1/x-mcq4-image5.png]]",
+   "options": {
+    "ক": "$x^{2}$+$y^{2}$+2x+4y+1=0",
+    "খ": "$x^{2}$+$y^{2}$–2x–4y+1=0",
+    "গ": "$x^{2}$+$y^{2}$–2x–4y+5=0",
+    "ঘ": "$x^{2}$+$y^{2}$+2x+4y–1=0"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0103",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি $2x^{2}$+$2y^{2}$–4x–8y+2=0 বৃত্তের ব্যাসের এক প্রান্তের স্থানাঙ্ক (3,2) হয়, তবে অপর প্রান্তের স্থানাঙ্ক কোনটি?",
+   "options": {
+    "ক": "(2, 3)",
+    "খ": "(4, –2)",
+    "গ": "(2, –1)",
+    "ঘ": "(–1, 2)"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0104",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x^{2}$+$y^{2}$–4x–6y+4=0 বৃত্তটি x অক্ষকে স্পর্শ করে। স্পর্শ বিন্দুর স্থানাঙ্ক কোনটি?",
+   "options": {
+    "ক": "(2, 0)",
+    "খ": "(3, 0)",
+    "গ": "(6, 6)",
+    "ঘ": "(4, 1)"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0105",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x^{2}$+$y^{2}$–8x+6y+16=0 সমীকরণ বিশিষ্ট বৃত্তের ক্ষেত্রফল কত?",
+   "options": {
+    "ক": "4",
+    "খ": "9",
+    "গ": "16",
+    "ঘ": "25"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0106",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x^{2}$+$y^{2}$–8x+1=0 একটি বৃত্তের সমীকরণ হলে\ni) বৃত্তের ব্যাসার্ধ 2$\\sqrt{5}$\nii) x অক্ষ হতে ছেদকৃত অংশের দৈর্ঘ্য 2$\\sqrt{15}$\niii) y অক্ষ হতে ছেদকৃত অংশের দৈর্ঘ্য 4$\\sqrt{6}$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i",
+    "খ": "ii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0107",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বৃত্তের কেন্দ্র ( 4, 2) এবং বৃত্তটি x অক্ষকে স্পর্শ করলে-\ni) বত্তটির ব্যাসার্ধ 2\nii) বৃত্তটির সমীকরণ (x–$4)^{2}$+(y–$2)^{2}$=$2^{2}$\niii) বৃত্তটি y অক্ষকে স্পর্শ করে\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0108",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $2x^{2}$+$2y^{2}$–4x+6y+1=0 একটি বৃত্তের সমীকরণ।\nবৃত্তটির কেন্দ্রের স্থানাঙ্ক কত?",
+   "options": {
+    "ক": "$\\left( -1,\\frac{3}{2} \\right)$",
+    "খ": "$\\left( 2,-3 \\right)$",
+    "গ": "$\\left( -2,3 \\right)$",
+    "ঘ": "$\\left( -1,\\frac{-3}{2} \\right)$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0109",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $2x^{2}$+$2y^{2}$–4x+6y+1=0 একটি বৃত্তের সমীকরণ।\nবৃত্তটির দ্বারা x অক্ষের খন্ডিতাংশ কত?",
+   "options": {
+    "ক": "$\\sqrt{7}$",
+    "খ": "$\\sqrt{2}$",
+    "গ": "$\\frac{\\sqrt{7}}{2}$",
+    "ঘ": "$\\frac{1}{\\sqrt{2}}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0110",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: উদ্দীপকের আলোকে (১০৬ ও ১০৭) নং প্রশ্নের উত্তর দাও:\n2($x^{2}$+$y^{2}$)–4x–6y+2=0\nবৃত্তটির ব্যাস কত?",
+   "options": {
+    "ক": "$\\frac{3}{2}$",
+    "খ": "3",
+    "গ": "$\\sqrt{11}$",
+    "ঘ": "$2\\sqrt{11}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0111",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: উদ্দীপকের আলোকে (১০৬ ও ১০৭) নং প্রশ্নের উত্তর দাও:\n2($x^{2}$+$y^{2}$)–4x–6y+2=0\nবৃত্তটির-\ni) কেন্দ্র $\\left( 1,\\frac{3}{2} \\right)$\nii) y অক্ষের ছেদবিন্দু (1, 0)\niii) x অক্ষের খন্ডিতাংশের দৈর্ঘ্য=0\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "iiও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0112",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "r = a cos বৃত্তের কেন্দ্র কত?",
+   "options": {
+    "ক": "$\\left( a,\\,0 \\right)$",
+    "খ": "$\\left( -\\frac{a}{2},\\,0 \\right)$",
+    "গ": "$\\left( \\frac{a}{2},\\,0 \\right)$",
+    "ঘ": "$\\left( 2a,\\,0 \\right)$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0113",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বৃত্তের পোলার সমীকরণ r = 5 হলে বৃত্তটির-\ni) কেন্দ্র (0,0)\nii) ব্যাস =5\niii) কার্তেসীয় সমীকরণ $x^{2}$+$y^{2}$–25=0\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "iiও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0114",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোন শর্তে x+y =1 রেখাটি $x^{2}$+$y^{2}$–2ax = 0 বৃত্তকে স্পর্শ করবে?",
+   "options": {
+    "ক": "$a^{2}-2a\\,=1$",
+    "খ": "$a^{2}+2a\\,=-1$",
+    "গ": "$a^{2}+2a\\,=1$",
+    "ঘ": "$a^{2}-2a\\,=-1$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0115",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x^{2}$+$y^{2}$=20 বৃত্তের 2 ভুজ বিশিষ্ট বিন্দুতে স্পর্শকের সমীকরণ কোনটি?",
+   "options": {
+    "ক": "x 2y+10=0",
+    "খ": "x 2y–10=0",
+    "গ": "2x y+20=0",
+    "ঘ": "2x y–20=0"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0116",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "y = mx+c রেখাটি $x^{2}$+$y^{2}$=1 বৃত্তকে স্পর্শ করলে নিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "$m^{2}$ = $c^{2}$–1",
+    "খ": "m = $c^{2}$–1",
+    "গ": "$m^{2}$ = c–1",
+    "ঘ": "c = m"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0117",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x^{2}$+$y^{2}$–2x–2y+1= 0 একটি বৃত্তের সমীকরণ হলে-\ni) কেন্দ্র (1,1)\nii) x অক্ষের স্পর্শ বিন্দু (1,0)\niii) ব্যাসার্ধ = $\\sqrt{2}$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও iii",
+    "খ": "i ও ii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0118",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x^{2}$+$y^{2}$=1 বৃত্তের (2,3) বিন্দু থেকে অঙ্কিত স্পর্শকের দৈর্ঘ্য কত একক?",
+   "options": {
+    "ক": "$4\\sqrt{3}$",
+    "খ": "$2\\sqrt{3}$",
+    "গ": "3",
+    "ঘ": "$\\sqrt{3}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0119",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x^{2}$+$y^{2}$+4x+5y+6=0 এবং $2x^{2}$+4y+6=0 বৃত্তের সাধারণ জ্যা এর সমীকরণ কোনটি?",
+   "options": {
+    "ক": "4x+3y+3 = 0",
+    "খ": "4x–3y–3 = 0",
+    "গ": "3x–4y+3 = 0",
+    "ঘ": "4x+3 = 0"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0120",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x^{2}$+$y^{2}$–4x+6y–36 = 0 এবং $x^{2}$+$y^{2}$–5x+8y–43 =0 বৃত্ত দুইটির সাধারণ জ্যা এর সমীকরণ নিচের কোনটি?",
+   "options": {
+    "ক": "x–2y+7= 0",
+    "খ": "x+2y–7= 0",
+    "গ": "x–2y–7= 0",
+    "ঘ": "2x–y+7= 0"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0121",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x^{2}$+$y^{2}$+4x+6y+4=0 বৃত্তটির\ni) ব্যাসার্ধ = 3\nii) মূলবিন্দু হতে অংকিত স্পর্শকের দৈর্ঘ্য = 2\niii) y অক্ষের খন্ডিতাংশ = $\\sqrt{5}$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-04-mcq-0122",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "মূলবিন্দু থেকে $x^{2}$+$y^{2}$–10x+20 = 0 বৃত্তের উপর অঙ্কিত স্পর্শকের সমীকরণ-\ni) x+2y=0\nii) x–2y = 0\niii) 2x–y = 0\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

@@ -4486,6 +4486,760 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-hm1-08-cq-0041",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প: Kusgiregonj বাংলাদেশের একটি জেলা।\nদৃশ্যকল্প: $f\\left( x \\right) =\\frac{1}{\\sqrt{1-x^{2}}},g\\left( x \\right) =\\frac{x}{\\sqrt{1-x^{2}}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-08-cq-0041-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$f\\left( x \\right) =\\frac{\\sqrt{2x-1}}{x-2}$ এর ডোমেন নির্ণয় কোরো।",
+     "modelAnswer": "দেওয়া আছে, $f\\left( x \\right) =\\frac{\\sqrt{2x-1}}{x-2}$\nX = 2 হলে, f(x) অসংজ্ঞায়িত হবে।\nআবার, $x\\angle \\frac{1}{2}$ হলেও এদত্ত ফাংশনটি, অসংজ্ঞায়িত হবে কারণ ভগ্নাংশটির লব অবাস্তব হবে।\n$\\therefore$ ডোমেন =$\\left[ \\frac{1}{2},2 \\right. )\\cup \\left( 2,\\infty \\right) (Ans.)$"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0041-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের উল্লেখিত ইংরেজি শব্দটির ২টি স্বরবর্ণ পাশাপাশি না রেখে মোট বিন্যাস নির্ণয় কর।",
+     "modelAnswer": "Kusgiregonj শব্দটিতে মোট বর্ণ সংখ্যা 11 টি। 2 টি 0 এবং অবশিষ্ট অক্ষরগুলি ভিন্ন।\nশব্দটিতে স্বরবর্ণ (i, o, e, o,) 4 টি এবং ব্যঞ্জনবর্ণ (k, s, h, r, g, n, j) 7 টি। 7 টি ব্যঞ্জনবর্ণের মাঝে (7-1) = 6 টি শূন্য স্থান আছে এবং দুই প্রান্তে দুইটি স্থান আছে। কাজেই মোট (6 + 2) = 8 টি স্থান 4 টি স্বরবর্ণ দ্বারা পূরণ করা যেতে পারে।\n$\\therefore$8 টি স্থান 4 টি স্বরবণ দ্বারা পূরণ করা যায় ${}^{8}P_{4}$ উপায়ে\nআবার,7 টি ব্যঞ্জনবর্ণ নিজেদের মধ্যে 7! উপায়ে সাজাতে পারে।\n$\\therefore$2 টি স্বরবর্ণ পাশাপাশি না রেখে মোট বিন্যাস সংখ্যা = ${}^{8}P_{4}$ $\\times 7!$\n= 8467200 (Ans.)"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0041-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক-২ আলোকে fog(x) নির্ণয় করো।",
+     "modelAnswer": "দেওয়া আছে, $f\\left( x \\right) =\\frac{1}{\\sqrt{1-x^{2}}},g\\left( x \\right) =\\frac{x}{\\sqrt{1-x^{2}}}$\n$\\therefore$fog(x) = f{g(x)}\n$\\begin{matrix}=\\left( \\frac{x}{\\sqrt{1-x^{2}}} \\right) \\\\ =\\frac{1}{\\sqrt{1-\\left( \\frac{x}{\\sqrt{1-x^{2}}} \\right) ^{2}}} \\\\ =\\frac{1}{\\sqrt{1-\\frac{x^{2}}{1-x^{2}}}} \\\\ =\\frac{1}{\\sqrt{\\frac{1-x^{2}-x^{2}}{1-x^{2}}}} \\\\ =\\frac{1}{\\sqrt{\\frac{1-2x^{2}}{1-x^{2}}}} \\\\ =\\sqrt{\\frac{1-x^{2}}{1-2x^{2}}}(Ans.)\\end{matrix}$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-cq-0042",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$f\\left( x \\right) =-x^{2}$ এবং $g(x)=2\\left| x \\right|$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-08-cq-0042-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সর্বগ্রাহী ফাংশনের সংজ্ঞা লিখ।",
+     "modelAnswer": "f:$A\\to B$ ফাংশনকে সর্বগ্রাহী ফাংশন বলা হবে B যদি সেটের প্রত্যেক উপাদানই A সেটের অন্তত একটি উপাদানের সাথে সম্পর্কিত হয়। অর্থাৎ ফাংশন f:$A\\to B$ কে সার্বিক বা সর্বগ্রাহী বলা হবে যদি f(A) = B হয়।"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0042-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "f(x – 3) এবং {g(x) – 3} এর লেখচিত্র অঙ্কন কর।",
+     "modelAnswer": "[[img:data/media/hsc-hm1/x-cq8-image15.png]]দেওয়া আছে, $f\\left( x \\right) =-x^{2}$\n$\\therefore$ $f\\left( x-3 \\right) =-\\left( x-3 \\right) ^{2}$\nনিম্নে $f\\left( x \\right)$ ফাংশন হতে $f\\left( x-3 \\right)$ এর লেখচিত্র অঙ্কন করা হলো:\nএবং $g(x)=2\\left| x \\right|$\n$\\therefore g(x)-3=2\\left| x \\right| -3$\nসুতরাং লেখচিত্র,"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0042-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "fog ফাংশনের ডোমেন ও রেঞ্জ নির্ণয় কর।",
+     "modelAnswer": "[[img:data/media/hsc-hm1/x-cq8-image21.png]]\nদেওয়া আছে, $f\\left( x \\right) =-x^{2}$\n$g(x)=2\\left| x \\right|$\nএখন, fog = f(g(x) )\n= f(2$\\left| x \\right|$)\n= -2(2$\\left| x \\right| )^{2}=-4x^{2}$\n$\\therefore$fog ফাংশনের ডোমেন = $IR$ এবং রেঞ্জ $=(-\\infty ,0)(Ans.)$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-cq-0043",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$f\\left( x \\right) =4-x^{2}$ এবং $g\\left( x \\right) =2\\left| x \\right| +3$ দ্বারা দুইটি ফাংশন সংজ্ঞায়িত করা হলো-",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-08-cq-0043-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "g(x) এর ডোমেন ও রেঞ্জ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $g(x)=2\\left| x \\right| +3$\nx এর যে কোনো বাস্তব মানের জন্য g(x) এর বাস্তব মান পাওয়া যাবে। সুতরাং, g(x) এর ডোমেন সকল বাস্তব সংখার সেট $IR$ (Ans.)\nআবার, $\\left| x \\right|$ কখনো ঋনাত্মক হতে পারে না।\nসুতরাং, g(x), 3 থেকে ছোট হতে পারবে না।\ng(x) এর রেঞ্জ = $\\left\\{ x:x\\in IR;x\\geq 3 \\right\\} .(Ans.)$"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0043-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "gof(x) ও fog(x) নির্ণয় কর এবং x = 2 এর জন্য দেখাও যে, gof $\\neq fog$",
+     "modelAnswer": "gof=g(f(x) )\nএখানে, $f\\left( x \\right) =4-x^{2}$\n$\\begin{matrix}g\\left( x \\right) =2\\left| x \\right| +3 \\\\ \\therefore g\\left( f\\left( x \\right) \\right) =2\\left| 4-x^{2} \\right| +3(Ans.)\\end{matrix}$\nআবার, $fog=f(g(x))$\n$\\therefore f(g(x))=4-(2\\left| x \\right| +3)^{2}$\n$\\begin{matrix}=4-(4x^{2}+12\\left| x \\right| +9)\\left[ \\because \\left| x \\right| ^{2}=x^{2} \\right] \\\\ =4-4x^{2}-12\\left| x \\right| -9 \\\\ =-4x^{2}-12\\left| x \\right| -5.(Ans.)\\end{matrix}$\nx = 2 হলে,\n$\\begin{matrix}gof\\left( 2 \\right) =g(f(2))=2\\left| 4-2^{2} \\right| +3=3 \\\\ fog(2)=f(g(2))=-4.2^{2}-12\\left| 2 \\right| -5=-16-24-5=-45\\end{matrix}$\n$\\therefore gof\\neq fog$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0043-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "f(x) এর স্কেচ করে তা থেকে f(x + 2) এর স্কেচ দেখাও।",
+     "modelAnswer": "$f(x)=4-x^{2}$ এর লেখচিত্র অঙ্কন করতে হবে।\nx এর কিছু বাস্তব মানের জন্য f(x) এর মান নির্ণয় করি।\n<TABLE>{\"head\": [], \"rows\": [[\"x\", \"$\\\\pm 2$\", \"$\\\\pm 1$\", \"$\\\\pm 0.5$\", \"0\"], [\"f(x)\", \"0\", \"3\", \"3.75\", \"4\"]]}\nপ্রাপ্ত মানগুলো ছক কাগজে স্থাপন করে বিন্দু সংযুক্ত করি। তাহলে প্রাপ্ত বক্ররেখাচি নির্ণেয় f(x) ফাংশনের লেখচিত্র।\nএবং f(x + 2) নির্ণয় করতে হবে।\nযদি x + 2 =0 হয় তবে x = - 2\nসুতরাং বক্ররেখার প্রত্যেকটি বিন্দুকে 2 একক বাম দিকে সরালে নতুন যে গ্রাফটি পাওয়া যাবে তাহাই নির্ণেয় f(x-2) এর লেখচিত্র।\n[[img:data/media/hsc-hm1/x-cq8-image45.png]]"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-cq-0044",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$f:IR\\to IR,$ যেখানে $f\\left( x \\right) =x^{2}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-08-cq-0044-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$f^{-1}\\left( a^{2} \\right)$ নির্ণয় করো।",
+     "modelAnswer": "দেওয়া আছে, $f\\left( x \\right) =x^{2}$\nধরি, $y=x^{2}$\nবা, $x=\\sqrt{y}$\nবা, $f^{-1}\\left( y \\right) =\\sqrt{y}$\nবা, $f^{-1}\\left( x \\right) =\\sqrt{x}$\n$\\therefore f^{-1}(a^{2})=\\sqrt{a^{2}}=a(Ans.)$"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0044-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "যদি h(x)=In(sinx) এবং g(x)=In(cosx) হয়, দেখাও যে, $e^{2g\\left( a \\right) }-e^{2h\\left( a \\right) }=e^{g\\left( 2a \\right) }$",
+     "modelAnswer": "দেওয়া আছে, h(x) = In (sin x)\n$\\therefore$ h(a) = In (sin a)\nএবং g(x) = In (cos x)\n$\\therefore$ g(a) = In (cos a)\n$\\therefore$ g(2a)= In (cos 2a)\nএখন, $e^{2g\\left( a \\right) }-e^{2h\\left( a \\right) }=e^{2In\\left( cosa \\right) }-e^{2In\\left( sina \\right) }$\n$\\begin{matrix}=e^{In\\left( cosa \\right) ^{2}}-e^{In\\left( sina \\right) ^{2}} \\\\ =e^{In\\text{ পড়ং}^{\\text{২}}\\text{ ধ}}\\text{- ব}^{\\text{ওহ ংরহ}^{\\text{২}}\\text{ ধ}}\\ \\\\ =\\text{পড়ং}^{\\text{২}}a-sin^{2}a=cos\\text{ ২ধ} \\\\ \\therefore \\text{ব}^{\\text{২}\\left( \\text{মধ} \\right) }-e^{2h\\left( a \\right) }=cos\\text{ ২ধ........(র)}\\end{matrix}$\nআবার, $e^{g\\left( 2a \\right) }=e^{In\\left( cos2a \\right) }$\n$\\therefore e^{g\\left( 2a \\right) }=cos2a........(ii)$\nএখন (i) ও (ii) নং হতে পাই,\n$\\text{ব}^{\\text{২}\\left( \\text{মধ} \\right) }-e^{2h\\left( a \\right) }=e^{g\\left( 2a \\right) }$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0044-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "f(x) এর গ্রাফ আঁক।",
+     "modelAnswer": "দেওয়া আছে, $f\\left( x \\right) =x^{2}$\nx এর কয়েকটি মানের জন্য f(x) এর অনূরূপ মান নির্ণয় করি।\n<TABLE>{\"head\": [], \"rows\": [[\"x\", \"-2\", \"-1\", \"0\", \"1\", \"2\"], [\"f(x)\", \"4\", \"1\", \"0\", \"1\", \"4\"]]}\n[[img:data/media/hsc-hm1/x-cq8-image64.png]]\nবিন্দুগুলো ছক কাগজে স্থাপন করে এর গ্রাফ নিচে আঁকা হলো:\nস্কেল: x ও y অক্ষ বরাবর প্রতি 5 বর্গ = ২ একক\nপ্র্যাকটিস অংশঃ সৃজনশীল রচনামূলক প্রশ্নঃ"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-cq-0045",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$A\\,=\\,\\left[ \\begin{matrix}1 & 2 & -2 \\\\ 2 & 5 & -4 \\\\ 3 & 7 & -5\\end{matrix} \\right] ,\\,\\,B\\,=\\,\\left[ \\begin{matrix}1 \\\\ 3 \\\\ 5\\end{matrix} \\right] ,\\,X\\,=\\,\\,\\left[ \\begin{matrix}X \\\\ Y \\\\ Z\\end{matrix} \\right]$এবং $f(x)\\,=\\,Inx.$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-08-cq-0045-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$P\\,=\\,\\left[ \\begin{matrix}1 & 2 \\\\ 4 & -3\\end{matrix} \\right] ,\\,Q\\,=\\left[ \\begin{matrix}2 & 0 \\\\ 1 & 2\\end{matrix} \\right]$হলে ($PQ)^{T}$",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-08-cq-0045-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "নির্ণায়কের সাহায্যে AX = B থেকে প্রাপ্ত সমীকরণ জোটের সমাধান নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-08-cq-0045-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "g(x) = cos (f(x) হলে দেখাও যে, g(x)g(y) –$\\left[ g\\frac{x}{y}\\,+g(xy) \\right] \\,=0.$",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-cq-0046",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$A\\,=\\,\\left[ \\begin{matrix}x & y & ax\\,+\\,by \\\\ y & z & ay\\,+bz \\\\ ax\\,+by\\, & ay\\,+bz & 0\\end{matrix} \\right]$ একটি নির্ণায়ক এবং $f(x)\\,=\\,In(sinx)$ ও (x) = In (cos x) দুটি function.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-08-cq-0046-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, A = ($a^{2}$x +2aby + $b^{2}$z) ($y^{2}$ – zx).",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-08-cq-0046-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $e^{2(a)}$ – $e^{2f(a)}$= $e^{(2a)}$",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-08-cq-0046-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে উল্লেখিথ ইংরেজী শব্দটির কর্ণগুলি থেকে প্রতিবার ৪টি করে বর্ণ নিয়ে কতগুলি শব্দ গঠন করা যায়?",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-cq-0047",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "g(x) = f(x) = $\\sqrt{x}+1$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-08-cq-0047-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সার্বিক ফাংশন বলতে কী বোঝ?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-08-cq-0047-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে উল্লেখিত g ফাংশনের ডোমেন ও রেঞ্জ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-08-cq-0047-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f^{-1}$এর লেখচিত্র অঙ্কন কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0101",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$f(x)$= ln x হলে-\ni) $f(e^{m})\\,=m$ ii) ডোম $f=R$\niii) রেঞ্জ $f=R$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0102",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "f : R যেখানে $f(x)$= $\\frac{x+3}{2}$ হলে-\ni) ফাংশনটি এক এক ii) $f^{-1}(x)=2x-3$\niii) f এর রেঞ্জ = R\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "iiও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0103",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $f(x)$= ln x এবং g(x) = $x^{n}$\n$f(x)$এর ডোমেন কোনটি?",
+   "options": {
+    "ক": "[0, )",
+    "খ": "(0, )",
+    "গ": "R",
+    "ঘ": "R–{0}"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0104",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $f(x)$= ln x এবং g(x) = $x^{n}$\n$fog$=?",
+   "options": {
+    "ক": "n ln x",
+    "খ": "n+lnx",
+    "গ": "(ln $x)^{n}$",
+    "ঘ": "nx"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0105",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$gof$=?",
+   "options": {
+    "ক": "n ln x",
+    "খ": "(ln $x)^{n}$",
+    "গ": "$e^{n}$ ln x",
+    "ঘ": "ln"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0106",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "y = $x^{2}$ ফাংশনের লেখচিত্র কী রূপ?",
+   "options": {
+    "ক": "বৃত্ত",
+    "খ": "পরাবৃত্ত",
+    "গ": "অধিবৃত্ত",
+    "ঘ": "উপবৃত্ত"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0107",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "y = $\\sqrt{x}$\n[[img:data/media/hsc-hm1/x-mcq8-image14.png]]",
+   "options": {
+    "ক": "ক নং লেখচিত্র",
+    "খ": "খ নং লেখচিত্র",
+    "গ": "গ নং লেখচিত্র",
+    "ঘ": "ঘ নং লেখচিত্র"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0108",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনটি ফাংশনের সমীকরণ?",
+   "options": {
+    "ক": "x = $y^{2}$",
+    "খ": "$x^{2}$ = y",
+    "গ": "$x^{2}$ = $y^{2}$ =1",
+    "ঘ": "$x^{2}$ = $y^{2}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0109",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "y = $e^{x}$ ফাংশনের লেখচিত্র কোনটি?\n[[img:data/media/hsc-hm1/x-mcq8-image15.png]]",
+   "options": {
+    "ক": "ক নং লেখচিত্র",
+    "খ": "খ নং লেখচিত্র",
+    "গ": "গ নং লেখচিত্র",
+    "ঘ": "ঘ নং লেখচিত্র"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0110",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$f(x)$=2 sinx ফাংশন হতে নিচের উত্তরগুলো লক্ষ্য কর:\ni) $R_{f}$ = [–2, 2] ii) Dr = R\niii) পর্যায়কাল 4\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0111",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: ডানের চিত্রটি y = f(x) ফাংশনের য়ার সর্বনিম্ন বিন্দু P(4, 2) এবং y অক্ষের ছেদ বিন্দু (0,3)।\n[[img:data/media/hsc-hm1/x-mcq8-image17.png]]\ny = f(x+4) রূপান্তরিত ফাংশনের সর্বনিম্ন বিন্দু কোনটি?",
+   "options": {
+    "ক": "(8, 2)",
+    "খ": "(4, 6)",
+    "গ": "(0, 2)",
+    "ঘ": "(4, –2)"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0112",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: ডানের চিত্রটি y = f(x) ফাংশনের য়ার সর্বনিম্ন বিন্দু P(4, 2) এবং y অক্ষের ছেদ বিন্দু (0,3)।\n[[img:data/media/hsc-hm1/x-mcq8-image17.png]]\ny = f(x) –2 রূপান্তরিত ফাংশনের y অক্ষের ছেদবিন্দু কোনটি?",
+   "options": {
+    "ক": "(0,5)",
+    "খ": "(0,1)",
+    "গ": "(0,2)",
+    "ঘ": "(0,–2)"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0113",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "y = 2f(x) রূপান্তরিত ফাংশনের সর্বনিম্ন বিন্দু কোনটি?",
+   "options": {
+    "ক": "(8, 4)",
+    "খ": "(4, 4)",
+    "গ": "(8, 2)",
+    "ঘ": "(2, 1)"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0114",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "[[img:data/media/hsc-hm1/x-mcq8-image18.png]]\nউপরের লেখচিত্রের ফাংশন কোনটি?",
+   "options": {
+    "ক": "$y=\\left| x-2 \\right|$",
+    "খ": "$y=\\left| x+2 \\right|$",
+    "গ": "$y=\\left| x \\right| +3$",
+    "ঘ": "$y=\\left| x \\right| -3$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0115",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "y=$x^{2}$+2 এর লেখচিত্র কোনটি?\n[[img:data/media/hsc-hm1/x-mcq8-image23.png]][[img:data/media/hsc-hm1/x-mcq8-image24.png]]",
+   "options": {
+    "ক": "ক নং লেখচিত্র",
+    "খ": "খ নং লেখচিত্র",
+    "গ": "গ নং লেখচিত্র",
+    "ঘ": "ঘ নং লেখচিত্র"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0116",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "y = $e^{x}$\ni) y = $e^{x+2}$ এর লেখচিত্র (0,1) বিন্দু দিয়ে যাবে।\nii) y = $e^{x}$–2 এর রেঞ্জ হবে (–2,)।\niii) y = $e^{x}$+2 এর লেখচিত্র (0,3) বিন্দু দিয়ে যাবে।\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-mcq-0117",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: [[img:data/media/hsc-hm1/x-mcq8-image25.png]]\nউপরের লেখচিত্রটির সমীকরণ কোনটি?",
+   "options": {
+    "ক": "y = sinx",
+    "খ": "y = – sinx",
+    "গ": "y = cox",
+    "ঘ": "y = – cox"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

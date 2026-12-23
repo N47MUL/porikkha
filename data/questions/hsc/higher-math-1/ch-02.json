@@ -3824,6 +3824,907 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-hm1-02-cq-0029",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "১. $a=\\hat{i}-\\hat{j}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-02-cq-0029-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\left| pa+b \\right|$ নির্ণয় কর যেখানে p একটি ধ্রুবক।",
+     "modelAnswer": "$a=\\hat{i}-\\hat{j}$\n$\\therefore p$ $a+b=p\\left( \\hat{i} \\right) +\\hat{k}$\n= $p\\hat{i}-p\\hat{j}$\n=$(p+3)\\hat{i}-(p+5)\\hat{j}$\n$\\therefore \\left| pa+b \\right| =\\sqrt{\\left( p+3 \\right) ^{2}+\\{-(p+5)\\}^{2}+(p+2)^{2}}$\n$\\begin{matrix}=\\sqrt{p^{2}+6p+9+p^{2}+10p+25+p^{2}+4p+4} \\\\ =\\sqrt{3p^{2}+20p+38}(Ans)\\end{matrix}$"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0029-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "a এবং b ভেক্টর দুইটি লম্ব একক ভেক্টর নির্ণয় কর।",
+     "modelAnswer": "$a=\\hat{i}-\\hat{j}$\n$a\\times b=\\left| \\begin{matrix}\\hat{i} \\\\ \\\\ \\end{matrix}\\hat{j} \\right| 1-113-52$\n$\\left| a\\times b \\right| =\\sqrt{3^{2}+1^{2}+(-2)^{2}}=\\sqrt{9+1+4}=\\sqrt{14}$\na b ভেক্টর দুইটি লম্ব একক ভেক্টর\n$=\\frac{a\\times b}{\\left| a\\times b \\right| }=\\frac{3\\hat{i}}{}-2\\hat{k}\\sqrt{14}$"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0029-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "b ভেক্টর বরাবর a ভেক্টরের উপাংশ নির্ণয় কর।",
+     "modelAnswer": "$a=\\hat{i}-\\hat{j}$\nb ভেক্টর বরাবর a ভেক্টরের উপাংশ $=\\left| a \\right| cos\\theta b=\\frac{a.b}{\\left| b \\right| }\\hat{b}$\n$a.b=(\\hat{i}+\\hat{k}$\n$\\therefore b$ভেক্টর বরাবর a ভেক্টরের উপাংশ $\\frac{10}{\\sqrt{38}}.\\frac{3\\hat{i}}{}+2\\hat{k}$\n$\\frac{10}{38}\\left( 3\\hat{i} \\right) +2\\hat{k}()$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-cq-0030",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$A=3\\hat{i}+2\\hat{j}$ এবং $B=-\\hat{i}+\\hat{j}$ হলে,",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-02-cq-0030-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "A এবং B এর অন্তর্ভুক্ত কোণ নির্ণয় কর।",
+     "modelAnswer": "ধরি, A ও B ভেক্টরদ্বয়ের অন্তর্ভুক্ত কোণ $\\theta$ .\nআমরা জানি,\nA.B =$\\left| A \\right| \\left| B \\right| cos\\theta$\nবা, $(3\\hat{i}+\\hat{j}$\nবা, -3+2+8=$\\sqrt{17}\\sqrt{18}cos\\theta$\nবা, $cos\\theta =\\frac{7}{\\sqrt{17}\\sqrt{18}}$\nবা, $\\theta =cos^{-1}\\left( \\frac{7}{\\sqrt{17}\\sqrt{18}} \\right)$\n$=66.41^{0}(Ans.)$"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0030-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "A এবং B এর লব্ধি ভেক্টরের সমান্তরাল একক ভেক্টর নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $A=3\\hat{i}+2\\hat{j}$ এবং $B=-\\hat{i}+\\hat{j}$\nতাহলে, লব্ধি ভেক্টর = A+B=$A=3\\hat{i}+2\\hat{j}$ $-\\hat{i}+\\hat{j}$\n= (3-1)$\\hat{i}$+(2+1)$\\hat{j}$+(- 2 – 4)$\\hat{k}$\n= 2$\\hat{i}+3\\hat{j}$\nলব্ধি ভেক্টরের মান, $\\left| A+B \\right| =\\sqrt{4+9+36}=\\sqrt{49}=7$\nসুতরাং, একক ভেক্টর =$\\frac{2\\hat{i}}{}-6\\hat{k}$"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0030-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "A ভেক্টরের ওপর B এর অভিক্ষেপ কত?",
+     "modelAnswer": "A ভেক্টরের উপর B এর অভিক্ষেপ,\nB cos$\\theta =\\frac{A.B}{\\left| A \\right| }$\n$=\\frac{\\left( 3\\hat{i} \\right) -2\\hat{k}}{}()()$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-cq-0031",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\underline{a}=3\\hat{i}+2\\hat{j}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-02-cq-0031-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\underline{a}$ ও $\\underline{b}$ ভেক্টর দুটি পরস্পর লম্ব কিনা যাচাই করো।",
+     "modelAnswer": "দেওয়া আছে,\n$a=3\\hat{i}-6\\hat{k}$\nযেহেতু, $\\underline{a}.\\underline{b}\\neq 0,$ সেহেতু এরা পরস্পর লম্ব নয়।\nখ. $a\\times b=\\left( 3\\hat{i} \\right) -6\\hat{k}()$\nএখন, $\\begin{matrix}\\left| \\underline{a}\\times \\underline{b} \\right| =\\sqrt{\\left( -44 \\right) ^{2}+\\left( -22 \\right) ^{2}} \\\\ =\\pm 22\\sqrt{5}\\end{matrix}$\n$\\frac{a\\times b}{\\left| \\underline{a}\\times \\underline{b} \\right| }=\\pm \\frac{-44\\hat{i}}{}22\\sqrt{5}$\nইহা $\\underline{a}$ ও $\\underline{b}$ ভেক্টর দুটি দ্বারা গঠিত সমতলের উপর লম্ব একক ভেক্টর। (Ans.)"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0031-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\underline{a}$ ও $\\underline{b}$ভেক্টর দুটি দ্বারা গঠিত সমতলের উপর লম্ব একক ভেক্টর নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-02-cq-0031-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\underline{a}$,$\\underline{b}$, $c,$একটি ত্রিভুজের শীর্ষ বিন্দুর অবস্থান ভেক্টর হলে, ত্রিভুজটির ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "মনে করি, ত্রিভুজটির A,B,C বিন্দুর অবস্থান ভেক্টর $\\overrightarrow{a},\\overrightarrow{b},\\overrightarrow{c}$\nএখানে,\n$\\overrightarrow{a}$= $3\\hat{i}+2\\hat{j}$\n$\\overrightarrow{b}$=$2\\hat{i}-6\\hat{j}$\n$\\overrightarrow{c}$=3$\\hat{i}+3\\hat{j}$\n$\\therefore AB$ বাহু নির্দেশক ভেক্টর $\\overrightarrow{AB}=\\overrightarrow{b}-\\overrightarrow{a}$\n= $\\left( 2\\hat{i} \\right) -4\\hat{k}$ - $\\left( 3\\hat{i} \\right) -6\\hat{k}$\n$=-\\hat{i}-8\\hat{j}$\nএবং AC বাহু নির্দেশক ভেক্টর $\\overrightarrow{AC}=$ $\\overrightarrow{b}-\\overrightarrow{c}$\n= (3$\\hat{i}+3\\hat{j}$) - $\\left( 3\\hat{i} \\right) -6\\hat{k}$\n= $\\hat{j}+2\\hat{k}$\nএখন,\n$\\Delta ABC$ এর ক্ষেত্রফল $=\\frac{1}{2}\\left| \\overrightarrow{AB}\\times \\overrightarrow{AC} \\right|$\n$\\overrightarrow{AB}\\times \\overrightarrow{AC}=\\left| \\begin{matrix}\\hat{i} \\\\ \\\\ \\end{matrix}\\hat{j} \\right| -1-82012$\n$=\\sqrt{324+4+1}=\\sqrt{329}$\n$\\therefore$ত্রিভুজটির ক্ষেত্রফল $\\frac{1}{2}\\times \\sqrt{329}$ বর্গ একক\n=$\\frac{1}{2}\\times \\sqrt{329}$\n= 9.069 বর্গ একক (প্রায়) (Ans.)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-cq-0032",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\overline{A}=2\\hat{i}-3\\hat{j}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-02-cq-0032-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "P(4, 3, 1), Q(2, - 1, -2) এ সংযোগ রেখাকে R বিন্দু 3 : 4 অনুপাতে বিভক্ত করলে $\\overline{O}\\overline{R}$ নির্ণয় কর।",
+     "modelAnswer": "মনে করি, R বিন্দুর স্থানাঙ্ক (x, y, z)\n[[img:data/media/hsc-hm1/x-cq2-image77.png]]$\\begin{matrix}\\therefore x=\\frac{6+16}{3+4}=\\frac{22}{7} \\\\ y=\\frac{-3-12}{3+4}=\\frac{15}{7} \\\\ z=\\frac{-6+4}{3+4}=-\\frac{2}{7} \\\\ \\therefore \\overrightarrow{OR}=\\frac{22}{7}\\hat{i}\\end{matrix}-\\frac{2}{7}\\hat{k}$"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0032-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\overline{A}+\\overline{B}$ এবং $\\overline{A}-2\\overline{B}$ এর মধ্যবর্তী কোণ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে,\n$\\overrightarrow{A}=2\\hat{i}-3\\hat{j}$\nএবং $\\overrightarrow{B}=3\\hat{j}+4\\hat{k}$\nএখানে $\\overrightarrow{A}+\\overrightarrow{B}=2\\hat{i}-3\\hat{j}$\nএবং $\\overrightarrow{A}-2\\overrightarrow{B}=2\\hat{i}-3\\hat{j}$\n$=2\\hat{i}-4\\hat{k}$\nমনেকরি, $\\overrightarrow{A}+\\overrightarrow{B},\\overrightarrow{A}-2\\overrightarrow{B}$ এর মধ্যবর্তী কোণ $\\theta$\n$\\begin{matrix}\\therefore cos\\theta =\\frac{\\left( \\overrightarrow{A}+\\overrightarrow{B} \\right) .\\left( \\overrightarrow{A}-2\\overrightarrow{B} \\right) }{\\left| \\overrightarrow{A}+\\overrightarrow{B} \\right| \\left| \\overrightarrow{A}-2\\overrightarrow{B} \\right| } \\\\ =\\frac{2\\hat{i}}{}()\\end{matrix}\\sqrt{2^{2}.}\\sqrt{2^{2}+\\left( -9 \\right) ^{2}+\\left( -12 \\right) ^{2}}$"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0032-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\overline{A,}\\overline{B}$ ভেক্টর কোন ত্রিভুজের সন্নিহিত বাহু হলে ত্রিভুজটির ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "আমরা জানি, $\\overrightarrow{A},\\overrightarrow{B}$ দ্বারা কোন ত্রিভুজের দুটি সন্নিহিত বাহু হলে উক্ত ত্রিভুজের ক্ষেত্রফল $=\\frac{1}{2}\\left| \\overrightarrow{A}\\times \\overrightarrow{B} \\right|$\nএখন, $\\overrightarrow{A}\\times \\overrightarrow{B}=\\left| \\begin{matrix}\\hat{i} \\\\ \\\\ \\end{matrix}\\hat{j} \\right| 2-3-4034$\n$=\\hat{i}\\left( 0-8 \\right) +\\hat{k}$\n$\\begin{matrix}\\therefore \\left| \\overrightarrow{A}\\times \\overrightarrow{B} \\right| =\\sqrt{\\left( -8 \\right) ^{2}+6^{2}} \\\\ =\\sqrt{64+36} \\\\ =\\sqrt{100}=10\\end{matrix}$\n$\\therefore$নির্ণেয় ত্রিভুজের ক্ষেত্রফল $=\\frac{1}{2}\\left| \\overrightarrow{A}\\times \\overrightarrow{B} \\right|$\n$=\\frac{1}{2}\\times 10$\n$=5$ বর্গ একক (Ans.)\nপ্র্যাকটিস অংশ: সৃজনশীল প্রশ্নঃ"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-cq-0033",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$ $ $A=x\\hat{i}+y\\hat{j}$\nএবং $C=\\left[ \\begin{matrix}x-2y \\\\ y \\\\ y-1\\end{matrix} \\right. \\,\\,\\,\\,\\begin{matrix}z-y \\\\ -z \\\\ z-2\\end{matrix}\\,\\,\\,\\left. \\begin{matrix}y \\\\ z-y-1 \\\\ x-3\\end{matrix} \\right]$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-02-cq-0033-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "D =$\\left[ \\begin{matrix}3 & 2 \\\\ 1 & 4\\end{matrix} \\right]$ হলে $D^{2}$ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-02-cq-0033-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\left[ \\begin{matrix}x-1 & 3 \\\\ z & y+1\\end{matrix} \\right] =\\left[ \\begin{matrix}2 & 3 \\\\ 2-z & 5-y\\end{matrix} \\right]$ হলে দেখাও যে, A ও B ভেক্টরদ্বয় পরস্পর লম্ব।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-02-cq-0033-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "x = 4, y = 2, z = 3 হলে $C^{-1}$ নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-cq-0034",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$A=2\\hat{i}-3\\hat{j}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-02-cq-0034-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\left| 2\\overrightarrow{A}-3\\overrightarrow{B} \\right|$ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-02-cq-0034-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\overrightarrow{A}$ বরাবর $\\overrightarrow{B}$ এর উপাংশ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-02-cq-0034-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ভেক্টর পদ্ধতিতে প্রমাণ কর যে, ত্রিভুজের মধ্যমাত্রয় সমবিন্দু।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-cq-0035",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "২i + j + k এবং i – yj + 2k দুইটি ভেক্টর রাশি।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-02-cq-0035-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "y এর মান কত হলে ভেক্টরদ্বয় পরস্পর লম্ব হবে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-02-cq-0035-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উভয় ভেক্টরের সাথে লম্ব একক ভেক্টর নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-02-cq-0035-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রথম ভেক্টরের সাথে অক্ষত্রয়ের উৎপন্ন কোণ সমূহ নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-cq-0036",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$a=\\hat{i}+\\hat{j}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-02-cq-0036-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "a বিন্দুগামী এবং b ভেক্টরের সমান্তরাল সরলরেখার ভেক্টর সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-02-cq-0036-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "a ও b এর মধ্যবর্তী কোণের সাইনের মান নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-02-cq-0036-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "একটি একক ভেক্টর নির্ণয় কর যা a ও b এর সাথে সমতলীয় এবং এর উপর লম্ব।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0101",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যে ভেক্টরের নির্দিষ্ট কোন দিক নেই তাকে কী ভেক্টর বলা হয়?",
+   "options": {
+    "ক": "একক ভেক্টর",
+    "খ": "শূন্য ভেক্টর",
+    "গ": "সমান ভেক্টর",
+    "ঘ": "বিপরীত ভেক্টর"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0102",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি ভেক্টর রাশি?",
+   "options": {
+    "ক": "কাজ",
+    "খ": "ওজন",
+    "গ": "ভর",
+    "ঘ": "তাপমাত্রা"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0103",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$a$ এবং $-a$ এর জন্য কোনটি সত্য?",
+   "options": {
+    "ক": "সমান ভেক্টর",
+    "খ": "একক ভেক্টর",
+    "গ": "বিপরীত ভেক্টর",
+    "ঘ": "শূন্য ভেক্টর"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0104",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ভেক্টরের যোগের জন্য কোন বিধি প্রযোজ্য হয়?",
+   "options": {
+    "ক": "সংযোগ বিধি",
+    "খ": "বণ্টন বিধি",
+    "গ": "বিপরীত ভেক্টর",
+    "ঘ": "শূন্য ভেক্টর"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0105",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$i-j+4k$ভেক্টরটির মান কোনটি?",
+   "options": {
+    "ক": "$18$",
+    "খ": "$9$",
+    "গ": "$3\\sqrt{2}$",
+    "ঘ": "কোনটিই নয়"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0106",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$a$ এবং $b$ ভেক্টরদ্বয় সমান্তরাল হওয়ার শর্ত কোনটি?",
+   "options": {
+    "ক": "$a\\times b=0$",
+    "খ": "$a.b=0$",
+    "গ": "$a.b=1$",
+    "ঘ": "$a\\times b=i$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0107",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ভেক্টর রাশির ভেক্টর গুণজ একটি",
+   "options": {
+    "ক": "স্কেলার",
+    "খ": "ভেক্টর",
+    "গ": "স্কেলার এবং ভেক্টর উভয়",
+    "ঘ": "কোনটিই নয়"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0108",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$a$ এবং $b$ ভেক্টরদ্বয় লম্ব হবে যদি?",
+   "options": {
+    "ক": "$a.b=0$",
+    "খ": "$a.b=1$",
+    "গ": "$a\\times b=0$",
+    "ঘ": "$a\\times b=i$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0109",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$a\\times b=b\\times a$হবে যদি",
+   "options": {
+    "ক": "$-a=b$ হয়",
+    "খ": "$a=-b$ হয়",
+    "গ": "$a=b$ হয়",
+    "ঘ": "কোনোটিই নয়"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0110",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\lambda$ এর কোন মানের জন্য $2i+\\lambda j-k$ এবং $i-2j-3k$ ভেক্টর দুইটি পরস্পর লম্ব হবে?",
+   "options": {
+    "ক": "$\\frac{1}{2}$",
+    "খ": "$\\frac{3}{4}$",
+    "গ": "$\\frac{5}{2}$",
+    "ঘ": "$1$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0111",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$3i+2j-k$ এবং $6i+aj-2k$ ভেক্টর দুইটি সমান্তরাল হলে $a$ এর মান কত?",
+   "options": {
+    "ক": "$2$",
+    "খ": "$4$",
+    "গ": "$-4$",
+    "ঘ": "$6$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0112",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$P.Q=4\\sqrt{3}$ এবং $\\left| P\\times Q \\right|$ হলে, $Ρ$ ও $Q$ ভেক্টর দুইটি মধ্যবর্তী কোণ কত?",
+   "options": {
+    "ক": "$30^{ο}$",
+    "খ": "$60^{ο}$",
+    "গ": "$120^{ο}$",
+    "ঘ": "$150^{ο}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0113",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$B=6i-3j+2k$ ভেক্টরের উপর $A=2i+2j+k$ ভেক্টরের অভিক্ষেপ:",
+   "options": {
+    "ক": "$\\frac{5}{7}$",
+    "খ": "$\\frac{7}{8}$",
+    "গ": "$\\frac{8}{7}$",
+    "ঘ": "$\\frac{6}{7}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0114",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$2i+j-k,$ $3i-2j+4k$ এবং $i-3j+ak$তিনটি ভেক্টর সমতলীয় হলে $a$ এর মান কত?",
+   "options": {
+    "ক": "$2$",
+    "খ": "$3$",
+    "গ": "$-4$",
+    "ঘ": "$5$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0115",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দেওয়া আছে,\ni) একই দিকে ক্রিয়ারত দুই ভেক্টরের মান সমান হলে তাদেরকে সমান ভেক্টর বলে।\nii) সে সকল ভৌত রাশির মান ও দিক নেই, তাদেরকে স্কেলার রাশি বলে।\niii) কোনো ত্রিভুজের তিনটি বাহু দ্বারা একই ক্রমে তিনটি ভেক্টরকে মানে ও দিকে সূচিত করলে তাদের লব্ধি হবে শূন্য\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii, ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0116",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দেওয়া আছে,\ni) $Α$ এর মান $\\left| Α \\right|$\nii) যে ভেক্টর রাশির মান শূন্য ও নির্দিষ্ট কোন দিক নেই তাকে শূন্য ভেক্টর বলে।\niii) $OAB$ ত্রিভুজে $\\overline{O}\\overline{A}$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "ii",
+    "খ": "i ও ii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii, ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0117",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দেওয়া আছে,\ni) একটি ত্রিভুজের যেকোনো দুইটি বাহু দ্বারা ক্রমে সূচিত দুইটি ভেক্টর-এর লব্ধি ঐ ত্রিভুজের তৃতীয় বাহু দ্বারা বিপরীতক্রমে সূচিত হবে।\nii) $Α$ ভেক্টরের একক ভেক্টর $\\hat{a}=\\frac{A}{\\left| A \\right| }$\niii) ভেক্টরে যোজন যোগ বিধি মানে\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "ii",
+    "খ": "i ও ii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii, ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0118",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$Α$ ও $Β$ দুইটি বিন্দুর স্থানাঙ্ক যথাক্রমে $\\left( 3,5 \\right)$ ও $\\left( 8,10 \\right)$ উপরের তথ্যের ভিত্তিতে (i-iii) নং প্রশ্নের উত্তর দাওঃ",
+   "options": {
+    "ক": "$5\\hat{j}+3\\hat{j}$",
+    "খ": "$2\\hat{i}+8\\hat{k}$",
+    "গ": "$5\\hat{i}-3\\hat{j}$",
+    "ঘ": "$3\\hat{i}-5\\hat{j}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0119",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$2\\hat{i}+\\lambda \\hat{j}$ এবং $\\hat{i}-2\\hat{j}$ ভেক্টরদ্বয় পরস্পর লম্ব হলে $\\lambda$ এর মান কত?",
+   "options": {
+    "ক": "$\\frac{5}{9}$",
+    "খ": "$\\frac{5}{2}$",
+    "গ": "$\\frac{9}{2}$",
+    "ঘ": "$\\frac{11}{2}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0120",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "i) $Α$ ও $Β$ ভেক্টর রাশিদ্বয়ের অন্তর্গত কোন $\\theta$ হলে $Α.Β=ΑΒ$ $cos\\theta$\nii) $Α$ ও $Β$ ভেক্টর রাশিদ্বয়ের অন্তর্গত কোন $\\theta$ হলে $Α\\times Β=ΑΒ$ $cos\\theta η$\n($η$ একক রাশি, $Α$ ও $Β$ তলে লম্ব)\niii) দুইটি ভেক্টর লম্ব হওয়ার শর্ত $a\\times b=0$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i",
+    "খ": "ii ও ii",
+    "গ": "i ও ii",
+    "ঘ": "i, ii, ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-mcq-0121",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "i) দুইটি ভেক্টর $Α$ ও $Β$ এর জন্য $Α\\times Β=Β\\times Α.$\nii) $a$ ভেক্টর বরাবর $b$ ভেক্টরের উপাংশ $\\left( a.b \\right) .\\hat{b}=\\frac{a.b}{\\left| b \\right| }b$\niii) $a$ ভেক্টরের উপরে $b$ ভেক্টরের অভিক্ষেপ $bcos\\theta =\\frac{a.b}{\\left| a \\right| }$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii, ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

@@ -4379,6 +4379,894 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-hm1-05-cq-0040",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$A^{-1}=\\left[ \\begin{matrix}1 & 3 & 2 \\\\ -3 & -3 & -1 \\\\ 2 & 1 & 0\\end{matrix} \\right] ,P=\\left[ \\begin{matrix}6 & -2 & 1\\end{matrix} \\right] ,X=\\left[ \\begin{matrix}x \\\\ y \\\\ z\\end{matrix} \\right]$ ৩টি ম্যাট্রিক্স",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-05-cq-0040-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "‘CALCULUS ’ শ্বদটির বর্ণগুলি হতে সবগুলি বর্ণ একত্রে নিয়ে কত প্রকারে সাজানো যায় তা বের কর। এদের মধ্যে কতগুলিতে প্রথম ও শেষ অক্ষর U থাকে?",
+     "modelAnswer": "Calculus শব্দটিতে মোট ৪টি বর্ণ আছে যার মধ্যে ২টি c, ২টি l এবং ২টি u বাকিগুলো ভিন্ন।\nসবগুলো নিয়ে সাজানো যায় $=\\frac{8!}{2!2!2!}=5040(Ans.)$\nআবার,\n১ম ও শেষ অক্ষর u রেখে অবশিষ্ট ৬টি সাজানো যায় $\\frac{6!}{2!2!}$ প্রকার।\n$=180(Ans.)$"
+    },
+    {
+     "id": "hsc-hm1-05-cq-0040-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ম্যাট্রিক্স A নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $A^{-1}=\\left[ \\begin{matrix}1 & 3 & 2 \\\\ -3 & -3 & -1 \\\\ 2 & 1 & 0\\end{matrix} \\right]$\nএখন, det(A${}^{-1})=A^{-1}=\\left[ \\begin{matrix}1 & 3 & 2 \\\\ -3 & -3 & -1 \\\\ 2 & 1 & 0\\end{matrix} \\right]$\n$\\begin{matrix}=1(0+1)-3(0+2)+2(-3+6) \\\\ =1-6+6=1\\end{matrix}$\n$A^{-1}$ ম্যাট্রিক্সের সহগুণক যথাক্রমে\n$\\begin{matrix}A_{11}=\\left( 0+1 \\right) =1;A_{12}=-\\left( 0+2 \\right) =-2;A_{13}=-3+6=3 \\\\ A_{21}=-\\left( 0-2 \\right) =2;A_{22}=\\left( 0-4 \\right) =-4;A_{23}=-\\left( 1-6 \\right) =5 \\\\ A_{31}=\\left( -3+6 \\right) =3;A_{32}=-\\left( -1+6 \\right) =-5;A_{33}=-3+9=6\\end{matrix}$\n$\\begin{matrix}\\therefore adj\\left( A^{-1} \\right) =\\left[ \\begin{matrix}1 & -2 & 3 \\\\ 2 & -4 & 5 \\\\ 3 & -5 & 6\\end{matrix} \\right] ^{T}=\\left[ \\begin{matrix}1 & 2 & 3 \\\\ -2 & -4 & -5 \\\\ 3 & 5 & 6\\end{matrix} \\right] \\\\ \\therefore A=\\frac{1}{det\\left( A^{-1} \\right) }adj\\left( A^{-1} \\right) =\\left[ \\begin{matrix}1 & 2 & 3 \\\\ -2 & -4 & -5 \\\\ 3 & 5 & 6\\end{matrix} \\right] (Ans.)\\end{matrix}$"
+    },
+    {
+     "id": "hsc-hm1-05-cq-0040-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$A^{-1}X=P^{T}$ হতে গঠিত সমীকরণ জোটকে ক্রেমারের নিয়মে সমাধান কর।",
+     "modelAnswer": "$A^{-1}$X=P${}^{T}$\nবা, $ $ $\\left[ \\begin{matrix}1 & 3 & 2 \\\\ -3 & -3 & -1 \\\\ 2 & 1 & 0\\end{matrix} \\right] \\left[ \\begin{matrix}x \\\\ y \\\\ z\\end{matrix} \\right] =\\left[ \\begin{matrix}6 \\\\ -2 \\\\ 1\\end{matrix} \\right]$\nবা, $\\left[ \\begin{matrix}x+3y+2z \\\\ -3x-3y-z \\\\ 2x+y+0\\end{matrix} \\right] =\\left[ \\begin{matrix}6 \\\\ -2 \\\\ 1\\end{matrix} \\right]$\n$\\begin{matrix}\\therefore x+3y+2z=6 \\\\ -3x-3y-z=-2 \\\\ 2x+y=1\\end{matrix}$\nএখানে, $D\\ =\\ \\left| \\begin{matrix}1 & 3 & 2 \\\\ -3 & -3 & -1 \\\\ 2 & 1 & 0\\end{matrix} \\right|$ $\\begin{matrix}=1\\left( 0+1 \\right) -3\\left( 0+2 \\right) +2\\left( -3+6 \\right) \\\\ =\\ 1-\\ 6\\ +\\ 6 \\\\ =\\ 1\\end{matrix}$\n$D_{x}=\\left| \\begin{matrix}6 & 3 & 2 \\\\ -2 & -3 & -1 \\\\ \\begin{matrix}1 \\\\ \\end{matrix} & \\begin{matrix}1 \\\\ \\end{matrix} & \\begin{matrix}0 \\\\ \\end{matrix}\\end{matrix} \\right|$ $\\begin{matrix}=6\\left( 0+1 \\right) -3\\left( 0+1 \\right) +2\\left( -2+3 \\right) \\\\ =6-3+2=5\\end{matrix}$\n$D_{y}=\\left[ \\begin{matrix}1 & 6 & 2 \\\\ -3 & -2 & -1 \\\\ 2 & 1 & 0\\end{matrix} \\right]$ $\\begin{matrix}=1\\left( 0+1 \\right) -6\\left( 0+2 \\right) +2\\left( -3+4 \\right) \\\\ =1-12+2=-9\\end{matrix}$\n$D_{z}=\\left| \\begin{matrix}1 & 3 & 6 \\\\ -3 & -3 & -2 \\\\ 2 & 1 & 1\\end{matrix} \\right|$ $\\begin{matrix}=1(-3+2)-3(-3+4)+6(-3+6) \\\\ =-1-3+18=14\\end{matrix}$\n$\\therefore x\\frac{D^{x}}{D}=5;y=\\frac{D_{y}}{}=-9;z=\\frac{D_{z}}{D}=14$\n$\\therefore$ নির্ণেয় সমাধান: $\\left( x,y,z \\right) =(5,-9,14)$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-05-cq-0041",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "গণিতে ব্যবহৃত অঙ্কগুলি 1, 2, 3, 4, 5, 6, 7, 8, 9, 0 এবং PERMUTATION শব্দটির অর্থ বিন্যাস।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-05-cq-0041-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ঢাকা শহরের টেলিফোন নম্বরগুলি 9 অঙ্কের যার প্রথম দুইটি কোড নম্বর 02 হলে গাণিতিক অঙ্ক ব্যবহার করে কতগুলি টেলিফোন সংযোগ দেওয়া যাবে?",
+     "modelAnswer": "মোট অঙ্ক সংখ্যা 10 টি। টেলিফোন নম্বরগুলি 9 অঙ্কনবিশিষ্ট যার প্রথম দুইটি অঙ্ক 0 2 ।\n$\\therefore \\left( 9-2 \\right)$ বা 7 টি খালি ঘর রয়েছে। 10 টি অঙ্ক দ্বারা 7 টি খালিঘর পূরণ করা যাবে 7${}^{10}$ উপায়ে।\nমোট টেলিফোন সংযোগ দেওয়া যাবে\n=7${}^{10}$ = 282475249 টি।"
+    },
+    {
+     "id": "hsc-hm1-05-cq-0041-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রথম পাঁচটি অঙ্ক পাঁচটি সরলরেখার দৈর্ঘ্য সূচিত করলে রেখাগুলি দ্বারা কতগুলি ত্রিভুজ গঠন করা যাবে?",
+     "modelAnswer": "প্রথম পঁাচটি অঙ্ক (1, 2, 3, 4, 5) সরলরেখার দৈর্ঘ্য সূচিত করলে এই 5 টি থেকে 3 টি সরলরেখা নিয়ে ত্রিভুজ ত্রিভুজ গঠন করা যায়।\n${}^{5}C_{3}$ অর্থাৎ 10টি। আমরা জানি, ত্রিভুজের যেকোনো দুই বাহুর সমষ্টি তৃতীয় বাহু অপেক্ষা বৃহত্তর\nফলে (1, 2, 3), (1, 2, 4), (1, 2, 5), (1, 3, 4), (1, 3, 5), (1, 4, 5), (2, 3, 5)\nকম্বিনেশন দ্বারা ত্রিভুজ গঠন করা যায় না।\nনির্ণেয় ত্রিভুজ সংখ্যা। 10-7 = 3 টি (Ans.)"
+    },
+    {
+     "id": "hsc-hm1-05-cq-0041-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "স্বরবর্ণগুলিকে জোড় স্থানে রেখে উদ্দীপকের ইংরেজী শব্দটিকে কতভাবে সাজানো যায়?",
+     "modelAnswer": "PERMUTATION শব্দটিতে মোট 11 টি অক্ষর আছে, যার মধ্যে 5টি স্বরবর্ণ এবং 6 টি ব্যঞ্জনবর্ণ আছে। 1 থেকে 11 এর মধ্যে জোড় স্থান 5 টি এবং বিজোড় স্থান 6টি আছে।\nএখন, 5টি স্বরবর্ণ দ্বারা 5টি জোড় স্থানকে পূরণ করা যাবে 5!উপায়ে।\nআবার, যেহেতু ব্যঞ্জনবর্ণের মধ্যে 2 টি T রয়েছে। সুতরাং 6টি ব্যঞ্জনবর্ণ দ্বারা 6টি বিজোড় স্থানকে পূরণ করা যাবে $\\frac{6!}{2!}$ উপায়ে।\n$\\therefore$ শব্দটিতে মোট বিন্যাস সংখ্যা = 5!$\\times \\frac{6!}{2!}=120\\times \\frac{720}{2}=43200(Ans.)$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-05-cq-0042",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "কোন শিক্ষা প্রতিষ্ঠানে 6 জন বিজ্ঞান ও 4 জন কলা বিভাগের শিক্ষার্থী GEOGRAPHY নেয়নি।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-05-cq-0042-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "${}^{n-c}C_{6}=^{n-a}C_{8}$ হলে, n এর মান নির্ণয় কর।",
+     "modelAnswer": "ক. দেওয়া আছে, ${}^{n-c}C_{6}=^{n-a}C_{8}$\nবা, $\\frac{\\left( n-1 \\right) !}{6!\\left( n-7 \\right) !}=\\frac{\\left( n-1 \\right) !}{8!\\left( n-9 \\right) !}$\nবা, $\\frac{1}{\\left( n-7 \\right) \\left( n-8 \\right) }=\\frac{1}{7\\times 8}$\nবা, 56 = $n^{2}$ - 15n + 56\nবা, n(1 - 15)=0\n$\\therefore n=0,15$\nn = 0 প্রহণযোগ্য নয়।\nঅর্থাৎ n এর মান 15 (Ans.)"
+    },
+    {
+     "id": "hsc-hm1-05-cq-0042-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "অন্তত 2জন বিজ্ঞান ও 2জন কলা বিভাগের শিক্ষার্থীদের নিয়ে 6 জনের কমিটি কত উপায়ে গঠন করা যাবে?",
+     "modelAnswer": "অন্তত 2 জন বিজ্ঞান ও 2জন কলা বিভাগের শিক্ষার্থীদের নিয়ে 6 জনের কমিটি নিম্নরুপে গঠন করা যায়:\nবিজ্ঞান বিভাগকলা বিভাগ\n2 4\n3 3\n4 2\n$\\therefore$ নির্ণেয় উপায় সংখ্যা = ${}^{6}C_{2}\\times ^{4}C_{4}+^{6}C_{3}\\times ^{4}C_{3}+^{6}C_{4}\\times ^{4}C_{2}$\n= $15+80+90=185(Ans.)$"
+    },
+    {
+     "id": "hsc-hm1-05-cq-0042-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "‘GEOGRAPHY’ শদ্বটির স্বরবর্ণগুলিকে একত্রে না রেখে কত প্রকারে বিন্যাস করা যায়।",
+     "modelAnswer": "GEOGRAPHY শব্দটিতে E, O, A এই তিনটি স্বরবর্ণ আছে। আবার বাকি 6 টি ব্যাঞ্জনবর্ণের মধ্যে G আছে 2 বার বিদ্যমান।\n$\\therefore$ স্বরবর্ণগুলিকে একটি বর্ণ বিবেচনা করে মোট বর্ণ হয় 7 টি।\n7 টি বর্ণকে নিজেদের মধ্যে সাজানো যায় $\\frac{7!}{2!}$ উপায় = 2520 উপায়ে\nআবার 3টি স্বরবর্ণকে নিজেদের মধ্যে সাজানো যায়\n= 3! উপায়ে = 6 উপায়ে\n$\\therefore$স্বরবর্ণগুলিকে একত্রে রেখে বিন্যাস করা যায়\n(6$\\times 2520)=15120$ উপায়ে\nএখন GEOGRAPHY শব্দের 9 টি বর্ণকে নিজেদের মধ্যে বিন্যাস করা যায় = $\\frac{9!}{2!}$ উপায়ে = 181440 উপায়ে\n$\\therefore$স্বরবর্ণগুলিকে একত্রে না রেখে বিন্যাস সংখ্যা\n= (181440 - 15120) টি = 166320 টি (Ans.)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-05-cq-0043",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "“MATHEMATICS ” একটি ইংরেজী শব্দ।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-05-cq-0043-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "শব্দটির সবগুলি বর্ণ নিয়ে কতগুলি শব্দ গঠন করা যায়?",
+     "modelAnswer": "“MATHEMATICS ” শব্দটিতে মোট অক্ষর 11 টি যার মধ্যে 2 টি M, 2টি A, 2 টি T, এবং অবশিষ্টগুলো ভিন্ন ভিন্ন।\nসুতরাং, মোট বিন্যাস সংখ্যা =$\\frac{11!}{2!2!2!}=4989600(Ans.)$"
+    },
+    {
+     "id": "hsc-hm1-05-cq-0043-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ করো যে, n সংখ্যক ভিন্ন ভিন্ন বস্তু থেকে r সংখ্যক ও (r – 1) সংখ্যক বস্তু নিয়ে গঠিত সমাবেশ সংখ্যার সমষ্টি, (n + 1) সংখ্যক বস্তু থেকে r সনংখ্যক বস্তু নিয়ে গঠিত সমাবেশ সংখ্যার সমান।",
+     "modelAnswer": "${}^{n}C_{r}+^{n}C_{r-1}=\\frac{n!}{r!\\left( n-r \\right) !}+\\frac{n!}{\\left( r-1 \\right) !\\left( n-r+1 \\right) !}$\n$\\begin{matrix}=\\frac{n!}{r\\left( r-1 \\right) !\\left( n-r \\right) !}+\\frac{n!}{\\left( r-1 \\right) !.\\left( n-r+1 \\right) \\left( n-r \\right) !} \\\\ =\\frac{n!}{\\left( r-1 \\right) !\\left( n-r \\right) !}\\left\\{ \\frac{1}{r}+\\frac{1}{n-r+1} \\right\\} \\\\ =\\frac{n!}{\\left( r-1 \\right) !\\left( n-r \\right) !}\\left\\{ \\frac{n+1}{r\\left( n-r+1 \\right) } \\right\\} \\\\ =\\frac{(n+1)!}{r!\\left( n-r+1 \\right) !} \\\\ =^{n+1}C_{r}\\end{matrix}$"
+    },
+    {
+     "id": "hsc-hm1-05-cq-0043-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রদত্ত শব্দটির বর্ণগুলি হতে 1টি স্বরবর্ণ ও 2টি ব্যঞ্জন বর্ণ নিয়ে কতগুলি বিন্যাস পাওয়া যাবে?",
+     "modelAnswer": "“MATHEMATICS ” শব্দটিতে স্বরবর্ণ 4টি এবং ব্যঞ্জনবর্ণ 7টি।\n$\\therefore$ শব্দটির বর্ণগুলি হতে 1টি স্বরবর্ণ ও 2টি ভিন্ন ব্যঞ্জনবর্ণ নিয়ে বিন্যাস সংখ্যা = ${}^{3}C_{1}\\times ^{5}C_{2}\\times 3!=180$\nএবং 1 টি স্বরবর্ণ ও 2 জোড়া অভিন্ন ব্যঞ্জনবর্ণ থেকে 1 জোড়া নিয়ে বিন্যাস সংখ্যা = ${}^{3}C_{1}\\times ^{2}C_{1}\\times \\frac{3!}{2!}=18$\n$\\therefore$ মোট বিন্যাস = 180 +18 = 198 (Ans.)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-05-mcq-0087",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "“ $ENGINEERENG$” শব্দটি “$E$” গুলি একসঙ্গে রেখে সব অক্ষরগুলি বিন্যাস সংখ্যা-",
+   "options": {
+    "ক": "$25800$",
+    "খ": "$15120$",
+    "গ": "$277200$",
+    "ঘ": "$362880$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-05-mcq-0088",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$PARMANENT$ শব্দটির সব অক্ষরগুলি নিয়ে প্রথমে ও শেষে ‘$Α$’ রেখে যত প্রকারে সাজানো যায় তা হলো-",
+   "options": {
+    "ক": "$360$",
+    "খ": "$2520$",
+    "গ": "$1260$",
+    "ঘ": "$9072$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-05-mcq-0089",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$1,2,4,5,6$ প্রত্যেক সংখ্যায় অঙ্কগুলি (কেবল একবার ব্যবহার করে) নিয়ে $500$ থেকে বৃহত্তর কিন্তু $700$ থেকে ক্ষুদ্রতম কতগুলি সংখ্যা নির্ণয় করা যায়?",
+   "options": {
+    "ক": "$12$",
+    "খ": "$24$",
+    "গ": "$36$",
+    "ঘ": "$48$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-05-mcq-0090",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$3,5,7,8,9$ অঙ্কগুলি থেকে $7000$ এর চেয়ে বৃহত্তম চার অঙ্কবিশিষ্ট কতগুলি সংখ্যা গঠন করা যায়?",
+   "options": {
+    "ক": "$625$",
+    "খ": "$192$",
+    "গ": "$375$",
+    "ঘ": "$64$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-05-mcq-0091",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$10$টি বইয়ের মধ্যে $4$টি বই কত প্রকারে বাছাই করা যায়, যাতে নির্দিষ্ট দুইটি বই সর্বদা বাদ থাকে?",
+   "options": {
+    "ক": "$210$",
+    "খ": "$70$",
+    "গ": "$45$",
+    "ঘ": "$28$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-05-mcq-0092",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$4$ জন বালিকা ও $6$ জন বালকের মধ্যে থেকে $4$ সদস্যবিশিষ্ট কয়টি কমিটি গঠন করা যায় যাতে একজন নির্দিষ্ট বালক সর্বদা অন্তর্ভুক্ত থাকে?",
+   "options": {
+    "ক": "$504$",
+    "খ": "$84$",
+    "গ": "$210$",
+    "ঘ": "$126$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-05-mcq-0093",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "${}^{a}C_{4}+^{n}C_{3}=70$ হলে, $n$ এর মান কত?",
+   "options": {
+    "ক": "$5$",
+    "খ": "$6$",
+    "গ": "$7$",
+    "ঘ": "$4$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-05-mcq-0094",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$6$ জন পুরুষ ও $5$ জন মহিলা থেকে $5$জনের কয়টি কমিটি গঠন করা যায় যাতে প্রত্যেক কমিটিতে কমপক্ষে একজন পুরুষ ও একজন মহিলা অন্তর্ভুক্ত থাকে?",
+   "options": {
+    "ক": "$120$",
+    "খ": "$350$",
+    "গ": "$450$",
+    "ঘ": "$455$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-05-mcq-0095",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "‘$AMERICA$’ শব্দের সব অক্ষগুলি থেকে প্রতিবারে $4$টি অক্ষর নিয়ে কতভাবে সাজানো যায়?",
+   "options": {
+    "ক": "$840$",
+    "খ": "$1270$",
+    "গ": "$480$",
+    "ঘ": "$360$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-05-mcq-0096",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একজন পরীক্ষার্থীকে $12$টি প্রশ্নের মধ্যে $8$টি প্রশ্নের উত্তর হবে। কত প্রকারে সে প্রশ্নগুলি উত্তর করতে পারবে?",
+   "options": {
+    "ক": "$495$",
+    "খ": "${}^{12}Ρ_{8}$",
+    "গ": "$120$",
+    "ঘ": "$148$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-05-mcq-0097",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "i) ${}^{n}C_{r}=\\frac{n!}{\\left( n-r \\right) !r!}$\nii) ${}^{n}C_{r}=^{n}C_{n-r}$\niii) ${}^{n}C_{n}=n$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-05-mcq-0098",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "i) ${}^{n}C_{10}+^{n}C_{7}$ হলে ${}^{20}C_{n}$ এর মান $48$ জন\nii) একজন ভদ্রলোক তার $7$ জন বন্ধুকে $127$ প্রকারে নিমন্ত্রণ করতে পারে।\niii) ${}^{n}C_{r}+{}^{n}C_{r-1}={}^{n+1}C_{r}$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-05-mcq-0099",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একজন পরীক্ষার্থী কত প্রকারে তা হতে $7$টি প্রশ্ন বাছাই করতে পারে?",
+   "options": {
+    "ক": "$972$",
+    "খ": "$792$",
+    "গ": "$279$",
+    "ঘ": "$927$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-05-mcq-0100",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একজন পরীক্ষার্থীকে $12$টি প্রশ্ন থেকে $7$টি প্রশ্নের উত্তর দিতে হবে। তাকে $6$টি থেকে ঠিক $4$টি প্রশ্ন বাছাই করতে হবে। সি কত প্রকারে প্রশ্নগুলি বাছাই করতে পারে?",
+   "options": {
+    "ক": "$75$",
+    "খ": "$300$",
+    "গ": "$45$",
+    "ঘ": "$95$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-05-mcq-0101",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একজন পরীক্ষার্থীকে $12$টি প্রশ্ন থেকে $6$টি প্রশ্নের উত্তর দিতে হবে। তাকে প্রথম $5$টি থেকে $4$টি প্রশ্ন বাছাই করতে হবে। সে কত প্রকারে প্রশ্নগুলি বাছাই করতে পারে?",
+   "options": {
+    "ক": "$150$",
+    "খ": "$148$",
+    "গ": "$105$",
+    "ঘ": "$145$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-05-mcq-0102",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি $Time$শব্দটি বর্ণগুলি পুনবিন্যাস করা হয় তবে কতগুলি বিন্যাস স্বরণ দ্বারা শুরু হবে।",
+   "options": {
+    "ক": "$120$",
+    "খ": "$20$",
+    "গ": "$12$",
+    "ঘ": "$215$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-05-mcq-0103",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$1,3,5,7,9$ অংকগুলি থেকে তিনটি ভিন্ন অঙ্ক নিয়ে $200$ থেকে বৃহত্তম অঙ্কের যে সকল সংখ্যা গঠন করা হয় তাদের সংখ্যা কত?",
+   "options": {
+    "ক": "$24$",
+    "খ": "$48$",
+    "গ": "$60$",
+    "ঘ": "$64$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-05-mcq-0104",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$2,5,7,8,9$ অঙ্কগুলি একা বা একাধিক বার ব্যবহার করা $700$ থেকে বড় চার অঙ্ক বিশিষ্ট কতগুলি সংখ্যা গঠন করা হয়?",
+   "options": {
+    "ক": "$72$",
+    "খ": "$56$",
+    "গ": "$60$",
+    "ঘ": "$375$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-05-mcq-0105",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি টেলিফোন কোম্পানী বাজারে যে মোবাইল ফোন ছাড়ছে তা $9$ অঙ্কের এবং প্রথম তিনটি অঙ্ক $0,1,2$ সর্বোচ্চ কয়টি সংযোগ দেওয়া যাবে?",
+   "options": {
+    "ক": "$10^{9}$",
+    "খ": "$10^{7}$",
+    "গ": "$10^{6}$",
+    "ঘ": "$10^{8}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-05-mcq-0106",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "‘$Calculus$’ শব্দটির সবগুলি অক্ষর (বিদ্যমান ও পুনরাবৃত্তসহ) একত্রে নিয়ে কতভাবে সাজানো যায়, যেন প্রথম ও শেষ অক্ষর সর্বদা $C$ হয়?",
+   "options": {
+    "ক": "$180$",
+    "খ": "$360$",
+    "গ": "$720$",
+    "ঘ": "$5040$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-05-mcq-0107",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "‘$Critical$’ শব্দটির সবগুলি অক্ষর একত্রে নিয়ে কতভাবে সাজানো যায়?",
+   "options": {
+    "ক": "$10070$",
+    "খ": "$10060$",
+    "গ": "$10090$",
+    "ঘ": "$10080$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-05-mcq-0108",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কতভাবে $5$ জন ছাত্র ও $3$ জন ছাত্রীকে এক সারিতে বাসানো যায় যেখানে $3$ জন ছাত্রী একত্রে বসবে?",
+   "options": {
+    "ক": "$4348$",
+    "খ": "$4320$",
+    "গ": "$720$",
+    "ঘ": "$360$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-05-mcq-0109",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ব্যাঞ্জনবর্ণগুলিকে বিজোড় স্থানে রেখে ‘$equation$’ অক্ষরগুলিকে কত প্রকারে সাজানো যায়?",
+   "options": {
+    "ক": "$4320$",
+    "খ": "$360$",
+    "গ": "$2880$",
+    "ঘ": "$5040$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-05-mcq-0110",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$0,1,2,3,4,5,6$ এই অঙ্কগুলি দ্বারা কোন অঙ্ক পুনরাবৃত্তি না করে $3000$ ও $6000$ এর মাঝে মোট কয়টি ভিন্ন ভিন্ন সংখ্যা লেখা হয়?",
+   "options": {
+    "ক": "$1440$",
+    "খ": "$2160$",
+    "গ": "$720$",
+    "ঘ": "$360$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-05-mcq-0111",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি $n$ সংখ্যক ভিন্ন ভিন্ন বস্তু হয় তবে,\ni) প্রত্যেক বার $r$ সংখ্যক বস্তু নিয়ে বিন্যাস সংখ্যা $=^{a}P_{r}$\nii) সর্বদা $m$ সংখ্যক বস্তু বর্জন করে প্রত্যেকবার $r$ সংখ্যক, বস্তু বিন্যাস সংখ্যা $=^{n-m}P_{r}$\niii) সর্বদা $m$ সংখ্যক বিশেষ বস্তু অন্তর্ভুক্ত করে প্রত্যেকবার $r$ সংখ্যক বস্তু নিয়ে বিন্যাস সংখ্যা $=^{n-m}P_{r-m}$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "iii",
+    "খ": "i ও ii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-05-mcq-0112",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$r=n$ হলে $nP_{r}=$কত?",
+   "options": {
+    "ক": "$1$",
+    "খ": "$n!$",
+    "গ": "$n$",
+    "ঘ": "$0$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-05-mcq-0113",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$r=0$ হলে $nP_{r}=$কত?",
+   "options": {
+    "ক": "$1$",
+    "খ": "$n!$",
+    "গ": "$n$",
+    "ঘ": "$0$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-05-mcq-0114",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$r=1$ হলে $nP_{r}=$কত?",
+   "options": {
+    "ক": "$1$",
+    "খ": "$n!$",
+    "গ": "$n$",
+    "ঘ": "$0$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

@@ -4778,6 +4778,1940 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-hm1-09-cq-0050",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$f(x)=ln(x),g(x)\\,=cos^{1}\\frac{1-x^{2}}{1+x^{2}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-09-cq-0050-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$x^{2}$–2xy+$y^{2}$=5 হলে $\\frac{dy}{dx}$ নির্ণয় কর।",
+     "modelAnswer": "$x^{2}-2xy+y^{2}=5$\nবা, $2x-2x\\frac{dy}{dx}-2y+2y\\frac{dy}{dx}=0$[ x এর সাপেক্ষে অন্তরীকরণ করে]\nবা, $2\\left( y-x \\right) \\frac{dy}{dx}=2\\left( y-x \\right) \\therefore \\frac{dy}{dx}=1(Ans.)$"
+    },
+    {
+     "id": "hsc-hm1-09-cq-0050-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "y = $e^{g(x)}$ হলে প্রমাণ কর যে, (1+$x^{2}$ $)y_{2}$ + 2(x–$1)y_{1}$=0",
+     "modelAnswer": "দেওয়া আছে, $g\\left( x \\right) =cos^{-1}\\frac{1-x^{2}}{1+x^{2}}=2tan^{-1}x$\n$\\therefore y=e^{g\\left( x \\right) }=e^{2tan^{-1_{x}}}......(i)$\nবা, $y_{1}=e^{2tan^{-1_{x}}}\\frac{2}{1+x^{2}}$ [$x$এর সাপেক্ষে অন্তরীকরণ করে]\nবা, $\\left( 1+x^{2} \\right) y_{1}=2y$ [(i) নং দ্বারা]\nবা, $\\left( 1+x^{2} \\right) y_{2}+2xy_{1}=2y$ [$x$ এর সাপেক্ষে অন্তরীকরণ করে]\n$\\therefore \\left( 1+x^{2} \\right) y_{2}+2(x-1)y_{1}=0$ (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm1-09-cq-0050-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\frac{f(x)}{x}$এর বৃহত্তম মান নির্ণয় কর।",
+     "modelAnswer": "$\\frac{2In\\{f(x)\\}}{\\{f(x)\\}^{2}}=\\frac{2In\\sqrt{x}}{\\left( \\sqrt{x} \\right) ^{2}}=\\frac{In(\\sqrt{x})^{2}}{x}=\\frac{Inc}{x}$\nধরি $y=\\frac{Inx}{x}$ বা, $\\frac{dy}{dx}=\\frac{x.\\frac{1}{x}-Inx}{x^{2}}=\\frac{1-Inx}{x^{2}}$\nসর্বোচ্চ ও সর্বনিম্ন মানের জন্য, $\\frac{dy}{dx}=0$\n$\\therefore \\frac{1-Inx}{x^{2}}=0$\nবা, In x = 1 $\\therefore$x = e\nআবার, $\\frac{d^{2}y}{dx^{2}}=\\frac{x^{2}\\left( -\\frac{1}{x} \\right) -\\left( 1-Inx \\right) 2x}{(x^{2})^{2}}$\n$=\\frac{-x-2x+2xInx}{x^{4}}=\\frac{-3+2Inx}{x^{3}}$\nএখন, x = e বিন্দুতে $\\frac{d^{2}y}{dx^{2}}=\\frac{-3+2Ine}{e^{3}}=\\frac{-3+2}{e^{3}}=\\frac{1}{e^{3}}\\angle 0$\n$\\therefore$x = e বিন্দুতে সর্বোচ্চ মান বিদ্যমান।\n$\\therefore$ সর্বোচ্চ মান $=\\frac{Ine}{e}=\\frac{1}{e}$ ( দেখানো হলো )"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-cq-0051",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$f(x)$= $tan^{–1}$ex, g(x) = $a^{x}$ দুইটি ফাংশন এবং $y\\,=\\,\\sqrt{4+3\\,sin\\,x}$হলে-",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-09-cq-0051-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$f'(x)$নির্ণয় কর।",
+     "modelAnswer": "$\\frac{d}{dx}\\left( tan^{-1}e^{x} \\right) =\\frac{1}{1+\\left( e^{x} \\right) ^{2}}.\\frac{d}{dx}\\left( e^{x} \\right) =\\frac{e^{x}}{1+e^{2x}}(Ans.)$"
+    },
+    {
+     "id": "hsc-hm1-09-cq-0051-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "মূল নিয়মে g(x) এর অন্তরজ সহগ নির্ণয় কর।",
+     "modelAnswer": "মনে করি, $f\\left( x \\right) =a^{x}$\n$\\therefore f\\left( x+h \\right) =a^{x+h}$\nসংজ্ঞানুসারে আমরা পাই,\n$\\begin{matrix}\\frac{d}{dx}\\{f(x)\\}=\\begin{matrix}Lt \\\\ h\\to 0\\end{matrix}\\frac{f\\left( x+h \\right) -f(x)}{h} \\\\ \\therefore \\frac{d}{dx}\\left( a^{x} \\right) =\\begin{matrix}Lt \\\\ h\\to 0\\end{matrix}\\frac{a^{x+h}-a^{x}}{h}=\\begin{matrix}Lt \\\\ h\\to 0\\end{matrix}\\frac{a^{x}}{h}\\left( a^{h}-1 \\right) \\end{matrix}$\n$\\begin{matrix}=\\begin{matrix}Lt \\\\ h\\to 0\\end{matrix}\\frac{a^{x}}{h}\\left[ \\left( 1+h\\left( lna \\right) +\\frac{h^{2}}{2!}\\left( lna \\right) ^{2}+........ \\right) -1 \\right] \\\\ =\\begin{matrix}Lt \\\\ h\\to 0\\end{matrix}\\frac{a^{x}}{h}\\left[ h\\left( lna \\right) +\\frac{h^{2}}{2!}\\left( lna \\right) ^{2}+........ \\right] \\\\ =\\begin{matrix}Lt \\\\ h\\to 0\\end{matrix}a^{x}.\\frac{h}{h}\\left[ lna+\\frac{h}{2!}\\left( lna \\right) ^{2}+........ \\right] \\\\ =\\begin{matrix}Lt \\\\ h\\to 0\\end{matrix}a^{x}\\left[ lna+\\frac{h}{2!}\\left( lna \\right) ^{2}+........ \\right] \\\\ =a^{x}lna(Ans.)\\end{matrix}$"
+    },
+    {
+     "id": "hsc-hm1-09-cq-0051-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $2y\\frac{d^{2}y}{dx^{2}}\\,+2\\,\\left( \\frac{dy}{dx} \\right) ^{2}+y^{2}=4$",
+     "modelAnswer": "দেওয়া আছে,\n$y=\\sqrt{4+3sinx}$\nবা, $y^{2}=4+3sinx$ [বর্গ করে]\nx এর সাপেক্ষে অন্তরীকণ করে পাই,\nবা, $\\frac{d}{dx}\\left( y^{2} \\right) =\\frac{d}{dx}\\left( 4+3sinx \\right)$\nবা, $2y\\frac{dy}{dx}=3cosx$\nবা, $2\\frac{dy}{dx}.\\frac{dy}{dx}+2y\\frac{d^{2}y}{dx^{2}}-3sinx$ [পুনরায় অন্তরীকরণ করে]\nবা, $2\\left( \\frac{dy}{dx} \\right) ^{2}+2y\\frac{d^{2}y}{dx^{2}}=4-y^{2}$\n$\\therefore 2y\\frac{d^{2}y}{dx^{2}}+2\\left( \\frac{dy}{dx} \\right) ^{2}+y^{2}=4$ ( দেখানো হলো)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-cq-0052",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$f(x)$= sin x এবং (x) = $tan^{–1}$x.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-09-cq-0052-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "যোগজ নির্ণয় কর: $fx$ (x) dx.",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-09-cq-0052-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "y = sin (m$f^{-1}$(x)) হলে প্রমাণ কর যে, (1–$x^{2}$)–x=0",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-09-cq-0052-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "লেখচিত্র অঁাক: y = $f(2x)\\,:$যখন –$180^{০}$ x $180^{০৪}$",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-cq-0053",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": ":R R এবং : R R ফাংশন দুটি (x) = sin x এবং (x) =cos x দ্বারা সংজ্ঞায়িত।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-09-cq-0053-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "লিমিট বলতে কি বুঝ?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-09-cq-0053-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "মূল নিয়মে (2x) এর অন্তরীকরণ কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-09-cq-0053-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "y = 1+2 (x)+ x {(x)}$^{2}$(0 x ) ফাংশনটির বৃহত্তম ও ক্ষুদ্রতম মান নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-cq-0054",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$f(x)$=cos x, g (x)=sin x.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-09-cq-0054-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "লিমিটের সংজ্ঞা দাও।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-09-cq-0054-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "মূল নিয়মে $f(x)$এর অন্তরক সহগ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-09-cq-0054-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "x এর সাপেক্ষে [$f(x)$]$^{8(x)}$ এর অন্তরক সহগ নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-cq-0055",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$f(x)$= $x^{4}$–$8x^{3}$+$22x^{2}$–24x+5",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-09-cq-0055-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$y^{2}$ = 4–x হলে $\\int_{0}^{4} xy\\,dy=?$",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-09-cq-0055-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "y = $f(x)$বক্ররেখার (4,5) বিন্দুতে স্পর্শক ও অভিলম্বের সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-09-cq-0055-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f(x)$এর গুরুমান ও লঘুমান নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-cq-0056",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১: $f(x)$=$x^{3}$–$3x^{2}$–45x+13\nদৃশ্যকল্প-২: $y=x^{x^{x}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-09-cq-0056-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$y=x^{x}$হলে, = কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-09-cq-0056-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-২ হতে এর মান নির্ণয় কর",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-09-cq-0056-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f(x)$ এর গরিষ্ঠ এবং লঘিষ্ট মান নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-cq-0057",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A = $2x^{0}$ $cos3x^{0}$; y = $ax^{2}$ + ; $f(x)\\,in(x)$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-09-cq-0057-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "A নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-09-cq-0057-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, $2x^{2}$ $y_{2}$–$xy_{1}$–2y = 0",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-09-cq-0057-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $\\frac{f(2x)}{x}$এর বৃহত্তম মান",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-cq-0058",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "f (x) = x+$\\sqrt{a^{2}+x^{2}}$. (x) lnx দুইটি ফাংশন।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-09-cq-0058-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\begin{matrix}lim \\\\ x\\to a\\end{matrix}$= কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-09-cq-0058-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "y = ln {f(x)} হলে প্রমাণ কর, ($a^{2}$+$x^{2}$) $y_{2}$+$xy_{1}$= 0.",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-09-cq-0058-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, এর সর্বোচ্চ মান",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-cq-0059",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১: P(x) = $2x^{3}$–$21x^{2}$+36x–20\nদৃশ্যকল্প-১: lny = $tan^{–1}$x",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-09-cq-0059-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$sin^{2}${In (sec x)} কে x এর সাপেক্ষে অন্তরীকরণ কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-09-cq-0059-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-২ হতে দেখাও যে, (1+$x^{2}$ $)y_{2}$+(2x–$1)y_{1}$=0",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-09-cq-0059-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-১ এর চরম বিন্দু নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-cq-0060",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "g(x) = $x^{3}$–$6x^{2}$+9x+5……………..(i)\n$f(x)\\,=\\,\\frac{x^{2}}{3}\\,+\\,\\frac{x^{2}}{2}\\,-6x+8$…………..(ii)",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-09-cq-0060-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$x^{y}$=$e^{x–y}$ হলে নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-09-cq-0060-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "g(x) ফাংশনটির যে বিন্দুতে স্পর্শক x অক্ষের সমান্তরাল তাদের স্থানাঙ্ক নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-09-cq-0060-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f(x)$ফাংশনটির সর্বোচ্চ ও সর্বনিম্ন মান নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-cq-0061",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$f(x)$= tan x, g(x) = sin ও h(x) = $x^{x^{x}}$হলে,",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-09-cq-0061-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\begin{matrix}lim \\\\ x\\to 0\\end{matrix}$ $\\frac{f(x)-g(x)}{\\{g(x)\\}}$এর মান নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-09-cq-0061-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "মূল নিয়মে $f(x)$ এর অন্তরক সহগ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-09-cq-0061-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\int_{0}^{\\pi /2} \\frac{cos^{3}\\,x}{\\sqrt{g(x)}}$dx ও $\\frac{d}{dx}\\{h(x)\\}$নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-cq-0062",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "১ম ফাংশন $cos\\,\\sqrt{y}+x$\n২য় ফাংশন $f(x)$= $pe^{x}$+$qe^{–x}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-09-cq-0062-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "মূল নিয়মের সাহায্যে ln x এর অন্তরজ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-09-cq-0062-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "১ম ফাংশন হতে দেখাও যে, (1–$x^{2}$ $)y_{2}$–$xy_{1}$–2=0",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-09-cq-0062-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "p = 4, q = 9 হলে দেখাও যে, ২য় ফাংশনের ক্ষুদ্রতম মান 12।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-cq-0063",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "u = $cos^{–1}$x এবং v = $\\frac{1}{x}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-09-cq-0063-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "x এর সাপেক্ষে $2x^{০}$ cos $3x^{০}$ এর অন্তরক সহগ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-09-cq-0063-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "y = $u^{2}$ হলে, দেখাও যে, $(1-x^{2})\\,\\frac{d^{2}y}{dx^{2}}-\\frac{dy}{dx}-2=0$",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-09-cq-0063-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, v+$\\frac{1}{v}$এর লঘুমান গুরুমান অপেক্ষা বৃহত্তর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-cq-0064",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$f(x)$= tan ($sin^{–1}$x) এবং g(x) = $\\sqrt{4+3sinx}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-09-cq-0064-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "মান নির্ণয় কর: $\\begin{matrix}lim \\\\ x\\to \\frac{\\pi }{2}\\end{matrix}$ $\\frac{1-sin\\,x}{(\\frac{\\pi }{2}-x)^{2}}$",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-09-cq-0064-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f(x)$ এর অন্তরজ সহগ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-09-cq-0064-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "যদি y =g(x) হয় তবে দেখাও যে, 2y$\\frac{d^{2}y}{dx^{2}}+2\\left( \\frac{dy}{dx} \\right) ^{2}+y^{2}\\,=4$",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-cq-0065",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$f(x)=\\{\\begin{matrix}5-2x;x & <\\frac{5}{2} \\\\ 5+2x;x & \\geq \\frac{5}{2}\\end{matrix}$এবং g(x) = $x^{4}$–$8x^{3}$+$22x^{2}$–24x+5.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-09-cq-0065-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\begin{matrix}lim \\\\ x\\to \\infty \\end{matrix}$ $\\frac{4^{x}-4^{-x}}{4^{x}+4^{-x}}$নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-09-cq-0065-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "x = বিন্দুতে $f(x)$ ফাংশনটির অবিচ্ছিন্নতা প্রমাণ কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-09-cq-0065-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "g(x) এর চরম মানগুলি নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-cq-0066",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "y = a cos (ln x) + b sin (ln x) এবং $f(x)\\,=1+2sin\\,x+3\\,cos^{2}\\,x\\,\\left( 0\\leq \\,x\\,\\leq \\frac{\\pi }{2} \\right)$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-09-cq-0066-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$f'(x)\\,$ফাংশনের দ্বিতীয় ক্রমের অন্তরজ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-09-cq-0066-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $x^{2}$ $y_{2}$+$xy_{1}$+y =0",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-09-cq-0066-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f''(x)\\,$ফাংশনের গুরুমান ও লঘুমান নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-cq-0067",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$f(x)\\,$= $e^{x}$ এবং g(x) = sin x",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-09-cq-0067-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\begin{matrix}lim \\\\ x\\to 0\\end{matrix}\\,\\frac{tan\\,x-sin\\,x}{x^{3}}$ এর সীমা নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-09-cq-0067-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "মূল নিয়মে x এর সাপেক্ষে $f(2x)\\,$এর অন্তরজ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-09-cq-0067-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\int f(x)\\,$g(2x) dx নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-cq-0068",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$f(x)\\,$= $\\sqrt{x},g(x)=\\frac{x}{ln\\,x}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-09-cq-0068-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\begin{matrix}lim \\\\ x\\to 0\\end{matrix}$ $\\frac{1+cos\\,x}{cos\\,x}$এর মান নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-09-cq-0068-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f(x)+f(y)\\,=\\sqrt{a}$বক্ররেখার যেকোনো স্পর্শক অক্ষদ্বয়ের সাথে যে ত্রিভুজ উৎপন্ন করে তার ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-09-cq-0068-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "g(x) এর ক্ষুদ্রতম মান নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-cq-0069",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "(i)$f(x)$= cos 2x\n(ii)$y=x^{2}+\\sqrt{1-x^{2}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-09-cq-0069-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\begin{matrix}lim \\\\ x\\to 0\\end{matrix}$ $\\frac{1-cos\\,\\,6x}{3\\,x^{2}}$ এর মান নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-09-cq-0069-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "মূল নিয়মে x এর সাপেক্ষে $\\frac{d}{dx}f(x)$নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-09-cq-0069-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(ii) নং বক্ররেখার যে সমস্ত বিন্দুতে স্পর্শক x অক্ষের উপর লম্ব তা নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-cq-0070",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যপট-১: $f(x)\\,=\\,\\frac{tan\\,x\\,-sin\\,x}{sin^{3}\\,x}$\nদৃশ্যপট-২: $y=\\sqrt{g(x)}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-09-cq-0070-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$ln\\sqrt[3]{\\frac{1-cox\\,x}{1+cos\\,x}}$এর x এর সাপেক্ষে অন্তরজ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-09-cq-0070-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\begin{matrix}lim \\\\ x\\to 0\\end{matrix}$ $f(x)$এর মান নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-09-cq-0070-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$g(x)\\,=\\,\\sqrt{4+3\\,sinx}$হলে, দৃশ্যপট-২ হতে প্রমাণ কর: $2yy_{2}$+$2y_{1}^{2}$+$y^{2}$=4",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-cq-0071",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$x^{2}$+$y^{2}$–6x–10y+21=0 একটি বক্ররেখার সমীকরণ।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-09-cq-0071-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\frac{dy}{dx}$নির্ণয় কর",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-09-cq-0071-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(1, 2) বিন্দুতে অঙ্কিত স্পর্শক ও অভিলম্বের সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-09-cq-0071-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উক্ত বক্ররেখার উপর অঙ্কিত একটি স্পর্শক (a, 0) বিন্দুতে x-অক্ষের সাথে $45^{০ কোণ উৎপন্ন করলে}$ a = কত?",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0100",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\begin{matrix}lim \\\\ x\\to 5^{+}\\end{matrix}$ $\\frac{x^{2}-25}{x-5}$= কত?",
+   "options": {
+    "ক": "5",
+    "খ": "10",
+    "গ": "15",
+    "ঘ": "20"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0101",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\begin{matrix}lim \\\\ x\\to a\\end{matrix}$ $\\frac{x^{\\frac{5}{2}}-a^{\\frac{5}{2}}}{\\sqrt{x}-\\sqrt{a}}$এর লিমিট কত?",
+   "options": {
+    "ক": "$3a^{2}$",
+    "খ": "$4a^{2}$",
+    "গ": "$5a^{2}$",
+    "ঘ": "$6a^{2}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0102",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\begin{matrix}lim \\\\ x\\to \\infty \\end{matrix}$ $(1+\\frac{1}{x})^{x}$= কত?",
+   "options": {
+    "ক": "2e",
+    "খ": "$\\frac{1}{e}$",
+    "গ": "e",
+    "ঘ": "$e^{2}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0103",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\begin{matrix}lim \\\\ x\\to 0\\end{matrix}f(x)$= কত? যখন 1–$x^{2}$ f(x) cosx",
+   "options": {
+    "ক": "0",
+    "খ": "1",
+    "গ": "$f(0)$",
+    "ঘ": "বিদ্যমান নাই"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0104",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\begin{matrix}lim \\\\ x\\to \\infty \\end{matrix}\\{ln(2x-1)-ln(x+5)\\}$এর মান কত?",
+   "options": {
+    "ক": "4ln3",
+    "খ": "ln3",
+    "গ": "ln2",
+    "ঘ": "ln(–3)"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0105",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোন ফাংশনটি অবিচ্ছিন্ন নয়?\n[[img:data/media/hsc-hm1/x-mcq9-image21.png]]",
+   "options": {
+    "ক": "ক নং লেখচিত্র",
+    "খ": "খ নং লেখচিত্র",
+    "গ": "গ নং লেখচিত্র",
+    "ঘ": "ঘ নং লেখচিত্র"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0106",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$y=\\,\\frac{tanx-cotx}{tanx+cotx}$হলে $\\frac{dy}{dx}$= কত?",
+   "options": {
+    "ক": "$cos2x$",
+    "খ": "$-cos2x$",
+    "গ": "$2sin2x$",
+    "ঘ": "$-2sin2x$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0107",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোন ফাংশনটির জন্য $f(x)\\,=\\,f'(x)$?",
+   "options": {
+    "ক": "$5e^{x}$",
+    "খ": "$\\frac{x\\,sinx}{1+cosx}$",
+    "গ": "$\\frac{ln\\,x}{x}$",
+    "ঘ": "$\\frac{cosx-sinx}{cosx+sinx}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0108",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "s=$5t^{3}$–$9t^{2}$+3t–2 হলে $\\frac{ds}{dt}$কত যখন t=4?",
+   "options": {
+    "ক": "71",
+    "খ": "171",
+    "গ": "243",
+    "ঘ": "343"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0109",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ln (r+s)= r+s হলে $\\frac{ds}{dr}$= কত?",
+   "options": {
+    "ক": "$\\frac{r(s-1)}{s(1-r)}$",
+    "খ": "$\\frac{s(r-1)}{r(1-s)}$",
+    "গ": "$\\frac{(s-r)}{(r-s)}$",
+    "ঘ": "–1"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0110",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$f(x)\\,=\\,tan^{-1}(x),\\,g(x)\\,=x$হলে-\ni) $f'(x)\\,=\\,\\frac{2}{1+4x^{2}}$ ii) $\\frac{d}{dx}\\,\\{2^{g(x)}\\}=2^{x}in2$\niii) $\\frac{d}{dx}\\{g(x)\\}=\\frac{1}{2\\sqrt{x}}$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0111",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "y=1+sinx এবং z =1+cosx হলে-\ni) $\\frac{dy}{dx}$= cosx ii) $\\frac{dz}{dx}=-sinx$\niii) $\\frac{d}{dx}\\left( \\frac{y}{z} \\right) \\,=-cotx$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0112",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{d}{dx}5^{sin^{-1}x})$= কত?",
+   "options": {
+    "ক": "$\\frac{5^{sin^{-1}x}}{\\sqrt{1-x^{2}}}$",
+    "খ": "$\\frac{5^{sin^{-1}x}}{\\sqrt{1-x^{2}}}\\,ln\\,5$",
+    "গ": "$5^{sin^{-1}x}ln(3)$",
+    "ঘ": "$5^{sin^{-1}x}\\sqrt{1-x^{2}}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0113",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{d}{dx}\\{sin^{2}(lnx^{2})\\}\\,=$কত?",
+   "options": {
+    "ক": "$\\frac{2}{x}sin(4lnx)$",
+    "খ": "$cos^{2}(lnx^{2})$",
+    "গ": "$2cos(lnx^{2})$",
+    "ঘ": "0"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0114",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "cos $3x^{০ এর অন্তরজ কত?}$",
+   "options": {
+    "ক": "$\\frac{\\pi }{60}\\{sin3x^{∘}$",
+    "খ": "$-\\frac{\\pi }{60}\\{sin3x^{∘}$",
+    "গ": "$\\frac{2\\pi }{3}\\{sin3x^{∘}$",
+    "ঘ": "$\\frac{4\\pi }{3}\\{sin3x^{∘}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0115",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{d}{dx}10^{ℓn\\,xinx}$= কত?",
+   "options": {
+    "ক": "$10^{ℓn\\,sinx\\,}10$",
+    "খ": "$10^{ℓn\\,sinx\\,}cotx$",
+    "গ": "$10^{ℓn\\,sinx\\,}ℓn10cotx$",
+    "ঘ": "$10^{ℓn\\,sinx\\,}ℓn10tanx$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0116",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{d}{dx}\\{e^{x}sin^{-1}x\\}$= কত?",
+   "options": {
+    "ক": "$\\frac{e^{x}}{\\sqrt{1-x^{2}}}$",
+    "খ": "$e^{x}sin^{-1}x$",
+    "গ": "$e^{x}sin^{-1}x-\\frac{e^{x}}{\\sqrt{1-x^{2}}}$",
+    "ঘ": "$e^{x}sin^{-1}x+\\frac{e^{x}}{\\sqrt{1-x^{2}}}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0117",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$y=\\sqrt{sin\\sqrt{x}}$হলে, $\\frac{dy}{dx}$= কত?",
+   "options": {
+    "ক": "$\\frac{1}{2\\sqrt{sin\\sqrt{x}}}$",
+    "খ": "$\\frac{1}{2\\sqrt{cos\\sqrt{x}}}$",
+    "গ": "$\\frac{cox\\sqrt{x}}{\\sqrt{xsin\\sqrt{x}}}$",
+    "ঘ": "$\\frac{cox\\sqrt{x}}{4\\sqrt{xsin\\sqrt{x}}}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0118",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$y=ℓn\\sqrt{\\frac{1-cosx}{1+cox}}$হলে $\\frac{dy}{dx}$= কত?",
+   "options": {
+    "ক": "$\\sqrt{\\frac{1+cosx}{1-cosx}}$",
+    "খ": "$ℓn\\left| tan\\frac{x}{2} \\right|$",
+    "গ": "$\\frac{1}{2tan\\frac{x}{2}}$",
+    "ঘ": "$2tan\\frac{x}{2}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0119",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$y=(x^{x})$হলে $\\frac{dy}{dx}$= কত?",
+   "options": {
+    "ক": "$x^{x^{2}-1}$",
+    "খ": "$x^{x^{2}}.x\\{1+2lnx\\}$",
+    "গ": "$x^{x^{x}}.\\{1+2lnx\\}$",
+    "ঘ": "$x^{x^{2}-1}.\\{1+2lnx\\}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0120",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $y=e^{2x},\\,z=e^{-2x}$\n$\\frac{d}{dx}(y+z)$= কত?",
+   "options": {
+    "ক": "2y+2z",
+    "খ": "y+z",
+    "গ": "z–y",
+    "ঘ": "2y–2z"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0121",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $y=e^{2x},\\,z=e^{-2x}$\nx এর সাপেক্ষে yz এর অন্তরজ কত?",
+   "options": {
+    "ক": "0",
+    "খ": "1",
+    "গ": "– $4e^{–2x}$",
+    "ঘ": "অসংজ্ঞায়িত"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0122",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{d}{dx}\\{ℓn(y+z)\\}=$কত?",
+   "options": {
+    "ক": "–2",
+    "খ": "2",
+    "গ": "$\\frac{y-z}{2(y+z)}$",
+    "ঘ": "$\\frac{2(y-z)}{(y+z)}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0123",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x^{2}$–$y^{2}$=1 হলে $\\frac{dy}{dx}$= কত?",
+   "options": {
+    "ক": "$\\frac{x+4y}{2x}$",
+    "খ": "$\\frac{x-2y}{x+2y}$",
+    "গ": "1",
+    "ঘ": "$\\frac{x+2y}{4y}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0124",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "sin x =$\\frac{2t}{1+t^{2}}$এবং tany = $\\frac{2t}{1-1t^{2}}$হলে $\\frac{dy}{dx}\\,=?$",
+   "options": {
+    "ক": "1",
+    "খ": "2",
+    "গ": "0",
+    "ঘ": "–1"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0125",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি y = sec x হয় তবে $y_{2}$+y এর মান কত?",
+   "options": {
+    "ক": "2y",
+    "খ": "$2y^{2}$",
+    "গ": "$2y^{3}$",
+    "ঘ": "2"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0126",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\frac{d^{7}}{dx^{7}}$($6x^{6}$+$5x^{5}$+$4x^{4}$+$3x^{3}$+$2x^{2}$+x+5) = কত?",
+   "options": {
+    "ক": "0",
+    "খ": "25",
+    "গ": "35",
+    "ঘ": "36x"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0127",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "x=acos, y=asin হলে\ni) $\\frac{dx}{d\\theta }=asin\\theta$ ii) $\\frac{dy}{d\\theta }=-asin\\theta$\niii) $\\frac{dy}{d\\theta }=-cot\\theta$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0128",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "y =$ℓn(sinx)$হলে-\ni) $\\frac{dy}{dx}=cotx$ ii) $\\frac{d^{2}y}{dx^{2}}=-cosec^{2}x$\niii) $\\frac{d^{3}y}{dx^{3}}=\\frac{2cosx}{sin^{3}x}$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0129",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: y = $5x^{4}$–$3x^{3}$+5x+2\n$y_{2}$= কত?",
+   "options": {
+    "ক": "$4x^{3}$–$9x^{2}$+5",
+    "খ": "$20x^{2}$+60x",
+    "গ": "$20x^{2}$–18x",
+    "ঘ": "$9x^{2}$+5"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0130",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: y = $5x^{4}$–$3x^{3}$+5x+2\nx+2 বিন্দুতে $y_{3}$= কত?",
+   "options": {
+    "ক": "204",
+    "খ": "258",
+    "গ": "222",
+    "ঘ": "276"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0131",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোন বিন্দুতে $x^{2}$+$4y^{2}$= বক্ররেখাটির স্পর্শক y অক্ষের সমান্তরাল?",
+   "options": {
+    "ক": "$(-2\\sqrt{2},\\,2\\sqrt{2})$",
+    "খ": "$(-\\sqrt{2},\\,\\sqrt{2})$",
+    "গ": "$(-2\\sqrt{2},\\,0)$",
+    "ঘ": "$(0,-2\\sqrt{2},\\,)$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0132",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "y=px (1+x) একটি বক্ররেখার সমীকরণ হলে-\ni) $\\frac{dy}{dx}=p+2px$ ii) $\\frac{dy}{dx}=\\left| (00)=p \\right.$\niii) $(o,o)$বিন্দুতে অঙ্কিত স্পর্শকের সমীকরণ, y = px\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0133",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$4e^{x}$+$9e^{–x}$ ফাংশনের আপেক্ষিক ক্ষুদ্রতম মান কত?",
+   "options": {
+    "ক": "12",
+    "খ": "10",
+    "গ": "8",
+    "ঘ": "11"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0134",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $f(x)=2x^{3}-3x^{2}-12x+15$একটি বক্ররেখার সমীকরণ।\nবক্ররেখাটির ( 1,2) বিন্দুতে স্পর্শকের ঢাল কত?",
+   "options": {
+    "ক": "–12",
+    "খ": "0",
+    "গ": "2",
+    "ঘ": "12"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-09-mcq-0135",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: $f(x)=2x^{3}-3x^{2}-12x+15$একটি বক্ররেখার সমীকরণ।\nx এর কোন মানের জন্য $f(x)$সর্বোচ্চ হবে?",
+   "options": {
+    "ক": "–2",
+    "খ": "–1",
+    "গ": "1",
+    "ঘ": "2"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

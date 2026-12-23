@@ -4479,6 +4479,1868 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-hm1-03-cq-0044",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-hm1/x-cq3-image27.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-03-cq-0044-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "AB রেখার ঢাল কত?",
+     "modelAnswer": "AB রেখার ঢাল $=\\frac{5-0}{0-12}=-\\frac{5}{12}(Ans.)$"
+    },
+    {
+     "id": "hsc-hm1-03-cq-0044-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "AB রেখার ৪ একক দূরবর্তী সমান্তরাল রেখার সমীকরণ নির্ণয় কর।",
+     "modelAnswer": "AB রেখার সমীকরণ, $\\frac{x-12}{12-0}=\\frac{y-0}{0-5}$ বা, $\\frac{x-12}{12}=\\frac{y}{-5}$\nবা, - 5x + 60 = 12y $\\therefore 5x+12y-60=0.....(i)$\n$(i)$ নং রেখার সমান্তরাল রেখার সমীকরণ, 5x + 12y + k = 0…..(ii)\n$(i)$ ও (ii) নং রেখার লম্বদূরত্ব, $\\frac{\\left| k+60 \\right| }{\\sqrt{5^{2}+12^{2}}}=\\frac{\\left| k+60 \\right| }{\\sqrt{25+144}}$\n$=\\frac{\\left| k+60 \\right| }{\\sqrt{169}}=\\frac{\\left| k+60 \\right| }{13}$\nশর্ত মতে, $\\frac{\\left| k+60 \\right| }{13}$=2 বা, $\\left| k+60 \\right| =26$ বা, $k=60=\\pm 26$\n$\\therefore k=-34$ অথবা, $k=-86$\nAB এর সমান্তরাল এবং 2 একক দূরবর্তী সরলরেখার সমীকরণ,\n5x + 12y – 34 = 0 এবং 5x + 12y – 86 = 0 (Ans.)"
+    },
+    {
+     "id": "hsc-hm1-03-cq-0044-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "AB রেখার অক্ষদ্বয়ের মধ্যবর্তী খন্ডিতাংশের ত্রিখন্ডক বিন্দুদ্বয়ের সাথে মূলবিন্দুর সংযোগ রেখার সমীকরণ নির্ণয় কর।",
+     "modelAnswer": "মনে করি, AB রেখাংশের সমত্রিখন্ডক বিন্দুদ্বয় P ও Q।\nধরি, P বিন্দুটি AB কে 2 ঃ 1 অনুপাতে অন্তর্বিভক্ত করে।\nP বিন্দুর স্থানাঙ্ক $\\left( \\frac{2(0)+1(12)}{1+2},\\frac{2(5)+1(0)}{1+2} \\right)$\n=$\\left( \\frac{12}{3},\\frac{10}{3} \\right) =\\left( 4,\\frac{10}{3} \\right)$\nআবার ধরি, Q বিন্দুটি AB কে 1 ঃ ২ অনুপাতে অন্তর্বিভক্ত করে।\n$\\therefore Q$ বিন্দু স্থানাঙ্ক $\\left( \\frac{1(0)+2(12)}{1+2},\\frac{1(5)+2(0)}{1+2} \\right)$\n$=\\left( \\frac{24}{3},\\frac{5}{3} \\right) =\\left( 8,\\frac{5}{3} \\right)$\nমূল বিন্দু O হলে, PO রেখার সমীকরণ, $\\frac{x}{4}=\\frac{y}{\\frac{10}{3}}$\nবা, $\\frac{x}{4}=\\frac{3y}{10}$ বা, 10x = 12y $\\therefore$5x = 6y\nএবং QO রেখার সমীকরণ, $\\frac{x}{8}=\\frac{y}{\\frac{5}{3}}$ বা, $\\frac{x}{8}=\\frac{3y}{5}$ $\\therefore 5x=24y$\n$\\therefore$ মূলবিন্দু ও AB এর সমত্রিখন্ডক বিন্দু সংযোজক সরলরেখাদ্বয়\n5x + 6y, 5x = 24y (Ans)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-cq-0045",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "3x + 4y = 11……………….(i)",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-03-cq-0045-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$(1,-\\sqrt{3})$এর পোলার স্থানাঙ্ক নির্ণয় কর।",
+     "modelAnswer": "ধরি, $\\left( 1,-\\sqrt{3} \\right)$ বিন্দুটির পোলার স্থানাঙ্ক $\\left( r,\\theta \\right)$\nকার্তেসীয় ও পোলার স্থানাঙ্কের সম্পর্ক হতে পাই,\n$\\begin{matrix}r^{2}=x^{2}+y^{2}=\\left( 1 \\right) ^{2}+\\left( -\\sqrt{3} \\right) ^{2}=1+3=4 \\\\ \\therefore r=2\\end{matrix}$\nআবার, $tan\\theta =-\\sqrt{3}$\nবা, $\\begin{matrix}tan\\theta =tan\\left( 2\\pi -\\frac{\\pi }{3} \\right) \\\\ \\therefore \\theta =\\frac{5\\pi }{3}\\end{matrix}$\n$\\therefore$নির্ণেয় স্থানাঙ্ক $\\left( 2,\\frac{5\\pi }{3} \\right)$(Ans.)"
+    },
+    {
+     "id": "hsc-hm1-03-cq-0045-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "একটি সরলরেখার সমীকরণ নির্ণয় কর যা (6,7) বিন্দুগামী এবং (i) নং রেখার সাথে $45^{০ কোণ উৎপন্ন করে।৪}$",
+     "modelAnswer": "(6, 7) বিন্দুগামী যেকোনো রেখার সমীকরণ,\nY – 7 = m(x – 6) .......(i)\nএখানে ঢাল, $m_{1}=m$\nআবার, প্রদত্ত সমীকরণ, 3x + 4y = 11\nবা, 4y = 11 – 3x\n$\\therefore y=-\\left( \\frac{3}{4} \\right) \\times +\\frac{11}{4}...........(ii)$\n$(ii)$ এর ঢাল $m_{2}=\\frac{-3}{4}$\nদেওয়া আছে (i) এবং (ii) এর মধ্যবর্তী কোণ $\\phi =45^{0}$\nআমরা জানি, $tan\\phi =\\pm \\left( \\frac{m_{1}-m_{2}}{1+m_{1}m_{2}} \\right)$\nবা, $tan45^{0}=+\\left( \\frac{m+\\frac{3}{4}}{1+\\left( \\frac{-3}{4} \\right) m} \\right)$\nবা, $1=\\pm \\left( \\frac{m+\\frac{3}{4}}{1-\\frac{3m}{4}} \\right)$\n(+) নিয়ে, $1=\\frac{m+\\frac{3}{4}}{1-\\frac{3m}{4}}$\nবা, $1=\\frac{4m+3}{4-3m}$\nবা, 4 - 3m = 4m + 3\nবা, 7m = 1\n$\\therefore m\\frac{1}{7}$\n(-) নিয়ে, $1=-\\left( \\frac{m+\\frac{3}{4}}{1-\\frac{3m}{4}} \\right)$\nবা, $1=-\\left( \\frac{4m+3}{4-3m} \\right)$\nবা, 4 - 3m = - 4m - 3\n$\\therefore$m = - 7\nm এর মান (i) নং এ বসিয়ে পাই,\nm = $\\frac{1}{7}$ হলে y – 7 = $\\frac{1}{7}$ (x – 6)\nবা, 7y – 49 = x – 6\n$\\therefore$ x -7y + 43 = 0\nআবার,m = - 7 হলে\nY – 7 = -7 (x - 6)\nবা, y – 7 = -7x + 42\n$\\therefore$ 7x + y – 49 = 0\n$\\therefore$নির্ণেয় সরলরেখার সমীকরণ,\nx – 7y + 43 = 0 এবং 7x + y – 49 = 0 (Ans.)"
+    },
+    {
+     "id": "hsc-hm1-03-cq-0045-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(i) নং রেখার সমান্তরাল এবং তা হতে 2 একক দূরবর্তী সরলরেখার সমীকরণ নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত (i) রেখা 3x + 4y = 11\nধরি, (i) নংরেখার সমান্তরাল রেখার সমীকরণ, 3x + 4y + k = 0\nএখন 3x + 4y – 11 = 0 এবং 3x + 4y + k = 0\nরেখাদ্বয়ের মধ্যবতী দূরত্ব 2 একক।\n$\\therefore \\left| \\frac{k+11}{\\sqrt{9+16}} \\right| =2$\nবা, $\\left| k+11 \\right| =10$\nবা, k + 11 = $\\pm$ 10\nবা, k = $\\pm$ 10 - 11\nবা, k = - 1, - 21\n$\\therefore$ নির্ণেয় সরলরেখার সমীকরণ 3x + 4y + 1 = 0\nঅথবা, 3x + 4y - 21 = 0 (Ans.)\nপ্র্যাকটিস অংশঃ-সৃজনশীল প্রশ্নঃ"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-cq-0046",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "( –4, 4) একটি নির্দিষ্ট বিন্দু। CD রেখার সমীকরণ 2x – 2y + 11 = 0 এবং DE রেখার সমীকরণ x + 3y – 8 = 0.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-03-cq-0046-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\overrightarrow{a}\\,=\\,\\hat{i}$ভেক্টরের উপর $\\overrightarrow{a}$ভেক্টরের অভিক্ষেপ বের কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-03-cq-0046-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "একটি সরলরেখার সমীকরণ নির্ণয় কর যা উদ্দীপকের (-4,4) বিন্দু দিয়ে অতিক্রম করে এবং x ও y অক্ষকে যথাক্রমে A ও B বিন্দুতে ছেদ করে যেন OA – OB = 2, যেখানে O মূলবিন্দু।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-03-cq-0046-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের CD রেখার উপর অংকিত লম্ব DF এর সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-cq-0047",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A (2,1) এবং B(5,2) দুইটি নির্দিষ্ট বিন্দু এবং – = 1 একটি নির্দিষ্ট সরলরেখা।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-03-cq-0047-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "A এবং B বিন্দুগামী রেখাটির ঢাল নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-03-cq-0047-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রদত্ত রেখাটি X অক্ষকে যে বিন্দুতে ছেদ করে ঐ বিন্দুতে রেখাটির উপর লম্বরেখার সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-03-cq-0047-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "A এবং B এর সংযোগকারী রেখাকে সমকোণে সমদ্বিখন্ডিত করে এরূপ রেখার সমীকরণ নির্ণয় কর এবং রেখাটি y অক্ষকে যে বিন্দুতে ছেদ করে তার স্থানাঙ্ক নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-cq-0048",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "x + 2y + = 0 একটি সরলরেখার সমীকরণ।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-03-cq-0048-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "রেখাটি দ্বারা অক্ষদ্বয়ের মধ্যবর্তী খন্ডিত অংশের মধ্যবিন্দুর স্থানাঙ্ক নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-03-cq-0048-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উপরোক্ত খন্ডিত অংশ অক্ষদ্বয়ের সাথে যে ত্রিভুজ গঠন করে তার ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-03-cq-0048-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "মূলবিন্দু হতে প্রদত্ত রেখাটির উপর অঙ্কিত লম্বের পাদবিন্দুর স্থানাঙ্ক নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-cq-0049",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিচের চিত্রের আলোকে প্রশ্নগুলোর উত্তর দাও:",
+    "images": [
+     "data/media/hsc-hm1/x-cq3-image107.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-03-cq-0049-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ab সরলরেখার সমীকরণ নির্ণয় করে ঢাল ও y অক্ষে ছেদিত অংশের পরিমাণ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-03-cq-0049-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "C বিন্দুর স্থানাঙ্ক নির্ণয় কর এবং CD রেখার সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-03-cq-0049-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "তিনটি বিন্দুর অবস্থান যথাক্রমে $\\hat{i}+2\\hat{j}$ এবং $-4\\hat{i}+4\\hat{j}$ দেখাও যে, বিন্দু তিনটি সমবাহু ত্রিভুজ গঠন করে।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-cq-0050",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A=$\\left[ \\begin{matrix}-1 & 1 & -2 \\\\ 0 & 2 & -2 \\\\ 2 & -1 & 3\\end{matrix} \\right] ,\\,$B=$\\left[ \\begin{matrix}2 & 3 \\\\ 3 & -1\\end{matrix} \\right] ,\\,$C= $\\left[ \\begin{matrix}3 \\\\ 2\\end{matrix} \\right] ,\\,X=\\,\\left[ \\begin{matrix}x \\\\ y\\end{matrix} \\right]$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-03-cq-0050-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "মূলবিন্দু o এর সাপেক্ষে A (1, –1,3), B (–2,3,5) হলে, AB = কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-03-cq-0050-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$A^{–1}$নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-03-cq-0050-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "BX = C এর সমাধান বিন্দুগামী এবং 2X+3y–7= 0 রেখার উপর লম্বভাবে অবস্থান করে এমন রেখার সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-cq-0051",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "AB রেকাংশের সমীকরণ 3x –7 +7 = 0",
+    "images": [
+     "data/media/hsc-hm1/x-cq3-image113.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-03-cq-0051-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "AB রেখাংশকে বর্গের বাহু ধরে বর্গের ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-03-cq-0051-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "রেখাটির সাথে $45^{০ কোণ উৎপন্ন করে এবং (}$–1,2) বিন্দুগামী এরূপ রেখাদ্বয়ের সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-03-cq-0051-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(2, –1) বিন্দু হতে রেখাটির উপর অঙ্কিত লম্বের পাদবিন্দুর স্থানাঙ্ক নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-cq-0052",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রে  OABC একটি সামান্তরিক এবং OC রেখার সমীকরণ y = 2x.",
+    "images": [
+     "data/media/hsc-hm1/x-cq3-image114.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-03-cq-0052-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "OB কর্ণের সমীকরণ নির্ণয় কর",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-03-cq-0052-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "AC কর্ণের সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-03-cq-0052-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(8, 5), ও (-4, -3) বিন্দু দুইটির সংযোজক রেখার লম্ব দ্বিখন্ডকের সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-cq-0053",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "(–2,–5) বিন্দুগামী কোনো সরলরেখা x ও y অক্ষকে যথাক্রমে A ও B বিন্দুতে ছেদ করে যেন OA+2.OB =0, যেখানে O মূলবিন্দু।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-03-cq-0053-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "মূলবিন্দু এবং (-2,-5) বিন্দুগামী সরলরেখার সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-03-cq-0053-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "সরলরেখাটির সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-03-cq-0053-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "‘খ’ এ প্রাপ্ত সরলরেখা দ্বারা অক্ষদ্বয়ের মধ্যবর্তী খন্ডিত অংশের মধ্য বিন্দুর স্থানাঙ্ক নির্ণয় কর। উপরিউক্ত খন্ডিত অংশ কোনো বর্গের বাহু হলে তার ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-cq-0054",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-hm1/x-cq3-image115.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-03-cq-0054-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ABC ত্রিভুজের ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-03-cq-0054-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "AD BC হলে D বিন্দুর স্থানাঙ্ক নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-03-cq-0054-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ABC ত্রিভুজের ভরকেন্দ্র ও বৃত্তের কেন্দ্রের মধ্যবর্তী দূরত্ব নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-cq-0055",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 6,
+   "stimulus": {
+    "text": "AB সরলরেখার সমীকরণ 3x – y + 7= 0.",
+    "images": [
+     "data/media/hsc-hm1/x-cq3-image116.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-03-cq-0055-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "AB রেখাংশকে বর্গের বাহু ধরে বর্গের ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-03-cq-0055-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "রেখাটির সাথে $45^{০ কোণ উৎপন্ন করে এবং (-১, ২) বিন্দুগামী এরূপ রেখাদ্বয়ের সমীকরণ নির্ণয় কর।}$",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-cq-0056",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A(8,5), B (–4, –3) এবং C (-1,2) তিনটি বিন্দু।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-03-cq-0056-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\,\\hat{i}-\\hat{j}$এবং $\\,\\hat{i}+2\\hat{j}$ভেক্টর দুটির উপর লম্ব একক ভেক্টর নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-03-cq-0056-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "AB রেখার লম্ব সমদ্বিখন্ডক সরলরেখার সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-03-cq-0056-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "3 ঢালবিশিষ্ট রেখার সাথে $45^{০ উৎপন্ন করে এরূপ দুইটি সরলরেখার সমীকরণ নির্ণয় কর যা}$ C বিন্দুগামী।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-cq-0057",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-hm1/x-cq3-image119.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-03-cq-0057-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "এর মান বের কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-03-cq-0057-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "OB রেখার সমীকরণ ও OAB এর ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-03-cq-0057-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "LM রেখার সমীকরণ 3x – 3y + 5 = 0 এর সঠিকভাবে গাণিতিকভাবে যাচাই কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-cq-0058",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-hm1/x-cq3-image121.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-03-cq-0058-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "AB বাহু বিশিষ্ট বর্গের ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-03-cq-0058-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "D বিন্দুর স্থানাঙ্ক নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-03-cq-0058-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(২,-৩) বিন্দুগামী এবং AB রেখার সাথে ৪৫০ কোণ উৎপন্ন করে এমন সরল রেখার সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-mcq-0098",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( 2,\\frac{\\pi }{3} \\right)$ পোলার স্থানাঙ্কের কার্তেসীয় স্থানাঙ্ক কত?",
+   "options": {
+    "ক": "$\\left( 2,\\sqrt{2} \\right)$",
+    "খ": "$\\left( 1,\\sqrt{3} \\right)$",
+    "গ": "$\\left( 2,\\sqrt{3} \\right)$",
+    "ঘ": "$\\left( 2,2 \\right)$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-mcq-0099",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( \\sqrt{3},1 \\right)$ কার্তেসীয় স্থানাঙ্কের পোলার স্থানাঙ্ক কত?",
+   "options": {
+    "ক": "$\\left( 2,\\frac{\\pi }{4} \\right)$",
+    "খ": "$\\left( 2,\\frac{\\pi }{6} \\right)$",
+    "গ": "$\\left( 1,\\frac{\\pi }{3} \\right)$",
+    "ঘ": "$\\left( 2,\\frac{\\pi }{3} \\right)$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-mcq-0100",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$y-$অক্ষ ও $\\left( 7,2 \\right)$ বিন্দু থেকে $\\left( a,5 \\right)$ বিন্দুটির দূরত্ব সময় হবে, $a$ এর মান-",
+   "options": {
+    "ক": "$\\frac{25}{7}$",
+    "খ": "$\\frac{29}{7}$",
+    "গ": "$\\frac{31}{7}$",
+    "ঘ": "$\\frac{3}{6}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-mcq-0101",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোন সামান্তরিকের একটি কর্ণের প্রাপ্তবিন্দু $\\left( 3,-4 \\right)$ ও $\\left( -6,5 \\right)$ এবং এর তৃতীয় শীর্ষবিন্দু $\\left( -2,-1 \\right)$ হলে চতুর্থ শীর্ষবিন্দুর স্থানাঙ্ক-",
+   "options": {
+    "ক": "$\\left( 1,2 \\right)$",
+    "খ": "$\\left( -1,2 \\right)$",
+    "গ": "$\\left( 2,3 \\right)$",
+    "ঘ": "$\\left( 2,-3 \\right)$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-mcq-0102",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( 7,7 \\right)$ ও $\\left( -5,-10 \\right)$ বিন্দুদ্বয়ের সংযোগ রেখাকে $x-$অক্ষটি কি অনুপাতে ছেদ করে?",
+   "options": {
+    "ক": "$5:7$",
+    "খ": "$7:10$",
+    "গ": "$7:3$",
+    "ঘ": "$10:7$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-mcq-0103",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$a$এর মান কত হলে $\\left( 2,-1 \\right) ,$ $\\left( a+1,a-3 \\right)$ এবং $\\left( a+2,a \\right)$ বিন্দুত্রয় সমরেখা হবে?",
+   "options": {
+    "ক": "$\\frac{1}{2}$",
+    "খ": "$\\frac{1}{3}$",
+    "গ": "$2$",
+    "ঘ": "$\\frac{-1}{2}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-mcq-0104",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি ত্রিভুজের দুইটি শীর্ষবিন্দু $\\left( 2,7 \\right) ,\\left( 6,1 \\right)$ এবং এর ভরাকেন্দ্র $\\left( 6,4 \\right)$ হলে, তৃতীয় শীর্ষবিন্দুর স্থানাঙ্ক-",
+   "options": {
+    "ক": "$\\left( 6,7 \\right)$",
+    "খ": "$\\left( 6,-9 \\right)$",
+    "গ": "$\\left( 10,4 \\right)$",
+    "ঘ": "$\\left( -10,-4 \\right)$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-mcq-0105",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x^{2}+2kx+y^{2}=0$ রেখা $\\left( 2,-3 \\right)$ বিন্দুগামী হলে $k$ এর মান কত?",
+   "options": {
+    "ক": "$\\frac{7}{4}$",
+    "খ": "$\\frac{13}{2}$",
+    "গ": "$-\\frac{13}{4}$",
+    "ঘ": "$-2$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-mcq-0106",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x^{2}+y^{2}=37$ রেখাটি কোন বিন্দু দিয়ে যায়?",
+   "options": {
+    "ক": "$\\left( -5,3 \\right)$",
+    "খ": "$\\left( -5,2\\sqrt{3} \\right)$",
+    "গ": "$\\left( 5\\sqrt{3},2 \\right)$",
+    "ঘ": "$\\left( 6,2 \\right)$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-mcq-0107",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$Α$ও$Β$ বিন্দুর স্থানাঙ্ক যথাক্রমে$\\left( -2,4 \\right)$ এবং $\\left( 4,-5 \\right)$। $ΑΒ$ কে $C$ পর্যন্ত এমনভাবে বাড়ানো হলো যেন $ΑΒ=3ΒC,C$ বিন্দুর স্থানাঙ্ক কত?",
+   "options": {
+    "ক": "$\\left( 6,-8 \\right)$",
+    "খ": "$\\left( -Ρ,12 \\right)$",
+    "গ": "$\\left( 12,-15 \\right)$",
+    "ঘ": "কোনটিই নয়"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-mcq-0108",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোন বিন্দুর কার্তেসীয় স্থানজ $\\left( x,y \\right)$ এবং পোলার স্থানে $\\left( r,\\theta \\right)$ হলে-\ni) $x$ কে ভুজ এবং $y$ কে কোটি বলা হয়।\nii) $r$ কে ব্যাসার্ধ ভেক্টর এবং $\\theta$ কে ভেক্টর কোণ বলা হয়।\niii) স্থানাঙ্কদ্বয়ের মধ্যে সম্পর্ক হলো, $\\begin{matrix}x=rsin\\theta \\\\ y=rcos\\theta \\end{matrix}$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "iii",
+    "ঘ": "i, ii, ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-mcq-0109",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$ΡQ$= কত?",
+   "options": {
+    "ক": "$10\\sqrt{5}$",
+    "খ": "$20\\sqrt{5}$",
+    "গ": "$10\\sqrt{10}$",
+    "ঘ": "$20\\sqrt{10}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-mcq-0110",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( 2,-3 \\right)$ এবং $\\left( 2, \\right.$ $\\left. 2 \\right)$ বিন্দুদ্বয়ের মধ্যকার দূরুত্ব?",
+   "options": {
+    "ক": "$2$ একক",
+    "খ": "$3$ একক",
+    "গ": "$4$ একক",
+    "ঘ": "$5$ একক"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-mcq-0111",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$2x+3y+5=0$ রেখাটির ঢাল",
+   "options": {
+    "ক": "$2$",
+    "খ": "$3$",
+    "গ": "$\\frac{3}{2}$",
+    "ঘ": "$-\\frac{2}{3}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-mcq-0112",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$3x+2y+1=0$ রেখার সমান্তরাল এবং মূলবিন্দুগামী রেখার সমীকরণ",
+   "options": {
+    "ক": "$3x-2y=0$",
+    "খ": "$2x-3y=0$",
+    "গ": "$2x-3y-1=0$",
+    "ঘ": "$2x+3y=0$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-mcq-0113",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি সরলরেখা $Α\\left( 0,-4 \\right)$ এবং $Β\\left( -6,2 \\right)$ বিন্দুগামী; রেখাটির সমূকরণ",
+   "options": {
+    "ক": "$x+y+4=0$",
+    "খ": "$x+y-4=0$",
+    "গ": "$x-y+4=0$",
+    "ঘ": "$y-x+4=0$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-mcq-0114",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "মূলবিন্দু এবং $\\left( x_{1},y_{1} \\right)$বিন্দুদ্বয়ের সংযোগ লম্বদ্বিখন্ডক রেখার সমীকরণ:",
+   "options": {
+    "ক": "$y=mx$",
+    "খ": "$y=\\frac{y_{1}}{x_{1}}x$",
+    "গ": "$y-y_{1}=m\\left( x-x_{1} \\right)$",
+    "ঘ": "$y=\\frac{x_{1}}{y_{1}}x$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-mcq-0115",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( 2,1 \\right)$ এবং $\\left( 6,3 \\right)$ বিন্দুদ্বয়ের সংযোগ রেখার লম্বদ্বিখন্ডক রেখার সমীকরণ:",
+   "options": {
+    "ক": "$2x+y=10$",
+    "খ": "$2x-y=8$",
+    "গ": "$x+2y=10$",
+    "ঘ": "$x-2y=6$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-mcq-0116",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( 1,2 \\right)$বিন্দুগামী এবং $3x-4y+8=0$ রেখার লম্ব এরূপ রেখার সমীকরণ",
+   "options": {
+    "ক": "$4x+3y=10$",
+    "খ": "$4x+3y+10=0$",
+    "গ": "$4x+3y-6=0$",
+    "ঘ": "$4x+3y=8$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-mcq-0117",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x=a,y=b$ এবং $y=mx$রেখাত্রয় দ্বারা গঠিত ত্রিভুজের ক্ষেত্রফল?",
+   "options": {
+    "ক": "$\\frac{1}{2m}\\left( b-ma \\right) ^{2}$",
+    "খ": "$\\frac{1}{2m}\\left( ma-b \\right) ^{2}$",
+    "গ": "$\\frac{1}{m}\\left( ma-b \\right)$",
+    "ঘ": "$\\frac{m}{2}\\left( b-ma \\right) ^{2}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-mcq-0118",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি সরলরেখা অক্ষদ্বয়ের মধ্যবর্তী খন্ডিত অংশ $\\left( 2,3 \\right)$ বিন্দুতে সমদ্ধিখন্ডিত হলে, রেখাটি সমীকরণ?",
+   "options": {
+    "ক": "$4x+4y=10$",
+    "খ": "$3x+2y=12$",
+    "গ": "$4x+3y=8$",
+    "ঘ": "$4y+3x=6$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-mcq-0119",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x-$অক্ষের উপর লম্ব এবং $\\left( 4,-7 \\right)$ বিন্দুগামী সরলরেখা সমীকরণ-",
+   "options": {
+    "ক": "$x=4$",
+    "খ": "$x+7=0$",
+    "গ": "$x+4=0$",
+    "ঘ": "$y-7=0$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-mcq-0120",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$y-$ অক্ষের উপর এবং $\\left( 5,6 \\right)$ বিন্দুগামী সরলরেখা সমীকরণ-",
+   "options": {
+    "ক": "$x=5$",
+    "খ": "$y=6$",
+    "গ": "$x+5=0$",
+    "ঘ": "$y+6=0$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-mcq-0121",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "মূল বিন্দু হতে $12x-5y+26=0$ রেখার দূরুত্ব:",
+   "options": {
+    "ক": "$2$",
+    "খ": "$3$",
+    "গ": "$\\frac{11}{13}$",
+    "ঘ": "$4$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-mcq-0122",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$3x-2y-4=0$ রেখার ঢাল কোনটি?",
+   "options": {
+    "ক": "$\\frac{2}{3}$",
+    "খ": "$\\frac{-3}{2}$",
+    "গ": "$\\frac{3}{2}$",
+    "ঘ": "$\\frac{-2}{3}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-mcq-0123",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( h,k \\right)$ বিন্দুগামী এবং $-2$ ঢালবিশিষ্ট রেখার সমীকরণ কোনটি?",
+   "options": {
+    "ক": "$y=2x+h+k$",
+    "খ": "$y+2x+k+2h$",
+    "গ": "$y+2x=h+k$",
+    "ঘ": "$2x-y+k+h=0$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-mcq-0124",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x+y=0$ এবং $2x-y+3=0$ রেখাদ্বয়ের ছেদবিন্দু কোনটি?",
+   "options": {
+    "ক": "$\\left( 0,3 \\right)$",
+    "খ": "$\\left( -1,1 \\right)$",
+    "গ": "$\\left( 1,-1 \\right)$",
+    "ঘ": "$\\left( -\\frac{1}{3},\\frac{1}{3} \\right)$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-mcq-0125",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$2x+3y+5=0$ এবং $60^{ο}$ রেখাদ্বয়ের অর্ন্তগত কোণ কোনটি?",
+   "options": {
+    "ক": "$30^{ο}$",
+    "খ": "$60^{ο}$",
+    "গ": "$90^{ο}$",
+    "ঘ": "$135^{ο}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-mcq-0126",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$4x+7y+2=0$এবং $12x+21y=0$ রেখাদ্বয়ের অর্ন্তগত কোণ কোনটি?",
+   "options": {
+    "ক": "$120^{ο}$",
+    "খ": "$60^{ο}$",
+    "গ": "$0^{ο}$",
+    "ঘ": "$45^{ο}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-mcq-0127",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( -2,3 \\right)$ হতে $12x+5y-7=0$ রেখার লম্ব দুরুত্ব কোনটি?",
+   "options": {
+    "ক": "$\\frac{-7}{13}$",
+    "খ": "$\\frac{12}{13}$",
+    "গ": "$\\frac{16}{13}$",
+    "ঘ": "$\\frac{17}{26}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-mcq-0128",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$3x-4y+1=0$ এবং $3x-4y+3=0$ সমান্তরাল রেখাদ্বয়ের দূরত্ব কত?",
+   "options": {
+    "ক": "$\\frac{5}{9}$একক",
+    "খ": "$\\frac{9}{5}$একক",
+    "গ": "$\\frac{7}{5}$একক",
+    "ঘ": "$\\frac{4}{5}$ একক"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-mcq-0129",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$3x-4y-12=0$ একটি সরলরেখার সমীকরণ।",
+   "options": {
+    "ক": "$\\frac{4}{3}$একক",
+    "খ": "$\\frac{12}{5}$একক",
+    "গ": "$\\frac{3}{4}$একক",
+    "ঘ": "$\\frac{7}{12}$ একক"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-mcq-0130",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনটি মূলবিন্দুগামী রেখার সমীকরণ?",
+   "options": {
+    "ক": "$y=mx$",
+    "খ": "$x^{2}-y^{2}=0$",
+    "গ": "$x+2y=0$",
+    "ঘ": "সবগুলি"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-mcq-0131",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$a_{1}x+b_{1}y+c_{1}=0,$ $a_{2}x+b_{2}y+c_{2}=0$ রেখাদ্বয় সমান্তরাল হওয়ার শর্ত কোনটি?",
+   "options": {
+    "ক": "$\\frac{a_{1}}{a_{2}}=\\frac{b_{1}}{b_{2}}$",
+    "খ": "$\\frac{a_{1}}{a_{2}}=\\frac{c_{1}}{c_{2}}$",
+    "গ": "$\\frac{b_{1}}{b_{2}}=\\frac{c_{1}}{c_{2}}$",
+    "ঘ": "$\\frac{a_{1}}{a_{2}}=\\frac{b_{1}}{b_{2}}=\\frac{c_{1}}{c_{2}}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-mcq-0132",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$4x-3y+2=0$ এবং $8x-6y-9=0$ সমান্তরাল দূরুত্ব কোনটি?",
+   "options": {
+    "ক": "$\\frac{13}{10}$",
+    "খ": "$\\frac{10}{13}$",
+    "গ": "$-\\frac{13}{10}$",
+    "ঘ": "$\\frac{1}{13}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-mcq-0133",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "মূলবিন্দু হতে $ax+by+c=0$ রেখার উপর অংকিত লম্বের দৈর্ঘ্য কোনটি?",
+   "options": {
+    "ক": "$\\frac{a}{\\sqrt{a^{2}+b^{2}}}$",
+    "খ": "$\\frac{b}{\\sqrt{a^{2}+b^{2}}}$",
+    "গ": "$\\frac{1}{\\sqrt{a^{2}+b^{2}}}$",
+    "ঘ": "$\\frac{c}{\\sqrt{a^{2}+b^{2}}}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-mcq-0134",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$y=mx+c$ সরলরেখাটির ক্ষেত্রে-\ni) রেখাটি মূলবিন্দুগামী।\nii) $m$ হলো রেখার ঢাল।\niii) $c$ হলো $Y-$ অক্ষের খন্ডিতাংশের দৈর্ঘ্য।\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i",
+    "ঘ": "i, ii, ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-mcq-0135",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$Ρ$ বিন্দু হতে রেখাটির লম্ব দূরত্ব কত?",
+   "options": {
+    "ক": "$-2$",
+    "খ": "$2$",
+    "গ": "$1$",
+    "ঘ": "$-1$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-mcq-0136",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$Ρ$ বিন্দুগামী এবং $3x+4y-5=0$ রেখার সমান্তরাল রেখার সমীকরণ কোনটি?",
+   "options": {
+    "ক": "$3x-4y-5=0$",
+    "খ": "$3x-4y+5=0$",
+    "গ": "$3x+4y+15=0$",
+    "ঘ": "$3x+4y+5=0$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-mcq-0137",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( h,k \\right)$ বিন্দুগামী ও $1$ ঢালবিশিষ্ট সরলরেখার সমীকরণ-",
+   "options": {
+    "ক": "$y=x+k=h$",
+    "খ": "$y=x+h-k$",
+    "গ": "$y+x=k-h$",
+    "ঘ": "$y=\\frac{k}{h}x+1$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-mcq-0138",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "পেপোলার স্থানাঙ্ক পদ্ধতিতে পোলের স্থানাঙ্ক কত?",
+   "options": {
+    "ক": "$\\left( 0,0 \\right)$",
+    "খ": "$\\left( 0,\\pi \\right)$",
+    "গ": "$\\left( 0,2\\pi \\right)$",
+    "ঘ": "সবগুলি"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-mcq-0139",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\theta =\\frac{\\pi }{4}$ দ্বারা কি নির্দেশিত হয়?",
+   "options": {
+    "ক": "সরলরেখা",
+    "খ": "বৃত্ত",
+    "গ": "উপবৃত্ত",
+    "ঘ": "অধিবৃত্ত"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-mcq-0140",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সম্পকটি কার্তেসীয় তলে প্রকাশ করে?",
+   "options": {
+    "ক": "সরল রেখা",
+    "খ": "বক্ররেখা",
+    "গ": "বৃত্ত",
+    "ঘ": "বিন্দু"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-mcq-0141",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$2x-3y+7=0$ রেখার উপর লম্ব এবং $y-$ অক্ষের ধনাত্মক দিক থেকে $4$ একক দূরত্বে ছেদ করে। এমন সরলরেখার সমীকরণ-",
+   "options": {
+    "ক": "$2x+3y-8=0$",
+    "খ": "$3x+2y-8=0$",
+    "গ": "$2x+3y=0$",
+    "ঘ": "$3x+2y+8=0$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-mcq-0142",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$3x+7y-2=0$ সরলরেখার উপর লম্ব এবং $\\left( 2,1 \\right)$ বিন্দুগামী সরলরেখার সমীকরণ-",
+   "options": {
+    "ক": "$3x+7y-2=0$",
+    "খ": "$7x-3y-11=0$",
+    "গ": "$7x+3y-17=0$",
+    "ঘ": "$7x-3y-2=0$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-03-mcq-0143",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$y=6$ রেখাটি $x=5$ রেখাকে এবং $y^{2}=a\\left( x-7 \\right)$ বক্ররেখাকে যথাক্রমে $Α$ ও $Β$বিন্দুকে ছেদ করে। $ΑΒ$ এর দৈর্ঘ্য $7$ একক ঋণাত্মক হলে এর মান কত?",
+   "options": {
+    "ক": "$-4$",
+    "খ": "$-5$",
+    "গ": "$-6$",
+    "ঘ": "$-7$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

@@ -4134,6 +4134,2707 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0036",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "১। A= $\\left[ \\begin{matrix}a & 1 & 2 \\\\ 1 & 2 & 3 \\\\ 3 & 1 & 1\\end{matrix} \\right]$, D = $\\left[ \\begin{matrix}3+x & 4 & K \\\\ 4 & K+x & 3 \\\\ K & 3 & 4+x\\end{matrix} \\right]$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0036-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "a = 5 হলে 2 $A^{2}$ এর মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, A = $\\left[ \\begin{matrix}a & 1 & 2 \\\\ 1 & 2 & 3 \\\\ 3 & 1 & 1\\end{matrix} \\right]$=$\\left[ \\begin{matrix}5 & 1 & 2 \\\\ 1 & 2 & 3 \\\\ 3 & 1 & 1\\end{matrix} \\right]$ $\\left[ \\because a=5 \\right]$\n$\\begin{matrix}\\therefore A^{2}=A.A=\\left[ \\begin{matrix}5 & 1 & 2 \\\\ 1 & 2 & 3 \\\\ 3 & 1 & 1\\end{matrix} \\right] \\left[ \\begin{matrix}5 & 1 & 2 \\\\ 1 & 2 & 3 \\\\ 3 & 1 & 1\\end{matrix} \\right] \\\\ \\end{matrix}$\n=$\\left[ \\begin{matrix}25+ & 1+ & 6 \\\\ 5+ & 2+ & 9 \\\\ 15+ & 1+ & 3\\end{matrix} \\right.$ $\\begin{matrix}5+ & 2+ & 2 \\\\ 1+ & 4+ & 3 \\\\ 3+ & 2+ & 1\\end{matrix}$ $\\left. \\begin{matrix}10+ & 3+ & 2 \\\\ 2+ & 6+ & 3 \\\\ 6+ & 3+ & 1\\end{matrix} \\right]$\n=$\\left[ \\begin{matrix}32 & 9 & 15 \\\\ 16 & 8 & 11 \\\\ 19 & 6 & 10\\end{matrix} \\right]$\n$\\therefore 2A^{2}$ =$\\left[ \\begin{matrix}64 & 18 & 30 \\\\ 32 & 16 & 22 \\\\ 38 & 12 & 20\\end{matrix} \\right]$ (Ans.)"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0036-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "a = 0 হলে, $A^{–1}$ নির্ণয় কর।",
+     "modelAnswer": "a = 0 হলে, A = $\\left[ \\begin{matrix}0 & 1 & 2 \\\\ 1 & 2 & 3 \\\\ 3 & 1 & 1\\end{matrix} \\right]$\nA ম্যাট্রিক্সের সহগুণক যথাক্রমে\n$\\begin{matrix}A_{11}=2-3=-1;A_{12}=(1-9)=8;A_{13}=1-6=-5 \\\\ A_{21}=-(1-2)=1;A_{22}=0-6=-6;A_{23}=0-1=-1 \\\\ A_{31}=3-4=-1;A_{32}=-(0-2)=2;A_{33}=0-1=-1\\end{matrix}$\n$\\therefore adj(A)=\\left[ \\begin{matrix}-1 & 8 & -5 \\\\ 1 & -6 & 3 \\\\ -1 & 2 & -1\\end{matrix} \\right] ^{r}=\\left[ \\begin{matrix}-1 & 1 & -1 \\\\ 8 & -6 & 2 \\\\ -5 & 3 & -1\\end{matrix} \\right]$\n$\\therefore det(A)=\\left| A \\right. \\left. \\right| =0(2-3)-1(1-9)+2(1-6)$\n= 0 + 8 – 10 = - 2\n$\\therefore A^{-1}=\\frac{1}{det(A)}adj(A)=\\frac{1}{-2}\\left[ \\begin{matrix}-1 & 1 & -1 \\\\ 8 & -6 & 2 \\\\ -5 & 3 & -1\\end{matrix} \\right] (Ans.)$"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0036-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "K=2 এবং D = 0 হলে সমীকরণটি সমাধান কর।",
+     "modelAnswer": "k = 2 এবং D = 0 হলে,\nD = $\\left| \\begin{matrix}3+x & 4 & 2 \\\\ 4 & 2+x & 3 \\\\ 2 & 3 & 4+x\\end{matrix} \\right| =0$\nবা, $\\left| \\begin{matrix}9+x & 4 & 2 \\\\ 9+x & 2+x & 3 \\\\ 9+x & 3 & 4+x\\end{matrix} \\right| =0;[c_{1}+c_{2}+c_{3}\\to c^{'}_{1}$\nবা, (9+x)$\\left| \\begin{matrix}1 & 4 & 2 \\\\ 1 & 2+x & 3 \\\\ 1 & 3 & 4+x\\end{matrix} \\right| =0$\nবা, (9+x)$\\left| \\begin{matrix}0 & 2-x & -1 \\\\ 0 & x-1 & 1-x \\\\ 1 & 3 & 4+x\\end{matrix} \\right| =0;\\left[ \\begin{matrix}R_{1}^{'}= & R_{1}-R_{2} \\\\ R_{2}^{'}= & R_{2}-R_{3}\\end{matrix} \\right]$\nবা, (9+x) {0-0+1(-2-2x+x${}^{2}$+x-1)}=0\n$\\therefore (9+x)(x^{2}-3)=0$\nহয়, 9 + x = 0 অথবা, $x^{2}$- 3 = 0\n$\\therefore$x = - 9 বা, $x^{2}$= 3\n$\\therefore x=\\pm \\sqrt{3}$\n$\\therefore$ নির্ণেয় সমাধান: x = - 9 অথবা, $\\pm \\sqrt{3}$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0037",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A= $\\left| \\begin{matrix}1 & 2 & 0 \\\\ 3 & 0 & 4 \\\\ 0 & 5 & 6\\end{matrix} \\right|$; $\\left| \\begin{matrix}u & v & w \\\\ u^{2} & v^{2} & w^{2} \\\\ u^{3} & v^{3} & w^{3}\\end{matrix} \\right|$= 0 (u $\\neq$ 0, v $\\neq$ 0, w $\\neq$ 0).",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0037-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "B= $\\left| \\begin{matrix}1 & 2 \\\\ 3 & 4\\end{matrix} \\right|$, C= $\\left| \\begin{matrix}5 & 6 \\\\ 7 & 8\\end{matrix} \\right|$ হলে ($BC)^{T}$ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, B = $\\left[ \\begin{matrix}1 & 2 \\\\ 3 & 4\\end{matrix} \\right]$ এবং C = $\\left[ \\begin{matrix}5 & 6 \\\\ 7 & 8\\end{matrix} \\right]$\n$\\therefore BC=\\left[ \\begin{matrix}1 & 2 \\\\ 3 & 4\\end{matrix} \\right] \\left[ \\begin{matrix}5 & 6 \\\\ 7 & 8\\end{matrix} \\right] =\\left[ \\begin{matrix}5 & 14 \\\\ 15 & 28\\end{matrix} \\right.$ $\\left. \\begin{matrix}6+ & 16 \\\\ 18+ & 32\\end{matrix} \\right] =\\left[ \\begin{matrix}19 & 22 \\\\ 43 & 50\\end{matrix} \\right]$\n$(BC)^{T}=\\left[ \\begin{matrix}19 & 43 \\\\ 22 & 50\\end{matrix} \\right] (Ans.)$"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0037-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, u = v = w।",
+     "modelAnswer": "দেওয়া আছে, $\\left[ \\begin{matrix}u & v & w \\\\ u^{2} & v^{2} & w^{2} \\\\ u^{3} & v^{3} & w^{3}\\end{matrix} \\right] =0$\nবা, uvw $\\left| \\begin{matrix}1 & 1 & 1 \\\\ u & v & w \\\\ u^{2} & v^{2} & w^{2}\\end{matrix} \\right| =0$\nবা, uvw $\\left| \\begin{matrix}0 & 0 & 1 \\\\ u-v & v-w & w \\\\ u^{2}-v^{2} & v^{2}-w^{2} & w^{2}\\end{matrix} \\right| =0[C_{1}^{'}=C_{1}-C_{2}.C_{2}^{'}=C_{2}-C_{3}]$\nবা, uvw $\\left| \\begin{matrix}u-v & v-w \\\\ (u+v)(u-v) & (v+w)(v-w)\\end{matrix} \\right| =0$\nবা, uvw (u-v) (v-w) (v+w-u-v) = 0\nবা, uvw (u-v) (v-w) (w-u) = 0\n$\\therefore (u-v)\\ (v-w)\\ (w-u)\\ =\\ 0$ [$\\because u,v,w\\neq 0]$\nহয়, u – v = 0 অথবা, v – w = 0 অথবা, w – u = 0\n$\\therefore$ u = v….(i) $\\therefore$v = w…(ii) $\\therefore$ w = u… (iii)\n(i), (ii) ও (iii) হতে পাই,\nu = v = w (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0037-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$A^{–1}$এর মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, A = $\\left[ \\begin{matrix}1 & 2 & 0 \\\\ 3 & 0 & 4 \\\\ 0 & 5 & 6\\end{matrix} \\right]$\n$\\therefore$det (A) = $\\left[ \\begin{matrix}1 & 2 & 0 \\\\ 3 & 0 & 4 \\\\ 0 & 5 & 6\\end{matrix} \\right]$\n= 1(0-20)-2(18-0)+0\n= -20-36 = -56\nএখন, A ম্যাট্রিক্সের সহগুণক যথাক্রমে,\n$\\begin{matrix}A_{11}=0-20=-20;A_{12}=-(18-0)=-18;A_{13}=15-0=15 \\\\ A_{21}=-(12-0)=-12;A_{22}=6-0=6;A_{23}=-(5-0)=-5 \\\\ A_{31}=8-0=8;A_{32}=-(4-0)=-4;A_{33}=0-6=-6\\end{matrix}$\n$\\therefore$adj (A) = $\\left[ \\begin{matrix}-20 & -12 & 15 \\\\ -12 & 6 & -5 \\\\ 8 & -4 & -6\\end{matrix} \\right] ^{T}=\\left[ \\begin{matrix}-20 & -12 & 8 \\\\ -18 & 6 & -4 \\\\ 15 & -5 & -6\\end{matrix} \\right]$\n$\\therefore$A${}^{-1}=\\frac{1}{det(A)}adj(A)$\n= $\\frac{1}{-56}\\left[ \\begin{matrix}-20 & -12 & 8 \\\\ -18 & 6 & -4 \\\\ 15 & -5 & -6\\end{matrix} \\right] (Ans.)$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0038",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি সমীকরণ জোট AX = B, যেখানে\nA=$\\left| \\begin{matrix}1 & \\lambda & 3 \\\\ 2 & 1 & \\lambda \\\\ 5 & 4 & 7\\end{matrix} \\right| ,X=\\left[ \\begin{matrix}x \\\\ y \\\\ z\\end{matrix} \\right] B=\\left[ \\begin{matrix}2 \\\\ 1 \\\\ 4\\end{matrix} \\right]$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0038-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সমীকরণ জোটটি নির্ণয় করো।",
+     "modelAnswer": "ক. দেওয়া আছে, A = $\\left| \\begin{matrix}1 & \\lambda & 3 \\\\ 2 & 1 & \\lambda \\\\ 5 & 4 & 7\\end{matrix} \\right| ,X=\\left[ \\begin{matrix}x \\\\ y \\\\ z\\end{matrix} \\right] B=\\left[ \\begin{matrix}2 \\\\ 1 \\\\ 4\\end{matrix} \\right]$\n$\\therefore AX=$ $\\left| \\begin{matrix}1 & \\lambda & 3 \\\\ 2 & 1 & \\lambda \\\\ 5 & 4 & 7\\end{matrix} \\right| \\left[ \\begin{matrix}x \\\\ y \\\\ z\\end{matrix} \\right] =\\left[ \\begin{matrix}x+ & \\lambda y+ & 3z \\\\ 2x+ & y+ & \\lambda z \\\\ 5x & 4y & 7z\\end{matrix} \\right]$\n$\\therefore$ $\\left[ \\begin{matrix}x+ & \\lambda y+ & 3z \\\\ 2x+ & y+ & \\lambda z \\\\ 5x & 4y & 7z\\end{matrix} \\right] =\\left[ \\begin{matrix}2 \\\\ 1 \\\\ 4\\end{matrix} \\right] [\\because AX=B]$\n$\\therefore$নির্ণেয় সমীকরণ জোট,\n$\\begin{matrix}x+\\lambda y+3z=2 \\\\ 2x+y+\\lambda z=1 \\\\ 5x+4y+7z=4\\end{matrix}$"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0038-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\lambda$ এর কোন মানগুলির জন্য A ম্যাট্রিক্সটি ব্যাতিক্রমী তা নির্ণয় করো।",
+     "modelAnswer": "A ম্যাট্রিক্সটি ব্যতিক্রমী হলে det(A)=0\n$\\therefore$ $\\left| \\begin{matrix}1 & \\lambda & 3 \\\\ 2 & 1 & \\lambda \\\\ 5 & 4 & 7\\end{matrix} \\right| =0$\nবা, $1\\left| \\begin{matrix}1 & \\lambda \\\\ 4 & 7\\end{matrix} \\right| -\\lambda \\left| \\begin{matrix}2 & \\lambda \\\\ 5 & 7\\end{matrix} \\right| +3\\left| \\begin{matrix}2 & 1 \\\\ 5 & 4\\end{matrix} \\right| =0$\nবা, (7 - 4$\\lambda$) - $\\lambda$ (14 - 5$\\lambda$) + 3 (8 - 5) = 0\nবা, 7-4$\\lambda$--14$\\lambda$+5$\\lambda$ ${}^{2}$+9=0 বা, 5$\\lambda ^{2}-18\\lambda +16=0$\nবা, 5$\\lambda ^{2}-10\\lambda -8\\lambda +16=0$ বা, $5\\lambda (\\lambda -2)-8(\\lambda -2)=0$\nবা, ($\\lambda -2)(5\\lambda -8)=0\\therefore \\lambda =2,\\frac{8}{2}$\n$\\lambda$এর মান 2 অথবা $\\frac{8}{2}$ হলে A ম্যাট্রিক্সটি ব্যতিক্রমী হবে। (Ans.)"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0038-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\lambda$=1 এর জন্য সমীকরণ জোটটি ম্যাট্রিক্স পদ্ধতির সাহায্যে সমাধান করো।",
+     "modelAnswer": "$\\lambda =1$ এর জন্য A = $\\left[ \\begin{matrix}1 & 1 & 3 \\\\ 2 & 1 & 1 \\\\ 5 & 4 & 7\\end{matrix} \\right]$\n$\\therefore detA=1(7-4)-1(14-5)+3(8-5)=3-9+9=3$\nএখন, $A_{11}=(-1)^{1+1}\\left| \\begin{matrix}1 & 1 \\\\ 4 & 7\\end{matrix} \\right| =1(7-4)=3$\n$\\begin{matrix}A_{12}=(-1)^{1+2}\\left| \\begin{matrix}2 & 1 \\\\ 5 & 7\\end{matrix} \\right| =-1(14-5)=-9 \\\\ A_{13}=(-1)^{1+3}\\left| \\begin{matrix}2 & 1 \\\\ 5 & 4\\end{matrix} \\right| =1(8-5)=3 \\\\ A_{21}=(-1)^{2+1}\\left| \\begin{matrix}1 & 3 \\\\ 4 & 7\\end{matrix} \\right| =1(7-12)=5 \\\\ A_{22}=(-1)^{2+2}\\left| \\begin{matrix}1 & 3 \\\\ 5 & 7\\end{matrix} \\right| =1(7-15)=-8 \\\\ A_{23}=(-1)^{2+3}\\left| \\begin{matrix}1 & 1 \\\\ 5 & 4\\end{matrix} \\right| =-1(4-5)=1 \\\\ A_{31}=(-1)^{3+1}\\left| \\begin{matrix}1 & 3 \\\\ 1 & 1\\end{matrix} \\right| =1(1-3)=-2 \\\\ A_{32}=\\left( -1 \\right) ^{3+2}\\left| \\begin{matrix}1 & 3 \\\\ 2 & 1\\end{matrix} \\right| =-1(1-6)=5 \\\\ A_{33}=(-1)^{3+3}\\left| \\begin{matrix}1 & 1 \\\\ 2 & 1\\end{matrix} \\right| =1(1-2)=-1\\end{matrix}$\n$\\therefore A^{-1}=\\frac{1}{detA}\\left[ \\begin{matrix}A_{11} & A_{21} & A_{31} \\\\ A_{12} & A_{22} & A_{32} \\\\ A_{13} & A_{23} & A_{33}\\end{matrix} \\right] =\\frac{1}{3}\\left[ \\begin{matrix}3 & 5 & -2 \\\\ -9 & -8 & 5 \\\\ 3 & 1 & -1\\end{matrix} \\right]$\nএখন, AX=B$\\Rightarrow X=A^{-1}B$\n$\\begin{matrix}\\therefore \\left[ \\begin{matrix}x \\\\ y \\\\ z\\end{matrix} \\right] =\\frac{1}{3}\\left[ \\begin{matrix}3 & 5 & 2 \\\\ -9 & -8 & 5 \\\\ 3 & 1 & -1\\end{matrix} \\right] \\left[ \\begin{matrix}2 \\\\ 1 \\\\ 4\\end{matrix} \\right] \\\\ =\\frac{1}{3}\\left[ \\begin{matrix}6+ & 5- & 8 \\\\ -18 & -8 & +20 \\\\ 6+ & 1 & -4\\end{matrix} \\right] =\\frac{1}{3}\\left[ \\begin{matrix}3 \\\\ 6 \\\\ 3\\end{matrix} \\right] =\\left[ \\begin{matrix}1 \\\\ -2 \\\\ 1\\end{matrix} \\right] \\\\ \\therefore x=1,y=-2,x=1\\end{matrix}$\nনির্ণেয় সমাধান, (x, y, z) = (1, - 2, 1) (Ans.)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0039",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$A=\\left[ \\begin{matrix}1 & 1 & 1 \\\\ 1 & 2 & 1 \\\\ 1 & 1 & 2\\end{matrix} \\right]$, $B=\\left[ \\begin{matrix}1 & -2 & 2 \\\\ -2 & 0 & -2 \\\\ 2 & -2 & 0\\end{matrix} \\right] ,$ $C=\\left[ \\begin{matrix}1 \\\\ 2 \\\\ 0\\end{matrix} \\right] ;$ $P=\\left[ \\begin{matrix}x \\\\ y \\\\ z\\end{matrix} \\right]$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0039-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "যদি $A+B=S$ হয় তবে দেখাও যে $S$ একটি প্রতিসম ম্যাট্রিক্স।",
+     "modelAnswer": "দেওয়া আছে, $A=\\left[ \\begin{matrix}1 & 1 & 1 \\\\ 1 & 2 & 1 \\\\ 1 & 1 & 2\\end{matrix} \\right]$\nএবং $B=\\left[ \\begin{matrix}1 & -2 & 2 \\\\ -2 & 0 & -2 \\\\ 2 & -2 & 0\\end{matrix} \\right] ,$\nএখন, $S=A+B$\n$=\\left[ \\begin{matrix}1 & 1 & 1 \\\\ 1 & 2 & 1 \\\\ 1 & 1 & 2\\end{matrix} \\right] +$ $\\left[ \\begin{matrix}1 & -2 & 2 \\\\ -2 & 0 & -2 \\\\ 2 & -2 & 0\\end{matrix} \\right]$\n= $\\left[ \\begin{matrix}2 & -1 & 3 \\\\ -1 & 2 & -1 \\\\ 3 & -1 & 2\\end{matrix} \\right]$\n$\\therefore$S একটি প্রতিসম ম্যাট্রিক্স। (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0039-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$B^{2}+5A-2Ι$ এর মান নির্ণয় কর।",
+     "modelAnswer": "$B^{2}=\\left[ \\begin{matrix}1 & -2 & 2 \\\\ -2 & 0 & -2 \\\\ 2 & -2 & 0\\end{matrix} \\right] \\left[ \\begin{matrix}1 & -2 & 2 \\\\ -2 & 0 & -2 \\\\ 2 & -2 & 0\\end{matrix} \\right]$\n$=\\left| \\begin{matrix}1+ & 4 & +4 \\\\ -2 & +0 & -4 \\\\ 2 & +4 & +0\\end{matrix} \\right.$ $\\begin{matrix}-2 & +0 & -4 \\\\ 4 & +0 & +4 \\\\ -4 & +0 & +0\\end{matrix}$ $\\left. \\begin{matrix}2 & +4 & +0 \\\\ -4 & +0 & +0 \\\\ 4 & +4 & +0\\end{matrix} \\right|$\n$=\\begin{matrix}9 & -6 & 6 \\\\ -6 & 8 & -4 \\\\ 6 & -4 & 8\\end{matrix}$\n$\\therefore B^{2}+5A-21=\\left[ \\begin{matrix}9 & -6 & 6 \\\\ -6 & 8 & -4 \\\\ 6 & -4 & 8\\end{matrix} \\right] +5\\left[ \\begin{matrix}1 & 1 & 1 \\\\ 1 & 2 & 1 \\\\ 1 & 1 & 2\\end{matrix} \\right] -2\\left[ \\begin{matrix}1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1\\end{matrix} \\right]$\n= $\\left[ \\begin{matrix}9 & -6 & 6 \\\\ -6 & 8 & -4 \\\\ 6 & -4 & 8\\end{matrix} \\right] +\\left[ \\begin{matrix}5 & 5 & 5 \\\\ 5 & 10 & 5 \\\\ 5 & 5 & 10\\end{matrix} \\right] -\\left[ \\begin{matrix}2 & 0 & 0 \\\\ 0 & 2 & 0 \\\\ 0 & 0 & 2\\end{matrix} \\right]$\n$=\\left[ \\begin{matrix}9 & +5 & -2 \\\\ -6 & +5 & -0 \\\\ 6 & +5 & -0\\end{matrix} \\right.$ $\\begin{matrix}-6 & +5 & -0 \\\\ 8 & +10 & -2 \\\\ -4 & +5 & -0\\end{matrix}$ $\\left. \\begin{matrix}6 & +5 & -0 \\\\ -4 & +5 & -0 \\\\ 8 & +10 & -2\\end{matrix} \\right]$\n$=\\left[ \\begin{matrix}12 & -1 & 11 \\\\ -1 & 16 & 1 \\\\ 11 & 1 & 16\\end{matrix} \\right] (Ans)$"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0039-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$AP=C`$ হলে নির্ণায়কের সাহায্যে সমাধান কর।",
+     "modelAnswer": "$A=\\left[ \\begin{matrix}1 & 1 & 1 \\\\ 1 & 2 & 1 \\\\ 1 & 1 & 2\\end{matrix} \\right]$ এবং $C=\\left[ \\begin{matrix}1 \\\\ 2 \\\\ 0\\end{matrix} \\right]$\n$\\begin{matrix}\\Delta =\\left[ \\begin{matrix}1 & 1 & 1 \\\\ 1 & 2 & 1 \\\\ 1 & 1 & 2\\end{matrix} \\right] \\\\ =1\\left( 4-1 \\right) -1\\left( 2-1 \\right) +1\\left( 1-2 \\right) \\\\ =3-1-1=1 \\\\ \\Delta _{x}=\\left[ \\begin{matrix}1 & 1 & 1 \\\\ 2 & 2 & 1 \\\\ 0 & 1 & 2\\end{matrix} \\right] \\\\ =1\\left( 4-1 \\right) -1\\left( 4-0 \\right) +1\\left( 2-0 \\right) \\\\ =3-4+2 \\\\ =1 \\\\ \\Delta _{y}=\\left[ \\begin{matrix}1 & 1 & 1 \\\\ 1 & 2 & 1 \\\\ 1 & 1 & 0\\end{matrix} \\right] \\\\ =1\\left( 4-0 \\right) -1\\left( 2-1 \\right) +1\\left( 0-2 \\right) \\\\ =4-1-2 \\\\ =1\\end{matrix}$\nএবং $\\Delta _{z}=\\left[ \\begin{matrix}1 & 1 & 1 \\\\ 1 & 2 & 2 \\\\ 1 & 1 & 0\\end{matrix} \\right]$\n$\\begin{matrix}=1\\left( 0-2 \\right) -1\\left( 0-2 \\right) +1\\left( 1-2 \\right) \\\\ =-2+2-1 \\\\ =-1\\end{matrix}$\nএখন, $x=\\frac{\\Delta _{x}}{\\Delta }=\\frac{1}{1}=1$\n$\\begin{matrix}y=\\frac{\\Delta _{y}}{\\Delta }=\\frac{1}{1}=1 \\\\ z=\\frac{\\Delta _{z}}{\\Delta }=\\frac{-1}{1}=-1 \\\\ \\therefore \\left( \\begin{matrix}x \\\\ y \\\\ z\\end{matrix} \\right) =\\left( \\begin{matrix}1 \\\\ 1 \\\\ -1\\end{matrix} \\right) (Ans.)\\end{matrix}$\nপ্র্যাকটিস অংশ: সৃজনশীল প্রশ্নঃ"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0040",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A=$\\left| \\begin{matrix}1 & 2 & -7 \\\\ 2 & 5 & -4 \\\\ 3 & 7 & -5\\end{matrix} \\right|$এবং C = $\\left| \\begin{matrix}a-b-c & 2a & 2a \\\\ 2b & b-c-a & 2b \\\\ 2c & 2c & c-a-b\\end{matrix} \\right|$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0040-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "X = $\\left| \\begin{matrix}2 & 1\\end{matrix} \\right|$ এবং Y= $\\left[ \\begin{matrix}1 \\\\ 4\\end{matrix}\\begin{matrix}-2 \\\\ 5\\end{matrix}\\begin{matrix}0 \\\\ -3\\end{matrix} \\right]$হলে X (-3Y) নির্ণয় কর",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0040-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $\\left[ C \\right]$= (a+b+$c)^{3}$",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0040-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$A^{–1}$ নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0041",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$f(t)=\\,lnt$এবং g(t) = $t^{2}$–2t+t",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0041-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$(gof)\\,(e^{3})$এর মান নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0041-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $\\left| \\begin{matrix}f\\frac{x}{2} & f\\frac{y}{2} & f\\frac{z}{2} \\\\ f\\frac{2x}{3} & f\\frac{2y}{3} & f\\frac{2z}{3} \\\\ f\\frac{3x}{2} & f\\frac{3y}{2} & f\\frac{3z}{2}\\end{matrix} \\right|$= 0",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0041-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "A= $\\left( \\begin{matrix}g(1) & f(e) & 2f(e) \\\\ f(e) & g(2) & 3f(e) \\\\ 2f(e) & 3f(e) & g(3)\\end{matrix} \\right)$ হলে $A^{–1}$ নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0042",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A= $\\left[ \\begin{matrix}1+x & 2 & 3 \\\\ 2 & 3x & 1 \\\\ 3 & 1 & 2+x\\end{matrix} \\right]$একটি ম্যাট্রিক্স",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0042-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "বর্গ ম্যাট্রিক্স বিপরীত ম্যাট্রিক্স বলতে কী বোঝায়?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0042-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "x = 1 হলে, $A^{2}$+31 এর মান নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0042-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে উল্লেখিত ম্যাট্রিক্স ব্যাতিক্রমী হলে x এর মানসমূহ নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0043",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A= $\\left[ \\begin{matrix}3 & -4 & 2 \\\\ -2 & 1 & 0 \\\\ -1 & -1 & 1\\end{matrix} \\right]$হলে,",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0043-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "A ব্যতিক্রমী কি না নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0043-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "Adj. A নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0043-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর, $AA^{–1}$=$A^{–1}$A।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0044",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A = $\\left[ \\begin{matrix}a+b+2c & a & b \\\\ c & b+c+2a & b \\\\ c & a & c+a+2b\\end{matrix} \\right]$এবং B = $\\left[ \\begin{matrix}5 & 2 \\\\ -2 & 1\\end{matrix} \\right]$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0044-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "B ম্যাট্রিক্সটি কি ব্যতিক্রমী ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0044-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $\\left| A \\right| =$2(a+b+$c)^{3}$।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0044-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "যদি a=b=c=1 হয়, তবে $A^{–1}$ নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0045",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A = $\\left[ \\begin{matrix}1 & 1 & 1 \\\\ 1 & 2 & 1 \\\\ 1 & 1 & 2\\end{matrix} \\right]$; B= $\\left[ \\begin{matrix}1 & -2 & 2 \\\\ -2 & 0 & -2 \\\\ 2 & -2 & 0\\end{matrix} \\right]$; C = $\\left[ \\begin{matrix}1 \\\\ 2 \\\\ 0\\end{matrix} \\right]$; P = $\\left[ \\begin{matrix}x \\\\ y \\\\ z\\end{matrix} \\right]$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0045-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "যদি A+B = S হয় তবে দেখাও যে S একটি প্রতিসম ম্যাট্রিক্স।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0045-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$B^{2}$+5A–21 এর মান নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0045-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "AP=C হলে, নির্ণায়কের সাহায্যে সমাধান কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0046",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A= $\\left[ \\begin{matrix}0 & 2 & x \\\\ -7 & 4 & 1 \\\\ 3 & -2 & 1\\end{matrix} \\right]$একটি ম্যাট্রিক্স।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0046-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "x এর কোন মানের জন্য $\\left| A \\right| \\,=\\,0$হবে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0046-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "x = 1 ধরে প্রাপ্ত B ম্যাট্রিক্সের বিপরীত বর্গ ম্যাট্রিক্স $B^{–1}$নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0046-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, B $B^{–1}$=$1_{3}$",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0047",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A = $\\left| \\begin{matrix}a+b+2c & a & b \\\\ c & b+c+2a & b \\\\ c & a & c+a+2b\\end{matrix} \\right|$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0047-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "যদি a=0, b=0, c=1 হয় তবে $\\left| A \\right|$নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0047-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর $\\left| A \\right|$=2(a+b+$c)^{3}$",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0047-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "a = b =c= 1 হলে $A^{–1}$ নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0048",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A= $\\left[ \\begin{matrix}2 & 1 & 1 \\\\ -2 & 0 & 3 \\\\ 2 & 3 & 1\\end{matrix} \\right]$, B= $\\left[ \\begin{matrix}2 \\\\ 1 \\\\ 0\\end{matrix} \\right]$, C=$\\left[ \\begin{matrix}1 & 1 & 1 \\\\ 1 & 2 & 1 \\\\ 1 & 1 & 2\\end{matrix} \\right]$, X= $\\left[ \\begin{matrix}x \\\\ y \\\\ z\\end{matrix} \\right]$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0048-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "A ও B ম্যাট্রিক্সদ্বয়ের গুণন যোগ্যতা ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0048-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "AX=B হলে x,y,z এর মান নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0048-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "C ম্যাট্টিক্সের বিপরীত ম্যাট্রিক্স নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0049",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$f(x)\\,=\\,\\frac{2x+1}{3x-1}$, A= $\\left[ \\begin{matrix}1 & 2 & 2 \\\\ 2 & 1 & 2 \\\\ 2 & 2 & 1\\end{matrix} \\right]$, D = $\\left[ \\begin{matrix}x & y & z \\\\ x^{2} & y^{2} & z^{2} \\\\ x^{3}-1 & y^{3}-1 & z^{3}-1\\end{matrix} \\right]$\nউল্লেখিত উদ্দীপক হতে-",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0049-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$f(x)$এর ডোমেন ও রেঞ্জ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0049-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$A^{2}$ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0049-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, D= (xyz–1) (x–y) (y–z) (z–x)",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0050",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A=$\\left[ \\begin{matrix}4 & -1 \\\\ 15 & -4\\end{matrix} \\right]$, B = $\\left[ \\begin{matrix}2 & -1 & -1 \\\\ 1 & -2 & 1 \\\\ 1 & -1 & 2\\end{matrix} \\right]$, D=$\\left| \\begin{matrix}a & b & ax+by \\\\ b & c & bx+cy \\\\ ax+by & bx+cy & 0\\end{matrix} \\right|$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0050-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "A ম্যাট্টিক্সটি অভেদঘাতি কিনা যাচাই কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0050-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$B^{–1}$ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0050-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, D=($b^{2}$–2bxy+$cy^{2}$)",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0051",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A= $\\left[ \\begin{matrix}1 & 3 & 5 \\\\ 2 & 6 & 4 \\\\ 1 & 4 & 6\\end{matrix} \\right]$, B= $\\left[ \\begin{matrix}1 & -2 & 3 \\\\ 2 & 1 & 0 \\\\ 4 & -2 & 5\\end{matrix} \\right]$, x = $\\left[ \\begin{matrix}x \\\\ y \\\\ z\\end{matrix} \\right]$, P= $\\left[ \\begin{matrix}3 \\\\ 6 \\\\ 9\\end{matrix} \\right]$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0051-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\left[ \\begin{matrix}1 & 3 \\\\ 3 & 5\\end{matrix} \\right]$একটি প্রতিসম ম্যাট্রিক্স ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0051-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$B^{–1}$ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0051-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "AX = P হতে গঠিত সমীকরণ জোট ক্রেমারের নিয়মে সমাধান কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0052",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A= $\\left[ \\begin{matrix}2 & 1 & 2 \\\\ 4 & 2 & 4 \\\\ 2 & 2 & 1\\end{matrix} \\right]$, B= $\\left[ \\begin{matrix}1 \\\\ 3 \\\\ 2\\end{matrix} \\right]$, C=$\\left[ \\begin{matrix}x \\\\ y \\\\ z\\end{matrix} \\right]$.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0052-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "AB নির্ণয়যোগ্য হলে নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0052-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$A^{2}$–4A+51 নির্ণয় কর যেখানে I একটি অভেদক ম্যাট্রিক্স।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0052-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "AC=B হলে নির্ণায়কের মাধ্যমে সমীকরণ জোটটির সমাধান কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0053",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১: একটি সমীকরণ জোট AX = B যেখানে,\nA= $\\left( \\begin{matrix}1 & ƛ & 3 \\\\ 2 & 1 & ƛ \\\\ 5 & 4 & 7\\end{matrix} \\right)$, X= $\\left( \\begin{matrix}x_{1} \\\\ x_{2} \\\\ x_{3}\\end{matrix} \\right)$, B=$\\left( \\begin{matrix}2 \\\\ 1 \\\\ 4\\end{matrix} \\right)$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0053-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-১ এর সমীকরণ জোটটি নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0053-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-১ এর জন্য এর যে সকল মানের জন্য ম্যাট্টিক্সটি ব্যতিক্রমধর্মী তা নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0053-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, $\\left| \\begin{matrix}b^{2}+c^{2} & ab & ca \\\\ ab & c^{2}+a^{2} & bc \\\\ ca & bc & a^{2}+b^{2}\\end{matrix} \\right| \\,=4a^{2}b^{2}c^{2}$",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0054",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A= $\\left[ \\begin{matrix}1 & 2 & 4 \\\\ 3 & 4 & 5 \\\\ 8 & 6 & 7\\end{matrix} \\right]$এবং B=$\\left[ \\begin{matrix}-1 & 2 & -3 \\\\ 2 & 1 & 0 \\\\ 4 & -2 & 5\\end{matrix} \\right]$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0054-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\left| A \\right|$নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0054-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$B^{2}$–2A+51 নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0054-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$B^{–1}$ নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0055",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A=$\\left| \\begin{matrix}1 & 3 & -2 \\\\ 2 & 5 & -4 \\\\ 3 & 7 & -5\\end{matrix} \\right|$, B= $\\left| \\begin{matrix}3 & 2 & 1 \\\\ 6 & 4 & 3 \\\\ 9 & 8 & 4\\end{matrix} \\right|$C=$\\left| \\begin{matrix}3 \\\\ 7 \\\\ 11\\end{matrix} \\right|$, X = $\\left| \\begin{matrix}x \\\\ y \\\\ z\\end{matrix} \\right|$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0055-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "AMRITA শব্দটির বর্গগুলিকে কত রকমে সাজানো যায় তা নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0055-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$A^{–1}$ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0055-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "BX=C হলে, ক্রেমারের পদ্ধতির সাহায্যে x,y,z এর মান নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0056",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A = $\\left| \\begin{matrix}1 & 0 & 2 \\\\ 2 & -1 & 3 \\\\ 4 & 1 & 8\\end{matrix} \\right|$, B= $\\left| \\begin{matrix}1 & 1 & 1 \\\\ a & b & c \\\\ a^{2} & b^{2} & c^{2}\\end{matrix} \\right|$এবং C=$\\left| \\begin{matrix}a & 0 & 0 \\\\ 0 & b & 0 \\\\ 0 & c & c\\end{matrix} \\right|$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0056-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $\\left| \\begin{matrix}0 & 2 & 1 \\\\ -2 & 0 & 5 \\\\ -1 & -5 & 0\\end{matrix} \\right|$একটি অপ্রতিসম ম্যাট্রিক্স।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0056-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$A^{–1}$ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0056-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, det (BC) = abc (a–b) (b–c) (c–a)",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0057",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A= $\\left| \\begin{matrix}2 & 1 & 5 \\\\ -1 & -2 & -2 \\\\ 3 & 1 & 2\\end{matrix} \\right|$, B= $\\left| \\begin{matrix}4 \\\\ 6 \\\\ -1\\end{matrix} \\right|$C=[1 2 -5 6]; K= $\\left| \\begin{matrix}1+a^{2}-b^{2} & 2ab & -2b \\\\ 2ab & 1-a^{2}+b^{2} & 2a \\\\ 2b & -2a & 1-a^{2}-b^{2}\\end{matrix} \\right|$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0057-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "($BC)^{T}$= কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0057-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$A^{–1}$ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0057-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "K= কত?",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0058",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "P= $\\left| \\begin{matrix}a+b+2c & a & a \\\\ c & b+c+2a & b \\\\ c & a & a+c+2b\\end{matrix} \\right|$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0058-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\left| \\begin{matrix}n+5 & 2 \\\\ 3 & n\\end{matrix} \\right|$একটি ব্যাতিক্রমী ম্যাট্রিক্স হলে, n এর মান নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0058-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "a = b = c = 1 হলে, $P^{–1}$ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0058-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $\\left| P \\right|$= 2(a+b+$c)^{3}$",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0059",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A= $\\left| \\begin{matrix}0 & 2 & 3 \\\\ 1 & -2 & 4 \\\\ 2 & 0 & 5\\end{matrix} \\right|$একটি ম্যাট্রিক্স",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0059-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, $\\left| \\begin{matrix}1 & 1 & 1 \\\\ 1 & P & P^{2} \\\\ 1 & P^{2} & P^{4}\\end{matrix} \\right|$= P(P–$1)^{2}$ ($P^{2}$–1)",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0059-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "A এর বিপরীত বর্গ ম্যাট্রিক্স B নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0059-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, AB=$I_{3}$",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0060",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A= $\\left| \\begin{matrix}3 & -4 & 2 \\\\ -2 & 1 & 0 \\\\ -1 & -1 & 1\\end{matrix} \\right|$এবং B=$\\frac{1}{2}$ $\\left| \\begin{matrix}a+b+2c & a & b \\\\ c & b+c+2a & b \\\\ c & a & c+a+2b\\end{matrix} \\right|$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0060-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ম্যাট্রিক্স বলতে কি বুঝ? ব্যতিক্রমী ও অব্যতিক্রমী ম্যাট্রিক্স এর উদাহরণ দাও।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0060-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$A^{3}$–$2A^{2}$+A–21 নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0060-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, B=(a+b+$c)^{3}$",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0061",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A= $\\left| \\begin{matrix}1 & 5 & 0 \\\\ 3 & 0 & 4 \\\\ 2 & 1 & 0\\end{matrix} \\right|$, B=$\\left| \\begin{matrix}-1 & 0 & 5 \\\\ 2 & 1 & -3 \\\\ 3 & 5 & 6\\end{matrix} \\right|$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0061-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "বর্গ ম্যাট্টিক্সের বিপরীত ম্যাট্রিক্স বলতে কি বুঝ?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0061-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "AB নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0061-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$A^{–1}$ নির্ণয় করে দেখাও যে, $AA^{–1}$=$I_{3}$",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0062",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A= $\\left| \\begin{matrix}2 & -3 & -5 \\\\ -1 & 4 & 5 \\\\ 1 & -3 & -4\\end{matrix} \\right|$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0062-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "A–A এর মান নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0062-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$A^{2}$–5I কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0062-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$AA^{–1}$=$A^{–1}$A এর সত্যতা প্রমাণ কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0063",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A= $\\left| \\begin{matrix}1 & 3 & 2 \\\\ 2 & 0 & 3 \\\\ 1 & -1 & 1\\end{matrix} \\right|$, B= $\\left| \\begin{matrix}3 & -4 & 2 \\\\ -2 & 1 & 0 \\\\ -1 & -1 & 1\\end{matrix} \\right|$, C= $\\left| \\begin{matrix}1 & 1 & -2 \\\\ 2 & 5 & -4 \\\\ 3 & 7 & -5\\end{matrix} \\right|$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0063-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "অভেদক ম্যাট্রিক্স বলতে কী বোঝ এবং $I_{3}$ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0063-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, BC=CB.",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0063-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$A^{3}$–$2A^{2}$+A–2I এর মান নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0064",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$f(p,q,r)\\,=\\,\\left| \\begin{matrix}p & p^{2} & p^{3} \\\\ q & q^{2} & q^{3} \\\\ r & r^{2} & r^{3}\\end{matrix} \\right|$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0064-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, A= $\\left| \\begin{matrix}2 & -2 & -4 \\\\ -1 & 3 & 4 \\\\ 1 & -2 & -3\\end{matrix} \\right|$একটি Idmpotent Matrix।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0064-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "p=1, q =2, r=3 ও B =$f$(p,q,r) হলে দেখাও যে, 1+pqr=0.",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0064-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "p q r ও $\\left| f(p,q,r)=0 \\right|$হলে দেখাও যে, 1+pqr=0.",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0065",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A= $\\left| \\begin{matrix}1 & 2 & 3 \\\\ 4 & 5 & 6 \\\\ 8 & 9 & 7\\end{matrix} \\right|$, D = $\\left| \\begin{matrix}a & b & c \\\\ a^{2} & b^{2} & c^{2} \\\\ a^{3}-1 & b^{3}-1 & c^{3}-1\\end{matrix} \\right|$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0065-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\left| A \\right|$ নির্ণায়কটির 7 এর সহগুণক নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0065-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, D= (abc–1) (a–b) (c–a)",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0065-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "AB=BA =$I_{3}$ হলে B নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0066",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A= $\\left| \\begin{matrix}0 & 1 & 2 \\\\ 1 & 2 & 3 \\\\ 3 & 1 & 1\\end{matrix} \\right|$এবং B= $\\left| \\begin{matrix}a & b & c \\\\ a^{2} & b^{2} & c^{2} \\\\ a^{3}-1 & b^{3}-1 & c^{3}-1\\end{matrix} \\right|$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0066-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$A^{2}$ এর মান নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0066-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$A^{–1}$ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0066-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $\\left| B \\right|$=(abc–1) (a–b) (b–c) (c–a)",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0067",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A $\\left| \\begin{matrix}3 & -4 & 2 \\\\ -2 & 1 & 0 \\\\ -1 & -1 & 1\\end{matrix} \\right|$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0067-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\left| A \\right|$এর (3, 2) ভুক্তির সহগুণক নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0067-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$A^{2}$–5A+4I নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0067-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$A^{–1}$ নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0068",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "যদি P= $\\left| \\begin{matrix}3+x & 4 & 2 \\\\ 4 & 2+x & 3 \\\\ 2 & 3 & 4+x\\end{matrix} \\right|$হয়, তবে",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0068-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\left| P \\right|$নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0068-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\left| P \\right|$= 0 হলে x এর মূলদ মান কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-01-cq-0068-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$P^{–1}$ নির্ণয় কর, যখন x = 0.",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0100",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left[ \\begin{matrix}3 \\\\ 2\\end{matrix}\\begin{matrix}1 \\\\ 2\\end{matrix} \\right]$এর বিপরীত ম্যাট্রিক্স নিচের কোনটি?",
+   "options": {
+    "ক": "$\\left[ \\begin{matrix}1 \\\\ -2\\end{matrix}\\begin{matrix}-2 \\\\ 3\\end{matrix} \\right]$",
+    "খ": "$\\left[ \\begin{matrix}-1 \\\\ 2\\end{matrix}\\begin{matrix}2 \\\\ -3\\end{matrix} \\right]$",
+    "গ": "$\\left[ \\begin{matrix}1 \\\\ 2\\end{matrix}\\begin{matrix}3 \\\\ 2\\end{matrix} \\right]$",
+    "ঘ": "$\\left[ \\begin{matrix}-3 \\\\ 2\\end{matrix}\\begin{matrix}2 \\\\ -1\\end{matrix} \\right]$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0101",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left[ \\begin{matrix}1 \\\\ 0 \\\\ 0\\end{matrix}\\begin{matrix}0 \\\\ 1 \\\\ 0\\end{matrix}\\begin{matrix}0 \\\\ 0 \\\\ 1\\end{matrix} \\right]$ ম্যাট্রিক্সটি একটি-\ni) বর্গ ম্যাট্রিক্স।\nii) স্কেলার ম্যাট্রিক্স।\niii) অভেদক ম্যাট্রিক্স\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0102",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$2P$নিচের কোনটি?",
+   "options": {
+    "ক": "$\\left[ \\begin{matrix}2 \\\\ 6 \\\\ 1\\end{matrix}\\begin{matrix}4 \\\\ 0 \\\\ 2\\end{matrix}\\begin{matrix}3 \\\\ 2 \\\\ 10\\end{matrix} \\right]$",
+    "খ": "$\\left[ \\begin{matrix}2 \\\\ 6 \\\\ 2\\end{matrix}\\begin{matrix}4 \\\\ 0 \\\\ 4\\end{matrix}\\begin{matrix}6 \\\\ 4 \\\\ 10\\end{matrix} \\right]$",
+    "গ": "$\\left[ \\begin{matrix}2 \\\\ 6 \\\\ 2\\end{matrix}\\begin{matrix}2 \\\\ 0 \\\\ 2\\end{matrix}\\begin{matrix}6 \\\\ 4 \\\\ 5\\end{matrix} \\right]$",
+    "ঘ": "$\\left[ \\begin{matrix}2 \\\\ 3 \\\\ 1\\end{matrix}\\begin{matrix}2 \\\\ 0 \\\\ 2\\end{matrix}\\begin{matrix}3 \\\\ 2 \\\\ 10\\end{matrix} \\right]$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0103",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$P-2I$= কত?",
+   "options": {
+    "ক": "$\\left[ \\begin{matrix}1 \\\\ 3 \\\\ 1\\end{matrix}\\begin{matrix}2 \\\\ 0 \\\\ 2\\end{matrix}\\begin{matrix}1 \\\\ 1 \\\\ 3\\end{matrix} \\right]$",
+    "খ": "$\\left[ \\begin{matrix}-1 \\\\ 3 \\\\ 1\\end{matrix}\\begin{matrix}2 \\\\ 0 \\\\ 2\\end{matrix}\\begin{matrix}1 \\\\ 1 \\\\ 1\\end{matrix} \\right]$",
+    "গ": "$\\left[ \\begin{matrix}-1 \\\\ 3 \\\\ 1\\end{matrix}\\begin{matrix}2 \\\\ -2 \\\\ 2\\end{matrix}\\begin{matrix}3 \\\\ 2 \\\\ 3\\end{matrix} \\right]$",
+    "ঘ": "$\\left[ \\begin{matrix}-1 \\\\ 3 \\\\ 1\\end{matrix} \\right.$ $\\begin{matrix}2 \\\\ 0 \\\\ 2\\end{matrix}$ $\\left. \\begin{matrix}3 \\\\ 2 \\\\ -3\\end{matrix} \\right]$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0104",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$P$ম্যাট্রিক্স সংশ্লির্ষ্ট নির্ণায়কের মান কত?",
+   "options": {
+    "ক": "$-12$",
+    "খ": "$12$",
+    "গ": "$18$",
+    "ঘ": "$30$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0105",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left[ \\begin{matrix}2 \\\\ 4\\end{matrix}\\begin{matrix}3 \\\\ 6\\end{matrix}\\begin{matrix}4 \\\\ 7\\end{matrix} \\right]$ম্যাট্রিক্সের আকার",
+   "options": {
+    "ক": "$3\\times 2$",
+    "খ": "$2\\times 3$",
+    "গ": "$3\\times 3$",
+    "ঘ": "$2\\times 2$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0106",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$A=\\left[ \\begin{matrix}0 \\\\ a\\end{matrix}\\begin{matrix}0 \\\\ 0\\end{matrix} \\right]$ হলে $A^{2}$সম্পর্কে কেনটি সঠিক নয়?",
+   "options": {
+    "ক": "কর্ণ ম্যাট্রিক্স",
+    "খ": "একক ম্যাট্রিক্স",
+    "গ": "শূন্য ম্যাট্রিক্স",
+    "ঘ": "বর্গ ম্যাট্রিক্স"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0107",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$A$ম্যাট্রিক্সের ক্রম $2\\times 2$এবং $B$ম্যাট্রিক্সের ক্রম $2\\times 3$; $BA$ ম্যাট্রিক্সের ক্রম?",
+   "options": {
+    "ক": "$2\\times 3$",
+    "খ": "$3\\times 2$",
+    "গ": "$2\\times 2$",
+    "ঘ": "অনির্ণেয়"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0108",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি $A=\\left[ \\begin{matrix}1 \\\\ 0\\end{matrix}\\begin{matrix}0 \\\\ 5\\end{matrix} \\right] ,$ $B=\\left[ \\begin{matrix}5 & 0 \\\\ 0 & 1\\end{matrix} \\right]$হয়, তবে $AB$হলো-",
+   "options": {
+    "ক": "$\\left[ \\begin{matrix}5 & 0 \\\\ 0 & 5\\end{matrix} \\right]$",
+    "খ": "$\\left[ \\begin{matrix}5 & 0 \\\\ 10 & 5\\end{matrix} \\right]$",
+    "গ": "$\\left[ \\begin{matrix}10 & 0 \\\\ 0 & 5\\end{matrix} \\right]$",
+    "ঘ": "$\\left[ \\begin{matrix}0 & 5 \\\\ 5 & 10\\end{matrix} \\right]$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0109",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি $A=\\left[ \\begin{matrix}2 & 0 \\\\ 0 & -3\\end{matrix} \\right] ,$ $B=\\left[ \\begin{matrix}3 & 0 \\\\ 5 & 1\\end{matrix} \\right]$হয়, তবে $AB$ এর সমান-",
+   "options": {
+    "ক": "$\\left[ \\begin{matrix}6 & 0 \\\\ -15 & -3\\end{matrix} \\right]$",
+    "খ": "$\\left[ \\begin{matrix}3 & -1 \\\\ 2 & -5\\end{matrix} \\right]$",
+    "গ": "$\\left[ \\begin{matrix}1 & 2 \\\\ 0 & -15\\end{matrix} \\right]$",
+    "ঘ": "$\\left[ \\begin{matrix}1 & -2 \\\\ 0 & 15\\end{matrix} \\right]$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0110",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| \\begin{matrix}a-5 & 3 \\\\ -3 & a+5\\end{matrix} \\right|$এর মান-",
+   "options": {
+    "ক": "$4,-4$",
+    "খ": "$\\sqrt{37},-\\sqrt{37}$",
+    "গ": "$5,3$",
+    "ঘ": "$0,4$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0111",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| \\begin{matrix}1 & 2 & 3 \\\\ -4 & 5 & 8 \\\\ 2 & 4 & 6\\end{matrix} \\right|$এর মান-",
+   "options": {
+    "ক": "$-5$",
+    "খ": "$10$",
+    "গ": "$0$",
+    "ঘ": "$8$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0112",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| \\begin{matrix}1 & 1 & x \\\\ 2 & 2 & 2 \\\\ 3 & 4 & 5\\end{matrix} \\right| =0,$যখন $x$ এর মান-",
+   "options": {
+    "ক": "$2$",
+    "খ": "$5$",
+    "গ": "$1$",
+    "ঘ": "$0$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0113",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| \\begin{matrix}a & 1 & b+c \\\\ b & 1 & c+a \\\\ c & 1 & a+b\\end{matrix} \\right|$ এর মান-",
+   "options": {
+    "ক": "$abc\\left( a+b \\right) \\left( b+c \\right) \\left( c+a \\right)$",
+    "খ": "$\\left( a+b \\right) \\left( b+c \\right) \\left( c+a \\right)$",
+    "গ": "$0$",
+    "ঘ": "$abc$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0114",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left[ \\begin{matrix}x+4 & 6 \\\\ 4 & 3\\end{matrix} \\right]$ একটি ব্যতিক্রমী ম্যাট্রিক্স হবে, $x$ এর মান-",
+   "options": {
+    "ক": "$4$",
+    "খ": "$0$",
+    "গ": "$12$",
+    "ঘ": "$-4$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0115",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$A=\\left[ \\begin{matrix}8 & 4 \\\\ 3 & 2\\end{matrix} \\right]$ হলে, $Adj.A$হবে-",
+   "options": {
+    "ক": "$\\left[ \\begin{matrix}2 & -3 \\\\ -4 & 8\\end{matrix} \\right]$",
+    "খ": "$\\left[ \\begin{matrix}2 & -4 \\\\ -3 & 8\\end{matrix} \\right]$",
+    "গ": "$\\left[ \\begin{matrix}2 & 3 \\\\ 4 & 8\\end{matrix} \\right]$",
+    "ঘ": "$\\left[ \\begin{matrix}2 & 4 \\\\ 3 & 8\\end{matrix} \\right]$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0116",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| \\begin{matrix}1 & 2 & 3 \\\\ 4 & 5 & 6 \\\\ 7 & 8 & 9\\end{matrix} \\right|$নির্ণায়কের মান কোনটি?",
+   "options": {
+    "ক": "$9$",
+    "খ": "$-9$",
+    "গ": "$0$",
+    "ঘ": "$1$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0117",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$A=\\left( \\begin{matrix}2 & 0 \\\\ 0 & 3\\end{matrix} \\right) ,$ $B=\\left( \\begin{matrix}3 & 0 \\\\ 5 & -1\\end{matrix} \\right)$হয়, তবে $AB=$?",
+   "options": {
+    "ক": "$\\left( \\begin{matrix}6 & 0 \\\\ 15 & -3\\end{matrix} \\right)$",
+    "খ": "$\\left( \\begin{matrix}2 & 3 \\\\ -5 & 8\\end{matrix} \\right)$",
+    "গ": "$\\left( \\begin{matrix}6 & 1 \\\\ -5 & -3\\end{matrix} \\right)$",
+    "ঘ": "$\\left( \\begin{matrix}5 & -6 \\\\ 1 & -6\\end{matrix} \\right)$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0118",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "i) দুিইট ম্যাট্রিক্স মান হতে যদি দুইটির আকার সমান হয়।\nii) যদি দুইটি ম্যাট্রিক্সের সারি ও কলাম একইচ হয়, তবে তাদের যোগ ও বিয়োগ করা যায়।\niii) দুইটি ম্যাট্রিক্স তখনই গুণনযোগ্য হবে যখন বামপাশের ম্যাট্রিক্সের কলাম সংখ্যা, ডানপাশের ম্যট্রিক্সের সারি সংখ্যা সমান হয়।\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i",
+    "খ": "i ও ii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0119",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$A$ও $B$ ম্যাট্রিক্সের জন্য-\ni) $AB\\neq BA$\nii) $AB=0$ হলে, $A=0$ অথবা $B=0$না ও হতে পারে।\niii) $AB=AC$ হলে, $B=C$ নাও হতে পারে।\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i",
+    "খ": "ii ও iii",
+    "গ": "i ও ii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0120",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$A=\\left| \\begin{matrix}5 & 0 & 0 \\\\ 0 & 5 & 0 \\\\ 0 & 0 & 5\\end{matrix} \\right|$ হলে, $A$ এর মান কত?",
+   "options": {
+    "ক": "$5$",
+    "খ": "$5^{2}$",
+    "গ": "$5^{3}$",
+    "ঘ": "$0$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0121",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "i) যদি একটি নির্ণায়কের যেকোনো সারি বা কলামের প্রত্যেক ভুক্তিকে একটি সংখ্যঅ দ্বারা গুণ করতে হবে।\nii) কোন ভুক্তি যে সারি ও কলামে অবস্থানরত সেই সারি ও কলামের ভুক্তিগুলি বাদ দিলে যে নির্ণায়ক পাওয়া যায় তাই হল উক্তি ভুক্তির অবস্থানরত অনুরাশি\niii) কোন অনুরাশির পূর্বে যথাযোগ্য চিহ্ন বসালে সহগুণক পাওয়া যায়।\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i",
+    "খ": "i ও ii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0122",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left[ \\begin{matrix}1 & 0 \\\\ 0 & 2\\end{matrix} \\right]$ ম্যাটিক্সটি কোন প্রকৃতির?",
+   "options": {
+    "ক": "অভেদঘাতি",
+    "খ": "প্রতিসম",
+    "গ": "স্কেলার",
+    "ঘ": "সমাঘতি"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0123",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বর্গ ম্যাট্রিক্স $P$কে সমঘাতি বলা হবে যদি-",
+   "options": {
+    "ক": "$P^{2}=1$ হয়",
+    "খ": "$P^{2}=P$ হয়",
+    "গ": "$P^{2}=0$ হয়",
+    "ঘ": "$PP^{T}=I$ হয়"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0124",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বর্গ ম্যাট্রিক্স $P$কে অভেদঘাতি বলা হবে যদি",
+   "options": {
+    "ক": "$P^{2}=1$ হয়",
+    "খ": "$P^{2}=P$ হয়",
+    "গ": "$P^{2}=0$ হয়",
+    "ঘ": "$PP^{T}=I$ হয়"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0125",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বর্গ ম্যাট্রিক্স $P$কে প্রতিসাম্য বলা হবে যদি",
+   "options": {
+    "ক": "$P^{2}=1$ হয়",
+    "খ": "$P^{2}=P$ হয়",
+    "গ": "$PP^{2}=1$ হয়",
+    "ঘ": "$P^{T}=P$ হয়"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0126",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বর্গ ম্যাট্রিক্স $P$ কে উল্লম্ব ম্যাট্রিক্স বলা হবে যদি",
+   "options": {
+    "ক": "$P^{2}=1$ হয়",
+    "খ": "$P^{2}=P$ হয়",
+    "গ": "$PP^{2}=1$ হয়",
+    "ঘ": "$P^{T}=0$ হয়"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0127",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x$ এর কোন মানের জন্য $\\left[ \\begin{matrix}x^{2} & x & 2 \\\\ 2 & 1 & 1 \\\\ 0 & 0 & -2\\end{matrix} \\right]$ এর মান শূন্য হবে।",
+   "options": {
+    "ক": "$x=0$ ও $-2$",
+    "খ": "$x=0$ ও $-1$",
+    "গ": "$x=0$ ও $1$",
+    "ঘ": "$x=0$ ও $2$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0128",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি $P$ একটি নির্ণায়ক হয় তবে $P$ এর-\ni) দুইটি সারি (বা কলামে) একেই $P=0$\nii) সারিগুলিকে কলামে এবং কলামগুলিকে সারিতে স্থানান্তর করলে $P$ এর মান অপরিবর্তিত থাকে।\niii) যে কোনো সারি এর প্রত্যেক ভূক্তিকে m দ্বারা গুণ করলে $P$ এর মান অপরিবর্তিত থাকে\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "iii ও i",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0129",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "(1,2)- তম অনুরাশি (minor) = কত?",
+   "options": {
+    "ক": "$-20$",
+    "খ": "$-10$",
+    "গ": "$10$",
+    "ঘ": "$20$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0130",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "(1,2)- তম সহগুণকে (cofactor) = কত?",
+   "options": {
+    "ক": "$-20$",
+    "খ": "$-10$",
+    "গ": "$10$",
+    "ঘ": "$20$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0131",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$P$এর মান কত?",
+   "options": {
+    "ক": "$12$",
+    "খ": "$32$",
+    "গ": "$68$",
+    "ঘ": "$108$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0132",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি ম্যাট্রিক $P$ কে সমঘাতি বলা হবে যদি-",
+   "options": {
+    "ক": "$P^{2}=1$ হয়",
+    "খ": "$P^{2}=P$ হয়",
+    "গ": "$P^{T}=0$ হয়",
+    "ঘ": "$PP^{2}=1$ হয়"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0133",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বর্গ ম্যাট্রিক্স $P$ কে উল্লম্ব ম্যাট্রিক্স বলা হবে যদি",
+   "options": {
+    "ক": "$P^{2}=1$ হয়",
+    "খ": "$P^{2}=P$ হয়",
+    "গ": "$PP^{T}=1$ হয়",
+    "ঘ": "$P^{2}=0$ হয়"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0134",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনটি ব্যতিক্রম ম্যাট্রিক্স?",
+   "options": {
+    "ক": "$\\left[ \\begin{matrix}1 & -2 \\\\ 2 & 4\\end{matrix} \\right]$",
+    "খ": "$\\left[ \\begin{matrix}1 & 2 \\\\ 2 & 4\\end{matrix} \\right]$",
+    "গ": "$\\left[ \\begin{matrix}1 & 0 \\\\ 0 & 1\\end{matrix} \\right]$",
+    "ঘ": "$\\left[ \\begin{matrix}a & b \\\\ c & d\\end{matrix} \\right]$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0135",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$P=\\left[ \\begin{matrix}1 & 2 \\\\ 3 & 4\\end{matrix} \\right]$হলে$P^{-1}$ =কত?",
+   "options": {
+    "ক": "$\\frac{1}{2}\\left[ \\begin{matrix}4 & -3 \\\\ -2 & 1\\end{matrix} \\right]$",
+    "খ": "[[img:data/media/hsc-hm1/x-mcq1-image163.png]]",
+    "গ": "$-\\frac{1}{2}\\left[ \\begin{matrix}4 & -3 \\\\ -2 & 1\\end{matrix} \\right]$",
+    "ঘ": "$-\\frac{1}{2}\\left[ \\begin{matrix}4 & -2 \\\\ -3 & 1\\end{matrix} \\right]$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0136",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি $a=b=c=0$ হয় তবে $\\left[ \\begin{matrix}a & -h & -g \\\\ h & h & -f \\\\ g & f & c\\end{matrix} \\right]$ ম্যাট্রিক্স কোন প্রকারের ম্যাট্রিক্স?",
+   "options": {
+    "ক": "কর্ণ ম্যাট্রিক্স",
+    "খ": "প্রতিসম ম্যাট্রিক্স",
+    "গ": "বিপ্রতিসম ম্যাট্রিক্স",
+    "ঘ": "শূন্য ম্যাট্রিক্স"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0137",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "ম্যট্রিক্স ও নির্ণায়ক একই",
+    "খ": "ম্যাট্রিক্সের মান আছে, নির্ণয়কের মান আছে",
+    "গ": "ম্যাট্রিক্সের মান নাই, নির্ণয়কের মান আছে",
+    "ঘ": "ম্যাট্রিক্স ও নির্ণয়ক উভয়ের মান আছে"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0138",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\,\\left| \\begin{matrix}x & 0 & 0 \\\\ 0 & x-1 & 0 \\\\ 0 & 0 & x-2\\end{matrix} \\right| =0$হলে-\ni) $x=0$ ii) $x=1$ iii) $x=2$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i",
+    "খ": "ii ও iii",
+    "গ": "iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0139",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "পলাশের গণিতের গ্রেড পয়েন্ট কত?",
+   "options": {
+    "ক": "$3$",
+    "খ": "$4$",
+    "গ": "$5$",
+    "ঘ": "$3.5$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0140",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি $B=\\left[ \\begin{matrix}1 \\\\ 1 \\\\ 1 \\\\ 1\\end{matrix} \\right]$ হয় তবে,\ni) $AB$ম্যাট্রিক্সের ভুক্তিগুলি তাদের গ্রেড প্রয়েন্ট নির্দেশ করে\nii) $AB$ম্যাট্রিক্সের ভুক্তিগুলি তাদের গ্রেড পয়েন্ট নির্দেশ করে\niii) $\\frac{1}{4}AB$ম্যাট্রিক্সের ভুক্তিগুলি তাদের গড় গ্রেড পয়েন্ট নির্দেশ করে\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0141",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left[ \\begin{matrix}2 & 0 & 0 \\\\ 0 & -3 & 0 \\\\ 0 & 0 & 7\\end{matrix} \\right]$ একটি",
+   "options": {
+    "ক": "সারি ম্যাট্রিক্স",
+    "খ": "স্কেলার ম্যাট্রিক্স",
+    "গ": "কর্ণ ম্যাট্রিক্স",
+    "ঘ": "শূন্য ম্যাট্রিক্স"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0142",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি নির্ণয়াকের মান $\\Delta$ এর পাশাপাশি দুইটি কলাম স্থান পরিবর্তন করলে পরিবর্তিত নির্ণায়কের মান হবে-",
+   "options": {
+    "ক": "$\\Delta$",
+    "খ": "$-\\Delta$",
+    "গ": "$\\frac{1}{\\Delta }$",
+    "ঘ": "$-\\frac{1}{\\Delta }$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0143",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$Α=\\left[ \\begin{matrix}1 & 0 & 2 \\\\ 3 & 4 & 6 \\\\ 1 & 3 & 7\\end{matrix} \\right]$ হলে $a_{21}=3$এর জন্য অনুরাশি হবে-",
+   "options": {
+    "ক": "$6$",
+    "খ": "$-6$",
+    "গ": "$0$",
+    "ঘ": "$-\\frac{1}{6}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0144",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left[ \\begin{matrix}1 \\\\ -1 \\\\ 2\\end{matrix} \\right.$ $\\left. \\begin{matrix}0 \\\\ 2 \\\\ 0\\end{matrix} \\right]$+ $\\left[ \\begin{matrix}\\begin{matrix}2 \\\\ 0\\end{matrix} & \\begin{matrix}1 \\\\ 1\\end{matrix} \\\\ 2 & -3\\end{matrix} \\right] =\\left[ \\begin{matrix}\\begin{matrix}x \\\\ -1\\end{matrix} & \\begin{matrix}1 \\\\ z\\end{matrix} \\\\ y & -3\\end{matrix} \\right]$হলে $\\left( x,y,z \\right) =?$",
+   "options": {
+    "ক": "$\\left( 1,2,3 \\right)$",
+    "খ": "$\\left( 3,4,3 \\right)$",
+    "গ": "$\\left( 3,-3,4 \\right)$",
+    "ঘ": "$\\left( -1,2,3 \\right)$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-mcq-0145",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left| \\begin{matrix}5 & 6 & 7 \\\\ 1 & 2 & 3 \\\\ 3 & 6 & 9\\end{matrix} \\right|$ এর মান হবে-",
+   "options": {
+    "ক": "$-2$",
+    "খ": "$-1$",
+    "গ": "$0$",
+    "ঘ": "$12$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

@@ -5125,6 +5125,487 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0042",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$f(x)\\,=\\,sin$x একটি ত্রিকোণমিতিক ফাংশন।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0042-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "জ্যামিতিক কোণ ও ত্রিকোণমিতিক কোণ বলতে কী বুঝ?",
+     "modelAnswer": "জ্যামিতিতে কোণের ধারণা সীমাবদ্ধ। অর্থাৎ জ্যামিতিক ধারণায় কোণ সর্বদাই ধনাত্মক এবং এর মান $0^{0}$হতে $360^{0}$ এর মধ্যে সীমাবদ্ধ। কিন্তু ত্রিকোণমিতিতে একটি রশ্মি অবিরাম ঘূর্ণনের ফলে যেকোন মানের কোণ উৎপন্ন করতে পারে। রশ্মিটি ঘড়ির কাঁটার বিপরীত দিকে ঘুরে ধনাত্মক কোণ এবং ঘড়ির কাঁটার দিকে ঘুরে ঋণাত্মক কোণ উৎপন্ন করে।"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0042-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f(x)\\,$+ $\\frac{1}{f(x)}$= 2 হলে, প্রমাণ কর যে, $\\left\\{ f(x) \\right\\} ^{n}\\,+\\left\\{ \\frac{1}{f(x)} \\right\\} ^{n}\\,=2$",
+     "modelAnswer": "দেওয়া আছে, $f(x)=sinx$\nতাহলে $f(x)+\\frac{1}{f(x)}=2$\nবা, $sinx+\\frac{1}{sinx}=2$\nবা,$\\frac{sin^{2}x+1}{sinx}=2$\nবা,$sin^{2}x+1=2sinx$\nবা, $sin^{2}x-2sinx+1=0$\nবা, $\\left( sinx-1 \\right) ^{2}=0$\nবা, $sinx-1=0$\nবা, $sinx=1$\n$\\therefore$f(x)=1\nতাহলে, $\\frac{1}{\\text{ভ}(x)}=\\frac{1}{1}=1$\n$\\begin{matrix}\\therefore \\left\\{ \\text{ভ}(x) \\right\\} ^{n}+\\left\\{ \\frac{1}{\\text{ভ}(x)} \\right\\} ^{n}=(1)^{n}+(1)^{n} \\\\ \\ =1+1 \\\\ \\ =2\\end{matrix}$\n[প্রমাণিত]"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0042-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "y = $f(x)$,–$180^{0}$ $\\leq x\\leq 180^{0}$এর লেখচিত্র অঙ্কন কর।",
+     "modelAnswer": "দেওয়া আছে,\nী এর মানের জন্য সাইন সারণি হতে এর ু প্রতিসঙ্গী ী(পড়ৎৎবংঢ়ড়হফরহম) মান বের করি। এখানে -π হতে π পর্যন্ত ী এর রেডিয়ান মান ডিগ্রিতে রূপান্তর করে ু Gi gvb wbY©q Kiv n‡q‡Q|\n<TABLE>{\"head\": [], \"rows\": [[\"x\", \"-180º\", \"-150º\", \"-120º\", \"-90º\", \"-60º\", \"-30º\", \"0º\", \"30º\", \"60º\", \"90º\", \"120º\", \"150º\", \"180º\"], [\"y=sin x\", \"0\", \"-0.50\", \"-0.87\", \"-1.0\", \"-0.87\", \"-0.50\", \"0\", \"0.50\", \"0.87\", \"1.0\", \"0.87\", \"0.50\", \"0\"]]}\nস্কেল: x-অক্ষ বরাবর ছোট বর্গক্ষেত্রের 1 বাহু = 10º\n[[img:data/media/hsc-hm1/x-cq6-image65.png]] y-অক্ষ বরাবর ছোট বর্গক্ষেত্রের 1 বাহু = 0.1 একক ধরে বিন্দুগুলি গ্রাফ কাগজে স্থাপন করে যোগ করলে sin x এর লেখচিত্র উৎপন্ন হবে।"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0043",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$A=75^{0},B=15^{0}$ এবং\nত্রিকোণিমিতিক সমীকরণ : y = sin 2x .........(i)",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0043-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "যদি cosec P + cosec Q + cosec R = 0 হয় তবে,\nদেখাও যে, $\\left( \\sum sinP \\right) ^{2}=\\sum sin^{2}P.$",
+     "modelAnswer": "$\\left( \\sum sinP \\right) ^{2}=\\left( sinP+sinQ+snR \\right) ^{2}$\n$=sin^{2}p+sin^{2}Q+sin^{2}R+2sinP$ $sinQ+2sinQ+sinR+2sinR+sinP$\n$=\\sum sin^{2}P+2sinP$ $sinQ\\text{ ংরহজ }\\left[ \\frac{\\text{১}}{\\text{ংরহ জ}}+\\frac{1}{sinP}+\\frac{1}{sinQ} \\right]$\n$\\begin{matrix}=\\sum sin^{2}P+2sinP.\\text{ ংরহছ. ংরহজ}\\left[ \\text{পড়ংবপজ}+\\text{পড়ংবপচ}+\\text{পড়ংবপছ} \\right] \\\\ =\\sum sin^{2}P+2sinP.sinQ.sinR.0 \\\\ =\\sum sin^{2}P\\end{matrix}$\n$\\therefore \\left( \\sum sinP \\right) ^{2}=\\sum sin^{2}P$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0043-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(i) এর লেখচিত্র অংকন কর, যখন $0\\leq x\\leq 180^{0}.$",
+     "modelAnswer": "দেওয়া আছে, $y=sin2x,0^{0}\\leq x\\leq 180^{0}$\nপ্রদত্ত ফাংশনটি সাইন ফাংশন। সাইন সারণি হতে $x=0^{0}$ হতে $180^{0}$ পর্যন্ত ১৫${}^{0}$ ব্যবধানে ংরহ ২ী এর মান নেওয়া হয়েছে। ী এর মানের প্রতিসঙ্গী ু Gi gvb¸wj Q‡K ¯’vcb Kiv n‡q‡Q|\n<TABLE>{\"head\": [], \"rows\": [[\"x\", \"$0^{0}$\", \"15${}^{0}$\", \"30${}^{0}$\", \"45${}^{0}$\", \"60${}^{0}$\", \"75${}^{0}$\", \"90${}^{0}$\"], [\"y = sin 2x\", \"0\", \"0.5\", \"0.87\", \"1\", \"0.87\", \"0.5\", \"0\"], [\"X\", \"105${}^{0}$\", \"120${}^{0}$\", \"135${}^{0}$\", \"150${}^{0}$\", \"165${}^{0}$\", \"180${}^{0}$\", \"\"], [\"y = sin 2x\", \"-0.5\", \"-0.87\", \"-1\", \"-0.87\", \"-0.5\", \"0\", \"\"]]}\nস্কেল: x অক্ষ বরাবর ছোট বর্গের এক বাহু =5${}^{0}$\ny অক্ষ বরাবর ছোট 1 বর্গের বাহু =0.1 একক\n[[img:data/media/hsc-hm1/x-cq6-image95.png]]এখন নির্ধাতি স্কেলে বিন্দুগুলি (ছক হতে প্রাপ্ত) গ্রাফ কাগজে বসিয়ে সুষমভাবে যোগ করে sin 2x এর লেখচিত্র অঙ্কন করি।"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0043-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\frac{sinA-sinB}{sinA+sinB}$ এর মান নির্ণয় কর।",
+     "modelAnswer": "$\\frac{sinA-sinB}{sinA+sinB}$\n$=\\frac{sin75^{0}-sin15}{sin75^{0}+sin15^{0}}^{0}\\left[ \\because A=75^{0},B=15^{0} \\right]$\n$\\begin{matrix}=\\frac{sin\\left( 90^{0}-15^{0} \\right) -sin15^{0}}{sin\\left( 90^{0}-15^{0} \\right) +sin15^{0}} \\\\ =\\frac{cos15^{0}-sin15^{0}}{cos15^{0}+sin15^{0}} \\\\ =\\frac{1+tan^{0}}{1-tan^{0}}\\left[ \\text{লব ও হরকে }\\,\\,\\text{পড়ং ১৫}^{\\text{০}}\\text{ দ্বরা ভাগ করে।} \\right] \\\\ =\\frac{tan45^{\\text{০}}-tan15^{\\text{০}}}{1+tan45^{\\text{০}}tan15^{\\text{০}}} \\\\ =tan(45^{\\text{০}}-15^{\\text{০}}) \\\\ =tan30^{\\text{০}} \\\\ \\frac{1}{\\sqrt{3}}(Ans.)\\end{matrix}$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0044",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-hm1/x-cq6-image99.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0044-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "যদি $7sin^{2}\\theta +3cos^{2}\\theta =4$ হয়, তবে দেখাও যে, $tan\\theta =\\pm \\frac{1}{\\sqrt{3}}$।",
+     "modelAnswer": "দেওয়া আছে,\n$7sin^{2}\\theta +3cos^{2}\\theta =4$\nবা, $7tan^{2}\\theta +3=\\frac{4}{cos^{2}\\theta }$\nবা, $7tan^{2}\\theta +3=4sec^{2}\\theta$\nবা, $7tan^{2}\\theta +3=4(1+tan^{2}\\theta )$\nবা, $7tan^{2}\\theta -4tan^{2}\\theta =1$\nবা, $3tan^{2}\\theta =1$\n$\\Rightarrow tan^{2}\\theta =\\frac{1}{3}$\n$\\therefore tan\\theta =\\pm \\frac{1}{\\sqrt{3}}$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0044-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "একটি বলক 6 সেকেন্ড OAB বৃত্তশলাটির পরিসীমার সমান দৈর্ঘ্য অতিক্রম কররে তার গতিবেগ কত ?",
+     "modelAnswer": "AB চাপের দের্ঘ্য = rθ = 3 ×2.5= 7.5 একক\n$\\therefore AOB$ বৃত্তশলাটির পরিসীমা $OA+OB+$ চাপ $AB$\n= 3+3+7.5\n= 13.5 একক\n$\\therefore$ বালকটি 5 সেকেন্ডে অতিক্রম করে = 13.5 একক\n$\\therefore$ বালকটি 1 সেকেন্ডে অতিক্রম করে = $\\frac{13.5}{6}$ একক\n= 2.25 একক (প্রায়)\n$\\therefore$ বালকটির গতিবেগ 2.25 একক/সেকেন্ড (Ans.)"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0044-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রত বর্গ একক টাইলস করতে 6000 টাকা খরচ হলে, R অংশটি টাইলস করতে কত টাকা খরচ হবে ?",
+     "modelAnswer": "OAB বৃত্তকলার ক্ষেত্রফল $\\frac{r^{2}\\theta }{2}=\\frac{\\left( 3 \\right) ^{2}\\times 2.5}{2}=11.25$ বর্গ একক\n∆OAB এর ক্ষেত্রফল $=\\frac{1}{3}\\times 3\\times 3sin2.5^\\circ$\n$=4.5\\times sin\\left( 2.5\\times \\frac{180^\\circ }{\\pi } \\right)$\n= 2.6931 বর্গ একক (প্রায়)\n$\\therefore$ R অংশের ক্ষেত্রফল = 11.25-2.6931\n=8.5569 বর্গ একক (প্রায়)\n$\\therefore 1$ বর্গ একক টাইলস করতে খরচ হয় 6000\n$\\therefore R$ অংশটি টাইলস করতে খরচ হবে (8.5569×6000) টাকা।\n= 51341.4 টাকা (প্রায়) (Ans.)\nপ্র্যাকটিস অংশঃ সৃজনশীল প্রশ্নঃ"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0045",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "K= $70^{০ এবং}$ $f(x)\\,=sin\\,x$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0045-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ABC ত্রিভুজে cos C–Cos B–sin A=0 হলে, প্রমাণ কর যে, B = $90^{০২}$",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-06-cq-0045-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, $\\sqrt{3}$sec K –cos ecK=4",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-06-cq-0045-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "[–$180^{০,}$ $180^{০] ব্যবধিতে}$ $f(2x)\\,$এর লেখচিত্র অংকন কর?",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0046",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$f(x)$= tan x.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0046-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "x এর সাপেক্ষে $f(x)$এর যোগজ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-06-cq-0046-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "মূলনিয়মে $f(2x)$এর অন্তরক সহগ নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-06-cq-0046-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f(x)$এর লেখচিত্র অংকন কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0047",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১:\n O কেন্দ্র বিশিষ্ট দুইটি সমকেন্দ্রিক বৃত্তের AB ও CD দুইটি বৃত্তচাপ এবং OA = 6 সেমি., AC =3 সে.মি. এবং AOB বৃত্তকলার ক্ষেত্রফল ১২ বর্গসেমি.।\nদৃশ্যকল্প-২:",
+    "images": [
+     "data/media/hsc-hm1/x-cq6-image136.png",
+     "data/media/hsc-hm1/x-cq6-image137.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0047-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, tan $70^{০}$ = tan $20^{০+}$ 2 tan $50^{০২}$",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-06-cq-0047-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-১ এ ছায়াঘেরা ACDB এলাকার পরিসীমা ও ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-06-cq-0047-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-২ এ QR = p, RP =q, PQ = r এবং +",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0048",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-hm1/x-cq6-image138.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0048-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "বৃত্ত কলা বলতে কী বুঝ?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-06-cq-0048-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(i) এর একটি স্কেচ অঙ্কন কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-06-cq-0048-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ABC চাপের দৈর্ঘ্য OABC ও অঙ্কের ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0049",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-hm1/x-cq6-image144.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0049-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$f(x)$ফাংশনটি পর্যায়ী হলে পর্যায়কাল কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-06-cq-0049-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "চিত্র-১ বৃত্তটির ব্যাসার্ধ নির্ণয় কর যেখানে বৃত্তচাপের উপর দণ্ডায়মান বৃত্তকলার ক্ষেত্রফল 1.157 বর্গ একক।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-06-cq-0049-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "–2 x 2 ব্যবধিত $f(x)$ এর লেখচিত্র অঙ্কন কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0050",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-hm1/x-cq6-image149.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0050-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$f(x)$ফাংশনটি পর্যায়ী হলে তার পর্যায় কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-06-cq-0050-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(i) চিত্রে ছায়াঘেরা অংশের পরিসীমা নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-06-cq-0050-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "–2 x 2 ব্যবধিতে $f(x)$ফাংশনটির লেখচিত্র অঙ্কন কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0051",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প ১: একজন শিক্ষার্থী ১০ সেকেন্ডে বাইসাইকেলে বৃত্তাকার পথে ঘুরে 36 কোণ উৎপন্ন করে। বৃত্তের ব্যাসার্ধ 350 মিটার।\nদৃশ্যকল্প ২:$f(\\theta )$= sin x",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0051-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, tan $63^{০}$ $tan27^{০}$=1",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-06-cq-0051-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্পে ১ এ শিক্ষার্থীর গতিবেগ কিলোমিটারে নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-06-cq-0051-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "y =$f(\\frac{x}{2})$ হলে [-, ] ব্যবধিতে লেখচিত্র অংকন কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

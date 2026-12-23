@@ -1,0 +1,2630 @@
+{
+ "chapter": "ch-06",
+ "questions": [
+  {
+   "id": "hsc-hm1-06-cq-0001",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-hm1/ch06-image1.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0001-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$tanx = \\frac{3}{4}\\ cosx$ধনাত্বক হলে $sinx$ এর মান নির্ণয় করো।",
+     "modelAnswer": "ঃ\nক. $tanx = \\frac{3}{4}$ এবং\n$\\cos{x\\ }$ধনাত্বক।\n$\\therefore x$প্রথম চতুর্ভাগে অবস্ি্থত।\n[[img:data/media/hsc-hm1/ch06-image2.png]][[img:data/media/hsc-hm1/ch06-image3.png]]\nচিত্র হতে ,$sinx = \\frac{3}{5}$"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0001-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের $\\mathrm{\\Delta}ABC$এর ক্ষেত্রে প্রমান করো যে , $sin^{2}$A – $sin^{2}$B +$sin^{2}$C=0",
+     "modelAnswer": "$\\ \\mathrm{\\Delta}ABC$এ $A + B + C = \\pi$ এবং কোণ $B = \\frac{\\pi}{2}$\n$\\therefore A + C = \\frac{\\pi}{2}$\nবামপক্ষ =\n${{= sin}^{2}A - \\sin^{2}B + \\sin^{2}C }{= \\sin^{2}\\left( \\frac{\\pi}{2} - C \\right) - \\sin^{2}B + \\sin^{2}C\\left\\lbrack \\because A + C = \\frac{\\pi}{2} \\right\\rbrack }{= \\cos^{2}C - \\sin^{2}B + \\sin^{2}C }{= \\left( \\cos^{2}C + \\sin^{2}C \\right) - \\sin^{2}B }{= 1 - \\sin^{2}\\frac{\\pi}{2}\\left\\lbrack \\because B = \\frac{\\pi}{2} \\right\\rbrack }$=1-1=0= ডানপক্ষ\nঅতএব, $sin^{2}$A – $sin^{2}$B +$sin^{2}$C=0 (প্রমানিত)"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0001-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের ছায়াঘেরা অংশের ক্ষেত্রফল নির্ণয় করো।",
+     "modelAnswer": "[[img:data/media/hsc-hm1/ch06-image4.png]]\nদেওয়া আছে,OC = 6.5 সে.মি.\nবা,2.OC = 13 সে.মি.\nবা,AC=13 সে.মি. [যেহেতু AC= 2.OC]\nএবং BC = 5 cm\nABC সমকোণী ত্রিভুজে\nAB^2+BC^2=AC^2\nবা,AB2=AC^2–BC^2 =13^2–5^=144\nবা,AB = 12 cm\nABC ত্রিভুজের ক্ষেত্রফল = 1/2AB ×BC\n=1/2 ×12×5 বর্গসে.মি.\n=30 বর্গসে.মি.\nABC অর্ধবৃত্তের ক্ষেত্রফল = 1/2×πr^2 বর্গএকক\n= 1/2×3.1416 ×(6.5)^2 বর্গএকক\n[যেহেতু ব্যসার্ধ r= 6.5 সে.মি.]\n=66.3663 বর্গসে.মি.\nছায়াঘেরা অংশের ক্ষেত্রফল,\n= ABC ত্রিভুজের ক্ষেত্রফল –ABC অর্ধবৃত্তের ক্ষেত্রফল\n=66.3663–30 বর্গসে.মি.\n=36.37 বর্গসে.মি.(প্রায়)\nনির্ণেয় ছায়াঘেরা অংশের ক্ষেত্রফল 36.37 বর্গসে.মি."
+    }
+   ],
+   "source": "রাজশাহী বোর্ড ২০১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0002",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প ১ঃ A কলেজ থেকে একজন সাইকেল আরোহী প্রতি মিনিটে 250 মিটার বেগে B কলেজে পৌছালো।কলেজ দুইটি পৃথিবীর কেন্দ্রে $1{^\\circ}5'$ কোণ উৎপন্ন করে।\nদৃশ্যকল্প ২ঃ $f(x) = \\sin{\\frac{x}{4}\\ .}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0002-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\tan{\\theta = \\frac{5}{12}\\ ,\\pi < \\theta < \\frac{3\\pi}{2}}$ হলে ,$\\sin{( - \\theta) + \\cos\\theta}$\nএর মান নির্ণয় করো।",
+     "modelAnswer": "ঃ\nক.দেওয়া আছে ,\n$\\tan{\\theta = \\frac{5}{12}\\ ,\\pi < \\theta < \\frac{3\\pi}{2}}$\n$\\theta$৩য় চতুর্ভাগে অবস্ি্থত।\n$sin\\theta = - \\frac{5}{13},\\ cos\\theta = \\  - \\frac{12}{13}$\nপ্রদত্ত রাশি = $\\sin{( - \\theta) + \\cos\\theta}$\n=$- \\frac{5}{13}$ +$- \\frac{12}{13}$ =$\\frac{5}{13} - \\frac{12}{13} = 5 - \\frac{12}{13} = - \\frac{7}{13}$\nনির্ণেয় মান ঃ $- \\frac{7}{13}$"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0002-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "পৃথিবীর ব্যাসার্ধ 6440 কিমি হলে ,সাইকেল আরোহীর A কলেজ থেকে B কলেজে কত ঘন্টা সময় লাগবে তা নির্ণয় করো।",
+     "modelAnswer": "পৃথিবীর ব্যাসার্ধ, $r = 6440$ কি.মি.\n$= (6440 \\times 1000) = 6440000$\nকেন্দ্রস্থ কোণ $,\\ \\theta = 1{^\\circ}\\ 5^{'}$\n$= 1{^\\circ} + \\ \\frac{6'}{60}$\n$= \\frac{65{^\\circ}}{60} = \\frac{65 \\times \\pi}{60 \\times 180}$ মিটার\n$A$ হতে $B$এর দূরত্ব $= s$\nআমরা জানি, $s = r\\theta$\n$= 6440000 \\times \\frac{65 \\times \\pi}{60 \\times 180}$ মিটার\n$= 6440000 \\times \\frac{65 \\times 3.1416}{60 \\times 180}$ মিটার\n$= 121766.0889$ মিটার\nসাইকেল আরোহী $250$ মিটার যায় $1$মিনিটে\n$\\therefore$ সাইকেল আরোহী $1$ মিটার যায় $\\frac{1}{250}$ মিনিটে\n$\\therefore$ সাইকেল আরোহী $121766.0889$ মিটার যায়\n$= \\frac{121766.0889}{250}$ মিনিটে\n$= 487.064$ মিনিটে\n$= 8$ঘÈা $7$ মিনিটে (প্রায়)\n$\\therefore$ সাইকেল আরোহীর $8$ঘÈা $7$ মিনিট (প্রায়) সময় লাগবে ।"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0002-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$y = f(8x); - \\pi \\leq x \\leq \\pi$ এর লেখচিত্র অঙ্কণ করো।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = sin\\frac{x}{4}$\n$\\therefore f(8x) = sin\\frac{8x}{4} = sin2x$\nআবার, $y = f(8x)$\nবা, $y = sin2x$\n$- \\pi \\leq x \\leq \\pi$ ব্যাবধিতে $x$ এর বিভিন্ন মানের জন্য $y$ এর সংশি­ষ্ট মান নির্ণয় করি।\nছক কাগজে $x$ অক্ষ বরারবর ছোট বর্গক্ষেত্রের $1$বাহুর দৈর্ঘ্য $= \\frac{\\pi}{18}$\nএবং $y$অক্ষ বরাবর ছোট বর্গক্ষেত্রের $10$বাহুর দৈর্ঘ্য $= 1$ একক ধরে উপরোক্ত বিন্দুগুলির সাহায্যে লেখচিত্র অঙ্কন করি।\n[[img:data/media/hsc-hm1/ch06-image5.png]]",
+     "answerTables": [
+      {
+       "head": [
+        "$x$",
+        "$- \\pi$",
+        "$- \\frac{5\\pi}{6}$",
+        "$- \\frac{3\\pi}{4}$",
+        "$- \\frac{2\\pi}{3}$",
+        "$- \\frac{\\pi}{2}$",
+        "$- \\frac{\\pi}{3}$",
+        "$- \\frac{\\pi}{4}$",
+        "$\\frac{\\pi}{6}$"
+       ],
+       "rows": [
+        [
+         "$y$",
+         "$0$",
+         "$0.87$",
+         "$1$",
+         "$0.87$",
+         "$0$",
+         "$- 0.87$",
+         "$- 1$",
+         "$- 0.87$"
+        ],
+        [
+         "$0$",
+         "$\\frac{\\pi}{6}$",
+         "$\\frac{\\pi}{4}$",
+         "$\\frac{\\pi}{3}$",
+         "$\\frac{\\pi}{2}$",
+         "$\\frac{2\\pi}{3}$",
+         "$\\frac{3\\pi}{4}$",
+         "$\\frac{5\\pi}{6}$",
+         "$\\pi$"
+        ],
+        [
+         "$0$",
+         "$0.87$",
+         "$1$",
+         "$0.87$",
+         "$0$",
+         "$- 0.87$",
+         "$- 1$",
+         "$- 0.87$",
+         "$0$"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "source": "যশোর বোর্ড ২০১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0003",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{\\angle AOC = 90{^\\circ},\\ OA = 2}$ এবং $\\mathbf{P = tan\\theta\\ tan}\\mathbf{2}\\mathbf{\\theta\\ tan}\\mathbf{5}\\mathbf{\\theta.}$",
+    "images": [
+     "data/media/hsc-hm1/ch06-image6.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0003-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\sec{x = - 2}$ এবং $\\pi < x < \\frac{3\\pi}{2}$ হলে, প্রমাণ কর যে,\n$\\cos x + \\tan x = \\frac{2\\sqrt{3} - 1}{2}$",
+     "modelAnswer": "দেওয়া আছে, $\\sec{x = - 2}$ এবং $\\pi < x < \\frac{3\\pi}{2}$\nবামপক্ষ $= cosx + tanx$\n${= \\frac{1}{secx} + \\sqrt{\\sec^{2}x - 1} }{= \\frac{1}{- 2} + \\sqrt{( - 2)^{2} - 1} }$ $= - \\frac{1}{2} + \\sqrt{4 - 1} = \\sqrt{3} - \\frac{1}{2} = \\frac{2\\sqrt{3} - 1}{2} =$ডানপক্ষ\n$\\therefore\\ \\cos x + \\tan x = \\frac{2\\sqrt{3} - 1}{2}$(প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0003-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "চিত্রে ছায়াঘেরা অংশের ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "$OA = OB = OC = 2$\n$\\angle AOB = 30{^\\circ},\\angle AOC = 90{^\\circ}$\n$\\therefore\\ \\angle BOC = 90{^\\circ} - 30{^\\circ} = 60{^\\circ}$\n$OBEC$ বৃত্তকলার ক্ষেত্রফল $= \\frac{1}{2} \\times 2^{2} \\times 60 \\times \\frac{\\pi}{180}$\n$= 2.094$ বর্গ একক\n$OBC$ ত্রিভুজের ক্ষেত্রফল $= \\frac{1}{2} \\times 2 \\times 2\\sin{60{^\\circ}}$\n$= 1.732$ বর্গ একক\n$\\therefore$ ছায়াঘেরা অংশের ক্ষেত্রফল $= OBEC$ বৃত্তকলার ক্ষেত্রফল$- \\ OBC$ ত্রিভুজের ক্ষেত্রফল $= (2.094 - 1.732)$\n$= 0.36$ বর্গ একক (প্রায়)\nনির্ণেয় ছায়াঘেরা অংশের ক্ষেত্রফল $0.36$বর্গ একক (প্রায়)।"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0003-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\theta = 40{^\\circ}$ হলে প্রমাণ কর যে, $P = \\sqrt{3}.$",
+     "modelAnswer": "দেওয়া আছে,$\\ P = tan\\theta\\ tan2\\theta\\ tan5\\theta$\n$\\theta = 40{^\\circ}$ হলে,\n$P$ $= \\tan{40^{\\circ}\\tan{\\left( 2 \\times 40^{\\circ} \\right)\\tan\\left( 5 \\times 40^{\\circ} \\right)}}$\n$= tan40^{\\circ}tan80^{\\circ}tan200^{\\circ}$\n$= tan40^{\\circ}tan80^{\\circ}tan\\left( 180^{\\circ} + 20^{\\circ} \\right)$\n$= \\tan{40^{\\circ}\\tan{80^{\\circ}\\tan 20^{\\circ}}}$\n$= \\tan{20^{\\circ}\\tan{\\left( 60^{\\circ} - 20^{\\circ} \\right)\\tan\\left( 60^{\\circ} + 20^{\\circ} \\right)}}$\n$= \\tan{20^{\\circ}\\frac{\\tan 60^{\\circ} - \\tan 20^{\\circ}}{1 + \\tan{60^{\\circ}\\tan 20^{\\circ}}}} \\cdot \\frac{\\tan 60^{\\circ} + \\tan 20^{\\circ}}{1 - \\tan{60^{\\circ}\\tan 20^{\\circ}}}$\n$= \\tan{20^{\\circ}\\frac{\\sqrt{3} - \\tan 20^{\\circ}}{1 + \\sqrt{3}\\tan 20^{\\circ}}} \\cdot \\frac{\\sqrt{3} + \\tan 20^{\\circ}}{1 - \\sqrt{3}\\tan 20^{\\circ}}$\n$= \\tan{20^{\\circ}\\frac{3 - \\tan^{2}20^{\\circ}}{1 - 3\\tan^{2}20^{\\circ}}}$\n$= \\frac{3\\tan 20^{\\circ} - \\tan^{3}20^{\\circ}}{1 - 3\\tan^{2}20^{\\circ}}$\n$= \\tan\\left( {3.20}^{\\circ} \\right) = \\tan 60^{\\circ} = \\sqrt{3}$\n$\\therefore\\ P = \\sqrt{3}.$(প্রমাণিত)"
+    }
+   ],
+   "source": "চট্টগ্রাম বোর্ড ২০১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0004",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১:\nদৃশ্যকল্প-২ : $f(x) = \\cos x$",
+    "images": [
+     "data/media/hsc-hm1/ch06-image7.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0004-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $\\tan{65{^\\circ}} = \\tan{25{^\\circ}} + 2\\tan 40{^\\circ}.$",
+     "modelAnswer": "$tan65^{\\circ} = tan\\left( 40^{\\circ} + 25^{\\circ} \\right)$\nবা, $tan65^{\\circ} = \\frac{tan40^{\\circ} + tan25^{\\circ}}{1 - tan40^{\\circ} \\cdot tan25^{\\circ}}$\nবা, $tan65^{\\circ} - tan65^{\\circ}tan25^{\\circ}tan40^{\\circ} = tan25^{\\circ} + tan40^{\\circ}$\nবা, $tan65^{\\circ} - tan\\left( 90^{\\circ} - 25^{\\circ} \\right)tan25^{\\circ}tan40^{\\circ} = tan40^{\\circ} + tan25^{\\circ}$\nবা, $tan65^{\\circ} - cot25^{\\circ}tan25^{\\circ}tan40^{\\circ} = tan25^{\\circ} + tan40^{\\circ}$\nবা, $tan65^{\\circ} - 1 \\times tan40^{\\circ} = tan40^{\\circ} + tan25^{\\circ}$\n$\\therefore\\ \\ \\tan{65{^\\circ}} = \\tan{25{^\\circ}} + 2\\tan 40{^\\circ}$(দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0004-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-১ এ বৃত্তের ক্ষেত্রফল $49\\pi$ হলে ছায়াঘেরা অংশের ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "$O$কেন্দ্রবিশিষ্ট $ABC$ বৃত্তের ক্ষেত্রফল $49\\pi$।\nচিত্র হতে,\n$\\angle BOC = 2\\ \\angle BAC$[$\\because$ কেন্দ্রস্থ কোণ বৃত্তস্থ কোণের দ্বিগুণ ]\n$= 2 \\times 60{^\\circ} = 120{^\\circ}$\nমনে করি, বৃত্তটির ব্যাসার্ধ, $OB = OC = r$\nতাহলে $\\pi r^{2} = 49\\pi$\n$\\therefore\\ \\ r = 7$\nএখন, $BOC$ কলার ক্ষেত্রফল $= \\frac{1}{2}r^{2}\\theta$\n$= \\frac{1}{2} \\times 7^{2} \\times 120 \\times \\frac{\\pi}{180}$\n$= 51.313$ বর্গ একক (প্রায়)\nনির্ণেয় ছায়াঘেরা অংশের ক্ষেত্রফল $51.313$ বর্গ একক (প্রায়)।"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0004-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-২ ব্যবহার করে $0 \\leq x \\leq \\pi$ ব্যাবধিতে $f(2x)$ এর লেখচিত্র অঙ্কন কর।",
+     "modelAnswer": "$f(x) = \\cos x$\n$f(2x) = \\cos{2x}$\nধরি, $y = \\cos{2x};$ যেখানে $0 \\leq x \\leq \\pi$\nএখন, $0 \\leq x \\leq \\pi$ ব্যাবধিতে $x$ এর কয়েকটি মানের জন্য $y$ এর মানসমূহ নিুরূপ :\nএখন, $X$অক্ষ বরাবর ক্ষুদ্রতম বর্গের দৈর্ঘ্য $= 5{^\\circ}$ এবং $Y$অক্ষ বরাবর ক্ষুদ্রতম বর্গের দৈর্ঘ্য $= 0.1$ একক ধরে লেখচিত্রটি সম্পন্ন করি।\n[[img:data/media/hsc-hm1/ch06-image8.png]]",
+     "answerTables": [
+      {
+       "head": [
+        "$x$",
+        "$0$",
+        "$\\frac{\\pi}{12}$",
+        "$\\frac{2\\pi}{12}$",
+        "$\\frac{3\\pi}{12}$",
+        "$\\frac{4\\pi}{12}$",
+        "$\\frac{5\\pi}{12}$"
+       ],
+       "rows": [
+        [
+         "$y = \\cos{2x}$",
+         "$1$",
+         "$.87$",
+         "$.5$",
+         "$0$",
+         "$- .5$",
+         "$- .87$"
+        ],
+        [
+         "$\\frac{6\\pi}{12}$",
+         "$\\frac{7\\pi}{12}$",
+         "$\\frac{8\\pi}{12}$",
+         "$\\frac{9\\pi}{12}$",
+         "$\\frac{10\\pi}{12}$",
+         "$\\frac{11\\pi}{12}$",
+         "$\\pi$"
+        ],
+        [
+         "$- 1$",
+         "$- .87$",
+         "$- .5$",
+         "$0$",
+         "$.5$",
+         "$.87$",
+         "$1$"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "source": "সিলেট বোর্ড ২০১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0005",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১ :\nদৃশ্যকল্প-২ : $\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{=}\\mathbf{cot\\ x}$",
+    "images": [
+     "data/media/hsc-hm1/ch06-image9.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0005-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\cos^{2}A = 1 - \\cos^{4}A$ হলে, দেখাও যে, $\\cot^{4}A - \\cot^{4}A = 1$",
+     "modelAnswer": "দেওয়া আছে, $\\cos^{2}A = 1 - \\cos^{4}A$\nবা, $\\cos^{4}A = 1 - \\cos^{2}A$\nবা,$\\cos^{4}A = \\sin^{2}A$\nবা,$\\cot^{4}A = \\frac{1}{\\sin^{2}A} = {cosec}^{2}A = 1 + \\cot^{2}A$\n$\\therefore\\ \\cot^{4}A - \\cot^{4}A = 1$. (দেখানো হল)"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0005-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-১ এ প্রদর্শিত বৃত্তের পরিধি $31.416$ সে.মি হলে বৃত্তটির ছায়াঘেরা অংশের ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "এখানে, $\\theta = 58{^\\circ} = 58 \\times \\frac{\\pi}{180} = \\frac{29\\pi}{90}$\nমনে করি, বৃত্তের ব্যাসার্ধ, $OA = OB = r$ সে.মি.\n$\\therefore$ বৃত্তের পরিধি $= 2\\pi r$\nবা, $3.1.416 = 2 \\times 33.1416 \\times r$\n$\\therefore\\ r = 5$\n$\\therefore$ বৃত্তটির ছায়াঘেরা অংশের ক্ষেত্রফল $= {\\pi r}^{2} - \\frac{1}{2}r^{2}\\theta$\n$= {\\pi.5}^{2} - \\frac{1}{5}.5^{2} \\times \\frac{29\\pi}{90} = 65.886$ বর্গ সে.মি (প্রায়)\nনির্ণেয় ছায়াঘেরা অংশের ক্ষেত্রফল $65.886$ বর্গ একক (প্রায়)।"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0005-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-২ হতে $f\\left( \\frac{\\pi}{2} - x \\right) = y$ এর লেখচিত্র আঁক। যখন $- \\frac{\\pi}{2} < x < \\frac{\\pi}{2}.$",
+     "modelAnswer": "দেওয়া আছে, $f(x) = cot\\ x$\n$\\therefore f\\left( \\frac{\\pi}{2} - x \\right) = \\cot\\left( \\frac{\\pi}{2} - x \\right) = \\tan x$\nধরি, $y = \\tan x$ ; যখন $- \\frac{\\pi}{2} < x < \\frac{\\pi}{2}$\nপ্রদত্ত ব্যবধির $x$ এর কয়েকটি মানের জন্য $y$ এর মানসমূহ নিুরূপ :\nএখন, $X$অক্ষ বরাবর ক্ষুদ্রতম বর্গের দৈর্ঘ্য $= 5{^\\circ}$ এবং $Y$অক্ষ বরাবর ক্ষুদ্রতম বর্গের দৈর্ঘ্য $= 0.1$ একক ধরে লেখচিত্রটি সম্পন্ন করি।\n[[img:data/media/hsc-hm1/ch06-image10.png]]",
+     "answerTables": [
+      {
+       "head": [
+        "$x$",
+        "$- 5.\\frac{\\pi}{12}$",
+        "$- 4.\\frac{\\pi}{12}$",
+        "$- 3.\\frac{\\pi}{12}$",
+        "$- 2.\\frac{\\pi}{12}$",
+        "$- \\frac{\\pi}{12}$"
+       ],
+       "rows": [
+        [
+         "$y = \\tan x$",
+         "$- 3.73$",
+         "$- 1.73$",
+         "$- 1$",
+         "$- .57$",
+         "$- .26$"
+        ],
+        [
+         "$0$",
+         "$\\frac{\\pi}{12}$",
+         "$2.\\frac{\\pi}{12}$",
+         "$3.\\frac{\\pi}{12}$",
+         "$4.\\frac{\\pi}{12}$",
+         "$5.\\frac{\\pi}{12}$"
+        ],
+        [
+         "$0$",
+         "$.26$",
+         "$.57$",
+         "$1$",
+         "$1.73$",
+         "$3.73$"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "source": "বরিশাল বোর্ড ২০১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0006",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশকল্প-১ : $\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{= sinx}$\nদৃশ্যকল্প-২ : $\\mathbf{OABC}$ একটি রম্বস এবং $\\mathbf{OAC}$ বৃত্তকলা $\\mathbf{O}$ কেন্দ্রিক বৃত্তের অংশ।",
+    "images": [
+     "data/media/hsc-hm1/ch06-image11.png"
+    ],
+    "tables": [
+     {
+      "head": [
+       "$x$",
+       "$- 180$",
+       "$- 150{^\\circ}$",
+       "$- 120{^\\circ}$",
+       "$- 90{^\\circ}$",
+       "$- 60{^\\circ}$",
+       "$- 30{^\\circ}$"
+      ],
+      "rows": [
+       [
+        "$y = \\cos{2x}$",
+        "$1$",
+        "$.5$",
+        "$- .5$",
+        "$- 14$",
+        "$- .54$",
+        "$.5$"
+       ],
+       [
+        "$0{^\\circ}$",
+        "$30{^\\circ}$",
+        "$60{^\\circ}$",
+        "$90{^\\circ}$",
+        "$120{^\\circ}$",
+        "$150{^\\circ}$",
+        "$180{^\\circ}$"
+       ],
+       [
+        "$1$",
+        "$.5$",
+        "$- .5$",
+        "$- 1$",
+        "$- .5$",
+        "$.5$",
+        "$1$"
+       ]
+      ]
+     }
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0006-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\sin x + 16\\ cosec\\ x = 8$ হলে প্রমাণ কর যে, $\\sin^{n}x + {cosec}^{n}x = 2^{2n} + 2^{- 2n}$",
+     "modelAnswer": "দেওয়া আছে, $\\sin x + 16\\ cosec\\ x = 8$\nবা, $sinx + \\frac{16}{sinx} = 8$\nবা, $\\sin^{2}x - 8sinx + 16 = 0$\nবা, $(sinx - 4)^{2} = 0$\n$\\therefore\\ sinx = 4$\nবামপক্ষ $= \\sin^{n}x + {cosec}^{n}x$\n${= \\sin^{n}x + \\frac{1}{\\sin^{n}x} }{= 4^{n} + \\frac{1}{4^{0}} = \\left( 2^{2} \\right)^{n} + \\frac{1}{\\left( 2^{2} \\right)^{a}} = 2^{2n} + 2^{- 2n}}$\n$=$ ডানপক্ষ\n$\\therefore\\ \\ \\ \\sin^{n}x + {cosec}^{n}x = 2^{2n} + 2^{- 2n}.$ (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0006-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-২ হতে $ABCA$অংশের ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "বৃত্তটির ব্যাসার্ধ,$OA = OC = 40$ সে.মি এবং $\\angle AOC = 45{^\\circ}$\n$AOC$ বৃত্তকলার ক্ষেত্রফল $= \\ \\frac{1}{2}r^{2}\\theta$\n$= \\frac{1}{2} \\times 40^{2} \\times 45 \\times \\frac{\\pi}{180} = 628.32$ বর্গসে.মি.\n$A,C$ এবং $O,B$ যোগ করি।\n$\\cos{45{^\\circ}} = \\frac{{OA}^{2}{+ OC}^{2} - {AC}^{2}}{2 \\times OA \\times OC}$\nবা, $\\frac{1}{\\sqrt{2}} = \\frac{1600 + 1600 - {AC}^{2}}{2 \\times 40 \\times 40}$\nবা, $AC = \\ \\sqrt{3200 - 1600\\sqrt{2}} = 30.61$\n$\\therefore AD = \\frac{AC}{2} = \\frac{30.6}{2} = 15.31$সে.মি\nআমরা জানি, রম্বসের কর্ণদ্বয় পরস্পকে সমকোণে সমদ্বিখণ্ডিত করে।\n$\\therefore\\ {BD}^{2}{+ AD}^{2} = {AB}^{2}$\nবা, ${BD}^{2} = {(40)}^{2} - (15.31)^{2} = 73.90$সে.মি.\n$\\therefore ABCA$ অংশের ক্ষেত্রফল $= OABC$রম্বসের ক্ষেত্রফল$- \\ OAC$ বৃত্তকলার ক্ষেত্রফল\n$= \\frac{1}{2} \\times OB \\times AC - 628.32$\n$= 502.72$ বর্গ সে.মি (প্রায়)\nনির্ণেয় $ABCA$অংশের ক্ষেত্রফল $502.72$ বর্গ সে.মি (প্রায়)"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0006-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-১ হতে $f\\left( \\frac{\\pi}{2} - 2x \\right)$; $- \\pi \\leq x \\leq \\pi$এর লেখচিত্র আঁক।",
+     "modelAnswer": "$f(x) = sin\\ x$\n$\\therefore y = f\\left( \\frac{\\pi}{2} - 2x \\right) = \\sin\\left( \\frac{\\pi}{2} - 2x \\right) = \\cos{2x}$\nবা, $y = \\cos{2x}$; $- \\pi \\leq x \\leq \\pi$\n$- \\pi \\leq x \\leq \\pi$ ব্যাবধিতে অর্থাৎ $- 180{^\\circ} \\leq x \\leq 180{^\\circ}$ব্যাবধিতে $x$ বিভিন্ন মানের জন্য $y$ এর সংশি­ষ্ট মান নির্ণয় করে ছক তৈরি করি :\nএখন, $X$অক্ষ বরাবর ক্ষুদ্রতম বর্গের $1$বাহু $= 10{^\\circ}$ এবং $Y$অক্ষ বরাবর ক্ষুদ্রতম বর্গের $10$বাহু $= 1$ একক ধেও বিন্দুগুলি ছক কাগজে স্থাপন করে সুষমভাবে যোগ করে $y = f\\left( \\frac{\\pi}{2} - 2x \\right) = \\cos{2x}$ লেখচিত্রটি আঁকি।\n[[img:data/media/hsc-hm1/ch06-image12.png]]"
+    }
+   ],
+   "source": "দিনাজপুর বোর্ড ২০১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0007",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১ : $\\mathbf{h}\\left( \\mathbf{x} \\right)\\mathbf{= sin\\ mx.}$\nদৃশ্যকল্প-২ :",
+    "images": [
+     "data/media/hsc-hm1/ch06-image13.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0007-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, $\\sin{44{^\\circ}} + \\cos{44{^\\circ}} = \\sqrt{2}\\cos 1{^\\circ}.$",
+     "modelAnswer": "বামপক্ষ $= sin44^{\\circ} + cos44^{\\circ}$\n${= sin\\left( 90^{\\circ} - 46^{\\circ} \\right) + cos44^{\\circ} }{= cos46^{\\circ} + cos44^{\\circ} }{= 2cos\\frac{46^{\\circ} + 44^{\\circ}}{2}cos\\frac{46^{\\circ} - 44^{\\circ}}{2} }{= 2cos45^{\\circ}cos1^{\\circ} }{= 2 \\cdot \\frac{1}{\\sqrt{2}},cos1^{\\circ} }$ $= \\sqrt{2}cos1^{\\circ} =$ডানপক্ষ\n$\\therefore\\ \\ \\sin{44{^\\circ}} + \\cos{44{^\\circ}} = \\sqrt{2}\\cos 1{^\\circ}.$(প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0007-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$m = 4$ হলে, $h(x)$এর লেখচিত্র অঙ্কন কর যখন $0{^\\circ} \\leq x \\leq 180{^\\circ}$.",
+     "modelAnswer": "দেওয়া আছে, $h(x) = sin\\ mx$\n$m = 4$ হলে, $h(x) = sin\\ 4x$\nধরি, $y = h(x) = sin\\ 4x,\\ 0{^\\circ} \\leq x \\leq 180{^\\circ}$\nফাংশনটি সাইন ফাংশন। $x = 0{^\\circ}$ হতে $x = 180{^\\circ}$ পর্যন্– $x$ এর কয়েকটি মান নিয়ে $\\sin{4x}$এর আনুষাঙ্গিক মান বের করি।\nএখন, $X$অক্ষ বরাবর ক্ষুদ্রতম বর্গের $1$বাহু $= 10{^\\circ}$ এবং $Y$অক্ষ বরাবর ক্ষুদ্রতম বর্গের $10$বাহু $= 1$ একক ধেও বিন্দুগুলি ছক কাগজে\nস্থাপন করে সুষমভাবে যোগ করে $\\sin{4x}$ লেখচিত্রটি আঁকি।\n[[img:data/media/hsc-hm1/ch06-image14.png]]",
+     "answerTables": [
+      {
+       "head": [
+        "$x$",
+        "$0{^\\circ}$",
+        "$30{^\\circ}$",
+        "$45{^\\circ}$",
+        "$60{^\\circ}$",
+        "$75{^\\circ}$"
+       ],
+       "rows": [
+        [
+         "$y = sin4x$",
+         "$0$",
+         "$.87$",
+         "$0$",
+         "$- .87$",
+         "$- .87$"
+        ],
+        [
+         "$90{^\\circ}$",
+         "$120{^\\circ}$",
+         "$135{^\\circ}$",
+         "$150{^\\circ}$",
+         "$165{^\\circ}$",
+         "$180{^\\circ}$"
+        ],
+        [
+         "$0$",
+         "$.87$",
+         "$0$",
+         "$- .87$",
+         "$- .87$",
+         "$0$"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "hsc-hm1-06-cq-0007-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$AB = 5$ সেমি হলে গাঢ় অংশের ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, বৃত্তের ব্যাসার্ধ, $r = AB = 5$সেমি\n$\\therefore$ বৃত্তের ক্ষেত্রফল $= \\pi r^{2} = 3.1416 \\times 5^{2}$ বর্গ সে.মি\n$= 78.54$ বর্গ সে.মি (প্রায়)\nকেন্দ্রে উৎপন্ন কোণ, $\\theta = \\angle ABC = 50{^\\circ} = \\frac{50\\pi}{180} = \\frac{5\\pi}{18}$\n$\\therefore ABC$ বৃত্তকলার ক্ষেত্রফল $= \\frac{r^{2}\\theta}{2} = \\frac{5^{2} \\times 5\\pi}{2 \\times 180}$\n$= 10.91$বর্গ সে.মি (প্রায়)\n$\\therefore$ গাঢ় অংশের ক্ষেত্রফল $= (78.54 - 10.91)$বর্গ সে.মি\n$= 67.63$বর্গ সে.মি. (প্রায়)\nনির্ণেয় গাঢ় অংশের ক্ষেত্রফল $67.63$বর্গ সে.মি. (প্রায়)।"
+    }
+   ],
+   "source": "ঢাকা বোর্ড ২০১৮",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0008",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১ :$\\mathbf{f}\\left( \\mathbf{\\theta} \\right)\\mathbf{=}\\frac{\\mathbf{1 +}\\mathbf{\\cos}^{\\mathbf{2}}\\mathbf{\\theta}}{\\mathbf{cos\\ \\theta}}$\nদৃশ্যকল্প-২ : $\\mathbf{g}\\left( \\mathbf{x} \\right)\\mathbf{= cos\\ x.}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0008-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\sin^{2}\\alpha - cos\\ \\alpha = 0$ হলে প্রমাণ কর যে, $\\tan^{4}\\alpha - \\sec^{2}\\alpha = 0$",
+     "modelAnswer": "দেওয়া আছে, $\\sin^{2}\\alpha - cos\\ \\alpha = 0$\nবা, $\\sin^{2}\\alpha = cos\\alpha$\nবা, $\\sin^{4}\\alpha = \\cos^{2}\\alpha$\nবা, $\\frac{\\sin^{4}\\alpha}{\\cos^{4}\\alpha} = \\frac{\\cos^{2}\\alpha}{\\cos^{4}\\alpha}$\nবা, $\\tan^{4}\\alpha = \\frac{1}{\\cos^{2}\\alpha}$\nবা, $\\tan^{4}\\alpha = \\sec^{2}\\alpha$\n$\\therefore\\ \\ \\tan^{4}\\alpha - \\sec^{2}\\alpha = 0$(প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0008-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-১ এ $f(\\theta) = \\frac{5}{2}$ হলে দেখাও যে, $\\cos^{n}\\theta + \\sec^{n}\\theta = 2^{n} + 2^{- n}.$",
+     "modelAnswer": "দেওয়া আছে, $f(\\theta) = \\frac{1 + \\cos^{2}\\theta}{cos\\ \\theta}$\n$f(\\theta) = \\frac{5}{2}$ হলে, $\\frac{1 + \\cos^{2}\\theta}{cos\\ \\theta} = \\frac{5}{2}$\nবা, $2 + 2\\cos^{2}\\theta = 5\\cos\\theta$\nবা, $2\\cos^{2}\\theta - 5\\cos\\theta + 2 = 0$\nবা, $2\\cos^{2}\\theta - 4cos\\theta - cos\\theta + 2 = 0$\nবা, $2cos\\theta(cos\\theta - 2) - 1(cos\\theta - 2) = 0$\nবা, $(cos\\theta - 2)(2cos\\theta - 1) = 0$\nযেহেতু $\\cos\\theta - 2 \\neq 0$\nসেহেতু $2\\cos\\theta - 1 = 0$\nবা, $cos\\theta = \\frac{1}{2}$\nবা, $\\frac{1}{cos\\theta} = \\frac{2}{1}$\n$\\therefore sec\\theta = 2$\nবামপক্ষ $= \\cos^{n}\\theta + \\sec^{n}\\theta$\n$= \\left( \\frac{1}{2} \\right)^{n} + (2)^{n}$ $= 2^{- n} + 2^{n} = 2^{n} + 2^{- n} =$ডানপক্ষ\n$\\therefore\\ \\ \\cos^{n}\\theta + \\sec^{n}\\theta = 2^{n} + 2^{- n}$. (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0008-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\mathbf{-}\\frac{\\mathbf{\\pi}}{\\mathbf{2}}\\mathbf{\\leq x \\leq}\\frac{\\mathbf{\\pi}}{\\mathbf{2}}$ব্যাবধিতে $g(3x)$ এর লেখচিত্র অঙ্কন কর।",
+     "modelAnswer": "দেওয়া আছে, $g(3x) = \\cos x$\n$\\therefore\\ \\ g(3x) = \\cos{3x}$\nধরি, $y = g(3x) = \\cos{3x}$; $- \\frac{\\pi}{2} \\leq x \\leq \\frac{\\pi}{2}$\n$- \\frac{\\pi}{2} \\leq x \\leq \\frac{\\pi}{2}x$ বিভিন্ন মানের জন্য $y$ এর সংশি­ষ্ট মান নির্ণয় করে ছক তৈরি করি :\nএখন, $X$অক্ষ বরাবর ক্ষুদ্রতম বর্গের $1$বাহু $= \\frac{\\pi}{18}$ এবং $Y$অক্ষ বরাবর ক্ষুদ্রতম বর্গের $10$বাহু $= 1$ একক ধেও বিন্দুগুলি ছক কাগজে\nস্থাপন করে সুষমভাবে যোগ করে $y = \\cos{3x}$ লেখচিত্রটি আঁকি।\n[[img:data/media/hsc-hm1/ch06-image15.png]]",
+     "answerTables": [
+      {
+       "head": [
+        "$x$",
+        "$- \\frac{\\pi}{2}$",
+        "$- \\frac{\\pi}{3}$",
+        "$- \\frac{\\pi}{6}$",
+        "$0$",
+        "$\\frac{\\pi}{6}$",
+        "$\\frac{\\pi}{3}$",
+        "$\\frac{\\pi}{2}$"
+       ],
+       "rows": [
+        [
+         "$y = \\cos{3x}$",
+         "$0$",
+         "$- 1$",
+         "$0$",
+         "$1$",
+         "$0$",
+         "$- 1$",
+         "$0$"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "source": "রাজশাহী বোর্ড ২০১৮",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0009",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-hm1/ch06-image16.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0009-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "বৃত্তকলা $ABC$ এর ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "এখানে, $A$ কেন্দ্রবিশিষ্ট বৃত্তের ব্যাসার্ধ,\n$r = AB = AC = 6$সে.মি\nকেন্দ্রে উৎপন্ন কোণ, $\\theta = \\angle BAC = 42{^\\circ}$\n$= 42 \\times \\frac{\\pi}{180} = \\frac{7\\pi}{30}$ রেডিয়ান\n$ABC$ বৃত্তকলার ক্ষেত্রফল $= \\frac{1}{2}r^{2}\\theta = \\frac{1}{2} \\times 6^{2} \\times \\frac{7\\pi}{30}$\n$= 13.1947$ বর্গ সে.মি (প্রায়)\nনির্ণেয় ক্ষেত্রফল $13.1947$ বর্গ সে.মি। (প্রায়)"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0009-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$ABDC$ এর পরিসীমা নির্ণয় কর।",
+     "modelAnswer": "এখানে, বৃত্তচাপ, $BC = r\\theta = 6 \\times \\frac{7\\pi}{30}$\n$= 4.39823$ সে.মি.\n$ABDC$ এর পরিসীমা $= AB +$চাপ $BC + AC$\n$= (6 + 4.39823 + 6)$সে.মি\n$= 16.3982$ সে.মি (প্রায়)\nনির্ণেয় পরিসীমা $16.3982$ সে.মি (প্রায়)"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0009-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ছায়াঘেরা অংশের ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "এখানে, সম্পূর্ণ বৃত্তের ক্ষেত্রফল $= \\pi r^{2}$\n$= \\pi \\times 6^{2}$বর্গ সে.মি\n$= 113.09734$ বর্গ সে.মি (প্রায়)\n$ABC$ ত্রিভুজের ক্ষেত্রফল $= \\frac{1}{2} \\times AB \\times AC \\times \\sin\\theta$\n$= \\frac{1}{2} \\times 6 \\times 6 \\times \\sin{42{^\\circ}}$ বর্গ সে.মি\n$= 12.04435$ বর্গ সে.মি (প্রায়)\nছায়াঘেরা অংশের ক্ষেত্রফল\n$= (113.09734 - 12.04435)$ বর্গ সে. মি\n$= 101.053$ বর্গ সে.মি (প্রায়)\nনির্ণেয় ক্ষেত্রফল $101.053$ বর্গ সে.মি (প্রায়)"
+    }
+   ],
+   "source": "ঢাকা বোর্ড ২০১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0010",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-hm1/ch06-image17.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0010-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$x$- এর সাপেক্ষে $x^{3}\\sin{(\\ln{x)}}$ এর অন্–রজ নির্ণয় কর।",
+     "modelAnswer": "$\\frac{d}{dx}\\left\\{ x^{3}sin(lnx) \\right\\} = sin(lnx) \\cdot \\frac{d}{dx}x^{3} + x^{3} \\cdot \\frac{d}{dx}sin(lnx)$\n$= sin(lnx) \\cdot 3x^{2} + x^{3} \\cdot cos(lnx) \\cdot \\frac{1}{x}$\n$= 3x^{2}sin(lnx) + x^{2}cos(lnx)$\n$= x^{2}\\{ 3sin(lnx) + cos(lnx)\\}$\nনির্ণেয় অন্–রজ $x^{2}\\left\\{ 3\\sin\\left( \\ln x \\right) + \\cos\\left( \\ln x \\right) \\right\\}.$"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0010-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের সাহায্যে মান নির্ণয় কর :\n$\\cos^{2}\\alpha + \\cos^{2}\\beta + \\cos^{2}\\gamma - 2\\cos\\alpha\\cos\\beta\\cos\\gamma.$",
+     "modelAnswer": "উদ্দীপক হতে, $\\alpha + \\beta + \\gamma = 2\\pi$\nবা, $\\alpha + \\beta = 2\\pi - \\gamma$\nবা, $\\cos(\\alpha + \\beta) = \\cos{(2\\pi - \\gamma)}$\nবা, $\\cos(\\alpha + \\beta) = \\cos\\gamma$\nপ্রদত্ত রাশি $= \\cos^{2}\\alpha + \\cos^{2}\\beta + \\cos^{2}\\gamma - 2\\cos\\alpha\\cos\\beta\\cos\\gamma$ ${= \\frac{1}{2}\\left( 2\\cos^{2}\\alpha + 2\\cos^{2}\\beta \\right) + \\cos^{2}\\gamma - 2cos\\alpha cos\\beta cosy }{= \\frac{1}{2}(1 + \\cos{2\\alpha} + 1\\ cos2\\beta) + \\cos^{2}\\gamma - 2cos\\alpha cos\\beta cosy }{= 1 + \\frac{1}{2}(cos2\\alpha + cos2\\beta) + \\cos^{2}\\gamma - 2cos\\alpha cos\\beta cos\\gamma }{= 1 + \\frac{1}{2} \\cdot 2cos(\\alpha + \\beta)cos(\\alpha - \\beta) + \\cos^{2}\\gamma - 2cos\\alpha cos\\beta cos\\gamma }{= 1 + cos\\gamma cos(\\alpha - \\beta) + \\cos^{2}\\gamma - 2cos\\alpha cos\\beta cos\\gamma }{= 1 + cos\\gamma\\{ cos(\\alpha - \\beta) + cos\\gamma\\} - 2cos\\alpha cos\\beta cos\\gamma }{= 1 + cos\\gamma\\{ cos(\\alpha - \\beta) + cos(\\alpha + \\beta)\\} - 2cos\\alpha cos\\beta cosy }{= 1 + cos\\gamma,2cos\\alpha \\cdot cos\\beta - 2cos\\alpha cos\\beta cos\\gamma }{= 1 + 2cos\\alpha cos\\beta cos\\gamma - 2cos\\alpha cos\\beta cos\\gamma = 1}$\nনির্ণেয় মান $1$."
+    },
+    {
+     "id": "hsc-hm1-06-cq-0010-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের ছায়াঘেরা অংশের ক্ষেত্রফল নির্নয় কর।",
+     "modelAnswer": "এখানে, $A$ কেন্দ্রবিশিষ্ট বৃত্তের ব্যাসার্ধ, $r = AB = AC = 6$মি.\n$BD = 9$মি.\n$CE = 3$মি.\n$DE = 21$মি.\n$AD = AB + BD = (6 + 9) = 15$মি.\\\n$AE = AC + CE = (6 + 3) = 9$মি.\n$ADE$ ত্রিভুজের অর্ধপরিসীমা, $S = \\frac{AD + DE + AE}{2}$\n$= \\frac{15 + 21 + 9}{2} = 22.5$ মি.\n$ADE$ ত্রিভুজের ক্ষেত্রফল\n$= \\sqrt{S(S - AD)(S - DE)(S - AE)}$\n$= \\sqrt{22.5(22.5 - 15)(22.5 - 21)(22.5 - 9)}$\n$= \\sqrt{3417.1875}$ বর্গ মি. $= 58.4567$ বর্গ মি.\n$\\cos\\alpha = \\frac{AD^{2} + AE^{2} - DE^{2}}{2 \\cdot ADAE}$\n$= \\frac{(15)^{2} + 9^{2} - (21)^{2}}{2 \\times 15 \\times 9} = \\frac{225 + 81 - 441}{270} = \\frac{- 135}{270} = - \\frac{1}{2}$\nবা, $\\alpha = \\cos^{- 1}\\left( - \\frac{1}{2} \\right) = 120^{\\circ}$\n$ABC$বৃত্তকলার ক্ষেত্রফল $= \\frac{\\pi r^{2}}{360} = \\frac{3.1416 \\times 6^{2} \\times 120}{360}$\n$= 37.6992$ বর্গ মি.\n$\\therefore$ছায়াঘেরা অংশের ক্ষেত্রফল\n$= (58.4567 - 37.6992)$বর্গ মি.\n$= 20.76$ বর্গ মি.\nনির্ণেয় ক্ষেত্রফল $20.76$ বর্গ মি. (প্রায়)"
+    }
+   ],
+   "source": "রাজশাহী বোর্ড ২০১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0011",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-hm1/ch06-image18.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0011-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\sin{(A - B + C)}$ কে বিস্–ৃত কর।",
+     "modelAnswer": "প্রদত্ত রাশি $= sin(A - B + C)$\n${= sin\\{(A - B) + C\\} }{= sin(A - B)cosC + cos(A - B)sinC }{= (sinAcosB - cosAsinB)cosC }{= (cosAcosB + sinAsinB)sinC }{= sinAcosBcosC - cosAsinBcosC + cosAcosBsinC + sinAsinBsinC}$"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0011-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\frac{\\mathbf{1}}{\\mathbf{sec\\ A}}\\mathbf{=}\\frac{\\mathbf{1}}{\\mathbf{cosec\\ C}}\\mathbf{-}\\frac{\\mathbf{1}}{\\mathbf{sec\\ B}}$হলে দৃশ্যকল্প-২ এর কোণ কোণটি সমকোণ, নির্ণয় কর।",
+     "modelAnswer": "এখানে, $ABC$ ত্রিভুজ $A + B + C = 180{^\\circ}$\nবা, $\\frac{1}{secA} = \\frac{1}{cosecC} - \\frac{1}{800}B$\nবা, $cosA = sinC - cosB$ [[img:data/media/hsc-hm1/ch06-image19.png]]\nবা, $cosA + cosB = sinC$\nবা, $2cos\\left( \\frac{A + B}{2} \\right)cos\\left( \\frac{A - B}{2} \\right) = 2sin\\frac{C}{2}cos\\frac{C}{2}$\nবা, $cos\\left( 90^{\\circ} - \\frac{C}{2} \\right)cos\\left( \\frac{A - B}{2} \\right) = sin\\frac{C}{2}cos\\frac{C}{2}\\left\\lbrack \\because A + B + C = 180^{\\circ} \\right\\rbrack$\nবা, $sin\\frac{C}{2}cos\\frac{A - B}{2} = sin\\frac{C}{2}cos\\frac{C}{2}$\nবা, $cos\\frac{A - B}{2} = cos\\frac{C}{2}$\nবা, $\\frac{A - B}{2} = \\frac{C}{2}$\nবা, $A - B = C$\nবা, $A = B + C$\nবা, $A + A = A + B + C$\nবা, $2A = 180^{\\circ}\\pi,\\Lambda = \\frac{180^{\\circ}}{2}$বা,$A = 90^{\\circ}$\n$\\because ABC$ ত্রিভুজের $A$কোণটি সমকোণ।"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0011-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-১ এ $PEF$ একটি বৃত্তকলা হলে, $EQRF$ এলাকার ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "[[img:data/media/hsc-hm1/ch06-image20.png]]PEF বৃত্তকলার ব্যাসার্ধ,\nr = PE = PF= 4 সে. মি.\nEQ = 4 সে. মি.\nFR = 4 সে. মি.\nRQ = 8 সে. মি.\nPR = PF + FR\n= (4 + 4) সে. মি.\n= 8 সে. মি.\n= PQ = PE + EQ = (4 + 4) সে. মি. = 8 সে. মি.\nPQR ত্রিভুজের বাহু, a = PQ = QR = PR = 8 সে. মি.\n$\\because PQR$ত্রিভুজটি সমবাহু ত্রিভুজ\n$\\because PQR$ ত্রিভুজে$\\angle QPR = \\angle PQR = \\ \\angle PRQ = 60\\mathbf{{^\\circ}}$\n$\\because\\angle EPF = \\ \\angle QPR = 60\\mathbf{{^\\circ}}$\n$\\because EPF$বৃত্তকলার কেন্দ্রে উৎপন্ন কোণ, $\\theta$ = $\\angle EPF = 60\\mathbf{{^\\circ}}$\n= $60 \\times \\frac{\\pi}{180}$রেডিয়ান\n= $\\frac{\\pi}{3}$ রেডিয়ান\n$PQR$ ত্রিভুজের ক্ষেত্রফল = $\\frac{\\sqrt{3}}{4}a^{2} = \\frac{\\sqrt{3}}{4} \\times 8^{2}$বর্গ\n$= 27.71281$বর্গ সে. মি. (প্রায়)\n$PEF$বৃত্তকলার ক্ষেত্রফল = $\\frac{1}{2}r^{2}\\theta$\n$= \\frac{1}{2} \\times 16 \\times \\frac{\\pi}{3}$বর্গ সে. মি.\n= 8.37758 বর্গ সে. মি.\n$\\because EDRF$এলাকার ক্ষেত্রফল = (27.71281 - 8.37758) বর্গ সে.মি.\n= 19.353 বর্গ সে. মি. (প্রায়)\nনির্ণেয় ক্ষেত্রফল 19.353 বর্গ সে. মি. (প্রায়)।"
+    }
+   ],
+   "source": "চট্টগ্রাম বোর্ড ২০১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0012",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-1 :\nদৃশ্যকল্প-২ : $sin\\ C\\  + \\ sin\\ D\\  = \\ p;\\ cos\\ C\\  + \\ cos\\ D\\  = \\ q$",
+    "images": [
+     "data/media/hsc-hm1/ch06-image21.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0012-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\tan\\theta = \\ \\frac{b}{a}$ হলে, $\\frac{a\\ cos\\theta + b\\ sin\\theta}{acos\\theta - \\ bsin\\theta}$এর মান নির্ণয় কর।",
+     "modelAnswer": "এখানে,$tan\\theta = \\frac{b}{a}$\nবা, $\\frac{sin\\theta}{cos\\theta} = \\frac{b}{a}\\because\\ \\ \\ \\ \\ \\sin\\theta = \\ \\frac{b\\ cos\\ \\theta}{a}$\nপ্রদত্ত রাশি $= \\frac{acos\\theta + bsin\\theta}{acos\\theta - bsin\\theta}$\n${= \\frac{acos\\theta + b\\frac{bcos\\theta}{a}}{acos\\theta - b \\cdot \\frac{bcos\\theta}{a}} }{= \\frac{\\frac{a^{2}cos\\theta + b^{2}cos\\theta}{a}}{\\frac{a^{2}cos\\theta - b^{2}cos\\theta}{a}} = \\frac{\\left( a^{2} + b^{2} \\right)cos\\theta}{\\left( a^{2} - b^{2} \\right)cos\\theta} = \\frac{a^{2} + b^{2}}{a^{2} - b^{2}}}$\nনির্ণেয় মান $\\frac{a^{2} + b^{2}}{a^{2} - b^{2}}$ ."
+    },
+    {
+     "id": "hsc-hm1-06-cq-0012-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-১ এর আলোকে ছায়াঘেরা অংশের ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "[[img:data/media/hsc-hm1/ch06-image22.png]]\nএখানে, ঈ কেন্দ্রবিশিষ্ট বৃত্তের ব্যাসার্ধ ৎ = অঈ = $BC\\  = \\ 4\\ GKK$\n$AB\\  = \\ 4\\sqrt{}\\ 2$একক\nএখন, ${AC}^{2}\\  + \\ {BC}^{2} = 42 + 42\\  = 16 + 16 = 30\\  = (4\\sqrt{}\\ 2)2 = {AB}^{2}$\nযেহেতু ${AC}^{2}\\  + \\ {BC}^{2} = \\ {AB}^{2}$\nসেহেতু একটি সমকোনী ত্রিভুজ\nGes $\\angle ACB = 90{^\\circ}$\n$\\because C$ কেন্দ্রবিশিষ্ট বৃত্তের কেন্দ্রে উৎপন্ন কোণ, $\\theta = \\ \\angle ACB = 90{^\\circ}$\n= $90 \\times \\frac{\\pi}{180}$রেডিয়ান\n= $\\frac{\\pi}{2}$রেডিয়ান\n$ABC$ ত্রিভুজের ক্ষেত্রফল =$\\frac{1}{2} \\times AC \\times \\ BC$\n= $\\frac{1}{2} \\times 4 \\times 4$বর্গ একক\n= $8$বর্গ একক\n$ABC$বৃত্তকলার ক্ষেত্রফল= $\\frac{1}{2}r^{2}\\theta$\n$= \\frac{1}{2} \\times 16 \\times \\frac{\\pi}{2}$বর্গ একক\n= 12.5664 বর্গএকক (প্রায়)\nছায়াঘেরা অংশের ক্ষেত্রফল $= \\ (12.5664 - \\ 8\\ )$ বর্গ একক\n= 4.566 বর্গ একক (প্রায়)\nনির্ণেয় ক্ষেত্রফল 4.566 বর্গ একক (প্রায়)।"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0012-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-২ এর আলোকে প্রমাণ কর যে, $sin\\frac{C - D}{2} = \\pm \\frac{1}{2}\\sqrt{4 - p^{2} - q}$",
+     "modelAnswer": "এখানে, sin C + sin D = P\nবা,$2sin\\frac{C + D}{2}cos\\frac{C - D}{2} = P$\nবা, $4\\sin^{2}\\frac{C + D}{2}\\cos^{2}\\frac{C - D}{2} = P^{2}$.....(i)[বর্গ করে] এবং\n$cosC + cosD = q$\nবা, $2cos\\frac{C + D}{2}cos\\frac{C - D}{2} = q^{2}$\nবা, $4\\cos^{2}\\frac{C + D}{2}cos\\frac{C - D}{2} = q^{2}$.....(ii)[বর্গ করে]\n(i) নং ও (ii) নং যোগ করে পাই,\n4 $Cos^{2}$ $\\ \\,\\frac{C - D}{2}\\left( \\sin^{2}\\frac{C + D}{2} + \\cos^{2}\\frac{C + D}{2} \\right) = p^{2} + q^{2}$\nবা, 4 $Cos^{2}$ $\\ \\,\\frac{C - D}{2}$.1 $= p^{2} + q^{2}$বা, 4 $\\left( 1 - \\sin^{2}\\frac{C - D}{2} \\right) = p^{2} + q^{2}$বা, $4 - 4\\sin^{2}\\frac{C - D}{2} = p^{2} + q^{2}$"
+    }
+   ],
+   "source": "বরিশাল বোর্ড ২০১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0013",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-hm1/ch06-image23.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0013-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "cosec$\\ \\theta = \\frac{6}{5}$ হলে, প্রমণ কর যে, $tan^{2}$ $\\ \\theta$ + $sec^{2}$ $\\theta = \\frac{61}{11}$.",
+     "modelAnswer": "এখানে, cosec$\\ \\theta = \\frac{6}{5}$\nএখন, $\\cot^{2}\\theta = {cosec}^{2}\\theta - 1$\nবা, $\\cot^{2}\\theta = \\left( \\frac{6}{5} \\right)^{2} - 1$\nবা, $\\cot^{2}\\theta = \\frac{36}{25} - 1 = \\frac{36 - 25}{25}$ = $\\frac{11}{25}$\nবা, $\\frac{1}{\\cot^{2}\\theta} = \\frac{25}{11}$\nবা, $\\tan^{2}\\theta = \\frac{25}{11}$\nএবং $\\sec^{2}\\theta = 1 + \\tan^{2}\\theta = 1 + \\ \\frac{25}{11} = \\ \\frac{11 + \\ 25}{11} = \\frac{36}{11}$\nবামপক্ষ$= \\tan^{2}\\theta + \\sec^{2}\\theta$\n$= \\frac{25}{11} + \\frac{36}{11} = \\frac{25 + 36}{11} = \\frac{61}{11}$= ডানপক্ষ\n$\\because\\tan^{2}\\theta + \\sec^{2}\\theta = \\frac{61}{11}$. (প্রামণিত)"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0013-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "চিত্র-১ হতে ABEC ক্ষেত্রের পরিসীমা নির্ণয় কর।",
+     "modelAnswer": "[[img:data/media/hsc-hm1/ch06-image24.png]]এখানে, $A$ কেন্দ্রবিশিষ্ট বৃত্তে,\nব্যাসার্ধ $r = AB = AC = x$ মি.\n$BC = x$ মি.\n$\\because BO = CO = \\frac{x}{2}$মি.\n$\\ \\ \\ \\ \\ \\ \\ \\ \\ AO = \\sqrt{3}$ মি.\n$ADB$ সমকোণী ত্রিভুজে, $AB^{2}$ = $AO^{2}$ + $BO^{2}$\nবা, $x^{2} = (\\sqrt{3})^{2} + \\left( \\frac{x}{2} \\right)^{2}$\nবা, $x^{2} = 3 + \\frac{x^{2}}{4}$\nবা, $x^{2} - \\frac{x^{2}}{4} = 3$\nবা, $\\frac{4x^{2} - x^{2}}{4} = 3$\nবা, $\\frac{3x^{2}}{4} = 3$\nবা, $3x^{2} = 12$\nবা, $x^{2} = \\frac{12}{3}$\nবা, $x^{2} = 4$\nবা, $x = \\sqrt{4}$\nবা, $x = 2$\n$\\therefore$বৃত্তের ব্যাসার্ধ, r = AB = AC = 2\nএখানে, ABC সমবাহু ত্রিভুজ।\n$\\therefore ABEC$ক্ষেত্রের পরিসীমা $= \\left( \\frac{2\\pi r}{6} + x + x \\right)$একক\n$= \\left( \\frac{2\\pi \\cdot 2}{6} + 2 + 2 \\right)$মিটার\n$= \\left( \\frac{2\\pi}{3} + 4 \\right)$মিটার\n$= \\frac{2}{3}(\\pi + 6)$মিটার\nনির্ণেয় পরিসীমা $\\frac{2}{3}(\\pi + 6)$মিটার।"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0013-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "চিত্র-২ হতে প্রতি বর্গমিটার 500 টাকা দরে ছায়াঘেরা অংশে টাইলস করতে কত টাকা খরচ হবে নির্ণয় কর।",
+     "modelAnswer": "এখানে, কেন্দ্রবিশিষ্ট বৃত্তের ব্যাসার্ধ,\n$r = OP = OQ = 4$ মি.\n[[img:data/media/hsc-hm1/ch06-image25.png]]কেন্দ্রে উৎপন্ন কোণ,\n$\\theta = 60\\mathbf{{^\\circ}}$\n= $60 \\times \\frac{\\pi}{180}$রেডিয়ান\n= $\\frac{60\\pi}{180}$ রেডিয়ান\nবৃত্তের ক্ষেত্রফল = ${\\pi r}^{2\\ \\ \\ }$বর্গ একক\n= ${\\pi \\times 4}^{2\\ \\ \\ }$বর্গ মিটার\n= ${\\pi \\times}^{}16$বর্গ মিটার\n= $8.378$বর্গ মিটার\n$POQ$বৃত্তকলার ক্ষেত্রফল = $\\frac{1}{2}r^{2}\\theta$বর্গ একক\n$= \\frac{1}{2} \\times 16 \\times \\frac{60\\pi}{180}$বর্গ মিটার\n= 8.378 বর্গ মিটার\n$\\therefore$ছায়াঘেরা অংশের ক্ষেত্রফল = (50.265 - 8.378 )বর্গ মিটার\n= 41.887 বর্গ মিটার\n$1$বর্গমিটার টাইলস করতে খরচ হয় $500$ টাকা\n$41.887$বর্গমিটার টাইলস করতে খরচ হয় $(500 \\times 41.887)$টাকা\n= 20943.50 টাকা\n$\\therefore$টাইলস করতে খরচ হবে$20943.50$ টাকা।"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0014",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রে $\\mathbf{9}$ সে. মি. ব্যাসার্ধবিশিষ্ট\nবৃত্তের একটি চাপ$\\mathbf{\\ AB}$ কেন্দ্রে $\\mathbf{O}$ তে $\\mathbf{\\theta}$\nকোণ উৎপন্ন করে। এর পরিসীমা\n$\\mathbf{22\\ \\ }$সে. মি.।",
+    "images": [
+     "data/media/hsc-hm1/ch06-image26.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0014-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "চাপ $AB$ এর মান কত?",
+     "modelAnswer": "এখনে, ব্যাসার্ধ, $r = OA = OB = 9$সে. মি.\nআবার, পরিসীমা$= 22$সে. মি.\nবা, $OA + OB + AB = 22$\nবা, $9 + 9 + AB = 22$\nবা, $AB = 22 - 18$\n$\\therefore AB = 4$সে. মি."
+    },
+    {
+     "id": "hsc-hm1-06-cq-0014-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\theta$ কোণ এর মান নির্ণয় কর।",
+     "modelAnswer": "এখানে, চাপ, $s = AB = 4$সে. মি., ব্যাসার্ধ, $r = 9$সে. মি.\nআমরা জানি, $s = r\\theta$\nবা, $\\theta = \\frac{s}{r} = \\frac{4}{9}$রেডিয়ান $= \\frac{4 \\times 180^{\\circ}}{9\\pi}$ = ${25.46}^{\\circ}$\n$\\therefore\\theta$ এর মান ${25.46}^{\\circ}$।"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0014-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$AOB$ এর ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "’খ’ অংশ হতে প্রাপ্ত, , $\\theta = \\frac{4}{9}$রেডিয়ান এবং $r = 9$সে. মি.\n$\\therefore OAB$এর ক্ষেত্রফল = $\\frac{1}{2}r^{2}\\theta$\n$= \\frac{1}{2} \\times 81 \\times \\frac{4}{9}$বর্গ সে. মি.\n= 18 বর্গ সে. মি.\n$\\therefore OAB$এর ক্ষেত্রফল 18 বর্গ সে. মি. ।"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0015",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি বৃত্তচাপ 30 মিটার ব্যাসার্ধবিশিষ্ট একটি বৃত্তের\nকেন্দ্রে $\\mathbf{6}\\mathbf{0}^{\\mathbf{\\circ}}$ কোণ উৎপন্ন করে।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0015-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কোণটিকে রেডিয়ানে প্রকাশ কর।",
+     "modelAnswer": "ধরি, বৃত্তের কেন্দ্রে উৎপন্ন কোণ$\\  = \\theta$\n$\\therefore\\theta = 60\\mathbf{{^\\circ}}$ = $\\mathbf{(}60 \\times \\frac{\\pi}{180})$রেডিয়ান = $\\frac{\\pi}{3}$ রেডিয়ান\n$\\therefore$কোণটির মান $\\frac{\\pi}{3}$ রেডিয়ান।"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0015-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "বৃত্তচাপের দৈর্ঘ্য নির্ণয় কর।",
+     "modelAnswer": "[[img:data/media/hsc-hm1/ch06-image27.png]]মনে করি, $O$কেন্দ্রবিশিষ্ট বৃত্তের ব্যাসার্ধ,\n$OA = r = 30$ মিটার\nকেন্দ্রস্থ কোণ, $\\angle AOB = \\theta = \\frac{\\pi}{3}$ রেডিয়ান\n[ক হতে প্রাপ্ত]\nএবং বৃত্তচাপের দৈর্ঘ্য $AB = s$\nআমরা জানি, $s = r\\theta = 30 \\times \\frac{\\pi}{3}$ =$31.416$মিটার (প্রায়)\n$\\therefore$বৃত্তচাপের দৈর্ঘ্য $31.416$মিটার (প্রায়)"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0015-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "বৃত্তচাপের উপর দন্ডায়মান বৃত্তকলার ক্ষেত্রফল নির্ণয়\nকর।",
+     "modelAnswer": "দেওয়া আছে, বৃত্তের ব্যাসার্ধ, $r = 30$ মিটার\nবৃত্তের কেন্দ্রে উৎপন্ন কোণ, $\\theta = \\frac{\\pi}{3}$ রেডিয়ান [ক হতে প্রাপ্ত]\n$\\therefore$বৃত্তকলার ক্ষেত্রফল = $\\frac{1}{2}r^{2}\\theta$বর্গ একক\n$= \\frac{1}{2} \\times 900 \\times \\frac{\\pi}{3}$বর্গ মিটার\n= 471.24 বর্গ মিটার (প্রায়)\nনির্ণেয় বৃত্তকলার ক্ষেত্রফল 471.24 বর্গ মিটার (প্রায়)"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0016",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "পৃথিবীর ব্যাসাধর্ 6440 কিলোমিটার। ঢাকা ও রাজশাহী\nপৃথিবীর কেন্দ্রে কোণ উৎপন্ন করে। একজন লোক মিটার\nব্যাস বিশিষ্ট চাকাওয়ালা বাসে রাজশাহী থেকে ঢাকা যাচ্ছিল।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0016-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ঢাকা ও রাজশাহী কর্তৃক পৃথিবীর কেন্দ্রে উৎপন্ন\nকোণটি রেডিয়ানে প্রকাশ কর।",
+     "modelAnswer": "মনে করি, ঢাকা ও রাজশাহী কর্তৃক পৃথিবীর কেন্দ্রে উৎপন্ন\nকোণ$= \\theta$\n$\\therefore\\theta = 3\\mathbf{{^\\circ}}$ = $\\mathbf{(}3 \\times \\frac{\\pi}{180})$রেডিয়ান = $\\frac{\\pi}{60}$ রেডিয়ান\nঢাকা ও রাজশাহী কর্তৃক পৃথিবীর কেন্দ্রে উৎপন্ন কোণটি $\\frac{\\pi}{60}$ রেডিয়ান"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0016-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ঢাকা ও রাজশাহীর দুরত্ব নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে,\n[[img:data/media/hsc-hm1/ch06-image28.png]]পৃথিবীর ব্যাসার্ধ, $r =$6440 কিলোমিটার\n’ক’ হতে পাই, ঢাকা ও রাজশাহী কর্তৃক পৃথিবীর\nকেন্দ্রে উৎপন্ন কোণ,$\\ \\theta = \\frac{\\pi}{60}$ রেডিয়ান\nঢাকা ও রাজশাহীর দুরত্ব,$\\ s = r\\theta$\n=$6440 \\times \\frac{\\pi}{60}$ কি. মি.\n= $\\frac{644}{6} \\times \\frac{22}{7}$ কি. মি.\n= 337.3 কি. মি. (প্রায়)\nঅতএব, ঢাকা ও রাজশাহীর দুরত 337.3 কি. মি. (প্রায়)"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0016-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "রাজশাহী থেকে ঢাকা যেতে গাড়িটির চাকা কত পূর্ণ\nসংখ্যকবার ঘুরবে?",
+     "modelAnswer": "এখানে চাকাটির ব্যাসার্ধ,$\\ r = \\frac{0.84}{2}$ মিটার\nধরি, রাজশাহী থেকে ঢাকা যেতে চাকাটি $\\mathbf{n}$সংখ্যকবার ঘুরবে।\nআমরা জানি,\nচাকাটি $1$বার ঘুরলে এর পরিধি সমান দুরত্ব অতিক্রম করে।\nচাকাটি $\\mathbf{n}$ সংখ্যকবার ঘুরায় চাকা কর্তৃক অতিক্রান্ত দুরত্ব\n=$\\ 2\\pi r \\times n$\n= $2 \\times \\frac{22}{7} \\times 0.00042 \\times n$ = $0.00264n$\nপ্রশ্নমতে, $0.00264n = 337.3$\nবা, $n = \\frac{337.3}{0.00264n} = 127765$বার (প্রায়)\nনির্ণেয় ঘূর্ণন সংখ্যা বার $127765$বার (প্রায়)।"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0017",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$f(x) = \\frac{\\cos^{4}x}{\\cos^{2}y} + \\frac{\\sin^{4}x}{\\sin^{2}y}$এবং$g(x) = \\sin{2x} - sinx$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0017-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "একটি বৃত্তের ব্যাসার্ধ $5$সে.মি. এবং এর একটি চাপ কেন্দ্রে $40{^\\circ}$ কোন উৎপন্ন করলে বৃত্তকলার ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, বৃত্তের ব্যাসার্ধ,$\\ r = 5$সে. মি.\nএবং কেন্দ্রে উৎপন্ন কোন,$\\theta\\  = 40{^\\circ}\\  = \\ (40 \\times \\pi/180)\\  = \\ \\ \\ \\ 40\\pi/180$\nবৃত্তকলার ক্ষেত্রফল $= \\frac{1}{2}r^{2}\\theta$ বর্গসে.মি.\n$= \\frac{1}{2} \\times 25 \\times \\frac{40\\pi}{180}$\n$= \\ 8.73$ বর্গ সে.মি.\nনির্ণেয় বৃত্তকলার ক্ষেত্রফল $8.73$ বর্গ সে.মি.।"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0017-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f(x) = 1$ হলে, দেখাও যে, \"$\\frac{\\cos^{4}x}{\\cos^{2}y} + \\frac{\\sin^{4}x}{\\sin^{2}y} = 1$",
+     "modelAnswer": "দেওয়া আছে, $\\frac{\\cos^{4}x}{\\cos^{2}y} + \\frac{\\sin^{4}x}{\\sin^{2}y} = 1$\nবা,$\\frac{\\cos^{4}x}{\\cos^{2}y} + \\frac{\\sin^{4}x}{\\sin^{2}y} = \\sin^{2}x + \\cos^{2}x$\nবা,$\\frac{\\cos^{4}x}{\\cos^{2}y} - \\cos^{2}x + \\frac{\\sin^{4}x}{\\sin^{2}y} - \\sin^{2}x = 0$\nবা, $\\frac{\\cos^{2}x\\left( \\cos^{2}x - \\cos^{2}y \\right)}{\\cos^{2}y} + \\frac{\\sin^{2}x\\left( \\sin^{2}x - \\sin^{2}y \\right)}{\\sin^{2}y} = 0$\nবা,$\\left( \\cos^{2}x - \\cos^{2}y \\right)\\left( \\frac{\\cos^{2}x}{\\cos^{2}y} - \\frac{\\sin^{2}x}{\\sin^{2}y} \\right) = 0$\nবা,$\\cos^{2}x - \\cos^{2}y = 0$\nবা,$cosx = cosy\\ldots\\ldots\\ldots$(1)\nআবার যেহেতু, $cos^{2}$ x = $cos^{2}$ y\nবা, 1 – $sin^{2}$ x = 1- $sin^{2}$ y\nবা, $sinx = siny\\ldots\\ldots\\ldots$(2)\nঅথবা $\\frac{\\cos^{2}x}{\\cos^{2}y} - \\frac{\\sin^{2}x}{\\sin^{2}y} = 0$\nবা,$\\frac{\\cos x}{\\cos y} = \\frac{\\sin x}{\\sin y}\\ldots\\ldots\\ldots$(3)\nবামপক্ষ $= \\frac{\\cos^{4}y}{\\cos^{2}x} + \\frac{\\sin^{4}y}{\\sin^{2}x}$\n$\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\  = \\frac{\\cos^{4}x}{\\cos^{2}x} + \\frac{\\sin^{4}x}{\\sin^{2}x}\\lbrack(1$) , (2) থেকে$\\rbrack$\n$\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\  = \\cos^{2}x + \\sin^{2}x = 1$ = ডানপক্ষ\n$\\therefore\\ \\frac{\\cos^{4}x}{\\cos^{2}y} + \\frac{\\sin^{4}x}{\\sin^{2}y} = 1$(দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0017-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "লেখচিত্রের সাহায্যে সমাধান কর : $g(x)\\  = \\ 0$ ; যেখানে\n$\\ 0 \\leq x \\leq \\pi$",
+     "modelAnswer": "দেওয়া আছে,$g(x) = \\sin{2x} - sinx$\ng(x) = 0হলে,$\\sin{2x} - \\sin x = 0$ বা,$\\sin{2x} = \\sin{x\\ }$\nক্যালকুলেটরের সাহায্যে $0 \\leq x \\leq \\pi$সীমার মধ্যে $x$এর ভিন্ন ভিন্ন মানের জন্য $y = sin2x,\\ y = sinx$ এরঅনুরূপ মানগুলি দ্বারা গঠিত সারণী নিুরূপ :\n$x$ অক্ষ বরাবর ছোট বর্গক্ষেত্রের $1$ বাহু $= \\ \\pi/18$ এবং$\\ y$ অক্ষ বরাবর $10$ বাহু $= 1$ একক ধরে বিন্দুগুলো কাগজের চিত্র আঁকি ।\n[[img:data/media/hsc-hm1/ch06-image29.png]]\nলেখচিত্র হতে দেখা যায় $x = 0,\\ \\ \\frac{\\pi}{3},\\ \\pi$ এর জন্য$\\ y = sin2x,\\ y = sinx$এর লেখচিত্রদ্বয় মিলিত হয়েছে ।\nসুতরাং নির্ণেয় সমাধান $x = 0,\\ \\ \\ \\pi/3,\\pi\\ .$",
+     "answerTables": [
+      {
+       "head": [
+        "X",
+        "0",
+        "$\\frac{\\pi}{6}$",
+        "$\\frac{\\pi}{4}$",
+        "$\\frac{\\pi}{3}$",
+        "$\\frac{\\pi}{2}$",
+        "$\\frac{2\\pi}{3}$",
+        "$\\frac{3\\pi}{4}$",
+        "$\\frac{5\\pi}{6}$",
+        "$\\pi$"
+       ],
+       "rows": [
+        [
+         "Y = sin 2x",
+         "0",
+         "0.87",
+         "1",
+         "0.87",
+         "0",
+         "-0.87",
+         "-1",
+         "-0.87",
+         "0"
+        ],
+        [
+         "X",
+         "0",
+         "$\\frac{\\pi}{6}$",
+         "$\\frac{\\pi}{3}$",
+         "$\\frac{\\pi}{2}$",
+         "$\\frac{2\\pi}{3}$",
+         "$\\pi$"
+        ],
+        [
+         "Y = sin 2x",
+         "0",
+         "0.5",
+         "0.87",
+         "1",
+         "0.87",
+         "0"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0018",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\left( \\mathbf{i} \\right)\\mathbf{sin\\ }\\mathbf{\\theta + cosec\\ \\theta =}\\frac{5}{2}\\mathbf{\\ ;}\\left( \\mathbf{ii} \\right)\\mathbf{y = sin}\\mathbf{2}\\mathbf{x}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0018-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$sec\\ \\theta = \\frac{5}{2}$হলে,প্রমাণ কর যে,$cot^{2}$ $\\theta$ + $cosec^{2}$ $\\ \\theta$= $\\frac{29}{21}$.",
+     "modelAnswer": "এখানে, $sec\\ \\theta = \\frac{5}{2}$\nবা,$\\frac{1}{\\cos\\theta} = \\frac{5}{2}$\nবা, $cos\\ \\theta = \\frac{2}{5}$\nএখন, $sin^{2}$ $\\ \\theta$ = 1 - $cos^{2}$ $\\ \\theta$ = 1 – ($\\frac{2}{5}$ $)^{2}$ = $\\frac{21}{25}$\nবা, $sin\\theta = \\sqrt{\\frac{21}{25}} = \\frac{\\sqrt{21}}{5}$\nএবং $cot\\theta = \\frac{cos\\theta}{sin\\theta} = \\frac{\\frac{2}{5}}{\\frac{\\sqrt{21}}{5}} = \\frac{2}{\\sqrt{21}}$\nআবার, $cosec\\theta = \\frac{1}{sin\\theta} = \\frac{1}{\\frac{\\sqrt{21}}{5}} = \\frac{5}{\\sqrt{21}}$\nবামপক্ষ = $\\cot^{2}\\theta + {cosec}^{2}\\theta$\n=$\\left( \\frac{2}{\\sqrt{21}} \\right)^{2} + \\left( \\frac{5}{\\sqrt{21}} \\right)^{2} = \\frac{4}{21} + \\frac{25}{21} = \\frac{4 + 25}{21} = \\frac{29}{21} =$ডানপক্ষ\n$\\therefore$ $cot^{2}$ $\\theta$ + $cosec^{2}$ $\\ \\theta$= $\\frac{29}{21}$. (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0018-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\left( \\mathbf{i} \\right)$এর আলোকে প্রমাণ কর যে,\n$cosec^{n}$ $\\theta$ + $sin^{n}$ $\\ \\theta$ = $2^{n}$ + $2^{-n}$.",
+     "modelAnswer": "দেওয়া আছে,\n$sin\\theta + cosec\\theta = \\frac{5}{2}$\nবা, $sin\\theta + \\frac{1}{sin\\theta} = \\frac{5}{2}$\nবা, $\\frac{\\sin^{2}\\theta + 1}{sin\\theta} = \\frac{5}{2}$\nবা, $2\\sin^{2}\\theta + 2 = 5sin\\theta$\nবা, $2\\sin^{2}\\theta - 5sin\\theta + 2 = 0$\nবা, $2\\sin^{2}\\theta - sin\\theta - 4sin\\theta + 2 = 0$\nবা, $sin\\theta(2sin\\theta - 1) - 2(2sin\\theta - 1) = 0$\nবা, $(2sin\\theta - 1)(sin\\theta - 2) = 0$\nহয় $2\\sin\\theta - 1 = 0$অথবা, $\\sin\\theta - 2 = 0$\nবা,$2\\sin\\theta = 1$বা$\\sin\\theta = 2:$ যা গ্রহণযোগ্য নয়\nবা,$\\sin\\theta = \\frac{1}{2}$\n$\\therefore cosec\\theta = \\frac{1}{sin\\theta} = \\frac{1}{\\frac{1}{2}} = 2$\nবামপক্ষ$= {cosec}^{n}\\theta + \\sin^{n}\\theta$\n$= 2^{\\pi} + \\left( \\frac{1}{2} \\right)^{n} = 2^{n} + \\frac{1}{2^{n}} = 2^{n} + 2^{- n} =$ডানপক্ষ (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0018-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$- \\pi \\leq x \\leq \\pi$ব্যবধিতে $(ii)$ এর লেখচিত্র অঙ্কন করো ।",
+     "modelAnswer": "দেওয়া আছে, $y = sin2x$ ($- \\pi \\leq x \\leq \\pi$)\nএখন $- \\pi \\leq x \\leq \\pi$ অর্থাৎ $- 180\\mathbf{{^\\circ}} \\leq x \\leq 180\\mathbf{{^\\circ}}$ ব্যবধিতে থেকে $x$ এবং $y$ এর মানগুলো নিচের ছকে লিপিবদ্ধ\n$x$অক্ষ বরাবর ছোট বর্গক্ষেত্রের $1$বাহু $= 10{^\\circ}$ এবং $y$ অক্ষ বরাবর ছোট বর্গ ক্ষেত্রের $10$বাহু $= 1$ একক ধরে উপরোক্ত বিন্দুগুলির সাহায্যে লেখচিত্র অঙ্কন করি।\n[[img:data/media/hsc-hm1/ch06-image30.png]]",
+     "answerTables": [
+      {
+       "head": [
+        "X",
+        "-180",
+        "-150",
+        "-120",
+        "-135",
+        "-90",
+        "-60",
+        "-45",
+        "-30"
+       ],
+       "rows": [
+        [
+         "Y",
+         "0",
+         "0.87",
+         "0.87",
+         "1",
+         "0",
+         "-0.87",
+         "-1",
+         "-0.87"
+        ],
+        [
+         "0",
+         "30",
+         "45",
+         "60",
+         "90",
+         "120",
+         "135",
+         "150",
+         "180"
+        ],
+        [
+         "0",
+         "0.87",
+         "1",
+         "0.87",
+         "0",
+         "-0.87",
+         "-1",
+         "-.87",
+         "0"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0019",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "(i) $\\mathbf{sin\\ x\\ –\\ cos\\ x\\  = \\ 0}$একটি ত্রিকোণমিতিক সমীকরণ যখন$\\mathbf{0{^\\circ}} < \\mathbf{x} < 9\\mathbf{0{^\\circ}}$.\n(ii) 10সে.মি. এবং15সে.মি ব্যাসার্ধেও দুইটি বৃত্ত পরস্পর উপরিপাতিত হয়েছে। এদের কেন্দ্রদবয়ের দূরত 20সে.মি",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0019-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "cos$\\ \\theta$=$\\frac{4}{5}$হলে, $\\frac{1 - \\tan^{2}\\theta}{1 + \\tan^{2}\\theta}$এর মান নির্ণয় কর।",
+     "modelAnswer": "এখানে cos$\\ \\theta$ =$\\frac{4}{5}$\nবা,$\\cos^{2}\\theta = \\left( \\frac{4}{5} \\right)^{2} = \\frac{16}{25}$\nবা,$\\sin^{2}\\theta = 1 - \\cos^{2}\\theta = 1 - \\frac{16}{25} = \\frac{9}{25}$\nপ্রদত্ত রাশি= $\\frac{1 - \\tan^{2}\\theta}{1 + \\tan^{2}\\theta}$\n$\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\  = \\frac{1 - \\frac{\\sin^{2}\\theta}{\\cos^{2}\\theta}}{1 + \\frac{\\sin^{2}\\theta}{\\cos^{2}\\theta}}$\n${= \\frac{1 - \\frac{9}{25} \\times \\frac{25}{16}}{1 + \\frac{9}{25} \\times \\frac{25}{16}} }{= \\frac{1 - \\frac{9}{16}}{1 + \\frac{9}{16}} = \\frac{\\frac{16 - 9}{16}}{\\frac{16 + 9}{16}} = \\frac{7}{16} \\times \\frac{16}{25} = \\frac{7}{25}}$\nনির্ণেয় মান $\\frac{7}{25}.$"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0019-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "বৃত্তদ্বয়ের সাধারণ অংশের ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "মনে করি, $10$সে.মি ব্যাসার্ধেও ও $A$ কেন্দ্রবিশিষ্ট এবং $15$ সে.মি.\nব্যাসার্ধ ও $B$কেন্দ্রবিশিষ্ট দুইটি বৃত্ত পরস্পরকে $C$বিন্দুতে ছেদ করেছে। এদের কেন্দ্রদ্বয়ের মধ্যবর্তী দূরত্ব $20$সে.মি.[[img:data/media/hsc-hm1/ch06-image31.png]]\n${= \\sqrt{s(s - a)(s - b)(s - c)} }{= \\sqrt{22.5 \\times 2.5 \\times 7.5 \\times 12.5} }$ $= 72.62$বর্গসে.মি.\n$\\frac{1}{2} \\times CE \\times AB = 72.62$বা, $\\frac{1}{2} \\times CE \\times 20 = 72.62$\n$CE = \\frac{72.62}{10} = 7.262$সে.মি.\nএখন, $AEC$ সমকোণী ত্রিভুজের ক্ষেত্রেAE $= \\sqrt{AC^{2} - CB^{2}}$\n$= \\sqrt{(10)^{2} - (7.62)^{2}}$\n$= 6.475$সে.মি.\nACD এর ক্ষেত্রফল$= \\frac{1}{2} \\times CD \\times AE$\n${= \\frac{1}{2} \\times 2CE \\times AE }{= \\frac{1}{2} \\times 2 \\times 7.262 \\times 6.875 }$ $= 49.925$বর্গসে.মি.\n$\\therefore\\frac{1}{2} \\times 10 \\times 10 \\times \\sin\\alpha = 49.925$বা, $\\sin\\alpha = \\frac{49.925}{50}$\n$\\therefore\\alpha = 86.87 = 86.87 \\times \\frac{\\pi}{180}$\nA কেন্দ্রবিশিষ্ট CD জ্যা দ্বারা সাধারন অংশের ক্ষেত্রফল = $\\frac{1}{2}r^{2}\\theta$ - ACD এরক্ষেত্রফল\n=$\\frac{1}{2} \\times (10)^{2} \\times \\frac{86.87 \\times \\pi}{180} - 49925$ $\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\  = 75.81 - 49.925 = 25.89$বর্গ সে. মি.আবার, $BE = AB - AE = 20 - 6.475 = 13.525$বর্গ সে. মি.\n$\\therefore$BCD এরক্ষেত্রফল$= \\frac{1}{2} \\times CD \\times BB$\n${= \\frac{1}{2} \\times 2 \\times CB \\times BE}{= \\frac{1}{2} \\times 2 \\times 7.262 \\times 13.525}$\n= 98.22 বর্গ সে. মি.\n${\\therefore\\frac{1}{2} \\times 15 \\times 15 \\times \\sin\\theta = 98.22 }{বা,\\sin\\theta = \\frac{98.22}{112.5} }$বা, $\\theta = 60.816 = 61^{\\circ}$\n$\\therefore\\theta = 61 \\times \\frac{\\pi}{180}$\n$B$ কেন্দ্রবিশিষ্ট বৃত্তে $CD$জ্যা দ্বারা সাধারণ অংশের ক্ষেত্রফল\n$= \\frac{1}{2}r^{2}\\theta - \\Delta ABC$এর ক্ষেত্রফল\n$= \\frac{1}{2} \\times 15^{2} \\times 61 \\times \\frac{\\pi}{180} - 98.22$\n$\\therefore$ বৃত্তদ্বয়ের সাধারণ অংশের ক্ষেত্রফল\n$= (25.89 + 21.553)$বর্গ সে.মি.\n$= 47.44$ বর্গ সে.মি\nনির্ণেয় ক্ষেত্রফল $47.44$ বর্গ সে.মি."
+    },
+    {
+     "id": "hsc-hm1-06-cq-0019-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "লেখচিত্রের সাহায্যে দেখাও যে, ত্রিকোণমিতিক সমীকরণটির একটি মাত্র সমাধান আছে।",
+     "modelAnswer": "প্রদত্ত সমীকরণ, $\\sin x - \\cos x = 0$\n$0 < x < \\frac{\\pi}{2}$ ব্যবধিতে সমীকরণটির সমাধান নির্ণয়ের জন্য\n$y = \\sin x\\ldots\\ldots\\ldots..(1)$\nএবং $y = \\cos x\\ldots\\ldots\\ldots\\ldots(2)$\nসমীকরণদ্বয়ের লেখচিত্র অঙ্কন করে তাদের ছেদবিন্দু নির্ণয়য় করতে হবে। প্রদত্ত সীমার মধ্যে $x$-এর মান ও প্রতিষঙ্গি $y$ এর মানের ছক নিুরূপ :\n$y = \\sin x$হতে,\n$y = \\cos x$ হতে\n$x$অক্ষ বরাবর $1$ বর্গ $= 3{^\\circ} = \\frac{\\pi}{60}$ রেডিয়ান এবং $y$অক্ষ বরাবর $10$ বর্গ$= 1$ একক স্কেল নির্বাচন করি।\nউপরের ছক দুইটির প্রত্যেকটি হতে পৃথকভাবে প্রতিটি $x$ এর মানকে ভুজ ও প্রতিষঙ্গি $y$ এর মানকে কোটি ধরে একই গ্রাফে একই স্কেলে, একই মূলবিন্দু সাপেক্ষে $y = \\sin x$ এবং $y = \\cos x$ সমীকরণদ্বয়ের লেখচিত্র যথাক্রমে $OM$ এবং $BN$ অঙ্কন করি।\n[[img:data/media/hsc-hm1/ch06-image32.png]]\nলেখচিত্রদ্বয় $P$ বিন্দুতে ছেদ করে। উক্ত বিন্দুতে $x$ এর মান $\\frac{\\pi}{4}$\nনির্ণেয় সমাধান : $x = \\frac{\\pi}{4}$ রেডিয়ান।\n$\\therefore$ ত্রিকোণমিতিক সমীকরণের একটি মাত্র সমাধান আছে।\n(দেখানো হলো)",
+     "answerTables": [
+      {
+       "head": [
+        "$x$(রেডিয়ানে)",
+        "$\\frac{\\pi}{12}$",
+        "$\\frac{\\pi}{6}$",
+        "$\\frac{\\pi}{4}$",
+        "$\\frac{\\pi}{3}$",
+        "$\\frac{5\\pi}{12}$"
+       ],
+       "rows": [
+        [
+         "$y = \\sin x$ (সংখ্যায়)",
+         "$0.26$",
+         "$0.5$",
+         "$0.71$",
+         "$0.87$",
+         "$0.97$"
+        ]
+       ]
+      },
+      {
+       "head": [
+        "$x$(রেডিয়ানে)",
+        "$\\frac{\\pi}{12}$",
+        "$\\frac{\\pi}{6}$",
+        "$\\frac{\\pi}{4}$",
+        "$\\frac{\\pi}{3}$",
+        "$\\frac{5\\pi}{12}$"
+       ],
+       "rows": [
+        [
+         "$y = \\cos x$ (সংখ্যায়)",
+         "$0.97$",
+         "$0.87$",
+         "$0.71$",
+         "$0.5$",
+         "$0.26$"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0020",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিচের সমীকরণগুলি লক্ষ কর :\n$(i)y = \\sin x,\\ 0 \\leq x \\leq \\pi$\n$(ii)P = \\cos\\theta + \\sin\\theta;Q = \\cos\\theta - \\sin\\theta$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0020-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\cot\\left( \\frac{2}{3}\\theta + b \\right)$ এর পর্যায় নির্ণয় কর।",
+     "modelAnswer": "$\\cot\\left( \\frac{2}{3}\\theta + b \\right)$ এ $\\theta$ এর সহগ $\\frac{2}{3}$\n$\\therefore\\cot\\left( \\frac{2}{3}\\theta + b \\right)$ এর পর্যায় $\\frac{\\pi}{\\frac{2}{3}} = \\frac{3\\pi}{2}$\nনির্ণেয় পর্যায় $\\frac{3\\pi}{2}$।"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0020-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$(i)$ এর লেখচিত্র অঙ্কন কর।",
+     "modelAnswer": "এখন $(i)y = \\sin x$\nমনে করি, $XOX^{'}$ ও $YOY'$ যথাক্রমে $x$ ও $y$ অক্ষ এবং $O$ মূলবিন্দু। $y = \\sin{2x}$ সমীকরণে $0 \\leq x \\leq 180{^\\circ}$ ব্যবধিতে $x$ এর কয়েকটি ভিন্ন ভিন্ন বাস্–ব মানের জন্য $y$ এর সংশি­ষ্ট মান নির্ণয় করি।\n$x$ এর মানকে ১ম উপাদান এবং $y$ এর মানকে ২য় উপাদান ধরে ক্রমজোড় গঠন করি। এই ক্রমজোড়গুলি প্রদত্ত সমীকরণের লেখচিত্রের বিন্দুগুলির স্থানাঙ্ক নির্দেশ করে।\n[[img:data/media/hsc-hm1/ch06-image33.png]]\n[[img:data/media/hsc-hm1/ch06-image34.png]]\nগ্রাফ কাগজের $x$ অক্ষ বরাবর ক্ষুদ্রতম বর্গের $1$ বাহুর দৈর্ঘ্য $5{^\\circ}$ এবং $y$ অক্ষ বরারবর ক্ষুদ্রতম বর্গের $10$ বাহুর দৈর্ঘ্য $= 1$ একক ধরে প্রদত্ত সমীকরণ হতে প্রাপ্ত কয়েকটি বুন্দু গ্রাফ কাগজে স্থানপন করি।\nকয়েকটি বিন্দু গ্রাফ কাগজে স্থাপন করার পর এদেও ক্রমান্বয়ে যোগ করে প্রদত্ত সমীকরণের লেখচিত্র অঙ্কন করি।"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0020-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$P = \\sqrt{2}\\cos\\theta$ হলে দেখাও যে, $Q = \\sqrt{2}\\sin\\theta$.",
+     "modelAnswer": "এখানে, $P = \\cos\\theta + \\sin\\theta$ এবং $Q = \\cos\\theta - \\sin\\theta$\n$P = \\sqrt{2}\\cos\\theta$ হলে, $\\cos\\theta + \\sin\\theta = \\sqrt{2}\\cos\\theta$\nবা, $\\sqrt{2}cos\\theta - cos\\theta = sin\\theta$\nবা, $(\\sqrt{2} - 1)cos\\theta = sin\\theta$\nবা, $cos\\theta = \\frac{sin\\theta}{\\sqrt{2} - 1}$\nবা, $cos\\theta = \\frac{(\\sqrt{2} - 1)sin\\theta}{(\\sqrt{2} + 1)(\\sqrt{2} - 1)}$\nবা, $cos\\theta = \\frac{\\sqrt{2}sin\\theta + sin\\theta}{2 - 1}$\nবা, $cos\\theta = \\sqrt{2}sin\\theta + sin\\theta$\nবা, $cos\\theta - sin\\theta = \\sqrt{2}sin\\theta$\n$\\therefore Q = \\sqrt{2}\\sin\\theta$ (দেখানো হলো)"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0021",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-hm1/ch06-image35.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0021-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$29^{\\circ}36^{'}{9.8}^{''}$ কে রেডিয়ানে প্রকাশ কর।",
+     "modelAnswer": "${{9.8}^{''} = \\left( \\frac{98}{10 \\times 60} \\right)^{'} = \\left( \\frac{98}{60.0} \\right)^{'} = \\left( \\frac{49}{300} \\right)^{'}}{36^{'}{9.8}^{''} = \\left( 36\\frac{49}{300} \\right)^{'} = \\left( \\frac{10849}{300} \\right)^{'} = \\left( \\frac{10849}{300 \\times 60} \\right)^{0}}$\n$= \\left( \\frac{10849}{18000} \\right)^{0}$\n$29^{\\circ}36^{'}{9.8}^{''} = \\left( 29\\frac{10849}{18000} \\right)^{\\circ} = \\left( \\frac{532849}{18000} \\right)^{0}$\n$= \\left( \\frac{532849}{18000} \\times \\frac{\\pi}{180} \\right) = \\frac{532849\\pi}{324000{^\\circ}}$ রেডিয়ান\n$\\therefore 29^{\\circ}36^{'}{9.8}^{''} = \\frac{532849\\pi}{324000{^\\circ}}$ রেডিয়ান।"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0021-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$AB$ এর দৈর্ঘ্য নির্ণয় কর।",
+     "modelAnswer": "এখানে $O$কেন্দ্রবিশিষ্ট\nব্যাসার্ধ, $r = OA = 8$ সে.মি\nউৎপন্ন কোণ, $\\theta = \\angle AOB = 56{^\\circ}$[[img:data/media/hsc-hm1/ch06-image35.png]]\n$= \\frac{56\\pi}{180} = \\frac{14\\pi}{45}$ রেডিয়ান\nবৃত্তচাপ, $AB = r\\theta = 8 \\times \\frac{14\\pi}{45} = 7.819$ সে.মি (প্রায়)\nনির্ণেয় দৈর্ঘ্য $7.819$ সে.মি (প্রায়)"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0021-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$OAB$ বৃত্তকলার ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "$’$খ$’$ হতে প্রাপ্ত,\n$O$ কেন্দ্রবিশিষ্ট বৃত্তের ব্যাসার্ধ, $r = 8$ সে.মি এবং কেন্দ্রে উৎপন্ন কোণ, $\\theta = \\frac{14\\pi}{45}$ রেডিয়ান\n$\\therefore OAB$ বৃত্তকলার ক্ষেত্রফল $= \\frac{1}{2}r^{2}\\theta$ বর্গ একক\n$= \\frac{1}{2} \\times 8^{2} \\times \\frac{14\\pi}{45}$ বর্গ সে.মি\n$= 31.276$ বর্গ সে.মি (প্রায়)\nনির্ণেয় ক্ষেত্রফল $31.276$ বর্গ সে.মি (প্রায়)"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0022",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$f(x) = x + \\frac{1}{4x},\\ g(A) = \\sec A,\\ \\phi(A) = \\tan A$ এবং $h(x) = \\sin^{2}x$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0022-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$tan\\theta + cot\\theta = 2$ হলে $\\theta$ এর মান কত?",
+     "modelAnswer": "এখানে, $tan\\theta + cot\\theta = 2$\nবা, $tan\\theta + \\frac{1}{tan\\theta} = 2$\nবা, $\\frac{\\tan^{2}\\theta + 1}{tan\\theta} = 2$\nবা, $\\tan^{2}\\theta + 1 = 2tan\\theta$\nবা, $\\tan^{2}\\theta - 2tan\\theta + 1 = 0$\nবা, $(tan\\theta - 1)^{2} = 0$\nবা, $tan\\theta - 1 = 0$ বা, $\\tan\\theta = 1$\nবা, $\\tan\\theta = \\tan\\frac{\\pi}{4}\\therefore\\theta = \\frac{\\pi}{4}$\nনির্ণেয় মান : $\\theta = \\frac{\\pi}{4}$"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0022-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f(x) = g(A)$ হলে দেখাও যে, $g(A) + \\phi(A) = 2x$ বা $\\frac{1}{2x}$.",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-06-cq-0022-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$h(x)$ ফাংশনের লেখচিত্র অঙ্কন কর।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = x + \\frac{1}{4x}\\ ,\\ g(A) = \\sec A$\nএবং $\\phi(A) = \\tan A$\n$f(x) = g(A)$ হলে,\nবা, $x + \\frac{1}{4x} = secA$\nবা, $secA = \\frac{4x^{2} + 1}{4x}$\nবা, $\\sec^{2}A = \\left( \\frac{4x^{2} + 1}{4x} \\right)^{2}$\nবা, $\\sec^{2}A = \\frac{16x^{4} + 8x^{2} + 1}{16x^{2}}$\nবা, $1 + \\tan^{2}A = \\frac{16x^{4} + 8x^{2} + 1}{16x^{2}}$\nবা, $\\tan^{2}A = \\frac{16x^{4} + 8x^{2} + 1}{16x^{2}} - 1$\nবা, $\\tan^{2}A = \\frac{16x^{4} + 8x^{2} + 1 - 16x^{2}}{16x^{2}}$\nবা, $\\tan^{2}A = \\frac{16x^{4} - 8x^{2} + 1}{16x^{2}} = \\left( \\frac{4x^{2} - 1}{4x} \\right)^{2}$\nবা, $tanA = \\pm \\frac{4x^{2} - 1}{4x}$\nধনাতক মান নিয়ে,\n$secA + tanA = \\frac{4x^{2} + 1}{4x} + \\frac{4x^{2} - 1}{4x}$বা, $g(A) + \\phi(A) = \\frac{4x^{2} + 1 + 4x^{2} - 1}{4x}$\nবা, $g(A) + \\phi(A) = \\frac{8x^{2}}{4x}$\n$\\therefore g(A) + \\phi(A) = 2x$\nঋণাতক মান নিয়ে,\n$secA + tanA = \\frac{4x^{2} + 1}{4x} - \\frac{4x^{2} - 1}{4x}$বা, $g(A) + \\phi(A) = \\frac{4x^{2} + 1 - 4x^{2} + 1}{4x}$\nবা, $g(A) + \\phi(A) = \\frac{2}{4x}$\n$\\therefore g(A) + \\phi(A) = \\frac{1}{2x}$\nসুতরাং $g(A) + \\phi(A) = 2x$ বা $\\frac{1}{2x}$ (দেখানো হলো)\nগ. দেওয়া আছে, $h(x) = \\sin^{2}x$\nধরি, $y = h(x) = \\sin^{2}x = \\frac{1}{2}(1 - \\cos{2x})$\nএখন $x$ এর কয়েকটি মানের জন্য $y$ এর আনুষঙ্গিক মান নির্ণয় কেও নিচের তালিকায় সাজানো হলো :\nস্কেল : $x$ অক্ষের দিকে ছোট বর্গক্ষেত্রের একবাহু $= 10{^\\circ}$ এবং $y$ অক্ষের দিকে ছোট বর্গক্ষেত্রের একবাহু $= .1$ একক।\nএখন তালিকাভুক্ত বিন্দুগুলি ছক কাগজে স্থাপন কেও পেন্সিলের সাহায্যে যোগ করে প্রদত্ত ফাংশনের লেখচিত্র অঙ্কন করি।\n[[img:data/media/hsc-hm1/ch06-image36.png]]",
+     "answerTables": [
+      {
+       "head": [
+        "$x$",
+        "$0{^\\circ}$",
+        "$\\pm 30{^\\circ}$",
+        "$\\pm 60{^\\circ}$",
+        "$\\pm 90{^\\circ}$",
+        "$\\pm 120{^\\circ}$",
+        "$\\pm 150{^\\circ}$",
+        "$\\pm 180{^\\circ}$"
+       ],
+       "rows": [
+        [
+         "$y = \\sin^{2}x$",
+         "$0$",
+         "$.25$",
+         "$.750$",
+         "$1$",
+         "$.75$",
+         "$.25$",
+         "$0$"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0023",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$cosec\\ A - \\sin A = m\\ ,\\sec A - \\cos A = n$\n$P = \\tan\\theta\\ Q = \\tan\\theta - \\sin\\theta$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0023-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\sin{(4x + 1)}$ এর পর্যায় কত?",
+     "modelAnswer": "মনে করি, $f(x) = \\sin{(4x + 1)}$\n$\\therefore f\\left( x + \\frac{2\\pi}{4} \\right) = \\sin\\left\\{ 4\\left( x + \\frac{2\\pi}{4} \\right) \\right\\}$\n$= \\sin{(4x + 1 + 2\\pi)} = \\sin(4x + 1) = f(x)$\nযা $x$ এর সকল মানের জন্য খাটে।\nঅতএব, এক্ষেত্রে পর্যায় $\\frac{2\\pi}{4}$ বা $\\frac{\\pi}{2}$।"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0023-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $\\tan A = \\sqrt[3]{\\frac{n}{m}}$.",
+     "modelAnswer": "দেওয়া আছে, $cosec\\ A - \\sin A = m$\nবা, $\\frac{1}{sinA} - sinA = m$\nবা, $\\frac{1 - \\sin^{2}A}{sinA} = m$\nবা, $\\frac{\\cos^{2}A}{sinA} = m\\cdots(1)$\nএবং $secA - cosA = n$\nবা, $\\frac{1}{cosA} - cosA = n$\nবা, $\\frac{1 - \\cos^{2}A}{cosA} = n$\nবা, $\\frac{\\sin^{2}A}{cosA} = n\\ldots\\ldots(2)$\n$(2)$নং কে $(1)$ নং দ্বারা ভাগ করে পাই, $\\frac{\\frac{\\sin^{2}A}{\\cos A}}{\\frac{\\cos^{2}A}{\\sin A}} = \\frac{n}{m}$\nবা, $\\frac{\\sin^{3}A}{\\cos^{3}A} = \\frac{n}{m}$বা,$\\tan^{3}A = \\frac{n}{m}$\n$\\therefore\\tan A = \\sqrt[3]{\\frac{n}{m}}$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0023-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $P^{2} - Q^{2} = 4\\sqrt{PQ}$.",
+     "modelAnswer": "দেওয়া আছে, $P = \\tan\\theta$ এবং $Q = \\tan\\theta - \\sin\\theta$\nবামপক্ষ $= P^{2} - Q^{2}$\n${= (tan\\theta + sin\\theta)^{2} - (tan\\theta - sin\\theta)^{2} }{= 4tan\\theta sin\\theta = 4\\sqrt{\\tan^{2}\\theta\\sin^{2}\\theta} }{= 4\\sqrt{\\tan^{2}\\theta\\left( 1 - \\cos^{2}\\theta \\right)} }{= 4\\sqrt{\\tan^{2}\\theta - \\tan^{2}\\theta\\cos^{2}\\theta} }{= 4\\sqrt{\\tan^{2}\\theta - \\sin^{2}\\theta} }{= 4\\sqrt{(tan\\theta + sin\\theta)(tan\\theta - sin\\theta)} = 4\\sqrt{PQ}}$\n$=$ডানপক্ষ\n$\\therefore P^{2} - Q^{2} = 4\\sqrt{PQ}$. (দেখানো হলো)"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0024",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$f(x) = \\sin x$ এবং $g(x) = \\cos x$ হলে,",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0024-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$cosec\\ \\theta + \\cot\\theta = 3$ হলে, $\\cos\\theta =$কত ?",
+     "modelAnswer": "$cosec\\theta + cot\\theta = 3$\nবা, $\\frac{1}{sin\\theta} + \\frac{cos\\theta}{sin\\theta} = 3$\nবা, $\\frac{1 + cos\\theta}{sin\\theta} = 3$\nবা, $1 + cos\\theta = 3sin\\theta$\n$\\therefore cos\\theta = 3sin\\theta - 1$"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0024-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f(x)$ এর লেখচিত্র অঙ্কন কর, যেখানে $- 2\\pi \\leq x \\leq 2\\pi$.",
+     "modelAnswer": "দেওয়া আছে, $f(x) = \\sin x$\nধরি, $y = f(x) = \\sin x\\ ;\\  - 2\\pi \\leq x \\leq 2\\pi$\nবা, $y = \\sin x\\ ;\\  - 2\\pi \\leq x \\leq 2\\pi$\n$- 2\\pi \\leq x \\leq 2\\pi$ ব্যবধিতে $x$ এর ভিন্ন ভিন্ন মানের জন্য $y = \\sin x$ এর সংশি­ষ্ট মান নির্ণয় করি।\n[[img:data/media/hsc-hm1/ch06-image37.png]]\n$x$ অক্ষ বরাবর ছোট বর্গক্ষেত্রের $1$বাহু $= 15{^\\circ}$ এবং $y$ অক্ষ বরাবর $10$বাহু $= 1$ একক ধরে উপরোক্ত বিন্দুগুলোর সাহায্যে ফাংশনটির লেখচিত্র অঙ্কন করি।\n[[img:data/media/hsc-hm1/ch06-image38.png]]"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0024-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "লেখচিত্রের সাহায্যে $f(x) - g(x) = 0$ এর সমাধান কর যেখানে $- \\pi \\leq x \\leq \\pi$",
+     "modelAnswer": "দেওয়া আছে, $f(x) = \\sin x$ এবং $g(x) = \\cos x$\nএখানে, $f(x) - g(x) = \\sin x - \\cos x = 0\\ ;\\  - \\pi \\leq x \\leq \\pi$\n$\\therefore\\sin x = \\cos x$\nধরি, $y = \\sin x\\ldots\\ldots(1)$\nএবং $y = \\cos x\\ldots\\ldots(2)$\n$- \\pi \\leq x \\leq \\pi$, ব্যবধিতে $x$ এর ভিন্ন ভিন্ন মানের জন্য $y = \\sin x$ এর সংশি­ষ্ট মান নির্ণয় করি।\n[[img:data/media/hsc-hm1/ch06-image39.png]]\n$- \\pi \\leq x \\leq \\pi$, ব্যবধিতে $x$ এর ভিন্ন ভিন্ন মানের জন্য $y = \\cos x$ এর সংশি­ষ্ট মান নির্ণয় করি।\n[[img:data/media/hsc-hm1/ch06-image40.png]]\n$x$ অক্ষের ক্ষুদ্রতম বর্গের একবাহু $= 10{^\\circ}$ ধরে $x$ এর মান এবং $y$ অক্ষ বরাবর $10$বাহু $= 1$একক ধরে $y$ এর মান বসিয়ে ফাংশনটির লেখচিত্র অঙ্কন করি।\n[[img:data/media/hsc-hm1/ch06-image41.png]]\nলেখচিত্রের ছেদবিন্দুসমূহে $- \\pi \\leq x \\leq \\pi$ ব্যবধিতে $x = 135{^\\circ} = \\frac{- 3\\pi}{4}\\ ,\\ 45{^\\circ} = \\frac{\\pi}{4}$\nনির্ণেয় সমাধান ঃ $x = \\frac{- 3\\pi}{4}\\ ,\\ \\frac{\\pi}{4}$"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0025",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$f(x) = \\sin x$ একটি ত্রিকোণমিতিক ফাংশন।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0025-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ক্যালকুলেটর ব্যবহার না করে $sin28^{\\circ}32^{'}sin88^{\\circ}32^{'} + sin61^{\\circ}28^{'}sin1^{\\circ}28^{'}$এর মান নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত রাশি\n${= sin28^{\\circ}32^{'}sin88^{\\circ}32^{'} + sin61^{\\circ}28^{'}sin1^{\\circ}28^{'}}{= sin28^{\\circ}32^{'}sin\\left( 90^{\\circ} - 1^{\\circ}28^{'} \\right) + sin\\left( 90^{\\circ} - 28^{\\circ}32^{'} \\right)sin1^{\\circ}28^{'}}{= sin28^{\\circ}32^{'}cos1^{\\circ}28^{'} + cos28^{\\circ}32^{'}sin1^{\\circ}28^{'}}{= sin\\left( 28^{\\circ}32^{'} + 1^{\\circ}28^{'} \\right) = sin30^{\\circ} = \\frac{1}{2}}$\nনির্ণেয় মান : $\\frac{1}{2}$"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0025-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f(x) + \\frac{1}{f(x)}2$ হলে, প্রমাণ কর যে, $\\{ f(x)\\}^{n} + \\left\\{ \\frac{1}{f(x)} \\right\\}^{n} = 2$",
+     "modelAnswer": "দেওয়া আছে, $f(x) = \\sin x$\n$\\therefore f(x) + \\frac{1}{f(x)} = 2$\nবা, $sinx + \\frac{1}{sinx} = 2$\nবা, $\\frac{\\sin^{2}x + 1}{sinx} = 2$\nবা, $\\sin^{2}x - 2sinx + 1 = 0$\nবা, $(sinx - 1)^{2} = 0$\n$\\therefore sinx = 1$\nবামপক্ষ $= \\{ f(x)\\}^{n} + \\left\\{ \\frac{1}{f(x)} \\right\\}^{n}$\n$= (sinx)^{n} + \\left( \\frac{1}{sinx} \\right)^{n} = 1^{n} + \\left( \\frac{1}{1} \\right)^{n} = 1 + 1 = 2$\n$=$ডানপক্ষ\n$\\therefore\\{ f(x)\\}^{n} + \\left\\{ \\frac{1}{f(x)} \\right\\}^{n} = 2$ (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0025-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$y = f(x),\\  - 180{^\\circ} \\leq x \\leq 180{^\\circ}$-এর লেখচিত্র অঙ্কন কর।",
+     "modelAnswer": "এখানে, $f(x) = \\sin x, - 180{^\\circ} \\leq x \\leq 180{^\\circ}$\n$\\therefore y = f(x) = \\sin x$\nবা, $y = \\sin x$\nক্যলাকুলেটরের সাহায্যে $- 180{^\\circ} \\leq x \\leq 180{^\\circ}$ ব্যবধিতে $x$-এর বিভিন্ন মানের জন্য $y$ এর অর্থাৎ $\\sin x$ এর সংশি­ষ্ট মানগুলো নির্ণয় করে $x$ এবং $y$ এর মানগুলো নিচের তালিকায় সাজানো হলো:\n[[img:data/media/hsc-hm1/ch06-image42.png]]\n$x$ অক্ষ বরাবর ছোট বর্গক্ষেত্রের $1$বাহু $= 10{^\\circ}$ এবং $y$ অক্ষ বরাবর $10$বাহু $= 1$ একক ধরে তালিকাভুক্ত বিন্দুগুলো ছক কাগজে স্থাপন করে যোগ কেও লেখচিত্র অঙ্কন করি।\n[[img:data/media/hsc-hm1/ch06-image43.png]]"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0026",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১ : $y = \\sin{2x}\\ldots\\ldots(i)$\nদৃশ্যকল্প-২ :",
+    "images": [
+     "data/media/hsc-hm1/ch06-image44.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0026-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\cos\\theta$ কে $\\cos\\theta$ এর মাধ্যমে প্রকাশ কর।",
+     "modelAnswer": "$cos3\\theta = cos(2\\theta + \\theta)$\n${= cos2\\theta \\cdot cos\\theta - sin2\\theta sin\\theta }{= \\left( 2\\cos^{2}\\theta - 1 \\right)cos\\theta - 2sin\\theta cos\\theta \\cdot sin\\theta }{= \\left( 2\\cos^{2}\\theta - 1 \\right)cos\\theta - 2cos\\theta\\left( 1 - \\cos^{2}\\theta \\right) = 4\\cos^{3}\\theta - 3cos\\theta }{\\therefore cos3\\theta = 4\\cos^{3}\\theta - 3cos\\theta}$"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0026-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$(i)$নং লেখচিত্র অঙ্কন কর।",
+     "modelAnswer": "দেওয়া আছে, $y = \\sin{2x}$\nএখন, $x$ এর বিভিন্ন মানের জন্য $y = \\sin{2x}$ থেকে $x$ এবং $y$ এর মানগুলো নিচের ছকে লিপিবদ্ধ করি।\n$x$ অক্ষ বরাবর ছোট বর্গক্ষেত্রের $1$বাহু $= 10{^\\circ}$ এবং $y$ অক্ষ বরাবর $10$বাহু $= 1$ একক ধরে উপরোক্ত বিন্দুগুলোর সাহায্যে লেখচিত্র অঙ্কন করি।\n[[img:data/media/hsc-hm1/ch06-image45.png]]",
+     "answerTables": [
+      {
+       "head": [
+        "$\\mathbf{x}$",
+        "$- 180^{\\circ}$",
+        "$- 150^{\\circ}$",
+        "$- 120^{\\circ}$",
+        "$- 135^{\\circ}$",
+        "$- 90^{\\circ}$",
+        "$- 60^{\\circ}$",
+        "$- 45^{0}$",
+        "$- 30^{\\circ}$"
+       ],
+       "rows": [
+        [
+         "$\\mathbf{y}$",
+         "0",
+         "0.87",
+         "0.87",
+         "1",
+         "0",
+         "-0.87",
+         "-1",
+         "-0.87"
+        ],
+        [
+         "0",
+         "$30^{\\circ}$",
+         "$45^{\\circ}$",
+         "60",
+         "$90^{\\circ}$",
+         "$120^{\\circ}$",
+         "$135^{\\circ}$",
+         "$150^{\\circ}$",
+         "$180^{\\circ}$"
+        ],
+        [
+         "0",
+         "0.87",
+         "1",
+         "0.87",
+         "0",
+         "-0.87",
+         "-1",
+         "-0.87",
+         "0"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "hsc-hm1-06-cq-0026-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$ABC$ চাপের দৈর্ঘ্য ও $OABC$ অংশের ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "চিত্র হতে, $\\angle AOC = \\theta = 40{^\\circ} = 40 \\times \\frac{\\pi}{180} = \\frac{2\\pi}{9}$\nএবং ব্যাসার্ধ $r = 9$ সে.মি\n$S = r\\theta = 9.\\frac{2\\pi}{9} = 9 \\times \\frac{2 \\times 3.1416}{9} = 6.29$সে.মি (প্রায়)\nএবং $OABC$ বৃত্তকলার ক্ষেত্রফল $= \\frac{1}{2}r^{2}\\theta$\n$= \\frac{1}{2} \\times 9^{2} \\times \\frac{2\\pi}{9}$\n$= 28.27$ বর্গ সে.মি (প্রায়)\nনির্ণেয় চাপ $6.29$সে.মি (প্রায়) এবং ক্ষেত্রফল $28.27$ বর্গ\nসে.মি (প্রায়)"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0027",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রে $ABC$ সমকোণী সমদ্বিবাহু ত্রিভুজটিতে $AC = 5$সে.মি এবং $A$ কেন্দ্রবিশিষ্ট বৃত্তচাপ $MN$. $(ii)f(x) = \\sin x$",
+    "images": [
+     "data/media/hsc-hm1/ch06-image46.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0027-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $\\tan\\alpha + \\cot\\alpha = sec\\alpha \\cdot cosec\\alpha$",
+     "modelAnswer": "বামপক্ষ $= tan\\alpha + cot\\alpha$\n${= \\frac{sin\\alpha}{cos\\alpha} + \\frac{cos\\alpha}{sin\\alpha} }{= \\frac{\\sin^{2}\\alpha + \\cos^{2}\\alpha}{sin\\alpha cos\\alpha} }{= \\frac{1}{cos\\alpha \\cdot sin\\alpha} }{= \\frac{1}{cos\\alpha} \\cdot \\frac{1}{sin\\alpha} = sec\\alpha \\cdot cosec\\alpha}$\n$\\therefore\\tan\\alpha + \\cot\\alpha = sec\\alpha \\cdot cosec\\alpha$ (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0027-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ছায়াঘেরা অংশের ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $\\Delta ABC$ এর $AC = 5cm$\nত্রিভুজটি সমবাহু বলে, $AB = AC = 5\\ cm$\n$\\Delta ABC$ এর ক্ষেত্রফল $= \\frac{1}{2} \\times {AN}^{2} \\times \\frac{\\pi}{2}$\n$= \\frac{1}{2} \\times \\left( \\frac{5}{2} \\right)^{2} \\times \\frac{\\pi}{2}$\n$= 4.909$ বর্গ সে.মি\nনির্ণেয় ছায়াঘেরা অংশের ক্ষেত্রফল $= (12.5 - 4.909)$বর্গ সে.মি\n$= 7.591$ বর্গ সে.মি"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0027-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "লেখচিত্রের সাহায্যে সমাধান কর :\n$f(x) = f(2x);0 \\leq x \\leq 2\\pi$",
+     "modelAnswer": "দেওয়া আছে, $f(x) = \\sin x$\n$\\therefore f(2x) = \\sin{2x}$\nএখানে, $f(x) = f(2x)$\nবা, $\\sin x = \\sin{2x}$\nক্যালকুলেটরের সাহায্যে $0 \\leq x \\leq 2\\pi$ সীমার মধ্যে $x$ এর ভিন্ন ভিন্ন মানের জন্য $y = \\sin x$ এবং $y = \\sin{2x}$ এর অনুরূপ মানগুলি দ্বারা গঠিত সারণি নিুরূপ :\n[[img:data/media/hsc-hm1/ch06-image47.png]]\n$x$ অক্ষ বরাবর ছোট বর্গক্ষেত্রের $1$বাহু $= \\frac{\\pi}{18}$ একক এবং $y$ অক্ষ বরাবর $10$বাহু $= 1$ একক ধরে বিন্দুগুলি ছক কাগজে সন্নিবেশিত করে লেখচিত্র আঁকি।\n[[img:data/media/hsc-hm1/ch06-image48.png]]\nলেখচিত্র হতে দেখা যায় $0 \\leq x \\leq 2\\pi$ ব্যবধিতে,\n$x = 0,\\frac{\\pi}{3},\\pi,\\frac{5\\pi}{3}$ এবং $2\\pi$ এর জন্য লেখচিত্রদ্বয় মিলিত হয়েছে।\nনির্ণেয় সমাধান $x = 0,\\frac{\\pi}{3},\\pi,\\frac{5\\pi}{3},2\\pi$."
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0028",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-hm1/ch06-image49.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0028-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "রেডিয়ান এককে কোণ $AOB$ এর মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, চাপ $AB = s = 12\\ cm,\\ OB = r = 10cm$\nম মনে করি, ,$\\angle AOB = \\theta$ রেডিয়ান\nআমরা জানি, $s = r\\theta$\nবা, $\\theta = \\frac{s}{r} = \\frac{12}{10} = 1.2$ রেডিয়ান"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0028-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\frac{OD}{OB}$ দ্বারা প্রকাশিত ত্রিকোণমিতিক অনুপাতের লেখচিত্র অঙ্কন কর যেখানে $- \\pi \\leq x \\leq \\pi$",
+     "modelAnswer": "$OBD$ দ্বারা গঠিত ত্রিভুজে $\\angle BOD = \\theta$ হলে, $OD$ ও $OB$ হচ্ছে যথাক্রমে ভূমি ও অতিভুজ\n$\\therefore\\frac{OB}{OD} =$ভুমি/অতিভুজ$= \\cos\\theta$\nধরি, $y = \\frac{OD}{OB} = \\cos\\theta$\nবা, $y = \\cos\\theta$\nছক কাগজে পরস্পরছেদী $XOX^{'}$ এবং $YOY'$ রেখা দুইটিকে $x$ অক্ষ ও $y$ অক্ষ মনে করি। $- \\pi$ হতে $\\frac{\\pi}{6}$ অন্–র $x$ এর কতগুলি ধনাতক ও ঋণাতক মান ধরি। $x$ এর প্রত্যেক মানের জন্য $y = \\cos x$ সমীকরণ হতে প্রাপ্ত মানগুলি নিুরূপে ছক আকারে সাজাই।\n[[img:data/media/hsc-hm1/ch06-image50.png]]\n$x$অক্ষ বরাবর ছোট বর্গক্ষেত্রের $1$বাহু $= 10{^\\circ}$ এবং $y$ অক্ষ বরাবর ছোট বর্গ ক্ষেত্রের $10$বাহু $= 1$ একক দৈর্ঘ্য হিসেবে স্কেল নির্বাচন করি। ছক কাগজ থেকে $x$-এর প্রত্যেকটি মানকে ভুজ ও প্রতিসঙ্গী $y$ এর মানকে কোটি ধরে প্রাপ্ত বিন্দুগুলো স্থাপন করি। ঐ বিন্দুগুলি পেন্সিল দিয়ে সংযুক্ত করে নির্ণেয় লেখচিত্র অঙ্কন করি।\n[[img:data/media/hsc-hm1/ch06-image51.png]]"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0028-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$AB$ জ্যা এর উপর দাগাঙ্কিত অংশটুকুর ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "(ক) নং হতে পাই, $\\angle AOB = \\theta = \\left( \\frac{12}{10} \\right)^{C}$\n${= \\frac{12}{10} \\times \\frac{180{^\\circ}}{\\pi} }{= 68.775{^\\circ}}$\n$\\therefore OAB$ ত্রিভুজের ক্ষেত্রফল $= \\frac{1}{2} \\times 10 \\times 10 \\times \\sin{68.755{^\\circ}} = 46.60$ বর্গ সে.মি\nএবং $AOB$ বৃত্তকলার ক্ষেত্রফল $= \\frac{1}{2}r^{2}\\theta$ $= \\frac{1}{2} \\times 10^{2} \\times \\frac{12}{10} = 60$ বর্গ সে.মি\n$\\therefore\\ AB$ জ্যা দ্বারা দাগাঙ্কিত অংশটুকুর ক্ষেত্রফল $= (60 - 46.60)$ $= 13.4$ বর্গ সে.মি\nনির্ণেয় ক্ষেত্রফল $13.4$ বর্গ সে.মি."
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0029",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$O$ কেন্দ্রবিশিষ্ট একটি অর্ধবৃত্ত আঁকা হলো:",
+    "images": [
+     "data/media/hsc-hm1/ch06-image52.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0029-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$OD$ এর দৈর্ঘ্য নির্ণয় কর।",
+     "modelAnswer": "এখানে, $\\Delta OBD$-এ,\n${OB = 8cm,\\angle BOD = 50^{\\circ} }{cos\\angle BOD = \\frac{OD}{OB}}$\nবা, $cos50^{\\circ} = \\frac{OD}{8}$\nবা, $OD = 8cos50^{\\circ} = 5.14cm$ (প্রায়)\n$\\therefore OD$ এর দৈর্ঘ্য $5.14cm$ (প্রায়)।"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0029-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ছায়াঘেরা অংশের পরিসীমা নির্ণয় কর।",
+     "modelAnswer": "$\\sin{\\angle BOD} = \\frac{BD}{OB}$\nবা, $\\sin{50{^\\circ}} = \\frac{BD}{8}$\nবা, $BD = 8\\sin{50{^\\circ}} = 6.13\\ cm$\n$\\angle AOB = 180{^\\circ} - \\angle BOD = 180{^\\circ} - 50{^\\circ} = 130{^\\circ}$\nআমরা জানি, $S = r\\theta$চাপ $AB = 8 \\times 130{^\\circ} = 8 \\times \\left( \\frac{130 \\times \\pi}{180} \\right) = 18.15\\ cm$\n$\\therefore$ ছায়াঘেরা অংশের পরিসীমা $= AO + OD + BD +$চাপ$AB$ $= (8 + 5.14 + 6.13 + 18.15) = 37.42\\ cm$"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0029-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ছায়াঘেরা অংশের ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "$BOD$ এর ক্ষেত্রফল $= \\frac{1}{2} \\times OD \\times BD$\n$= \\frac{1}{2} \\times 5.14 \\times 6.13 = 15.75{cm}^{2}$\n$AOB$ বৃত্তকলার ক্ষেত্রফল $= \\frac{1}{2}r^{2}\\theta = \\frac{1}{2} \\times 8^{2} \\times 130{^\\circ}$\n$= \\frac{1}{2} \\times \\left( \\frac{130 \\times \\pi}{180} \\right) \\times 64 = 72.6{cm}^{2}$\n$\\therefore$ ছায়াঘেরা অংশের ক্ষেত্রফল\n$= AOB$ বৃত্তকলার ক্ষেত্রফল$+ BOD$ বৃত্তকলার ক্ষেত্রফল\n$= (72.6 + 15.75) = 88.35{cm}^{2}$"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0030",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$(i)\\ y = \\sin x,\\ (ii)\\cot A + \\cot B + \\cot C = P$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0030-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\sin x + cosec\\ x = 2$ হলে, $\\sin^{3}x + {cosec}^{3}x$ এর মান নির্ণয় কর।",
+     "modelAnswer": "এখানে, $\\sin x + cosec\\ x = 2$\nবা, $sinx + \\frac{1}{sinx} = 2$\nবা, $\\frac{\\sin^{2}x + 1}{sinx} = 2$\nবা, $\\sin^{2}x + 1 = 2sinx$\nবা, $\\sin^{2}x - 2sinx + 1 = 0$\nবা, $(sinx - 1)^{2} = 0$ বা, $sinx - 1 = 0$\nবা, $sinx = 1$\n$cosecx = \\frac{1}{sinx} = \\frac{1}{1} = 1$\nপ্রদত্ত রাশি $= \\sin^{3}x + {cosec}^{3}x$\n$= 1^{3} + 1^{3} = 1 + 1 = 2$\nনির্ণেয় মান : $2$"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0030-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$(i)$নং ফাংশনটির লেখচিত্র অঙ্কন কর, যেখানে $- 2\\pi < x < 2\\pi$",
+     "modelAnswer": "এখানে, $y = \\sin x\\ ;\\  - 2\\pi < x < 2\\pi$\n$- 2\\pi < x < 2\\pi$ ব্যবধিতে $x$ এর বিভিন্ন মানের জন্য $y$ এর সংশি­ষ্ট মান নির্ণয় কর :\n[[img:data/media/hsc-hm1/ch06-image53.png]]\n[[img:data/media/hsc-hm1/ch06-image54.png]]\n$x$ অক্ষ বরাবর ক্ষুদ্রতম $1$বর্গ $= \\frac{\\pi}{20}$ একক এবং $y$ অক্ষ বরাবর $5$ বর্গ $= 1$ একক ধরে বিন্দুগুলি ছক কাগজে স্থাপন করে যোগ কর ফাংশনটির লেখচিত্র অঙ্কন করি।"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0030-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$P = 0$ হলে প্রমাণ কর যে, $(\\sum tanA)^{2} = \\sum\\tan^{2}A$",
+     "modelAnswer": "এখানে, $\\cot A + \\cot B + \\cot C = P$ এবং $P = 0$\nবা, $\\cot A + \\cot B + \\cot C = 0$\nবামপক্ষ $= (\\sum tanA)^{2}$\n${= (tanA + tanB + tanC)^{2} }{= \\tan^{2}A + \\tan^{2}B + \\tan^{2}C + 2tanAtanB }{+ 2\\tan{B\\tan C} + 2tanC\\ tanA }{= \\tan^{2}A + \\tan^{2}B + \\tan^{2}C + 2tanA\\ \\tan B\\ \\tan C\\ (cotC + cotA + cotB) }{= \\tan^{2}A + \\tan^{2}B + \\tan^{2}C + 2tanAtanBtanC(cotA + cotB + cotC }{= \\tan^{2}A + \\tan^{2}B + \\tan^{2}C + 2tanAtanBtanC \\cdot 0 }{= \\tan^{2}A + \\tan^{2}B + \\tan^{2}C }{= \\sum\\tan^{2}A}$\n$\\therefore(\\sum tanA)^{2} = \\sum\\tan^{2}A$ (প্রমাণিত)"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0031",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\tan\\theta = \\frac{a}{b}$ হলে, $\\frac{a\\sin\\theta + b\\cos\\theta}{a\\sin\\theta - b\\cos\\theta}$ এর মান নির্ণয় কর।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0031-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "যখন.",
+     "modelAnswer": "দেওয়া আছে, $\\tan\\theta = \\frac{a}{b}\\ ,\\ 0{^\\circ} < \\theta < 90{^\\circ}$\nবা, $\\frac{\\sin\\theta}{\\cos\\theta} = \\frac{a}{b}$\nবা, $\\frac{asin\\theta}{bcos\\theta} = \\frac{a^{2}}{b^{2}}\\lbrack\\frac{a}{b}$ দ্বারা গুন করে $\\rbrack$\nবা, $\\frac{asin\\theta + bcos\\theta}{asin\\theta - bcos\\theta} = \\frac{a^{2} + b^{2}}{a^{2} - b^{2}}$ [যোজন-বিয়োজন করে]\nনির্ণেয় মান : $\\frac{a^{2} + b^{2}}{a^{2} - b^{2}}$\nবা, $x^{2} = (2\\sqrt{3})^{2} + \\left( \\frac{1}{2}x \\right)^{2}$\nবা, $x^{2} = 12 + \\frac{x^{2}}{4}$\nবা, $x^{2} - \\frac{x^{2}}{4} = 12$\nবা, $\\frac{4x^{2} - x^{2}}{4} = 12$\nবা, $\\frac{3x^{2}}{4} = 12$\nবা, $3x^{2} = 48$\nবা, $x^{2} = \\frac{48}{3}$\nবা, $x^{2} = 16$\nবা, $x = 4$\n$\\therefore$ বৃত্তের ব্যাসার্ধ, $r = OA = DB = x = 4$ মি.\n$OAEB$ এর পরিসীমা $= x + x + \\frac{2\\pi r}{6}$\n${= \\left( 4 + 4 + \\frac{2\\pi \\cdot 4}{6} \\right) }{= \\left( 4 + 4 + \\frac{4\\pi}{3} \\right) }{= \\left( \\frac{12 + 12 + 4\\pi}{3} \\right)}$\n$= 12.19$ মি.\n$\\therefore OAEB$ এর পরিসীমা $12.19$ মি."
+    },
+    {
+     "id": "hsc-hm1-06-cq-0031-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "যখন $180{^\\circ} < \\theta < 270{^\\circ}$",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-06-cq-0031-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "যখন $a = b$ এবং $\\theta = \\frac{\\pi}{3}.$",
+     "modelAnswer": "[[img:data/media/hsc-hm1/ch06-image55.png]]\nএখানে, $O$ কেন্দ্রবিশিষ্ট বৃত্তে ব্যাসার্ধ, $r = OA = OB - 4$মি\nকেন্দ্রে উৎপন্ন কোণ, $\\theta = \\angle AOB = 60{^\\circ} = \\frac{60 \\times \\pi}{180}$\n$= \\frac{\\pi}{3}$রেডিয়ান\n$AOB$ বৃত্তকলার ক্ষেত্রফল $= \\frac{1}{2}r^{2}\\theta$\n$= \\frac{1}{2} \\times 4^{2} \\times \\frac{\\pi}{3}$ $= 8.38$ বর্গ মি. (প্রায়)\nসম্পূর্ণ বৃত্তের ক্ষেত্রফল $= \\pi r^{2}$ $= \\pi \\times 4^{2}$\n$= 50.27$ বর্গ মি. (প্রায়)\n$\\therefore$ ছায়াঘেরা অংশের ক্ষেত্রফল $= (50.27 - 8.38)$ বর্গ মি.\n$= 41.89$ বর্গ মি.\n$\\therefore$ প্রতি বর্গমিটােও $400$টাকা হিসেবে ছায়াঘেরা অংশে টাইলস করতে খরচ হবে $= (41.89 \\times 400) = 16756$ টাকা\n$\\therefore$ ছায়াঘেরা অংশে টাইলস করতে $16756$ টাকা লাগবে।"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0032",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$(i)\\sin\\theta + cosec\\ \\theta = \\frac{5}{2}\\ ;(ii)y = \\sin{2x}$.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0032-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\sec\\theta = \\frac{5}{2}$ হলে প্রমাণ কর যে, $\\cot^{2}\\theta + {cosec}^{2}\\theta = \\frac{29}{21}$",
+     "modelAnswer": "এখানে, $\\sec\\theta = \\frac{5}{2}$\nবা, $\\frac{1}{cos\\theta} = \\frac{5}{2}$\nবা, $cos\\theta = \\frac{2}{5}$\nএখন, $\\sin^{2}\\theta = 1 - \\cos^{2}\\theta = 1 - \\left( \\frac{2}{5} \\right)^{2} = 1 - \\frac{4}{25} = \\frac{25 - 4}{25} = \\frac{21}{25}$\nবা, $sin\\theta = \\sqrt{\\frac{21}{25}}$\nবা, $sin\\theta = \\frac{\\sqrt{21}}{5}$\nএবং $cot\\theta = \\frac{cos\\theta}{sin\\theta} = \\frac{\\frac{2}{5}}{\\frac{\\sqrt{21}}{5}} = \\frac{2}{\\sqrt{21}}$\nআবার, $cosec\\theta = \\frac{1}{sin\\theta} = \\frac{1}{\\frac{\\sqrt{21}}{5}} = \\frac{5}{\\sqrt{21}}$\nবামপক্ষ $= \\cot^{2}\\theta + {cosec}^{2}\\theta$\n${= \\left( \\frac{2}{\\sqrt{21}} \\right)^{2} + \\left( \\frac{5}{\\sqrt{21}} \\right)^{2} }{= \\frac{4}{21} + \\frac{25}{21} }$ $= \\frac{4 + 25}{21} = \\frac{29}{21} =$ডানপক্ষ\n$\\therefore\\cot^{2}\\theta + {cosec}^{2}\\theta = \\frac{29}{21}.$ (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0032-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$(i)$ এর আলোকে প্রমাণ কর যে,\n${cosec}^{n}\\theta + \\sin^{n}\\theta = 2^{n} + 2^{- n}$",
+     "modelAnswer": "দেওয়া আছে,\n$\\sin\\theta + cosec\\ \\theta = \\frac{5}{2}$\nবা, $sin\\theta + \\frac{1}{sin\\theta} = \\frac{5}{2}$\nবা, $\\frac{\\sin^{2}\\theta + 1}{sin\\theta} = \\frac{5}{2}$\nবা, $2\\sin^{2}\\theta + 2 = 5sin\\theta$\nবা, $2\\sin^{2}\\theta - 5sin\\theta + 2 = 0$\nবা, $2\\sin^{2}\\theta - sin\\theta - 4sin\\theta + 2 = 0$\nবা, $sin\\theta(2sin\\theta - 1) - 2(2sin\\theta - 1) = 0$\nবা, $(2sin\\theta - 1)(sin\\theta - 2) = 0$\nহয়, $2sin\\theta - 1$ অথবা, $\\sin\\theta - 2 = 0$\nবা, $2\\sin\\theta = 1$ বা, $\\sin\\theta = 2$ ; যা গ্রহণযোগ্য নয়।\nবা, $\\sin\\theta = \\frac{1}{2}$\n$cosec\\ \\theta = \\frac{1}{\\sin\\theta}$\nবা, $cosec\\ \\theta = \\frac{1}{\\frac{1}{2}}$\nবা, $cosec\\ \\theta = 2$\nবামপক্ষ $= {cosec}^{n}\\theta + \\sin^{n}\\theta$\n$= 2^{n} + \\left( \\frac{1}{2} \\right)^{n}$ $= 2^{n} + \\frac{1}{2^{n}} = 2^{n} + 2^{- n} =$ডানপক্ষ\n$\\therefore{cosec}^{n}\\theta + \\sin^{n}\\theta = 2^{n} + 2^{- n}$(প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0032-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$- \\pi \\leq \\theta \\leq \\pi$ ব্যবধিতে $(ii)$ এর লেখচিত্র অঙ্কন কর।",
+     "modelAnswer": "দেওয়া আছে, $y = \\sin{2x}( - \\pi \\leq \\theta \\leq \\pi)$\nসাইন সারণি থেকে $x = - 180{^\\circ}$ হতে $x = 180{^\\circ}$ পর্যন্– ব্যবধানে $y = \\sin{2x}$ থেকে $x$ এবং $y$ এর মাগুলো নিচের ছকে লিপিবদ্ধ করি।\n$x$ অক্ষ বরাবর ছোট বর্গক্ষেত্রের $1$বাহু $= 10{^\\circ}$ এবং $y$ অক্ষ বরাবর $10$বাহু $= 1$ একক ধরে উপরোক্ত বিন্দুগুলোর সাহায্যে লেখচিত্র অঙ্কন করি।\n[[img:data/media/hsc-hm1/ch06-image45.png]]",
+     "answerTables": [
+      {
+       "head": [
+        "$\\mathbf{x}$",
+        "$- 180^{\\circ}$",
+        "$- 150^{\\circ}$",
+        "$- 120^{\\circ}$",
+        "$- 135^{\\circ}$",
+        "$- 90^{\\circ}$",
+        "$- 60^{\\circ}$",
+        "$- 45^{0}$",
+        "$- 30^{\\circ}$"
+       ],
+       "rows": [
+        [
+         "$\\mathbf{y}$",
+         "0",
+         "0.87",
+         "0.87",
+         "1",
+         "0",
+         "-0.87",
+         "-1",
+         "-0.87"
+        ],
+        [
+         "0",
+         "$30^{\\circ}$",
+         "$45^{\\circ}$",
+         "60",
+         "$90^{\\circ}$",
+         "$120^{\\circ}$",
+         "$135^{\\circ}$",
+         "$150^{\\circ}$",
+         "$180^{\\circ}$"
+        ],
+        [
+         "0",
+         "0.87",
+         "1",
+         "0.87",
+         "0",
+         "-0.87",
+         "-1",
+         "-0.87",
+         "0"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0033",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-hm1/ch06-image56.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0033-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\cos A = \\frac{12}{13}$ এবং $A$ সূক্ষ্মকোণ হলে $\\tan A$ এর মান কত ?",
+     "modelAnswer": "এখানে, $\\cos A = \\frac{12}{13}$ এবং $A$ সূক্ষ্মকোণ\nএখন, $\\sin^{2}A = 1 - \\cos^{2}A$\nবা, $\\sin^{2}A = 1 - \\left( \\frac{12}{13} \\right)^{2}$\nবা, $\\sin^{2}A = 1 - \\frac{144}{169}$\nবা, $\\sin^{2}A = \\frac{169 - 144}{169}$\nবা, $\\sin^{2}A = \\frac{25}{169}$\nবা, $sinA = \\sqrt{\\frac{25}{169}}$\nবা, $sinA = \\frac{5}{13}$\nপ্রদত্ত রাশি $= \\tan A$\n$= \\frac{\\sin A}{\\cos A} = \\frac{\\frac{5}{13}}{12} = \\frac{5}{13} \\times \\frac{13}{12} = \\frac{5}{12}$\nনির্ণেয় মান $\\frac{5}{12}$"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0033-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "চিত্র-১ হতে $ABEC$ ক্ষেত্রের পরিসীমা নির্ণয় কর।",
+     "modelAnswer": "সৃজনশীল ১৩(খ) নং সমাধান দ্রষ্টব্য।"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0033-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "চিত্র-২ এ প্রতি বর্গমিটার $5000$ টাকা দরে ছায়াঘেরা অংশ টাইলস করতে কত টাকা খরচ হবে তা নির্ণয় কর।",
+     "modelAnswer": "এখানে $O$ কেন্দ্রবিশিষ্ট বৃত্তের ব্যাসার্ধ, $r = OP = OQ = 4$মি.\nকেন্দ্রে উৎপন্ন কোণ,\n$\\theta = 60{^\\circ}$ $= 60 \\times \\frac{\\pi}{180}$ রেডিয়ান\n$= \\frac{\\pi}{3}$ রেডিয়ান\nবৃত্তের ক্ষেত্রফল $= \\pi r^{2}$\n$= \\pi 4^{2}$\n$= 50.265$ বর্গ একক\n$POQ$ বৃত্তকলার ক্ষেত্রফল$= \\frac{1}{2}r^{2}\\theta$ বর্গ একক\n$= \\frac{1}{2} \\times 4^{2} \\times \\frac{\\pi}{3}$ বর্গ মিটার\n$= 8.378$ বর্গ মিটার\n$\\therefore$ ছায়াঘেরা অংশের ক্ষেত্রফল $= (50.265 - 8.378)$বর্গ মিটার\n$= 41.887$ বর্গ একক\n$1$ বর্গমিটার টাইলস করতে খরচ হয় $5000$ টাকা\n$\\therefore 41.887$ বর্গমিটার টাইলস করতে খরচ হয় $5000 \\times 41.887$\n$= 209435$ টাকা\n$\\therefore$ টাইলস করতে খরচ হয় $209435$ টাকা।"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0034",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-hm1/ch06-image57.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0034-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$cosec\\ A + cosec\\ B + cosec\\ C = 0$ হলে, দেখাও যে $(\\sum sinA)^{2} = \\sum_{}^{}{\\sin^{2}A}$",
+     "modelAnswer": "দেওয়া আছে, $cosec\\ A + cosec\\ B + cosec\\ C = 0$\nবা, $\\frac{1}{\\sin A} + \\frac{1}{\\sin B} + \\frac{1}{\\sin C} = 0$\n$\\therefore\\sin A.\\sin B + \\sin B.\\sin C + \\sin C.\\sin A = 0$\nবামপক্ষ$= (\\sum sinA)^{2}$\n${= (sinA + sinB + sinC)^{2} }{= \\sin^{2}A + \\sin^{2}B + \\sin^{2}C + 2(sinAsinB }{+ sinBsinC + sinCsinA) }{= \\sin^{2}A + \\sin^{2}B + \\sin^{2}C + 2.0 }{= \\sin^{2}A + \\sin^{2}B + \\sin^{2}C}$\n$= \\sum_{}^{}{\\sin^{2}A} =$ডানপক্ষ\n$\\therefore(\\sum sinA)^{2} = \\sum_{}^{}{\\sin^{2}A}$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0034-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "একটি বালক $5$ সেকেন্ডে $OAB$ বৃত্তকলাটির পরিসীমার সমান দৈর্ঘ্য অতিক্রম করলে তার গতিবেগ কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-06-cq-0034-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রতি বর্গ একক টাইলস করতে $5000$ টাকা খরচ হলে, $R$ অংশটি টাইলস করতে কত টাকা খরচ হবে?",
+     "modelAnswer": "$AB$ চাপের দৈর্ঘ্য $= r\\theta = 2\\sqrt{5} \\times 1.5$ $= 3\\sqrt{5}$ একক\n$\\therefore AOB$ বৃত্তকলার ক্ষেত্রফল $= OA + OB +$চাপ$AB$\n$= 2\\sqrt{5} + 2\\sqrt{5} + 3\\sqrt{5}$ একক (প্রায়)\n$= 15.6525$ একক (প্রায়)\n$\\therefore$ বালকটি $5$সেকেন্ডে অতিক্রম করে $= 15.6525$ একক\n$\\therefore$ বালকটি $1$সেকেন্ডে অতিক্রম করে $= \\frac{15.6525}{5}$একক\n$= 3.13$ একক (প্রায়)\n$\\therefore$ বালকটির গতিবেগ $3.13$ একক/সেকেন্ড\nগ. $OAB$ বৃত্তকলার ক্ষেত্রফল $= \\frac{r^{2}\\theta}{2} = \\frac{{(2\\sqrt{5})}^{2}}{2} = 15$বর্গ একক\n$\\Delta OAB$ এর ক্ষেত্রফল $= \\frac{1}{2} \\times 2\\sqrt{5} \\times 2\\sqrt{5} \\times \\sin{1.5}$ $= 9.97495$ বর্গ একক (প্রায়)\n$\\therefore R$ অংশের ক্ষেত্রফল $= (15 - 9.97495)$ বর্গ একক\n$= 5.02505$ বর্গ একক\n$1$ বর্গ একক টাইলস করতে খরচ হয় $5000$ টাকা\n$5.02505$ টাইলস করতে খরচ হবে $(5.02505 \\times 5000)$টাকা\n$= 25125.25$ টাকা (প্রায়)\n$\\therefore R$ অংশটি টাইলস করতে খরচ হবে $25125.25$ টাকা (প্রায়)"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0035",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রে $O$কেন্দ্রবিশিষ্ট বৃত্তচাপ $A_{2}$এবং $M$ কেন্দ্রবিশিষ্ট অর্ধবৃত্তচাপ $A_{1}$.",
+    "images": [
+     "data/media/hsc-hm1/ch06-image58.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0035-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $\\sqrt{\\frac{1 + cos\\alpha}{1 - cos\\alpha}} = cosec\\alpha + cot\\alpha$.",
+     "modelAnswer": "বামপক্ষ $= \\sqrt{\\frac{1 + cos\\alpha}{1 - cos\\alpha}}$\n${= \\sqrt{\\frac{(1 + cos\\alpha)(1 + cos\\alpha)}{(1 - cos\\alpha)(1 + cos\\alpha)}} }{= \\sqrt{\\frac{(1 + cos\\alpha)^{2}}{1 - \\cos^{2}\\alpha}} }{= \\sqrt{\\frac{(1 + cos\\alpha)^{2}}{\\sin^{2}\\alpha}} }{= \\frac{1 - cos\\alpha}{sin\\alpha} = \\frac{1}{sin\\alpha} + \\frac{cos\\alpha}{sin\\alpha}}$\n$= cosec\\alpha + cot\\alpha =$ডানপক্ষ\n$\\therefore\\sqrt{\\frac{1 + cos\\alpha}{1 - cos\\alpha}} = cosec\\alpha + cot\\alpha$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0035-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "একটি বালক $2$ সেকেন্ডে $A_{1}$ বৃত্তচাপ অতিক্রম করলে তার গতিবেগ ঘÈায় কত ?",
+     "modelAnswer": "এখানে, বৃত্তের ব্যাসার্ধ, $r = \\frac{CD}{2} = \\frac{30}{2} = 15m$\n$\\therefore$ বৃত্তের পরিধি $= 2\\pi r$\n$= 2 \\times 3.1416 \\times 15 = 94.248m$ (প্রায়)\n$\\therefore A$ বৃত্তচাপের দৈর্ঘ্য $= \\frac{94.248}{2}m = 47.124m$ (প্রায়)\nবালকটি $2$সেকেন্ডে অতিক্রম কেও $= 47.124m$\n$\\therefore$ বালকটি $1$ ঘÈায় বা $3600$ সেকেন্ডে অতিক্রম করে\n$= \\frac{47.124 \\times 3600}{2}m = 84823.2m$\nবালকটির ঘÈায় গতিবেগ $84823.2m$ (প্রায়)"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0035-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$R$ এলাকার ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "এখানে, $OC = OD = 17m$\n$CD = 30m$\n$\\therefore\\Delta OCD$ সমদ্বিবাহু ত্রিভুজ।\n$\\therefore\\Delta OCD$ এর ক্ষেত্রফল $= \\frac{30}{4}\\sqrt{4 \\times 17^{2} - 30^{2}}$\n$= \\frac{15}{2} \\times \\sqrt{256} = 120m^{2}$\nআবার, $\\cos{\\angle COD} = \\frac{17^{2} + 17^{2} - 30^{2}}{2 \\times 17 \\times 17} = \\frac{- 378}{578}$\n$\\therefore\\angle COD = \\cos^{- 1}\\left( \\frac{- 378}{578} \\right) = 123.86{^\\circ}$\n$\\therefore OCD$ বৃত্তকলার ক্ষেত্রফল $= \\frac{3.1416 \\times 17^{2} \\times 123.86}{360}$\n$= 312.38\\ m^{2}$ (প্রায়)\n$R$ এলাকার ক্ষেত্রফল $= (312.38 - 10)m^{2}$\n$= 192.38m^{2}$ (প্রায়)"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0036",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$ABC$ একটি বিষমবাহু ত্রিভুজ এবং $f(x)$ একটি ত্রিকোণমিতিক ফাংশন যা সমকোণী ত্রিভুজের লম্ব ও অতিভুজের অনুপাত নির্দেশ করে।",
+    "images": [
+     "data/media/hsc-hm1/ch06-image59.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0036-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $(sin\\alpha + cos\\alpha)^{2} + (\\sin\\alpha - \\cos{\\alpha)^{2}} = 2$",
+     "modelAnswer": "বামপক্ষ $= (sin\\alpha + cos\\alpha)^{2} + (sin\\alpha - cos\\alpha)^{2}$\n$= 2\\left( \\sin^{2}\\alpha + \\cos^{2}\\alpha \\right)$ $= 2 \\times 1 = 2 =$ডানপক্ষ\n$\\therefore\\ (sin\\alpha + cos\\alpha)^{2} + (\\sin\\alpha - \\cos{\\alpha)^{2}} = 2$\n(দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0036-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ফুলের বাগানের ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "এখানে, $p = 8.2m\\ ,\\ r = 6m$\n$\\therefore$ পুকুরটির চাপের দৈর্ঘ্য, $p = r\\theta$\n$\\therefore\\theta = \\frac{p}{r} = \\frac{8.2}{6} = 1.37{^\\circ}$ (প্রায়)\nমনে করি, ত্রিভুজ ক্ষেত্রটির তিন বাহুর দৈর্ঘ্য,\n${a = BC = 14m }{b = AC = 4 + r = 4 + 6 = 10m }{c = AB = 6 + r = 6 + 6 = 12m}$\nএখন,\n$s = \\frac{a + b + c}{2}$\nবা, $s = \\frac{14 + 10 + 12}{2} = 18m$\nত্রিভুজক্ষেত্রের ক্ষেত্রফল, $A\\  = \\sqrt{s(s - a)(s - b)(s - c)}$\n$= \\sqrt{18(18 - 14)(18 - 10)(18 - 12)m^{2}}$\n$= \\sqrt{3456}m^{2} = 58.79m^{2}$\nআবার, পুকুরটির ক্ষেত্রফল $= \\frac{1}{2}\\theta r^{2}$ $= \\frac{1}{2} \\times 1.37 \\times 6^{2}$\n$= 24.66\\ m^{2}$\n$\\therefore$ ফুলের বাগানের ক্ষেত্রফল\n$=$ত্রিভুজক্ষেত্রের ক্ষেত্রফল$-$পুকুরের ক্ষেত্রফল\n$= (58.79 - 24.66)m^{2}$\n$= 34.13\\ m^{2}$"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0036-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "লেখচিত্রের সাহায্যে সমাধান কর :\n$f(x) = f\\left( \\frac{\\pi}{2} + x \\right),\\ 0 \\leq x \\leq \\frac{\\pi}{2}$",
+     "modelAnswer": "দেওয়া আছে, $f(x) = \\sin x$\n$\\therefore\\ f\\left( \\frac{\\pi}{2} + x \\right) = \\sin\\left( \\frac{\\pi}{2} + x \\right) = \\cos x$\nপ্রদত্ত সমীকরণ, $f(x) = f\\left( \\frac{\\pi}{2} + x \\right),\\ 0 \\leq x \\leq \\frac{\\pi}{2}$\nবা, $\\sin x = \\cos x$\nবা, $\\sin x - \\cos x = 0$\n$0 \\leq x \\leq \\frac{\\pi}{2}$ ব্যবধিতে সমীকরণটির সমাধান নির্ণয়ের জন্য\n$y = \\sin x\\ldots\\ldots\\ldots\\ldots\\ldots..(1)$\nএবং $y = \\cos x\\ldots\\ldots\\ldots\\ldots\\ldots\\ldots.(2)$\nসমীকরণদ্বয় অঙ্কন কেও তাদের ছেদবিন্দু নির্ণয় করতে হবে। প্রদত্ত সীমার মধ্যে $x$-এর মান ও প্রতিষঙ্গি $y$-এর মানের ছক নিুরূপ :\n$y = \\sin x$ হতে,\n$y = \\cos x$ হতে\n$XOX^{'}$ কে $x$ অক্ষ ও $YOY'$ কে $y$ অক্ষ ধরে $x$ অক্ষ বরাবর $1$ বর্গ $= 3{^\\circ} = \\frac{\\pi}{60}$ রেডিয়ান এবং $y$ অক্ষ বরাবর $10$ বর্গ $= 1$ একক স্কেল নির্বাচন করি।\nউপরের ছক দুইটির প্রত্যেকটি হতে পৃথকভাবে প্রতিটি $x$ এর মানকে ভুজ ও প্রতিষঙ্গি $y$ এর মানকে কোটি ধরে একই গ্রাফে একই স্কেলে, একই মূলবিন্দু সাপেক্ষে $y = \\sin x$ এবং $y = \\cos x$ সমীকরণদ্বয়ের লেখচিত্র যথাক্রমে $OM$ এবং $BN$ অঙ্কন করি।\n[[img:data/media/hsc-hm1/ch06-image60.png]]\nলেখচিত্র $P$ বিন্দুতে ছেদ করে। উক্ত বিন্দুতে $x$ এর মান $\\frac{\\pi}{4}$.\nনির্ণেয় মান : $x = \\frac{\\pi}{4}$ রেডিয়ান।",
+     "answerTables": [
+      {
+       "head": [
+        "$x$(রেডিয়ানে)",
+        "$0$",
+        "$\\frac{\\pi}{12}$",
+        "$\\frac{\\pi}{6}$",
+        "$\\frac{\\pi}{4}$",
+        "$\\frac{\\pi}{3}$",
+        "$\\frac{5\\pi}{12}$",
+        "$\\frac{\\pi}{2}$"
+       ],
+       "rows": [
+        [
+         "$y = \\sin x$ (সংখ্যায়)",
+         "$0.26$",
+         "$0.26$",
+         "$0.5$",
+         "$0.71$",
+         "$0.87$",
+         "$0.97$",
+         "$1$"
+        ]
+       ]
+      },
+      {
+       "head": [
+        "$x$(রেডিয়ানে)",
+        "$0$",
+        "$\\frac{\\pi}{12}$",
+        "$\\frac{\\pi}{6}$",
+        "$\\frac{\\pi}{4}$",
+        "$\\frac{\\pi}{3}$",
+        "$\\frac{5\\pi}{12}$",
+        "$\\frac{\\pi}{2}$"
+       ],
+       "rows": [
+        [
+         "$y = \\cos x$ (সংখ্যায়)",
+         "$1$",
+         "$0.97$",
+         "$0.87$",
+         "$0.71$",
+         "$0.5$",
+         "$0.26$",
+         "$0$"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0037",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১ : $A$ কলেজ থেকে একজন সাইকেল আরোহী $B$ কলেজে পৌছাল। কলেজ দুইটি পৃথিবীর কেন্দ্রে $18'$ কোণ উৎপন্ন করে। পৃথিবীর ব্যাসার্ধ $6440\\ km$.\nদৃশ্যকল্প-২: $f(x) = \\sin x$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0037-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\cot\\frac{3x}{2}$ ফাংশনের পর্যায় নির্ণয় কর।",
+     "modelAnswer": "এখানে, $\\cot\\frac{3x}{2} = \\cot{\\frac{3}{2}\\left( x + \\frac{2\\pi}{3} \\right)}$যা $\\left( x + \\frac{2\\pi}{3} \\right)$ এর ফাংশন\n$\\therefore\\cot\\frac{3x}{2}$ এর পর্যায় $\\frac{2\\pi}{3}.$"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0037-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "কলেজ দুইটির মধ্যবর্তী দূরত্ব নির্ণয় কর।",
+     "modelAnswer": "এখানে পৃথিবীর ব্যাসার্ধ ,$r = OA = OB = 6440$ কি.মি\n$A$ কলেজ হতে $B$ কলেজের মধ্যবর্তী দূরত্ব ,\n$s = AB$\nকেন্দ্রে উৎপন্ন কোণ,\n$\\theta = \\angle AOB = 18^{'}$\n$= \\left( \\frac{18}{60} \\right)^{\\circ} = \\frac{18}{60} \\times \\frac{\\pi}{180}$ রেডিয়ান\n$= \\frac{\\pi}{600}$ রেডিয়ান [[img:data/media/hsc-hm1/ch06-image61.png]]\nএখন $s = r\\theta$\n$= 6440 \\times \\frac{\\pi}{600}$ কি.মি\n$= 33.72$ কি.মি (প্রায়)\n$\\therefore$ কলেজ দুইটির মধ্যবর্তী দূরত্ব $33.72$ কি.মি (প্রায়)"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0037-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$y = f(2x)\\ ;\\ \\pi \\leq x \\leq \\pi$ এর লেখচিত্র অঙ্কন কর।",
+     "modelAnswer": "এখানে, $f(x) = \\sin x$\n∴$f(2x) = \\sin{2x}$\n$y = f{(2x)}\\ ;\\ \\pi \\leq x \\leq \\pi$\nবা, $y = \\sin{2x}\\ ;\\ \\pi \\leq x \\leq \\pi$\nসাইন সারণি থেকে $x = - 180{^\\circ}$ হতে $x = 180{^\\circ}$ পর্যন্– ব্যবধানে $y = \\sin{2x}$ থেকে $x$ এবং $y$ এর মানগুলো নিচের ছকে লিপিবদ্ধ করি।\n[[img:data/media/hsc-hm1/ch06-image62.png]]\n$x$ অক্ষ বরাবর ছোট বর্গক্ষেত্রের $1$ বাহু $= 10{^\\circ}$\n$y$ অক্ষ বরাবর ছোট বর্গক্ষেত্রের $10$ বাহু $= 1$\nধরে উপরোক্ত বিন্দুগুলোর সাহায্যে লেখচিত্র অঙ্কন করি:\n[[img:data/media/hsc-hm1/ch06-image63.png]]"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0038",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১ : ঢাকা বিশ্ববিদ্যালয় এবং জাহাঙ্গীরনগর বিশ্ববিদ্যালয় পৃথিবীর কেন্দ্রে $15'$ কোণ উৎপন্ন কর। পৃথিবীর ব্যাসার্ধ $6440$কি.মি। একজন শিক্ষার্থী ঢাকা বিশ্ববিদ্যালয় থেকে জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ে একটি মোটর সাইকেলে সোজা পথ পৌছালো।\nদৃশ্যকল্প-২: $f(x) = \\tan x$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0038-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$f(\\frac{x}{2})$ ফাংশনটির পর্যায় নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = \\tan x$\n$\\therefore f\\left( \\frac{x}{2} \\right) = \\tan\\frac{x}{2} = \\tan{\\frac{1}{2}(x + 2\\pi)}$ যা $(x + 2\\pi)$ এর ফাংশন\n∴$f\\left( \\frac{x}{2} \\right)$ এর পর্যায় $2\\pi.$"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0038-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "মোটর সাইকেলের চাকার ব্যাস $166$ সে.মি হলে ঢাকা বিশ্ববিদ্যালয় থেকে জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ে যেতে চাকাটি কতবার ঘুরবে?",
+     "modelAnswer": "এখন পৃথিবীর ব্যাসার্ধ, $r = OA = OB = 6440$কি.মি\nঢাকা বিশ্ববিদ্যালয় ও জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ের মধ্যবর্তী দূরত্ব $s = AB$\nকেন্দ্রে উৎপন্ন কোণ,\n$\\theta = \\angle AOB = 15 = \\left( \\frac{15}{60} \\right)^{\\circ}$ $= \\frac{15}{60} \\times \\frac{\\pi}{180}$রেডিয়ান\n$= \\frac{\\pi}{720}$ রেডিয়ান\nএখন, $s = r\\theta$\n$= 6440 \\times \\frac{\\pi}{720}$কি.মি\n$= 28.1$কি.মি (প্রায়)\n$= 28.1 \\times 1000$ কি.মি (প্রায়) $= 28100$ মি. (প্রায়)\n$\\therefore$ ঢাকা বিশ্ববিদ্যালয় ও জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ের মধ্যবর্তী দূরত্ব $28100$ মি. (প্রায়)\nমোটর সাইকেলের চাকার ব্যাস $= 166$ সে.মি\n∴ মোটর সাইকেলের চাকার ব্যাসার্ধ $= \\frac{166}{2}$ সে.মি\n$= 83$ সে.মি $= 0.83$মি.\n∴ মোটর সাইকেলের চাকার পরিধি $= 2 \\times \\pi \\times 0.83$মি.\n$= 5.22$ মি. (প্রায়)\nচাকাটির $5.22$মি. যেতে ঘুরতে হয় $1$বার\n∴$\"28100\\ ''''''''\\frac{28100}{5.22}$বার $= 5383$বার (প্রায়)\n∴ ঢাকা বিশ্ববিদ্যালয় থেকে জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ে যেতে চাকাটি ঘুরবে $5383$বার (প্রায়)।"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0038-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "লেখের সাহায্যে সমাধান কর : $x = f(x);(0{^\\circ} \\leq x \\leq 90{^\\circ})$",
+     "modelAnswer": "দেওয়া আছে, $f(x) = \\tan x$\nএখানে, $x = f(x);(0{^\\circ} \\leq x \\leq 90{^\\circ})$\n$0{^\\circ} \\leq x \\leq 90{^\\circ}$ সীমার মধ্যে সমীকরণটির সমাধান কেও $x$ এর মান নির্ণয়ের জন্য $y = x\\ldots\\ldots\\ldots\\ldots\\ldots(1)$\n$y = \\tan x\\ldots\\ldots\\ldots\\ldots\\ldots\\ldots(2)$\nসমীকরণদ্বয়ের লেখচিত্র অঙ্কন কেও তাদেও ছেদবিন্দু নির্ণয় করলেই $x$ এর মান পাওয়া যাবে।\nলেখচিত্র অঙ্কনের জন্য $x$ ও $y$-এর মানের ছক নিুরূপ :\n$y = x$ সমীকরণ হতে,\n$y = \\tan x$ হতে,\n$x$ অক্ষ বরাবর $5$ বর্গ $= 10{^\\circ}$ রেডিয়ান এবং $y$ অক্ষ বরাবর $10$ বর্গ $= 1$ একক স্কেল নির্বাচন করি। গ্রাগ কাগজে $y = x$ এর লেখচিত্র অঙ্কনের জন্য উপরিউক্ত প্রথম ছক হতে প্রতিটি $x$ এর মানের সঙ্গে প্রতিষঙ্গি $y$ এর মান নিয়ে বিন্দুর স্থানাঙ্ক ধরা হলো। বিন্দুগুলি স্থানাঙ্কায়িত করে তাদের সংযোজন কেও $OM$ লেখচিত্র অঙ্কন করি।\nএকই গ্রাফ কাগজে, একই অক্ষ, একই মূলবিন্দু ও একই স্কেলে উপরিউক্ত দ্বিতীয় ছকের বিন্দুগুলি স্থাপন করে তাদের সংযোজন কেও $ON$ লেখচিত্র অঙ্কন করা হলো।\n$OM$ ও $ON$ এর ছেদবিন্দু ই নির্ণেয় সমাধান।\n[[img:data/media/hsc-hm1/ch06-image64.png]]\nলেখচিত্র হতে দেখা যায় যে, $x = 0$ ও $x = 10{^\\circ}$ বিন্দুদ্বয়ে $y = x$\nসরলরেখা ও $y = \\tan x$ বক্ররেখা পরস্পর ছেদ করে।\nসুতরাং নির্ণেয় সমাধান $= 0,10{^\\circ}$",
+     "answerTables": [
+      {
+       "head": [
+        "$x$ (রেডিয়ান)",
+        "$0$",
+        "$10{^\\circ}$",
+        "$30{^\\circ}$",
+        "$60{^\\circ}$",
+        "$90{^\\circ}$"
+       ],
+       "rows": [
+        [
+         "$y = x$ (সংখ্যায়)",
+         "$0$",
+         "$0.18$",
+         "$0.52$",
+         "$1.05$",
+         "$1.57$"
+        ]
+       ]
+      },
+      {
+       "head": [
+        "$x$ (রেডিয়ান)",
+        "$0$",
+        "$10{^\\circ}$",
+        "$20{^\\circ}$",
+        "$30$",
+        "$40{^\\circ}$",
+        "$50{^\\circ}$",
+        "$60{^\\circ}$",
+        "$70{^\\circ}$"
+       ],
+       "rows": [
+        [
+         "$y = x$ (সংখ্যায়)",
+         "$0$",
+         "$0.18$",
+         "$.36$",
+         "$.58$",
+         "$.84$",
+         "$1.19$",
+         "$1.73$",
+         "$2.75$"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0039",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্র :\nএবং $f(x) = \\sin\\theta - \\cos\\theta$",
+    "images": [
+     "data/media/hsc-hm1/ch06-image65.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0039-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, বৃত্তকলা $AOB$ এর ক্ষেত্রফল $= \\frac{r^{2}\\theta}{2}$",
+     "modelAnswer": "এখানে, $OA\\bot OC$ টানি,\n[[img:data/media/hsc-hm1/ch06-image66.png]]\n∴ বৃত্তকলা $AOB$ এর ক্ষেত্রফল/বৃত্তকলা $AOC$ এর ক্ষেত্রফল $=$\n$\\angle AOB$ এর পরিমাপ/ $\\angle AOC$ পরিমাপ\nবা, বৃত্তকলা $AOB$ এর ক্ষেত্রফল=($\\angle AOB$ এর পরিমাপ/ $\\angle AOC$ পরিমাপ)$\\times$বৃত্তকলা $AOC$ এর ক্ষেত্রফল\n$= \\frac{\\theta}{\\frac{\\pi}{2}} \\times \\frac{1}{4} \\times$বৃত্তের ক্ষেত্রফল\n$= \\frac{\\theta}{2\\pi} \\times \\pi r^{2} = \\frac{r^{2}\\theta}{2}$\n∴বৃত্তকলা $AOB$ এর ক্ষেত্রফল $= \\frac{r^{2}\\theta}{2}$ (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0039-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "লেখচিত্রের সাহায্যে $f(x) = 0,\\ 0 \\leq \\theta \\leq \\frac{\\pi}{2}$ এর সমাধান কর।",
+     "modelAnswer": "$f(x) = 0$ বা, $\\sin\\theta - \\cos\\theta = 0,\\ 0 \\leq \\theta \\leq \\frac{\\pi}{2}$ ব্যবধিতে\nপ্রদত্ত সমীকরণের সমাধান নির্ণয়ের জন্য\n$y = \\sin\\theta\\ldots\\ldots\\ldots\\ldots..(1)$\nএবং $y = \\cos\\theta\\ldots\\ldots\\ldots(2)$\nসমীকরণদ্বয়ের লেখচিত্র অঙ্কন করে তাদের ছেদবিন্দু নির্ণয় করতে হবে।প্রদত্ত সীমার মধ্যে $\\theta$-এর মান ও প্রতিষঙ্গি $y$ এর মানের ছক নিুরূপ :\n$y = \\sin\\theta$ হতে,\n$y = \\cos x$ হতে\n$XOX^{'}$ কে $x$ অক্ষ ও $YOY'$ কে $y$ অক্ষ ধরে $x$ অক্ষ বরাবর $1$ বর্গ $= 3{^\\circ} = \\frac{\\pi}{60}$ রেডিয়ান এবং $y$ অক্ষ বরাবর $10$ বর্গ $= 1$ একক স্কেল নির্বাচন করি।\nউপরের ছক দুইটির প্রত্যেকটি হতে পৃথকভাবে প্রতিটি $x$ এর মানকে ভুজ ও প্রতিষঙ্গি $y$ এর মানকে কোটি ধরে একই গ্রাফে একই স্কেলে, একই মূলবিন্দু সাপেক্ষে $y = \\sin x$ এবং $y = \\cos x$ সমীকরণদ্বয়ের লেখচিত্র যথাক্রমে $OM$ এবং $BN$ অঙ্কন করি।\n[[img:data/media/hsc-hm1/ch06-image67.png]]\nলেখচিত্রদ্বয় $P$ বিন্দুতে ছেদ করে। উক্ত বিন্দুতে $\\theta$ এর মান $\\frac{\\pi}{4}$.\nনির্ণেয় সমাধান : $\\theta = \\frac{\\pi}{4}$ রেডিয়ান।",
+     "answerTables": [
+      {
+       "head": [
+        "$x$(রেডিয়ানে)",
+        "$0$",
+        "$\\frac{\\pi}{12}$",
+        "$\\frac{\\pi}{6}$",
+        "$\\frac{\\pi}{4}$",
+        "$\\frac{\\pi}{3}$",
+        "$\\frac{5\\pi}{12}$",
+        "$\\frac{\\pi}{2}$"
+       ],
+       "rows": [
+        [
+         "$y = \\sin x$ (সংখ্যায়)",
+         "$0$",
+         "$0.26$",
+         "$0.5$",
+         "$0.71$",
+         "$0.87$",
+         "$0.97$",
+         "$1$"
+        ]
+       ]
+      },
+      {
+       "head": [
+        "$x$(রেডিয়ানে)",
+        "$0$",
+        "$\\frac{\\pi}{12}$",
+        "$\\frac{\\pi}{6}$",
+        "$\\frac{\\pi}{4}$",
+        "$\\frac{\\pi}{3}$",
+        "$\\frac{5\\pi}{12}$",
+        "$\\frac{\\pi}{2}$"
+       ],
+       "rows": [
+        [
+         "$y = \\cos x$ (সংখ্যায়)",
+         "$1$",
+         "$0.97$",
+         "$0.87$",
+         "$0.71$",
+         "$0.5$",
+         "$0.26$",
+         "$0$"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "hsc-hm1-06-cq-0039-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\theta = 60{^\\circ},\\ r = 5cm$ হলে, $ABP$ ক্ষেত্রের ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "এখানে, $\\theta = 60{^\\circ} = \\frac{\\pi}{4}\\ ,\\ r = OB = 5$ সে.মি\n$\\therefore cos\\theta = \\frac{OP}{OB}$বা, $cos60^{\\circ} = \\frac{OP}{s5}$\nবা, $\\frac{1}{2} = \\frac{OP}{5}$\n${\\therefore OP = \\frac{5}{2}}{sin\\theta = \\frac{BP}{OB} }$বা, $sin60^{\\circ} = \\frac{BP}{5}$\nবা, $\\frac{\\sqrt{3}}{2} = \\frac{BP}{5}$\n$\\therefore BP = \\frac{5\\sqrt{3}}{2}$\nএখন, বৃত্তাংশ $s = r\\theta = 5 \\times \\frac{\\pi}{3} = \\frac{5\\pi}{3}$ সে.মি\nএখন, $ABP$ ক্ষেত্রের ক্ষেত্রফল = বৃত্তকলা $AOB$ এর ক্ষেত্রফল$-$ত্রিভুজ $OBP$ এর ক্ষেত্রফল$= \\frac{r^{2}\\theta}{2} - \\frac{1}{2}(OP \\times BP)$\n$= \\frac{1}{2} \\times 5^{2} \\times \\frac{\\pi}{3} - \\frac{1}{2}\\left( \\frac{5}{2} \\times \\frac{5\\sqrt{3}}{2} \\right)$\n$= \\left( \\frac{25\\pi}{6} - \\frac{25\\sqrt{3}}{8} \\right)$বর্গ সে. মি\n$= \\frac{25(4\\pi - 3\\sqrt{3})}{24}$ বর্গ সে.মি\nনির্ণেয় ক্ষেত্রফল $\\frac{25(4\\pi - 3\\sqrt{3})}{24}$ বর্গ সে.মি"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0040",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-hm1/ch06-image68.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0040-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "বৃত্তাংশ $ADC$ এর দৈর্ঘ্য নির্ণয় কর।",
+     "modelAnswer": "এখানে, $ADC$ একটি বৃত্তাংশ\n$\\therefore AB = BC = 5\\ m$\n$\\therefore$ বৃত্তাংশ $ADC$ এর দৈর্ঘ্য $= AB \\times \\angle ABC = \\left( 5 \\times \\frac{\\pi}{2} \\right)$মিটার\n$\\lbrack\\therefore ABC = \\frac{\\pi}{2}\\ \\rbrack$\n$= \\frac{5\\pi}{2}$ মিটার\nনির্ণেয় বৃত্তাংশের দৈর্ঘ্য $\\frac{5\\pi}{2}$ মিটার।"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0040-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$ABCD$ সম্পূর্ণ ক্ষেত্রের ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "এখানে, $AB = BC = 5$ মিটার\n$\\therefore AC = \\sqrt{{AB}^{2} + {BC}^{2}}$\n$= \\sqrt{5^{2} + 5^{2}} = 5\\sqrt{2}$ মিটার\n∴$ABC$ অর্ধবৃত্তের ব্যাসার্ধ $\\frac{5\\sqrt{2}}{2}$ মিটার\nএখন, $ABCD$ সম্পূর্ণ ক্ষেত্রের ক্ষেত্রফল$= ABC$ অর্ধবৃত্তের ক্ষেত্রফল + ($ABC$ বৃত্তকলার ক্ষেত্রফল$- ABC$ ত্রিভুজের ক্ষেত্রফল)\n${= \\frac{1}{2}\\pi \\times \\left( \\frac{5\\sqrt{2}}{2} \\right)^{2} + \\left( \\frac{1}{2} \\times 5^{2} \\times \\frac{\\pi}{2} - \\frac{1}{2} \\times 5 \\times 5 \\right) }{= \\frac{1}{2}\\pi \\times \\frac{25}{2} + \\left( \\frac{25\\pi}{4} - \\frac{25}{2} \\right) }{= \\frac{25\\pi + 25\\pi - 50}{4} }{= \\frac{50\\pi - 50}{4} }{= \\frac{25\\pi - 25}{2}}$\n∴$ABCD$ ক্ষেত্রের ক্ষেত্রফল $\\frac{25\\pi - 25}{2}$ বর্গমিটার"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0040-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "চিত্র-২ অনুযায়ী, $\\frac{PM}{OP}$ দ্বারা যে ত্রিকোণমিতিক অনুপাত প্রকাশ করে তার লেখচিত্র অঙ্কন কর।",
+     "modelAnswer": "চিত্র-২ অনুযায়ী $\\frac{PM}{OP}$ দ্বারা (লম্ব/অতিভুজ)=$\\sin\\theta$ প্রকাশ করে। তাহলে $\\sin\\theta$ এর লেখচিত্র অঙ্কন করতে হবে।\nছক কাগজে পরস্পরচ্ছেদী লম্বভাবে দণ্ডায়মান $XOX^{'}$ কে $x$ অক্ষ ও $YOY'$ কে $y$ অক্ষ ধরি। $0{^\\circ}$ থেকে আরম্ভ করে প্রতি $10{^\\circ}$ অন্–র $x$ এর কতগুলি যোগবোধক ও বিয়োগবোধক মান ধরি। $x$ এর প্রত্যেক মানের জন্য $y$ এর অনুষঙ্গিক মান নির্ণয় করি। $x$ ও $y$ মানগুলি ছক আকারে নিুরূপে প্রকাশ করি :\n[[img:data/media/hsc-hm1/ch06-image69.png]]\nমনে করি,ছক কাগজে $x$-অক্ষ বরাবর ছোট বর্গক্ষেত্রের এক বাহু সমান $10{^\\circ}$ এবং $y$-অক্ষ বরাবর ছোট বর্গক্ষেত্রের একবাহু সমান $0.1$ বা $10$ বাহু সমান একক দৈর্ঘ্য ধরে স্কেল নির্বাচন করা হলো। $x$-এর মানকে ভুজ ও $y$-এর মানকে কোটি ধরে বিন্দুগুলির অবস্থান নির্দেশ করার পর তাদেরকে পেন্সিল দিয়ে সংযুক্ত করলে নির্ণেয় লেখচিত্র পাওয়া যাবে। বিন্দুগুলির স্থানাঙ্ক যথাক্রমে $(10{^\\circ},0.17);(20{^\\circ},0.34)$ ইত্যাদি ধরা হয়েছে।\n[[img:data/media/hsc-hm1/ch06-image70.png]]"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-06-cq-0041",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিচের চিত্রে, $O$ কেন্দ্রবিশিষ্ট $R$ সে.মি ব্যাসার্ধের $OAB$ বৃত্তকলাটি কেন্দ্রে $2\\theta\\ rad$ কোণ উৎপন্ন করেছে। একটি বৃত্ত যার কেন্দ্র $C$ ও ব্যাসার্ধ $r$ সে.মি , $AB$ চাপকে $T$ বিন্দুতে এবং $OA$ ও $OB$ কে যথাক্রমে $D$ ও $E$ বিন্দুতে স্পর্শ করে।",
+    "images": [
+     "data/media/hsc-hm1/ch06-image71.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-06-cq-0041-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$OC$-এর দৈর্ঘ্য $R$ ও $r$ এর মাধ্যমে প্রকাশ কর।",
+     "modelAnswer": "চিত্র থেকে পাই, এখানে,\n$OT = OC + CT$ $OT =$বৃত্তকলার ব্যাসার্ধ$= R$\nবা, $R = OC + r$ $CT =$বৃত্তের ব্যাসার্ধ $= r$\nবা, $OC = R - r$\nঅতএব, $OC = (R - r)$ সে.মি।"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0041-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $R\\sin\\theta = r(1 + \\sin\\theta)$।",
+     "modelAnswer": "উদ্দীপক হতে পাই, $\\angle AOB = 2\\theta$\n$\\therefore\\ \\angle COE = \\theta$\nএখন, $COE$ সমকোণী ত্রিভুজ হতে পাই\n$sin\\theta = \\frac{CE}{OC} = \\frac{r}{R - r}$\nএখন, $Rsin\\theta = R \\cdot \\frac{r}{R - r} = \\frac{Rr}{R - r}$\nআবার, $r(1 + sin\\theta) = r\\left( 1 + \\frac{r}{R - r} \\right)$\n$= r\\left( \\frac{R - r + r}{R - r} \\right) = r \\cdot \\frac{R}{R - r} = \\frac{Rr}{R - r}$\nঅতএব, $R\\sin\\theta = r(1 + \\sin\\theta)$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm1-06-cq-0041-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "যদি $\\sin\\theta = \\frac{3}{4}$ এবং $OAB$ বৃত্তকলাটির পরিসীমা $21$ সে.মি হয় তাহলে $r$ এর মান $(2$ দশমিক স্থান পর্যন্–) কত ?",
+     "modelAnswer": "(খ) হতে পাই, $\\frac{R\\sin\\theta}{1 + \\sin\\theta}\\ldots\\ldots\\ldots.(1)$\n$OAB$ বৃত্তকলার পরিসীমা\n$= 2R + R.2\\theta\\ \\ \\lbrack\\because AB = s = R.2\\theta\\rbrack$\n$= 2R + 2R\\theta$\nপ্র্লমতে, $2R + 2R\\theta = 21$\nবা, $2R + 2R\\theta\\sin^{- 1}\\frac{3}{4} = 21\\ \\ \\lbrack\\because\\sin\\theta = \\frac{3}{4}\\rbrack$\nবা, $2R + 2R \\times 0.85 = 21$\nবা, $3.7R = 21$\nবা, $R = \\frac{21}{3.7} = 5.676\\ldots\\ldots\\ldots\\ldots(2)$\n$(1)$ও $(2)$ হতে পাই,\n$r = \\frac{5.676 \\times \\frac{3}{4}}{1 + \\frac{3}{4}}$\n$= \\frac{4.257}{1.75} = 2.43$ সে.মি (প্রায়)\n$\\therefore r$ এর মান $2.43$ সে.মি (প্রায়)"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  }
+ ]
+}

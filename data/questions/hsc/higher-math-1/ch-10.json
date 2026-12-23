@@ -1,0 +1,2226 @@
+{
+ "chapter": "ch-10",
+ "questions": [
+  {
+   "id": "hsc-hm1-10-cq-0001",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{= cos\\ x,\\ g}\\left( \\mathbf{x,y} \\right)\\mathbf{= 9}\\mathbf{x}^{\\mathbf{2}}\\mathbf{+ 25}\\mathbf{y}^{\\mathbf{2}}\\mathbf{.}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-10-cq-0001-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সমাকলন কর : $\\int\\frac{dx}{4f\\left( \\cos^{- 1}x^{2} \\right) + 9}$",
+     "modelAnswer": "দেওয়া আছে, $f(x) = cos\\ x$\nপ্রদত্ত রাশি $= \\int\\frac{dx}{4f\\left( \\cos^{- 1}x^{2} \\right) + 9} = \\int\\frac{dx}{4\\cos\\left( \\cos^{- 1}x^{2} \\right) + 9}$\n$= \\int\\frac{dx}{4x^{2} + 9} = \\int\\frac{1}{4\\left( x^{2} + \\frac{9}{4} \\right)}dx$\n${= \\frac{1}{4}\\int\\frac{1}{x^{2} + \\left( \\frac{3}{2} \\right)^{2}}dx}{= \\frac{1}{4} \\cdot \\frac{1}{3}\\tan^{- 1}\\frac{2x}{3} + c = \\frac{2}{12}\\tan^{- 1}\\frac{2x}{3} + c}$\n$= \\frac{1}{6}\\tan^{- 1}\\frac{2x}{3} + c$\nনির্ণেয় সমাকলিত ফল $\\frac{1}{6}\\tan^{- 1}\\frac{2x}{3} + c$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0001-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\int_{1}^{3}\\,\\frac{1}{x}\\sqrt{1 - \\{ f(lnx)\\}^{2}}dx$ এর মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = cos\\ x$\nপ্রদত্ত রাশি $= \\int_{1}^{3}\\,\\frac{1}{x}\\sqrt{1 - \\{ f(lnx)\\}^{2}}dx$\n$= \\int_{1}^{3}\\,\\frac{1}{x}\\sqrt{1 - \\{ cos(lnx)\\}^{2}}dx$ $= \\int_{0}^{ln3}\\,\\sqrt{1 - (cosy)^{2}}dy$ ধরি, $\\ln x = y$\n$= \\int_{0}^{ln3}\\,\\sqrt{1 - \\cos^{2}y}dy$ $\\frac{1}{x}dx = dy$\n$= \\int_{0}^{ln3}\\, \\cdot \\sqrt{\\sin^{2}y}dy$\n$= \\int_{0}^{\\ln 3}\\,\\sin ydy$\n$= \\lbrack - \\cos y\\rbrack_{0}^{\\ln 3}$\n$= - \\left\\lbrack \\cos\\left( \\ln 3 \\right) - \\cos 0 \\right\\rbrack$\n$= - \\cos(\\ln 3) + 1 = 1 - \\cos(\\ln 3)$\nনির্ণেয় মান : $1 - \\cos\\left( \\ln 3 \\right).$",
+     "answerTables": [
+      {
+       "head": [
+        "$x$",
+        "$1$",
+        "$3$"
+       ],
+       "rows": [
+        [
+         "$y$",
+         "$0$",
+         "$\\ln 3$"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "hsc-hm1-10-cq-0001-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$g(x,y) = 225$ উপবৃত্ত দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $g(x,y) = 9x^{2} + 25y^{2}$\nআবার, $g(x,y) = 225$\nবা, $9x^{2} + 25y^{2} = 225$\nবা, $25y^{2} = 225 - 9x^{2}$ [[img:data/media/hsc-hm1/ch10-image1.png]]\nবা, $25y^{2} = 9\\left( 25 - x^{2} \\right)$\nবা, $y^{2} = \\frac{9}{25}\\left( 25 - x^{2} \\right)$\nবা, $y = \\frac{3}{5}\\sqrt{25 - x^{2}}$\nউপবৃত্তটি দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল\n$= 4\\int_{0}^{5}\\, ydx = 4\\int_{0}^{5}\\,\\frac{3}{5}\\sqrt{25 - x^{2}}dx$ ধরি, $x = 5\\sin\\theta$\n$= \\frac{12}{5}\\int_{0}^{5}\\,\\sqrt{25 - x^{2}}dx$ $dx = 5\\cos\\theta d\\theta$\n$= \\frac{12}{5}\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{25 - 25\\sin^{2}\\theta}.5cos\\theta d\\theta$\n${= 12\\int_{0}^{\\frac{\\pi}{2}}\\, 5\\sqrt{1 - \\sin^{2}\\theta} \\cdot \\cos{\\theta d\\theta} }{= 60\\int_{0}^{\\frac{\\pi}{2}}\\,\\cos^{2}\\theta d\\theta = 30\\int_{0}^{\\frac{\\pi}{2}}\\,(1 + cos2\\theta)d\\theta}{= 30\\left\\lbrack \\theta + \\frac{sin2\\theta}{2} \\right\\rbrack_{0}^{\\frac{\\pi}{2}}}$\n$= 30\\left\\lbrack \\left( \\frac{\\pi}{2} + \\frac{sin\\pi}{2} \\right) - (0 + 0) \\right\\rbrack = 15\\pi$বর্গ একক\nনির্ণেয় উপবৃত্ত দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল $15\\pi$বর্গ একক.",
+     "answerTables": [
+      {
+       "head": [
+        "x",
+        "0",
+        "5"
+       ],
+       "rows": [
+        [
+         "$\\theta$",
+         "0",
+         "$\\frac{\\pi}{2}$"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "source": "ঢাকা বোর্ড ২০১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-cq-0002",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{\\ f}\\left( \\mathbf{x} \\right)\\mathbf{=}\\frac{\\mathbf{1}}{\\mathbf{x}^{\\mathbf{2}}\\mathbf{(x - 1)}}$একটি পরাবৃত্তের সমীকরণ $\\mathbf{y}^{\\mathbf{2}}\\mathbf{= 6}\\mathbf{x}$ ও একটি সরলরেখার সমীকরণ $\\mathbf{y = x}$.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-10-cq-0002-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\int xlnx^{2}dx$ নির্ণয় কর।",
+     "modelAnswer": "$\\int xlnx^{2}dx$\n${= lnx^{2}\\int xdx - \\int\\left\\{ \\frac{d}{dx}lnx^{2}\\int xdx \\right\\} dx}{= \\frac{x^{2}}{2}\\ln x^{2} - \\int\\frac{1}{x^{2}} \\cdot 2x \\cdot \\frac{x^{2}}{2}dx = \\frac{x^{2}}{2}lnx^{2} - \\int xdx }{= \\frac{x^{2}}{2}lnx^{2} - \\frac{x^{2}}{2} + c = \\frac{x^{2}}{2}\\left( lnx^{2} - 1 \\right) + c}$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0002-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\int f(x)dx$ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = \\frac{1}{x^{2}(x - 1)}$\nপ্রদত্ত রাশি $= \\int f(x)dx$\n${= \\int\\frac{1}{x^{2}(x - 1)}dx = \\int\\frac{1}{x}\\left\\{ \\frac{1}{x(x - 1)} \\right\\} dx }{= \\int\\frac{1}{x}\\left\\{ \\frac{1}{(x - 1)} + \\frac{1}{x( - 1)} \\right\\} dx }{= \\int\\frac{1}{x}\\left\\{ \\frac{1}{x - 1} - \\frac{1}{x} \\right\\} dx = \\int\\frac{1}{x(x - 1)}dx - \\int\\frac{1}{x^{2}}dx }{= \\int\\left( \\frac{1}{x - 1} - \\frac{1}{x} \\right)dx - \\int x^{- 2}dx }{= ln|x - 1| - ln|x| - \\frac{x^{- 2 + 1}}{- 2 + 1} + c }{= ln|x - 1| - ln|x| + \\frac{1}{x} + c}$\nনির্ণেয় যোজিত ফল $ln|x - 1| - ln|x| + \\frac{1}{x} + c$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0002-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের পরাবৃত্ত ও সরলরেখা দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $y^{2} = 6x\\ldots\\ldots..(1)$\nএবং $y = x\\ldots\\ldots\\ldots(2)$\n$(1)$নং এ $y = x$বসিয়ে\n$x^{2} = 6x$বা ,$x^{2} - 6x = 0$\nবা ,$x(x - 6) = 0$\n$\\therefore\\ x = 0,x = 6$\nএখানে, ${y_{1}}^{2} = 6x$ এবং $y_{2} = x$\nবা, $y_{1} = \\pm \\sqrt{6x}$ এবং $x$অক্ষের\nউপরে$y_{1}$ধনাতক।\nআবদ্ধ ক্ষেত্রের ক্ষেত্রফল\n${= \\int_{0}^{6}\\,\\left( y_{1} - y_{2} \\right)dx = \\int_{0}^{6}\\,(\\sqrt{6}x - x)dx }{= \\int_{0}^{6}\\,(\\sqrt{6} \\cdot \\sqrt{x} - x)dx = \\int_{0}^{6}\\,\\left( \\sqrt{6} \\cdot x^{\\frac{1}{2}} - x \\right)dx }{= \\left\\lbrack \\sqrt{6} \\cdot \\frac{x^{\\frac{3}{2}}}{\\frac{3}{2}} - \\frac{x^{2}}{2} \\right\\rbrack_{0}^{6} = \\left( \\frac{2\\sqrt{6}}{3} \\cdot 6^{\\frac{3}{2}} - \\frac{36}{2} \\right) - 0 }$ $= \\frac{2\\sqrt{6}}{2} \\cdot 6\\sqrt{6} - 18 = 24 - 18 = 6$বর্গ একক\nইা নির্ণেয় আবদ্ধ ক্ষেত্রের ক্ষেত্রফল $6$বর্গ একক।"
+    }
+   ],
+   "source": "রাজশাহী বোর্ড ২০১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-cq-0003",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{x}^{\\mathbf{2}}\\mathbf{+}\\mathbf{y}^{\\mathbf{2}}\\mathbf{= 36\\ldots\\ldots.(i)}$\n$\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{= y - 1}\\mathbf{,\\ g}\\left( \\mathbf{y} \\right)\\mathbf{=}\\mathbf{y}^{\\mathbf{2}}\\mathbf{+ 4\\ldots\\ldots}\\left( \\mathbf{ii} \\right)\\mathbf{\\ }$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-10-cq-0003-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\int\\frac{1}{1 + cos4x}dx$ নির্ণয় কর।",
+     "modelAnswer": "$\\int\\frac{1}{1 + cos4x}dx = \\int\\frac{1}{2\\cos^{2}2x}dx$\n$= \\frac{1}{2}\\int\\sec^{2}2xdx = \\frac{1}{2}\\frac{tan2x}{2} + c = \\frac{1}{4}tan2x + c$\nনির্ণেয় যোজিত ফল : $\\frac{1}{4}tan2x + c$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0003-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\mathbf{(i)}$এ বর্ণিত বৃত্তের $x$ অক্ষের উপরের অংশের ক্ষেত্রফল সমাকলন পদ্ধতিতে নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $x^{2} + y^{2} = 36\\ldots\\ldots.(i)$\nবা, $y^{2} = 36 - x^{2}$\nবা, $y = \\sqrt{36 - x^{2}}$\n[[img:data/media/hsc-hm1/ch10-image3.png]]\nআবদ্ধ ক্ষেত্রের ক্ষেত্রফল $= \\int_{0}^{6}ydx$\n$= \\int_{0}^{6}\\sqrt{36 - x^{2}}dx$\n$= 2\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{36 - 36\\sin^{2}\\theta} \\cdot 6cos\\theta d\\theta$\n$= 2\\int_{0}^{\\frac{\\pi}{2}}\\, 6 \\cdot 6\\sqrt{1 - \\sin^{2}\\theta} \\cdot cos\\theta d\\theta$\n$= 2\\int_{0}^{\\frac{\\pi}{2}}\\, 6 \\cdot 6\\sqrt{1 - \\sin^{2}\\theta} \\cdot cos\\theta d\\theta$\n$36\\left\\lbrack \\theta + \\frac{sin2\\theta}{2} \\right\\rbrack_{0}^{\\frac{\\pi}{2}} = 36\\lbrack\\theta + sin\\theta \\cdot cos\\theta\\rbrack_{0}^{\\frac{\\pi}{2}}$\n$36\\left\\lbrack \\left( \\frac{\\pi}{2} + 0 \\right) - (0 + 0) \\right\\rbrack = 18\\pi$ বর্গ একক\nনির্ণেয় $x$ অক্ষের উপরের অংশের ক্ষেত্রফল $18\\pi$ বর্গ একক।"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0003-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\int\\frac{f(y) + 1}{f(y)g(y)}dy$ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে,\n$f(x) = y - 1$ এবং $g(y) = y^{2} + 4$\nপ্রদত্ত রাশি $= \\int\\frac{f(y) + 1}{f(y)g(y)}dy = \\int\\frac{y - 1 + 1}{(y - 1)\\left( y^{2} + 4 \\right)}dy$\n$= \\int\\frac{y}{(y - 1)\\left( y^{2} + 4 \\right)}dy = \\int\\frac{(y - 1) + 1}{(y - 1)\\left( y^{2} + 4 \\right)}dy$\n$= \\int\\frac{1}{y^{2} + 4}dy + \\int\\frac{1}{(y - 1)\\left( y^{2} + 4 \\right)}dy$\n$= \\frac{1}{2}\\tan^{- 1}\\frac{y}{2} + \\frac{1}{5}\\int\\left\\{ \\frac{1}{y - 1} - \\frac{y + 1}{y^{2} + 4} \\right\\} dy$\n$= \\frac{1}{2}\\tan^{- 1}\\frac{y}{2} + \\frac{1}{5}ln|y - 1| - \\frac{1}{5}\\int\\left( \\frac{y}{y^{2} + 4} + \\frac{1}{y^{2} + 4} \\right)dy$\n$= \\frac{1}{2}\\tan^{- 1}\\frac{y}{2} + \\frac{1}{5}ln|y - 1| - \\frac{1}{2.5}ln\\left| y^{2} + 4 \\right| - \\frac{1}{5.2}\\tan^{- 1}\\frac{y}{2} + c$\n$= \\frac{1}{2}\\tan^{- 1}\\frac{y}{2} + \\frac{1}{5}ln|y - 1| - \\frac{1}{10}ln\\left| y^{2} + 4 \\right| - \\frac{1}{10}\\tan^{- 1}\\frac{y}{2} + c$\n$= \\left( \\frac{1}{2} - \\frac{1}{10} \\right)\\tan^{- 1}\\frac{y}{2} + \\frac{1}{5}ln|y - 1| - \\frac{1}{10}ln\\left| y^{2} + 4 \\right| + c$\n$= \\frac{2}{5}\\tan^{- 1}\\frac{y}{2} + \\frac{1}{5}ln|y - 1| - \\frac{1}{10}ln\\left| y^{2} + 4 \\right| + c$\nআসদ নির্ণেয় যোজিত ফল\n$\\frac{2}{5}\\tan^{- 1}\\frac{y}{2} + \\frac{1}{5}ln|y - 1| - \\frac{1}{10}ln\\left| y^{2} + 4 \\right| + c$"
+    }
+   ],
+   "source": "যশোর বোর্ড ২০১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-cq-0004",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১: $\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{= x + 1,\\ g}\\left( \\mathbf{x} \\right)\\mathbf{= x - 1,\\ h}\\left( \\mathbf{x} \\right)\\mathbf{=}\\mathbf{x}^{\\mathbf{2}}\\mathbf{+ 9}$\nদৃশ্যকল্প-২: $\\mathbf{y =}\\mathbf{co}\\mathbf{s\\ x}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-10-cq-0004-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\int_{1}^{2}\\, x^{3}e^{x^{4}}dx$ এর মান নির্ণয় কর।",
+     "modelAnswer": "$\\int_{1}^{2}\\, x^{3}e^{x^{4}}dx$ ধরি, $x^{4} = y$\n$= \\frac{1}{4}\\int_{1}^{2}\\, 4x^{3}e^{x^{4}}dx$ $4x^{3}dx = dy$\n$= \\frac{1}{4}\\int_{1}^{16}\\, e^{y}dy$\n$\\frac{1}{4}\\left\\lbrack e^{y} \\right\\rbrack_{1}^{16} = \\frac{1}{4}\\left( e^{16} - e \\right)$\nনির্ণেয় যোজিত ফল $\\frac{1}{4}\\left( e^{16} - e \\right)$",
+     "answerTables": [
+      {
+       "head": [
+        "x",
+        "$1$",
+        "$2$"
+       ],
+       "rows": [
+        [
+         "$y$",
+         "$1$",
+         "$16$"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "hsc-hm1-10-cq-0004-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\int\\left\\{ \\frac{f(x)}{g(x)h(x)} + \\sqrt[3]{x} \\right\\} dx$ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $(x) = x + 1,\\ g(x) = x - 1$ এবং $h(x) = x^{2} + 9$\nপ্রদত্ত রাশি $= \\int\\left\\{ \\frac{f(x)}{g(x)h(x)} + \\sqrt[3]{x} \\right\\}$\n${= \\int\\left\\{ \\frac{x + 1}{(x - 1)\\left( x^{2} + 9 \\right)} + \\sqrt[3]{x} \\right\\} dx }{= \\int\\frac{(x - 1) + 2}{(x - 1)\\left( x^{2} + 9 \\right)}dx + \\int x^{\\frac{1}{3}}dx }{= \\int\\frac{1}{x^{2} + 9}dx + 2\\int\\frac{1}{(x - 1)\\left( x^{2} + 9 \\right)}dx + \\frac{x^{\\frac{1}{3} + 1}}{\\frac{1}{3} + 1} }{= \\frac{1}{3}\\tan^{- 1}\\frac{x}{3} + 2\\frac{1}{10}\\int\\left\\{ \\frac{1}{x - 1} - \\frac{x + 1}{x^{2} + 9} \\right\\} dx + \\frac{3}{4}x^{\\frac{4}{3}} }{= \\frac{1}{3}\\tan^{- 1}\\frac{x}{3} + \\frac{1}{5}ln|x - 1| - \\frac{1}{5}\\int\\left( \\frac{x}{x^{2} + 9} + \\frac{1}{x^{2} + 9} \\right)dx + \\frac{3}{4}x^{\\frac{4}{3}} }{= \\frac{1}{3}\\tan^{- 1}\\frac{x}{3} + \\frac{1}{5}ln|x - 1| - \\frac{1}{5.2}ln\\left| x^{2} + 9 \\right| - \\frac{1}{5.3}\\tan^{- 1}\\frac{x}{3} + \\frac{3}{4}x^{\\frac{4}{3}} + c }{= \\frac{4}{15}\\tan^{- 1}\\frac{x}{3} + \\frac{1}{5}ln|x - 1| - \\frac{1}{10}ln\\left| x^{2} + 9 \\right| + \\frac{3}{4}x^{\\frac{4}{3}} + c}$\nনির্ণেয় যোজিত ফল\n$\\frac{4}{15}\\tan^{- 1}\\frac{x}{3} + \\frac{1}{5}\\ln|x - 1| - \\frac{1}{10}\\ln\\left| x^{2} + 9 \\right| + \\frac{3}{4}x^{\\frac{4}{3}} + c$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0004-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-২ এ উল্লেখিত ফাংশনটি দ্বারা $x$অক্ষের সাথে আবদ্ধ একটি চাপের ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $y = cos\\ x$\nএকটি চাপ দ্বারা $x$অক্ষের সাথে আবদ্ধ অংশের ক্ষেত্রফল\n$= 2\\int_{0}^{\\frac{\\pi}{2}}\\, ydx = 2\\int_{0}^{\\frac{\\pi}{2}}\\, cosxdx$ $= 2 \\cdot \\lbrack sinx\\rbrack_{0}^{\\frac{\\pi}{2}}$\n${= 2\\left\\lbrack sin\\frac{\\pi}{2} - sin0 \\right\\rbrack }{= 2(1 - 0)}$\n$= 2$ বর্গ একক\nনির্ণেয় আবদ্ধ চাপের ক্ষেত্রফল$2$ বর্গ একক"
+    }
+   ],
+   "source": "কুমিল্লা বোর্ড ২০১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-cq-0005",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{= x\\ldots\\ldots.}\\left( \\mathbf{i} \\right)$\n$\\mathbf{g}\\left( \\mathbf{x} \\right)\\mathbf{=}\\mathbf{\\cos}^{\\mathbf{- 1}}\\mathbf{x}^{\\mathbf{2}}\\mathbf{\\ldots\\ldots}\\left( \\mathbf{ii} \\right)$\n$\\mathbf{y}^{\\mathbf{2}}\\mathbf{= 7}\\mathbf{x\\ldots\\ldots\\ldots}\\left( \\mathbf{iii} \\right)$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-10-cq-0005-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\int\\left( \\cot^{2}7x + \\sec^{2}9x \\right)dx$ নির্ণয় কর।",
+     "modelAnswer": "$\\int\\left( \\cot^{2}7x + \\sec^{2}9x \\right)dx$\n$= \\int\\left\\{ \\left( {cosec}^{2}7x - 1 \\right) + \\sec^{2}9x \\right\\} dx$\n$= \\int{cosec}^{2}7xdx + \\int\\sec^{2}9xdx - \\int 1dx$\n$= - \\frac{cot7x}{7} + \\frac{tan9x}{9} - x + c$\n$= \\frac{1}{63}(7tan9x - 9cot7x - 63x) + c$\nআসা নির্ণেয় যোজিত ফল\n$\\frac{1}{63}(7tan9x - 9cot7x - 63x) + c$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0005-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "যোগজ নির্ণয় কর : $\\int f(x)g(x)dx$",
+     "modelAnswer": "দেওয়া আছে, $f(x) = x$ এবং $g(x) = \\cos^{- 1}x^{2}$\n${\\therefore\\int f(x)g(x)dx = \\int x\\cos^{- 1}x^{2}dx }{= \\cos^{- 1}x^{2}\\int xdx - \\int\\left\\{ \\frac{d}{dx}\\left( \\cos^{- 1}x^{2} \\right)\\int xdx \\right\\} dx}{= \\frac{1}{2}x^{2}\\cos^{- 1}x^{2} + \\int\\frac{1}{\\sqrt{1 - x^{4}}} \\times 2x \\times \\frac{x^{2}}{2}dx}$\n$= \\frac{1}{2}x^{2}\\cos^{- 1}x^{2} + \\int\\frac{x^{3}}{\\sqrt{1 - x^{4}}}dx$ধরি, $z = 1 - x^{4}$\n$= \\frac{1}{2}x^{2}\\cos^{- 1}x^{2} - \\frac{1}{4}\\int\\frac{dz}{\\sqrt{z}}$ $dz = - 4x^{3}dx$\n$= \\frac{1}{2}x^{2}\\cos^{- 1}x^{2} - \\frac{1}{4}\\int z^{- \\frac{1}{2}}dz$\n${= \\frac{1}{2}x^{2}\\cos^{- 1}x^{2} - \\frac{1}{4} \\times \\frac{z^{\\frac{1}{2}}}{\\frac{1}{2}} + c}{= \\frac{1}{2}x^{2}\\cos^{- 1}x^{2} - \\frac{1}{2}\\sqrt{1 - x^{4}} + c}{= \\frac{1}{2}\\left( x^{2}\\cos^{- 1}x^{2} - \\sqrt{1 - x^{4}} \\right) + c}$\nনির্ণেয় যোজিত ফল :$\\frac{1}{2}\\left( x^{2}\\cos^{- 1}x^{2} - \\sqrt{1 - x^{4}} \\right) + c$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0005-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\left( \\mathbf{i} \\right)$নং সরলরেখা ও $\\mathbf{(iii)}$বক্ররেখা দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = x\\ldots\\ldots\\ldots(1)$\nএবং $y^{2} = 7x\\ldots\\ldots\\ldots(iii)$\n$(i)$ ও $(iii)$নং হতে পাই,\n$x^{2} = 7x$\nবা, $x(x - 7) = 0$\n$\\therefore x = 0,7$\n$\\therefore x = 0,\\ x = 7$সীমার মধ্যে $(i)$ ও $(iii)$নং দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল\n${= \\int_{0}^{7}\\,\\left( y_{1} - y_{2} \\right)dx = \\int_{0}^{7}\\,(\\sqrt{7x} - x)dx = \\left\\lbrack \\sqrt{7} \\cdot \\frac{x^{\\frac{3}{2}}}{\\frac{3}{2}} - \\frac{x^{2}}{2} \\right\\rbrack_{0}^{7} }{= \\left\\lbrack \\frac{2\\sqrt{7}}{3}x^{\\frac{3}{2}} - \\frac{1}{2}x^{2} \\right\\rbrack_{0}^{7} = \\frac{2\\sqrt{7}}{3}(7)^{\\frac{3}{2}} - \\frac{1}{2}7^{2} - 0 }$ $= \\frac{2\\sqrt{7}}{3} \\times 7\\sqrt{7} - \\frac{49}{2} = \\frac{98}{3} - \\frac{49}{2} = \\frac{49}{6}$বর্গ একক\nনির্ণেয় ক্ষেত্রফল $\\frac{49}{6}$বর্গ একক"
+    }
+   ],
+   "source": "চট্টগ্রাম বোর্ড ২০১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-cq-0006",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{g}\\left( \\mathbf{x} \\right)\\mathbf{=}\\mathbf{si}\\mathbf{n}\\mathbf{x}\\mathbf{,\\ \\ f}\\left( \\mathbf{x,y} \\right)\\mathbf{=}\\mathbf{x}^{\\mathbf{2}}\\mathbf{+}\\mathbf{y}^{\\mathbf{2}}\\mathbf{- 16.}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-10-cq-0006-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\lim_{x \\rightarrow 0}\\,\\frac{e^{g(x)} - 1}{g(x)}$ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $g(x) = sinx$ ${\\lim_{x \\rightarrow 0}\\,\\frac{e^{g(x)} - 1}{g(x)} = \\lim_{x \\rightarrow 0}\\,\\frac{e^{sinx} - 1}{sinx} }{= \\lim_{x \\rightarrow 0}\\,\\frac{\\left( 1 + sinx + \\frac{\\sin^{2}x}{2!} + \\frac{\\sin^{3}x}{3!} + \\ldots\\ldots. \\right) - 1}{sinx} }{= \\lim_{x \\rightarrow 0}\\,\\frac{sinx\\left( 1 + \\frac{sinx}{2!} + \\frac{\\sin^{2}x}{3!} + \\cdots\\ldots. \\right) - 1}{sinx} }{= 1 + \\frac{0}{2!} + \\frac{0}{3!} + \\ldots\\ldots\\ldots - 1 + 0 + 0\\ldots\\ldots\\ldots = 1}$\nনির্ণেয় মান $1$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0006-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\left. \\ \\int_{0}^{\\frac{\\pi}{2}}\\,\\{ g(x)\\}^{5}\\{\\sqrt{1 - \\{ g(x)}\\}^{2} \\right\\}^{4}dx$ এর মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $g(x) = sinx$ ${\\left. \\ \\therefore\\int_{0}^{\\frac{\\pi}{2}}\\,\\{ g(x)\\}^{5}\\{\\sqrt{1 - \\{ g(x)}\\}^{2} \\right\\}^{4}dx}{= \\int_{0}^{\\frac{\\pi}{2}}\\,\\sin^{5}x\\left\\{ \\sqrt{1 - \\sin^{2}x} \\right\\}^{4}dx}$\n${= \\int_{0}^{\\frac{\\pi}{2}}\\,\\sin^{5}x\\left\\{ \\sqrt{\\cos^{2}x} \\right\\}^{4} \\cdot dx}{= \\int_{0}^{\\frac{\\pi}{2}}\\,\\sin^{5}x\\cos^{4}xdx}$\n$= \\int_{0}^{\\frac{\\pi}{2}}\\,\\sin^{4}x\\cos^{4}x \\cdot sinxdx$\n$= \\int_{0}^{\\frac{\\pi}{2}}\\,\\left( 1 - \\cos^{2}x \\right)^{2}\\cos^{4}xsinxdx$\n${= - \\int_{0}^{1}\\,\\left( 1 - z^{2} \\right)^{2}z^{4}dz}{= \\int_{0}^{1}\\,\\left( 1 - z^{2} \\right)^{2}z^{4}dz}{= \\int_{0}^{1}\\,\\left( 1 - 2z^{2} + z^{4} \\right)z^{4}dz}$\n$= \\int_{0}^{1}\\,\\left( z^{4} - 2z^{6} + z^{8} \\right)dz$\n$= \\left\\lbrack \\frac{z}{5} \\right\\rbrack_{0}^{1} - 2\\left\\lbrack \\frac{z}{7} \\right\\rbrack_{0}^{7} + \\left\\lbrack \\frac{z}{9} \\right\\rbrack_{0}^{9}$\n$= \\frac{1}{5} - 2 \\times \\frac{1}{7} + \\frac{1}{9} = \\frac{8}{315}$\nনির্ণেয় মান $\\frac{8}{315}$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0006-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f(x,y) = 0$ বক্ররেখা এবং $x = 2$ সরলরেখা দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $f(x,y) = x^{2} + y^{2} - 16$\nআবার, $f(x,y) = 0$\nবা, $x^{2} + y^{2} - 16 = 0$\nবা, $x^{2} + y^{2} = 16$\nবা, $x^{2} + y^{2} = 4^{2}$ যা বৃত্তের সমীকরণ এবং এর ব্যাসার্ধ $4$একক\nসরলরেখার সমীকরণ, $x = 2$\nঅর্থাৎ $x = 2,\\ x = 4,\\ x$অক্ষ এবং\n$y = \\sqrt{16 - x^{2}}$ দ্বারা আবদ্ধ ক্ষুদ্রতর অংশের ক্ষেত্রফল\n$= 2\\int_{2}^{4}\\, ydx = 2\\int_{2}^{4}\\,\\sqrt{16 - x^{2}}dx$\n$= 2\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{2}}\\,\\sqrt{16 - 16\\sin^{2}\\theta} \\cdot 4\\cos\\theta d\\theta$\n$= 2\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{2}}\\, 4\\sqrt{1 - \\sin^{2}\\theta}:4cos\\theta d\\theta$\n$= 32\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{2}}\\,\\cos\\theta \\cdot cos\\theta d\\theta$[[img:data/media/hsc-hm1/ch10-image5.png]]\n$= 32\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{2}}\\,\\cos^{2}\\theta d\\theta$\n$= 16\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{2}}\\, 2\\cos^{2}\\theta d\\theta$\n$= 16\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{2}}\\,(1 + cos2\\theta)d\\theta$\n$= 16\\left\\lbrack \\theta + \\frac{sin2\\theta}{2} \\right\\rbrack_{\\frac{\\pi}{6}}^{\\pi}$\n=$16\\left\\lbrack \\frac{\\pi}{2} - \\frac{\\pi}{6} \\right\\rbrack + 8\\left( 0 - \\frac{\\sqrt{3}}{2} \\right)$\n$= 16 \\times \\frac{\\pi}{3} - 4\\sqrt{3} = \\frac{4}{3}(4\\pi - 3\\sqrt{3})$বর্গ একক\nআবার, $x = 2\\ y = \\sqrt{16 - x^{2}}$দ্বারা আবদ্ধ বৃহত্তর অংশের ক্ষেত্রফল\n$= \\left\\lbrack \\pi \\times 4^{2} - \\left\\{ \\frac{4}{3}(4\\pi - 3\\sqrt{3}) \\right\\} \\right\\rbrack$ বর্গ একক\n$= \\left( 16\\pi - \\frac{16\\pi}{3} + 4\\sqrt{3} \\right)$ বর্গ একক\n$= \\frac{32\\pi}{3} + 4\\sqrt{3}$ বর্গ একক\nডনয়া নির্ণেয় ক্ষুদ্রতর অংশের ক্ষেত্রফল $\\frac{4}{3}(4\\pi - 3\\sqrt{3})$বর্গ একক এবং বৃহত্তর অংশের ক্ষেত্রফল $\\frac{32\\pi}{3} + 4\\sqrt{3}$ বর্গ একক।"
+    }
+   ],
+   "source": "সিলেট বোর্ড ২০১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-cq-0007",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{y = 2}\\mathbf{x\\ldots\\ldots}\\left( \\mathbf{1} \\right)\\mathbf{,\\ }\\mathbf{x}^{\\mathbf{2}}\\mathbf{+}\\mathbf{y}^{\\mathbf{2}}\\mathbf{= 8}\\mathbf{x\\ldots\\ldots}\\left( \\mathbf{ii} \\right)\\mathbf{,\\ f}\\left( \\mathbf{x} \\right)\\mathbf{=}\\mathbf{\\cos}^{\\mathbf{4}}\\mathbf{x}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-10-cq-0007-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\int\\frac{cosx}{cosx + sinx}dx$ নির্ণয় কর।",
+     "modelAnswer": "${\\int\\frac{cosx}{cosx + sinx}dx }{= \\frac{1}{2}\\int\\frac{(cosx + sinx) + (cosx - sinx)}{cosx + sinx}dx }{= \\frac{1}{2}\\int dx + \\frac{1}{2}\\int\\frac{cosx - sinx}{cosx + sinx}dx }{= \\frac{1}{2}x + \\frac{1}{2}ln|cosx + sinx| + c\\left\\lbrack \\because\\int\\frac{f^{'}(x)}{f(x)}dx = ln|f(x)| + c \\right\\rbrack}$\nনির্ণেয় যোজিত ফল $= \\frac{1}{2}x + \\frac{1}{2}ln|cosx + sinx| + c$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0007-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\int_{\\mathbf{0}}^{\\mathbf{\\pi}}{xf(x)dx}$এর মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $,\\ f(x) = \\cos^{4}x$\n$\\therefore\\ \\int xf(x)dx = \\int x\\cos^{4}xdx$\n$= \\int x \\times \\frac{1}{4} \\times 4\\cos^{4}xdx$\n$= \\frac{1}{4}\\int x\\left( 2\\cos^{2}x \\right)^{2}dx$\n$\\frac{1}{4}\\int x(1 + \\cos{2x)^{2}dx}$\n$\\frac{1}{4}\\int x\\left( 1 + 2cos2x + \\cos^{2}2x \\right)dx$\n${= \\frac{1}{4}\\int x\\left\\lbrack 1 + 2cos2x + \\frac{1}{2} \\times 2\\cos^{2}2x \\right\\rbrack dx }{= \\frac{1}{4}\\int x\\left\\lbrack 1 + 2cos2x + \\frac{1}{2}(1 + cos4x\\rbrack dx \\right.\\ }{= \\frac{1}{4}\\int\\left\\lbrack x\\left( \\frac{3}{2} + 2cos2x + \\frac{1}{2}cos4x \\right) \\right\\rbrack dx }{= \\frac{1}{4} \\times \\frac{3}{2} \\times \\frac{x^{2}}{2} + 2 \\times \\frac{1}{4}\\int xcos2xdx + \\frac{1}{8}\\int xcos4xdx }{= \\frac{3}{16}x^{2} + \\frac{1}{2}\\left\\lbrack x\\int cos2xdx - \\int\\left\\{ \\frac{d}{dx}(x)\\int cos2xdx \\right\\} dx \\right\\rbrack }{+ \\frac{1}{8}\\left\\lbrack x\\int cos4xdx - \\int\\left\\{ \\frac{d}{dx}(x)\\int cos4xdx \\right\\} dx \\right\\rbrack }{\\therefore\\int_{0}^{\\pi}\\, xf(x)dx }{= \\frac{3}{16}\\left\\lbrack x^{2} \\right\\rbrack_{0}^{\\pi} + \\frac{1}{4}\\lbrack xsin2x\\rbrack_{0}^{\\pi} + \\frac{1}{8}\\lbrack cos2x\\rbrack_{0}^{\\pi} + \\frac{1}{32}\\lbrack xsin4x\\rbrack_{0}^{\\pi} + \\frac{1}{128} }{\\lbrack cos4x\\rbrack_{0}^{\\pi} }{= \\frac{3}{16}\\left( \\pi^{2} - 0 \\right) + \\frac{1}{4}(0 - 0) + \\frac{1}{8}(1 - 1) + \\frac{1}{32}(0 - 0) + \\frac{1}{128}(1 - 1) }{= \\frac{3}{16}\\pi^{2}}$\nনির্ণেয় মান $\\frac{3}{16}\\pi^{2}$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0007-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\left( \\mathbf{i} \\right)$নং ও $\\mathbf{(ii)}$বক্ররেখাদ্বয়ের সাধারণ অংশের ক্ষেত্রফল নির্ণয়য় কর।",
+     "modelAnswer": "দেওয়া আছে, $y = 2x\\ldots\\ldots(i)$\nএবং $x^{2} + y^{2} = 8x\\ldots\\ldots(ii)$\n$(i)$ও$(ii)$হতে পাই,\n$x^{2} + (2x)^{2} = 8x$\nবা, $x^{2} + 4x^{2} = 8x$\nবা, $5x^{2} - 8x = 0$\nবা, $x(5x - 8) = 0$\n$\\therefore x = 0,x = \\frac{8}{5}$\n$(i)$ও$(ii)$ দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল\n$= \\int_{0}^{\\frac{8}{5}}\\,\\left( y_{1} - y_{2} \\right)dx$\n$= \\int_{0}^{\\frac{8}{5}}\\,\\left( \\sqrt{8x - x^{2}} - 2x \\right)dx$\n${= \\int_{0}^{\\frac{8}{5}}\\,\\left( \\sqrt{4^{2} - (x - 4)^{2}} - 2x \\right)dx}{= \\left\\lbrack \\frac{(x - 4)\\sqrt{4^{2} - (x - 4)^{2}}}{2} + \\frac{4^{2}}{2}\\sin^{- 1}\\frac{x - 4}{4} - 2 \\times \\frac{x^{2}}{2} \\right\\rbrack_{0}^{\\frac{8}{5}}}{= \\frac{\\left( \\frac{8}{5} - 4 \\right)\\sqrt{16 - \\frac{144}{25}}}{2} + 8\\sin^{- 1}\\frac{\\frac{8}{5} - 4}{4} - \\frac{64}{25} + 8 \\times \\frac{\\pi}{2}}{= \\frac{\\frac{- 12}{5} \\times \\frac{16}{5}}{2} + 8\\sin^{- 1}\\left( - \\frac{3}{5} \\right) - \\frac{64}{25} + 4\\pi}{= 4\\pi - \\frac{32}{5} - 8\\sin^{- 1}\\frac{3}{5}}$\nনির্ণেয় ক্ষেত্রফল $4\\pi - \\frac{32}{5} - 8\\sin^{- 1}\\frac{3}{5}$ বর্গ একক।"
+    }
+   ],
+   "source": "বরিশাল বোর্ড ২০১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-cq-0008",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{f}\\left( \\mathbf{x,y} \\right)\\mathbf{= 16}\\mathbf{x}^{\\mathbf{2}}\\mathbf{+ 25}\\mathbf{y}^{\\mathbf{2}}\\mathbf{- 400,\\ u =}\\mathbf{e}^{\\mathbf{x}}\\mathbf{.}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-10-cq-0008-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\int lnx^{4}dx$ নির্ণয় কর।",
+     "modelAnswer": "$\\ln\\int{x^{4}dx}$\n$= \\ln{x^{4}\\int ldx} - \\int\\left\\{ \\frac{d}{dx}\\left( \\ln x^{4} \\right)\\int 1dx \\right\\} dx$\n${= xlnx^{4} - \\int\\frac{1}{x^{4}} \\times 4x^{3} \\times xdx = xlnx^{4} - 4\\int 1dx }{= xlnx^{4} - 4x + c = x\\left( lnx^{4} - 4 \\right) + c}$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0008-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\int_{0}^{ln2}\\,\\frac{u^{2}}{1 + u^{2}}dx$ এর মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $u = e^{x}$\n$\\therefore\\int_{0}^{ln2}\\,\\frac{u^{2}}{1 + u^{2}}dx$ ধরি, $z = 1 + e^{2x}$\n$= \\int_{0}^{ln2}\\,\\frac{\\left( e^{x} \\right)^{2}}{1 + \\left( e^{x} \\right)^{2}}dx$ বা, $dz = 2e^{2x}dx$\n$= \\int_{0}^{ln2}\\,\\frac{e^{2x}}{1 + e^{2x}}dx$\n${= \\frac{1}{2}\\int_{2}^{5}\\,\\frac{1}{z}dz}{= \\frac{1}{2}\\lbrack lnz\\rbrack_{2}^{5} = \\frac{1}{2}(ln5 - ln2)}$\nনির্ণেয় মান $\\frac{1}{2}\\ln\\frac{5}{2}$.",
+     "answerTables": [
+      {
+       "head": [
+        "$x$",
+        "$0$",
+        "$\\ln 2$"
+       ],
+       "rows": [
+        [
+         "$z$",
+         "$2$",
+         "$5$"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "hsc-hm1-10-cq-0008-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "সমাকলনের সাহায্যে $f(x,y) = 0$ দ্বারা $x$ অক্ষেও উপরিভাগে আবদ্ধ ক্ষেত্রের ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $f(x,y) = 16x^{2} + 25y^{2} - 400$\nআবার, $f(x,y) = 0$\nবা, $16x^{2} + 25y^{2} - 400 = 0$\nবা, $\\frac{x^{2}}{25} + \\frac{y^{2}}{16} = 1$\nবা, $y^{2} = 16(1 - \\frac{x^{2}}{25})$\n$\\therefore y = 4\\sqrt{1 - \\frac{x^{2}}{25}}$ [(-) বাদ দিয়ে, $AOB$ অংশ নিয়ে]\n$x$-অক্ষের উপরিভাগে আবদ্ধক্ষেত্রের ক্ষেত্রফল\n$= 2\\int_{0}^{5}\\, ydx$\n${= 2\\int_{0}^{5}\\, 4\\sqrt{\\frac{25 - x^{2}}{25}}dx}{= \\frac{8}{5}\\int_{0}^{5}\\,\\sqrt{25 - x^{2}}dx}$\n${= \\frac{8}{5}\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{25\\left( 1 - \\sin^{2}\\theta \\right)}5cos\\theta d\\theta }{= 40\\int_{0}^{\\frac{\\pi}{2}}\\,\\cos^{2}\\theta d\\theta = 20\\int_{0}^{\\frac{\\pi}{2}}\\, 2\\cos^{2}\\theta d\\theta }{= 20\\left\\{ (1 + cos2\\theta)d\\theta = 20\\left\\lbrack \\theta + \\frac{sin2\\theta}{2} \\right\\rbrack_{0}^{\\frac{\\pi}{2}} \\right.\\ }$ $= 20\\left\\lbrack \\frac{\\pi}{2} + 0 - 0 \\right\\rbrack = 10\\pi$বর্গ একক\nনির্ণেয় ক্ষেত্রফল $10\\pi$বর্গ একক।"
+    }
+   ],
+   "source": "দিনাজপুর বোর্ড ২০১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-cq-0009",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১: $\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{= x + 6}$\nদৃশ্যকল্প-২: $\\mathbf{g}\\left( \\mathbf{x} \\right)\\mathbf{=}\\mathbf{x}^{\\mathbf{2}}$.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-10-cq-0009-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$( - 3,2)$বিন্দুতে $x^{2} - y^{2} = 5$ বক্ররেখাটি স্পর্শকের সমীকরণ নির্ণয় কর।",
+     "modelAnswer": "বক্ররেখার সমীকরণ $x^{2} - y^{2} = 5$\n$x$এর সাপেক্ষে অন্তরীকরণ কেও পাই,\n$2x - 2y\\frac{dy}{dx} = 0$বা, $2x = 2y\\frac{dy}{dx}$\nবা, $\\frac{dy}{dx} = \\frac{2x}{2y}$\n$\\therefore\\frac{dy}{dx} = \\frac{x}{y}$\n$( - 3,2)$ বিন্দুতে ঢাল$= \\frac{- 3}{2}$\n$\\therefore( - 3,2)$বিন্দুতে প্রদত্ত বক্ররেখার সমীকরণ,\n$y - 2 = \\frac{- 3}{2}(x + 3)$বা, $2y - 4 = - 3x - 9$\nবা, $3x + 2y - 4 + 9 = 0$\n$\\therefore 3x + 2y + 5 = 0$\nনির্ণেয় স্পর্শকের সমীকরণ $3x + 2y + 5 = 0.$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0009-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\int_{}^{}\\frac{xdx}{f(x)\\{ g(x) + 4\\}}$ এর মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে,\n$f(x) = x + 6$\nএবং $g(x) = x^{2}$\n$\\int\\frac{xdx}{f(x)\\left\\{ g(x) + 4 \\right\\}} = \\int\\frac{xdx}{(x + 6)\\left( x^{2} + 4 \\right)}\\ldots\\ldots(1)$মনে করি,$\\frac{x}{(x + 6)\\left( x^{2} + 4 \\right)} \\equiv \\frac{A}{x + 6} + \\frac{Bx + C}{x^{2} + 4}\\ldots..(2)$\n$\\therefore x \\equiv A\\left( x^{2} + 4 \\right) + (Bx + C)(x + 6)\\ldots\\ldots..(3)$\n$(3)$নং এ $x = - 6$ বসিয়ে পাই,\n$- 6 = A\\left\\{ ( - 6)^{2} + 4 \\right\\} + (Bx + C)( - 6 + 6)$\nবা, $- 6 = A(36 + 4) + 0$ বা, $40A = - 6$\n$\\therefore A = \\frac{- 6}{40} = \\frac{- 3}{20}$\n$(3)$নং এর উভয়পক্ষ থেকে $x^{2}$ও$x$ এর সহগ সমীকৃত কেও পাই,\n$A + B = 0$\n$\\therefore B = - A = - \\left( \\frac{- 3}{20} \\right) = \\frac{3}{20}$\nএবং $6B + C = 1$ বা, $C = 1 - 6B$\n$\\therefore C = 1 - 6 \\times \\frac{3}{20} = \\frac{1}{10}$\n$(2)$নং এ $A,B$ ও $C$ এর মান বসিয়ে পাই,\n$\\frac{x}{(x + 6)\\left( x^{2} + 4 \\right)} = \\frac{\\frac{- 3}{20}}{x + 6} + \\frac{\\frac{3x}{20} + \\frac{1}{10}}{x^{2} + 4}$\n$= \\frac{- 3}{20(x + 6)} + \\frac{3x}{20\\left( x^{2} + 4 \\right)} + \\frac{1}{10\\left( x^{2} + 4 \\right)}$\n$(1)$নং হতে পাই,\n$\\frac{xdx}{f(x)\\{ g(x) + 4\\}} = \\int_{}^{}{}\\frac{xdx}{(x + 6)\\left( x^{2} + 4 \\right)}$\n$= \\int_{}^{}{}\\left\\{ \\frac{- 3}{20(x + 6)} + \\frac{3x}{20\\left( x^{2} + 4 \\right)} + \\frac{1}{10\\left( x^{2} + 4 \\right)} \\right\\} dx$\n${= \\frac{- 3}{20}\\int\\frac{dx}{x + 6} + \\frac{3}{2 \\times 20}\\int\\frac{2x}{x^{2} + 4}dx + \\frac{1}{10}\\int\\frac{dx}{x^{2} + 2^{2}}}{= \\frac{- 3}{20}\\ln|x + 6| + \\frac{3}{40}\\ln\\left| x^{2} + 4 \\right| + \\frac{1}{10}.\\frac{1}{2}\\tan^{- 1}\\frac{x}{2}\\  + c}\\left\\lbrack \\because\\int\\frac{f^{'}(x)}{f(x)}dx = ln|f(x)| + c \\right\\rbrack{= \\frac{1}{40}\\left\\{ 3ln\\left| x^{2} + 4 \\right| + 2\\tan^{- 1}\\frac{x}{2} - 6ln|x + 6| \\right\\} + c}$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0009-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$g(x)$ বক্ররেখা এবং $f(x)$ সরলরেখা দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল নির্নয় কর।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = x + 6$ এবং $g(x) = x^{2}$\nধরি, $f(x) = x + 6\\ldots\\ldots(4)$\nএবং $g(x) = x^{2}\\ldots\\ldots(5)$\n$(4)$নং এবং $(5)$নং হতে পাই,\n$x^{2} = x + 6$বা, $x^{2} - x - 6 = 0$\nবা, $x^{2} + 2x - 3x - 6 = 0$\nবা, $x(x + 2) - 3(x + 2) = 0$\nবা, $(x + 2)(x - 3) = 0$\n$\\therefore x = - 2,3$\n[[img:data/media/hsc-hm1/ch10-image8.png]]\n$\\therefore$ বক্ররেখা এবং সরলরেখা দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল\n${= \\int_{- 2}^{3}\\,\\left( x + 6 - x^{2} \\right)dx = \\left\\lbrack \\frac{x^{2}}{2} + 6x - \\frac{x^{3}}{3} \\right\\rbrack_{2}^{3}}{= \\left( \\frac{9}{2} + 18 - \\frac{27}{3} \\right) - \\left( \\frac{4}{2} - 12 + \\frac{8}{3} \\right)}{= \\left( \\frac{9}{2} + 9 \\right) - \\left( \\frac{12 - 72 + 16}{6} \\right)}$\n$= \\frac{125}{6}$ বর্গ একক\nনির্ণেয় আবদ্ধ ক্ষেত্রের ক্ষেত্রফল $= \\frac{125}{6}$ বর্গ একক।"
+    }
+   ],
+   "source": "ঢাকা বোর্ড ২০১৮",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-cq-0010",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{=}\\mathbf{x}^{\\mathbf{2}}$একটি কণিকের সমীকরণ।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-10-cq-0010-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সমাকলন কর $:\\int_{}^{}{\\ln xdx}$.",
+     "modelAnswer": "$\\begin{matrix} \\int lnxdx & \\  = lnx\\int dx - \\int\\left\\lbrack \\frac{d}{dx}(lnx)\\int dx \\right\\rbrack dx \\\\ & \\  = lnx \\cdot x - \\int\\frac{1}{x} \\cdot xdx \\\\ & \\  = xlnx - \\int dx = xlnx - x + c. \\end{matrix}$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0010-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "যোগজ নির্ণয় কর : $\\int_{}^{}\\frac{dx}{f(x)\\ (\\sqrt{f(x)} + 1}$",
+     "modelAnswer": "দেওয়া আছে, $f(x) = x^{2}$\n$\\therefore\\ \\int_{}^{}\\frac{dx}{f(x)\\ (\\sqrt{f(x)} + 1} = \\int_{}^{}\\frac{dx}{x^{2}(\\sqrt{x^{2}} + 1}$\n$= \\int_{}^{}{\\frac{dx}{x^{2}(x + 1)}\\ldots\\ldots.(1)}$\nধরি, $\\frac{1}{x^{2}(x + 1)} \\equiv \\frac{Ax + B}{x^{2}} + \\frac{C}{x + 1}\\ldots..(2)$\n$\\therefore 1 \\equiv (Ax + B)(x + 1) + Cx^{2}\\ldots\\ldots.(3)$\n$x = - 1$হলে, $(3)$নং হতে পাই, $1 = 0 + C$\n$\\therefore C = 1$\n$x = 0$হলে, $(3)$নং হতে পাই, $1 = B.1 + C.0$\n$\\therefore B = 1$\n$(3)$নং হতে $x^{2}$ এর সহগ সমীকৃত করে পাই, $A + C = 0$\n$\\therefore A = - C = - 1$\n$A,B$ও $C$এর মান $(2)$নং এ বসিয়ে পাই,\n$\\frac{1}{x^{2}(x + 1)} = \\frac{- x + 1}{x^{2}} + \\frac{1}{x + 1} = \\frac{- 1}{x} + \\frac{1}{x^{2}} + \\frac{1}{x + 1}$\n$(1)$নং হতে পাই, $\\int_{}^{}\\frac{dx}{f(x)\\ (\\sqrt{f(x)} + 1} = \\int_{}^{}\\frac{dx}{x^{2}(x + 1)}$\n$\\begin{matrix} = \\int_{}^{}\\left( \\frac{1}{x^{2}} - \\frac{1}{x} + \\frac{1}{x + 1} \\right)dx \\\\ = \\int_{}^{}\\frac{dx}{x^{2}} - \\int_{}^{}\\frac{dx}{x} + \\int_{}^{}\\frac{dx}{x + 1} \\\\ = \\frac{x^{- 2 + 1}}{- 2 + 1} - ln|x| + ln|x + 1| + c \\\\ = \\frac{x^{- 1}}{- 1} - ln|x| + ln|x + 1| + c \\\\ = - \\frac{1}{x} - ln|x| + ln|x + 1| + c \\\\ = ln|x + 1| - ln|x| - \\frac{1}{x} + c \\end{matrix}$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0010-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $f(x)$ এবং $x - y = 0$ রেখা দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল $\\frac{1}{6}$ বর্গ একক।",
+     "modelAnswer": "ধরি, $y = f(x) = x^{2}\\ldots\\ldots(4)$ এবং $x - y = 0$\n$\\therefore y = x\\ldots\\ldots\\ldots..(5)$\n$(4)$নং ও $(5)$নং হতে পাই, $x^{2} = x$\nবা, $x^{2} - x = 0$\nবা, $x(x - 1) = 0$\n$\\therefore x = 0,1$\n[[img:data/media/hsc-hm1/ch10-image9.png]]\nআবদ্ধ ক্ষেত্রের ক্ষেত্রফল $= \\int_{0}^{1}\\,\\left( x - x^{2} \\right)dx = \\left\\lbrack \\frac{x^{2}}{2} - \\frac{x^{3}}{3} \\right\\rbrack_{0}^{1}$\n$= \\left( \\frac{1}{2} - \\frac{1}{3} \\right) - 0 = \\frac{3 - 2}{6} = \\frac{1}{6}$বর্গ একক\n$f(x)$ এবং $x - y = 0$ রেখা দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল $\\frac{1}{6}$ বর্গ একক। (দেখানো হলো)"
+    }
+   ],
+   "source": "রাজশাহী বোর্ড ২০১৮",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-cq-0011",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১ : $\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{=}\\frac{\\mathbf{x}}{\\mathbf{(x - 1)(}\\mathbf{x}^{\\mathbf{2}}\\mathbf{+ 1)}}$\nদৃশ্যকল্প-২ : $\\mathbf{2}\\mathbf{x}^{\\mathbf{2}}\\mathbf{+}{\\mathbf{2}\\mathbf{y}}^{\\mathbf{2}}\\mathbf{= 64}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-10-cq-0011-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\int_{}^{}{\\ln xdx}$নির্নয় কর।",
+     "modelAnswer": "$\\begin{matrix} \\int lnxdx & \\  = lnx\\int dx - \\int\\left\\lbrack \\frac{d}{dx}(lnx)\\int dx \\right\\rbrack dx \\\\ & \\  = lnx \\cdot x - \\int\\frac{1}{x} \\cdot xdx \\\\ & \\  = xlnx - \\int dx = x(\\ln x - x) + c. \\end{matrix}$\nনির্ণেয় যোজিত ফল : $x\\left( \\ln x - x \\right) + c.$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0011-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-১ হতে $\\int_{}^{}{f(x)\\ dx}$ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে,\n$f(x) = \\frac{x}{(x - 1)\\left( x^{2} + 1 \\right)} = \\frac{1}{2(x - 1)} + \\frac{1 - x}{2\\left( x^{2} + 1 \\right)}$\n$= \\frac{1}{2(x - 1)} + \\frac{1}{2\\left( x^{2} + 1 \\right)} - \\frac{x}{2\\left( x^{2} + 1 \\right)}$\n$\\int f(x)dx = \\int\\left\\{ \\frac{1}{2(x - 1)} + \\frac{1}{2\\left( x^{2} + 1 \\right)} - \\frac{x}{2\\left( x^{2} + 1 \\right)} \\right\\} dx$\n$= \\frac{1}{2}\\int\\frac{1}{x - 1}dx + \\frac{1}{2}\\int\\frac{1}{x^{2} + 1}dx - \\frac{1}{2}\\int\\frac{x}{x^{2} + 1}dx$\n$= \\frac{1}{2}ln|x - 1| + \\frac{1}{2}\\tan^{- 1}x - \\frac{1}{2} \\cdot \\frac{1}{2}ln\\left| x^{2} + 1 \\right| + c$\n$= \\frac{1}{2}ln|x - 1| - \\frac{1}{4}ln\\left| x^{2} + 1 \\right| + \\frac{1}{2}\\tan^{- 1}x + c$\nনির্ণেয় যোজিত ফল\n$\\frac{1}{2}ln|x - 1| - \\frac{1}{4}ln\\left| x^{2} + 1 \\right| + \\frac{1}{2}\\tan^{- 1}x + c$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0011-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-২ দ্বারা প্রথম চতুর্ভাগে আবদ্ধ ক্ষেত্রের ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে,\n$2x^{2} + {2y}^{2} = 64$\nবা, $x^{2} + y^{2} = 32$ [[img:data/media/hsc-hm1/ch10-image10.png]]\nবা, $x^{2} + y^{2} = \\left( 4\\sqrt{2} \\right)^{2}$\n$\\therefore$ সমীকরণটি একটি বৃত্ত নির্দেশ করে।\nআবার, $x^{2} + y^{2} = 32$\nবা, $y^{2} = 32 - x^{2}$\nবা, $y = \\sqrt{32 - x^{2}}$\nবৃত্ত দ্বারা প্রথম চতুর্ভাগে আবদ্ধ ক্ষেত্রের ক্ষেত্রফল\n$= \\int_{0}^{4\\sqrt{2}}\\, ydx$ ধরি, $x = 4\\sqrt{2}\\ sin\\theta$\n$= \\int_{0}^{4\\sqrt{2}}\\,\\sqrt{32 - x^{2}}dx\\therefore dx = 4\\sqrt{2}cos\\theta$\n$x = 0$ হলে $\\theta = 0$\n$x = 4\\sqrt{2}$হলে $\\theta = \\frac{\\pi}{2}$\n${= \\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{32 - (4\\sqrt{2}sin\\theta)^{2}} \\cdot 4\\sqrt{2}cos\\theta d\\theta }{= \\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{32\\left( 1 - \\sin^{2}\\theta \\right)} \\cdot 4\\sqrt{2}cos\\theta d\\theta }{= \\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{32\\cos^{2}\\theta} \\cdot 4\\sqrt{2}cos\\theta d\\theta }{= \\int_{0}^{\\frac{\\pi}{2}}\\, 4\\sqrt{2}cos\\theta \\cdot 4\\sqrt{2}cos\\theta d\\theta }{= 16\\int_{0}^{\\frac{\\pi}{2}}\\, 2\\cos^{2}\\theta d\\theta }{= 16\\int_{0}^{\\frac{\\pi}{2}}\\,(1 + cos2\\theta)d\\theta }{= 16\\left\\lbrack \\theta + \\frac{1}{2}sin2\\theta \\right\\rbrack_{0}^{\\pi} }{= 16\\left( \\frac{\\pi}{2} + 0 - 0 - 0 \\right) = 8\\pi}$\nনির্নেয় ক্ষেত্রফল $8\\pi$ বর্গ একক।"
+    }
+   ],
+   "source": "ঢাকা বোর্ড ২০১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-cq-0012",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{=}\\frac{\\mathbf{ln\\ x}}{\\mathbf{x}^{\\mathbf{2}}\\mathbf{+ 1}}\\mathbf{\\ldots\\ldots..}\\left( \\mathbf{1} \\right)$\n$\\mathbf{g}\\left( \\mathbf{x} \\right)\\mathbf{=}\\mathbf{x}^{\\mathbf{2}}\\mathbf{+ 1\\ldots\\ldots\\ldots(2)}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-10-cq-0012-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\int_{}^{}{\\mathbf{(}\\mathbf{\\sin}\\frac{\\mathbf{x}}{\\mathbf{2}}\\mathbf{+}\\mathbf{\\cos}\\frac{\\mathbf{x}}{\\mathbf{2}}\\mathbf{)}}^{\\mathbf{2}}\\mathbf{dx}$ নির্ণয় কর।",
+     "modelAnswer": "$\\int\\left( sin\\frac{x}{2} + cos\\frac{x}{2} \\right)^{2}dx$\n${= \\int\\left( \\sin^{2}\\frac{x}{2} + \\cos^{2}\\frac{x}{2} + 2sin\\frac{x}{2}cos\\frac{x}{2} \\right)dx }{= \\int(1 + sinx)dx }{= \\int dx + \\int sinxdx}$\n$= x - \\cos x + c$\nনির্ণেয় যোজিত মান $:x - \\cos x + c$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0012-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\left( \\mathbf{i} \\right)$নং বক্ররেখার $\\mathbf{x = 2}$ বিন্দুতে স্পর্শকের সমীকরণ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = \\frac{ln\\ x}{x^{2} + 1}$\nধরি, $y = f(x) = \\frac{ln\\ x}{x^{2} + 1}$\nএখন, $y = \\frac{ln\\ x}{x^{2} + 1}$\nবা, $x^{2}y + y = lnx$\nবা, $x^{2}\\frac{dy}{dx} + 2xy + \\frac{dy}{dx} = \\frac{1}{x}$\nবা, $\\left( 1 + x^{2} \\right)\\frac{dy}{dx} = \\frac{1}{x} - 2xy$\n$\\therefore\\ \\frac{dy}{dx} = \\frac{1 - 2x^{2}y}{x\\left( 1 + x^{2} \\right)}$ $x = 2$হলে, $y = \\frac{ln2}{2^{2} + 1} = \\frac{ln2}{4 + 1} = \\frac{ln2}{5}$\n$(2,\\frac{\\ln 2}{5})$বিন্দুতে $\\frac{dy}{dx} = \\frac{1 - 2{.2}^{2}.\\frac{ln2}{5}}{2\\left( 1 + 2^{2} \\right)} = \\frac{5 - 8\\ln 2}{50}$\n$\\left( 2,\\frac{\\ln 2}{5} \\right)$বিন্দুতে স্পর্শকের সমীকরণ, $y - \\frac{\\ln 2}{5} = \\frac{5 - 8\\ln 2}{50}$\nবা, $50y - 10\\ln 2 = \\left( 5 - 8\\ln 2 \\right)x - 1 + 16\\ln 2$\n$\\therefore\\ \\left( 5 - 8\\ln 2 \\right)x - 50y - 10 + 26\\ln 2 = 0$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0012-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\int_{\\mathbf{0}}^{\\mathbf{1}}{\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{.g}\\left( \\mathbf{x} \\right)\\mathbf{dx}}$ এর মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে,$\\ f(x) = \\frac{ln\\ x}{x^{2} + 1}$\nএবং $g(x) = x^{2} + 1$\n$\\int f(x)g(x)dx\\  = \\int\\frac{lnx}{x^{2} + 1} \\cdot \\left( x^{2} + 1 \\right)dx$\n$= \\int lnxdx$\n$= \\ln{x\\int dx} - \\int\\left\\{ \\frac{d}{dx}\\left( \\ln x \\right)\\int dx \\right\\} dx$\n$= \\ln x \\cdot x - \\int\\frac{1}{x} \\cdot xdx$\n$= {xln}x - x + c$\n$\\int_{0}^{1}{f(x).g(x)dx} = \\lbrack xlnx - x\\rbrack_{0}^{1} = 0 - 1 - 0 + 0 = - 1$\nনির্ণেয় মান $= - 1$."
+    }
+   ],
+   "source": "রাজশাহী বোর্ড ২০১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-cq-0013",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\frac{\\mathbf{x}^{\\mathbf{2}}}{\\mathbf{36}}\\mathbf{+}\\frac{\\mathbf{y}^{\\mathbf{2}}}{\\mathbf{25}}\\mathbf{= 1,\\ x = 3;f}\\left( \\mathbf{x} \\right)\\mathbf{=}\\mathbf{x}\\mathbf{e}^{\\mathbf{x}}\\mathbf{;}\\mathbf{g}\\left( \\mathbf{x} \\right)\\mathbf{=}\\mathbf{(x + 1)}^{\\mathbf{2}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-10-cq-0013-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$cot\\ x = \\frac{1}{9}$হলে,$sec\\ 2x$ এর মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $cot\\ x = \\frac{1}{9}$\nবা, $\\frac{1}{tanx} = \\frac{1}{9}$\nবা, $tanx = 9$\nএখন, $sec\\ 2x = \\frac{1}{cos2x} = \\frac{1}{\\frac{1 - \\tan^{2}x}{1 + \\tan^{2}x}} = \\frac{1 + \\tan^{2}x}{1 - \\tan^{2}x}$\n$= \\frac{1 + 9^{2}}{1 - 9^{2}} = \\frac{1 + 81}{1 - 81} = - \\frac{82}{80} = - \\frac{41}{40}$\nনির্ণেয় মান $- \\frac{41}{40}.$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0013-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\int_{0}^{3}\\frac{f(x)}{\\frac{d}{dx}\\ \\{ g(x)\\}}dx$ এর মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = xe^{x}$\n$g(x) = {(x + 1)}^{2}$\n${\\therefore\\frac{d}{dx}\\left\\{ g(x) = 3(x + 1)^{2} \\right.\\ }{\\int\\frac{f(x)}{\\frac{d}{dx}\\left\\{ g(x) \\right\\}}dx = \\int\\frac{xe^{x}}{3(x + 1)^{2}}dx = \\int\\frac{(x + 1 - 1)e^{x}}{3(x + 1)^{2}}dx }{= \\frac{1}{3}\\int\\frac{e^{x}}{x + 1}dx - \\frac{1}{3}\\int\\frac{e^{x}}{(x + 1)^{2}}dx }{= \\frac{1}{3} \\cdot \\left\\lbrack \\frac{1}{x + 1}\\int e^{x}dx - \\int\\left\\{ \\frac{d}{dx}\\left( \\frac{1}{x + 1} \\right)\\int e^{x}dx \\right\\} dx \\right\\rbrack }{= \\frac{1}{3} \\cdot \\left\\{ \\frac{e^{x}}{x + 1} + \\int\\frac{e^{x}}{(x + 1)^{2}}dx \\right\\} - \\frac{1}{3}\\int\\frac{e^{x}}{(x + 1)^{2}}\\frac{e^{x}}{(x + 1)^{2}}dx + c }{= \\frac{e^{x}}{3(x + 1)} + \\frac{1}{3}\\int\\frac{e^{x}}{(x + 1)^{2}}dx - \\frac{1}{3}\\int\\frac{e^{x}}{(x + 1)^{2}}dx}$\n$= \\frac{e^{x}}{3(x + 1)}$\n$\\therefore\\int_{0}^{3}\\,\\frac{f(x)dx}{dx}\\{ g(x) = \\left\\lbrack \\frac{e^{x}}{3(x + 1)} \\right\\rbrack_{0}^{3} = \\frac{e^{3}}{12} - \\frac{1}{3} = \\frac{1}{3}\\left( \\frac{e^{3}}{4} - 1 \\right)$\nআওদ নির্ণেয় মান $\\frac{1}{3}\\left( \\frac{e^{3}}{4} - 1 \\right)$."
+    },
+    {
+     "id": "hsc-hm1-10-cq-0013-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের উপবৃত্ত এবং সরলরেখা দ্বারা আবদ্ধ ক্ষুদ্রতর অংশের ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত উপবৃত্ত, $\\frac{x^{2}}{36} + \\frac{y^{2}}{25} = 1$\nবা, $\\frac{y^{2}}{25} = 1 - \\frac{x^{2}}{36}$\nবা, $y^{2} = 25\\left( \\frac{36 - x^{2}}{36} \\right)$\nবা, $y = \\sqrt{\\frac{25}{36}\\left( 36 - x^{2} \\right)}$\nবা, $y = \\frac{5}{6}\\sqrt{36 - x^{2}}$\nপ্রদত্ত সরলরেখা, $x = 3$\nপ্রদত্ত উপবৃত্ত এবং সরলেখা দ্বারা আবদ্ধ ক্ষুদ্রতর অংশের ক্ষেত্রফল\nধরি,$x = 6\\ sin\\theta$\n$dx = 6\\ cos\\theta\\ d\\theta = 2\\int_{3}^{6}\\, ydx = 2\\int_{3}^{6}\\,\\frac{5}{6}\\sqrt{36 - x^{2}}dxx = 3$হলে, $\\theta = \\frac{\\pi}{6}$\n$= 2\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{2}}{\\frac{5}{6}\\sqrt{36 - \\left( 6\\sin^{2}\\theta \\right)}}\\, x = 6$হলে, $\\theta = \\frac{\\pi}{2}$\n${\\cdot 6\\cos{\\theta d\\theta} }{= 10\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{2}}\\,\\sqrt{36\\left( 1 - \\sin^{2}\\theta \\right)} \\cdot cos\\theta d\\theta}$\n$= 10\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{2}}\\,\\sqrt{36\\cos^{2}\\theta}cos\\theta d\\theta$\n$= 10\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{2}}\\, 6cos\\theta \\cdot cos\\theta d\\theta$\n$= 30\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{2}}2\\cos^{2}\\theta d\\theta = 30\\int(1 + cos2\\theta)d\\theta$\n${= 30\\left\\lbrack \\theta + \\frac{sin2\\theta}{2} \\right\\rbrack_{\\frac{\\pi}{6}}^{\\frac{\\pi}{2}} = 30\\left( \\frac{\\pi}{2} + 0 - \\frac{\\pi}{6} - \\frac{\\sqrt{3}}{4} \\right) }{= 30\\left( \\frac{\\pi}{3} - \\frac{\\sqrt{3}}{4} \\right) = 10\\pi - \\frac{15\\sqrt{3}}{2}}$\nনির্ণেয় ক্ষেত্রফল $(10\\pi - \\frac{15\\sqrt{3}}{2})$ বর্গ একক"
+    }
+   ],
+   "source": "ঢাকা বোর্ড ২০১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-cq-0014",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{F}\\left( \\mathbf{x} \\right)\\mathbf{=}\\frac{\\mathbf{x}^{\\mathbf{2}}\\mathbf{+ x + 1}}{\\mathbf{x}}\\mathbf{,\\ }\\mathbf{H}\\left( \\mathbf{x} \\right)\\mathbf{=}\\frac{\\mathbf{x}\\mathbf{e}^{\\mathbf{x}}}{\\mathbf{(x + 1)}^{\\mathbf{2}}}$.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-10-cq-0014-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$y = (x - 2)(x + 1)$ বক্ররেখার $x = 2$ বিন্দুতে স্পর্শকের ঢাল নির্ণয় কর।",
+     "modelAnswer": "এখানে, $y = (x - 2)(x + 1) = x^{2} - x - 2$\n$\\therefore\\frac{dy}{dx} = 2x - 1$\n$x = 2$ হলে $y = 2^{2} - 2 - 2 = 0$\n$(2,0)$ বিন্দুতে $\\frac{dy}{dx} = 2.2 - 1 = 3$\n$\\therefore$ স্পর্শকের ঢাল $3$."
+    },
+    {
+     "id": "hsc-hm1-10-cq-0014-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $F(x)$এর লঘুমান, গুরুমান অপেক্ষা বৃহত্তর।",
+     "modelAnswer": "দেখাও যে, $F(x) = \\frac{x^{2} + x + 1}{x} = x + \\frac{1}{x} + 1$\n$\\therefore F^{'}(x) = 1 - \\frac{1}{x^{2}}$\n$F^{''}(x) = \\frac{2}{x^{3}}$\nলঘুমান ও গুরুমানের জন্য,\n$F^{'}(x) = 0$বা, $1 - \\frac{1}{x^{2}} = 0$\nবা, $\\frac{x^{2} - 1}{x^{2}} = 0$\nবা, $x^{2} - 1 = 0$\nবা, $(x + 1)(x - 1) = 0$\nবা, $x = - 1,1$\n$x = - 1$ হলে,\n$F^{''}(x) = \\frac{2}{{( - 1)}^{3}} = - 2 < 0$\n$\\therefore x = - 1$ বিন্দুতে এর গুরুমান বিদ্যমান।\n$\\therefore F(x)$ এর গুরুমান $= - 1 + \\frac{1}{- 1} + 1 = - 1$\n$x = 1$ হলে,\n$F^{''}(x) = \\frac{2}{{(1)}^{3}} = 2 > 0$\n$\\therefore x = 1$ বিন্দুতে $F(x)$ এর লঘুমান বিদ্যমান।\n$\\therefore F(x)$ এর লঘুমান $= 1 + \\frac{1}{1} + 1 = 3$\nযেহেতু $3 > - 1$\nসুতরাং $F(x)$ এর লঘুমান গুরুমান অপেক্ষা বৃহত্তর। (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0014-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\int_{\\mathbf{0}}^{1}{H(x)dx}$- এর মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $H(x) = \\frac{xe^{x}}{{(x + 1)}^{2}}$\n$\\therefore\\int H(x)dx = \\int\\frac{xe^{x}}{(x + 1)^{2}}dx$\n$= \\int\\frac{(x + 1 - 1)e^{x}}{(x + 1)^{2}}dx$\n$= \\int\\frac{e^{x}}{x + 1}dx - \\int\\frac{e^{x}}{(x + 1)^{2}}dx$\n$= \\frac{1}{x + 1}\\int e^{x}dx - \\int\\left\\{ \\frac{d}{dx}\\left( \\frac{1}{x + 1} \\right)\\int e^{x}dx \\right\\} dx - \\int\\frac{e^{x}}{(x + 1)^{2}}dx$\n$= \\frac{e^{x}}{x + 1} + \\int\\frac{e^{x}}{(x + 1)^{2}}dx - \\int\\frac{e^{x}}{(x + 1)^{2}}dx + c$\n$= \\frac{e^{x}}{x + 1} + c$\n$\\mathbf{\\therefore\\ }\\int_{\\mathbf{0}}^{1}{H(x)dx} = \\left\\lbrack \\frac{e^{x}}{x + 1} \\right\\rbrack_{0}^{1} = \\frac{e}{2} - 1$\nনির্ণেয় মান : $\\frac{e}{2} - 1$"
+    }
+   ],
+   "source": "ঢাকা বোর্ড ২০১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-cq-0015",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$u = e^{x}$ এবং $4x^{2} + 9y^{2} = 36$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-10-cq-0015-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $\\int_{}^{}{\\ln xdx} = x\\left( \\ln x - x \\right) + c$",
+     "modelAnswer": "$\\begin{matrix} \\int lnxdx & \\  = lnx\\int dx - \\int\\left\\lbrack \\frac{d}{dx}(lnx)\\int dx \\right\\rbrack dx \\\\ & \\  = lnx \\cdot x - \\int\\frac{1}{x} \\cdot xdx \\\\ & \\  = xlnx - \\int dx = x(\\ln x - x) + c. \\end{matrix}$\n$\\therefore\\int_{}^{}{\\ln xdx} = x\\left( \\ln x - x \\right) + c$(দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0015-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\int_{\\mathbf{0}}^{\\mathbf{ln\\ 2}}{\\frac{\\mathbf{u}}{\\mathbf{1 +}\\mathbf{u}}dx}$এর মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $u = e^{x}$\nধরি, $1 + e^{x} = z$\n$\\therefore e^{x}dx = dz$\n$x = 0$ হলে $z = 2$\n$x = \\ln 2$ হলে $z = 3$\n$\\begin{matrix} \\int_{0}^{ln2}\\,\\frac{u}{1 + u}dx & = \\int_{0}^{ln2}\\,\\frac{e^{x}}{1 + e^{x}}dx \\\\ & = \\int_{2}^{3}\\,\\frac{dz}{z} \\\\ & = \\lbrack lnz\\rbrack_{2}^{3} \\\\ & = ln3 - ln2 \\\\ & = ln\\frac{3}{2} \\end{matrix}$\nনির্ণেয় মান $\\ln\\frac{3}{2}.$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0015-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "যোগজীকরণের সাহায্যে প্রদত্ত উপবৃত্তের ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত উপবৃত্ত,\n$4x^{2} + 9y^{2} = 36$\nবা, $9y^{2} = 36 - 4x^{2}$\nবা, $y^{2} = \\frac{4\\left( 9 - x^{2} \\right)}{9}$\nবা, $y = \\frac{2}{3}\\sqrt{9 - x^{2}}$\nউপবৃত্তটি দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল\n$= 4\\int_{0}^{3}\\, ydx$ ধরি, $x = 3sin\\theta$\n$= 4\\int_{0}^{3}\\,\\frac{2}{3}\\sqrt{9 - x^{2}}dx$ $\\therefore dx = 3cos\\theta d\\theta$\n$= \\frac{8}{3}\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{9 - (3sin\\theta)^{2}} \\cdot 3cos\\theta d\\theta x = 0$ হলে, $\\theta = 0$\n$x = 3$ হলে, $\\theta = \\frac{\\pi}{2}$\n${= \\frac{8^{\\frac{\\pi}{2}}}{3}\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{9 - 9\\sin^{2}\\theta} \\cdot 3cos\\theta d\\theta = 8\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{9\\left( 1 - \\sin^{2}\\theta \\right)} \\cdot cos\\theta d\\theta }{= 8\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{9\\cos^{2}\\theta} \\cdot cos\\theta d\\theta = 8\\int_{0}^{\\frac{\\pi}{2}}\\, 3cos\\theta \\cdot cos\\theta d\\theta }{= 12\\int_{0}^{\\frac{\\pi}{2}}\\, 2\\cos^{2}\\theta d\\theta = 12\\int_{0}^{\\frac{\\pi}{2}}\\,(1 + cos2\\theta)d\\theta }{= 12\\left\\lbrack \\theta + \\frac{sin2\\theta}{2} \\right\\rbrack_{0}^{\\frac{\\pi}{2}} = 12\\left( \\frac{\\pi}{2} + 0 - 0 - 0 \\right) = 6\\pi}$\nঅফধ নির্ণেয় ক্ষেত্রফল $6\\pi$ বর্গ একক।"
+    }
+   ],
+   "source": "কুমিল্লা বোর্ড ২০১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-cq-0016",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{\\varphi}\\left( \\mathbf{x,y} \\right)\\mathbf{= 9}\\mathbf{x}^{\\mathbf{2}}\\mathbf{+ 16}\\mathbf{y}^{\\mathbf{2}}\\mathbf{- 144,\\ f}\\left( \\mathbf{x} \\right)\\mathbf{= x - 2}$ এবং $\\mathbf{g}\\left( \\mathbf{x} \\right)\\mathbf{=}\\mathbf{\\sin}^{\\mathbf{6}}\\mathbf{x}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-10-cq-0016-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\int_{}^{}\\frac{\\mathbf{xdx}}{\\mathbf{(}\\mathbf{x - 1)}}$নির্ণয় কর।",
+     "modelAnswer": "$\\int\\frac{xdx}{x - 1} = \\int\\frac{(x - 1) + 1}{x - 1}dx$\n$= \\int\\left( 1 + \\frac{1}{x - 1} \\right)dx = \\int dx + \\int\\frac{1}{x - 1}dx$\n$= x + \\ln|x - 1| + c$\nনির্ণেয় যোজিত ফল $x + \\ln|x - 1| + c$."
+    },
+    {
+     "id": "hsc-hm1-10-cq-0016-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$(i)\\int_{\\mathbf{0}}^{\\mathbf{2}}{f(x)\\tan^{- 1}(x - 2)dx}$এর মান নির্ণয় কর।\n$(ii)\\int_{0}^{\\frac{\\pi}{2}}{g(x)\\cos xdx}$ এর মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = x - 2$\n${\\therefore\\int f(x)\\tan^{- 1}(x - 2)dx = \\int(x - 2)\\tan^{- 1}(x - 2)dx }{= \\tan^{- 1}(x - 2)\\int(x - 2)dx }{= \\int\\left\\{ \\frac{d}{dx}\\tan^{- 1}(x - 2)\\int(x - 2)dx \\right\\} dx }{= \\tan^{- 1}(x - 2) \\cdot \\left( \\frac{x^{2}}{2} - 2x \\right) - \\int\\frac{1}{1 + x^{2} - 4x + 4} \\cdot \\left( \\frac{x^{2}}{2} - 2x \\right)dx }{= \\frac{1}{2}\\left( x^{2} - 4x \\right)\\tan^{- 1}(x - 2) - \\frac{1}{2}\\int\\frac{x^{2} - 4x}{x^{2} - 4x + 5}dx }{= \\frac{1}{2}\\left( x^{2} - 4x \\right)\\tan^{- 1}(x - 2) - \\frac{1}{2}\\int\\frac{\\left( x^{2} - 4x + 5 \\right) - 5}{x^{2} - 4x + 5}dx }{= \\frac{1}{2}\\left( x^{2} - 4x \\right)\\tan^{- 1}(x - 2) - \\frac{1}{2}\\int dx + \\frac{5}{2}\\int\\frac{1}{x^{2} - 4x + 5}dx}$\n${= \\frac{1}{2}\\left( x^{2} - 4x \\right)\\tan^{- 1}(x - 2) - \\frac{1}{2}x + \\frac{5}{2}\\int\\frac{1}{(x - 2)^{2} + 1}dx }{= \\frac{1}{2}\\left( x^{2} - 4x \\right)\\tan^{- 1}(x - 2) - \\frac{1}{2}x + \\frac{5}{2}\\tan^{- 1}(x - 2) + c }{\\therefore\\ \\int_{0}^{2}\\, f(x)\\tan^{- 1}(x - 2)dx }{\\left. \\  = \\left\\lbrack \\frac{1}{2}dx^{2} - 4x \\right)\\tan^{- 1}(x - 2) - \\frac{1}{2}x + \\frac{5}{2}\\tan^{- 1}(x - 2) \\right\\rbrack_{0}^{2} }{= 0 - 1 + 0 - 0 + 0 - \\frac{5}{2}\\tan^{- 1}( - 2) = - \\frac{5}{2}\\tan^{- 1}( - 2) - 1}$\nনির্ণেয় মান : $- \\frac{5}{2}\\tan^{- 1}( - 2) - 1$\n$(ii)$ দেওয়া আে$\\ g(x) = \\sin^{6}x$\n$\\begin{matrix} \\therefore\\int_{0}^{\\frac{\\pi}{2}}\\, g(x)cosdx & = \\int_{0}^{\\frac{\\pi}{2}}\\,\\sin^{6}xcosxdx \\\\ & = \\int_{0}^{1}\\, z^{6}dz = \\left\\lbrack \\frac{z^{7}}{7} \\right\\rbrack_{0}^{1} \\\\ & = \\frac{1}{7} - 0 = \\frac{1}{7} \\end{matrix}$\nনির্ণেয় মান $\\frac{1}{7}$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0016-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\varphi(x,y) = 0$ এবং $f(x) = 0$ দ্বারা আবদ্ধ ক্ষুদ্রতম অংশের ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে,$\\varphi(x,y) = 9x^{2} + 16y^{2} - 144$\n$f(x) = x - 2$\nএখানে, $\\varphi(x,y) = 0$\nবা, $9x^{2} + 16y^{2} - 144 = 0$\nবা, $16y^{2} = 144 - 9x^{2}$[[img:data/media/hsc-hm1/ch10-image11.png]]\nবা, $y^{2} = \\frac{9\\left( 16 - x^{2} \\right)}{16}$\nবা, $y = \\frac{3}{4}\\sqrt{16 - x^{2}}$\n$f(x) = 0$\nবা, $x - 2 = 0$\nবা, $\\varphi(x,y) = 0$ এবং $f(x) = 0$ দ্বারা আবদ্ধ ক্ষুদ্রতম অংশের ক্ষেত্রফল ধরি, $x = 4sin\\theta$\n$= 2\\int_{2}^{4}\\, ydx$ $\\therefore dx = 3cos\\theta d\\theta$\n$= 2\\int_{}^{}{\\frac{3}{4}\\sqrt{16 - x^{2}}dx}$ $x = 2$হলে,$\\theta = \\frac{\\pi}{6}$\n$= \\frac{3}{2}\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{2}}\\,\\sqrt{16 - (4sin\\theta)^{2}}.4cos\\theta d\\theta\\ x = 4$হলে,$\\theta = \\frac{\\pi}{2}$\n$= 6\\int\\sqrt{16\\left( 1 - \\sin^{2}\\theta \\right)} \\cdot cos\\theta d\\theta$\n${= 6\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{2}}\\,\\sqrt{16\\left( 1 - \\sin^{2}\\theta \\right)} \\cdot cos\\theta d\\theta }{= 6\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{2}}\\,\\sqrt{16\\cos^{2}\\theta} \\cdot cos\\theta d\\theta}$\n${= 6\\int_{\\frac{\\pi}{2}}^{\\frac{\\pi}{2}}\\, 4cos\\theta \\cdot cos\\theta d\\theta }{= 12\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{2}}{2\\cos^{2}\\theta d\\theta} = 12\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{2}}{(1 + cos2\\theta)d\\theta} }{= 12\\left\\lbrack 0 + \\frac{sin2\\theta}{2} \\right\\rbrack_{\\frac{\\pi}{6}}^{\\frac{\\pi}{2}} = 12\\left( \\frac{\\pi}{2} + 0 - \\frac{\\pi}{6} - \\frac{\\sqrt{3}}{4} \\right) }{= 12\\left( \\frac{\\pi}{3} - \\frac{\\sqrt{3}}{4} \\right) = 4\\pi - 3\\sqrt{3}}$\nনির্ণেয় ক্ষেত্রফল $4\\pi - 3\\sqrt{3}$ বর্গ একক।"
+    }
+   ],
+   "source": "সিলেট বোর্ড ২০১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-cq-0017",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{=}\\mathbf{x}^{\\mathbf{3}}\\mathbf{- 9}\\mathbf{x}^{\\mathbf{2}}\\mathbf{+ 24}\\mathbf{x - 12,\\ \\varphi}\\left( \\mathbf{x} \\right)\\mathbf{=}\\frac{\\mathbf{1}}{\\sqrt{\\mathbf{12 - 16}\\mathbf{x}^{\\mathbf{3}}}}$ এবং $\\mathbf{\\psi =}\\mathbf{\\tan}^{\\mathbf{- 1}}\\mathbf{(}\\frac{\\mathbf{x}}{\\mathbf{5}}\\mathbf{)}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-10-cq-0017-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\mathbf{x}$এরসাপেক্ষে $\\mathbf{x}^{\\mathbf{x}}$এর অন্তরজ নির্ণয় কর।",
+     "modelAnswer": "ধরি, $y = x^{x}$\nবা, $\\ln y = \\ln x^{x}$ [উভয়পক্ষে $\\ln$ নিয়ে]\nবা, $\\frac{1}{y} \\cdot \\frac{dy}{dx} = lnx \\cdot \\frac{d}{dx}x + x \\cdot \\frac{d}{dx}(lnx)$\nবা, $\\frac{1}{y} \\cdot \\frac{dy}{dx} = lnx \\cdot 1 + x \\cdot \\frac{1}{x}$\nবা, $\\frac{dy}{dx} = y(lnx + 1)$\nবা, $\\frac{dy}{dx} = x^{x}(lnx + 1)$\nনির্ণেয় অন্তরজ $x^{x}(lnx + 1)$."
+    },
+    {
+     "id": "hsc-hm1-10-cq-0017-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের আলোকে $f(x)$এর লঘিষ্ঠ ও গরিষ্ঠ মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = x^{3} - 9x^{2} + 24x - 12$\n$\\therefore f(x) = 3x^{2} - 18x + 24$\n$f^{'}(x) = 6x - 18$\nলঘিষ্ঠ ও গরিষ্ঠ মানের জন্য, $f^{'}(x) = 0$\nবা, $3x^{2} - 18x + 24 = 0$\nবা, $3\\left( x^{2} - 6x + 8 \\right) = 0$\nবা, $x^{2} - 6x + 8 = 0$\nবা, $x^{2} - 2x - 4x + 8 = 0$\nবা, $x(x - 2) - 4(x - 2) = 0$\nবা, $(x - 2)(x - 4) = 0$\nবা, $x = 2,4$\nএখন, $f^{'}(2) = 6.2 - 18 = - 6 < 0$\n$\\therefore x = 2$ বিন্দুতে $f(x)$- এর লঘিষ্ঠ মান বিদ্যমান।\n$\\therefore f(x)$ এরগরিষ্ঠ মান $= 2^{3} - 9{.2}^{2} + 24.2 - 12$\n$= 8$\n$f^{'}(4) = 6.4 - 18 = 6 > 0$\n$\\therefore x = 4$ বিন্দুতে $f(x)$- এর গরিষ্ঠ মান বিদ্যমান।\n$\\therefore f(x)$ এর লঘিষ্ঠ মান $= 4^{3} - 9{.4}^{2} + 24.4 - 12$\n$= 4$\nনির্ণেয় লঘিষ্ঠ মান $4$ এবং গরিষ্ঠ মান $8$."
+    },
+    {
+     "id": "hsc-hm1-10-cq-0017-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের আলোকে নির্ণয় কর : $(i)\\int_{}^{}{\\varphi(x)}dx;(ii)\\int_{}^{}{\\psi(x)}dx$.",
+     "modelAnswer": "$(i)$ দেওয়া আছে,$\\varphi(x) = \\frac{1}{\\sqrt{12 - 16x^{3}}}$\n$\\therefore\\int\\varphi(x)dx = \\int\\frac{1}{\\sqrt{12 - 16x^{2}}}dx$\n$= \\int\\frac{1}{\\sqrt{16\\left( \\frac{3}{4} - x^{2} \\right)}}dx = \\frac{1}{4}\\int\\frac{dx}{\\sqrt{\\left( \\frac{\\sqrt{3}}{2} \\right)^{2} - x^{2}}}$\n$= \\frac{1}{4}\\sin^{- 1}\\frac{x}{\\frac{\\sqrt{3}}{2}} + c$\n$= \\frac{1}{4}\\sin^{- 1}\\frac{2x}{\\sqrt{3}} + c$\nনির্ণেয় যোজিত ফল $\\frac{1}{4}\\sin^{- 1}\\frac{2x}{\\sqrt{3}} + c$.\n$(ii)$ দেওয়া আছে, $\\psi = \\tan^{- 1}(\\frac{x}{5})$\n$\\therefore\\int\\Psi(x)dx = \\tan^{- 1}\\int{\\left( \\frac{x}{5} \\right)dx}$\n$= \\tan^{- 1}\\left( \\frac{x}{5} \\right)\\int dx - \\int\\left\\{ \\frac{d}{dx}\\tan^{- 1}\\left( \\frac{x}{5} \\right)\\int dx \\right\\} dx$\n$= \\tan^{- 1}\\left( \\frac{x}{5} \\right) \\cdot x - \\int\\frac{1}{1 + \\frac{x^{2}}{25}} \\cdot \\frac{1}{5} \\cdot xdx$\n$= x\\ \\tan^{- 1}\\left( \\frac{x}{5} \\right) - \\frac{5}{2}\\int\\frac{2xdx}{25 + x^{2}}$\n$= x{\\ tan}^{- 1}\\left( \\frac{x}{5} \\right) - \\frac{5}{2}ln\\left| 25 + x^{2} \\right| + c$\nনির্ণেয় যোজিত ফল : $x{\\ tan}^{- 1}\\left( \\frac{x}{5} \\right) - \\frac{5}{2}ln\\left| 25 + x^{2} \\right| + c$"
+    }
+   ],
+   "source": "বরিশাল বোর্ড ২০১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-cq-0018",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১: $\\mathbf{f}\\left( \\mathbf{\\theta} \\right)\\mathbf{=}\\mathbf{\\cos}^{\\mathbf{3}}\\mathbf{\\theta,\\ g}\\left( \\mathbf{\\theta} \\right)\\mathbf{= sin\\ \\theta}$\nদৃশ্যকল্প-২: $\\mathbf{x}^{\\mathbf{2}}\\mathbf{+}\\mathbf{y}^{\\mathbf{2}}\\mathbf{= 36}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-10-cq-0018-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\int_{}^{}\\frac{\\mathbf{dx}}{\\mathbf{1 +}\\mathbf{e}^{\\mathbf{x}}}$নির্ণয় কর।",
+     "modelAnswer": "$\\int\\frac{dx}{1 + e^{x}}\\  = \\int\\frac{e^{- x}dx}{e^{- x} + e^{x} \\cdot e^{- x}}$\n$= \\int\\frac{e^{- x}dx}{e^{- x} + 1}$ ধরি, $e^{- x} + 1 = z$\n$= - \\int\\frac{dz}{z}$ $\\therefore\\ e^{- x}dx = dz$\n$= - \\ln z + c$ বা, $e^{- x}dx = - dz$\n$= - \\ln\\left( e^{- x} + 1 \\right) + c$\nনির্ণেয় যোজিত ফল $- \\ln\\left( e^{- x} + 1 \\right) + c$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0018-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-১ হতে নিনয় কর :\n$(i)\\ \\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{1 + g(\\theta)}d\\theta$ ; $(ii)\\ \\int_{0}^{\\frac{\\pi}{2}}\\, f(\\theta)\\sqrt[3]{g(\\theta)}d\\theta$",
+     "modelAnswer": "$(i)$ দেওয়া আছে, $g(\\theta) = sin\\ \\theta$\n$\\therefore\\ \\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{1 + g(\\theta)}d\\theta = \\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{1 + sin\\theta}d\\theta$\n$= \\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{\\left( \\sin^{2}\\frac{\\theta}{2} + \\cos^{2}\\frac{\\theta}{2} + 2sin\\frac{\\theta}{2}cos\\frac{\\theta}{2} \\right)d\\theta}$\n$= \\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{\\left( sin\\frac{\\theta}{2} + cos\\frac{\\theta}{2} \\right)^{2}}d\\theta = \\int_{0}^{\\frac{\\pi}{2}}\\,\\left( sin\\frac{\\theta}{2} + cos\\frac{\\theta}{2} \\right)d\\theta$\n$= \\left\\lbrack \\frac{- cos\\frac{\\theta}{2}}{\\frac{1}{2}} + \\frac{sin\\frac{\\theta}{2}}{\\frac{1}{2}} \\right\\rbrack_{0}^{\\frac{\\pi}{2}} = \\left\\lbrack - 2cos\\frac{\\theta}{2} + 2sin\\frac{\\theta}{2} \\right\\rbrack_{0}^{\\frac{\\pi}{2}}$\\\n$= - 2cos\\frac{\\pi}{4} + 2sin\\frac{\\pi}{4} + 2cos0 - 2sin0$\n$= 2 \\cdot \\frac{1}{\\sqrt{2}} + 2 \\cdot \\frac{1}{\\sqrt{2}} + 2.1 - 2.0$\n$= 2$\nনির্ণেয় মান $2$\n$(ii)$ দেওয়া আছে, $f(\\theta) = \\cos^{3}\\theta$; $g(\\theta) = sin\\ \\theta$\n$\\int_{0}^{\\frac{\\pi}{2}}\\, f(\\theta)\\sqrt[3]{g(\\theta)}d\\theta = \\int_{0}^{\\frac{\\pi}{2}}\\,\\cos^{3}\\theta\\sqrt[3]{\\sin\\theta}d\\theta$\n$= \\int_{0}^{\\frac{\\pi}{2}}\\,\\cos^{2}\\theta.cos\\theta\\sqrt[3]{\\sin\\theta}d\\theta$ ধরি, $\\sin\\theta = z$\n$= \\int_{0}^{\\frac{\\pi}{2}}\\,\\left( 1 - \\sin^{2}\\theta \\right) \\cdot \\sqrt[3]{\\sin\\theta}.cos\\theta d\\theta\\therefore\\cos\\theta d\\theta = dz$\n$= \\int_{0}^{1}\\,\\left( 1 - z^{2} \\right) \\cdot \\sqrt[3]{z}dz$ $\\theta = \\frac{\\pi}{2}$হলে,$z = 1$\n$= \\int_{0}^{1}\\,\\left( z^{\\frac{1}{3}} - z^{\\frac{7}{3}} \\right)dz$ $\\theta = 0$হলে,$z = \\theta$\n$= \\left\\lbrack \\frac{z^{\\frac{4}{3}}}{\\frac{4}{3}} - \\frac{z^{\\frac{10}{3}}}{\\frac{10}{3}} \\right\\rbrack_{0}^{1} = \\left\\lbrack \\frac{3z^{\\frac{4}{3}}}{4} - \\frac{3z^{\\frac{10}{3}}}{10} \\right\\rbrack_{0}^{1}$\n$= \\frac{3}{4} - \\frac{3}{10} - 0 + 0 = \\frac{15 - 6}{20} = \\frac{9}{20}$\nনির্ণেয় মান $\\frac{9}{20}$."
+    },
+    {
+     "id": "hsc-hm1-10-cq-0018-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-২ এর আলোকে বৃত্তটি দ্বারা আবদ্ধক্ষেত্রের ক্ষেত্রফল সমাকলন পধতিতে নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত বৃত্তের সমীকরণ,\n$x^{2} + y^{2} = 36$\nবা, $y^{2} = 36 - x^{2}$ [[img:data/media/hsc-hm1/ch10-image12.png]]\nবা, $y = \\sqrt{36 - x^{2}}$\nবৃত্তটি দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল\n$= 4\\int_{0}^{6}\\, ydx$ ধরি,$\\ x = 6sin\\alpha$\n$\\therefore dx = 6cos\\alpha d\\alpha$\n$x = 0$ হলে $\\alpha = 0$\n$x = 6$ হলে $\\alpha = \\frac{\\pi}{2}$\n${= 4\\int_{0}^{6}\\,\\sqrt{36 - x^{2}}dx }{= 4\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{36 - 36\\sin^{2}\\alpha} \\cdot 6\\cos\\alpha dx }{= 24\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{36\\left( 1 - \\sin^{2}\\alpha \\right)} \\cdot \\cos\\alpha dx }{= 24\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{36\\cos^{2}\\alpha} \\cdot \\cos\\alpha d\\alpha }{= 24\\int_{0}^{\\frac{\\pi}{2}}\\, 6\\cos\\alpha \\cdot \\cos\\alpha d\\alpha = 72\\int_{0}^{\\frac{\\pi}{2}}\\, 2\\cos^{2}\\alpha d\\alpha }{= 72\\int_{0}^{\\frac{\\pi}{2}}\\,(1 + \\cos 2\\alpha)d\\alpha = 72\\left\\lbrack \\alpha + \\frac{\\sin 2\\alpha}{2} \\right\\rbrack }{= 72\\left( \\frac{\\pi}{2} + \\frac{\\sin\\pi}{2} - 0 - \\frac{\\sin 0}{2} \\right) }{= 72\\left( \\frac{\\pi}{2} + 0 - 0 - 0 \\right) = 36\\pi}$\nনির্ণেয় ক্ষেত্রফল $36\\pi$ বর্গ একক।"
+    }
+   ],
+   "source": "বরিশাল বোর্ড ২০১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-cq-0019",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{=}\\mathbf{ln\\ x}$ এবং $\\mathbf{g}\\left( \\mathbf{x} \\right)\\mathbf{=}\\mathbf{e}^{\\mathbf{x}}$.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-10-cq-0019-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\lim_{x \\rightarrow 0}\\frac{e^{2x} - 1}{ax}$ এর মান নির্ণয় কর।",
+     "modelAnswer": "$\\lim_{x \\rightarrow 0}\\,\\frac{e^{2x} - 1}{ax} = \\lim_{x \\rightarrow 0}\\,\\frac{1}{ax}\\left\\{ \\left( 1 + 2x + \\frac{2^{2}x^{2}}{2!} + \\frac{2^{3}x^{3}}{3!} + \\ldots \\right) - 1 \\right\\}$\n$= \\lim_{x \\rightarrow 0}\\,\\frac{1}{ax}\\left( 2x + \\frac{2^{2}x^{2}}{2!} + \\frac{2^{3}x^{3}}{3!} + \\ldots \\right)$\n$= \\lim_{x \\rightarrow 0}\\,\\frac{1}{a}\\left( 2 + \\frac{2^{2}x}{2!} + \\frac{2^{3}x^{2}}{3!} + \\ldots \\right)$\n$= \\frac{2}{a}$\nনির্ণেয় মান $\\frac{2}{a}$."
+    },
+    {
+     "id": "hsc-hm1-10-cq-0019-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\frac{\\mathbf{f(2}\\mathbf{x)}}{\\mathbf{x}}$এর গুরুমান ও লঘুমান বিদ্যমান থাকলে তা নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে,\n$f(x) = ln\\ x$\n$f(2x) = ln\\ 2x$\nধরি, $y = \\frac{f(2x)}{x} = \\frac{ln2x}{x}$\n$\\therefore\\frac{dy}{dx} = \\frac{x \\cdot \\frac{1}{2x} \\cdot 2 - ln2x \\cdot 1}{x^{2}} = \\frac{1 - ln2x}{x^{2}}$\n$\\frac{d^{2}y}{dx^{2}} = \\frac{x^{2} \\cdot \\left( 1 - \\frac{1}{2x} \\cdot 2 \\right) - (1 - ln2x) \\cdot 2x}{x^{4}}$\n$= \\frac{- x - 2x + 2x\\ln{2x}}{x^{4}}$\n$= \\frac{- 3x + 2xln2x}{x^{4}}$\nগুরুমান এবং লঘুমানের জন্য,\nবা, $\\frac{dy}{dx} = 0$\nবা, $\\frac{1 - ln2x}{x^{2}} = 0$\nবা, $1 - ln2x = 0$\nবা, $ln2x = 1$\nবা, $ln3x = lme$\nবা, $2x = e$\nবা, $x = \\frac{e}{2}$\n$x = \\frac{e}{2}$ এর জন্য, $\\frac{d^{2}y}{dx^{2}} = \\frac{- \\frac{3e}{2} + e.1}{\\frac{e^{4}}{16}} = \\frac{- \\frac{0}{2}}{\\frac{e^{4}}{16}} = - \\frac{8}{e^{3}} < 0$\n$\\therefore\\ \\frac{e}{2}$ বিন্দুতে গুমান বিদ্যমান।\n$\\therefore$গুরুমান $= \\frac{\\ln e}{\\frac{e}{2}} = \\frac{1}{\\frac{e}{2}} = \\frac{2}{e}$\nনির্ণেয় গুরুমান $\\frac{2}{e}$."
+    },
+    {
+     "id": "hsc-hm1-10-cq-0019-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\int_{\\mathbf{1}}^{\\mathbf{e}^{\\mathbf{2}}}\\frac{\\mathbf{f(x)}}{\\mathbf{x}}dx + \\int_{1}^{2}{g(x)dx}$ এর মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে,\n$f(x) = ln\\ x$ এবং $g(x) = e^{x}$\n$\\int_{1}^{e^{2}}\\,\\frac{f(x)}{x}dx = \\int_{1}^{e^{2}}\\,\\frac{lnx}{x}dx$ ধরি, $\\ln{x = z}$\n$= \\int_{1}^{e^{2}}\\,\\frac{lnx}{x}dx$ $\\therefore\\frac{1}{x}dx = dz$\n$= \\left\\lbrack \\frac{z^{2}}{2} \\right\\rbrack_{0}^{2} = 2 - 0 = 2$ $x = 1$ হলে,$z = 0$\n$x = e^{2}$ হলে,$z = 2$\n${\\int_{1}^{2}\\, g(x)dx = \\int_{1}^{2}\\, e^{x}dx = \\left\\lbrack e^{x} \\right\\rbrack_{1}^{2} = e^{2} - e }{\\therefore\\int_{1}^{e}\\,\\frac{f(x)}{x}dx + \\int_{1}^{2}\\, g(x)dx = 2 + e^{2} - e = e^{2} - e + 2}$\nনির্ণেয় মান $e^{2} - e + 2$"
+    }
+   ],
+   "source": "দিনাজপুর বোর্ড ২০১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-cq-0020",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{g}\\left( \\mathbf{z} \\right) = \\mathbf{mz}\\mathbf{\\sin}^{- \\mathbf{1}}\\mathbf{z}$ একটি ফাংশন এবং $\\frac{\\mathbf{x}^{\\mathbf{2}}}{\\mathbf{b}^{\\mathbf{2}}} + \\frac{\\mathbf{y}^{\\mathbf{2}}}{\\mathbf{a}^{\\mathbf{2}}} = \\mathbf{1}$ একটি বক্ররেখা।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-10-cq-0020-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\int_{1}^{2}\\,\\frac{1}{z}cos(lnz)dz$ এর মান নির্ণয় কর।",
+     "modelAnswer": "$\\int_{1}^{2}\\,\\frac{1}{z}cos(lnz)dz$\n$= \\int_{0}^{ln2}\\, cospdp$ ধরি, $\\ln z = p$\n$= \\lbrack sinp\\rbrack_{0}^{ln2}$ $\\therefore\\frac{1}{z}dz = dp$\n$= sin(ln2) - 0z = 1$ হলে, $p = 0$\n$= sin(ln2)$ $z = 2$ হলে, $p = \\ln 2$\nনির্ণেয় মান $sin(ln2)$."
+    },
+    {
+     "id": "hsc-hm1-10-cq-0020-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\int g(x)dx$ এর যোগজ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $g(z) = mz\\ \\sin^{- 1}z$\n$\\therefore g(x) = mx\\ \\sin^{- 1}x$\n$\\int g(x)dx\\  = \\int mx\\sin^{- 1}xdx = m\\int x\\sin^{- 1}xdx$\n$= m\\left\\lbrack \\sin^{- 1}{x\\int xdx} - \\int\\left\\{ \\frac{d}{dx}\\left( \\sin^{- 1}x \\right)\\int xdx \\right\\} \\right\\rbrack dx$\n$= m\\left\\lbrack \\sin^{- 1}{x\\int xdx} - \\int\\left\\{ \\frac{d}{dx}\\left( \\sin^{- 1}x \\right)\\int xdx \\right\\} \\right\\rbrack dx$\n$= \\frac{mx^{2}}{2}\\sin^{- 1}x - \\frac{m}{2}\\int\\frac{x^{2}}{\\sqrt{1 - x^{2}}}dx$\n$= \\frac{mx^{2}}{2}\\sin^{- 1}x - \\frac{m}{2}I$ [$I = \\int\\frac{x^{2}}{\\sqrt{1 - x^{2}}}dx$ ধরে]\n$I = \\int\\frac{x^{2}}{\\sqrt{1 - x^{2}}}dx$ ধরি, $x = \\sin\\alpha$\n$= \\int\\frac{\\sin^{2}\\alpha}{\\sqrt{1 - \\sin^{2}\\alpha}}cos\\alpha d\\alpha^{4}$ $\\therefore dx = cos\\alpha\\ d\\alpha$\n$= \\int\\frac{\\sin^{2}\\alpha}{\\sqrt{1 - \\sin^{2}\\alpha}}cos\\alpha d\\alpha^{4}$\n$= \\int\\frac{\\sin^{2}\\alpha}{cos\\alpha} \\cdot cos\\alpha d\\alpha = \\int\\sin^{2}\\alpha d\\alpha$\n${= \\int\\frac{1}{2}(1 - cos2\\alpha)d\\alpha }{= \\frac{1}{2}\\int(1 - cos2\\alpha)d\\alpha }{= \\frac{1}{2}\\left( \\alpha - \\frac{1}{2}sin2\\alpha \\right) + c }{= \\frac{1}{2}\\left( \\alpha - \\frac{1}{2} \\cdot 2sin\\alpha\\alpha cos\\alpha \\right) + c }{= \\frac{1}{2}(\\alpha - sin\\alpha cos\\alpha) + c }{= \\frac{1}{2}\\left( \\sin^{- 1}x - \\pi\\sqrt{1 - x^{2}} \\right) + c }{= \\frac{1}{2}\\sin^{- 1}x - \\frac{1}{2}x\\sqrt{1 - x^{2}} + c }{\\therefore\\int g(x)dx = \\frac{mx^{2}}{2}\\sin^{- 1}x - \\frac{m}{4}\\sin^{- 1}x + \\frac{m}{4}x\\sqrt{1 - x^{2}} + c}$\nনির্ণেয় যোগজ :\n$\\frac{mx^{2}}{2}\\sin^{- 1}x - \\frac{m}{4}\\sin^{- 1}x + \\frac{m}{4}x\\sqrt{1 - x^{2}} + c$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0020-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$b > a$ হলে উদ্দীপকে প্রদত্ত বক্ররেখা দ্বারা আবদ্ধ ক্ষেত্রের অর্ধাংশের ক্ষেত্রফল বের কর।",
+     "modelAnswer": "প্রদত্ত বক্ররেখা,\n$\\frac{x^{2}}{b^{2}} + \\frac{y^{2}}{a^{2}} = 1$; যেখানে $b > a$\nবা, $\\frac{y^{2}}{a^{2}} = 1 - \\frac{x^{2}}{b^{2}}$\nবা, $y^{2} = a^{2}\\left( \\frac{b^{2} - x^{2}}{b^{2}} \\right)$\nবা, $y = \\frac{a}{b}\\sqrt{b^{2} - x^{2}}$\nবক্রররেখাটি দ্বারা আবদ্ধ ক্ষেত্রের অর্ধাংশের ক্ষেত্রফল\n$= 2\\int_{0}^{b}\\, ydx$ ধরি, $x = b\\sin\\theta$\n$= 2\\int_{0}^{b}\\,\\frac{a}{b}\\sqrt{b^{2} - x^{2}}dx\\therefore dx = b\\cos\\theta d\\theta$\n$x = 0$ হলে, $\\theta = 0$\n$x = b$ হলে, $\\theta = \\frac{\\pi}{2}$\n$= \\frac{2a}{b}\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{b^{2} - b^{2}\\sin^{2}\\theta} \\cdot bcos\\theta d\\theta$\n$= 2a\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{b^{2}\\left( 1 - \\sin^{2}\\theta \\right)} \\cdot cos\\theta d\\theta$\n$= 2a\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{b^{2}\\cos^{2}\\theta} \\cdot cos\\theta d\\theta$\n$= 2a\\int_{0}^{\\frac{\\pi}{2}}\\, bcos\\theta \\cdot cos\\theta d\\theta$\n$= ab\\int_{0}^{\\frac{\\pi}{2}}\\, 2\\cos^{2}\\theta d\\theta$\n${= ab\\int_{0}^{\\frac{\\pi}{2}}\\,(1 + cos2\\theta)d\\theta }{= ab\\left\\lbrack 0 + \\frac{sin2\\theta}{2} \\right\\rbrack_{0}^{\\frac{\\pi}{2}} = ab\\left\\lbrack \\frac{\\pi}{2} + 0 - 0 - 0 \\right\\rbrack = \\frac{\\pi}{2}ab}$\nনির্ণেয় ক্ষেত্রফল $\\frac{\\pi}{2}ab$ বর্গ একক।"
+    }
+   ],
+   "source": "দিনাজপুর বোর্ড ২০১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-cq-0021",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{= 9 + 16}\\mathbf{\\cos}^{\\mathbf{2}}\\mathbf{z}$ এবং",
+    "images": [
+     "data/media/hsc-hm1/ch10-image13.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-10-cq-0021-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\int xe^{x}dx$নির্ণয় কর।",
+     "modelAnswer": "$\\int xe^{x}dx$\n${= x\\int e^{x}dx - \\int\\left\\{ \\frac{d}{dx}x\\int e^{x} \\right\\} dx }{= xe^{x} - \\int 1.e^{x}dx }{= xe^{x} - \\int e^{x}dx }{= xe^{x} - e^{x} + c }{\\therefore\\int xe^{x}dx = xe^{x} - e^{x} + c}$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0021-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\int\\frac{1}{f(x)}dx$নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = 9 + 16\\cos^{2}z$\n$\\therefore\\ f(x) = 9 + 16\\cos^{2}z$\nএখন, $\\int\\frac{1}{f(x)}dx$\n$= \\int\\frac{1}{9 + 16\\cos^{2}x}dx$\n$= \\int\\frac{{sce}^{2}x}{9{sce}^{2}x + 16}dx$ [$\\cos^{2}x$দ্বারা লব ও হরকে ভাগ করে]\n$= \\int\\frac{{sce}^{2}x}{9\\left( 1 + \\tan^{2}x \\right) + 16}dx$\n$= \\int\\frac{\\sec^{2}x}{9 + 9\\tan^{2}x + 16}$\n$= \\int\\frac{\\sec^{2}x}{25 + 9\\tan^{2}x}dx$.ধরি, $tanx = y$ বা, $\\sec^{2}xdx = dy$\n${= \\int\\frac{dy}{25 + 9y^{2}}}{= \\int\\frac{dy}{9\\left( \\frac{25}{9} + y^{2} \\right)}}{= \\frac{1}{9}\\int\\frac{dy}{\\left( \\frac{5}{3} \\right)^{2} + y^{2}}}{= \\frac{1}{9} \\cdot \\frac{1}{\\frac{5}{3}}\\tan^{- 1}\\frac{y}{\\frac{5}{3}} + c\\ \\ \\ \\left\\lbrack \\because\\int\\frac{dx}{a^{2} + x^{2}}\\frac{- 1}{a}\\tan^{- 1}\\frac{x}{a} \\right\\rbrack}{= \\frac{3}{9 \\times 5}\\tan^{- 1}\\frac{3y}{5} + c = \\frac{1}{15}\\tan^{- 1}\\left( \\frac{3tanx}{5} \\right) + c}{\\therefore\\int\\frac{1}{f(x)} = \\frac{1}{15}\\tan^{- 1}\\left( \\frac{3tanx}{5} \\right) + c.}$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0021-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের ছায়াঘেরা অংশের ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে,\n$y = x^{2} + 1\\ldots\\ldots(1)$\nএবং $y = 7 - x\\ldots\\ldots(2)$\n$(i)$ও $(ii)$নং হতে,\nবা, $x^{2} + 1 = 7 - x$\nবা, $x^{2} + x - 6 = 0$\nবা, $(x - 2)(x + 3) = 0$\n$\\therefore\\ x = 2, - 3$\n$x = 2$ হলে $(i)$ নং হতে, $y = 5$\nক্ষেত্রটি দুটি অংশে বিভক্ত।\nএকটি অংশ $S_{1}$এবং আরেকটি $S_{2}$\n$S_{1} = \\int_{0}^{2}ydx$ [$S_{1}$ক্ষেত্রটি $y = x^{2} + 1,x = 0,\\ x = 2$ এবং $x$ অক্ষদ্বারা আবদ্ধ ]\n${= \\int_{0}^{2}\\,\\left( x^{2} + 1 \\right)dx }{= \\left\\lbrack \\frac{x^{3}}{3} + x \\right\\rbrack_{0}^{2} = \\frac{8}{3} + 2 = \\frac{14}{3}}$\n$S_{2} = \\int_{2}^{7}y\\ dx$ [$S_{2}$ক্ষেত্রটি $x = 2,\\ y = 7 - x$ এবং $x$ অক্ষদ্বারা আবদ্ধ ]\nবা, $S_{2} = = \\int_{2}^{7}\\,(7 - x)dx$\n${= \\left\\lbrack 7x - \\frac{x^{2}}{2} \\right\\rbrack_{2}^{7} }{= \\left( 49 - \\frac{49}{2} \\right) - (14 - 2) = \\frac{49}{2} - 12 = \\frac{25}{2}}$\nমোট ক্ষেত্রফল $= S_{1} + S_{2}$ বর্গ একক\n$= \\frac{14}{3} + \\frac{25}{2}$\n$= 17\\frac{1}{6}$ বর্গ একক\n$\\therefore$ ছায়াঘেরা অংশের ক্ষেত্রফল $17\\frac{1}{6}$ বর্গ একক।"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-cq-0022",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১ : $\\frac{\\mathbf{x}}{\\mathbf{(x - 1)(}\\mathbf{x}^{\\mathbf{2}}\\mathbf{+ 1)}}$\nদৃশ্যকল্প-২ :",
+    "images": [
+     "data/media/hsc-hm1/ch10-image14.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-10-cq-0022-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\int\\frac{1}{e^{x} + e^{- x}}dx$ নির্ণয় কর।",
+     "modelAnswer": "$\\int\\frac{1}{e^{x} + e^{- x}}dx = \\int\\frac{e^{x}dx}{e^{x}\\left( e^{x} + e^{- x} \\right)}$\n$= \\int\\frac{e^{x}dx}{\\left( e^{x} \\right)^{2} + 1}$ ধরি, $e^{x} = z$\n$= \\int\\frac{dz}{z^{2} + 1}$ $\\therefore e^{x}d = dz$\n$= \\tan^{- 1}z + c = \\tan^{- 1}\\left( e^{x} \\right) + c$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0022-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-১ এ বর্ণিত ফাংশনটিকে $x$ এর সাপেক্ষে যোগজীকরণ কর।",
+     "modelAnswer": "মনে করি, $\\frac{x}{(x - 1)(x^{2} + 1)} \\equiv \\frac{A}{x - z} + \\frac{Bx + C}{x^{2} + 1}$\nউভয়পক্ষকে $(x - 1)(x^{2} + 1)$দ্বারা গুন করে পাই,\n$x \\equiv A\\left( x^{2} + 1 \\right) + (Bx + C)(x - 1)\\ldots\\ldots(1)$\n$(1)$নং এ $x = 1$বসিয়ে, $1 = 2A \\Rightarrow A = \\frac{1}{2}$\n$(1)$নং এ $x = 0$বসিয়ে, $0 = A - C \\Rightarrow A = C\\  \\Rightarrow C = \\frac{1}{2}$\n$(1)$নং এর উভয়পক্ষ হতে $x^{2}$এর সহগ সমীকৃত করে পাই,\n$0 = A + B$\nবা, $B = - A = - \\frac{1}{2}$\n$\\therefore\\frac{x}{(x - 1)\\left( x^{2} + 1 \\right)} = \\frac{\\frac{1}{2}}{x - 1} + \\frac{- \\frac{x}{2} + \\frac{1}{2}}{x^{2} + 1}$\n$= \\frac{1}{2} \\cdot \\frac{1}{x - 1} - \\frac{1}{2} \\cdot \\frac{x}{x^{2} + 1} + \\frac{1}{2} \\cdot \\frac{1}{x^{2} + 1}$\n$\\therefore\\ \\int\\frac{x}{(x - 1)\\left( x^{2} + 1 \\right)}dx$\n$= \\frac{1}{2}\\int\\frac{dx}{x - 1} - \\frac{1}{4}\\int\\frac{2x}{x^{2} + 1}dx + \\frac{1}{2}\\int\\frac{dx}{x^{2} + 1}$\n$= \\frac{1}{2}\\ln|x - 1| - \\frac{1}{4}\\ln\\left( x^{2} + 1 \\right) + \\frac{1}{2}\\tan^{- 1}x + c$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0022-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-২ এ উল্লেখিত চিত্রেরছায়াঘেরা অংশের ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "চিত্রে পরাবৃত্তের সমীকরণ,\n$y^{2} = 4x\\ldots\\ldots\\ldots(1)$\nএবং সরলরেখার সমীকরণ,\n$y = x\\ldots\\ldots\\ldots\\ldots(2)$\n$(1)$নং ও $(2)$নং হতে পাই,\n$x^{2} = 4x$\nবা, $x^{2} - 4x = 0$\nবা, $x(x - 4) = 0$\n$\\therefore x = 0,4$[[img:data/media/hsc-hm1/ch10-image15.png]]\nছেদবিন্দুর ভুজ $0$ ও $4$\nএখানে,\n${y_{1}}^{2} = 4x$ এবং $y_{2} = x$\nবা, $y_{1} = \\pm 2\\sqrt{x}$ এবং $x$-অক্ষের উপর $y_{1}$ধনাতক\nছায়াঘেরা অংশের ক্ষেত্রফল $= \\int_{0}^{4}\\,\\left( y_{1} - y_{2} \\right)dx$\n${= \\int_{0}^{4}\\,(2\\sqrt{x} - x)dx }{= \\left\\lbrack \\frac{x^{\\frac{3}{2}}}{\\frac{3}{2}} - \\frac{x^{2}}{2} \\right\\rbrack_{0}^{4}}{= \\left\\lbrack \\frac{4}{3}x^{\\frac{3}{2}} - \\frac{1}{2}x^{2} \\right\\rbrack_{0}^{4}}$\n$= \\left\\lbrack \\frac{32}{3} - 8 \\right\\rbrack = \\frac{8}{3}$বর্গ একক।\n$\\therefore$ ছায়াঘেরা অংশের ক্ষেত্রফল $\\frac{8}{3}$ বর্গ একক"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-cq-0023",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$g(\\theta)\\mathbf{=}\\frac{d\\theta}{1 + 3\\cos^{2}\\theta}$ এবং $h(x) = \\tan^{- 1}x$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-10-cq-0023-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\int\\frac{1}{1 + \\tan x}dx$ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = \\frac{1}{1 + \\tan x}$\n$\\therefore\\int f(x)dx\\  = \\int\\frac{1}{1 + tanx}dx$\n$= \\int\\frac{1}{1 + \\frac{sinx}{cosx}}dx = \\int\\frac{cosxdx}{cosx + sinx}$\n$= \\frac{1}{2}\\int\\frac{\\left( \\cos x + \\sin x \\right) + \\left( \\cos x - \\sin x \\right)}{\\cos x + \\sin x}dx$\n$= \\frac{1}{2}\\int dx + \\frac{1}{2}\\int\\frac{cosx - sinx}{cosx + sinx}dx$\n$= \\frac{1}{2}x + \\frac{1}{2}ln(cosx + sinx) + c$\n$= \\frac{1}{2}x + \\frac{1}{2}ln(cosx + sinx) + c$\nনির্ণেয় যোজিত ফল : $\\frac{1}{2}x + \\frac{1}{2}ln(cosx + sinx) + c$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0023-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $\\int\\frac{1}{1 + \\tan x}dx = \\frac{1}{2}\\tan^{- 1}\\left( \\frac{\\tan\\theta}{2} \\right) + c.$",
+     "modelAnswer": "দেওয়া আছে, $g(\\theta)\\mathbf{=}\\frac{d\\theta}{1 + 3\\cos^{2}\\theta}$\n$\\therefore\\int g(\\theta)\\  = \\int\\frac{d\\theta}{1 + 3\\cos^{2}\\theta}$\n$= \\int\\frac{d\\theta}{\\sin^{2}\\theta + \\cos^{2}\\theta + 3\\cos^{2}\\theta}$\n$= \\int\\frac{d\\theta}{4\\cos^{2}\\theta + \\sin^{2}\\theta}$\n$= \\int\\frac{\\sec^{2}\\theta d\\theta}{4 + \\tan^{2}\\theta}$ ধরি, $\\tan\\theta = z$\n$= \\int\\frac{dz}{2^{2} + z^{2}}$ বা, $\\sec^{2}{\\theta d\\theta} = dz$\n$= \\frac{1}{2}\\tan^{- 1}\\frac{z}{2} + c$\n$= \\frac{1}{2}\\tan^{- 1}\\left( \\frac{tan\\theta}{2} \\right) + c$\n$\\therefore\\int\\frac{1}{1 + \\tan x}dx = \\frac{1}{2}\\tan^{- 1}\\left( \\frac{\\tan\\theta}{2} \\right) + c.$(দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0023-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\int_{1}^{\\sqrt{3}}\\, h(x)dx$ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $h(x) = \\tan^{- 1}x$\n$\\therefore\\int h(x)dx\\  = \\int x\\tan^{- 1}xdx$\n$= \\tan^{- 1}{x\\int xdx} - \\int\\left\\{ \\frac{d}{dx}\\left( \\tan^{- 1}x \\right)\\int xdx \\right\\} d$\n$= \\frac{1}{2}x^{2}\\tan^{- 1}x - \\frac{1}{2}\\int\\frac{x^{2}}{1 + x^{2}}dx$\n$= \\frac{1}{2}x^{2}\\tan^{- 1}x - \\frac{1}{2}\\int\\frac{1 + x^{2} - 1}{1 + x^{2}}dx$\n$= \\frac{1}{2}x^{2}\\tan^{- 1}x - \\frac{1}{2}\\int dx + \\frac{1}{2}\\int\\frac{dx}{1 + x^{2}}$\n$= \\frac{1}{2}x^{2}\\tan^{- 1}x - \\frac{1}{2}x + \\frac{1}{2}\\tan^{- 1}x + c$\n$\\therefore\\int_{1}^{\\sqrt{3}}\\, h(x)dx\\  = \\left\\lbrack \\frac{1}{2}x^{2}\\tan^{- 1}x - \\frac{1}{2}x + \\frac{1}{2}\\tan^{- 1}x \\right\\rbrack_{1}^{\\sqrt{3}}$\n$= \\left\\{ \\frac{1}{2}(3)\\tan^{- 1}\\sqrt{3} - \\frac{1}{2} \\cdot \\sqrt{3} + \\frac{1}{2}\\tan^{- 1}\\sqrt{3} \\right\\} - \\left( \\frac{1}{2}\\tan^{- 1}1 - \\frac{1}{2} + \\frac{1}{2}\\tan^{- 1}4 \\right)$\n$= \\left( \\frac{3}{2} \\cdot \\frac{\\pi}{3} - \\frac{\\sqrt{3}}{2} + \\frac{1}{2} \\cdot \\frac{\\pi}{3} \\right) - \\left( \\frac{1}{2},\\frac{\\pi}{4} - \\frac{1}{2} + \\frac{1}{2} \\cdot \\frac{\\pi}{4} \\right)$\n$= \\frac{\\pi}{2} + \\frac{\\pi}{6} - \\frac{\\pi}{4} - \\frac{\\sqrt{3}}{2} + \\frac{1}{2} = \\frac{5\\pi}{12} - \\frac{\\sqrt{3}}{2} + \\frac{1}{2}$\nনির্ণেয় মান : $\\frac{5\\pi}{12} - \\frac{\\sqrt{3}}{2} + \\frac{1}{2}.$"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-cq-0024",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\left( \\mathbf{i} \\right)\\mathbf{f}\\left( \\mathbf{x} \\right) = \\frac{\\mathbf{x}\\mathbf{e}^{\\mathbf{x}}}{\\mathbf{(1 + x}\\mathbf{)}^{\\mathbf{2}}}\\left( \\mathbf{ii} \\right)g(x) = x^{2}\\sqrt{4 - x^{2}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-10-cq-0024-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$y\\mathbf{=}\\frac{x}{\\sqrt{1 - x}}$ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $y\\mathbf{=}\\frac{x}{\\sqrt{1 - x}}$\n$\\therefore\\int ydx = \\int\\frac{x}{\\sqrt{1 - x}}dx$\n$= - \\int\\frac{(1 - x) - 1}{\\sqrt{1 - x}}dx$\n$= - \\int\\frac{(1 - x) - 1}{\\sqrt{1 - x}}dx$\n$= - \\int\\left\\{ (1 - x)^{\\frac{1}{2}} - (1 - x)^{- \\frac{1}{2}} \\right\\} dx$\n$= - \\left\\lbrack - \\frac{2}{3}(1 - x)^{\\frac{3}{2}} + 2(1 - x)^{\\frac{1}{2}} \\right\\rbrack + c$\n$= 2\\left\\lbrack \\frac{1}{3}(1 - x)^{\\frac{3}{2}} - (1 - x)^{\\frac{1}{2}} \\right\\rbrack + c$\n$= \\frac{2}{3}(1 - x)^{\\frac{3}{2}} - 2\\sqrt{1 - x} + c$\nনির্ণেয় যোজিত ফল :$\\frac{2}{3}(1 - x)^{\\frac{3}{2}} - 2\\sqrt{1 - x} + c$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0024-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $\\int f(x)dx = \\frac{e^{x}}{1 + x} + c$",
+     "modelAnswer": "দেওয়া আছে, $f(x) = \\frac{xe^{x}}{(1 + x)^{2}}$\n$\\therefore\\int f(x)dx = \\int\\frac{xe^{x}}{(1 + x)^{2}}dx$\n$= \\int\\frac{(x + 1 - 1)e^{x}}{(1 + x)^{2}}dx$\n$= \\int\\frac{e^{x}}{1 + x}dx - \\int\\frac{e^{x}}{(1 + x)^{2}}dx$\n$= \\frac{1}{1 + x}\\int e^{x}dx - \\int\\left\\{ \\frac{d}{dx}\\left( \\frac{1}{1 + x} \\right)\\int e^{x}dx \\right\\} dx - \\int\\frac{e^{x}}{(1 + x)^{2}}dx$\n$= \\frac{e^{x}}{1 + x} + \\int\\frac{e^{x}}{(1 + x)^{2}} - \\int\\frac{e^{x}}{(1 + x)^{2}}dx + c$\n$\\therefore\\int f(x)dx = \\frac{e^{x}}{1 + x} + c.$(দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0024-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$- 1$ থেকে $1$সীমার মধ্যে $\\int g(x)$ এর মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $g(x) = x^{2}\\sqrt{4 - x^{2}}$\n$- 1$ থেকে $1$সীমার মধ্যে\n${\\int_{- 1}^{1}\\, g(x)dx = \\int_{- 1}^{1}\\, x^{2}\\sqrt{4 - x^{2}}dx}{= \\int_{- \\frac{\\pi}{6}}^{\\frac{\\pi}{6}}\\,(2\\sin{\\theta)^{2}\\sqrt{4 - (2sin\\theta)^{2}}}.2cos\\theta d\\theta}$\n$= \\int_{- \\frac{\\pi}{6}}^{\\frac{\\pi}{6}}{8\\sin^{2}\\theta \\cdot cos\\theta\\sqrt{4 - 4\\sin^{2}\\theta}d\\theta}$\n$= \\int_{- \\frac{\\pi}{6}}^{\\frac{\\pi}{6}}{8\\sin^{2}\\theta \\cdot \\cos\\theta.2\\sqrt{1 - \\sin^{2}}d\\theta}$\n$= \\int_{- \\frac{\\pi}{6}}^{\\frac{\\pi}{6}}{16\\sin^{2}\\theta cos\\theta \\cdot cos\\theta d\\theta}$\n$= \\int_{- \\frac{\\pi}{6}}^{\\frac{\\pi}{6}}{16\\sin^{2}\\theta\\cos^{2}\\theta d\\theta}$\n$= \\int_{- \\frac{\\pi}{6}}^{\\frac{\\pi}{6}}{\\,(2sin\\theta cos\\theta)^{2}d\\theta}$\n$= \\int_{- \\frac{\\pi}{6}}^{\\frac{\\pi}{6}}{\\sin^{2}2\\theta d\\theta}$\n$= \\int_{- \\frac{\\pi}{6}}^{\\frac{\\pi}{6}}{\\sin^{2}2\\theta d\\theta}$\n${= 2{\\left\\lbrack \\theta - \\frac{sin4\\theta}{4} \\right\\rbrack^{\\frac{\\pi}{6}}}_{- \\frac{\\pi}{6}}}{= 2\\left\\lbrack \\frac{\\pi}{6} - \\frac{1}{4}sin\\frac{2\\pi}{3} + \\frac{\\pi}{6} + \\frac{1}{4}sin\\left( - \\frac{2\\pi}{3} \\right) \\right\\rbrack}{= 2\\left\\lbrack \\frac{\\pi}{3} - \\frac{1}{4} \\cdot \\frac{\\sqrt{3}}{2} - \\frac{1}{4} \\cdot \\frac{\\sqrt{3}}{2} \\right\\rbrack}{= 2\\left\\lbrack \\frac{\\pi}{3} - \\frac{2\\sqrt{3}}{8} \\right\\rbrack}{= \\frac{2\\pi}{3} - \\frac{\\sqrt{3}}{2}}$\nনির্ণেয় মান : $\\frac{2\\pi}{3} - \\frac{\\sqrt{3}}{2}$"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-cq-0025",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$(i)\\int_{0}^{4}{y\\sqrt{4 - y}}dy;(ii)y^{2} = 4ax$ এবং $x^{2} = 4ay$.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-10-cq-0025-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\int\\tan^{2}x\\sec^{2}xdx$ এর মান নির্ণয় কর।",
+     "modelAnswer": "$\\tan^{2}\\int{x\\sec^{2}{xdx}} = \\int z^{2}dz$ ধরি, $\\tan x = z$\n$= \\frac{z^{3}}{3} + c = \\frac{1}{3}(tanx)^{3} + c\\therefore\\sec^{2}xdx = dz$\n$= \\frac{1}{3}\\tan^{3}x + c$\nনির্ণেয় যোজিত ফল: $\\frac{1}{3}\\tan^{3}x + c$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0025-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $\\int_{0}^{4}\\, y\\sqrt{4 - y}dy = \\frac{128}{15}.$",
+     "modelAnswer": "এখানে,\n$\\int y\\sqrt{4 - y}dy = y\\int\\sqrt{4 - y}dy - \\int\\left\\{ \\frac{d}{dy}(y)\\int\\sqrt{4 - y}dy \\right\\} dy$\n$= - \\frac{2}{3}y(4 - y)^{\\frac{3}{2}} + \\int\\frac{2}{3}(4 - y)^{\\frac{3}{2}}dy$\n$= - \\frac{2}{3}y(4 - y)^{\\frac{3}{2}} - \\frac{4}{15}(4 - y)^{\\frac{5}{2}}$\n$\\int_{0}^{4}\\, y\\sqrt{4 - y}dy\\& = - \\frac{2}{3}\\left\\lbrack y(4 - y)^{\\frac{3}{2}} \\right\\rbrack_{0}^{4} - \\frac{4}{15}\\left\\lbrack (4 - y)^{\\frac{5}{2}} \\right\\rbrack_{0}^{4}$\n$= - \\frac{2}{3}(0 - 0) - \\frac{4}{15}\\left( 0 - 4^{\\frac{5}{2}} \\right)$\n$= - \\frac{4}{15}( - 32)$\n$= \\frac{128}{15}$\n$\\therefore\\int_{0}^{4}\\, y\\sqrt{4 - y}dy = \\frac{128}{15}.$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0025-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$y^{2} = 4ax$ এবং $x^{2} = 4ay$ পরাবৃত্ত দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "এখানে, $x^{2} = 4ay$\nবা, $\\left( \\frac{y^{2}}{4a} \\right)^{2} = 4ay$\nবা, $y^{4} = 64a^{3}y$\nবা, $y\\left( y^{3} - 64a^{3} \\right) = 0$\n$\\therefore$ হয়, $y = 0$\nঅথবা, $y^{3} - 64a^{3} = 0$\nবা, $y^{3} = (4a)^{3}$\n$\\therefore y = 4a$\n$y = 4a$ হলে $x^{2} = 16a^{2}\\therefore x = 4a$\n$\\therefore$ ছেদবিন্দু $C(4a,\\ 4a)$\nনির্ণেয় ক্ষেত্রফল$=$ ক্ষেত্র $OACN -$ ক্ষেত্র $OBCN$\n${= \\int\\left( y_{1} - y_{2} \\right)dx }{= \\int_{0}^{4a}\\,\\left( 2a^{\\frac{1}{2}}x^{\\frac{1}{2}} - \\frac{x^{2}}{4a} \\right)dx }{= 2a^{\\frac{1}{2}}\\int_{0}^{4a}\\, x^{\\frac{1}{2}}dx - \\frac{1}{4a}\\int_{0}^{4a}\\, x^{2}dx }{= 2a^{\\frac{1}{2}} \\cdot \\frac{2}{3}\\left\\lbrack \\left( x^{3/2} \\right) \\right\\rbrack_{0}^{4a} - \\frac{1}{4a}\\left\\lbrack \\frac{x^{3}}{3} \\right\\rbrack_{0}^{4a}}$\n${= \\frac{4a^{\\frac{1}{2}}}{3} \\cdot (4a)^{\\frac{3}{2}} - \\frac{1}{4a} \\cdot \\frac{1}{3}(4a)^{3} }{= \\frac{32}{3}a^{\\frac{1}{2}} \\cdot a^{\\frac{3}{2}} - \\frac{16}{3}a^{2} }{= \\frac{32}{3}a^{2} - \\frac{16}{3}a^{2} }{= \\frac{32a^{2} - 16a^{2}}{3} = \\frac{16}{3}a^{2}}$\n$\\therefore$পরাবৃত্ত দুইটি দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল $\\frac{16}{3}a^{2}.$২"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-cq-0026",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$f(x) = \\frac{1}{\\sqrt{5 - 4x^{2}}}\\ ,\\ g(x) = \\frac{\\ln{(\\sec^{- 1}x)}}{x\\sqrt{x^{2} - 1}}$ এবং $h(x) = \\frac{x^{2}}{a^{2}} + \\frac{y^{2}}{b^{2}} = 1.$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-10-cq-0026-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\int f(x)dx$ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = \\frac{1}{\\sqrt{5 - 4x^{2}}}$\n$\\therefore\\int f(x)dx = \\int\\frac{1}{\\sqrt{5 - 4x^{2}}}dx$\n$= \\int\\frac{dx}{\\sqrt{4\\left( \\frac{5}{4} - x^{2} \\right)}}$\n$= \\int\\frac{dx}{2\\sqrt{\\frac{5}{4} - x^{2}}}$\n$= \\frac{1}{2}\\int\\frac{dx}{\\sqrt{\\left( \\frac{\\sqrt{5}}{2} \\right)^{2} - x^{2}}}$\n$= \\frac{1}{2}\\sin^{- 1}\\frac{x}{\\frac{\\sqrt{5}}{2}} + c$\n$= \\frac{1}{2}\\sin^{- 1}\\frac{2x}{\\sqrt{5}} + c$\nনির্ণেয় যোজিত মান : $\\frac{1}{2}\\sin^{- 1}\\frac{2x}{\\sqrt{5}} + c$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0026-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\int_{}^{}{g(x)dx}$ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে,\n$g(x) = \\frac{ln\\left( \\sec^{- 1}x \\right)}{x\\sqrt{x^{2} - 1}}$\n$\\therefore\\int g(x)dx = \\int\\frac{ln\\left( \\sec^{- 1}x \\right)}{x\\sqrt{x^{2} - 1}}dx$\n$= \\int lnzdz = lnz\\int dz - \\int\\left\\{ \\frac{d}{dz}(lnz)\\int dz \\right\\} dz$\n$= zlnz - \\int_{}^{}{\\frac{1}{z}.z}dz + c$\n$= zlnz - \\int dz + c$\n${= zlnz - z + c }{= z(lnz - 1) + c }{= \\sec^{- 1}x\\left\\{ ln\\left( \\sec^{- 1}x \\right) - 1 \\right\\} + c}$\nনির্ণেয় যোজিত ফল : $\\sec^{- 1}x\\left\\{ ln\\left( \\sec^{- 1}x \\right) - 1 \\right\\} + c$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0026-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$h(x)$ দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $h(x) = \\frac{x^{2}}{a^{2}} + \\frac{y^{2}}{b^{2}} = 1$\nএখানে, $\\frac{x^{2}}{a^{2}} + \\frac{y^{2}}{b^{2}} = 1$ বক্ররেখা, $x$-অক্ষ এবং দ্বারা আবদ্ধ ক্ষেত্র হচ্ছে প্রদত্ত উপবৃত্তের মোট\n[[img:data/media/hsc-hm1/ch10-image16.png]]\nক্ষেত্রফল এক-চতুর্থাংশ। প্রদত্ত সমীকরণ হতে,\n$y^{2} = b^{2}\\left( 1 - \\frac{x^{2}}{a^{2}} \\right)$\n$\\therefore y = b\\sqrt{1 - \\frac{x^{2}}{a^{2}}}$\nউপবৃত্তের কেন্দ্রবিন্দু $(0,0)$ এবং $A^{'}A = 2a$\n$\\therefore OA = a$\n$\\therefore$ প্রথম চতুর্ভাগের ক্ষেত্রফল\n${= \\int_{0}^{2}\\, ydx = \\int_{0}^{a}\\, b\\sqrt{1 - \\frac{x^{2}}{a^{2}}dx}}{= \\frac{b}{a}\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{a^{2} - x^{2}}dx}{= \\frac{b}{a}\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{a^{2} - a^{2}\\sin^{2}\\theta} \\cdot acos\\theta d\\theta}{= ab\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{1 - \\sin^{2}\\theta} \\cdot cos\\theta d\\theta}{= \\frac{ab}{2}\\int_{0}^{\\frac{\\pi}{2}}\\, 2\\cos^{2}\\theta d\\theta}$\n${= \\frac{ab}{2}\\int_{0}^{\\frac{\\pi}{2}}\\,(1 + cos2\\theta)d\\theta = \\frac{ab}{2}\\left\\lbrack \\theta + \\frac{sin2\\theta}{2} \\right\\rbrack_{0}^{\\frac{\\pi}{2}}}{= \\frac{ab}{2}\\left\\lbrack \\frac{\\pi}{2} + \\frac{sin\\pi}{2} - 0 - 0 \\right\\rbrack = \\frac{\\pi ab}{4} + 0 = \\frac{\\pi ab}{4}}$\n$\\therefore$ সমগ্র উপবৃত্তের ক্ষেত্রফল $= 4 \\times \\frac{\\pi ab}{4} = \\pi ab$\nনির্ণেয় ক্ষেত্রফল $\\pi ab$ বর্গ একক।"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-cq-0027",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$f(x) = \\frac{\\tan\\left( \\sin^{- 1}x \\right)}{\\sqrt{1 - x^{2}}}\\ ,\\ g(x) = \\frac{1}{x\\left( 1 + \\ln x \\right)^{2}}\\ ,\\ h(x) = x^{2} + y^{2}.$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-10-cq-0027-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\int f(x)dx$ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = \\frac{\\tan\\left( \\sin^{- 1}x \\right)}{\\sqrt{1 - x^{2}}}$\n$\\therefore\\int f(x)dx = \\int\\frac{tan\\left( \\sin^{- 1}x \\right)}{\\sqrt{1 - x^{2}}}dx$\n$= tan\\int{zdz}$ ধরি, $\\sin^{- 1}x = z$\n$= \\ln{\\sec z} + c,64\\sqrt{1}c\\therefore\\frac{1}{\\sqrt{1 - x^{2}}}dx = dz$\n$= lnsec\\left( \\sin^{- 1}x \\right) + c$\nনির্ণেয় যোজিত ফল : $lnsec\\left( \\sin^{- 1}x \\right) + c$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0027-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\int_{1}^{e^{2}}\\, g(x)dx$ এর মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $g(x) = \\frac{1}{x\\left( 1 + \\ln x \\right)^{2}}$\n$\\therefore\\int_{1}^{e^{2}}\\, g(x)dx = \\int_{1}^{e^{2}}\\,\\frac{1}{x(1 + lnx)^{2}}dx$\n$= \\int_{1}^{3}\\,\\frac{dp}{p^{2}} = \\left\\lbrack - \\frac{1}{p} \\right\\rbrack_{1}^{3}$ ধরি, $1 + \\ln x = p$\n$= - \\frac{1}{3} + 1 = \\frac{- 1 + 3}{3} = \\frac{2}{3}\\therefore\\frac{1}{x}\\ dx = dp$\n$x = 1$ হলে, $p = 1$\n$x = e^{2}$ হলে, $p = 3$\nনির্ণেয় মান : $\\frac{2}{3}$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0027-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$h(x) = 25$ এবং $x = 3$ সরলরেখা দ্বারা সীমাবদ্ধ ক্ষেত্রের ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $h(x) = x^{2} + y^{2}$\nএখানে, $h(x) = 25$\nবা, $x^{2} + y^{2} = 25$\nবা, $y^{2} = 25 - x^{2}$\nবা, $y = \\sqrt{25 - x^{2}}$\nএবং $x = 3$\n$h(x) = 25$ এবং $x = 3$ সরলরেখা দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল\n${= 2\\int_{3}^{5}\\, ydx}{= 2\\int_{3}^{5}\\,\\sqrt{25 - x^{2}}}{= 2\\int_{\\sin^{- 1}\\frac{3}{5}}^{\\frac{\\pi}{2}}\\,\\sqrt{25 - 25\\sin^{2}\\theta}.5cos\\theta d\\theta}{= 2\\int_{\\sin^{- 1}\\frac{3}{5}}^{\\frac{\\pi}{2}}\\,\\sqrt{25\\left( 1 - \\sin^{2}\\theta \\right)}.5cos\\theta d\\theta}$\n$= 2\\int_{\\sin^{- 1}\\frac{3}{5}}^{\\frac{\\pi}{2}}5cos\\theta.5cos\\theta d\\theta$ধরি, $x = 5\\sin\\theta$\n$= 2\\int_{\\sin^{- 1}}^{\\frac{\\pi}{2}}\\, 25\\cos^{2}\\theta d\\theta$ $\\therefore dx = 5cos\\theta\\ d\\theta$\n$= 25\\int_{\\sin^{- 1}\\frac{3}{5}}^{\\frac{\\pi}{2}}\\, 2\\cos^{2}\\theta d\\theta x = 3$হলে, $\\theta = \\sin^{- 1}\\frac{3}{5}$\n$= 25\\int_{\\sin^{- 1}\\frac{3}{5}}^{\\frac{\\pi}{2}}\\,(1 + cos2\\theta)d\\theta x = 5$হলে, $\\theta = \\frac{\\pi}{2}$\n${= 25\\left\\lbrack \\theta + \\frac{1}{2}sin2\\theta \\right\\rbrack_{\\sin^{- 1}\\frac{3}{5}}^{\\frac{\\pi}{2}}}{= 25\\lbrack\\theta + sin\\theta cos\\theta\\rbrack_{\\sin^{- 1}\\frac{\\pi}{2}}^{\\frac{\\pi}{2}} }{= 25\\left\\{ \\frac{\\pi}{2} + 0 - \\sin^{- 1}\\frac{3}{5} - sin\\left( \\sin^{- 1}\\frac{3}{5} \\right)cos\\left( \\sin^{- 1}\\frac{3}{5} \\right) \\right\\}}{= 25\\left\\{ \\frac{\\pi}{2} - \\sin^{- 1}\\frac{3}{5} - \\frac{3}{5}cos\\left( \\cos^{- 1}\\frac{4}{5} \\right) \\right\\}}{= 25\\left( \\frac{\\pi}{2} - \\sin^{- 1}\\frac{3}{5} - \\frac{3}{5} \\cdot \\frac{4}{5} \\right)}$\n$= \\left( \\frac{25\\pi}{2} - 25\\sin^{- 1}\\frac{3}{5} - 12 \\right)$বর্গ একক\nনির্ণেয় ক্ষেত্রফল $\\left( \\frac{25\\pi}{2} - 25\\sin^{- 1}\\frac{3}{5} - 12 \\right)$ বর্গ একক।"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-cq-0028",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc-hm1/ch10-image17.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-10-cq-0028-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\int\\tan^{2}xdx$ নির্ণয় কর।",
+     "modelAnswer": "$\\tan^{2}\\int{xdx} = \\int\\left( \\sec^{2}x - 1 \\right)dx$\n$= \\sec^{2}\\int{xdx} - \\int dx$\n$= tanx - x + c$\nনির্ণেয় যোজিত ফল : $tanx - x + c$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0028-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\int_{0}^{4}\\, y\\sqrt{4 - y}dy$ নির্ণয় কর।",
+     "modelAnswer": "সৃজনশীল প্রশ্ন ২৫(খ) নং এর সমাধান দ্রষ্টব্য।"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0028-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে উল্লিখিত বৃত্তের ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "এখানে, বৃত্তের কেন্দ্র $O(0,0)$\nএবং ব্যাসার্ধ, $r = a$ একক\n$\\therefore$ বৃত্তের সমীকরণ,\n$x^{2} + y^{2} = a^{2}$\nবা, $y^{2} = a^{2} - x^{2}$\nবা, $y = \\sqrt{a^{2} - x^{2}}$\nবৃত্তের ক্ষেত্রফল $4 \\times \\lbrack x$-অক্ষ এবং কোটি $x = 0$ ও $x = a$ দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল $\\rbrack$ ধরি,$x = {asin}\\theta$\n$= 4\\int_{0}^{a}\\, ydx$ $\\therefore dx = {a\\cos}\\theta d\\theta$\n$= 4\\int_{0}^{a}\\,\\sqrt{a^{2} - x^{2}}dx$\n${= 4\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{a^{2} - a^{2}\\sin^{2}\\theta} \\cdot acos\\theta d\\theta}{= 4\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{a^{2}\\left( 1 - \\sin^{2}\\theta \\right)} \\cdot acos\\theta d\\theta}$\n${= 4\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{a^{2}\\cos^{2}\\theta} \\cdot acos\\theta d\\theta = \\frac{\\pi}{2}\\int_{0}^{\\frac{\\pi}{2}}\\, acos\\theta \\cdot acos\\theta d\\theta = 4\\int_{0}^{\\frac{\\pi}{2}}\\, a^{2}\\cos^{2}\\theta d\\theta = 2a^{2}\\int_{0}^{2}\\, 2\\cos^{2}\\theta d\\theta}{= 2a^{2}\\int_{0}^{2}\\,\\left\\lbrack (1 + cos2\\theta)d\\theta = 2a^{2}\\left\\lbrack \\theta + \\frac{sin2\\theta}{2} \\right\\rbrack_{0}^{\\frac{\\pi}{2}} \\right.\\ }{= 2a^{2}\\left\\lbrack \\frac{\\pi}{2} + \\frac{sin\\pi}{2} - 0 - \\frac{sin0}{2} \\right\\rbrack = 2a^{2}\\left\\lbrack \\frac{\\pi}{2} + 0 - 0 \\right\\rbrack}$\n$= \\pi a^{2}$\nনির্ণেয় বৃত্তের ক্ষেত্রফল $\\pi a^{2}$ বর্গ একক।",
+     "answerTables": [
+      {
+       "head": [
+        "$x$",
+        "$0$",
+        "$a$"
+       ],
+       "rows": [
+        [
+         "$\\theta$",
+         "$0$",
+         "$\\frac{\\pi}{2}$"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-cq-0029",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$f(x) = \\sin x,\\ g(x) = \\cos x.$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-10-cq-0029-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\int g^{2}xdx$ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $g(x) = \\cos x$\n$\\therefore\\ g^{2}(x) = \\cos^{2}x$\n$\\therefore\\int g^{2}xdx = \\int\\cos^{2}xdx$\n$= \\frac{1}{2}\\int 2\\cos^{2}xdx$\n$= \\frac{1}{2}\\int(1 + cos2x)dx$\n$= \\frac{1}{2}\\left( x + \\frac{1}{2}sin2x \\right) + c$\n$= \\frac{1}{2}x + \\frac{1}{4}sin2x + c$\nনির্ণেয় যোজিত ফল : $\\frac{1}{2}x + \\frac{1}{4}sin2x + c$."
+    },
+    {
+     "id": "hsc-hm1-10-cq-0029-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\int_{}^{}{\\frac{g(x)}{{\\{ 1 - f(x)\\}}^{2}}dx}$ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = \\sin x$ এবং $g(x) = \\cos x$\n$\\therefore\\int\\frac{g(x)}{\\{ 1 - f(x)\\}^{2}}dx = \\int\\frac{cosx}{(1 - sinx)^{2}}dx$\n$= \\int\\frac{- dy}{y^{2}}$ ধরি, $1 - \\sin x = y$\n$= \\frac{1}{y} + c$ বা, $- \\cos xdy = dx$\n$= \\frac{1}{1 - sinx} + c$ $\\therefore\\cos x = - dy$\nনির্ণেয় যোজিত ফল : $\\frac{1}{1 - sinx} + c$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0029-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\int_{0}^{\\frac{\\pi}{2}}{g^{3}(x)\\sqrt{f(x)}dx}$ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = \\sin x$ এবং $,\\ g(x) = \\cos x$\n$\\therefore\\int_{0}^{\\frac{\\pi}{2}}\\, g^{3}(x)\\sqrt{f(x)}dx = \\int_{0}^{\\frac{\\pi}{2}}\\,\\cos^{3}x\\sqrt{sinx}dx$\n$= \\int_{0}^{\\frac{\\pi}{2}}\\,\\cos^{2}xcosx\\sqrt{sinx}dx$\n$= \\int_{0}^{\\frac{\\pi}{2}}\\,\\left( 1 - \\sin^{2}x \\right)cosx\\sqrt{sinx}dx$\n$= \\int_{0}^{1}{(1 - z^{2})\\sqrt{z}}dz$ ধরি, $\\sin x = z$\n$= \\int_{0}^{1}\\,\\left( z^{\\frac{1}{2}} - z^{\\frac{5}{2}} \\right)dz$ বা, $\\cos xdx = dz$\n${= \\left\\lbrack \\frac{z^{\\frac{3}{2}}}{\\frac{3}{2}} \\right\\rbrack_{0}^{1} - \\left\\lbrack \\frac{\\frac{\\pi}{2}}{\\frac{7}{2}} \\right\\rbrack_{0}^{1}}{= \\frac{2}{3}\\lbrack 1 - 0\\rbrack - \\frac{2}{7}\\lbrack 1 - 0\\rbrack}$\n$= \\frac{2}{3} - \\frac{2}{7} = \\frac{14 - 6}{21} = \\frac{8}{21}$\nনির্ণেয় মান : $\\frac{8}{21}$",
+     "answerTables": [
+      {
+       "head": [
+        "$x$",
+        "$0$",
+        "$\\frac{\\pi}{2}$"
+       ],
+       "rows": [
+        [
+         "$z$",
+         "$0$",
+         "$1$"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-cq-0030",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$f(x) = x^{4}$ একটি ফাংশন।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-10-cq-0030-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\int{5cos4xsin3xdx} = ?$",
+     "modelAnswer": "$\\int 5cos4xsin3xdx = \\frac{5}{2}\\int 2cos4xsin3xdx$\n${= \\frac{5}{2}\\int\\{ sin(4x + 3x) - sin(4x - 3x)\\} dx}{= \\frac{5}{2}\\int\\{ sin7x - sinx\\} dx}{= \\frac{5}{2}\\int sin7xdx - \\frac{5}{2}\\int sinxdx}{= \\frac{5}{2}\\left( - \\frac{cos7x}{7} \\right) - \\frac{5}{2}( - cosx) + c}{= \\frac{5}{2}cosx - \\frac{5}{14}cos7x + c}$\nনির্ণেয় যোজিতফল : $\\frac{5}{2}cosx - \\frac{5}{14}cos7x + c$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0030-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f(\\sin x)$ এর যোগজ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = x^{4}$\n${\\therefore f(sinx)dx = \\sin^{4}xdx}{= \\int\\left( \\sin^{2}x \\right)^{2}dx}{= \\frac{1}{4}\\int\\left( 2\\sin^{2}x \\right)^{2}dx}{= \\frac{1}{4}\\int(1 - cos2x)^{2}dx}{= \\frac{1}{4}\\int\\left( 1 - 2cos2x + \\cos^{2}2x \\right)dx}{= \\frac{1}{4}\\int dx - \\frac{1}{2}\\int cos2xdx + \\frac{1}{4}\\int\\cos^{2}2xdx}{= \\frac{1}{4}x - \\frac{1}{2} \\cdot \\frac{sin2x}{2} + \\frac{1}{8}\\int 2\\cos^{2}2xdx}{= \\frac{1}{4}x - \\frac{1}{4}sin2x + \\frac{1}{8}\\int(1 + cos4x)dx}{= \\frac{1}{4}x - \\frac{1}{4}sin2x + \\frac{1}{8}\\int dx + \\frac{1}{8}\\int cos4xdx}{= \\frac{1}{4}x - \\frac{1}{4}sin2x + \\frac{1}{8}x + \\frac{1}{8} \\cdot \\frac{sin4x}{4} + c}{= \\frac{3}{8}x - \\frac{1}{4}sin2x + \\frac{1}{32}sin4x + c}$\nনির্ণেয় যোগজ $\\frac{3}{8}x - \\frac{1}{4}sin2x + \\frac{1}{32}sin4x + c$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0030-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "যোগজীকরণের সাহায্যে উপবৃত্তটির ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "ধরি, উপবৃত্তির সমীকরণ, $\\frac{x^{2}}{a^{2}} + \\frac{y^{2}}{b^{2}} = 1;$ যেখানে $a > b$\nচিত্র হতে, $a = 3$ এবং $b = 3$\n$\\therefore$ উপবৃত্তটির সমীকরণ, $\\frac{x^{2}}{3^{2}} + \\frac{y^{2}}{2^{2}} = 1$\nবা, $\\frac{x^{2}}{9} + \\frac{y^{2}}{4} = 1$\nবা, $4x^{2} + 9y^{2} = 36$\nবা, $9y^{2} = 36 - 4x^{2}$\nবা, $9y^{2} = 4\\left( 9 - x^{2} \\right)$\nবা, $y^{2} = \\frac{4}{0}\\left( 9 - x^{2} \\right)$\nবা, $y = \\frac{2}{3}\\sqrt{9 - x^{2}}$\nউপবৃত্তটি দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল $= 4\\int_{0}^{a}\\, ydx$\n${= 4\\int_{0}^{3}\\,\\frac{2}{3}\\sqrt{9 - x^{2}}dx}{= \\frac{8}{3}\\int_{0}^{3}\\,\\sqrt{9 - x^{2}}dx}{= \\frac{8}{3}\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{9 - 9\\sin^{2}\\theta} \\cdot 3cos\\theta d\\theta}{= \\frac{8}{3}\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{9\\left( 1 - \\sin^{2}\\theta \\right)} \\cdot 3cos\\theta d\\theta }$ $= \\frac{8}{3}\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{9\\cos^{2}\\theta} \\cdot 3cos\\theta d\\theta$ধরি, $x = 3\\sin\\theta$\n$= \\frac{8}{3}\\int_{0}^{\\frac{\\pi}{2}}\\, 3cos\\theta \\cdot 3cos\\theta d\\theta$ বা, $dx = 3\\cos\\theta d\\theta$\n$= \\frac{8}{3}\\int_{0}^{\\frac{\\pi}{2}}\\, 9\\cos^{2}\\theta d\\theta$ x=0 হলে, $\\theta = 0$\nx=3 হলে, $\\theta = \\frac{\\pi}{2}$\n${= 12\\int_{0}^{\\frac{\\pi}{2}}\\, 2\\cos^{2}\\theta d\\theta}{= 12\\int_{0}^{\\frac{\\pi}{2}}\\,(1 + cos2\\theta)d\\theta}{= 12\\left\\lbrack \\theta + \\frac{sin2\\theta}{2} \\right\\rbrack_{0}^{\\frac{\\pi}{2}}}{= 12\\left\\lbrack \\frac{\\pi}{2} + \\frac{sin\\pi}{2} - 0 - \\frac{sin0}{2} \\right\\rbrack}$\n$= 12\\left\\lbrack \\frac{\\pi}{2} + 0 - 0 \\right\\rbrack = 6\\pi$\nনির্ণেয় উপবৃত্তের ক্ষেত্রফল $6\\pi$ বর্গ একক।"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-cq-0031",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$h(t) = \\sec^{2}t\\ ,\\ 9x^{2} + 16y^{2} = 144$ একটি উপবৃত্তের সমীকরণ।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-10-cq-0031-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\int_{0}^{ln4}\\,\\frac{e^{t}}{2 + e^{t}}dt$ এর মান কত ?",
+     "modelAnswer": "$\\int_{0}^{ln4}\\,\\frac{e^{t}}{2 + e^{t}}dt = \\int_{3}^{6}\\,\\frac{dp}{p}$\n$= \\lbrack lnp\\rbrack_{3}^{6}$ ধরি, $2 + e^{t} = p$\n$= ln6 - ln3$ $\\therefore e^{'}dt = dp$\n$= ln\\frac{6}{3} = ln2$ $t = 0$হলে, $p = 3$\n$t = \\ln 4$হলে, $p = 6$\nনির্ণেয় মান : $ln2$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0031-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\int\\frac{dt}{1 + \\frac{3}{h(t)}}$ এর যোগজীকরণ কর।",
+     "modelAnswer": "দেওয়া আছে, $h(t) = \\sec^{2}t$\n$\\therefore\\int\\frac{dt}{1 + \\frac{3}{h(t)}} = \\int\\frac{dt}{1 + \\frac{3}{\\sec^{2}t}}$\n$= \\int\\frac{dt}{1 + 3\\cos^{2}t}$\n$= \\int\\frac{dt}{\\sin^{2}t + \\cos^{2}t + 3\\cos^{2}t}\\lbrack\\because\\sin^{2}t + \\cos^{2}t = 1\\rbrack$\n$= \\int\\frac{dt}{4\\cos^{2}t + \\sin^{2}t}$ ধরি, $\\tan t = z$\n$= \\int\\frac{\\sec^{2}tdt}{4 + \\tan^{2}t} = \\int\\frac{dz}{2^{2} + z^{2}}\\therefore\\sec^{2}tdt = dz$\n$= \\frac{1}{2}\\tan^{- 1}\\frac{z}{2} + c$\n$= \\frac{1}{2}\\tan^{- 1}\\left( \\frac{\\tan^{- 1}t}{2} \\right) + c$\nনির্ণেয় যোজিত ফল : $\\frac{1}{2}\\tan^{- 1}\\left( \\frac{\\tan^{- 1}t}{2} \\right) + c$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0031-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের উপবৃত্ত দ্বারা বেষ্টিত ক্ষেত্রের ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত উপবৃত্তের সমীকরণ,\n$9x^{2} + 16y^{2} = 144$\nবা, $16y^{2} = 144 - 9x^{2}$\nবা, $16y^{2} = 9(16 - x^{2})$\n[[img:data/media/hsc-hm1/ch10-image18.png]]\nবা, $y^{2} = \\frac{9(16 - x^{2})}{16}$\nবা, $y = \\sqrt{\\frac{9(16 - x^{2})}{16}}$\nবা, $y = \\frac{3}{4}\\sqrt{4^{2} - x^{2}}$\nউপবৃত্তটি দ্বারা বেষ্টিত ক্ষেত্রের ক্ষেত্রফল $= 4\\int_{0}^{a}\\, ydx$\n$= 4\\int_{0}^{4}\\,\\frac{3}{4}\\sqrt{4^{2} - x^{2}}dx$ ধরি,$x = 4\\sin\\theta$\n$= 4 \\cdot \\frac{3}{4}\\int_{0}^{4}\\,\\sqrt{4^{2} - x^{2}}dx$বা, $dx = 4\\cos\\theta\\ d\\theta$\n$= 3\\int_{0}^{4}\\,\\sqrt{4^{2} - x^{2}}dx$\n${= 3\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{4^{2} - 4^{2}\\sin^{2}\\theta} \\cdot 4cosd\\theta}{= 3\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{4^{2}\\left( 1 - \\sin^{2}\\theta \\right)} \\cdot 4cos\\theta d\\theta}{= 3\\int_{0}^{\\frac{\\pi}{2}}\\, 4cos\\theta \\cdot 4cos\\theta d\\theta}$\n${= 24\\int_{0}^{\\frac{\\pi}{2}}\\, 2\\cos^{2}\\theta d\\theta = 24\\int_{0}^{\\frac{\\pi}{2}}\\,(1 + cos2\\theta)d\\theta}{= 24\\left\\lbrack \\theta + \\frac{sin2\\theta}{2} \\right\\rbrack_{0}^{\\frac{\\pi}{2}}}{= 24\\left\\lbrack \\frac{\\pi}{2} + 0 - 0 - 0 \\right\\rbrack = 24 \\times \\frac{\\pi}{2} = 12\\pi}$\nনির্ণেয় ক্ষেত্রফল $12\\pi$ বর্গএকক।",
+     "answerTables": [
+      {
+       "head": [
+        "$x$",
+        "$0$",
+        "$4$"
+       ],
+       "rows": [
+        [
+         "$\\theta$",
+         "$0$",
+         "$\\frac{\\pi}{2}$"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-cq-0032",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$x^{2} + y^{2} = 25$ একটি বৃত্ত এবং $f(x) = x - 3$ একটি ফাংশন।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-10-cq-0032-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\int_{3}^{6}\\, f(x)dx$ নির্ণয় কর।",
+     "modelAnswer": "এখানে, $f(x) = x - 3$\n$\\int_{3}^{6}\\, f(x)dx = \\int_{3}^{6}\\,(x - 3)dx$\n$= \\left\\lbrack \\frac{x^{2}}{2} - 3x \\right\\rbrack_{3}^{6}$\n$= \\left( \\frac{36}{2} - 18 \\right) - \\left( \\frac{9}{2} - 9 \\right)$\n$= (18 - 18) - \\left( \\frac{9 - 18}{2} \\right) = 0 - \\left( \\frac{- 9}{2} \\right) = \\frac{9}{2}$\nনির্ণেয় মান $\\frac{9}{2}$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0032-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\int_{0}^{5}\\, ydx$ নির্ণয় কর।",
+     "modelAnswer": "এখানে, $x^{2} + y^{2} = 25$\nবা, $y^{2} = 25 - x^{2}$\nবা, $y = \\sqrt{25 - x^{2}}$\n$\\therefore\\int_{0}^{5}\\, ydx = \\int_{0}^{5}\\,\\sqrt{25 - x^{2}}dx$\n$= \\int_{0}^{\\pi/2}\\,\\sqrt{(5)^{2} - (5sin\\theta)^{2}}5cos\\theta d\\theta$\n$= 5\\int_{0}^{\\pi/2}\\,\\sqrt{1 - \\sin^{2}\\theta}5cos\\theta d\\theta$\n$= 25\\int_{0}^{\\pi/2}\\, cos\\theta \\cdot cos\\theta d\\theta$ ধরি, $\\sqrt{x} = 5\\sin\\theta$\n$= \\frac{25}{2}\\int_{0}^{\\pi/2}\\, 2\\cos^{2}\\theta d\\theta$ $\\therefore dx = 5\\cos\\theta\\ d\\theta$\n$= \\frac{25}{2}\\int_{0}^{\\pi/2}\\,(1 + cos2\\theta)d\\theta$\n$= \\frac{25}{2}\\left\\lbrack \\theta + \\frac{sin2\\theta}{2} \\right\\rbrack_{0}^{\\pi/2}$\n$= \\frac{25}{2}\\left\\{ \\left( \\frac{\\pi}{2} + 0 \\right) - (0 + 0) \\right\\} = \\frac{25\\pi}{4}$\nনির্ণেয় মান : $\\frac{25\\pi}{4}$",
+     "answerTables": [
+      {
+       "head": [
+        "$x$",
+        "$0$",
+        "$5$"
+       ],
+       "rows": [
+        [
+         "$y$",
+         "$0$",
+         "$\\frac{\\pi}{2}$"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "hsc-hm1-10-cq-0032-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "বৃত্তটি এবং $f(x) = 0$ রেখা দ্বারা আবদ্ধ ক্ষুদ্রতর ক্ষেত্রের ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "$f(x) = 0$ বা, $x - 3 = 0$\nঅর্থাৎ $x = 3,\\ x = 5,x$ অক্ষ এবং\n$y = \\sqrt{25 - x^{2}}$ দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল\n$= 2\\int_{3}^{5}\\, ydx$\n$= 2\\int_{3}^{5}\\,\\sqrt{25 - x^{2}}dx$[[img:data/media/hsc-hm1/ch10-image19.png]]\n$x = 5\\sin\\theta$ হলে,\n$dx = 5\\cos\\theta\\ d\\theta$\nএবং $\\sqrt{25 - x^{2}} = \\sqrt{25 - 25\\sin^{2}\\theta}$\n$= 5\\sqrt{1 - \\sin^{2}\\theta} = 5\\cos\\theta$\n$x = 3$ হলে, $\\sin\\theta = \\frac{3}{5}$ বা, $\\theta = \\sin^{- 1}\\frac{3}{5}$\nএবং $x = 5$ হলে, $\\sin\\theta = 1$ বা, $\\theta = \\frac{\\pi}{2}$\nউল্লেখিত বৃত্ত এবং $f(x) = 0$ রেখা দ্বারা আবদ্ধ ক্ষুদ্রতম খেতটি ক্ষেত্রফল\n$= 2\\int_{\\sin^{- 1}\\frac{3}{5}}^{\\frac{\\pi}{2}}\\, 25\\cos^{2}\\theta d\\theta$\n${= 25\\int_{\\sin^{- 1}\\frac{3}{5}}^{\\frac{\\pi}{2}}\\, 2\\cos^{2}\\theta d\\theta }{= 25 \\cdot \\int_{\\sin^{- 1}\\frac{3}{5}}^{\\frac{\\pi}{2}}\\,(1 + cos2\\theta)d\\theta}$\n${= 25\\left\\lbrack \\theta + \\frac{1}{2}sin2\\theta \\right\\rbrack_{\\sin^{- 1}\\frac{3}{5}}^{\\frac{\\pi}{2}} }{= 25\\lbrack\\theta + sin\\theta cos\\theta\\rbrack_{\\sin^{- 1}\\frac{3}{5}}^{\\frac{\\pi}{2}} }{= 25\\left\\lbrack \\frac{\\pi}{2} + 0 - \\sin^{- 1}\\frac{3}{5} - sin\\left( \\sin^{- 1}\\frac{3}{5} \\right)cos\\left( \\sin^{- 1}\\frac{3}{5} \\right) \\right\\rbrack }{= 25\\left\\lbrack \\frac{\\pi}{2} - \\sin^{- 1}\\frac{3}{5} - \\frac{3}{5}cos\\left( \\cos^{- 1}\\frac{4}{5} \\right) \\right\\rbrack }{= 25\\left\\lbrack \\frac{\\pi}{2} - \\sin^{- 1}\\frac{3}{5} - \\frac{3}{5} \\cdot \\frac{4}{5} \\right\\rbrack }$ $= \\left( \\frac{25\\pi}{2} - 25\\sin^{- 1}\\frac{3}{5} - 12 \\right)$বর্গ একক\nনির্ণেয় ক্ষেত্রফল : $\\left( \\frac{25\\pi}{2} - 25\\sin^{- 1}\\frac{3}{5} - 12 \\right)$বর্গ একক"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-cq-0033",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{=}\\mathbf{cos\\ x}$ একটি ফাংশন এবং $\\mathbf{x}^{\\mathbf{2}}\\mathbf{+}\\mathbf{y}^{\\mathbf{2}}\\mathbf{= 25}$ একটি বৃত্তের সমীকরণ।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-10-cq-0033-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\int\\frac{tanx}{ln\\{ f(x)\\}}dx$ এর যোগজ নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত ফাংশন, $f(x) = cos\\ x$\n$\\therefore\\ \\int\\frac{\\tan x}{\\ln\\left\\{ f(x) \\right\\}}dx = \\int\\frac{\\tan x}{\\ln\\left( \\cos x \\right)}$\n$= - \\int\\frac{dz}{z}$ ধরি, $\\ln\\left( \\cos x \\right) = z$\n$= - \\ln z + c$ $\\therefore\\frac{1}{\\cos x}( - sinx)dx = dz$\n$= - \\ln\\left\\{ \\ln\\left( \\cos x \\right) \\right\\} + c$ বা, $\\tan xdx = - dz$\nনির্ণেয় যোজিত ফল :$\\  - \\ln\\left\\{ \\ln\\left( \\cos x \\right) \\right\\} + c$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0033-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\int_{0}^{\\frac{\\pi}{2}}\\,\\frac{1}{1 + \\frac{f\\left( \\frac{\\pi}{2} - x \\right)}{f(x)}}dx$ এর মান নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত ফাংশন, $f(x) = \\cos x$\n${\\therefore\\ f\\left( \\frac{\\pi}{2} - x \\right) = cos\\left( \\frac{\\pi}{2} - x \\right) = sinx }{\\int\\frac{1}{1 + \\frac{f\\left( \\frac{\\pi}{2} - x \\right)}{f(x)}}dx = \\int\\frac{1}{1 + \\frac{sinx}{cosx}}dx }{= \\int\\frac{\\frac{1}{cosx + sinx}}{cosx}dx }{= \\int\\frac{cosx}{cosx + sinx}dx }{= \\frac{1}{2}\\int\\frac{(cosx + sinx) + (cosx - sinx)}{cosx + sinx}dx }{= \\frac{1}{2}\\int dx + \\frac{1}{2}\\int\\frac{cosx - sinx}{cosx + sinx}dx}$\n$= \\frac{1}{2}x + \\frac{1}{2}\\ln\\left( \\cos x + \\sin x \\right)$\n${\\therefore\\int_{0}^{\\frac{\\pi}{2}}\\,\\frac{1}{1 + \\frac{f\\left( \\frac{\\pi}{2} - x \\right)}{f(x)}}dx = \\left\\lbrack \\frac{1}{2}x + \\frac{1}{2}ln(cosx + sinx) \\right\\rbrack_{0}^{\\frac{\\pi}{2}}}{= \\frac{\\pi}{4} + \\frac{1}{2}ln(0 + 1) - 0 - \\frac{1}{2}ln(1 + 0) }{= \\frac{\\pi}{4} + \\frac{1}{2}ln1 - \\frac{1}{2}ln1 }{= \\frac{\\pi}{4}}$\nনির্ণেয় মান $\\frac{\\pi}{4}$."
+    },
+    {
+     "id": "hsc-hm1-10-cq-0033-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের বৃত্তটির ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত বৃত্তের সমীকরণ,\n$x^{2} + y^{2} = 25$\nবা, $y^{2} = 25 - x^{2}$ [[img:data/media/hsc-hm1/ch10-image20.png]]\nবা, $y = \\sqrt{25 - x^{2}}$\nবৃত্তের ক্ষেত্রফল $= 4 \\times \\lbrack y = \\sqrt{25 - x^{2}},\\ \\ x$ অক্ষ এবং কোটি $x = 0$ ও কোটি $x = 5$ দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল ]\n$= 4\\int_{0}^{5}\\, ydx$\n${= 4\\int_{0}^{5}\\,\\sqrt{25 - x^{2}}dx }{= 4\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{25 - 25\\sin^{2}\\theta}.5cos\\theta d\\theta }{= 4\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{25\\left( 1 - \\sin^{2}\\theta \\right)}.5cos\\theta d\\theta }{= 4\\int_{0}^{\\frac{\\pi}{2}}\\, 5\\cos\\theta.5cos\\theta d\\theta }{= 50\\int_{0}^{\\frac{\\pi}{2}}\\, 2\\cos^{2}\\theta d\\theta}$\n${= 50\\int_{0}^{\\frac{\\pi}{2}}\\,(1 + cos2\\theta)d\\theta}{= 50\\left\\lbrack \\theta + \\frac{1}{2}sin2\\theta \\right\\rbrack_{0}^{\\frac{\\pi}{2}}}{= 50\\left\\lbrack \\frac{\\pi}{2} + 0 - 0 - 0 \\right\\rbrack}{= 50 \\times \\frac{\\pi}{2} = 25\\pi}$\nনির্ণেয় বৃত্তের ক্ষেত্রফল $25\\pi$ বর্গ একক।"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-cq-0034",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\int_{}^{}{\\sin^{\\mathbf{2}}x\\ \\cos^{\\mathbf{2}}x}dx\\ldots\\ldots\\ldots(1)$\n$\\int_{}^{}{\\frac{1 + x}{1 + x^{2}}\\ldots\\ldots\\ldots(2)}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-10-cq-0034-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$(cotx)^{tanx}$ এর অন্তরজ নির্ণয় কর।",
+     "modelAnswer": "ধরি, $y = (cotx)^{tanx}$\n$lny = tanxln(cotx)$বা, $\\frac{1}{y} \\cdot \\frac{dy}{dx} = \\sec^{2}xln(cotx) + tanx\\frac{\\left( - {cosec}^{2}x \\right)}{cotx}$\n${= \\sec^{2}xln(cotx) - \\tan^{2}x \\cdot {cosec}^{2}x}{= \\sec^{2}xln(cotx) - \\sec^{2}x}{= \\sec^{2}x\\{ ln(cotx) - 1\\}}{\\therefore\\frac{dy}{dx} = y\\sec^{2}x\\{ ln(cotx) - 1\\} }{= (cotx)^{tanx} \\cdot \\sec^{2}x\\{(ln(cotx) - 1\\}.}$\nনির্ণেয় অন্তরজ: $cotx)^{tanx} \\cdot \\sec^{2}x\\{(ln(cotx) - 1\\}$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0034-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$(1)$নং এর মান নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত $(1)$নং রাশি $= \\int_{}^{}{\\sin^{\\mathbf{2}}x\\ \\cos^{\\mathbf{2}}x}dx$\n$\\begin{aligned} & = \\frac{1}{4}\\int(2sinxcosx)^{2}dx \\\\ & = \\frac{1}{4}\\int\\sin^{2}2xdx \\\\ & = \\frac{1}{8}\\int(1 - cos4x)dx = \\frac{1}{8}x - \\frac{1}{32}sin4x + c \\\\ & = \\frac{1}{32}(4x - sin4x) + c \\end{aligned}$\nনির্ণেয় যোগজ : $\\frac{1}{32}(4x - sin4x) + c$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0034-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$(2)$নং এর মান নির্ণয় কর যেখানে সীমা $0$থেকে $1$.",
+     "modelAnswer": "প্রদত্ত $(2)$নং এর রাশি $= \\int_{}^{}\\frac{1 + x}{1 + x^{2}}$\n$0$থেকে $1$ সীমার মধ্যে $(2)$নং রাশি $= \\int_{0}^{1}\\,\\frac{1 + x}{1 + x^{2}}dx$\n${= \\int_{0}^{1}\\,\\frac{1}{1 + x^{2}}dx + \\int_{0}^{1}\\,\\frac{x}{1 + x^{2}}dx }{= \\left\\lbrack \\tan^{- 1}x \\right\\rbrack_{0}^{1} + \\frac{1}{2}\\int_{0}^{1}\\,\\frac{2x}{1 + x^{2}}dx }{= \\left( \\tan^{- 1}1 - \\tan^{- 1}0 \\right) + \\frac{1}{2}\\int_{0}^{1}\\,\\frac{d\\left( 1 + x^{2} \\right)}{1 + x^{2}} }{= \\frac{\\pi}{4} + \\frac{1}{2}\\left\\lbrack ln\\left( 1 + x^{2} \\right) \\right\\rbrack_{0}^{1} }{= \\frac{\\pi}{4} + \\frac{1}{2}(ln2 - ln1) }{= \\frac{\\pi}{4} + \\frac{1}{2}ln2}$\nনির্ণেয় মান :$\\frac{\\pi}{4} + \\frac{1}{2}ln2$"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-cq-0035",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{x}^{\\mathbf{2}}\\mathbf{+}\\mathbf{y}^{\\mathbf{2}}\\mathbf{= 25}$ একটি বৃত্তের সমীকরণ।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-10-cq-0035-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\int_{}^{}\\frac{\\mathbf{1}}{\\mathbf{9}\\mathbf{x}^{\\mathbf{2}}\\mathbf{- 4}}dx$ নির্ণয় কর।",
+     "modelAnswer": "$\\int\\frac{1}{9x^{2} - 4}dx = \\int\\frac{1}{9\\left( x^{2} - \\frac{4}{9} \\right)}dx$\n$= \\frac{1}{9}\\int\\frac{1}{x^{2} - \\left( \\frac{2}{3} \\right)^{2}}dx$\n$= \\frac{1}{9} \\cdot \\frac{1}{2 \\cdot \\frac{2}{3}}\\ln\\frac{x - \\frac{2}{3}}{x + \\frac{2}{3}} + c$\n$= \\frac{1}{9} \\cdot \\frac{\\frac{1}{4}}{3}\\ln\\frac{\\frac{3x - 2}{\\frac{3}{3x + 2}}}{3} + c$\n$= \\frac{1}{12}\\ln\\frac{3x - 2}{3x + 2} + c$\nনির্ণেয় যোজিত ফল : $\\frac{1}{12}\\ln\\frac{3x - 2}{3x + 2} + c$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0035-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "বৃত্তটির$(3,4)$বিন্দুতে অভিলম্ে্বর সমীকরণ নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত বৃত্তের সমীকরণ,$x^{2} + y^{2} = 25$\n$x$-এর সাপেক্ষে অন্তরীকরণ কেও পাই,\n$2x + 2y\\frac{dy}{dx} = 0$বা, $2y\\frac{dy}{dx} = - 2x$\nবা, $\\frac{dy}{dx} = \\frac{- 2x}{2y} = \\frac{- x}{y}$\n$(3,4)$বিন্দুতে, $\\frac{dy}{dx} = \\frac{- 3}{4}$\n$(3,4)$বিন্দুতে অভিলম্ে্বও সমীকরণ\n$y - 4 = - \\frac{1}{\\frac{- 3}{4}}(x - 3)$বা, $y - 4 = \\frac{4}{3}(x - 3)$\nবা, $3y - 12 = 4x - 12$\nবা, $4x - 12 - 3y + 12 = 0$\n$\\therefore 4x - 3y = 0$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0035-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "যোগজীকরণের সাহায্যে বৃত্তটির ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত বৃত্তের সমীকরণ,\n$x^{2} + y^{2} = 25$\nবা, $y^{2} = 25 - x^{2}$ [[img:data/media/hsc-hm1/ch10-image20.png]]\nবা, $y = \\sqrt{25 - x^{2}}$\nবৃত্তের ক্ষেত্রফল $= 4 \\times \\lbrack y = \\sqrt{25 - x^{2}},\\ \\ x$ অক্ষ এবং কোটি $x = 0$ ও কোটি $x = 5$ দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল ]\n$= 4\\int_{0}^{5}\\, ydx$\n${= 4\\int_{0}^{5}\\,\\sqrt{25 - x^{2}}dx }{= 4\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{25 - 25\\sin^{2}\\theta}.5cos\\theta d\\theta }{= 4\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{25\\left( 1 - \\sin^{2}\\theta \\right)}.5cos\\theta d\\theta }{= 4\\int_{0}^{\\frac{\\pi}{2}}\\, 5\\cos\\theta.5cos\\theta d\\theta }{= 50\\int_{0}^{\\frac{\\pi}{2}}\\, 2\\cos^{2}\\theta d\\theta}$\n${= 50\\int_{0}^{\\frac{\\pi}{2}}\\,(1 + cos2\\theta)d\\theta}{= 50\\left\\lbrack \\theta + \\frac{1}{2}sin2\\theta \\right\\rbrack_{0}^{\\frac{\\pi}{2}}}{= 50\\left\\lbrack \\frac{\\pi}{2} + 0 - 0 - 0 \\right\\rbrack}{= 50 \\times \\frac{\\pi}{2} = 25\\pi}$\nনির্ণেয় বৃত্তের ক্ষেত্রফল $25\\pi$ বর্গ একক।"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-cq-0036",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{f}\\left( \\mathbf{\\theta} \\right)\\mathbf{=}\\mathbf{sin\\ \\theta}\\mathbf{.}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-10-cq-0036-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\int\\frac{1}{1 + tanz}dz$ এর মান কত ?",
+     "modelAnswer": "$\\int\\frac{1}{1 + tanx}dx = \\int\\frac{1}{1 + \\frac{sinx}{cosx}}dx = \\int\\frac{cosxdx}{cosx + sinx}$\n$= \\frac{1}{2}\\int\\frac{(cosx + sinx) + (cosx - sinx)}{cosx + sinx}dx$\n$= \\frac{1}{2}\\int dx + \\frac{1}{2}\\int\\frac{\\cos x - \\sin x}{\\cos x + \\sin x}dx$\n$\\left\\lbrack \\because\\int\\frac{f^{'}(x)}{f(x)}dx = lnf(x) + c \\right\\rbrack$\n$= \\frac{1}{2}x + \\frac{1}{2}ln(cosx + sinx) + c$\nনির্ণেয় যোজিত মান :$\\frac{1}{2}x + \\frac{1}{2}ln(cosx + sinx) + c$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0036-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\int\\sqrt{1 + f(x)}$ এর $x$-এর সাপেক্ষে যোগজ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $f(\\theta) = sin\\ \\theta$\n$\\therefore\\ f(x) = sin\\ x$\n${\\int\\sqrt{1 + f(x)}dx = \\int\\sqrt{1 + sinx}dx }{= \\int\\sqrt{\\sin^{2}\\frac{x}{2} + cos2\\frac{x}{2} + 2sin\\frac{x}{2}cos\\frac{x}{2}}dx }{= \\int\\sqrt{\\left( sin\\frac{x}{2} + cos\\frac{x}{2} \\right)^{2}}dx }{= \\int\\left( sin\\frac{x}{2} + cos\\frac{x}{2} \\right)dx }{= \\int sin\\frac{x}{2}dx + \\int cos\\frac{x}{2}dx}$\n$= - 2\\cos\\frac{x}{2} + 2\\sin\\frac{x}{2} + c$\n$= 2\\left( sin\\frac{x}{2} - cos\\frac{x}{2} \\right) + c$\nনির্ণেয় যোজিত মান :$\\ 2\\left( sin\\frac{x}{2} - cos\\frac{x}{2} \\right) + c$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0036-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\int f\\left( \\frac{\\pi}{2} - 2\\theta \\right)f\\left( \\frac{\\pi}{2} - \\theta \\right)d\\theta$ এর মান বের কর।",
+     "modelAnswer": "দেওয়া আছে, $f(\\theta) = \\sin\\theta$\n${\\therefore f\\left( \\frac{\\pi}{2} - 2\\theta \\right) = sin\\left( \\frac{\\pi}{2} - 2\\theta \\right) = cos2\\theta }{f\\left( \\frac{\\pi}{2} - \\theta \\right) = sin\\left( \\frac{\\pi}{2} - \\theta \\right) = cos\\theta }{\\therefore\\int f\\left( \\frac{\\pi}{2} - 2\\theta \\right)f\\left( \\frac{\\pi}{2} - \\theta \\right)d\\theta = \\int cos2\\theta cos\\theta d\\theta }{= \\frac{1}{2}\\int 2cos2\\theta cos\\theta d\\theta }{= \\frac{1}{2}\\int\\{ cos(2\\theta + \\theta) + cos(2\\theta - \\theta)\\} d\\theta }{= \\frac{1}{2}\\int(cos3\\theta + cos\\theta)d\\theta}$\n$= \\frac{1}{2}\\ (\\frac{\\sin{3\\theta}}{3} + \\sin\\theta)$\n$= \\frac{1}{6}(sin3\\theta + 3sin\\theta) + c$\nনির্ণেয় যোজিত ফল :$\\frac{1}{6}(sin3\\theta + 3sin\\theta) + c$"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-cq-0037",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{= sin\\ x}$ এবং $\\mathbf{g}\\left( \\mathbf{x} \\right)\\mathbf{= cos\\ x}$.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-10-cq-0037-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $g(3x) = 4\\{ g(x)\\}^{3} - 3g(x).$",
+     "modelAnswer": "দেওয়া আছে, $g(x) = cos\\ x$\nএখন, $g(3x) = cos3x$\n$= \\cos(2x + x)$\n$= \\cos{2{xcos}x} - \\sin{2{xsin}x}$\n$= \\left( 2\\cos^{2}x - 1 \\right)\\cos x - 2\\sin{{xcos}x} \\cdot \\sin x$\n$= \\left( 2\\cos^{2}x - 1 \\right)\\cos x - 2\\cos x \\cdot \\sin^{2}x$\n$= \\left( 2\\cos^{2}x - 1 \\right)\\cos x - 2\\cos{x\\left( 1 - \\cos^{2}x \\right)}$\n$= 2\\cos^{3}x - \\cos x - 2\\cos x + 2\\cos^{3}x$\n$= 4\\cos^{3}x - 3\\cos x$\n$= 4\\{ g(x)\\}^{3} - 3g(x)$\n$\\therefore\\ g(3x) = 4\\{ g(x)\\}^{3} - 3g(x)$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0037-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\int e^{x}sinxdx\\int e^{x}sinxdx$ এর যোজিত ফল নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = sin\\ x$\n$\\therefore e^{x}\\sin\\int{xdx} = e^{x}\\sin\\int{xdx}$\nধরি, $I = \\int e^{x}sinxdx$\n${= e^{x}\\int sinxdx - \\int\\left\\{ \\frac{d}{dx}\\left( e^{x} \\right)\\int sinxdx \\right\\} dx }{= - e^{x}cosx + \\int e^{x}cosxdx }{= - e^{x}cosx + \\left\\lbrack e^{x}\\int cosxdx - \\int\\left\\{ \\frac{d}{dx}\\left( e^{x} \\right)\\int cosxdx \\right\\} dx \\right\\rbrack }{= - e^{x}cosx + \\left\\lbrack e^{x}sinx - \\int e^{x}sinxdx \\right\\rbrack }{= e^{x}sinx - e^{x}cosx - I}$\nবা, $2I = e^{x}sinx - e^{x}cosx$\nবা, $I = \\frac{1}{2}e^{x}(sinx - cosx) + c$\n$\\therefore I = \\frac{1}{2}e^{x}(sinx - cosx) + c$\nনির্ণেয় যোজিত ফল :$\\frac{1}{2}e^{x}(sinx - cosx) + c$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0037-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f(x) - g(x) = 0$ হলে, লেখচিত্রের সাহায্যে সমাধান নির্ণয় কর যখন $0 \\leq x \\leq \\frac{\\pi}{2}.$",
+     "modelAnswer": "দেওয়া আছে, $f(x) = sin\\ x$\nএবং $g(x) = cos\\ x$\nএখানে, $f(x) - g(x) = 0$\nবা, $sin\\ x - cos\\ x = 0$\nসমীকরণটির সমাধান নির্ণয়ের এর জন্য\n$y = \\sin x\\ldots..(1)$\nএবং $y = \\cos x\\ldots\\ldots.(2)$\nসমীকরণদ্বয়ের লেখচিত্র অঙ্কন করে তাদেও ছেদবিন্দু নির্ণয় করতে হবে।\nপ্রদত্ত সীমার মধ্যে $x$-এর মান এবং প্রতিষঙ্গি $y$-এর মানের ছক নিুরূপ :\n$y = \\sin x$ হতে,\n$y = \\cos x$ হতে,\n$XOX$ কে $x$ অক্ষ এবং $YOY$ কে $y$ অক্ষ ধরে $x$- অক্ষ বরাবর প্রতি বর্গ $= 3{^\\circ} = \\frac{\\pi}{60}$ রেডিয়ান এবং $y$ অক্ষ বরাবর $10$ বর্গ$= 1$একক স্কেল নির্বাচন করি।\nউপরের ছক দুইটির প্রাত্যেকটি হতে পৃথকভাবে প্রতিটি $x$ এর মানকে ভুজ এবং প্রতিষঙ্গি $y$ এর মানকে কোটি ধেও একই গ্রাফে একই স্কেলে, একই মূলবিন্দু সাপেক্ষে $y = \\sin x$ এবং $y = \\cos x$ সমীকরণদ্বয়ের লেখচিত্র যথাক্রমে $OM$ এবং $BN$ অঙ্কন করি।\n[[img:data/media/hsc-hm1/ch10-image21.png]]\nলেখচিত্রদ্বয় $P$ বিন্দুতে ছেদ করে। উক্ত বিন্দুতে $x$ এর মান $\\frac{\\pi}{4}.$\nইাদ নির্ণেয় সমাধান : $x = \\frac{\\pi}{4}$ রেডিয়ান।",
+     "answerTables": [
+      {
+       "head": [
+        "$x$ (রেডিয়ান)",
+        "$0$",
+        "$\\frac{\\pi}{12}$",
+        "$\\frac{\\pi}{6}$",
+        "$\\frac{\\pi}{4}$",
+        "$\\frac{\\pi}{3}$",
+        "$\\frac{5\\pi}{12}$",
+        "$\\frac{\\pi}{2}$"
+       ],
+       "rows": [
+        [
+         "$y = \\sin x$ (সংখ্যায়)",
+         "$0$",
+         "$0.26$",
+         "$0.5$",
+         "$0.71$",
+         "$0.87$",
+         "$0.97$",
+         "$1$"
+        ]
+       ]
+      },
+      {
+       "head": [
+        "$x$ (রেডিয়ান)",
+        "$0$",
+        "$\\frac{\\pi}{12}$",
+        "$\\frac{\\pi}{6}$",
+        "$\\frac{\\pi}{4}$",
+        "$\\frac{\\pi}{3}$",
+        "$\\frac{5\\pi}{12}$",
+        "$\\frac{\\pi}{2}$"
+       ],
+       "rows": [
+        [
+         "$y = \\sin x$ (সংখ্যায়)",
+         "$1$",
+         "$0.97$",
+         "$0.87$",
+         "$0.71$",
+         "$0.5$",
+         "$0.26$",
+         "$0$"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-cq-0038",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{x}^{\\mathbf{2}}\\mathbf{+}\\mathbf{y}^{\\mathbf{2}}\\mathbf{= 25}$ একটি বৃত্ত, $\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{= x - 3}$ এবং $\\mathbf{g}\\left( \\mathbf{x} \\right)\\mathbf{= sin\\ x}$ দুইটি ফাংশন।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-10-cq-0038-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\int x\\ g(x)\\ dx$ নির্ণয় কর।",
+     "modelAnswer": "এখানে, $g(x) = sin\\ x$\n$\\therefore\\int x\\ g(x)\\  = xsin\\int x$\n$= x{\\int sin}{xdx} - \\int\\left\\{ \\frac{d}{dx}(x){\\int sin}{xdx} \\right\\} dx$\n$= x( - cosx) - \\int 1( - cosx)dx$\n$= - {xcos}x + cos\\int{xdx}$\n$= - x\\cos x + \\sin x + c$\nনির্ণেয় যোজিত ফল :$- x\\cos x + \\sin x + c$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0038-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\int_{0}^{5}\\, ydx$ এর মান নির্ণয় কর।",
+     "modelAnswer": "এখানে, $x^{2} + y^{2} = 25$\nবা, $y^{2} = 25 - x^{2}$\nবা, $y = \\sqrt{25 - x^{2}}$\n${\\int_{0}^{5}\\, ydx = \\int_{0}^{5}\\,\\sqrt{25 - x^{2}}dx }{= \\int_{0}^{\\pi/2}\\,\\sqrt{(5)^{2} - (5sin\\theta)^{2}}5cos\\theta d\\theta }{= 5\\int_{0}^{\\pi/2}\\,\\sqrt{1 - \\sin^{2}\\theta}5cos\\theta d\\theta}$\n$= 25\\int_{0}^{\\pi/2}\\, cos\\theta \\cdot cos\\theta d\\theta$ ধরি, $\\sqrt{x} = 5\\sin\\theta$\n$= \\frac{25}{2}\\int_{0}^{\\pi/2}\\, 2\\cos^{2}\\theta d\\theta$ $\\therefore dx = 5\\cos\\theta d\\theta$\n$= \\frac{25}{2}\\int_{0}^{\\pi/2}\\,(1 + cos2\\theta)d\\theta$\n${= \\frac{25}{2}\\left\\lbrack \\theta + \\frac{sin2\\theta}{2} \\right\\rbrack_{0}^{\\pi/2} }{= \\frac{25}{2}\\left\\{ \\left( \\frac{\\pi}{2} + 0 \\right) - (0 + 0) \\right\\} = \\frac{25\\pi}{4}}$\nনির্ণেয় মান : $\\frac{25\\pi}{4}$",
+     "answerTables": [
+      {
+       "head": [
+        "$x$",
+        "$0$",
+        "$5$"
+       ],
+       "rows": [
+        [
+         "$y$",
+         "$0$",
+         "$\\frac{\\pi}{2}$"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "hsc-hm1-10-cq-0038-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উল্লেখিত বৃত্ত এবং $f(x) = 0$ রেখা দ্বারা আবদ্ধ ক্ষুদ্রতম ক্ষেত্রটির ক্ষেত্রফল কত।",
+     "modelAnswer": "$f(x) = 0$ বা, $x - 3$\nঅর্থাৎ $x = 3,\\ x = 5,\\ x$ অক্ষ এবং\n$y = \\sqrt{25 - x^{2}}$ দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল\n$= 2\\int_{3}^{5}\\, ydx$ $= 2\\int_{3}^{5}\\,\\sqrt{25 - x^{2}}dx$[[img:data/media/hsc-hm1/ch10-image22.png]]\n$x = 5\\sin\\theta$ হলে,\n$dx = 5\\cos\\theta d\\theta$\nএবং $\\sqrt{25 - x^{2}} = \\sqrt{25 - 25\\sin^{2}\\theta}$\n$= 5\\sqrt{1 - \\sin^{2}\\theta} = 5\\cos\\theta$\n$x = 3$ হলে, $\\sin\\theta = \\frac{3}{5}$ বা, $\\theta = \\sin^{- 1}\\frac{3}{5}$\nএবং $x = 5$ হলে, $\\sin\\theta = 1$ বা, $\\theta = \\frac{\\pi}{2}$\nউল্লেখিত বৃত্ত এবং $f(x) = 0$ রেখা দ্বারা আবদ্ধ ক্ষুদ্রতম খেতটি ক্ষেত্রফল\n$= 2\\int_{\\sin^{- 1}\\frac{3}{5}}^{\\frac{\\pi}{2}}\\, 25\\cos^{2}\\theta d\\theta$\n${= 25\\int_{\\sin^{- 1}\\frac{3}{5}}^{\\frac{\\pi}{2}}\\, 2\\cos^{2}\\theta d\\theta }{= 25 \\cdot \\int_{\\sin^{- 1}\\frac{3}{5}}^{\\frac{\\pi}{2}}\\,(1 + cos2\\theta)d\\theta}$\n${= 25\\left\\lbrack \\theta + \\frac{1}{2}sin2\\theta \\right\\rbrack_{\\sin^{- 1}\\frac{3}{5}}^{\\frac{\\pi}{2}} }{= 25\\lbrack\\theta + sin\\theta cos\\theta\\rbrack_{\\sin^{- 1}\\frac{3}{5}}^{\\frac{\\pi}{2}} }{= 25\\left\\lbrack \\frac{\\pi}{2} + 0 - \\sin^{- 1}\\frac{3}{5} - sin\\left( \\sin^{- 1}\\frac{3}{5} \\right)cos\\left( \\sin^{- 1}\\frac{3}{5} \\right) \\right\\rbrack }{= 25\\left\\lbrack \\frac{\\pi}{2} - \\sin^{- 1}\\frac{3}{5} - \\frac{3}{5}cos\\left( \\cos^{- 1}\\frac{4}{5} \\right) \\right\\rbrack }{= 25\\left\\lbrack \\frac{\\pi}{2} - \\sin^{- 1}\\frac{3}{5} - \\frac{3}{5} \\cdot \\frac{4}{5} \\right\\rbrack }$ $= \\left( \\frac{25\\pi}{2} - 25\\sin^{- 1}\\frac{3}{5} - 12 \\right)$বর্গ একক\nনির্ণেয় ক্ষেত্রফল : $\\left( \\frac{25\\pi}{2} - 25\\sin^{- 1}\\frac{3}{5} - 12 \\right)$বর্গ একক"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-cq-0039",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{x}^{\\mathbf{2}}\\mathbf{+}\\mathbf{y}^{\\mathbf{2}}\\mathbf{=}\\mathbf{a}^{\\mathbf{2}}$ এবং $\\mathbf{9}\\mathbf{x}^{\\mathbf{2}}\\mathbf{+ 4}\\mathbf{y}^{\\mathbf{2}}\\mathbf{= 36}$ যথাক্রমে বৃত্ত ও উপবৃত্তের সমীকরণ।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-10-cq-0039-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$(1,1)$ বিন্দুতে বৃত্তটির স্পর্শকের ঢাল নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত বৃত্তের সমীকরণ, $x^{2} + y^{2} = a^{2}$\nবা, $x^{2} + y^{2} - a^{2} = 0$\nবা, $2x + 2y\\frac{dy}{dx} = 0$\nবা, $\\frac{dy}{dx} = \\frac{- x}{y}$\n$(1,1)$ বিন্দুতে স্পর্শকের ঢাল, $\\frac{dy}{dx} = \\frac{- 1}{1} = - 1$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0039-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "যোগজীকরণের সাহায্যে বৃত্তটির ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "এখানে, বৃত্তের কেন্দ্র $O(0,0)$\nএবং ব্যাসার্ধ, $r = a$ একক [[img:data/media/hsc-hm1/ch10-image23.png]]\n$\\therefore$ বৃত্তের সমীকরণ,\n$x^{2} + y^{2} = a^{2}$\nবা, $y^{2} = a^{2} - x^{2}$\nবা, $y = \\sqrt{a^{2} - x^{2}}$\nবৃত্তের ক্ষেত্রফল $= 4 \\times \\lbrack y = \\sqrt{25 - x^{2}},\\ \\ x$ অক্ষ এবং কোটি $x = 0$ ও কোটি $x = 5$ দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল ]\n${= 4\\int_{0}^{a}\\, ydx }{= 4\\int_{0}^{a}\\,\\sqrt{a^{2} - x^{2}}dx}$\n${= 4\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{a^{2} - a^{2}\\sin^{2}\\theta} \\cdot acos\\theta d\\theta }{= 4\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{a^{2}\\left( 1 - \\sin^{2}\\theta \\right)} \\cdot acos\\theta d\\theta }{= 4\\int_{0}^{\\frac{\\pi}{2}}\\,\\int\\sqrt{a^{2}\\cos^{2}\\theta} \\cdot acos\\theta d\\theta }{= 4\\int_{0}^{\\frac{\\pi}{2}}\\, acos\\theta \\cdot acos\\theta d\\theta}$\n${= 4\\int_{0}^{\\frac{\\pi}{2}}\\, a^{2}\\cos^{2}\\theta d\\theta = 2a^{2}\\int_{0}^{\\frac{\\pi}{2}}\\, 2\\cos^{2}\\theta d\\theta }{= 2a^{2}\\int_{0}^{\\frac{\\pi}{2}}\\,(1 + cos2\\theta)d\\theta = 2a^{2}\\left\\lbrack \\theta + \\frac{sin2\\theta}{2} \\right\\rbrack_{0}^{\\frac{\\pi}{2}} }{= 2a^{2}\\left\\lbrack \\frac{\\pi}{2} + \\frac{sin\\pi}{2} - 0 - \\frac{sin0}{2} \\right\\rbrack = 2a^{2}\\left\\lbrack \\frac{\\pi}{2} + 0 - 0 \\right\\rbrack = \\pi a^{2}}$\nনির্ণেয় বৃত্তের ক্ষেত্রফল $\\pi a^{2}$বর্গ একক।"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0039-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উপবৃত্তির দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল কত বর্গ একক ?",
+     "modelAnswer": "প্রদত্ত উপবৃত্তের সমীকরণ\n$9x^{2} + 4y^{2} = 36$\nবা, $4y^{2} = 36 - 9x^{2}$\nবা, $4y^{2} = 9(4 - x^{2})$\n$\\therefore y = \\frac{3}{2}\\sqrt{4 - x^{2}}$\nচিত্র হতে, উপবৃত্তের ক্ষেত্রফল $OAB$ এর ক্ষেত্রফলের চারগুণ।\nএ অংশটি $x = 0,x = 2$ অক্ষ এবং প্রদত্ত উপবৃত্তি দ্বারা বেষ্টিত।\n$\\therefore$ প্রথম চতুর্ভাগে অবস্ি্থত $OAB$ অংশের ক্ষেত্রফল\n${= \\int_{0}^{2}\\, ydx }{= \\int_{0}^{2}\\,\\frac{3}{2}\\sqrt{4 - x^{2}} \\cdot dx}{= \\frac{3}{2}\\int_{0}^{\\frac{\\pi}{2}}\\, 2 \\cdot 2\\cos^{2}\\theta d\\theta }{= 3\\int_{0}^{\\frac{\\pi}{2}}\\, 2\\cos^{2}\\theta d\\theta}$\n${= 3\\int_{0}^{\\frac{\\pi}{2}}\\,(1 + cos2\\theta)d\\theta }{= 3\\left\\lbrack - \\theta + \\frac{sin2\\theta}{2} \\right\\rbrack_{0}^{\\frac{\\pi}{2}} }{= 3\\left( \\frac{\\pi}{2} + \\frac{sin\\pi}{2} - 0 - 0 \\right) = \\frac{3\\pi}{2}}$\n$\\therefore$ উপবৃত্তির ক্ষেত্রফল $= 4.\\frac{3\\pi}{2} = 6\\pi$ বর্গ একক।"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-cq-0040",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{h}\\left( \\mathbf{x} \\right)\\mathbf{=}\\mathbf{\\tan}^{\\mathbf{- 1}}\\mathbf{x}$ এবং $\\mathbf{g}\\left( \\mathbf{x,y} \\right)\\mathbf{=}\\frac{\\mathbf{x}^{\\mathbf{2}}}{\\mathbf{a}^{\\mathbf{2}}}\\mathbf{+}\\frac{\\mathbf{y}^{\\mathbf{2}}}{\\mathbf{b}^{\\mathbf{2}}}\\mathbf{;}$ যেখানে $\\mathbf{a} > 0.$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-10-cq-0040-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\int e^{x}(cosx - sinx)dx$ এর যোগজ কত ?",
+     "modelAnswer": "$\\int e^{x}(cosx - sinx)dx$\n${= \\int e^{x}\\{ f(x) + f(x)\\} dx }{= e^{x}f(x) + c}$\n$= e^{x}cosx + c$\nনির্ণেয় যোগজ : $e^{x}cosx + c$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0040-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\int h(x)dx$ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $h(x) = \\tan^{- 1}x$\n$\\therefore\\int h(x)dx = \\int\\tan^{- 1}xdx$\n$= \\tan^{- 1}{\\int dx} - \\int\\left\\{ \\frac{d}{dx}\\left( \\tan^{- 1}x \\right)\\int dx \\right\\} dx$\n$= x\\tan^{- 1}x - \\int\\frac{x}{1 + x^{2}}dx$\n$= x\\tan^{- 1}x - \\frac{1}{2}\\int\\frac{2x}{1 + x^{2}}dx$\n$= x\\tan^{- 1}x - \\frac{1}{2}\\ln\\left( 1 + x^{2} \\right) + c$\nনির্ণেয় যোগজ : $x\\tan^{- 1}x - \\frac{1}{2}ln\\left( 1 + x^{2} \\right) + c$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0040-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$g(x,y) = 1$ বক্রররেখাটির ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $g(x,y) = \\frac{x^{2}}{a^{2}} + \\frac{y^{2}}{b^{2}} = 1$\nএখানে, $\\frac{x^{2}}{a^{2}} + \\frac{y^{2}}{b^{2}} = 1$ বক্ররেখা, $x$-অক্ষ এবং $x = 0$ ও $x = a$ দ্বারা আবদ্ধ খেতর হচ্ছে প্রদত্ত উপবৃত্তের মোট\n[[img:data/media/hsc-hm1/ch10-image25.png]]\nক্ষেত্রফলের এক-চতুর্থাংশ। প্রদত্ত সমীকরণ হতে,\n$y^{2} = b^{2}\\left( 1 - \\frac{x^{2}}{a^{2}} \\right)$\n$\\therefore y = b\\sqrt{1 - \\frac{x^{2}}{a^{2}}}$\nউপবৃত্তের কেন্দ্রবিন্দু $(0,0)$ এবং $A^{'}A = 2a.$\n$\\therefore OA = a$\n$\\therefore$ প্রথম চতুর্ভাগের ক্ষেত্রফল\n${= \\int_{0}^{2}\\, ydx = \\int_{0}^{a}\\, b\\sqrt{1 - \\frac{x^{2}}{a^{2}}}dx}{= \\frac{b}{a}\\int_{0}^{2}\\,\\sqrt{a^{2} - x^{2}}dx}$\n$= \\frac{b}{a}\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{a^{2} - a^{2}\\sin^{2}\\theta} \\cdot acos\\theta d\\theta$\n${= \\frac{b}{2}\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{a^{2} - a^{2}\\sin^{2}\\theta} \\cdot acos\\theta d\\theta }{= ab\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{1 - \\sin^{2}\\theta} \\cdot cos\\theta d\\theta = \\frac{ab}{2}\\int_{0}^{\\frac{\\pi}{2}}\\, 2\\cos^{2}\\theta d\\theta }{= \\frac{ab}{2}\\int_{0}^{\\frac{\\pi}{2}}\\,(1 + cos2\\theta)d\\theta = \\frac{ab}{2}\\left\\lbrack \\theta + \\frac{sin2\\theta}{2} \\right\\rbrack_{0}^{\\frac{\\pi}{2}} }{= \\frac{ab}{2}\\left\\lbrack \\frac{\\pi}{2} + \\frac{sin\\pi}{2} - 0 - 0 \\right\\rbrack = \\frac{\\pi ab}{4} + 0 = \\frac{\\pi ab}{4}}$\n$\\therefore$ সমগ্র উপবৃত্তের ক্ষেত্রফল $= 4 \\times \\frac{\\pi ab}{4} = \\pi ab$\nনির্ণেয় ক্ষেত্রফল $\\pi ab$ বর্গ একক।"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-cq-0041",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{x}^{\\mathbf{2}}\\mathbf{+}\\mathbf{y}^{\\mathbf{2}}\\mathbf{= 25}$ একটি বৃত্তের সমীকরণ এবং $\\mathbf{f}_{\\mathbf{1}}\\left( \\mathbf{x} \\right)\\mathbf{= x}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-10-cq-0041-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\int f_{1}(x)lnxdx$ এর মান নির্ণয় কর।",
+     "modelAnswer": "$\\int f_{1}(x)lnxdx = \\int xlnxdx$\n${= lnx\\int xdx - \\int\\left\\{ \\frac{d}{dx}(lnx)\\int xdx \\right\\} dx }{= lnx \\cdot \\frac{x^{2}}{2} - \\int\\frac{1}{x} \\cdot \\frac{x^{2}}{2}dx = \\frac{x^{2}}{2}lnx - \\frac{1}{2}\\int xdx }{= \\frac{x^{2}}{2}lnx - \\frac{1}{4}x^{2} + c}$\nনির্ণেয় যোজিতফল : $\\frac{x^{2}}{2}\\ln x - \\frac{1}{4}x^{2} + c$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0041-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\int f_{1}(x)\\sqrt{4 - f_{1}(x)}dx$ এর মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $f_{1}(x) = x$\n$\\int f_{1}(x)\\sqrt{4 - f_{1}(x)}dx$\n${= \\int x\\sqrt{4 - x}dx }{= \\int\\left( 4 - z^{2} \\right) \\cdot z \\cdot ( - 2zdz) }{= \\int\\left( 2z^{4} - 8z^{2} \\right)dz = \\frac{2}{5}z^{5} - \\frac{8}{3}z^{3} + c}{= \\frac{2}{5}(\\sqrt{4 - x})^{5} - \\frac{8}{3}(\\sqrt{4 - x})^{3} + c}$\n$= \\frac{2}{5}(4 - x)^{\\frac{5}{2}} - \\frac{8}{3}(4 - x)^{\\frac{3}{2}} + c$\nনির্ণেয় যোজিতফল : $\\frac{2}{5}(4 - x)^{\\frac{5}{2}} - \\frac{8}{3}(4 - x)^{\\frac{3}{2}} + c$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0041-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে উল্লেখিত বৃত্তটির ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত বৃত্তের সমীকরণ,\n$x^{2} + y^{2} = 25$\nবা, $y^{2} = 25 - x^{2}$ [[img:data/media/hsc-hm1/ch10-image26.png]]\nবা, $y = \\sqrt{25 - x^{2}}$\nবৃত্তের ক্ষেত্রফল $= 4 \\times \\lbrack y = \\sqrt{25 - x^{2}},\\ \\ x$ অক্ষ এবং কোটি $x = 0$ ও কোটি $x = 5$ দ্বারা আবদ্ধ ক্ষেত্রের ক্ষেত্রফল ]\n$= 4\\int_{0}^{5}\\, ydx$\n${= 4\\int_{0}^{5}\\,\\sqrt{25 - x^{2}}dx }{= 4\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{25 - 25\\sin^{2}\\theta}.5cos\\theta d\\theta }{= 4\\int_{0}^{\\frac{\\pi}{2}}\\,\\sqrt{25\\left( 1 - \\sin^{2}\\theta \\right)}.5cos\\theta d\\theta }{= 4\\int_{0}^{\\frac{\\pi}{2}}\\, 5\\cos\\theta.5cos\\theta d\\theta }{= 50\\int_{0}^{\\frac{\\pi}{2}}\\, 2\\cos^{2}\\theta d\\theta}$\n${= 50\\int_{0}^{\\frac{\\pi}{2}}\\,(1 + cos2\\theta)d\\theta}{= 50\\left\\lbrack \\theta + \\frac{1}{2}sin2\\theta \\right\\rbrack_{0}^{\\frac{\\pi}{2}}}{= 50\\left\\lbrack \\frac{\\pi}{2} + 0 - 0 - 0 \\right\\rbrack}{= 50 \\times \\frac{\\pi}{2} = 25\\pi}$\nনির্ণেয় বৃত্তের ক্ষেত্রফল $25\\pi$ বর্গ একক।"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-cq-0042",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\left( \\mathbf{i} \\right)\\int_{}^{}{\\mathbf{e}^{\\mathbf{x}}\\mathbf{\\ sin\\ 2xdx}}\\mathbf{,\\ \\ }\\left( \\mathbf{ii} \\right)\\int_{\\mathbf{0}}^{\\mathbf{ln\\ 2}}\\frac{\\mathbf{e}^{\\mathbf{x}}}{\\mathbf{1 + e}^{\\mathbf{x}}}\\mathbf{.}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-10-cq-0042-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\int_{}^{}\\frac{dz}{1 + tan\\ x}$ নির্ণয় কর।",
+     "modelAnswer": "$\\int\\frac{dx}{1 + tanx} = \\int\\frac{dx}{1 + \\frac{sinx}{cosx}}$\n${= \\int\\frac{dx}{\\frac{cosx + sinx}{cosx}} }{= \\int\\frac{cosxdx}{cosx + sinx} }{= \\frac{1}{2}\\int\\frac{(cosx + sinx) + (cosx - sinx)}{cosx + sinx}dx }{= \\frac{1}{2}\\int dx + \\frac{1}{2}\\int\\frac{cosx - sinx}{cosx + sinx}dx }{= \\frac{1}{2}x + \\frac{1}{2}ln(cosx + sinx) + c }{= \\frac{1}{2}\\{ x + ln(cosx + sinx)\\} + c}$\nনির্ণেয় সমাকলিত ফল : $\\frac{1}{2}\\{ x + ln(cosx + sinx)\\} + c$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0042-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "১ম উদ্দীপকের আলোকে সমাকলন নির্ণয় কর।",
+     "modelAnswer": "মনে করি,\n${I\\  = e^{x}\\sin{2xdx} }{= e^{x}\\sin\\int{2xdx} - \\int\\left\\{ \\frac{d}{dx}\\left( e^{x} \\right)\\sin\\int{2xdx} \\right\\} dx}{= e^{x}\\left( \\frac{- \\cos{2x}}{2} \\right) - \\int\\left\\{ e^{x}\\left( \\frac{- \\cos{2x}}{2} \\right) \\right\\} dx}$\n$= - \\frac{1}{2}e^{x}cos2x + \\frac{1}{2}\\int e^{x}cos2xdx$\n$= - \\frac{1}{2}e^{x}cos2x$\n$+ \\frac{1}{2}\\left\\lbrack e^{x}\\int cos2xdx - \\int\\left\\{ \\frac{d}{dx}\\left( e^{x} \\right)\\int cos2xdx \\right\\} dx \\right\\rbrack$\n$= - \\frac{1}{2}e^{x}cos2x + \\frac{1}{2}\\left\\lbrack e^{x} \\cdot \\frac{sin2x}{2} - \\frac{1}{2}\\int e^{x}sin2xdx \\right\\rbrack$\nবা, $I = - \\frac{1}{2}e^{x}cos2x + \\frac{1}{4}e^{x}sin2x - \\frac{1}{4}I$\nবা, $I + \\frac{1}{4}I = \\frac{1}{4}e^{x}(sin2x - 2cos2x)$\nবা, $\\frac{5}{4}I = \\frac{1}{4} \\cdot e^{x}(sin2x - 2cos2x)$\n$\\therefore\\ I = \\frac{1}{5}(sin2x - 2cos2x)e^{x} + c$\nনির্ণেয় সমাকলিত ফল : $\\frac{1}{5}(sin2x - 2cos2x)e^{x} + c$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0042-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "২য় উদ্দীপকের আলকে মান নির্ণয় কর।",
+     "modelAnswer": "${\\int_{}^{}}_{0}^{\\ln 2}\\,\\frac{e^{x}}{1 + e^{x}}dx$\n${= {\\int_{}^{}}_{0}^{3}\\,\\frac{dz}{z} }{= \\lbrack lnz\\rbrack_{2}^{3}}$\n$= ln3 - ln2 = ln\\frac{3}{2}$\nনির্ণেয় মান : $\\ln\\frac{3}{2}.$"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-10-cq-0043",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{p =}\\frac{\\mathbf{1}}{\\mathbf{1 + sinx}}\\mathbf{\\ ;}\\mathbf{q =}\\frac{\\mathbf{1}}{\\left( \\mathbf{a}^{\\mathbf{2}}\\mathbf{+}\\mathbf{x}^{\\mathbf{2}} \\right)^{\\frac{\\mathbf{3}}{\\mathbf{2}}}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-10-cq-0043-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "${(\\sqrt{x})}^{\\sqrt{x}}$এর অন্তরজ নির্ণয় কর।",
+     "modelAnswer": "মনে করি, $y = {(\\sqrt{x})}^{\\sqrt{x}}$\n$\\therefore\\text{~ln~}y = \\sqrt{x}ln\\sqrt{x} = \\sqrt{x}lnx^{\\frac{1}{2}} = \\frac{1}{2}\\sqrt{x} \\cdot lnx$\nএখন, $x$ এর সাপেক্ষে অন্তরীকরণ কেও পাই,\n$\\frac{dy}{dx} = \\frac{1}{2}\\left( \\sqrt{x} \\cdot \\frac{1}{x} + \\ln x \\cdot \\frac{1}{2}x^{- \\frac{1}{2}} \\right) = \\frac{1}{2}\\left( \\frac{1}{\\sqrt{x}} + \\frac{\\ln x}{2\\sqrt{x}} \\right)$\n$\\therefore\\frac{dy}{dx} = \\frac{1}{2}(\\sqrt{x})^{\\sqrt{x}} \\cdot \\left( \\frac{1}{\\sqrt{x}} + \\frac{\\ln x}{2\\sqrt{x}} \\right)$\n$= (\\sqrt{x})^{\\sqrt{x}} \\cdot \\frac{1}{2\\sqrt{x}}\\left( 1 + \\frac{1}{2}\\ln x \\right)$\n$= \\frac{1}{4}(\\sqrt{x})^{\\sqrt{x} - 1}(2 + lnx)$\nনির্ণেয় অন্তরজ : $\\frac{1}{4}(\\sqrt{x})^{\\sqrt{x} - 1}(2 + lnx)$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0043-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\int_{}^{}qdx$ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $q = \\frac{1}{\\left( a^{2} + x^{2} \\right)^{\\frac{3}{2}}}$\n$\\int qdx = \\int\\frac{1}{\\left( a^{2} + x^{2} \\right)^{\\frac{3}{2}}}dx$\n$= \\int\\frac{a\\sec^{2}\\theta d\\theta}{\\left( a^{2} + a^{2}\\tan^{2}\\theta \\right)^{\\frac{3}{2}}}$ ধরি, $x = a\\tan\\theta$\n$= \\int\\frac{a\\sec^{2}{\\theta d\\theta}}{a^{3}\\left( 1 + \\tan^{2}\\theta \\right)^{\\frac{3}{2}}}$ $\\therefore dx = a\\ \\sec^{2}\\theta\\ d\\theta$\n$= \\int\\frac{\\sec^{2}{\\theta d\\theta}}{a^{2}\\left( \\sec^{2}\\theta \\right)^{\\frac{3}{2}}}$ এবং $\\theta = \\tan^{- 1}\\frac{x}{a}$\n${= \\int\\frac{\\sec^{2}\\theta d\\theta}{a^{2}\\sec^{3}\\theta} }{= \\int\\frac{d\\theta}{a^{2}sec\\theta} = \\frac{1}{a^{2}}\\int\\frac{1}{sec\\theta}d\\theta = \\frac{1}{a^{2}}\\int cos\\theta d\\theta }{= \\frac{1}{a^{2}}sin\\theta + c}$\n${= \\frac{1}{a^{2}}sin\\left( \\tan^{- 1}\\frac{x}{a} \\right) + c }{= \\frac{1}{a^{2}}sin\\left( \\sin^{- 1}\\frac{x}{\\sqrt{x^{2} + a^{2}}} \\right) + c }{= \\frac{1}{a^{2}} \\cdot \\frac{x}{\\sqrt{x^{2} + a^{2}}} + c = \\frac{x}{a^{2}\\sqrt{x^{2} + a^{2}}} + c}$\nনির্ণেয় যোজিত ফল : $\\frac{x}{a^{2}\\sqrt{x^{2} + a^{2}}} + c$"
+    },
+    {
+     "id": "hsc-hm1-10-cq-0043-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\int_{\\mathbf{0}}^{\\frac{\\mathbf{\\pi}}{\\mathbf{4}}}\\mathbf{p}dx$",
+     "modelAnswer": "দেওয়া আছে, $p = \\frac{1}{1 + sinx}$\n$\\therefore\\int_{0}^{\\frac{\\pi}{4}}\\, pdx = \\int_{0}^{\\frac{\\pi}{4}}\\,\\frac{dx}{1 + sinx}$\n${= \\int_{0}^{\\frac{\\pi}{4}}\\,\\frac{(1 - sinx)dx}{(1 + sinx)(1 - sinx)} }{= \\int_{0}^{\\frac{\\pi}{4}}\\,\\frac{1 - sinx}{1 - \\sin^{2}x}dx }{= \\int_{0}^{\\frac{\\pi}{4}}\\,\\left( \\frac{1}{\\cos^{2}x} - \\frac{sinx}{\\cos^{2}x} \\right)dx }{= \\int_{0}^{\\frac{\\pi}{4}}\\,\\left( \\sec^{2}x - tanx \\cdot secx \\right)dx }{= \\lbrack tanx - secx\\rbrack^{\\frac{\\pi}{4}} }{= \\left( tan\\frac{\\pi}{4} - sec\\frac{\\pi}{4} \\right) - (tan0 - sec0) }{= 1 - \\sqrt{2} - 0 + 1 = 2 - \\sqrt{2}}$\nনির্ণেয় মান : $2 - \\sqrt{2}$"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  }
+ ]
+}

@@ -16,7 +16,11 @@
     opts = opts || {}; const key = !!opts.key, D = docx, dg = (x) => P.dg(paper, x);
     const W = 9638, SIZE = 24; // text width in twips (A4, 2 cm margins); 12 pt
     const run = (t, o) => new D.TextRun(Object.assign({ size: SIZE }, o || {}, String(t).includes('\t') ? { children: String(t).split('\t').flatMap((x, i) => (i ? [new D.Tab(), x] : [x])) } : { text: t }));
-    const lines = (text, o) => String(P.plain(text)).split('\n').flatMap((ln, i) => (i ? [new D.TextRun({ break: 1, size: SIZE }), run(ln, o)] : [run(ln, o)]));
+    // figures placed inside text ([[img:path]]) are loaded first so that lines() can stay synchronous
+    const figures = new Map();
+    for (const src of new Set(JSON.stringify(P.paperModel(paper, data)).match(/data\/media\/[\w./-]+(?=\]\])/g) || [])) figures.set(src, await imgRun(src, 340));
+    const lines = (text, o) => String(text == null ? '' : text).split(/\[\[img:([^\]]+)\]\]/).flatMap((piece, k) => (k % 2 ? [figures.get(piece) || run('[' + piece + ']', o)]
+      : String(P.plain(piece)).split('\n').flatMap((ln, i) => (i ? [new D.TextRun({ break: 1, size: SIZE }), run(ln, o)] : [run(ln, o)]))));
     const P_ = (children, o) => new D.Paragraph(Object.assign({ children, spacing: { after: 80, line: 300 } }, o || {}));
     const tabs = [{ type: D.TabStopType.RIGHT, position: W }];
     const out = [];

@@ -37,3 +37,6 @@
 /* figures print small so they do not eat up the page */
 .paper .q-img{max-width:min(100%,75mm);max-height:32mm;width:auto;height:auto;margin:3px 0;border:0;border-radius:0}
 @media print{.paper .p-cols .p-q{display:block}}
+/* wide value tables must fit inside one paper column */
+.paper .q-table{display:table;width:100%;font-size:.65em;margin:3px 0;border-radius:0}
+.paper .q-table th,.paper .q-table td{padding:1px 1px;text-align:center}

@@ -11,6 +11,8 @@
     const hold = (html) => '\u0000' + (done.push(html) - 1) + '\u0000';
     s = s.replace(/\$\$([\s\S]+?)\$\$/g, (m, t) => hold(render(t, true)));
     s = s.replace(/\$([^$\n]+?)\$/g, (m, t) => hold(render(t, false)));
+    // [[img:path]] puts a figure at that exact place inside a question or answer
+    s = s.replace(/\[\[img:(data\/media\/[\w./-]+)\]\]/g, (m, src) => `<img class="q-img" src="${(P.base || '') + src}" alt="${P.T('চিত্র', 'figure')}">`);
     return s.replace(/\n/g, '<br>').replace(/\u0000(\d+)\u0000/g, (m, i) => done[i]);
   };
   P.tableHTML = (t) => `<table class="q-table"><thead><tr>${(t.head || []).map((h) => `<th>${P.math(h)}</th>`).join('')}</tr></thead><tbody>${(t.rows || []).map((r) => `<tr>${r.map((c) => `<td>${P.math(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
@@ -61,6 +63,6 @@
     }
     return out;
   };
-  P.plain = (t) => String(t == null ? '' : t).replace(/\$\$([\s\S]+?)\$\$/g, (m, x) => P.texToText(x)).replace(/\$([^$\n]+?)\$/g, (m, x) => P.texToText(x));
+  P.plain = (t) => String(t == null ? '' : t).replace(/\[\[img:[^\]]+\]\]/g, P.T('[চিত্র]', '[figure]')).replace(/\$\$([\s\S]+?)\$\$/g, (m, x) => P.texToText(x)).replace(/\$([^$\n]+?)\$/g, (m, x) => P.texToText(x));
 
 })(window.P);

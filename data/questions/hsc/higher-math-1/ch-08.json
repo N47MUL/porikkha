@@ -1,0 +1,1991 @@
+{
+ "chapter": "ch-08",
+ "questions": [
+  {
+   "id": "hsc-hm1-08-cq-0001",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{f}\\mathbb{:R \\rightarrow R}$, $\\mathbf{g}\\mathbb{\\ :R \\rightarrow R}$যথাক্রমে$\\mathbf{f(x) =}\\frac{\\mathbf{x}}{\\sqrt{\\mathbf{x - a}}}$, $\\mathbf{a}\\mathbb{\\in R}$,\nএবং $g(x) = 2x + 1$দ্বারা সংজ্ঞায়িত।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-08-cq-0001-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\mathbf{f}\\left( \\mathbf{x} \\right)$এর ডোমেইন নির্ণয় কর।",
+     "modelAnswer": "$\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{=}\\frac{\\mathbf{x}}{\\sqrt{\\mathbf{x - a}}}\\mathbb{\\in R}$ হবে যদি ও কেবল যদি $x - a > 0$ হয়।\nঅর্থাৎ, $x > a$\n$\\therefore f(x)$ এর ডোমেইন$= \\{ x\\mathbb{\\in R:}\\mathbf{x} > a\\}$."
+    },
+    {
+     "id": "hsc-hm1-08-cq-0001-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\mathbf{g(x)}$ফাংশনটি এক-এক এবং সার্বিক কি-না পরীক্ষা কর।",
+     "modelAnswer": "দেওয়া আছে,\n$g(x) = 2x + 1$\nধরি, $x_{1},x_{2} \\in$ডোমেইন $g(x)$\n$\\therefore g\\left( x_{1} \\right) = 2x_{1} + 1$\n$g\\left( x_{2} \\right) = 2x_{2} + 1$\n$g\\left( x_{1} \\right) = g\\left( x_{2} \\right)$ হলে, $2x_{1} + 1 = 2x_{2} + 1$\nবা, $2x_{1} = 2x_{2}$\nবা, $x_{1} = x_{2}$\n$\\therefore\\mathbf{g(x)}$ফাংশনটি এক-এক।\nসার্বিক যাচাই : $\\mathbf{g(x}\\mathbb{)\\ :R \\rightarrow R}$ এবং\n$g(x) = 2x + 1$\n$\\therefore g(x)$ এর ডোমেইন$= \\mathbb{R}$\n$g(x)$ এর কোডোমেইন$= \\mathbb{R}$\nআবার, $g(x) = 2x + 1$\nবা, $y = 2x + 1$\nবা, $2x = y - 1$\nবা, $x = \\frac{y - 1}{2}\\mathbb{\\in R}$হবে যদি ও কেবল যদি $y\\mathbb{\\in R}$হয়।\n$\\therefore\\ g(x)$ এর রেঞ্জ$= \\mathbb{R}$\nযেহেতু $g(x)$ এর কোডোমেইন$= g(x)$ এর রেঞ্জ\n$\\therefore\\mathbf{g(x)}$ফাংশনটি সার্বিক।"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0001-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\mathbf{g}^{\\mathbf{- 1}}\\mathbf{(x)}$এর লেখচিত্র অঙ্কন কর।",
+     "modelAnswer": "দেওয়া আছে, $g(x) = 2x + 1$\nবা, $y = 2x + 1$ [ধরি, $g(x) = y,x = g^{- 1}(y)$]\nবা, $2x = y - 1$\nবা, $x = \\frac{1}{2}(y - 1)$\nবা, $g^{- 1}(y) = \\frac{1}{2}(y - 1)$\nবা, $g^{- 1}(x) = \\frac{1}{2}(x - 1)$\n$x$ এর বিভিন্ন মানের জন্য $g^{- 1}(x)$নির্ণয় করি :\nছক কাগজে $XOX'$ ও $YOY'$ যথাক্রমে $x$ ও $y$ অক্ষ $O$ মূলবিন্দু। $x$ ও $y$ অক্ষের ক্ষুদ্রতম $1$ঘর$= 1$একক ধেও $(1,0),(3,1)$ও $(5,2)$বিন্দুগুলোকে ছক কাগজে স্থাপন করি ও যোগ করি। ইহাই $g^{- 1}(x)$ এর লেখচিত্র।\n[[img:data/media/hsc-hm1/ch08-image1.png]]",
+     "answerTables": [
+      {
+       "head": [
+        "x",
+        "1",
+        "3",
+        "5"
+       ],
+       "rows": [
+        [
+         "$g^{- 1}(x)$",
+         "0",
+         "1",
+         "2"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "source": "ঢাকা বোর্ড ২০১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-cq-0002",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১ : $\\mathbf{g(x) =}\\frac{\\mathbf{x + 2}}{\\mathbf{5}\\mathbf{x - 1}}\\mathbf{;(x \\neq}\\frac{\\mathbf{1}}{\\mathbf{5}}\\mathbf{)}$\nদৃশ্যকল্প-২ : $\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{=}\\sqrt{\\mathbf{-}\\mathbf{x}^{\\mathbf{2}}\\mathbf{- 6}\\mathbf{x + 16}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-08-cq-0002-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\mathbf{P}\\mathbb{:R \\rightarrow R,}\\mathbf{P}\\left( \\mathbf{x} \\right)\\mathbf{=}\\mathbf{x}^{\\mathbf{2}}\\mathbf{- 2}\\mathbf{x + 3}$এবং $\\mathbf{Q}\\mathbb{:R \\rightarrow R}$,$\\mathbf{\\ Q}\\left( \\mathbf{x} \\right)\\mathbf{= 2}\\mathbf{x - 3}$হলে $(P_{0}Q)\\ (4)$নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $\\mathbf{P}\\mathbb{:R \\rightarrow R,}\\mathbf{P}\\left( \\mathbf{x} \\right)\\mathbf{=}\\mathbf{x}^{\\mathbf{2}}\\mathbf{- 2}\\mathbf{x + 3....(1)}$\n$\\mathbf{Q}\\mathbb{:R \\rightarrow R}$,$\\mathbf{\\ Q}\\left( \\mathbf{x} \\right)\\mathbf{= 2}\\mathbf{x - 3}............(2)$\n$P_{0}Q = \\left( P_{0}Q \\right)(x) = P\\left( Q(x) \\right)$\n$= P(2x - 3)$ [$(2)$নং ব্যাবহার করে ]\n$= (2x - 3)^{2} - 2(2x - 3) + 3$\n[$(1)$নং ব্যাবহার করে ]\n${= 4x^{2} - 12x + 9 - 4x + 6 + 3 }{= 4x^{2} - 16x + 18}$\n${\\therefore\\ (P_{0}Q)\\ (4)\\ \\ \\  = 4 \\times 4^{2} - 16 \\times 4 + 18 }{= 64 - 64 + 18 = 18}$\n$\\therefore\\ (P_{0}Q)\\ (4) = 18$"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0002-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-১ এর ক্ষেত্রে, এক-এক ও সার্বিক ফাংশন যাচাইপূর্বক $g^{- 1}(x)$নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $\\mathbf{g(x) =}\\frac{\\mathbf{x + 2}}{\\mathbf{5}\\mathbf{x - 1}}\\mathbf{;(x \\neq}\\frac{\\mathbf{1}}{\\mathbf{5}}\\mathbf{)}$\nধরি, $x_{1},x_{2} \\in \\mathbb{\\ R}$এবং $\\mathbf{x}_{\\mathbf{1}}\\mathbf{\\neq}\\mathbf{x}_{\\mathbf{2}}$তবে $\\frac{x_{1} + 2}{{5x}_{1} - 1} = \\frac{x_{2} + 2}{{5x}_{2} - 1}$\nবা, $5x_{1}x_{2} - x_{1} + 10x_{2} - 2 = 5x_{1}x_{2} - x_{2} + 10x_{1} - 2$\nবা, $10x_{1} + x_{1} = 10x_{2} + x_{2}$\nবা, $11x_{1} = 11x_{2}$\nবা, $x_{1} = x_{2}$\n$\\mathbf{\\therefore g(x)}$ফাংশনটি এক-এক।\nআবার, ধরি, $y = g(x) = \\frac{x + 2}{5x - 1}$\nবা, $x + 2 = 5xy - y$\nবা, $x = \\frac{y + 2}{5y - 1}$\nএখন, $g(x) = g\\left( \\frac{y + 2}{5y - 1} \\right)$\n$= \\frac{\\frac{y + 2}{5y - 1} + 2}{5 \\times \\frac{y + 2}{5y - 1} - 1} = \\frac{\\frac{y + 2 + 10y - 2}{5y - 1}}{\\frac{5y + 10 - 5y + 1}{5y - 1}} = \\frac{11}{y} = y$\n$\\mathbf{\\therefore g}\\left( \\mathbf{x} \\right)\\mathbf{= y}$\n$\\mathbf{\\therefore g(x)}$ফাংশনটি সার্বিক।\nসুতরাং, $\\mathbf{g(x)}$ফাংশনটি এক-এক ও সার্বিক।\nআবার, $\\mathbf{y = g}\\left( \\mathbf{x} \\right)$\nবা, $g^{- 1}(y) = x = \\frac{y + 2}{5y - 1}\\left\\lbrack \\because x = \\frac{y + 2}{5y - 1} \\right\\rbrack$\nবা, $g^{- 1}(x) = \\frac{x + 2}{5x - 1}$\n$\\therefore\\ g^{- 1}(x) = \\frac{x + 2}{5x - 1}$"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0002-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-২ এ $y = f(x)$বক্ররেখাটির প্রকৃতি নির্ণয়পূর্বক তার স্কেচ অঙ্কন কর।",
+     "modelAnswer": "মনে করি, $\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{=}\\sqrt{\\mathbf{-}\\mathbf{x}^{\\mathbf{2}}\\mathbf{- 6}\\mathbf{x + 16}}\\mathbf{= y}$\n$x -$এর বাস্তব মানের জন্য, $\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{\\geq 0}$\nবা, $\\sqrt{- x^{2} - 6x + 16} \\geq 0$\nবা, $x^{2} + 6x - 16 \\leq 0$\nবা, $(x + 8)(x - 2) \\leq 0$\n$\\therefore\\  - 8 \\leq x \\leq 2$\n$- 8 \\leq x \\leq 2$ ব্যাবধিতে $x$এর কয়েকটি মানের জন্য $y$ এর মানসমূহ নিুরূপ :\nএখন ছক কাগজে $x$ অক্ষ ও $y$ অক্ষ বরাবরর ক্ষুদ্রতম বর্গের দুই বাহুর দৈর্ঘ্যকে একক ধরে$( - 8,0),( - 7,3),( - 6,4),( - 3,5)(0,4)$\n$(0,4),(1,3),(2,0)$বিন্দুগুলি স্থাপন করি।\nবিদনুগুলো যোগ করে $y = f(x) = \\sqrt{\\mathbf{-}\\mathbf{x}^{\\mathbf{2}}\\mathbf{- 6}\\mathbf{x + 16}}$বক্ররেখার লেখচিত্র পাই।\n[[img:data/media/hsc-hm1/ch08-image2.png]]",
+     "answerTables": [
+      {
+       "head": [
+        "x",
+        "-8",
+        "-7",
+        "-6",
+        "-3",
+        "0",
+        "1",
+        "2"
+       ],
+       "rows": [
+        [
+         "y",
+         "0",
+         "3",
+         "4",
+         "5",
+         "4",
+         "3",
+         "0"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "source": "সিলেট বোর্ড ২০১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-cq-0003",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{g}\\left( \\mathbf{x} \\right)\\mathbf{=}\\mathbf{e}^{\\mathbf{- x}}\\mathbf{+}\\mathbf{e}^{\\mathbf{x}}$ এবং $\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{=}\\frac{\\mathbf{5}\\mathbf{x - 3}}{\\mathbf{2}\\mathbf{x + 1}}\\mathbf{.}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-08-cq-0003-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\mathbf{sin\\ 3}\\mathbf{x}$এর পর্যায় নির্ণয় কর।",
+     "modelAnswer": "আমরা জানি, $sin\\ e$ এর পর্যায় $2\\pi$\n$\\therefore\\ sin\\ 3x = sin\\ (2\\pi + 3x) = sin\\left\\{ 3\\left( x + \\frac{2\\pi}{3} \\right) \\right\\}$\n$\\therefore\\ sin\\ 3x$এর পর্যায় $\\frac{2\\pi}{3}$"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0003-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে। $g(2y) + g(2x) = g(x - y)g(x + y).$",
+     "modelAnswer": "দেওয়া আছে,\n$g(x) = e^{- x} + e^{x}$\n$\\therefore\\ g(2x) = e^{2x} + e^{- 2x}$\n$g(2y) = e^{2y} + e^{- 2y}$\n$(x + y) = e^{x + y} + e^{- x - y}$\n$g(x - y) = e^{x - y} + e^{y - x}$\n$\\therefore\\ g(2y) + g(2x) = \\left( e^{2x} + e^{- 2x} \\right) + \\left( e^{2y} + e^{- 2y} \\right)$ডানপক্ষ $= g(x - y)g(x + y)$\n${= \\left( e^{x - y} + e^{y - x} \\right) \\cdot \\left( e^{x + y} + e^{- x - y} \\right) }{= e^{x - y + x + y} + e^{x - y - x - y} + e^{y - x + x + y} + e^{y - x - x - y} }{= e^{2x} + e^{- 2y} + e^{2y} + e^{- 2x} }{= \\left( e^{2x} + e^{- 2x} \\right) + \\left( e^{2y} + e^{- 2y} \\right) }{= g(2y) + g(2x)}$\n$=$বামপক্ষ\n$g(2y) + g(2x) = g(x - y)g(x + y)$(প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0003-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "যদি $A\\mathbb{= R - -}\\frac{1}{2},B\\mathbb{= R -}\\frac{1}{2}$এবং $f\\ :\\ A \\rightarrow B$ তে সংজ্ঞায়িত হয়, তবে দেখাও যে, $f(x)$একটি এক এক ফাংশন এবং $f^{- 1}$নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{=}\\frac{\\mathbf{5}\\mathbf{x - 3}}{\\mathbf{2}\\mathbf{x + 1}}$ ; $f\\ :\\ A \\rightarrow B$\nএবং $A\\mathbb{= R - -}\\frac{1}{2},B\\mathbb{= R -}\\frac{1}{2}$\nধরি, $x_{1},x_{2} \\in \\mathbb{\\ R}$এবং $\\mathbf{x}_{\\mathbf{1}}\\mathbf{\\neq}\\mathbf{x}_{\\mathbf{2}}$\nতাহলে, $f\\left( x_{1} \\right) = f\\left( x_{2} \\right)$\nবা, $\\frac{5x_{1} - 3}{2x_{1} + 1} = \\frac{5x_{2} - 3}{2x_{2} + 1}$\nবা, $10x_{1}x_{2} - 6x_{1} + 5x_{2} - 3 = 10x_{1}x_{2} - 6x_{2} + 5x_{1} - 3$\nবা, $5x_{2} + 6x_{2} = 5x_{1} + 6x_{1}$\nবা, $11x_{1} = 11x_{2}$\nবা, $x_{1} = x_{2}$\n$\\therefore f(x)$একটি এক এক ফাংশন\nএখন, ধরি, $\\mathbf{y =}\\frac{5x - 3}{2x + 1}$\nবা, $2xy + y = 5x - 3$\nবা, $x(2y - 5) = - y - 3$\nবা, $x = \\frac{y + 3}{5 - 2y}$\nবা, $f^{- 1}(y) = \\frac{y + 3}{5 - 2y}\\lbrack\\because f(x) = y\\rbrack$\n$\\therefore f^{- 1}(x) = \\frac{x + 3}{5 - 2x};x \\neq \\frac{5}{2}$"
+    }
+   ],
+   "source": "বরিশাল বোর্ড ২০১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-cq-0004",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১ : $\\mathbf{g}\\left( \\mathbf{x} \\right)\\mathbf{=}\\left( \\mathbf{x + 5} \\right)^{\\mathbf{n}}$ এবং $f(x) = x^{2} - 6$\nদৃশ্যকল্প-২ : রহিম স্যার ছাত্র-ছাত্রীদেরকে $\"TESTICLE\"$শব্দটি নিয়ে আলোচনা করলেন।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-08-cq-0004-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\mathbf{y =}\\left| \\mathbf{x - 3} \\right|$এর স্কেচ অঙ্কন কর।",
+     "modelAnswer": ".$\\mathbf{y =}\\left| \\mathbf{x - 3} \\right|$এর স্কেচ অঙ্কন করা হলো :\n[[img:data/media/hsc-hm1/ch08-image3.png]]"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0004-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-১ অনুসারে $n = \\frac{1}{2}$ হলে $gof$ এর ডোমেন নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $\\mathbf{g(x) =}\\mathbf{(x + 5)}^{\\mathbf{n}}$এবং $f(x) = x^{2} - 6$\n$n = \\frac{1}{2}$ হলে, $\\mathbf{g}\\left( \\mathbf{x} \\right)\\mathbf{=}\\left( \\mathbf{x + 5} \\right)^{\\frac{1}{2}}$\n${gof = g(f(x))}{= g\\left( x^{2} - 6 \\right) = \\left( x^{2} - 6 + 5 \\right)^{\\frac{1}{2}} = \\left( x^{2} - 1 \\right)^{\\frac{1}{2}} = \\sqrt{(x + 1)(x - 1)}}$\n$gof = \\sqrt{(x + 1)(x - 1)} \\in R$হবে যদি এবং কেবল যদি $(x + 1)(x - 1) \\geq 0$ হয় অর্থাৎ $x \\leq - 1$ অথবা $x \\geq 1$\n$\\therefore\\ gof$ এর ডোমেন $= \\{ x \\in R\\ :\\ x \\leq - 1$ অথবা $x \\geq 1\\}$."
+    },
+    {
+     "id": "hsc-hm1-08-cq-0004-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-২ এ বর্ণিত শব্দকে কত প্রকাররে সাজানো যাবে যাতে প্রথমে ও শেষে $E$ থাকবে না।",
+     "modelAnswer": "প্রদত্ত $TESTICLE$ শব্দটিতে মোট $8$টি বর্ণ আছে জার মধ্যে $2$টি $T$, $2$টি $E$ এবং অবশিষ্ট বর্ণগুলো ভিন্ন ভিন্ন।\n$\\therefore$ মোট বিন্যাস সংখ্যা $= \\frac{8!}{2!\\ 2!} = \\frac{40320}{2 \\times 2} = 10080$\nপ্রথমে ও শেষে $E$ রেখে অবশিষ্ট $6$টি বর্ণ নিয়ে বিন্যাস সংখ্যা\n$= \\frac{6!}{2!} = \\frac{720}{2} = 360$\n$\\therefore$ প্রথমে ও শেষে $E$ না রেখে অবশিষ্ট $6$টি বর্ণ নিয়ে বিন্যাস সংখ্যা\n$= 10080 - 360 = 9720$\n$\\therefore$শব্দটিকে $9720$ প্রকারে সাজানো যাবে যাতে প্রথমে ও শেষে $E$ থাকবে না।"
+    }
+   ],
+   "source": "সিলেট বোর্ড ২০১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-cq-0005",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১: $\\mathbf{MUJIBNAGAR}$\nদৃশ্যকল্প-২: $\\mathbf{f}\\left( \\mathbf{x} \\right)\\mathbf{=}\\frac{\\mathbf{2}\\mathbf{x + 7}}{\\mathbf{3}\\mathbf{x - 2}}$; $\\mathbf{x}\\mathbb{\\in R -}\\left\\{ \\frac{\\mathbf{2}}{\\mathbf{3}} \\right\\}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-08-cq-0005-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "${}^{n}C_{3} = \\frac{4}{5} \\times {}^{9}C_{2}$হলে $n$ এর মান নির্ণয় কর।",
+     "modelAnswer": "এখানে,${}^{n}C_{3} = \\frac{4}{5} \\times {}^{9}C_{2}$\nবা, $\\frac{n!}{(n - 3)!,3!} = \\frac{4}{5} \\times \\frac{n!}{(n - 2)! \\cdot 2!}$\nবা, $\\frac{n!}{(n - 3)!,3,2!} = \\frac{4}{5} \\times \\frac{n!}{(n - 2)(n - 3)!,2!}$\nবা, $\\frac{1}{3} = \\frac{4}{5(n - 2)}$\nবা, $5n - 10 = 12$\nবা, $5n = 12 + 10$\nবা, $n = \\frac{22}{5}$ যা গ্রহণযোগ্য নয় কারণ $n \\in N$\n$\\therefore n$ এর মান নির্ণয়যোগ্য নয়।"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0005-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-১ এর আলকে শব্দটিকে কতভাবে সাজানো যায় যাতে স্বরবর্ণগুলি একত্রে না থাকে।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm1-08-cq-0005-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-২হতে দেখাও যে, $f^{- 1}(x) = f(x)$.",
+     "modelAnswer": "$MUJIBNAGAR$ শব্দটিতে মোট $10$টি বর্ণ আছে যার মধ্যে $2$টি $A$ এবং অবশিষ্ট বর্ণগুলি ভিন্ন ভিন্ন।\n$\\mathbf{\\therefore}$মোট বিন্যাস সংখ্যা $= \\frac{10!}{2!} = \\frac{3628800}{2} = 1814400$\nআবার, শব্দটিতে $4$টি স্বরবর্ণ আছে যার মধ্যে $2$টি $A$ এবং অবশিষ্ট স্বরবর্ণগুলো ভিন্ন ভিন্ন।\n$4$টি স্বরবর্ণকে একক বর্ণ হিসেবে বিবেচনা করে $7$টি বর্ণ সাজানো সংখ্যা $7! = 5040$\n$4$টি স্বরবর্ণকে নিজেদেও মধ্যে সাজানো সংখ্যা $= \\frac{4!}{2!} = 12$\nস্বরবর্ণগুলোকে একত্রে রেখে মোট বিন্যাস সংখ্যা$= 5040 \\times 12$\n$= 60480$\n$\\therefore$ স্বরবর্ণগুলি একত্রে না রেখে মোট বিন্যাস সংখ্যা\n$= 1814400 - 60480 = 1753920$\n$\\therefore$ স্বরবর্ণগুলি একত্রে না রেখে $1753920$ভাবে সাজানো যায়।\nগ.এখানে, $\\left( \\mathbf{x} \\right)\\mathbf{=}\\frac{\\mathbf{2}\\mathbf{x + 7}}{\\mathbf{3}\\mathbf{x - 2}}$ :$\\mathbf{x}\\mathbb{\\in R -}\\left\\{ \\frac{\\mathbf{2}}{\\mathbf{3}} \\right\\}$\nধরি, $y = f(x) = \\frac{2x + 7}{3x - 2}$\nএখন, $y = f(x)$\nবা, $f^{- 1}(y) = x$\nআবার, $y = \\frac{2x + 7}{3x - 2}$\nবা, $3xy - 2y = 2x + 7$\nবা, $3xy - 2x = 2y + 7$\nবা, $x(3y - 2) = 2y + 7$\nবা, $x = \\frac{2y + 7}{3y - 2}$\nবা, $f^{- 1}(y) = \\frac{2y + 7}{3y - 2}$\nবা, $f^{- 1}(x) = \\frac{2x + 7}{3x - 2}$\n$\\therefore\\ f^{- 1}(x) = f(x)$. (দেখানো হলো)"
+    }
+   ],
+   "source": "বরিশাল বোর্ড ২০১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-cq-0006",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\mathbf{A,B}\\mathbf{⊏ R,\\ }\\mathbf{B =}\\mathbb{R -}\\left\\{ \\frac{\\mathbf{1}}{\\mathbf{3}} \\right\\}\\mathbf{,\\ }\\mathbf{g\\ }\\mathbf{:}\\mathbf{A}\\mathbf{\\rightarrow}\\mathbf{B,\\ \\ g}\\left( \\mathbf{x} \\right)\\mathbf{=}\\frac{\\mathbf{x - 5}}{\\mathbf{3}\\mathbf{x + 1}}$এবং $\\mathbf{h}\\left( \\mathbf{x} \\right)\\mathbf{=}\\mathbf{x}^{\\mathbf{2}}\\mathbf{+ 1}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-08-cq-0006-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\sin e^{\\sqrt{1 - x}}$ এর অন্তরক সহগ নির্ণয় কর।",
+     "modelAnswer": "$\\begin{matrix} \\frac{d}{dx}\\left( sine^{\\sqrt{1 - x}} \\right) & = cose^{\\sqrt{1 - x}} \\cdot \\frac{d}{dx}e^{\\sqrt{1 - x}} \\\\ & = cose^{\\sqrt{1 - x}} \\cdot e^{\\sqrt{1 - x}} \\cdot \\frac{d}{dx}\\sqrt{1 - x} \\\\ & = cose^{\\sqrt{1 - x}} \\cdot e^{\\sqrt{1 - x}}\\left( - \\frac{1}{2\\sqrt{1 - x}} \\right) \\\\ & = - \\frac{e^{\\sqrt{1 - x}}}{2\\sqrt{1 - x}}cose^{\\sqrt{1 - x}} \\end{matrix}$"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0006-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $(hog)(1) = (goh)(2) = 2.$",
+     "modelAnswer": "দেওয়া আছে, $g(x) = \\frac{x - 5}{3x + 1}$\nএবং $h(x) = x^{2} + 1$\n(hog) (x) = h (g(x))\n= h $\\left( \\frac{x - 5}{3x + 1\\ } \\right)–\\ \\left( \\frac{X - 5}{3X + 1\\ } \\right)^{2} + 1$\n(hog) (1) = $\\left( \\frac{1 - 5}{3.1 + 1\\ } \\right)^{2} + 1$\n= $\\left(\\frac{-4}{3+1}\\right)^{2}+1=\\left(\\frac{-4}{4}\\right)^{2}+1$\n= (-1)$2$+1= 1 + 1 = 2\n(goh ) (x) = g (h(x)) = g ($x^{2} + 1)$\n= $\\frac{x^{2}+1-5}{3.(x^{2}+1)+1}$\n= $\\frac{x^{2}-4}{3x^{2}+3+1}$=$\\frac{x^{2}-4}{3x^{2}+4}$\n(goh ) (2) = $\\frac{2^{2}-4}{3.2^{2}+4}$= $\\frac{4-4}{3.4+4}$ = $\\frac{0}{12+4}=0$\nবামপক্ষ = (hog) (1) - (goh ) (2) = 2 – 0\n= 2\n$\\begin{matrix} (\\text{~hog~})(x) & = h(g(x)) \\\\ & = h\\left( \\frac{x - 5}{3x + 1} \\right) = \\left( \\frac{x - 5}{3x + 1} \\right)^{2} + 1 \\\\ \\therefore(\\text{~hog~})(1) & = \\left( \\frac{1 - 5}{3.1 + 1} \\right)^{2} + 1 \\\\ & = \\left( \\frac{- 4}{3 + 1} \\right)^{2} + 1 = \\left( \\frac{- 4}{4} \\right)^{2} + 1 \\\\ & = ( - 1)^{2} + 1 = 1 + 1 = 2 \\end{matrix}$\n$\\text{~(goh)~}(x) = g\\left( h(x) \\right) = g\\left( x^{2} + 1 \\right)$\n$= \\frac{x^{2} + 1 - 5}{3 \\cdot \\left( x^{2} + 1 \\right) + 1}$\n$= \\frac{x^{2} - 4}{3x^{2} + 3 + 1} = \\frac{x^{2} - 4}{3x^{2} + 4}$\n$\\text{goh)~}(2) = \\frac{2^{2} - 4}{{3.2}^{2} + 4}$\n$= \\frac{4 - 4}{3.4 + 4} = \\frac{0}{12 + 4} = 0$\nবামপক্ষ $= (hog)(1) - (goh)(2) = 2 - 0 = 2$\n$=$ডানপক্ষ\n$\\therefore$ (hog) (1) – (goh) (2) = 2 (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0006-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "অস্তিত্ব যাচাইপূর্বক $g^{- 1}\\ (x)$ নির্ণয় কর।",
+     "modelAnswer": "এখানে, A, B ⊂$\\mathbb{R}$, B = $\\mathbb{R}$ - $\\left\\{ \\frac{1}{3} \\right\\}$, g : A$\\rightarrow$ B, g(x) = $\\frac{x - 5}{3x + 1\\ }$\nx$1x_{2}$ $\\epsilon\\mathbb{R}$\ng(x$1$) = g ($x_{2}$) হলে , $\\frac{x_{1}-5}{3x_{1}+1}$= $\\frac{x_{2}-5}{3x_{2}+1}$\nবা,$3x_{1}x_{2} + x_{1} - 15x_{2} - 5 = 3x_{1}x_{2} - \\ 15x_{1} + x_{2} - 5$\nবা,$3x_{1}x_{2} + x_{1}$ - $3x_{1}x_{2} + \\ 15x_{1}$ = $x_{2} - 5$+$15x_{2} + 5$\nবা,16 $x_{1}$ = 16 $x_{2}$\nবা,$x_{1}$ = $\\frac{16\\ x_{2}}{16}$\nবা,$x_{1}$ = $x_{2}$\n$\\therefore$g(x) একটি এক-এক ফাংশন।\nআবার, ধরি, y =g(x) = $\\frac{x - 5}{3x + 1\\ }$\ny = $\\frac{x - 5}{3x + 1\\ }$\nবা,3xy + y = x –5\nবা,3xy – x = -y – 5\nবা,x ( 3y -1) = - y -5\nবা,x = $\\frac{-y-5}{3y-1}$= $\\frac{-(y+5)}{-(1+3y)}=\\frac{y+5}{1-3y}$\ng $()$ = $\\frac{\\frac{y + 5}{1 - 3y} - 5}{3.\\frac{y + 5}{1 - 3y} + 1}$ = $\\frac{\\frac{y + 5 - 5 + 15y}{1 - 3y}}{\\frac{3y + 15 + 1 - 3y}{1 - 3y}}$ = $\\frac{\\frac{16y}{1 - 3y}}{\\frac{16}{1 - 3y}}$\n= g $()$ = y\n$\\therefore\\ g(x)$একটি সার্বিক ফাংশন।\nসুতরাং $g^{- 1}(x)$নির্ণয়যোগ্য ।\nআবার, y = g(x)\nবা,$g^{- 1}(y)$ = x\nএখন, x = $\\frac{y+5}{1-3y}$\nবা,$g^{- 1}(y)$ = $\\frac{y+5}{1-3y}$\nবা,$g^{- 1}(x)$= $\\frac{x+5}{1-3x}$\nনির্ণেয় $g^{- 1}(x)$= $\\frac{x+5}{1-3x}$."
+    }
+   ],
+   "source": "দিনাজপুর বোর্ড ২০১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-cq-0007",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$f(x)$= 2x + 1, fog (x) = $x^{2}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-08-cq-0007-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "h(x) =$\\left\\{ \\begin{array}{r} x^{2} + 4x,\\ x \\geq 2 \\\\ x\\ –\\ 2,\\ x < \\ 2 \\end{array} \\right.$হলে,h(-5) এর মান নির্ণয় কর।",
+     "modelAnswer": "এখানে, .h(x) =$\\left\\{ \\begin{array}{r} x^{2} + 4x,\\ x \\geq 2 \\\\ x\\ –\\ 2,\\ x < \\ 2 \\end{array} \\right.$\nx = (-5) হলে, h(x) = x – 2\n$\\therefore$h(-5) = - 5 – 2 = -7\nনির্ণেয় মান : -7"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0007-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "g (x) এর ডোমেন নির্ণয় কর।",
+     "modelAnswer": "এখানে,$\\ f(x)$= 2x + 1\nএবং fog (x) = $x^{2}$\nবা,f(g(x)) = $x^{2}$\nবা, g(x) = $f^{- 1}$($x^{2}$)\nবা, y = f (x) = 2x+1\nবা, 2x= y – 1\nবা, x = $\\frac{y - 1\\ }{2\\ }$\nবা,$f^{- 1}$(y) = $\\frac{y - 1\\ }{2\\ }$\nবা,$f^{- 1}$(x) = $\\frac{x - 1\\ }{2\\ }$\nবা,$f^{- 1}$($x^{2}$) = $\\frac{x^{2} - 1\\ }{2\\ }$\n$\\therefore$g(x) = $\\frac{x^{2} - 1\\ }{2\\ }$\nx এর সকল বাস্তব মানের জন্য g(x) এর বাস্তব মান পাওয়া যায়।\n$\\therefore$g(x) এর ডোমেন =R\nনির্র্ণেয় ডোমেন = R"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0007-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f(x)$ফাংশনটি এক-এক কিনা ব্যাখ্যা কর।",
+     "modelAnswer": "এখানে, $f(x)$= 2x + 1\nধরি,x$1x_{2}$ $\\epsilon\\mathbb{R}$\nএবং f(x$1$) = f ($x_{2}$)\nবা,$2x_{1}+1=2x_{2}+1$\nবা,2$x_{1}$= 2$x_{2}$ +1 – 1\nবা,2$x_{1}$= 2$x_{2}$\nবা,$x_{1}$= $x_{2}$\n$\\therefore$f(x$1$) = f ($x_{2}$) হলে $x_{1}$= $x_{2}$\n$\\therefore\\ f(x)$ফাংশনটি এক-এক।"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-cq-0008",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "g : R $\\rightarrow$R ফাংশনটি g(x) = 2x+1, h : R $\\rightarrow$R ফাংশনটি h(x) = $\\frac{1}{x - 2};x \\neq 2$ দ্বারা সংজ্ঞায়িত এবং$\\ f(x)$ = g(x) $\\times$h(x) ।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-08-cq-0008-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$x = - 2$হলে, $\\frac{\\left| g(x) \\right|}{h(x)}$এর মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, g(x) = 2x+1\nh(x) = $\\frac{1}{x - 2};x \\neq 2$\ng(-2) = 2.(-2)+1= -4+1 = - 3\nh(-2) = $\\frac{1}{( - 2) - 2}$ = $\\frac{1}{4}$\n$x = - 2$\n$\\frac{\\left| g(x) \\right|}{h(x)}$ = $\\frac{\\left| g( - 2) \\right|}{h( - 2)}$\n= $\\frac{| - 3|}{- \\frac{1}{4}}$ = $- \\frac{3}{\\frac{1}{4}}$ = -3$\\times$ 4 = -12\nনির্র্ণেয় মান -12."
+    },
+    {
+     "id": "hsc-hm1-08-cq-0008-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "h(g(x)) এর রেঞ্জ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, g(x) = 2x+1 এবং h(x) = $\\frac{1}{x - 2};x \\neq 2$\nh(g(x))= $\\frac{1}{g(x) - \\ 2\\ }$\nবা, h(g(x))= $\\frac{1}{2x + 1 - \\ 2\\ }$\nবা, h(g(x))= $\\frac{1}{2x - 1}$\nবা, y = h(g(x)) = $\\frac{1}{2x - 1}$\nবা,2xy – y = 1\nবা, 2xy = y + 1\nবা, x = $\\frac{y + 1\\ }{2y\\ }$\n2y = 0 বা, y = 0 হলে x এর মান অসংজ্ঞায়ীত।\nh(g(x)) এর রেঞ্জ = R – {0}\nনির্র্ণেয় রেঞ্জ R – {0}."
+    },
+    {
+     "id": "hsc-hm1-08-cq-0008-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "${\\ f}^{- 1}$(x) নির্ণয়যোগ্য কি’না যাচাই কর।",
+     "modelAnswer": "দেওয়া আছে, g(x) = 2x+1 ; h(x) = $\\frac{1}{x - 2};x \\neq 2$\nএবং, $f(x)$ = g(x) $\\times$h(x)\nবা,$f(x)$ = 2x+1 $\\times \\frac{1}{x - 2}$\nবা,$f(x)$ = $\\frac{2x + 1}{x - 2}$\nবা,$f\\left( f^{- 1}(x) \\right)$ = $\\frac{2f^{- 1}(x) + 1}{f^{- 1}(x) - 2}$\nবা, x = $\\frac{2f^{- 1}(x) + 1}{f^{- 1}(x) - 2}$\nবা, x$f^{- 1}(x)$ - 2x = $2f^{- 1}(x) + 1$\nবা, x$f^{- 1}(x)$ - $2f^{- 1}(x)$ = 2x + 1\nবা, (x – 2) $f^{- 1}$ (x) = 2x + 1\nবা,$f^{- 1}$ (x) = $\\frac{2x + 1}{x - 2}$\n${\\therefore\\ \\ f}^{- 1}$(x) নির্ণয়যোগ্য।"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-cq-0009",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$f:R \\rightarrow R$এবং g : R $\\rightarrow$R দুইটি ফাংশন, যেখানে $f$(x)=2x–3এবং (fog) (x) = $x^{2} + 1.$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-08-cq-0009-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "এবং $h(x)=\\begin{cases}\\lambda x+1, x\\le 0\\\\ \\lambda x-1, x>0\\end{cases}$h(1)=0 হলে এর মান কত?$\\lambda$",
+     "modelAnswer": "দেওয়া আছে, এবং $h(x)=\\begin{cases}\\lambda x+1, x\\le 0\\\\ \\lambda x-1, x>0\\end{cases}$h(1)=0\nযখন, x = 1 তখন h(x) = $\\lambda x$-1 [$\\because$ x$> 0\\rbrack$\nh(1) = $\\lambda .1$- 1= $\\lambda$-1\nআবার,h(1)=0\nবা, $\\lambda$-1 =0\n$\\therefore$ $\\lambda$= 1\n$\\lambda$ এর মান 1."
+    },
+    {
+     "id": "hsc-hm1-08-cq-0009-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "g(x) এর ডোমেন ও রেঞ্জ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $f$(x)=2x–3 এবং (fog) (x) = $x^{2} + 1$\nএখন, (fog) (x) = $x^{2} + 1$\nবা, f(g(x)) = $x^{2} + 1$\nবা, 2. g(x) – 3 = $x^{2} + 1$ [$\\because f$(x)=2x–3 ]\nবা, 2. g (x) = $x^{2} + 4$\n$\\therefore$ g(x) = $\\frac{x^{2} + 4}{2}$\nx এর সকল বাস্তব মানের জন্য g(x) সংজ্ঞায়িত হবে।\nএর ডোমেন = $\\mathbb{R}$\nআবার, x এর সকল বাস্তব মানের জন্য হবে।$x^{2}\\ge 0$\n$\\therefore$g(x) এর সর্বনিম্ন মান $\\frac{0 + 4\\ }{\\ 2\\ }$বা,2 হবে এ\n$\\therefore$g(x) এর রেঞ্জ = [2,$\\infty)$"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0009-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $f^{- 1}(x)$ বিদ্যমান, কিন্তু${fog}^{- 1}(x)$বিদ্যমান নয়।",
+     "modelAnswer": "দেওয়া আছে, $f$(x)=2x–3 এবং (fog) (x) = $x^{2} + 1$\nআমরা জানি, একটি ফাংশনে বিপরীত পাওয়া যাবে যদি ফাংশনটি এক-এক ও সার্বিক হয়।\nএখন , $f$(x) এর জন্য : $f$(x)=2x–3\n$f$(x) এক-এক হবে যদি যে কোনোx$1x_{2}$ $\\epsilon$ডোম $f$এরজন্য\nf(x$1$) = f ($x_{2}$) হলে $x_{1}$= $x_{2}$ হয়।\nএখন,f(x$1$) = f ($x_{2}$)\nবা,$2x_{1} - 2$= $2x_{2} - 3$\nবা, $2x_{1}$ = $2x_{2}$\nবা, $x_{1}$= $x_{2}$\n$f$(x) ফাংশনটি এক-এক।\nআবার, ধরি, y=2x–3\nবা,2x = y + 3\nবা, x = $\\frac{y + 3}{2}$\n$\\therefore f$(x) = 2. $\\frac{y + 3}{2}$ - 3 = y + 3 – 3 = y\n$\\therefore\\ f$(x) ফাংশনটি এক-এক এবং সার্বিক।\n${\\therefore f}^{- 1}(x)$বিদ্যমান।\n(fog) (x) = $x^{2} + 1$এর জন্য :\n(fog) (x) এক-এক হবে যদি যেকোনো x$1x_{2}$ $\\epsilon$ডোমেন fog এর জন্য (fog) (x$1$) = (fog) (x$2$)হলে$x_{1}$= $x_{2}$হয়।\nএখন, (fog) (x$1$) = (fog) (x$2$)\nবা, $x_{1}^{2}+1=x_{2}^{2}+1$\nবা, $x_{1}^{2}$= $x_{2}^{2}$\nবা, $x_{1}^{2}$= $\\pm$ $x_{2}^{2}$\n$\\therefore$(fog) (x) এক-এক ফাংশন নয়।\n$\\therefore{fog}^{- 1}(x)$বিদ্যমান নয়।\nসুতরাং, $f^{- 1}(x)$ বিদ্যমান, কিন্তু${fog}^{- 1}(x)$বিদ্যমান নয়।\n(দেখানো হলো)"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-cq-0010",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "মনে কর, A = R {-3),B = R – {2} এবং $f$ : A$\\rightarrow B$\nফাংশনটি f (x) = $\\frac{X - 2}{x - 2\\ }$দ্বারা সংজ্ঞায়িত।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-08-cq-0010-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, ফাংশনটি এক-এক।",
+     "modelAnswer": "প্রদত্ত ফাংশন f (x) = $\\frac{X - 2}{x - 2\\ }$\nধরি, ফাংশনটি এক-এক এর জন্য f(x$1$) = f ($x_{2}$)\n$\\therefore$ $f(x_{1})=\\frac{x_{1}-2}{x_{1}-3}$এবং$f(x_{2})$= $\\frac{x_{2}-2}{x_{2}-3}$\nসুতরাং$f(x_{1})=$ $f(x_{2})$\nবা,$\\frac{x_{1}-2}{x_{1}-3}$=$\\frac{x_{2}-2}{x_{2}-3}$\nবা,$x_{1}x_{2} - \\ 3x_{1}$- 2$x_{2}$ + 6 = $x_{1}x_{2}$ - 2$x_{1}$ - 3$x_{2}$ + 6\n$\\therefore x_{1}$=${\\ x}_{2}$\nফাংশনটি এক-এক। (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0010-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f^{- 1}(x)$নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, f (x) = $\\frac{X - 2}{x - 2\\ }$\nবা, f {$f^{- 1}(x)\\}$ = $\\frac{f^{- 1}(x) - \\ 2\\ }{f^{- 1}(x) - \\ 3\\ }$\nবা, x = $\\frac{f^{- 1}(x) - \\ 2\\ }{f^{- 1}(x) - \\ 3\\ }$\nবা, x$f^{- 1}(x)$ - 3x = $f^{- 1}(x) - \\ 2$\nবা, x$f^{- 1}(x)$ - $f^{- 1}(x)$ = 3x – 2\nবা,${\\ f}^{- 1}(x)$ (x – 1 ) = 3x – 2\n$\\therefore f^{- 1}(x)$ = $\\frac{3x - 2}{x - 1}$"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0010-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ফাংশনটি সার্বিক কি-না যাচাই কর।",
+     "modelAnswer": "দেওয়া আছে, A = R {-3),B = R – {2} এবং $f$ : A$\\rightarrow B$\nখ- হতে আমরা পাই,$f^{- 1}(x)$ = $\\frac{3x - 2}{x - 1}$\n$\\therefore$ফাংশনের রেঞ্জ = R – {1}\nআবার, দেখা যায় যে, প্রদত্ত ফাংশনের কো-ডোমেন = B\nযেহেতু রেঞ্জ $\\neq$কো - ডোমেন\nসুতরাং বলা যায় যে, ফাংশনটি সার্বিক নয়।"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-cq-0011",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "যদি f(x) = $\\frac{4x - 7}{2x - 4}$হয়, তাহলে",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-08-cq-0011-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "f (-1) নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, f(x) = $\\frac{4x - 7}{2x - 4}$\n$\\therefore$f (-1) = $\\frac{4.(1) - 7}{2.( - 1) - 4}$ = $\\frac{- 4 - 7}{- 2 - 4}$ = $\\frac{- 11}{- 6}$\n$\\therefore$f (-1) = $\\frac{11}{6}$"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0011-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, f (y) = x",
+     "modelAnswer": "দেওয়া আছে, y =f(x) = f(x) = $\\frac{4x - 7}{2x - 4}$\nএখন, f(x) = $\\frac{4x - 7}{2x - 4}$\nএখন,f {$f^{- 1}(x)\\}$ = $\\frac{4f^{- 1}(x) - \\ 7\\ }{2f^{- 1}(x) - \\ 4}$\nবা, x = $\\frac{4f^{- 1}(x) - \\ 7\\ }{2f^{- 1}(x) - \\ 4}$\nবা,$2f^{- 1}(x)x - \\ 4x$ = $4f^{- 1}(x) - \\ 7$\nবা, 7-4x = $4f^{- 1}(x)$ - $2f^{- 1}(x)x$\nবা,$f^{- 1}(x)$ (4 – 2x) = 7- 4x\nবা, $f^{- 1}(x)$ =$\\frac{7-4x}{4-2x}$\nবা, $f^{- 1}(x)$ =$\\frac{4x-7}{2x-4}$\nবা, $f^{- 1}(x)$ = y\n$\\ \\therefore$f (y) = x (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0011-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\frac{f\\left( \\frac{1}{x} \\right) + 1}{f\\left( \\frac{1}{x} \\right) - 1}$নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $f^{- 1}(x)$ =$\\frac{4x-7}{2x-4}$\n$\\therefore$\nপ্রদত্ত রাশি =$\\frac{f\\left(\\frac{1}{x}\\right)+1}{f\\left(\\frac{1}{x}\\right)-1}$\n=$\\frac{\\frac{4-7x}{2-4x}+1}{\\frac{4-7x}{2-4x}-1}=\\frac{4-7x+2-4x}{4-7x-2+4x}=\\frac{6-11x}{2-3x}$\nনির্র্ণেয় মান :$\\frac{6-11x}{2-3x}$"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-cq-0012",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$f:R \\rightarrow R$এবং g : R $\\rightarrow$R কে যথাক্রমে $f$(x)=$x^{2} + 3x + \\ 1$এবং g(x) = $2x - 3$দ্বারা সংজ্ঞায়িত করা হলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-08-cq-0012-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "g(x) এর ডোমেন কত?",
+     "modelAnswer": "দেওয়া আছে, g(x) = $2x - 3$\nx-এর যেকোনো মানের জন্য এর মান পাওয়া সম্ভব।\n$\\therefore g(x)$এর ডোমেন =$\\ R.$"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0012-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "go$f$নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, g(x) = $2x - 3$\nএবং $f$(x)=$x^{2} + 3x + \\ 1$\nএখন,go$f =$g{$\\ f$(x)}\n= g($x^{2} + 3x + \\ 1)$\n= 2($x^{2} + 3x + \\ 1) - 3 = 2x^{2} + 6x + 2 - 3$\n$\\therefore$go$f = 2x^{2} + 6x - 1$"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0012-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$fog$নির্ণয় কর।",
+     "modelAnswer": "$fog = f\\left\\{ \\ g(x) \\right\\} = f(2x - 3)$\n= (${2x - 3)}^{2} + 3(2x - 3) + 1$\n=${4x}^{2} - 12x + 9 + 6x - 9 + 1$\n$\\ \\therefore fog = {4x}^{2} - 6x + 1$"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-cq-0013",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$f:R \\rightarrow R,$ যেখানে $f(x)$= $x^{2} - 2$এবং g : R$\\rightarrow$R ; যেখানে$g$(x)=$x^{2} + 1$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-08-cq-0013-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$g^{- 1}$(5) নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $g$(x)=$x^{2} + 1$\nধরি, y = $g$(x)=$x^{2} + 1$\nবা, y = $x^{2} + 1$\nবা, $x^{2}$ = $y - 1$\nবা, $x = \\pm \\sqrt{y - 1}$\nবা, $g^{- 1}$(y) = $\\pm \\sqrt{y - 1}$\nবা, $g^{- 1}$(x) = $\\pm \\sqrt{x - 1}$\n$\\ \\therefore\\ \\ g^{- 1}$(5) = $\\pm \\sqrt{5 - 1}$ =$\\pm 2$"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0013-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(go$f)( - 4)$এবং($fog)( - 2)$নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $f(x)$= $x^{2} - 2;f:R \\rightarrow R$\n$f$ (x)=$x^{2} + 1;$g : R $\\rightarrow$R\n(go$f)(x)$ = g{$\\ f$(x)}\n= g($x^{2} - 2(x)$)\n= {$x^{2} - 2\\}$ $^{2}$+ 1\n= $x^{4} + 4x^{2} + \\ 4|x|$+1\n(go$f)(x)$ = (-4)${}^{4}-4(-4)^{2}+|-4|+|4|-|4|^{2}+1$\n= 256- 4 – 1 6 $\\times$4 + 4 $\\times$ 16 + 1= 65\n($fog)(x)$ = $f(g(x))$ = f($x^{2} + \\ 1\\ )$\n= ($x^{2}$+1)$2$ $-$2$\\left| x^{2} + 1 \\right|$\n=$x^{4}+2x^{2}+1-2\\left|x^{2}+1\\right|$\n($fog)( - 2)$ = (-2)${}^{4}+2(-2)^{2}+1-2\\left|(-2)^{2}+1\\right|$\n= 16 + 8 + 1 – 2 . 5 = 15."
+    },
+    {
+     "id": "hsc-hm1-08-cq-0013-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$g^{- 1}$(17) ও $g^{- 1}$([26,37]) নির্ণয় কর।",
+     "modelAnswer": "$\\mathbf{g}^{\\mathbf{- 1}}$(17)নির্ণয় :$R$সেটের যেসকল উপাদানের প্রতিচ্ছবি 17 তাদের নিয়েই $g^{- 1}$(17) গঠিত হবে।অর্থাৎ$x{= g}^{- 1}$(17)\nবা, g(x) = 17\nবা,$x^{2} + 1$ = 17\nবা,$x^{2}$ = 16\n$\\therefore$x = $\\pm$ 4\n$\\therefore g^{- 1}$(17) = {4, - 4}\n$\\mathbf{g}^{\\mathbf{- 1}}$[26,37] নির্ণয় :$R$সেটের যেসকল উপাদানের প্রতিচ্ছবি [26,37] তাদের নিয়েই$g^{- 1}$[26,37] গঠিত হবে।অর্থাৎ$\\ x\\ g^{- 1}$[26,37]\ng(x) = [26,37]\nএখন, ধরি, y = g (x) = $x^{2} + 1$\nবা,$x^{2}$ = y – 1\nবা, x = $\\pm \\sqrt{y - 1\\ }$\nবা,$f^{- 1}(y)$ = $\\pm \\sqrt{y - 1\\ }$[$\\because y$= $f(x)$]\n${\\therefore\\ \\ \\ \\ f}^{- 1}(x)$ = $\\pm \\sqrt{x - 1\\ }$\n$f^{- 1}(26)$ = $\\pm \\sqrt{26 - 1\\ }$ = $\\pm \\sqrt{25\\ }$= $\\pm$ 5\n$f^{- 1}(37)$ = $\\pm \\sqrt{37 - 1\\ }$ = $\\pm \\sqrt{36\\ }$ = $\\pm$ 6 ${\\therefore f}^{- 1}\\lbrack(26,37)\\rbrack$=[-6,-5]$\\cup$ [5,6]\n= {x $\\in$R : -6$\\leq$x$\\leq$-5 অথবা 5$\\leq$x$\\leq$6}"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-cq-0014",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিচের ফাংশনটি লক্ষ কর : $f(x)$ = $\\frac{x - 3\\ }{\\begin{array}{r} 2x + 1\\  \\\\ \\end{array}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-08-cq-0014-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, ফাংশনটি এক - এক ।",
+     "modelAnswer": "দেওয়া আছে, $f(x)$ = $\\frac{x - 3\\ }{\\begin{array}{r} 2x + 1\\  \\\\ \\end{array}}$\n$f(x)$ = $\\frac{x - 3\\ }{\\begin{array}{r} 2x + 1\\  \\\\ \\end{array}}$ এবং $f(x_{2})=\\frac{x_{2}-3}{2x_{2}+1}$\nফাংশনটি এক-এক এর জন্য ধরি,\n$f(x)$ = $f(x_{2})$\nবা,$\\frac{x - 3\\ }{\\begin{array}{r} 2x + 1\\  \\\\ \\end{array}}$ =$\\frac{x_{2}-3}{2x_{2}+1}$\nবা, $2x_{1}x_{2}-6x_{2}+x_{1}-3=2x_{1}x_{2}-6x_{1}+x_{2}-3$\nবা,7$x_{1}$= 7$x_{2}$\nবা,$x_{1}$ = $x_{2}$\n$\\therefore$ ফাংশনটি এক - এক ।"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0014-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ফাংশনটির রেঞ্জ নির্ণয় কর।",
+     "modelAnswer": "ধরি, $y$ = $\\frac{x - 3\\ }{\\begin{array}{r} 2x + 1\\  \\\\ \\end{array}}$\nবা,2xy + y = x – 3\nবা,2xy – x = -y -3\nবা,x – 2xy = y + 3\nবা,x(1 – 2y) = y+3\nবা,x = $\\frac{y + 3}{1 - 2y}$\n1- 2 y = 0 হলে x অসংজ্ঞায়িত\nঅর্থাৎ, y = $\\frac{1}{2}$হলে x অসংজ্ঞায়িত হয়।\nফাংশনটির রেঞ্জ = R – {$\\frac{1}{2}$}"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0014-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ফাংশনটি সার্বিক কি-না যাচাই কর।",
+     "modelAnswer": "(খ) হতে প্রাপ্ত প্রদত্ত ফাংশনের রেঞ্জ = R – {$\\frac{1}{2}$}\nআবার, প্রদত্ত ফাংশনের কো-ডোমেন = R\nসুতরাং দেখা যাচ্ছে যে, রেঞ্জ $\\neq$ কো-ডোমেন।\nআমরা জানি, ফাংশন সার্বিক হওয়ার শর্ত হলো,\nরেঞ্জ = কো-ডোমেন\nসুতরাং বলা যায় যে, ফাংশনটি সার্বিক নয়।"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-cq-0015",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিচের ফাংশন তিনটি লক্ষ কর এবং প্রশ্নগুলোর উত্তর দাও :\n$f(x) = \\ln{(sinx)}$, $\\varnothing$(x) = ln(cos x ) h(x) = $x^{2} + 1$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-08-cq-0015-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$h^{- 1}( - 5)$ সম্ভব কিনা যাচাই কর।",
+     "modelAnswer": "এখানে, h(x) = $x^{2} + 1$\nধরি, y =h(x) = $x^{2} + 1$\nবা, y = $x^{2} + 1$\n$x^{2}$ = y – 1\nx = $\\pm \\sqrt{y - 1\\ }$\n$h^{- 1}(y)$ = $\\pm \\sqrt{y - 1\\ }$ [$\\therefore$ $y$= h(x)]\n${\\ \\ \\ h}^{- 1}(x)$ = $\\pm \\sqrt{x - 1\\ }$\n${\\therefore\\ \\ \\ h}^{- 1}( - 5)$ = $\\pm \\sqrt{- 5 - 1\\ }$ = $\\pm \\sqrt{- 6\\ }$\n${\\ \\ \\ \\therefore\\ h}^{- 1}( - 5)$ সম্ভব নয়।"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0015-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $e^{2\\varnothing(a)} - e^{2f(a)} = \\ e^{\\varnothing(2a)}$",
+     "modelAnswer": "দেওয়া আছে, $f(x) = \\ln{(sinx)}$\n$\\varnothing$(x) = ln(cos x )\nh(x) = $x^{2} + 1$\n$\\varnothing$(a) = ln(cos a )\n$\\varnothing$(২a) = ln(cos 2a )\n$f(a) = \\ln{(sina)}$\nবামপক্ষ = $e^{2\\varnothing(a)} - e^{2f(a)}$\n=$e^{2\\ ln(cosa)} - e^{2ln(sina)}$\n=$e^{ln(cosa)} - e^{ln(sina)}$\n= $\\cos a$ - $\\sin a$\n= cos 2a = $e^{ln(\\cos{2a})}$\n= $e^{\\varnothing(2a)}$= ডানকক্ষ\n$\\therefore e^{2\\varnothing(a)} - e^{2f(a)} = \\ e^{\\varnothing(2a)}$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0015-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$h^{- 1}\\left( \\lbrack 10,26\\rbrack \\right)$ও $h^{- 1}\\left( \\lbrack 5,267\\rbrack \\right)$ নির্ণয় করা সম্ভব কিনা? গাণিতিক যুক্তি দাও।",
+     "modelAnswer": "${\\ \\ \\ h}^{- 1}$[10,26] নির্ণয় : $R$সেটের যেসকল উপাদানের প্রতিচ্ছবি [10,26] তাদের নিয়েই ${\\ \\ \\ h}^{- 1}$[10,26] গঠিত হবে। অর্থাৎ$x{= h}^{- 1}$[10,26]\nh(x) = [10,26]\nএখন, ধরি, y = h (x) = $x^{2} + 1$\nবা,$x^{2}$ = y – 1\nবা, x = $\\pm \\sqrt{y - 1\\ }$\nবা,$f^{- 1}(y)$ = $\\pm \\sqrt{y - 1\\ }$[$\\therefore y$= $f(x)$]\n${\\therefore f}^{- 1}(x)$ = $\\pm \\sqrt{x - 1\\ }$\n$f^{- 1}(10)$ = $\\pm \\sqrt{10 - 1\\ }$ = $\\pm \\sqrt{9}$= $\\pm$ 3\n$f^{- 1}(26)$ = $\\pm \\sqrt{26 - 1\\ }$ = $\\pm \\sqrt{25\\ }$ = $\\pm$ 5\n${\\therefore\\ \\ \\ \\ h}^{- 1}\\lbrack(10,26)\\rbrack$ =[-5,-3]$\\cup$ [5,3]\n= {x $\\in$R : -5$\\leq$x$\\leq$-3 অথবা 3$\\leq$x$\\leq$5}\n${\\ \\ \\ h}^{- 1}$[5,37] নির্ণয় : $R$সেটের যেসকল উপাদানের প্রতিচ্ছবি [5,37]তাদের নিয়েই $h^{- 1}$[5,37]গঠিত হবে।অর্থাৎ$x{= h}^{- 1}$[5,37]\nh(x) = [5,37]\n$h^{- 1}(5)$ = $\\pm \\sqrt{5 - 1\\ }$ = $\\pm \\sqrt{4}$= $\\pm \\sqrt{2}$\n$h^{- 1}(37)$ = $\\pm \\sqrt{37 - 1\\ }$ = $\\pm \\sqrt{36\\ }$ = $\\pm$ 6\n${\\therefore\\ \\ \\ \\ h}^{- 1}\\lbrack(10,26)\\rbrack$= [-6, -2]$\\cup$ [6,2]\n= {x $\\in$R: -6$\\leq$x$\\leq$-2 অথবা 2$\\leq$x$\\leq$6}"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-cq-0016",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "উদ্দীপকের ফাংশনগুলি লক্ষ কর এবং প্রশ্নগুলোর উত্তর দাও :\n$f(x) = e^{x} + e^{- x},\\ g(x) = \\ x^{2} + 2x - 3$ এবং\n$h(x) = 3x - 4$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-08-cq-0016-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "(hog) (x) নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $g(x) = \\ x^{2} + 2x - 3$ এবং $h(x) = 3x - 4$\n$\\therefore$ (hog) (x) = h{g(x)}\n= h ($x^{2} + 2x - 3$)\n=3($x^{2} + 2x - 3$) - 4\n=3$x^{2} + 6x - 9$ - 4\n= 3$x^{2} + 6x - 13$\n$\\therefore$ (hog) (x) = 3$x^{2} + 6x - 13$."
+    },
+    {
+     "id": "hsc-hm1-08-cq-0016-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, f (x+y) . f (x – y) = f (2x) +f (2y)",
+     "modelAnswer": "বামপক্ষ = f (x+y) . f (x – y)\n= $\\left\\{e^{x+y}+e^{-(x+y)}\\right\\}$ . $\\left\\{e^{x-y}+e^{-(x-y)}\\right\\}$\n=$\\left\\{e^{x+y}+e^{-x-y)}\\right\\}$. $\\left\\{e^{x-y}+e^{-(x+y)}\\right\\}$\n=${\\ e}^{x + y + x - y} + e^{x + y - x + y}$ + $e^{- x - y + x + y}$ + $e^{- x - y - x + y}$\n= $e^{2x}+e^{2y}+e^{-2y}+e^{-2x}$\n= ($e^{2x}$+$e^{-2x}$) + ($e^{2y}+e^{-2y}$)\n= f (2x) +f (2y)\n=ডানপক্ষ\n$\\therefore$f (x+y) . f (x – y) = f (2x) +f (2y) (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0016-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(gof) (2) এবং (fog) (2) এর মান সমান কি-না গাণিতিকভাবে দেখাও।",
+     "modelAnswer": "(goh) (x) = g(h(x)) = g(3x - 4)\n= (3x - 4)$2$+2(3x – 4) - 3\n= $9x^{2}$-24x + 16 +6x – 8 – 3\n= $9x^{2}$- 18 x + 5\n(goh) (2) = $9.\\times 2^{2}$- 18$\\times$2 + 5\n= 36 – 3 6 + 5 = 5\n(hog) (x) = h(g(x))\n= h ($x^{2} + 2x - 3$) = 3${(x}^{2} + 2x - 3)$ - 4\n= 3$x^{2}$+6x -9 – 4 = 3$x^{2}$+6x– 13\n(hog) (2) = $3.\\times 2^{2}$+ 6$\\times$2 -13 =\n= 120 + 1 2 – 13 = 11\n$\\therefore$ (goh) (2)$\\neq$ (hog) (2)\n$\\therefore$ (gof) (2) এবং (fog) (2) এর মান সমান নয়।"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-cq-0017",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিচের ফাংশন তিনটি লক্ষ কর এবং প্রশ্নগুলোর উত্তর দাও :\n$f(x) = h.\\ \\frac{x - k}{h - k}$ + $k\\frac{x - h\\ }{k - h\\ }$, $\\varphi$(x)= $\\frac{x - 1\\ }{x + 1}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-08-cq-0017-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সকল সার্বিক ফাংশন কি এক-এক বুঝিয়ে লেখ।",
+     "modelAnswer": "যদি কোনো ফাংশনের কো-ডোমেনের সকল মান ডোমেনের মানের সাথে সংশ্লিষ্ট থাকে তবে ঐ ফাংশনকে সার্বিক ফাংশন বলে।\nআবার, ডোমেনের ভিন্ন ভিন্ন মানের প্রতিচ্ছবি ভিন্ন ভিন্ন হলে ফাংশনটিকে এক-এক ফাংশন বলে্।\nসার্বিক ফাংশনে ডোমেনের একাধিক মান কো-ডোমেনের একটি মানের সাথে সংশ্লিষ্ট হতে পােও যা এক-এক ফাংশনের সজ্ঞার পরিপন্থী। তাই সকল সার্বিক ফাংশন এক-এক নাও হতে পারে।"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0017-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, f(h) + f(k) = f(h + k)",
+     "modelAnswer": "বামপক্ষ = f(h) + f(k)\n=$\\left( h.\\ \\frac{h - k}{h - k}\\  + \\ k\\frac{h - h\\ }{k - h\\ } \\right)$. $\\left( h.\\ \\frac{k - k}{h - k}\\  + \\ k\\frac{k - h\\ }{k - h\\ } \\right)$\n= (h.1 + 0 ) + (h.0 +k. 1) = h + k\nডানপক্ষ = f(h + k)\n= $h.\\ \\frac{h + k - k}{h - k}$ + $k\\frac{h + k - h\\ }{k - h\\ }$\n=$\\frac{h^{2}}{h - k}$ + $\\frac{k^{2}}{k - h}$\n= $\\frac{h^{2}}{h - k}$ - $\\frac{k^{2}}{h - k}$ =$\\frac{h^{2} - \\ k^{2}}{h - k}$ = h + k\n$\\therefore$ f(h) + f(k) = f(h + k) (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0017-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\frac{\\varnothing(x) - \\ \\varnothing(y)}{1 + \\ \\varnothing(x)\\ \\varnothing(y)}$ = $\\frac{x + y}{1 + xy}$এর সত্যতা নিরূপণ কর।",
+     "modelAnswer": "বামপক্ষ = $\\frac{\\varnothing(x) - \\ \\varnothing(y)}{1 + \\ \\varnothing(x)\\ \\varnothing(y)}$\n= $\\frac{\\frac{x - 1}{x + 1} - \\ \\frac{y - 1\\ }{\\ y + 1\\ }}{1\\  + \\frac{x - 1}{x + 1}\\  \\times \\ \\frac{y - 1\\ }{\\ y + 1\\ }}$\n= $\\frac{\\frac{(x - 1)(y + 1) - \\ (x - 1)(y - 1\\ )}{(x + 1)(\\ y + 1)}}{\\frac{(x - 1)(y + 1) + \\ (x - 1)(y - 1\\ )}{(x + 1)(\\ y + 1)}}$\n=$\\frac{xy\\  + x - y - 1 - xy + x - y + 1}{(x + 1)(y + 1)} \\times \\frac{(x + 1)(y + 1)}{xy + x + y + 1 + xy - x - y + 1\\ }$\n= $\\frac{2x - 2y\\ }{2xy + 2\\ }$ = $\\frac{\\ x - y\\ }{1 + xy\\ }$ = ডানপক্ষ\n$\\therefore\\frac{\\varnothing(x) - \\ \\varnothing(y)}{1 + \\ \\varnothing(x)\\ \\varnothing(y)}$ = $\\frac{x + y}{1 + xy}$এর সত্যতা যাচাই করা হলো।"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-cq-0018",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "উদ্দীপকের ফাংশনগুলি লক্ষ কর এবং প্রশ্নগুলোর উত্তর দাও :\n$f(x) = \\left\\{ \\begin{array}{r} x^{2} - 3x;\\  \\\\ x + 2; \\end{array} \\right.$যখন $x \\geq 2$ এবং যখন $x < 2$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-08-cq-0018-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\frac{1}{g(x)}$এর ডোমেন কত?",
+     "modelAnswer": "এখানে, g(x) = 2x – 3\n$\\therefore\\frac{1}{g(x)}$ = $\\frac{1}{2x - 3\\ }$\nএখন, $\\frac{1}{g(x)}$ = $\\frac{1}{2x - 3\\ }\\epsilon$R যদি x $\\epsilon$ R এবং কেবল যদি হয়, কিন্তু 2x – 3 $\\neq 0$\nবা, x $\\neq \\frac{3}{2}$\n$\\therefore$ফাংশনটির ডোমেন, D f = R – {$\\frac{3}{2}$}"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0018-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f( - 4),\\ f(0),\\ f(2)$ এবং $f(5)$ নির্ণয় কর।",
+     "modelAnswer": "f(-4) = -4+2 [$\\therefore$4<2]\n= -2\n$f(0)$= 0 + 2 [$\\therefore$0<2]\n= 2\n$f(2)$= $2^{2}$-3.2 = 4 – 6 = -2 [$\\therefore$ 2 ≥ 2]\n$f(5)$ = $5^{2}$-3.5 = 25 – 15 = 10"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0018-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "g : R $\\rightarrow$Rএর জন্য g(x) ফাংশনটি এক-এক ও সার্বিক কিনা? গাণিতিকভাবে দেখাও।",
+     "modelAnswer": "এখানে g : R $\\rightarrow$R, g(x) = 2x - 3\nধরি,x$1x_{2}$ $\\epsilon\\mathbb{R}$এবং$x_{1}\\ne x_{2}$\nযদিg(x$1$) = g ($x_{2}$) হয় তবে,\nবা, $2x_{1}-3=2x_{2}-3$\nবা, $x_{1}$= $x_{2}$\n$\\therefore$ g(x)ফাংশনটি এক-এক।\nআবার, ধরি,y = 2x – 3\nবা, 2x = y +3\n$\\therefore$ x = $\\frac{y + 3}{2}$\nএখন, g(x) = g $\\left( \\frac{y + 3}{2} \\right)$= 2$\\times \\frac{y + 3}{2}$ - 3 = y + 3 – 3 = y\n$\\therefore$g(x) = y\n$\\therefore$ g(x)ফাংশনটি সার্বিক।\nসুতরাং, ফাংশনটি এক-এক ও সার্বিক।"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-cq-0019",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "উদ্দীপকের ফাংশনগুলি লক্ষ কর এবং প্রশ্নগুলোর উত্তর দাও :\n$f(x) = x^{2} - 2|x|,\\ g(x) = - x^{2} + 1,$\n$\\varnothing(x) = \\frac{1}{2}(3^{x} + 3^{- x}$), $\\psi (x)=\\frac{1}{2}(3^{x}-3^{-x})$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-08-cq-0019-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$f(x)$ = $2^{x}$হলে f(x+3) $\\div$ f(x-1), কত?",
+     "modelAnswer": "এখানে, $f(x)$ = $2^{x}$\n$f(x + 3)$ = $2^{x + 3}$\n$f(x - 1)$ = $2^{x - 1}$\n$\\therefore$f(x+3) $\\div$ f(x-1) = $2^{x + 3} \\div 2^{x - 1}$\n= $\\frac{2^{x + 3}}{2^{x - 1}}$ = $\\frac{2^{x}.2^{3}}{2^{x}.2^{- 1}}$ = 8 $\\times$ 2 = 16"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0019-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(gof) (-4) ও fog (-2) নির্ণয় কর।",
+     "modelAnswer": "সৃজনশীল প্রশ্ন ১৩(খ) সমাধান দ্রষ্টব্য।"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0019-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\varnothing(x + y)$ = $\\varnothing(x)\\varnothing(y)$ + সম্পর্কটি সত্য কিনা, যাচাই কর।$\\psi (x)$ $\\psi (y)$",
+     "modelAnswer": "$\\varphi(x) = \\frac{1}{2}(3^{x} + 3^{- x}$), $\\psi (x)=\\frac{1}{2}(3^{x}-3^{-x})$\n$\\therefore\\varphi(x + y)$ = $\\frac{1}{2}(3^{x + y} + 3^{- x - y}$)\n$\\varphi(y)$ =$\\frac{1}{2}(3^{y} + 3^{- y}$)\n$\\psi (y)=\\frac{1}{2}(3^{y}-3^{-y})$\nএখন, $\\varphi(x)\\varphi(y)$ +$\\psi (x)$ $\\psi (y)$\n=$\\frac{1}{2}(3^{x} + 3^{- x}$).$\\frac{1}{2}(3^{y} + 3^{- y}$)+$\\frac{1}{2}(3^{x}-3^{-x})$ $\\frac{1}{2}(3^{y}-3^{-y})$\n= $\\frac{1}{4}$($3^{x + y} + 3^{x - y} + 3^{- x + y} + 3^{- x - y} + 3^{x + y} - {\\ \\ \\ \\ \\ \\ \\ 3}^{x - y} + 3^{- x + y} + 3^{- x - y})$\n= $\\frac{1}{4}$ ($3^{x + y}$+$3^{- x - y}$)\n= $\\frac{1}{2}$ ($3^{x + y}$+$3^{- x - y}$)\n=$\\varphi(x + y)$\nসুতরাং$\\varphi(x + y)$ = $\\varphi(x)\\varphi(y)$ + সম্পর্কটি সঠিক।$\\psi (x)$ $\\psi (y)$"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-cq-0020",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিচের ফাংশন দুটি লক্ষ কর :\n$\\varphi$(x) = $\\cot^{- 1}$(1+x+$x^{2}$), f(x) = ln(cos x)",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-08-cq-0020-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$e^{2f(0)}$এর মান কত?",
+     "modelAnswer": "দেওয়া আছে, f(x) = ln(cos x)\n$e^{2f(0)}$ = $e^{2ln(cos0)}$\n= $e^{2{\\ ln}1}$\n=$e^{2 \\times 0}$ = $e^{0}$= 1\n$e^{2f(0)}$ = 1"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0020-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $\\varphi$(0) + 2$\\varphi$(1) +$\\varphi$(2) = $\\frac{\\pi}{2}$",
+     "modelAnswer": "$\\varphi$(0) = $\\cot^{- 1}$(1+0+0) = $\\cot^{- 1}$ (1) = $\\frac{\\pi}{4}$\n$\\varphi$(1) = $\\cot^{- 1}$(1+1+1) = $\\cot^{- 1}$(3)\n$\\varphi$(2) = $\\cot^{- 1}$(1+2+4) = $\\cot^{- 1}$(7)\nবামপক্ষ= $\\varphi$(0) + 2$\\varphi$(1) +$\\varphi$(2)\n= $\\frac{\\pi}{4}$ + 2$\\cot^{- 1}$(3) + $\\cot^{- 1}$(7)\n= $\\frac{\\pi}{4}$ + 2$\\tan^{- 1}$($\\frac{1}{3}$) + $\\tan^{- 1}$($\\frac{1}{7}$)\n= $\\frac{\\pi}{4}$+$\\tan^{- 1}\\frac{2 \\times \\frac{1}{3}}{1 - \\left( \\frac{1}{3} \\right)^{2}} + \\ \\tan^{- 1}$($\\frac{1}{7}$)\n=$\\frac{\\pi}{4}$+ $\\tan^{- 1}\\frac{\\frac{2}{3}}{1 - \\frac{1}{9}} + \\ \\tan^{- 1}$($\\frac{1}{7}$)\n=$\\frac{\\pi}{4}$+ $\\tan^{- 1}\\frac{\\frac{2}{3}}{1 - \\frac{8}{9}} + \\ \\tan^{- 1}$($\\frac{1}{7}$)\n=$\\frac{\\pi}{4}$+ $\\tan^{- 1}\\left( \\frac{3}{4} \\right) + \\ \\tan^{- 1}\\left( \\frac{1}{7} \\right)$\n= $\\frac{\\pi}{4}$+ $\\tan^{- 1}$\n=$\\frac{\\pi}{4}$+ $\\tan^{- 1}$ $\\frac{\\frac{21+4}{28}}{1-\\frac{3}{28}}$= $\\frac{\\pi}{4}$+ $\\tan^{- 1}$\n= $\\frac{\\pi}{4}$+ $\\tan^{- 1}$ (1) = $\\frac{\\pi}{4}$ + $\\frac{\\pi}{4}$ = $\\frac{\\pi}{2} =$ডানপক্ষ\n$\\therefore$ $\\varphi$(0) + 2$\\varphi$(1) +$\\varphi$(2) = $\\frac{\\pi}{2}$(দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0020-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "f(x) . f(y) - $\\frac{1}{2}\\left\\{ f\\ \\left( \\frac{x}{y} \\right) + \\ f\\ (xy) \\right\\}$এর মান শূণ্য অপেক্ষা বড় হতে পারে কিনা? গাণিতিক যুক্তি দাও।",
+     "modelAnswer": "প্রদত্ত রাশি = f(x) . f(y) - $\\frac{1}{2}\\left\\{ f\\ \\left( \\frac{x}{y} \\right) + \\ f\\ (xy) \\right\\}$\n= cos (lnx) cos (ln y) - $\\frac{1}{2}\\left\\lbrack \\cos\\left( \\ln\\frac{x}{y} \\right) + \\cos{(\\ln y} \\right\\rbrack$\n= cos(lnx)cos(ln y)-$\\frac{1}{2}$ [cos(ln x – lny) + cos (ln x – ln y}]\n= cos (ln x) cos (lny) - $\\frac{1}{2} \\times$2 cos (ln x) cos (lny)\n= cos (ln x) cos (lny) - cos (ln x) cos (lny)\n= 0\nপ্রদত্ত রাশিটির মান ০.\nসুতরাং প্রদত্ত রাশিটির মান শূূণ্য অপেক্ষা বড় হতে পারে না।"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-cq-0021",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "g(x) = $\\frac{x + 3\\ }{2x - 1\\ }$ এবং $e^{x} + e^{- x}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-08-cq-0021-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "g(x) ফাংশনের ডোমেন নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, g(x) = $\\frac{x + 3\\ }{2x - 1\\ }$\ng(x) অসংজ্ঞায়িত হবে যদি$2x - 1$ = ০ বা$\\ x = \\frac{1}{2}$হয়।\n$\\therefore$ফাংশনের ডোমেন = R – {$\\frac{1}{2}$}"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0021-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, f (x+y) . f (x – y) = f (2x) +f (2y)",
+     "modelAnswer": "সৃজনশীল প্রশ্ন ১৬(খ) নং সমাধান দ্রষ্টব্য।"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0021-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$g^{- 1}$(x) নির্ণয় করে দেখাও যে, g(x) = $g^{- 1}$(x)",
+     "modelAnswer": "দেওয়া আছে, g(x) = $\\frac{x + 3\\ }{2x - 1\\ }$\nধরি, y = g(x) = $\\frac{x + 3\\ }{2x - 1\\ }$\nবা, y =$\\frac{x + 3\\ }{2x - 1\\ }$\nবা, 2xy – y = x + 3\nবা, 2xy – x = y + 3\nবা, x (2y -1) = y+ 3\nবা, x = $\\frac{y + 3\\ }{2y - 1\\ }$\nবা,$g^{- 1}$(y) = $\\frac{y + 3\\ }{2y - 1\\ }$\n$\\therefore g^{- 1}$(x) = $\\frac{x + 3\\ }{2x - 1\\ }$\nনির্ণেয়:$g^{- 1}$(x) = $\\frac{x + 3\\ }{2x - 1\\ }$\nএখানে, $g^{- 1}$(x) = $\\frac{x + 3\\ }{2x - 1\\ }$\nবা, $g^{- 1}$(x) = g(x)\n$\\therefore{\\ \\ \\ g}^{- 1}$(x) = g(x) (দেখানো হলো)"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-cq-0022",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "f(x) = $\\frac{4x - 7\\ }{2x - 4\\ }$ এবং g(x) =$e^{x} + e^{- x}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-08-cq-0022-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "f(x) ফাংশনের ডোমেন নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, f(x) = $\\frac{4x - 7\\ }{2x - 4\\ }$\nf(x) অসংজ্ঞায়িত হবে যদি$2x - 4$ = ০ বা$\\ x = 2$হয়।\n$\\therefore$ফাংশনের ডোমেন = R – {2}"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0022-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f^{- 1}$নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, f(x) = $\\frac{4x - 7\\ }{2x - 4\\ }$\nধরি, p = f(x) = $\\frac{4x - 7\\ }{2x - 4\\ }$\nবা, p = $\\frac{4x - 7\\ }{2x - 4\\ }$\nবা, 2px – 4p = 4x – 7\nবা, 2 px – 4x = 4p – 7\nবা, x(2p – 4) = 4p – 7\nবা,x = $\\frac{4p - 7\\ }{2p - 4\\ }$\nবা,$f^{- 1}$ (p) = $\\frac{4p - 7\\ }{2p - 4\\ }$\n$\\therefore f^{- 1}$ (x) =$\\frac{4x - 7\\ }{2x - 4\\ }$\nনির্ণেয়$f^{- 1}$ (x) = $\\frac{4x - 7\\ }{2x - 4\\ }$"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0022-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমান কর যে, f (x+y) . f (x – y) = f (2x) +f (2y) সমাধান:",
+     "modelAnswer": "সৃজনশীল ১৬(খ) নং দ্রষ্টব্য।"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-cq-0023",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "g(x) = $\\frac{x + 3\\ }{x - 1\\ }$এবং f(x) = $\\sqrt{x} - 1$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-08-cq-0023-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$g^{- 1}$(x) নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, g(x) = $\\frac{x + 3\\ }{x - 1\\ }$\ng$\\{ g^{- 1}$(x)} = $\\frac{g^{- 1}(x) - \\ 3\\ }{g^{- 1}(x) + 1}$\nx = $\\frac{g^{- 1}(x) - \\ 3\\ }{g^{- 1}(x) + 1}$\nx$g^{- 1}(x) + x$ = $g^{- 1}(x) - \\ 3$\nx$g^{- 1}(x)$ - $g^{- 1}(x)$ = -x – 3\n$g^{- 1}(x)$ = $- \\frac{(x + 3)\\ }{x - 1\\ }$\n$g^{- 1}(x)$ = $\\frac{3 + x\\ \\ }{1 - x\\ }$"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0023-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে উল্লেখিত $g$ - ফাংশনের ডোমেন ও রেঞ্জ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, g(x) = $\\frac{x + 3\\ }{x - 1\\ }$\ng(x) অসংজ্ঞায়িত হবে যদি$x - 1$ = ০ বা$\\ x = - 1$হয়।\n$\\therefore$ফাংশনের ডোমেন = R – {-1}\nধরি,p = g(x) = $\\frac{x + 3\\ }{x - 1\\ }$\np= $\\frac{x + 3\\ }{x - 1\\ }$\nবা, px+p = x – 3\nবা,px –x = -p – 3\nবা,x(p – 1) = -p – 3\nবা,x = $\\frac{- p - 3\\ }{p - 1\\ }$\nx এর মান অসংজ্ঞায়িত হবে যদি p-1= 0 বা p = 1\n$\\therefore$g(x) এর রেঞ্জ = R – {1}\nনির্ণেয় ডোমেন R – {-1} এবং রেঞ্জ R – {1}"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0023-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f^{- 1}$ এর লেখচিত্র অঙ্কন কর।",
+     "modelAnswer": "দেওয়া আছে, f(x) = $\\sqrt{x} - 1$\nধরি, q = f(x) = $\\sqrt{x} - 1$\nবা, q = $\\sqrt{x} - 1$\nবা,$\\sqrt{x}$ = q + 1\nবা,$\\left( \\sqrt{x} \\right)^{2}$= $(q + 1)^{2}$\nবা,x = $(q + 1)^{2}$\nবা,$f^{- 1}$ (q) = $(q + 1)^{2}$\n$\\therefore f^{- 1}$ (x) = $(x + 1)^{2}$\nআবার, ধরি,y =$f^{- 1}$ (x) = $(x + 1)^{2}$\nএখন, $x$এর বিভিন্ন মানের জন্য এর সংশ্লিষ্ট মান নির্ণয় করি।\nছক কাগজের x -অক্ষ বরাবর ক্ষুদ্রতম 5 বর্গের বাহুর দৈর্ঘ্য = 1 একক এবং y অক্ষ বরাবর ক্ষুদ্রতম 1 বর্গের বাহুর দৈর্ঘ্য = 1 একক ধরে প্রাপ্ত বিন্দুগুলো স্থাপন করে ক্রমান্বয়ে যোগ করে লেখচিত্র অঙ্কন করি।\n[[img:data/media/hsc-hm1/ch08-image110.png]]",
+     "answerTables": [
+      {
+       "head": [
+        "x",
+        "0",
+        "1",
+        "-1",
+        "2",
+        "-2",
+        "3",
+        "-3",
+        "4",
+        "-4",
+        "5",
+        "-5"
+       ],
+       "rows": [
+        [
+         "y",
+         "1",
+         "4",
+         "0",
+         "9",
+         "1",
+         "16",
+         "4",
+         "25",
+         "9",
+         "36",
+         "16"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-cq-0024",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "ফাংশন$f$ এবং$g$ কে নিম্নরূপে সংজ্ঞায়িত করা হলো :\n$f\\ :\\mathbb{R} \\rightarrow \\mathbb{R}$, f(x) = $x^{2} + 1$\ng : $\\mathbb{R} \\rightarrow \\mathbb{R}$, g(x) = $x^{3}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-08-cq-0024-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$f^{- 1}$ (17) নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $f\\ :\\mathbb{R} \\rightarrow \\mathbb{R}$ যেখানে, f(x) = $x^{2} + 1$\nf(x) = $x^{2} + 1$সমীকরণে x এর পরিবর্তে $f^{- 1}$বসিয়ে পাই,\n$\\therefore f${$f^{- 1}$(x)} = ${\\{ f^{- 1}(x)\\}\\ }^{2}$+1\nবা, x = ${\\{ f^{- 1}(x)\\}\\ }^{2}$+1\nবা,${\\{ f^{- 1}(x)\\}\\ }^{2}$ = x -1\nবা,$f^{- 1}$(x) = $\\pm \\sqrt{x - 1}$\nবা,$f^{- 1}$ (17) = $\\pm \\sqrt{17 - 1}$\nবা,$f^{- 1}$ (17) = $\\pm \\sqrt{16}$\n$\\therefore f^{- 1}$ (17) = $\\pm$ 4\nনির্ণেয় মান : $\\pm$ 4"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0024-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(gof) ফাংশনের রেঞ্জ নির্ণয় করে f ফাংশনের রেঞ্জ এর সাথে তুলনা করে বাস্তব রেখায় দেখাও।",
+     "modelAnswer": "দেওয়া আছে, f(x) = $x^{2} + 1$\ng(x) = $x^{3}$\ngof = g {f(x)} = g ($x^{2} + 1$) = ${g\\ (x^{2} + 1)}^{3}$\nবা, h (x) = gof = ${g\\ (x^{2} + 1)}^{3}$\nবা, h {$h^{- 1}(x)$} = ${\\lbrack{\\{ h^{- 1}(x)\\}\\ }^{2} + 1\\rbrack\\ }^{3}$\nবা, x = $\\left\\lbrack \\left\\{ h^{- 1}(x) \\right\\}^{2} + 1 \\right\\rbrack^{3}$\nবা,$x^{\\frac{1}{3}}$ = ${\\{ h^{- 1}(x)\\}\\ }^{2}$+1\nবা,${\\{ h^{- 1}(x)\\}\\ }^{2}$ =$x^{\\frac{1}{3}}$ -1\nবা,$h^{- 1}(x)$ = $\\pm \\sqrt{x^{\\frac{1}{3}}\\  - 1}$\nবা,$h^{- 1}(x)$\nবা,$x^{\\frac{1}{3}}$ -1$\\geq$ 0\nবা,$x^{\\frac{1}{3}}\\  \\geq$ 1 $\\therefore$x$\\geq$ 1\n$\\therefore\\ h^{- 1}(x)$এর ডোমেন অর্থাৎ h(x)\nবা, gof এর রেঞ্জ , $R_{gof}$= [1,$\\infty$)\nআবাার, ‘ক’ হতে পাই, $f^{- 1}$(x) = $\\pm \\sqrt{x - 1}$\nএখন, $f^{- 1}$(x) এর বাস্তব মানের জন্য $x - 1 \\geq$1 বা, x$\\geq$ 1\n$f^{- 1}$(x) এর ডোমেন বা f(x) এর রেঞ্জ, $R_{f}$= [1,$\\infty$)\ngof ও $f$ ফাংশনের রেঞ্জ সমান।\nনিচে ফাংশনদ্বয়ের রেঞ্জ বাস্তব সংখ্যারেখায় দেখানো হলো :\n[[img:data/media/hsc-hm1/ch08-image111.png]]"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0024-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "যুক্তি প্রদর্শন করে দেখাও যে, $g^{- 1}$ফাংশন হলেও $f^{- 1}$ফাংশন নয়।",
+     "modelAnswer": "দেওয়া আছে, f(x) = $x^{2} + 1$, g(x) = $x^{3}$\nএখন, g$\\{ g^{- 1}$(x)}= ${\\{ g^{- 1}(x)\\}\\ }^{3}$\nবা, x = ${\\{ g^{- 1}(x)\\}\\ }^{3}$\nবা,$g^{- 1}(x)$ =$x^{\\frac{1}{3}}$\nবা,$g^{- 1}(1)$ =$1^{\\frac{1}{3}}$ = 1\nবা,$g^{- 1}( - 1)$ =$( - {1)}^{\\frac{1}{3}}$ = - 1\nঅর্থাৎ x এর একটি মানের জন্য $g^{- 1}$(x) এর একটি মান পাওয়া যায়।\nসুতরাং, $g^{- 1}$(x) একটি ফাংশন যেখানে, $g^{- 1}$ :$\\mathbb{\\ R} \\rightarrow \\mathbb{R}$\nf(x) = $x^{2} + 1$\n$f${$f^{- 1}$(x)} = ${\\{ f^{- 1}(x)\\}\\ }^{2}$+1\nবা, x = ${\\{ f^{- 1}(x)\\}\\ }^{2}$+1\nবা,${\\{ f^{- 1}(x)\\}\\ }^{2}$ = x -1\nবা,$f^{- 1}$(x) = $\\pm \\sqrt{x - 1}$\n$\\therefore f^{- 1}$(2) = $\\pm \\sqrt{2 - 1}$ = $\\pm$1\nঅর্থাৎ x এর একটি মানের জন্য $f^{- 1}$(x)এর একটি মান পাওয়া যায়।\nসুতরাং, $f^{- 1}$(x) একটি ফাংশন যেখানে, $f^{- 1}$ :$\\mathbb{\\ R} \\rightarrow \\mathbb{R}$\nঅর্থাৎ বলা যেতে পারে, $g^{- 1}$ ফাংশন হলেও $f^{- 1}$ ফাংশন নয়।"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-cq-0025",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "f(x) =$e^{x} + e^{- x}$এবং g(x) =$a\\left( \\frac{x - b}{a - b} \\right) + \\ b\\ \\left( \\frac{x - a}{b - a} \\right)$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-08-cq-0025-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "y = $|x - 2|$এর নকশা আকঁ।",
+     "modelAnswer": "y = $|x - 2|$এর নকশা আঁকা হলো:\n[[img:data/media/hsc-hm1/ch08-image112.png]]"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0025-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, (x+y) . f (x – y) = f (2x) +f (2y)",
+     "modelAnswer": "সৃজনশীল প্রশ্ন ১৬(খ) নং সমাধান দ্রষ্টব্য।"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0025-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, g(a) + g(b) = g(a + b)",
+     "modelAnswer": "দেওয়া আছে, g(x) =$a\\left( \\frac{x - b}{a - b} \\right) + \\ b\\ \\left( \\frac{x - a}{b - a} \\right)$\ng(a) = $a\\left( \\frac{a - b}{a - b} \\right) + \\ b\\ \\left( \\frac{a - a}{b - a} \\right)$ = a . 1 + 0\ng(b) = $a\\left( \\frac{b - b}{a - b} \\right) + \\ b\\ \\left( \\frac{b - a}{b - a} \\right)$ = a. 0 + b.1 = b\ng(a + b) = $a\\left( \\frac{a + b - b}{a - b} \\right) + \\ b\\ \\left( \\frac{a + b - a}{b - b} \\right)$\n= $a\\left( \\frac{a}{a - b} \\right) + \\ b\\ \\left( \\frac{b}{b - a} \\right)$\n=$\\frac{a^{2}}{a - b}$ + $\\frac{b^{2}}{b - a}$\n= $\\frac{a^{2}}{a - b}$ - $\\frac{b^{2}}{a - b}$\n= $\\frac{a^{2} - b^{2}}{a - b}$ = $\\frac{(a + b)\\ (a - b)}{a - b}$ = $a + b$\nবামপক্ষ= g(a) + g(b)\n= a + b = g (a+b) = ডানপক্ষ\n$\\therefore$g(a) + g(b) = g(a + b) (দেখানো হলো)"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-cq-0026",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$f\\ :\\mathbb{R} \\rightarrow \\mathbb{R}$, f(x) = $x^{2}$দ্বারা সংজ্ঞায়িত করা হলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-08-cq-0026-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$f^{- 1}$ ($a^{2})$ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, f(x) = $x^{2}$\nধরি, y = f(x) = $x^{2}$\nবা$x^{2}$ = y\nবা x = $\\pm \\sqrt{y}$\nবা$f^{- 1}$ (y) = $\\pm \\sqrt{y}$\nবা$f^{- 1}$ (x) = $\\pm \\sqrt{x}$\nবা$f^{- 1}$ ($a^{2}$) = $\\pm \\sqrt{a^{2}}$\n$\\therefore f^{- 1}$ ($a^{2}$) = $\\pm$ a\nনির্ণেয় মান : $\\pm$ a"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0026-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "h(x) = ln sin x এবং g(x) = ln cos x হলে, দেখাও যে, $e^{2g(a)} - e^{2h(a)}$ = $e^{g(2a)}$",
+     "modelAnswer": "দেওয়া আছে, h(x) = ln sin x\ng(x) = ln cos x\nh(a) = ln sin a\ng(a) = ln cos a\ng(2a) = ln cos 2a\nবামপক্ষ = $e^{2g(a)} - e^{2h(a)}$\n=$e^{2\\ln{\\cos a}} - e^{2\\ln{\\sin a}}$\n= $e^{\\ln{\\cos^{2}a}} - e^{2\\ln{\\sin^{2}a}}$\n= $\\cos^{2}a$ - $\\sin^{2}a$\n= cos 2a\n= $e^{ln\\ }\\cos{2a\\ }$= $e^{g(2a)}$ = ডানপক্ষ\n$\\therefore e^{2g(a)} - e^{2h(a)}$ = $e^{g(2a)}$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0026-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "f(x) এর লেখচিত্র অঙ্কন কর।",
+     "modelAnswer": "দেওয়া আছে,f(x) = $x^{2}$\nধরি, f(x) = $x^{2}$\nএর ভিন্ন ভিন্ন বাস্তব মান বসিয়ে এর মান নির্ণয় করি :\nছক কাগজে ও অংশের দিকে ক্ষুদ্রতম দুই বর্গেও দৈঘ্য = ১ একক ধরে উপরোক্ত পদ্ধতিতে প্রাপ্ত সকল $(x,y)$ বিন্দু স্থানাঙ্কায়িত করি। অতঃপর উক্ত বিন্দুগুলি পেন্সিল দ্বারা সংযোজন কেও ফাংশনটির লেখচিত্র অঙ্কন করি:\n[[img:data/media/hsc-hm1/ch08-image113.png]]",
+     "answerTables": [
+      {
+       "head": [
+        "x",
+        "-3",
+        "-2",
+        "-1",
+        "0",
+        "1",
+        "2",
+        "3",
+        "……"
+       ],
+       "rows": [
+        [
+         "y",
+         "9",
+         "4",
+         "1",
+         "0",
+         "1",
+         "4",
+         "9",
+         "……"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-cq-0027",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\varphi(x)$ = $e^{x} + e^{- x}$এবং g(x) = $\\frac{x - 2\\ }{x - 3\\ }$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-08-cq-0027-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$f(x)$ = $\\left\\{ \\begin{array}{r} - 3x + 1;x < 0 \\\\ 1;\\ \\ \\ 0 \\leq x \\leq 1\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\  \\\\ 3x + 1\\ ;\\ \\ 1 \\leq x \\end{array} \\right.$হলে এবং $f(0)$, $f(1)$ নির্ণয় কর।",
+     "modelAnswer": "এখানে,$f(x)$=$\\left\\{ \\begin{array}{r} - 3x + 1;x < 0 \\\\ 1\\ \\ \\ \\ 0 \\leq x \\leq 1\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\  \\\\ 3x + 1\\ ;\\ \\ 1 \\leq x \\end{array} \\right.$যেখানে $x < 0$\n$f(0)$ = 1\n$f(1)$ = 3 . 1 + 1 = 3 + 1 = 4\nনির্ণেয় মান : $f(0)$ = 1 এবং $f(1)$ = 4"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0027-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $\\varphi(x + y)\\varphi(x - y)$ = $\\varphi(2x)$ + $\\varphi(2y)$",
+     "modelAnswer": "সৃজনশীল প্রশ্ন ১৬(খ) নং সমাধান দ্রষ্টব্য।"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0027-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "যদি A = R – {3}, B = R – {1} , g : A $\\rightarrow$ Bহয়, তবে g(x) দেখাও যে, ্একটি এক-এক এবং সার্বিক ফাংশন।",
+     "modelAnswer": "দেওয়া আছে, g(x) = $\\frac{x - 2\\ }{x - 3\\ }$\nধরি, x$1x_{2}$ $\\epsilon$ R\n$g(x_{1})$ = $g(x_{2})\\frac{x_{1} - 2\\ }{x_{1} - 3\\ }$ = $\\frac{x_{2} - 2\\ }{x_{2} - 3\\ }$\nবা,$x_{1}x_{2}$- 2$x_{1}$ - 3$x_{2}$ + 6 = $x_{1}x_{2}$ - 3$x_{1}$ - 2$x_{2}$ + 6\nবা,$x_{1}x_{2}$- 2$x_{1}$ -$x_{1}x_{2}$ + 3$x_{1}$ = - 2$x_{1}$ +6 + 3$x_{2}$ – 6\nবা,$x_{1}$ = $x_{2}$\ng(x) একটি এক-এক ফাংশন।\nআবার, ধরি,y = g(x) = $\\frac{x - 2\\ }{x - 3\\ }$\nবা, y = $\\frac{x - 2\\ }{x - 3\\ }$\nবা, xy – 3y = x – 2\nবা, xy – x = 3y -2\nবা, x (y – 1) = 3y – 2\nবা, x = $\\frac{3y - 2\\ }{y - 1}$\ng(x) = g $\\left( \\frac{3y - 2\\ }{y - 1} \\right)$\n= $\\frac{\\frac{3y - 2}{y - 1\\ } - 2}{\\frac{3y - 2\\ }{y - 1\\ } - \\ 3}$\n= $\\frac{\\frac{3y - 2 - 2y + 2}{y - 1\\ }}{\\frac{3y - 2 - 3y + 3\\ \\ }{y - 1\\ }}$ = $\\frac{\\frac{y}{y - 1\\ }}{\\frac{1\\ \\ }{y - 1\\ }}$ = $\\frac{y}{y - 1\\ } \\times \\frac{1\\ \\ }{y - 1\\ }$\n$\\therefore$ g(x) = y\n$\\therefore$g(x) একটি সার্বিক ফাংশন।\nসুতরাং একটি এক-এক এবং একটি ফাংশন। (দেখানো হলো)"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-cq-0028",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "f(x) = 2x + 1, g(x) = $x^{2}$হলে",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-08-cq-0028-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "h (x) = $\\left\\{ \\begin{array}{r} x^{2} + 4x,\\ \\ x > 2 \\\\ x - 2,\\ x < 2\\ \\end{array} \\right.$ h (-5) হলে এর মান নির্ণয় কর।",
+     "modelAnswer": "এখানে, h (x) = $\\left\\{ \\begin{array}{r} x^{2} + 4x\\  \\\\ x - 2\\ \\end{array} \\right.$\nh(-5) = -5 – 2 = -7\nনির্ণেয় মান : -7"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0028-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "g(x) এর ডোমেন নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, g(x) = $x^{2}$\nx এর সকল বাস্তব মানের জন্য g(x) এর বাস্তব মান পাওয়া যায়।\ng(x) এর ডোমেন = R\nনির্ণেয় ডোমেন = R"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0028-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "f(x) ফাংশনটি এক-এক কি-না ব্যাখ্যা কর।",
+     "modelAnswer": "দেওয়া আছে, f(x) = 2x + 1\nx$1x_{2}$ $\\epsilon$ R\n$f(x)$ = $f(x2)$\nবা,2$x_{1}$ + 1 = 2$x_{2}$ + 1\nবা,2$x_{1}$ = 2$x_{2}$ + 1 – 1\nবা,2$x_{1}$ = 2$x_{2}$\nবা,$x_{1}$ = $x_{2}$\nযেহেতু $f(x)$ = $f(x2)$হলে$x_{1}$ = $x_{2}$\n$\\therefore$f(x) ফাংশনটি এক-এক।"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-cq-0029",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "f(x) = $x^{2}$ + 1, g(x) = $x^{3}$ + 1, h(x) = $\\frac{x + 5}{3x - 1\\ }$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-08-cq-0029-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$f^{- 1}(5)$নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, f(x) = $x^{2}$ + 1\n$f${$f^{- 1}$(x)} = ${\\{ f^{- 1}(x)\\}\\ }^{2}$+1\nবা, x = ${\\{ f^{- 1}(x)\\}\\ }^{2}$+1\nবা,${\\{ f^{- 1}(x)\\}\\ }^{2}$ = x -1\nবা,$f^{- 1}$(x) = $\\pm \\sqrt{x - 1}$\n$f^{- 1}$(5) = $\\pm \\sqrt{5 - 1}$\n$f^{- 1}$(5) = $\\pm \\sqrt{4}$\n$f^{- 1}$(5) = $\\pm$2\nনির্ণেয় মান :$\\pm$2 ."
+    },
+    {
+     "id": "hsc-hm1-08-cq-0029-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, (fog) (3) $\\neq$ (gof) (-3)",
+     "modelAnswer": "দেওয়া আছে, f(x) = $x^{2}$ + 1\ng(x) = $x^{3}$ + 1\n$\\therefore$ f(-3) = $( - {3)}^{2}$ + 1 = 9 + 1 = 10\ng(x) = ${( - 3)}^{3}$ + 1= -27 +1\nfog (-3) = f {g(-3)} = f(-26) = ${(26)}^{2}$+1= 676+1=677\ngof (-3) = g{f (-3)}= g(10)= ${(10)}^{2}$+1=1000+1=1001\n$\\therefore$(fog) (3) $\\neq$ (gof) (-3) (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0029-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, h(x) ফাংশনটি এক-এক ও সার্বিক।",
+     "modelAnswer": "দেওয়া আছে, h(x) = $\\frac{x + 5}{3x - 1\\ }$\nধরি, y= h (x) = $\\frac{x + 5}{3x - 1\\ }$\nবা, y = $\\frac{x + 5}{3x - 1\\ }$\nবা, 3xy – y = x + 5\nবা, 3xy – x = y + 5\nবা, x(3y – 1) = y + 5\nবা, x = $\\frac{y + 5}{3y - 1\\ }$\nএখানে,h(x) = h $\\left( \\frac{y + 5}{3y - 1\\ } \\right)$\n= $\\frac{\\frac{y + 5}{3y - 1\\ } + \\ 5\\ }{3.\\ \\frac{y + 5}{3y - 1\\ }–\\ 1\\ \\ }$\n= $\\frac{\\frac{y + 5 + 1\\ y - 5\\ }{3y - 1\\ }}{.\\ \\frac{3y + 15 - 3y + 1\\ }{3y - 1\\ }}$\n= $\\frac{\\frac{16y\\ }{3y - 1\\ }}{.\\ \\frac{16\\ }{3y - 1\\ }}$\n= $\\frac{16y\\ }{3y - 1\\ } \\times \\frac{3y - 1\\ }{16\\ }$ = y\n$\\therefore$h(x) = y\n$\\therefore$h(x) ফাংশনটি সার্বিক।\n$\\therefore$h(x) ফাংশনটি এক-এক ও সার্বিক।(দেখানো হলো)"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-cq-0030",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "f (x) = $\\frac{ax - b}{cx - d\\ }$হলে,",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-08-cq-0030-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\frac{(f(x) + 1}{f(x) - 1\\ }$এর মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, f (x) = $\\frac{ax - b}{cx - d\\ }$\n$\\therefore\\frac{(f(x) + 1}{f(x) - 1\\ }$ = $\\frac{\\frac{ax - b}{cx - d\\ } + 1}{\\frac{ax - b}{cx - d\\ } - 1}$ = $\\frac{\\frac{ax - b + cx - d}{cx - d\\ }}{\\frac{ax - b - cx + d}{cx - d\\ }}$\n= $\\frac{ax + cx - b - d\\ }{ax - cx - b + d\\ }$ = $\\frac{(a + c)x - b - d\\ }{(a - c)x - b + d\\ }$\nনির্ণেয় মান : $\\frac{(a + c)x - b - d\\ }{(a - c)x - b + d\\ }$"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0030-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ফাংশনটির বিপরীত ফাংশন এবং এর ডোমেন ও রেঞ্জ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, f (x) = $\\frac{ax - b}{cx - d\\ }$\nধরি, y= f (x) = $\\frac{ax - b}{cx - d\\ }$\nবা, y = $\\frac{ax - b}{cx - d\\ }$\nবা, cxy-dy = ax – b\nবা, cxy – ax = dy – b\nবা, x(cy – a) = dy – b\nবা, x= $\\frac{dy - b}{cy - a\\ }$\nবা,$f^{- 1}(y)$ = $\\frac{dy - b}{cy - a\\ }\\left\\lbrack \\because f(x) = y \\right\\rbrack$\n$\\therefore f^{- 1}(x)$ = $\\frac{dx - b}{cx - a\\ }$\n$f^{- 1}(x)$অসংজ্ঞায়িত হবে যদি cx – a = 0 বা, x = $\\frac{a}{c}$হয়\n$\\therefore f^{- 1}(x)$ এর ডোমেন = R – {$\\frac{a}{c}$}\nআবার, f (x) অসংজ্ঞাায়িত cx – a = 0 বা, x = $\\frac{d}{c}$হয়\n$\\therefore f^{- 1}(x)$ এর রেঞ্জ = R – {$\\frac{d}{c}$}\nনির্ণেয় বিপরীত ফাংশন$f^{- 1}(x)$ = $\\frac{dx - b}{cx - a\\ }$এবং এর ডোমেন\n= R – {$\\frac{a}{c}$} ও রেঞ্জ = R – {$\\frac{d}{c}$}"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0030-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "a = d হলে প্রমাণ কর যে, $f^{- 1}(x)$ = f (x).",
+     "modelAnswer": "দেওয়া আছে, f (x) = $\\frac{ax - b}{cx - d\\ }$\na = d হলে f (x) = $\\frac{ax - b}{cx - d\\ }$\nধরি, y= f (x) = $\\frac{ax - b}{cx - d\\ }$\nএখন, y = $\\frac{ax - b}{cx - a\\ }$\nবা, cxy-ay = ax – b\nবা, cxy – ax = ay – b\nবা, x(cy – a) = ay – b\nবা, x= $\\frac{ay - b}{cy - a\\ }$\nবা,$f^{- 1}(y)$ = $\\frac{ay - b}{cy - a\\ }$\n$\\therefore f^{- 1}(x)$ = $\\frac{ax - b}{cx - a\\ }$\n$\\therefore f^{- 1}(x)$ = f (x). (প্রমাণিত)"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-cq-0031",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "7 মিটার দীর্ঘ একটি তারকে x -সেকেন্ড উত্তপ্ত করায় তারটির তাপমাত্রা $4{^\\circ}c$ থেকে পরিবর্তিত হয়ে (2x)$\\ {^\\circ}c$ এবং দৈর্ঘ্য 7 মিটার থেকে পরিবর্তিত হয়ে (4x)মিটার হলো। তারটির দৈর্ঘ্য প্রসারণ সহগ y= f (x) দ্বারা সংজ্ঞায়িত করা যায় যা দৈর্ঘ্য পরিবর্তন এবং তাপমাত্রা পরিবর্তনের একটি অনুপাত। উল্লেখ্য সময় (x) কখনো ঋণাত্মক হবে না।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-08-cq-0031-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "p(x) = 2x – 7 এবং q(x) = $x^{2} + 5$হলে, q (p(3)) এর মান নির্ণয় কর।",
+     "modelAnswer": "এখানে, p(x) = 2x – 7 এবং q(x) = $x^{2} + 5$\n$\\therefore$ q (p(3)) = q (2.3. – 7) = q(-1) = $( - 1)^{2}$+5\n= 1 + 5 = 6\nনির্ণেয় মান : 6."
+    },
+    {
+     "id": "hsc-hm1-08-cq-0031-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "f (x) এর ডোমেন নির্ণয় করে দেখাও যে, ফাংশনটি এক-এক।",
+     "modelAnswer": "এখানে, দৈর্ঘ্য পরিবর্তন = 4x – 7\nতাপমাত্রা পরিবর্তন = 2x - 4\n$f$(x) =দৈর্ঘ্য পরিবর্তন/তাপমাত্রা পরিবর্তন\n$\\therefore f$(x) = $\\frac{4x - 7}{2x - 4}$\nএখানে, 2x – 4 = 0 হলে f (x) ফাংশনটি অসংজ্ঞায়িত হয়।\nসুতরাং 2x – 4 $\\neq$ 0\n$\\therefore$x$\\neq$ 0\nযেহেতু সময় ঋণাত্মক হতে পারে না।\n$f$(x) ফাংশনের ডোমেন = $R^{+} - \\{ 2\\}$\nযেকোনোx$1x_{2}$ $\\epsilon$ডোমf এর জন্য $f(x_{1})$ = $f(x_{2})$হবে যদি এবংকেবল যদি\n$\\frac{{4x}_{1} - 7}{{2x}_{1} - 4}$ = $\\frac{{4\\ x}_{2} - 7}{{2\\ x}_{2} - 4}$\nবা,8 $x_{1\\ }x_{2}$ - 14$x_{1\\ }$ - 16$x_{2}$ + 28 = 8 $x_{1\\ }x_{2}$ - 16$x_{1\\ }$ - 14 বা,$x_{2}$+ 28\nবা,16 $x_{1\\ }$- 14 $x_{1\\ }$= 16$x_{2}$ - 14$x_{2}$\nবা,2$x_{1\\ }$ = 2$x_{2}$\n$\\therefore x_{1\\ }$= $x_{2}$\n$\\therefore f$(x) ফাংশনটি এক-এক। (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0031-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "fog (x) = $\\frac{x - 3\\ }{2x + 3\\ }$হলে, g (x) এর রেঞ্জ নির্ণয় কর।",
+     "modelAnswer": "এখানে, f (x) = $\\frac{4x - 7}{2x - 4}$এবং fog (x) = $\\frac{x - 3\\ }{2x + 3\\ }$\nবা,$\\frac{4g(x) - 7}{2g(x) - 4}$ = $\\frac{x - 3\\ }{2x + 3\\ }$\nবা, 2xg(x) – 6g(x)$-$4x + 12 = 8xg(x)+ 4g(x) -14x-7\nবা,10x + 19 = 6xg(x) + 10g(x)\nবা, (6x +10)g(x) = 10x +19\n$\\therefore$g(x) = $\\frac{10x - 19\\ }{6x + 10}$\nবা y= g (x) = $\\frac{10x - 19\\ }{6x + 10}$\nবা 6xy + 10y = 10x + 19\nবা 6xy – 10x = 19 -10y\n$\\therefore$x = $\\frac{10y - 19\\ }{6y - 10}\\epsilon$ R হবে যদি এবং কেবল যদি $6y - 10 \\neq 0$বা,$y \\neq \\frac{5}{3}$হয়\n$\\therefore$g (x) এর রেঞ্জ = $\\mathbb{R}$ - $\\left\\{ \\frac{5}{3} \\right\\}$"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-cq-0032",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$f(x)$ = $x^{2}$-17, g(x) = $\\sqrt{x + 8}$ , p(x) =$\\frac{f^{- 1}(x)}{g(x)}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-08-cq-0032-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\sqrt{f(x)}$এর ডোমেন নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $f(x)$ = $x^{2}$-17\n$\\therefore\\sqrt{f(x)}$ = $\\sqrt{x^{2} - 17}$\n$\\sqrt{f(x)}$সংজ্ঞায়িত হবে যদি ও কেবল যদি $x^{2}$-17 $\\geq$ 0হয়\nবা, $x^{2} \\geq$17\n$\\therefore$x $\\geq \\sqrt{17}$অথবা,x $\\leq$ - $\\sqrt{17}$\n$\\therefore\\ \\sqrt{f(x)}$এর ডোমেন = {x$\\epsilon\\mathbb{R}$ : x $\\geq \\sqrt{17}$অথবা,x $\\leq$ - $\\sqrt{17}$}"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0032-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "x এর কোন মানগুলোর জন্য (gof) (x) $\\neq$ (fog) (x) হবে?",
+     "modelAnswer": "দেওয়া আছে, $f(x)$ = $x^{2}$-17, g(x) = $\\sqrt{x + 8}$\nএখন, (gof) (x) = g(f(x))\n= g ($x^{2}$-17)\n= $\\sqrt{x^{2} - 17 + 8}$\n= $\\sqrt{x^{2} - 9}$\nএবং,(fog) (x) = g(f(x))\n= f($\\sqrt{x + 8}$)\n= $\\left( \\sqrt{x + 8} \\right)^{2} - 17$\n= x +8 -17 = x -9\n(gof) (x) $= \\  -$(fog) (x)\nবা, $\\sqrt{x^{2} - 9}$ = - (x -9)\nবা, $x^{2}$- 9 = $x^{2}$-18x +81\nবা, $x^{2}$ - $x^{2}$ + 18x = 81 + 9\nবা, 18x = 90\n$\\therefore$ x = 5\nআবার, (gof) (x) সংজ্ঞায়িত হবে যদি ও কেবল যদি,$x^{2} - 9 \\geq 0$হয়\nবা, $x^{2} \\geq$9\n$\\therefore\\ x^{2} \\leq$-3 অথবা, $x \\geq$3\nঅর্থাৎ (gof) (x) এর ডোমেন = {x$\\epsilon\\ \\mathbb{R}$ : $x \\leq$-3 অথবা, $x \\geq$3}\nএবং (fog) (x) এর ডোমেন = $\\mathbb{R}$\n$\\therefore x$ এর যে মানগুলোর জন্য (gof) (x) $\\neq$ (fog)(x) হবে তাদের সেট\n= {x$\\ \\epsilon\\mathbb{R}$ : $x \\leq$-3 অথবা, $x \\geq$3 , x$\\neq$5}"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0032-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "p(x) এর রেঞ্জ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, p(x) =$\\frac{f^{- 1}(x)}{g(x)}$\nধরি, y= f (x) = $x^{2}$-17\nবা,$x^{2}$ = y + 17\nবা, x = $\\pm \\sqrt{y + 17}$\nবা,$f^{- 1}(y)$= $\\pm \\sqrt{y + 17}$\nবা,$f^{- 1}(x)$= $\\pm \\sqrt{x + 17}$\nবা, P(x) = $\\frac{\\pm \\sqrt{x + 17}}{\\sqrt{x + 8}} \\pm \\sqrt{\\frac{x + 17}{x + 8}}$= m = ধরি\nবা,$m^{2}$= $\\frac{x + 17\\ }{x + 8\\ }$\nবা,$m^{2}$x + 8$m^{2}$ = x + 17\nবা, ($m^{2} - 1$) x = 17 - 8$x^{2}$\nবা, x = $\\frac{17 - 8m^{2}}{m^{2} - \\ 1\\ }$\nx অসংজ্ঞায়িত হবে যদি$m^{2}$ - 1 = 0 বা, m = $\\pm$1 হয়\n$\\therefore$p(x) এর রেঞ্জ = $\\mathbb{R}$ - {-1,1}"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-cq-0033",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "f(x) = $\\sqrt{x - 16\\ }$ g(x) = $x^{2}$+7,fop(x) = $\\sqrt{\\frac{61 - 31x\\ }{2x - 4}}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-08-cq-0033-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\ f(x) = \\ \\left\\{ \\begin{array}{r} \\lambda x + 6\\ ;x \\leq - 2 \\\\ \\lambda x - 6\\ ;\\ x > 2 \\end{array} \\right.$ এবং f(3) = 0 হলে এর মান কত?$\\lambda$",
+     "modelAnswer": "দেওয়া আছে,$f(x) = \\ \\left\\{ \\begin{array}{r} \\lambda x + 6\\ ;x \\leq - 2 \\\\ \\lambda x - 6\\ ;\\ x > 2 \\end{array} \\right.$\nএবং $f(3) = 0$\nযখন $x = 3$ তখন $\\lambda x - 6\\ ;\\ x > 2$\n$\\therefore f(3) =$ $\\lambda .3-6$= 3$\\lambda$- 6\nআবার, $f(3)$ = 0\nবা, 3$\\lambda$- 6 = 0\nবা, 3$\\lambda$= 6\nবা, $\\lambda$=$\\frac{6}{3}$ = 2\n$\\therefore\\lambda$এর মান 2"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0033-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "এর ডোমেন ও নির্ণয় কর।",
+     "modelAnswer": "দেওয়াআছে, f(x) = $\\sqrt{x - 16\\ }$ , g(x) = $x^{2}$+7\nএখন,(fog) (x) = f(g(x))\n= g ($x^{2}$+7)\n= $\\sqrt{x^{2} + 7 - 16}$\n= $\\sqrt{x^{2} - 9}$\n$\\therefore$(fog) (x) সংজ্ঞায়িত হবে যদি,$x^{2} - 9 \\geq 0$ হয়\nবা, $x^{2} \\geq$9\n$\\therefore x \\leq$-3 অথবা, $x \\geq$3\n$\\therefore$(fog) (x) এর ডোমেন = {x$\\ \\epsilon\\mathbb{R}$ : $x \\leq$-3 অথবা, $x \\geq$3}\n(gof) (x) = g(f(x))\n= f($\\sqrt{x + 8}$)\n= $\\left( \\sqrt{x + 8} \\right)^{2} - 17$\n= x +8 -17 = x -9\n$\\therefore$(gof) (9) = 9 – 9 = 0\n$\\therefore$f(x) = {x$\\epsilon\\ \\mathbb{R}$ : $x \\leq$-3 অথবা, $x \\geq$3}\n$\\therefore$(gof) (9)=0"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0033-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, ফাংশনটি এক-এক।",
+     "modelAnswer": "দেওয়া আছে, fop (x) = $\\sqrt{\\frac{61 - 31x\\ }{2x - 4}}$\nf(x) = $\\sqrt{x - 16\\ }$\nএখন, fop (x) = $\\sqrt{\\frac{61 - 31x\\ }{2x - 4}}$\nবা, f(p(x)) = $\\sqrt{x - 16\\ }$\nবা, $\\sqrt{p(x) - 16}$= $\\sqrt{\\frac{61 - 31x\\ }{2x - 4}}$\nবা, $p(x) - 16$ =$\\frac{61 - 31x\\ }{2x - 4}$\nবা, $p(x)$ = $\\frac{61 - 31x\\ }{2x - 4}$ + 16 =$\\frac{61 - 31x + 32x - 64\\ }{2x - 4}$ = $\\frac{x - 3\\ }{2x - 4}$\n$\\therefore p(x)$ = $\\frac{x - 3\\ }{2x - 4}$\nx$1x_{2}$ডোম p\np(x)এক-এক ফাংশন্ হবে যদি $p\\left( x_{1} \\right)$= $p\\left( x_{2} \\right)$ হয়$x_{1\\ }$= $x_{2}$হয়।\nএখন, $p\\left( x_{1} \\right)$= $p\\left( x_{2} \\right)$ হলে\n$\\frac{x_{1} - 3\\ }{2x_{1} - 4}$ = $\\frac{x_{2} - 3\\ }{2x_{2} - 4}$\nবা, 2$x_{1}x_{2}$ - 4$x_{1}$ - 6$x_{2}$ + 12 = 2$x_{1}x_{2}$ - 6$x_{1}$ - 4$x_{2}$ +12\nবা, -4$x_{1}$ - 6$x_{2}$ = -6$x_{1}$ -4$x_{2}$\nবা, -4$x_{1}$ + 6$x_{1}$ = -4$x_{2}$ + 6$x_{2}$\nবা, 2$x_{1\\ }$ = 2$x_{2}$\nবা,$x_{1\\ }$= $x_{2}$\n$\\therefore$p(x) ফাংশনটি এক-এক। (দেখানো হলো)"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-cq-0034",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$f:2x \\rightarrow 3$; g :x $\\rightarrow \\frac{1}{x + 5}\\ ,\\ x \\neq - 5.$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-08-cq-0034-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "g(g(x))নির্ণয় কর।",
+     "modelAnswer": "এখানে, g(x) =$\\frac{1}{x + 5}$\ng(g(x)) = g $\\left( \\frac{1}{x + 5} \\right)$\n= $\\frac{1}{\\frac{1}{x + 5} + 5}$ =$\\frac{1}{\\frac{1 + 5x + 25}{x + 5\\ }}$ = $\\frac{x + 5}{5x + 26\\ }$\n= $\\frac{x + 5}{5x + 26\\ }$\nনির্ণেয়g(g(x)) = $\\frac{x + 5}{5x + 26\\ }$"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0034-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "f(g(x))এর ডোমেন ও রেঞ্জ নির্ণয় কর।",
+     "modelAnswer": "দেওয়াআছে,f(x) = 2x – 3 g(x) =$\\frac{1}{x + 5}$\nএখন,f(g(x)) = 2g(x) -3\n= 2. $\\frac{1}{x + 5}$ - 3= $\\frac{2 - 3x - 15\\ }{x + 5}$ = $\\frac{- 3x - 13}{x + 5}$\n$x \\mp 5\\  \\neq 0.x\\  \\neq - 5.$\nf(g(x))সংজ্ঞায়িত হবে যদি $x + 5 \\neq 5$ বা $x \\neq - 5$ হয়।\nf(g(x))এর ডোমেন $\\mathbb{= R - \\{ -}5\\}$\nধরি, y = f(g(x)) = $\\frac{- 3x - 13}{x + 5}$\nবা, xy +5y = -3y – 13\nবা, xy + 3x = -5y -13\nবা, x(y+3) = -5y – 13\n$\\therefore$x = $\\frac{- 5y - 13}{y + 5}$\n$x$এর বাস্তব মানের জন্য $y + 3 \\neq y\\  \\neq - 3$\n$\\therefore$f(g(x)) এর মান কখনো -3 পাওয়া যাবে না।\n$\\therefore$f(g(x)) এর রেঞ্জ =$\\mathbb{\\ R}$ - {-3}\nনির্ণেয় f(g(x)) এর ডোমেন = $\\mathbb{R}$ - {-5}\nএবং রেঞ্জ $\\mathbb{R}$ - {-3}."
+    },
+    {
+     "id": "hsc-hm1-08-cq-0034-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f^{- 1}(x)$ = $g^{- 1}(2)$হলে x এর মান নির্ণয় কর।",
+     "modelAnswer": "এখানে,f(x) = 2x – 3 g(x) =$\\frac{1}{x + 5}$\nধরি, $y_{1}$=f(x) = 2x – 3\nবা, 2x = $y_{1}$ + 3\nবা, x = $\\frac{y_{1 + 3}}{2\\ }$\nবা, $f^{- 1}(y_{1})$ = $\\frac{y_{1 + 3}}{2\\ }$\n$\\therefore\\ f^{- 1}(x)$ = $\\frac{x + 3\\ }{2\\ }$\nআবার, ধরি,$g^{- 1}$(2) = a\nবা, g(a) = 2\nবা,$\\frac{1}{x + 5}$ = 2\nবা, 2a + 10 = -1\nবা, 2a = - 9\nবা, a = $- \\frac{9}{2}$\n$\\therefore\\ g^{- 1}$(2) = $- \\frac{9}{2}$\n$f^{- 1}(x)$= $g^{- 1}$(2) হলে,\nবা, $\\frac{x + 3\\ }{2\\ }$ = $- \\frac{9}{2}$\nবা, 2x + 6 = - 18\nবা, 2x = -18 – 6\nবা, 2x = -24\nবা, x = $\\frac{- 24}{2}$\n$\\therefore$x = -12\nনির্ণেয় মান : x = -12."
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-cq-0035",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "g(x) = $\\frac{1 + x\\ }{1 - x}$ ; f(x) = ln x",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-08-cq-0035-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "f(x) এর ডোমেন নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, f(x) = ln x\nযেহেতু সকল x$>$০ এর জন্য f(x) বিদ্যমান।\nসেহেতু f(x)এর ডোমেন $D_{f}$ = (০,$\\infty$)"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0035-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $\\frac{g(x) - g(y)}{1 + g(x)g(y)}$ = $\\frac{x\\ –y\\ \\ }{1 + xy}$",
+     "modelAnswer": "দেওয়া আছে, g(x) = $\\frac{1 + x\\ }{1 - x}$\n$\\therefore$g(y) = $\\frac{1 + y\\ }{1 - y}$\nএখন, $g(x) - g(y) = \\frac{1 + x}{1 - x} - \\frac{1 + x}{1 - x}$\n$= \\frac{1 + x - y - xy - 1 - y + x + xy}{(1 - x)(1 - y)}$\n$\\therefore g(x) - g(y) = \\frac{2(x - y)}{(1 - x)(1 - y)}$এবং $1 + g(x)g(y) = 1 + \\frac{1 + x}{1 - x} \\cdot \\frac{1 + y}{1 - y}$\n${= \\frac{1 - x - y + xy + 1 + x + y + xy}{(1 - x)(1 - y)} }{\\therefore 1 + g(x)g(y) = \\frac{2(1 + xy)}{(1 - x)(1 - y)} }{\\therefore\\frac{g(x) - g(y)}{1 + g(x)g(y)} = \\frac{\\frac{2(x - y)}{(1 - x)(1 - y)}}{\\frac{2(1 + xy)}{(1 - x)(1 - y)}} }{= \\frac{2(x - y)}{(1 - x)(1 - y)} \\times \\frac{(1 - x)(1 - y)}{2(1 + xy)} = \\frac{x - y}{1 + xy}}$\nসুতরাং , $\\frac{g(x) - g(y)}{1 + g(x)g(y)}$ = $\\frac{x\\ –y\\ \\ }{1 + xy}$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0035-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, fog $\\left( \\frac{2x}{1 + \\ x^{2}} \\right)$ = 2 fog (x)",
+     "modelAnswer": "দেওয়া আছে, g(x) = $\\frac{1 + x\\ }{1 - x}$এবং f(x) = ln x\n$\\therefore fog(x) = f(g(x))$\n$= f\\left( \\frac{1 + x}{1 - x} \\right) = ln\\left( \\frac{1 + x}{1 - x} \\right)$\n$\\therefore fog\\left( \\frac{2x}{1 + x^{2}} \\right) = \\ln\\left( \\frac{1 + \\frac{2x}{1 + x^{2}}}{1 - \\frac{2x}{1 + x^{2}}} \\right)$\n$= \\ln\\left( \\frac{\\frac{1 + x^{2} + 2x}{1 + x^{2}}}{\\frac{1 + x^{2} - 2x}{1 + x^{2}}} \\right)$\n$= \\ln\\left( \\frac{1 + x^{2} + 2x}{1 + x^{2} - 2x} \\right)$\n$= \\ln\\left( \\frac{1 + x}{1 - x} \\right)^{2}$\n$= 2ln\\left( \\frac{1 + x}{1 - x} \\right) = 2fog(x)$\nসুতরাং fog $\\left( \\frac{2x}{1 + \\ x^{2}} \\right)$ = 2 fog (x)"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-cq-0036",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$f(x) = \\frac{ax + b}{cx - d}.$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-08-cq-0036-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, ফাংশনটি এক-এক।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = \\frac{ax + b}{cx - d}$\nধরি, x$1x_{2}$ $\\epsilon$ডোমf এবং $x_{1} \\neq x_{2}$\nতাহলে, $f(x_{1})$ = $f(x_{2})$হলে, $\\frac{ax_{1} + b}{cx_{1} - d}$\nবা, $acx_{1}x_{2} + bcx_{1} - adx_{2} - bd = acx_{1}x_{2} + bcx_{2} - adx_{1} - bd$\nবা, $bcx_{1} + dax_{1} = bcx_{2} + adx_{2}$\nবা, $x_{1}(ad + bc) = x_{2}(ad + bc)$\n$\\therefore x_{1} = x_{2}$\n$\\therefore f(x)$ ফাংশনটি এক-এক। (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0036-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$a = 1,\\ b = - 3,\\ c = 3$ ও $d = - 1$ হলে, $f(x)$এর ডোমেন ও রেঞ্জ নির্ণয় কর।",
+     "modelAnswer": "$a = 1,\\ b = - 3,\\ c = 3$ ও $d = - 1$ হলে,\nধরি, $f(x) = \\frac{x - 3}{3x + 1}$\nবা, $y = \\frac{x - 3}{3x + 1}$\nবা, $3xy + y = x - 3$\nবা, $3xy - x = - y - 3$\nবা, $x(3y - 1) = - y - 3$\nবা, $x = \\frac{y + 3}{1 - 3y}$\nবা, $f^{- 1}(y) = \\frac{y + 3}{1 - 3y}\\lbrack\\because f(x) = y\\rbrack$\n$\\therefore f^{- 1}(x) = \\frac{x + 3}{1 - 3x}$\n$f(x)$ ফাংশনটি অসঙ্গায়িত হবে যদি, $1 - 3x = 0$ অর্থাৎ্$x = - \\frac{1}{3}$ হয়।\n$\\therefore x = - \\frac{1}{3}$ বলে, $f(x)$ অসঙ্গায়িত হবে।\n$\\therefore f(x)$ এর ডোমেন $\\mathbb{= R -}\\left\\{ - \\frac{1}{3} \\right\\}$\nআবার $f^{- 1}(x)$ সংজ্ঞায়িত হবে যদি $1 - 3x \\neq 0$ হয় অর্থাৎ, $x = \\frac{1}{3}$ হয়\n$\\therefore f^{- 1}(x)$ এর ডোমেন $\\mathbb{= R -}\\left\\{ - \\frac{1}{3} \\right\\}$\n$\\therefore f(x)$ এর রেঞ্জ $= f^{- 1}(x)$এর ডোমেন$\\mathbb{= R -}\\left\\{ - \\frac{1}{3} \\right\\}$"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0036-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$a = d$ হলে দেখও যে, $f^{- 1}(x) = f(x).$",
+     "modelAnswer": "$a = d$ হলে ফাংশনটি দাড়ায়, $f(x) = \\frac{ax + b}{cx - a}$\nধরি, $y = \\frac{ax + b}{cx - a}$\nবা, $cxy - ay = ax + b$\nবা, $cxy - ax = b + ay$\nবা, $x(cy - a) = b + ay$\nবা, $x = \\frac{b + ay}{cy - a}$\nবা, $f^{- 1}(y) = \\frac{ay + b}{cy - a}\\lbrack\\because f(x) = y\\rbrack$\nবা, $f^{- 1}(x) = \\frac{ax + b}{cx - a} = f(x)$\n$\\therefore f^{- 1}(x) = f(x)$ (দেখানো হলো)"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-cq-0037",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$f(x) = - x^{2} + 3x + 2$ একটি দ্বিঘাত ফাংশন।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-08-cq-0037-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$f(f(x))$ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = - x^{2} + 3x + 2$\nএখন, $f(x)) = f\\left( - x^{2} + 3x + 2 \\right)$\n${= - \\left( - x^{2} + 3x + 2 \\right)^{2} + 3 \\cdot \\left( - x^{2} + 3x + 2 \\right) + 2 }{= - \\left( x^{4} + 5x^{2} + 4 - 6x^{3} + 12x \\right) - 3x^{2} + 9x + 6 + 2 }{= - x^{4} - 5x^{2} - 12x + 6x^{3} - 4 - 3x^{2} + 9x + 8 }{= - x^{4} - 8x^{2} + 6x^{3} - 3x + 4 }{= - x^{4} + 6x^{3} - 8x^{2} - 3x + 4}$"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0037-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f(x)$ ফাংশনের ডোমেন ও রেঞ্জ নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত সমীকরণ, $f(x) = - x^{2} + 3x + 2$\n$x$-এর যে সকল মানেরর জন্য প্রদত্ত ফাংশনের মান পাওয়া যায়।\n$\\therefore f(x)$-এর ডোমেন $\\mathbb{= R}$\nরেঞ্জ নির্ণয় :ধরি, $y = f(x)$\nবা, $y = - x^{2} + 3x + 2$\nবা, $y = - \\left( x^{2} - 3x - 2 \\right)$\nবা, $y = - \\left\\{ x^{2} - 2\\frac{3}{2},x + \\left( \\frac{3}{2} \\right)^{2} - \\left( \\frac{3}{2} \\right)^{2} - 2 \\right\\}$\n${= - \\left\\{ \\left( x - \\frac{3}{2} \\right)^{2} - \\frac{9}{4} - 2 \\right\\} = - \\left\\{ \\left( x - \\frac{3}{2} \\right)^{2} - \\frac{17}{4} \\right\\}}{\\therefore y = - \\left( x - \\frac{3}{2} \\right)^{2} + \\frac{17}{4}}$\nএখানে, $- \\left( x - \\frac{3}{2} \\right)^{2} \\leq 0$\n$\\therefore y \\leq \\frac{17}{4}$\n$\\therefore f$ এর রেঞ্জ $= \\left( - \\propto ,\\frac{17}{4} \\right)$"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0037-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$g(x) = x^{2}$-এর স্কেচ থেকে $f(x)$-এর স্কেচ অঙ্কন কর।",
+     "modelAnswer": "$\"$খ$\"$ থেকে পাই, $y = f(x) = - \\left( x - \\frac{3}{2} \\right)^{2} + \\frac{17}{4}$\nবা, $y - \\frac{17}{4} = - \\left( x - \\frac{3}{2} \\right)^{2}$\n$g(x) = x^{2}$ফাংশনটির স্কেচ $x$-অক্ষেও সাপেক্ষে প্রতিফলিত করলে $y = - x^{2}$ এর লেখ পাওয়া যাবে এবং $- x^{2}$ এর লেখকে $\\frac{3}{2}$ একক ডানে এবং $\\frac{17}{4}$ একক উপেও উঠালে $f(x)$ এর স্কেচ পাওয়া যায়।\nনিচে $g(x) = x^{2}$-এর স্কেচ থেকে ফাংশন এর স্কেচ অঙ্কন করা হলো:\n[[img:data/media/hsc-hm1/ch08-image119.png]]"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-cq-0038",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$f(x) = e^{x},\\ g(x) = \\sqrt{x}$ ও $h(x) = 25 - x^{2}$ তিনটি ফাংশন।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-08-cq-0038-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$f(x)$ এর ডোমেন নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = e^{x}$\nইহা $x$ এর সকল মানের জন্য সংজ্ঞায়িত।\n$\\therefore$ ডোমেন, $D_{f}\\mathbb{= R}$"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0038-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\lbrack 0,\\ 5\\rbrack$ ব্যাবধির মধ্যে $goh$ ফাংশনটি এক-এক ও সার্বিক কি-না যাচাই কর।",
+     "modelAnswer": "দেওয়া আছে, $g(x) = \\sqrt{x}$ ও $h(x) = 25 - x^{2}$\n$\\therefore goh = (goh)(x)$\n$= g\\left\\{ h(x) \\right\\} = g\\left( 25 - x^{2} \\right) = \\sqrt{25 - x^{2}}$\nধরি, $a,b, \\in \\lbrack 0,\\ 5\\rbrack$ তাহলে,\n$(goh)(a) = \\sqrt{25 - a^{2}}$ এবং $(goh)(b) = \\sqrt{25 - b^{2}}$\nএখন যদি $(goh)(a) = (goh)(a)$ হয় তবে,\n$\\sqrt{25 - a^{2}} = \\sqrt{25 - b^{2}}$\nবা, $25 - a^{2} = 25 - b^{2}$\nবা, $a^{2} = b^{2}$\n$\\therefore a = b$\n$\\therefore(goh)$ফাংশনটি এক-এক।\nআবার, $x = 0$ হলে $goh = 5$\nএবং $x = 5$ হলে $goh = 0$\n$\\therefore goh$ এর রেঞ্জ $\\lbrack 0,5\\rbrack =$কোডোমেন\n$\\therefore goh$ সার্বিক।\n$\\therefore\\ \\lbrack 0,5\\rbrack$ ব্যাবধিতে $goh$ ফাংশনটি এক-এক ও সার্বিক।"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0038-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f(x)$ ও তার বিপরীত ফাংশনের স্কেচ অঙ্কন করে তাদের প্রকৃতি নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = e^{x}$\nধরি, $y = f(x) = e^{x}$\nবা, $\\log_{e}y = x$\n$\\therefore\\ f^{- 1}(x) = \\log_{e}y$\nএকই লেখচিত্রে $f(x)$ ও $f^{- 1}(x)$ এর স্কেচ অঙ্কন করা হলো।\n[[img:data/media/hsc-hm1/ch08-image120.png]]\nপ্রকৃতি ঃ\n$\\left( \\mathbf{i} \\right)f(x)$ এবং এর বিপরীত ফাংশনের স্কেচ $y = x$ সরলরেখার সাপেক্ষ প্রতিসম।\n$\\left( \\mathbf{ii} \\right)f(x)$ ও তার বিপরীত ফাংশনের স্কেচ যথাক্রমে $y$-অক্ষ ও $x$-অক্ষকে কেবলমাত্র একটি বিন্দুতে ছেদ করে।\n$\\left( \\mathbf{iii} \\right)f(x)$ও তার বিপরীত ফাংশনের স্কেচ যথাক্রমে $x$-অক্ষ ও $y$-অক্ষের সাথে কখন মিলিত হয় না বা পরস্পর ছেদ করেও না।\n$\\mathbf{(iv)}$উভয়ই বৃদ্ধিপ্রাপ্ত ফাংশন।"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-cq-0039",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$A = \\begin{bmatrix} 1 & - 2 & 3 \\\\ 4 & 5 & - 2 \\\\ 0 & 3 & 9 \\end{bmatrix}$ এবং $f(x) = x^{2} + 2x$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-08-cq-0039-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$Det(A)$ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $A = \\begin{bmatrix} 1 & - 2 & 3 \\\\ 4 & 5 & - 2 \\\\ 0 & 3 & 9 \\end{bmatrix}$\n$\\therefore{Det}(A) = |A| = \\begin{bmatrix} 1 & - 2 & 3 \\\\ 4 & 5 & - 2 \\\\ 0 & 3 & 9 \\end{bmatrix}$\n${= 1(45 + 6) + ( - 2)(0 - 36) + 3(12 - 0) }{= 51 + 72 + 36 = 159}$\nনির্ণেয় মান $159.$"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0039-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f(A) + 5I_{3}$ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $A = \\begin{bmatrix} 1 & - 2 & 3 \\\\ 4 & 5 & - 2 \\\\ 0 & 3 & 9 \\end{bmatrix}$\nএবং $f(x) = x^{2} + 2x$\n$\\therefore f(A) = A^{2} + 2A$\nএখন $A^{2} = \\begin{bmatrix} 1 & - 2 & 3 \\\\ 4 & 5 & - 2 \\\\ 0 & 3 & 9 \\end{bmatrix}\\begin{bmatrix} 1 & - 2 & 3 \\\\ 4 & 5 & - 2 \\\\ 0 & 3 & 9 \\end{bmatrix}$\n$= \\begin{bmatrix} 1 - 8 + 0 & - 2 - 10 + 9 & 3 + 4 & + 27 \\\\ 4 + 20 + 0 & - 8 + 25 - 6 & 12 - 10 & - 18 \\\\ 0 + 12 + 0 & 0 + 15 + 27 & 0 - 6 & + 81 \\end{bmatrix}$\n$= \\begin{bmatrix} - 7 & - 3 & 34 \\\\ 24 & 11 & - 16 \\\\ 12 & 42 & 75 \\end{bmatrix}$প্রদত্ত রাশি $= f(A) + 5I_{3}$\n$= A^{2} + 2A + 5I_{3}$\n$= \\begin{bmatrix} - 7 & - 3 & 34 \\\\ 24 & 11 & - 16 \\\\ 12 & 42 & 75 \\end{bmatrix} + 2\\begin{bmatrix} 1 & - 2 & 3 \\\\ 4 & 5 & - 2 \\\\ 0 & 3 & 9 \\end{bmatrix} + 5\\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{bmatrix}$\n$= \\begin{bmatrix} - 7 & - 3 & 34 \\\\ 24 & 11 & - 16 \\\\ 12 & 42 & 75 \\end{bmatrix} + \\begin{bmatrix} 2 & - 4 & 6 \\\\ 8 & 10 & - 4 \\\\ 0 & 6 & 18 \\end{bmatrix} + \\begin{bmatrix} 5 & 0 & 0 \\\\ 0 & 5 & 0 \\\\ 0 & 0 & 5 \\end{bmatrix}$\n$= \\begin{bmatrix} - 7 + 2 + 5 & - 3 - 4 + 0 & 34 + 6 + 10 \\\\ 24 + 8 + 0 & 11 + 10 + 5 & - 16 - 4 + 0 \\\\ 12 + 0 + 0 & 42 + 6 + 0 & 75 + 18 + 5 \\end{bmatrix}$\n$= \\begin{bmatrix} 0 & - 7 & 40 \\\\ 32 & 26 & - 20 \\\\ 12 & 48 & 98 \\end{bmatrix}$"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0039-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f\\ :\\left( - 3, - 2,1,2 \\right\\} \\rightarrow N$ হলে রেঞ্জ $f$ এর উপাদানগুলি ব্যাবহার করে চার অঙ্কবিশিষ্ট কতগুলি অর্থপূর্ণ জোড় সংখ্যা গঠন করা যাবে ?",
+     "modelAnswer": "দেওয়া আহে, $f(x) = x^{2} + 2x$ যেখানে,\n$f\\ :\\left( - 3, - 2,1,2 \\right\\} \\rightarrow N$\n${\\therefore\\ \\ f( - 3) = ( - 3)^{2} + 2( - 3) = 9 - 6 = 3 }{f( - 2) = ( - 2)^{2} + 2( - 2) = 4 - 4 = 0 }{f(1) = 1^{2} + 2 \\cdot 1 = 3 }{f(2) = 2^{2} + 2 \\cdot 2 = 8}$\nআমরা জানি, স্বাভাবিক সংখ্যার সেট, $N = \\{ 1,2,3,\\ldots\\ldots.\\}$\nসুতরাং রেঞ্জ $f = \\{ 3,8\\}$\nরেঞ্জ এর উপাদান $3,8$ ব্যাবহার কেও চার অঙ্কবিশিষ্ট অর্থপূর্ণ জোড় সংখ্যার গঠনের জন্য শেষ অঙ্কটি সর্বদা $8$ হবে। তাহলে, অবশিষ্ট $3$টি অঙ্কের স্থানে $3,8$ উপাদানসমূহ বসালে, উপাদানসমূহের পুনরাবৃত্তিসহ বিন্যাস সংখ্যা $= 2^{3} = 8.$\n$\\therefore$চার অঙ্কবিশিষ্ট $8$টি অর্থপূর্ণ জোড় সংখ্যা গঠন করা যাবে।"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-08-cq-0040",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$f(x) = x^{2} + 9$ একটি ফাংশন $A = \\begin{bmatrix} 5 \\\\ 3 \\\\ 2 \\end{bmatrix}$এবং ও $B = \\begin{bmatrix} 1 & 2 & 0 \\end{bmatrix}$ দুটি ম্যাট্রিক্স।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-08-cq-0040-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\left| \\begin{matrix} x + 3 & 3 \\\\ 2 & x + 2 \\end{matrix} \\right|$ ম্যাট্রিক্স ব্যাতিক্রমি হলে $x$ এর মান নির্ণয় কর।",
+     "modelAnswer": "$\\left| \\begin{matrix} x + 3 & 3 \\\\ 2 & x + 2 \\end{matrix} \\right|$ ম্যাট্রিক্স ব্যাতিক্রমি হলে, $\\left| \\begin{matrix} x + 3 & 3 \\\\ 2 & x + 2 \\end{matrix} \\right| = 0$\nবা, $x^{2} + 3x + 2x + 6 - 6 = 0$\nবা, $x^{2} + 5x = 0$\nবা, $x(x + 5) = 0$\n$\\therefore x = 0, - 5$\nনির্ণেয় মান : $x = 0, - 5$"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0040-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$P(x) = \\sqrt{f(x)}$ হলে, $P^{- 1}\\lbrack 3,\\sqrt{10}\\rbrack$ এর মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = x^{2} + 9$\n$P(x) = \\sqrt{f(x)}$ হলে,\n$P(x) = \\sqrt{x^{2} + 9}$\nধরি, $P^{- 1}\\left\\lbrack 3,\\sqrt{10} \\right\\rbrack = y$\nবা, $\\lbrack 3,\\sqrt{10}\\rbrack = Py = \\sqrt{x^{2} + 9}$\n$\\therefore 3 \\leq \\sqrt{y^{2} + 9} \\leq \\sqrt{10}$বা, $9 \\leq y^{2} + 9 \\leq 10$\nবা, $0 \\leq y^{2} \\leq 1$\n${\\therefore - 1 \\leq y \\leq 1 }{\\therefore P^{- 1}\\lbrack 3,\\sqrt{10}\\rbrack = \\lbrack - 1,1\\rbrack.}$"
+    },
+    {
+     "id": "hsc-hm1-08-cq-0040-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f(AB + I)$নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $f(x) = x^{2} + 9$\nধরি, $Q = (AB + I)$\n$\\therefore Q = \\begin{bmatrix} 5 \\\\ 3 \\\\ 2 \\end{bmatrix}\\lbrack 120\\rbrack + I$\n$= \\begin{bmatrix} 5 & 10 & 0 \\\\ 3 & 6 & 0 \\\\ 2 & 4 & 0 \\end{bmatrix} + \\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{bmatrix} = \\begin{bmatrix} 6 & 10 & 0 \\\\ 3 & 7 & 0 \\\\ 2 & 4 & 1 \\end{bmatrix}$\n$\\therefore f(AB + I) = f(Q$\n$= Q^{2} + 9\\left\\lbrack \\because f(x) = x^{2} + 9 \\right\\rbrack$\n$= Q \\cdot Q + 9I$\n$= \\begin{bmatrix} 6 & 10 & 0 \\\\ 3 & 7 & 0 \\\\ 2 & 4 & 1 \\end{bmatrix}\\begin{bmatrix} 6 & 10 & 0 \\\\ 3 & 7 & 0 \\\\ 2 & 4 & 1 \\end{bmatrix} + 9\\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{bmatrix}$\n$= \\begin{bmatrix} 36 + 30 + 0 & 60 + 70 + 0 & 0 + 0 + 0 \\\\ 18 + 21 + 0 & 30 + 49 + 0 & 0 + 0 + 0 \\\\ 12 + 12 + 2 & 20 + 28 + 4 & 0 + 0 + 1 \\end{bmatrix} + \\begin{bmatrix} 9 & 0 & 0 \\\\ 0 & 9 & 0 \\\\ 0 & 0 & 9 \\end{bmatrix}$\n$= \\begin{bmatrix} 66 & 130 & 0 \\\\ 39 & 79 & 0 \\\\ 26 & 52 & 1 \\end{bmatrix} + \\begin{bmatrix} 9 & 0 & 0 \\\\ 0 & 9 & 0 \\\\ 0 & 0 & 9 \\end{bmatrix}$\n$= \\begin{bmatrix} 75 & 130 & 0 \\\\ 39 & 88 & 0 \\\\ 26 & 52 & 10 \\end{bmatrix}$"
+    }
+   ],
+   "source": "অতিরিক্ত প্রশ্ন",
+   "review": {
+    "status": "ok"
+   }
+  }
+ ]
+}

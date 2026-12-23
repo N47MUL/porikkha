@@ -1,0 +1,1329 @@
+{
+ "chapter": "ch-02",
+ "questions": [
+  {
+   "id": "hsc-hm1-02-cq-0001",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\ \\ \\ \\overline{a}$ =$\\ 2\\widehat{i} + 3\\widehat{j} - \\widehat{k},\\ \\overline{b}$ =$\\widehat{i} - 2\\widehat{j},\\overline{c}$ =$\\widehat{i} + p\\widehat{j} + 2\\widehat{k},$\nএবং $\\overline{d}$ =$\\ 3\\widehat{i} - \\widehat{j} + 2\\widehat{k},$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-02-cq-0001-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$A(2, - 3,1)$ এবং $B( - 1,0,4)$ হলে $\\overrightarrow{AB}$ নির্ণয় কর।",
+     "modelAnswer": "ক. দেওয়া আছে,$A = (2, - 3,1)$ এবং $B( - 1,0,4)$\n$\\overrightarrow{AB}$ =$(1 - 2)\\widehat{j} + (0 + 3)\\widehat{j} + (4 - 1)\\widehat{k}$\n$= - 3\\widehat{i} + 3\\widehat{j} + 3\\widehat{k}.$\nনির্ণেয় $\\overrightarrow{AB} = - 3\\widehat{i} + 3\\widehat{j} + 3\\widehat{k}.$"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0001-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\overline{a}$ও$\\overline{c}$ এর মধ্যবর্তী কোণ 45${^\\circ}$ হলে p এর মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে,$\\overline{b}$ =$\\widehat{i} - 2\\widehat{j},\\overline{c}$ =$\\widehat{i} + p\\widehat{j} + 2\\widehat{k}$\nআমরা জানি, $\\overline{b}.\\overline{c} = bc\\tan\\theta = \\cos\\theta$\nবা, $1.1 + ( - 2).p + 0 = \\sqrt{1 + 4}.\\sqrt{1 + p^{2} + 4\\cos{45{^\\circ}}}$\nবা, $1 - 2p = \\sqrt{5}\\sqrt{5 + p^{2}}.\\frac{1}{\\sqrt{2}}$\nবা, (1-$2p)^{2}$ = 5(5+$p^{2}$)$\\frac{1}{2}$[বর্গ করে]\nবা, ($4p^{2}$-4p+1) = 25 + $5p^{2}$\nবা, $8p^{2}$-8p+2 = 25 + $5p^{2}$\nবা, $3p^{2}$-8p - 23 = 0ড়ংযরঁৎ জধযসধহড়ড়ড় ষলংফলভষভ\nবা, p = $\\frac{- ( - 8) \\pm \\sqrt{{( - 8)}^{2} - 4.3.( - 23)}}{2.3}$ড়ংযরঁৎ জধযসধহড়ড়ড় ষলংফলভষভ\n= $\\frac{8 \\pm \\sqrt{64 + 276}}{6}$ = $\\frac{8 \\pm \\sqrt{340}}{6}$ = $\\frac{8 \\pm 2\\sqrt{85}}{6}$ = $\\frac{4 \\pm \\sqrt{85}}{3}$\nনির্ণেয় মান : p = $\\frac{\\mathbf{4 \\pm}\\sqrt{\\mathbf{85}}}{\\mathbf{3}}$"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0001-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\overline{a}$এবং $\\overline{d}$ যে সমতলে অবস্ি্থত তার উপর লম্ব একক ভেক্টর নির্ণয়\nকর।",
+     "modelAnswer": "দেওয়া আছে, $\\overline{a}$ =$\\ 2\\widehat{i} + 3\\widehat{j} - \\widehat{k}$এবং $\\overline{d}$ =$\\ 3\\widehat{i} - \\widehat{j} + 2\\widehat{k},$\nএখন, $\\overline{a} \\times \\overline{d}$ = $\\left| \\begin{matrix} \\widehat{i} & \\widehat{j} & \\widehat{k} \\\\ 2 & 3 & - 1 \\\\ 3 & - 1 & 2 \\end{matrix} \\right|$\n= $\\widehat{i}(6 - 1) - \\widehat{j}(4 + 3) + \\widehat{k}( - 2 - 9)$\n= $5\\widehat{i} - 7\\widehat{j} - 11\\widehat{k}$\nএখন, $\\overline{a}$ ও $\\left| \\overline{d} \\right|$ যে সমতলে অবস্ি্থত তার উপর লম্ব একক ভেক্টর\n= $\\frac{\\overline{a} \\times \\overline{d}}{\\left| \\overline{a} \\times \\overline{d} \\right|}$\n= $\\pm \\frac{= \\ 5\\widehat{i} - 7\\widehat{j} - 11\\widehat{k}}{\\sqrt{25 + 49 + 121}}$ = $\\pm \\frac{1}{\\sqrt{195}}\\ (5\\widehat{i} - 7\\widehat{j} - 11\\widehat{k})$\nনির্ণেয় লম্ব একক ভেক্টর $\\mathbf{\\pm}\\frac{\\mathbf{1}}{\\sqrt{\\mathbf{195}}}\\mathbf{\\ (5}\\widehat{\\mathbf{i}}\\mathbf{- 7}\\widehat{\\mathbf{j}}\\mathbf{- 11}\\widehat{\\mathbf{k}}\\mathbf{)}$"
+    }
+   ],
+   "source": "ঢা. বো.’১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-cq-0002",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\overrightarrow{A}$ = 2$\\widehat{i}$ – 6$\\widehat{j}$ – 3$\\widehat{k}$ এবং $\\overrightarrow{B}$= 4$\\widehat{i}$ + 3$\\widehat{j} - \\widehat{k}$\nদুইটি ভেক্টর।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-02-cq-0002-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দুইটি ভেক্টর উপর কখন পরস্পর সমান্তারাল হয় ? ব্যাখ্যা কর।",
+     "modelAnswer": "(ক) মান শুন্য নয় এমন দুইটি ভেক্টরের ক্রস গুণন শুন্য হলে ভেক্টরদ্বয় পরস্পর সমান্তারাল হয়।\nমনে করি $\\overrightarrow{A}$ ও $\\overrightarrow{B}$দুটি ভেক্টর এবং এদের মধ্যবর্তী কোণ = $\\theta$\nআমরা জানি A × B = AB $\\sin\\theta\\overrightarrow{\\eta}$\n$\\overrightarrow{A}$× $\\overrightarrow{B}$ = 0 হলে, AB $\\sin\\theta$ = 0 ($\\because\\widehat{\\eta} \\neq 0$)\nবা, $\\sin\\theta$ = 0 (যদি A বাB শুন্য না হয়)\nবা, $\\sin\\theta$ = $\\sin\\theta$ বা$\\sin{180{^\\circ}}$\n$\\therefore\\theta$ = 0 বা $180{^\\circ}$\nঅতএব, মান শুন্য নয় এমন দুটি ভেক্টরের ক্রস গুনফল শুন্য হলে ভেক্টরদ্বয় পরস্পর সমান্তারাল হয়।"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0002-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\overrightarrow{B}$ভেক্টরের উপর $\\overrightarrow{A}$ভেক্টরের লম্বাা অভিক্ষেপ নির্ণয় কর।",
+     "modelAnswer": "এখানে, $\\overrightarrow{A}$= 2$\\widehat{i}$ – 6$\\widehat{j}$ – 3$\\widehat{k}$এবং$\\overrightarrow{B}$= 4$\\widehat{i}$ + 3$\\widehat{j} - \\widehat{k}$\nএখন, $\\overrightarrow{B}$ভেক্টরের উপর$\\overrightarrow{A}$ভেক্টরের লম্ব অভিক্ষেপ = A $\\cos\\theta$\nআমরা জানি, $\\overrightarrow{A}$.$\\overrightarrow{B}$ = AB $\\cos\\theta$\nA $\\cos{\\theta\\ }$ =$\\frac{\\overrightarrow{A}.\\overrightarrow{B}}{B}$ = $\\frac{(2\\widehat{i}\\ –\\ 6\\widehat{j}\\ –\\ 3\\widehat{k})\\ \\ (4\\widehat{i}\\  + \\ 3\\widehat{j}\\  - \\ \\widehat{k})}{\\sqrt{4^{2} + 3^{2} + {( - 1)}^{2}}}$\n=$\\frac{8\\  - \\ 18\\  + \\ 3}{\\sqrt{\\mathbf{16\\  + 9 + 1}}}$ = $\\frac{\\mathbf{- 7}}{\\sqrt{\\mathbf{26}}}$\nনির্ণেয়লম্বা অভিক্ষেপ = $\\frac{\\mathbf{- 7}}{\\sqrt{\\mathbf{26}}}$"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0002-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ভেক্টরদ্বয় দ্বারা গঠিত সমতলের উপর একটি লম্ব একক ভেক্টর নিণয় কর।",
+     "modelAnswer": "এখানে,$\\overrightarrow{A}$ = 2$\\widehat{i}$ – 6$\\widehat{j}$ – 3$\\widehat{k}$এবং$\\overrightarrow{B}$= 4$\\widehat{i}$ + 3$\\widehat{j} - \\widehat{k}$\n$\\overrightarrow{A}$× $\\overrightarrow{B}$ = $\\begin{bmatrix} \\widehat{i} & \\widehat{j} & \\widehat{k} \\\\ 2 & - 6 & - 3 \\\\ 4 & - 3 & - 1 \\end{bmatrix}$\n=$\\widehat{i}$(6+9)$- \\widehat{j}$(-2+12)+$\\widehat{k}$(6+24)\n= 15$\\widehat{i} -$ 10$\\widehat{j}$ + 30$\\widehat{k}$\n$\\left| \\overrightarrow{A} \\right.$×$\\left. \\ \\overrightarrow{B} \\right|$ = $\\sqrt{{(15)}^{2} + {( - 1)}^{2} + {(30)}^{2}}$\n=$\\sqrt{225 + 100 + 900}$\n= $\\sqrt{1225}$ = 35\n$\\therefore\\overrightarrow{A}$× $\\overrightarrow{B}$এর সমতলে লম্ব একক ভেক্টর = $\\pm \\frac{\\overrightarrow{A}\\  \\times \\ \\overrightarrow{B}}{\\left| \\overrightarrow{A} \\right.\\ \\  \\times \\ \\left. \\ \\overrightarrow{B} \\right|}$\n$= \\pm \\frac{\\ 15\\widehat{i} - \\ 10\\widehat{j}\\  + \\ 30\\widehat{k}}{35}$\n= $\\pm \\left( \\frac{3}{7} \\right.\\ \\widehat{i} - \\frac{2}{7}\\widehat{j}$ + $\\left. \\ \\frac{6}{7}\\widehat{k} \\right)$\nনির্ণেয় লম্ব একক ভেক্টর = $\\pm \\left( \\frac{3}{7} \\right.\\ \\widehat{i} - \\frac{2}{7}\\widehat{j}$ + $\\left. \\ \\frac{6}{7}\\widehat{k} \\right)$"
+    }
+   ],
+   "source": "য. বো.’১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-cq-0003",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\overrightarrow{A}$ = 3$\\widehat{i}$ – 2$\\widehat{j}$+$\\widehat{k}$, $\\overrightarrow{B}$=$\\widehat{i}$ + 3$\\widehat{j} +$ 5$\\widehat{k}$ এবং একটি ত্রিভুজের তিনটি শীর্ষ বিন্দু ($at_{1}^{2}$,$2at_{1}$),($at_{2}^{2}$,$2at_{2}$),($at_{3}^{2}$,$2at_{3}$)",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-02-cq-0003-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ত্রিভুজেটির ভরকেন্দ্র X অক্ষের উপর অবস্ি্থত হলে, দেখাও যে, $t_{1}$+$t_{2}$+$t_{3}$ = 0",
+     "modelAnswer": "(ক) ত্রিভুজের শীর্ষত্রয় ($at_{1}^{2}$,$2at_{1}$),($at_{2}^{2}$,$2at_{2}$),($at_{3}^{2}$,$2at_{3}$)\nত্রিভুজের ভরকেন্দ্র এর স্থানাঙ্ক, X = $\\frac{{at}_{1}^{2} + {at}_{2}^{2} + {at}_{3}^{2}}{3}$,\nY = $\\frac{2at1 + 2at2 + 2at3}{3}$\n$\\because$ ভরকেন্দ্র X অক্ষের উপর অবস্ি্থত।\n$\\therefore$ ভরকেন্দ্রে Y এর স্থানাঙ্ক = 0\nবা, $t_{1}$+$t_{2}$+$t_{3}$ = 0 [ 2a দ্বারা ভাগ করে ]\nসুতরাং $t_{1}$+$t_{2}$+$t_{3}$ = 0 (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0003-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\overrightarrow{A}$+$\\overrightarrow{B}$ এবং $\\overrightarrow{A} - \\overrightarrow{B}$ভেক্টরদ্বয়ের লদ্রি ভেক্টরের সমান্তারাল একক ভেক্টর নিণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $\\overrightarrow{A}$ = 3$\\widehat{i}$ – 2$\\widehat{j}$ + $\\widehat{k}$এবং $\\overrightarrow{B}$= $\\widehat{i}$ + 3$\\widehat{j} +$ 5$\\widehat{k}$\n$\\overrightarrow{A}$+$\\overrightarrow{B}$ = 3$\\widehat{i}$ – 2$\\widehat{j}$ + $\\widehat{k}$+ $\\widehat{i}$ + 3$\\widehat{j} +$ 5$\\widehat{k}$ = 4$\\widehat{i}$ + $\\widehat{j} +$ 6$\\widehat{k}$\nএবং$\\overrightarrow{A}$-$\\overrightarrow{B}$ =3$\\widehat{i}$ – 2$\\widehat{j}$ + $\\widehat{k}\\  - \\widehat{i} -$ 3$\\widehat{j} -$ 5$\\widehat{k}$ = 2$\\widehat{i}$ – 5$\\widehat{j} - 4\\widehat{k}$\n$\\overrightarrow{A}$+$\\overrightarrow{B}$এবং$\\overrightarrow{A} - \\overrightarrow{B}$ভেক্টরদ্বয়ের লম্ি্ব ভেক্টরের\nR = 4$\\widehat{i}$ + $\\widehat{j} +$ 6$\\widehat{k}$ + 2$\\widehat{i}$ – 5$\\widehat{j} - 4\\widehat{k}$ = 6$\\widehat{i}$ – 4$\\widehat{j}$ + 2$\\widehat{k}$\n$\\left| \\overrightarrow{R} \\right|$ = $\\sqrt{6^{2} + {( - 4)}^{2} + 2^{2}}$\n= $\\sqrt{36 + 16 + 4}$ = $\\sqrt{56}$ = 2$\\sqrt{14}$\n$\\overrightarrow{A}$+$\\overrightarrow{B}$এবং$\\overrightarrow{A} - \\overrightarrow{B}$ভেক্টরদ্বয়ের লম্ি্ব ভেক্টরেরসমান্তারাল একক ভেক্টর,\n= $\\frac{R}{\\left| \\overrightarrow{\\mathbf{R}} \\right|}$ = $\\frac{6\\widehat{i}\\ –\\ 4\\widehat{j}\\  + \\ 2\\widehat{k}}{2\\sqrt{14}}$ = $\\frac{3\\widehat{i}\\ –\\ 2\\widehat{j}\\  + \\ \\widehat{k}}{\\sqrt{14}}$\nনির্ণেয় সমান্তারাল একক ভেক্টর $\\frac{3\\widehat{i}\\ –\\ 2\\widehat{j}\\  + \\ \\widehat{k}}{\\sqrt{14}}$"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0003-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\overrightarrow{A}$এবং$\\overrightarrow{B}$ যে সমতলে অবস্ি্থত তার উপর লম্ব একক নিণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $\\overrightarrow{A}$ = 3$\\widehat{i}$ – 2$\\widehat{j}$ + $\\widehat{k}$এবং $\\overrightarrow{B}$= $\\widehat{i}$ + 3$\\widehat{j} +$ 5$\\widehat{k}$\n$\\overrightarrow{A}$× $\\overrightarrow{B}$ = $\\left| \\begin{matrix} \\widehat{i} & \\widehat{j} & \\widehat{k} \\\\ 3 & - 2 & 1 \\\\ 1 & 3 & 5 \\end{matrix} \\right|$\n= $\\widehat{i}$ ($-$10$-$3) +$\\widehat{j}$ (1$-$15) + $\\widehat{k}$ (9+2)\n= $-$13$\\widehat{i}$ – 14$\\widehat{j}$ + 11$\\widehat{k}$\n$\\left| \\overrightarrow{A}\\  \\times \\ \\overrightarrow{B} \\right|$= $\\sqrt{{( - 13)}^{2} + {( - 14)}^{2} + 11^{2}}$\n= $\\sqrt{169 + 196 + 121}$\n= $\\sqrt{486}$ = $9\\sqrt{6}$\n$\\overrightarrow{A}$এবং$\\overrightarrow{B}$ এর সমতলে লম্ব একক ভেক্টর = $\\pm \\frac{\\overrightarrow{A}\\  \\times \\ \\overrightarrow{B}}{\\left| \\overrightarrow{A}\\  \\times \\ \\overrightarrow{B} \\right|}$\n= $\\pm \\frac{- 13\\widehat{i}\\ –\\ 14\\widehat{j}\\  + \\ 11\\widehat{k}}{9\\sqrt{6}}$\nনির্ণেয় লম্ব একক ভেক্টর = $\\pm \\frac{- 13\\widehat{i}\\ –\\ 14\\widehat{j}\\  + \\ 11\\widehat{k}}{9\\sqrt{6}}$"
+    }
+   ],
+   "source": "রা. বো.’১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-cq-0004",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\overrightarrow{AB}$= 2$\\widehat{i}$ – $\\widehat{j} + \\widehat{k}$, $\\overrightarrow{BC}$= –$\\widehat{i} +$ 2$\\widehat{j} +$2$\\widehat{k}$এবং $\\overrightarrow{CA}$ = $\\widehat{i} +$ 2$\\widehat{j}$– $\\widehat{k}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-02-cq-0004-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\overrightarrow{AB}$× $\\overrightarrow{BC}$নিণয় কর।",
+     "modelAnswer": "(ক) দেওয়া আছে,$\\overrightarrow{AB}$= 2$\\widehat{i}$ – $\\widehat{j} + \\widehat{k}$এবং\n$\\overrightarrow{BC}$= –$\\widehat{i} +$ 2$\\widehat{j} +$2$\\widehat{k}$\n$\\overrightarrow{AB}$× $\\overrightarrow{BC}$= $\\left| \\begin{matrix} \\widehat{i} & \\widehat{j} & \\widehat{k} \\\\ 2 & - 1 & 1 \\\\ - 1 & 2 & 2 \\end{matrix} \\right|$\n= $\\widehat{i}$($- 2 - 2) - \\widehat{j}$(4$+$1)$\\  + \\widehat{k}$(4$-$1)\n= – 4$\\widehat{i} -$ 5$\\widehat{j} +$3$\\widehat{k}$"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0004-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে $\\mathrm{\\Delta}ABC$ এর প্রকৃতি নির্ণয় কর এবং $\\overrightarrow{AB}$ ও $\\overrightarrow{BC}$এর মধ্যবর্তী কোণ নিণয় কর।",
+     "modelAnswer": "দেওয়া আছে,$\\overrightarrow{AB}$ = 2$\\widehat{i}$ – $\\widehat{j} + \\widehat{k}$, $\\overrightarrow{BC}$ = –$\\widehat{i} +$ 2$\\widehat{j} +$2$\\widehat{k}$এবং $\\overrightarrow{CA}$ = $\\widehat{i} +$ 2$\\widehat{j}$– $\\widehat{k}$\n$\\therefore$|$\\overrightarrow{AB}$|= $\\sqrt{2^{2} + {( - 1)}^{2} + 1^{2}}$ = $\\sqrt{4 + 1 + 1}$\n=$\\sqrt{6}$\n$\\left| \\overrightarrow{BC} \\right|$ = $\\sqrt{{( - 1)}^{2} + 2^{2} + 2^{2}}$ = $\\sqrt{1 + 4 + 4}$\n= $\\sqrt{9}$ = 3\n$\\left| \\overrightarrow{CA} \\right|$ = $\\sqrt{1^{2} + 2^{2} + {( - 1)}^{2}}$ = $\\sqrt{1 + 4 + 1}$\n= $\\sqrt{6}$\n$\\therefore$|$\\overrightarrow{AB}$| = $|\\overrightarrow{CA}| \\neq$BC\nসুতরাং, ত্রিভুজটি সমদ্বিবাহু।\nধরি, $\\overrightarrow{AB}$ও $\\overrightarrow{BC}$ এর মধ্যবর্তী কোণ $\\theta$\n$\\cos\\theta$ = $\\frac{\\overrightarrow{AB}.\\overrightarrow{BC}}{|\\overrightarrow{AB}|\\left| \\overrightarrow{BC} \\right|}$\nবা, $\\cos\\theta$ = $\\frac{\\left( 2\\widehat{i}\\ –\\ \\widehat{j} + \\widehat{k} \\right).(–\\widehat{i} + \\ 2\\widehat{j} + 2\\widehat{k})\\ }{\\sqrt{6}\\ .3}$ = $\\frac{- 2 - 2 + 3}{3\\sqrt{6}}$ = $\\frac{- 2}{3\\sqrt{6}}$\nবা, $\\theta$ = $\\cos^{- 1}\\left( \\frac{- 2}{3\\sqrt{6}} \\right)$ = 105.79${^\\circ}$\nনির্ণেয় কোণ 105.79${^\\circ}$"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0004-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে $\\overrightarrow{AB}$= 2$\\widehat{i}$ – a$\\widehat{j} + \\widehat{k}$হলে এবং $\\overrightarrow{BC}$ও $\\overrightarrow{CA}$অপরিবর্তিত থাকলে a এর কোন মানের জন্য ভেক্টরত্রয় একতলীয় হবে? তা নিণয় কর।",
+     "modelAnswer": "দেওয়া আছে,$\\overrightarrow{AB}$ = 2$\\widehat{i}$ – $\\widehat{j} + \\widehat{k}$, $\\overrightarrow{BC}$ = –$\\widehat{i} +$ 2$\\widehat{j} +$2$\\widehat{k}$এবং $\\overrightarrow{CA}$ = $\\widehat{i} +$ 2$\\widehat{j}$– $\\widehat{k}$\n$\\overrightarrow{AB}$, $\\overrightarrow{BC}$এবং $\\overrightarrow{CA}$ ভেক্টরদ্বয় একতলীয় হলে,\n$\\overrightarrow{AB}.$($\\overrightarrow{BC}$ × $\\overrightarrow{CA}$) = 0\nবা, $\\left| \\begin{matrix} 2 & a & 1 \\\\ - 1 & 2 & 2 \\\\ 1 & 2 & - 1 \\end{matrix} \\right|$ = 0\nবা, 2$( - 2 - 4) - a(1 - 2) + 1( - 2 - 2) = 0$\nবা, $-$12$-$a$+$2a$-$4 = 0\n$\\therefore$ a $=$16\nনির্ণেয় মান a $=$16"
+    }
+   ],
+   "source": "ব. বো.’১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-cq-0005",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\overrightarrow{A}$ = $\\widehat{i} +$ 2$\\widehat{j}$ – 3$\\widehat{k}$এবং$\\overrightarrow{B}$= 3$\\widehat{i} - \\widehat{j} +$2$\\widehat{k}$\nদুইটি ভেক্টর হলে–",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-02-cq-0005-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\overrightarrow{A}$ ও $\\overrightarrow{B}$ এর লম্ি্ব ভেক্টরেরসমান্তারাল একক ভেক্টর নিণয় কর।",
+     "modelAnswer": "দেওয়া আছে,$\\overrightarrow{A}$ = $\\widehat{i} +$ 2$\\widehat{j}$ – 3$\\widehat{k}$এবং$\\overrightarrow{B}$= 3$\\widehat{i} - \\widehat{j} +$2$\\widehat{k}$\nপ্রদও ভেক্টর দুইটি লম্ি্ব ভেক্টও = $\\overrightarrow{A}$+$\\overrightarrow{B}$\n= $(1 + 3)\\widehat{i} +$ (2$-$ 1)$\\widehat{j} +$($-$3$+$2)$\\widehat{k}$\n= 4$\\widehat{i} + \\widehat{j}$ – $\\widehat{k}$\n$\\therefore\\left| \\overrightarrow{A}\\  + \\ \\overrightarrow{B} \\right|$ = $\\sqrt{4^{2} + 1^{2} + {( - 1)}^{2}}$\n= $\\sqrt{16 + 1 + 1}$ = $\\sqrt{18}$ = $3\\sqrt{2}$\nনির্ণেয় একক ভেক্টর = $\\pm \\frac{\\overrightarrow{A}\\  + \\ \\overrightarrow{B}}{\\left| \\overrightarrow{A}\\  + \\ \\overrightarrow{B} \\right|}$ = $\\pm \\frac{4\\widehat{i} + \\widehat{j}\\ –\\ \\widehat{k}}{3\\sqrt{2}}$\n= $\\pm \\frac{1}{3\\sqrt{2}}\\left( 4\\widehat{i} + \\widehat{j}\\ –\\ \\widehat{k} \\right)$"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0005-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, . $\\overrightarrow{A}$+$\\overrightarrow{B}$এবং$\\overrightarrow{A} - \\overrightarrow{B}$ভেক্টর দুইটি পরস্পর লম্ব।",
+     "modelAnswer": "ক-হতে $\\overrightarrow{A}$+$\\overrightarrow{B}$ =4$\\widehat{i} + \\widehat{j}$ – $\\widehat{k}$\n$\\overrightarrow{A} - \\overrightarrow{B}$= $(1 - 3)\\widehat{i} +$ (2$+$ 1)$\\widehat{j} -$(3$+$2)$\\widehat{k}$\n= $-$2$\\widehat{i} +$ 3$\\widehat{j}$ – 5$\\widehat{k}$\nযদি $\\left( \\overrightarrow{A}\\  + \\ \\overrightarrow{B} \\right)$ ও $\\left( \\overrightarrow{A} - \\overrightarrow{B} \\right)$পরস্পর লম্ব হয় তবে তাদের ডটগুণন বা স্কেলার গুনফল 0 হবে।\n$\\therefore\\left( \\overrightarrow{A}\\  + \\ \\overrightarrow{B} \\right)$ . $\\left( \\overrightarrow{A} - \\overrightarrow{B} \\right)$ = (4$\\widehat{i} + \\widehat{j}$ – $\\widehat{k}$) . ( $-$2$\\widehat{i} +$ 3$\\widehat{j}$ – 5$\\widehat{k}$ ) = 4($-$2) $+$ 1 . 3$+$($-$1)($-$5)\n= $-$8$\\  +$3$\\  +$5 = 0\n$\\left( \\overrightarrow{A}\\  + \\ \\overrightarrow{B} \\right)$ ও $\\left( \\overrightarrow{A} - \\overrightarrow{B} \\right)$পরস্পর লম্ব।\n(দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0005-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে,$\\overrightarrow{A}$, $\\overrightarrow{A} - \\overrightarrow{B}$এবং$4\\widehat{i} +$ 2$\\widehat{j}$ – 2$\\widehat{k}$ভেক্টরত্রয় একটি সমকোণী ত্রিভুজ উৎপন্ন করে।",
+     "modelAnswer": "দেওয়া আছে$\\overrightarrow{A}$ = $\\widehat{i} +$ 2$\\widehat{j}$ – 3$\\widehat{k}$\nএবং$\\overrightarrow{A} - \\overrightarrow{B}$ = $-$2$\\widehat{i} +$ 3$\\widehat{j}$ – 5$\\widehat{k}$\nধরি, $4\\widehat{i} +$ 2$\\widehat{j}$ – 2$\\widehat{k}$ = $\\overrightarrow{P}$\n$\\therefore\\left| \\overrightarrow{A} \\right|$ = $\\sqrt{1^{2} + 2^{2} + {( - 3)}^{2}}$ = $\\sqrt{1 + 4 + 9}$\n=$\\sqrt{14}$\n$\\left| \\overrightarrow{A} - \\overrightarrow{B} \\right|$ = $\\sqrt{{( - 2)}^{2} + 3^{2} + {( - 5)}^{2}}$\n= $\\sqrt{4 + 9 + 25}$ = $\\sqrt{38}$\n$\\left| \\overrightarrow{P} \\right|$ = $\\sqrt{4^{2} + 2^{2} + {( - 2)}^{2}}$\n= $\\sqrt{16 + 4 + 4}$ = $\\sqrt{24}$\n$\\therefore\\left| \\overrightarrow{A} - \\overrightarrow{B} \\right|^{2}$ = 38; $\\left| \\overrightarrow{A} \\right|$ $^{2}$ = 14; $\\left| \\overrightarrow{P} \\right|$ $^{2}$ = 24\nএখানে, $\\left| \\overrightarrow{A} \\right|$ $^{2}$ + $\\left| \\overrightarrow{P} \\right|$ $^{2}$ = 14+24 = 38 = $\\left| \\overrightarrow{A} - \\overrightarrow{B} \\right|^{2}\\ \\therefore\\left| \\overrightarrow{A} - \\overrightarrow{B} \\right|^{2}$ = $\\left| \\overrightarrow{A} \\right|$ $^{2}$ + $\\left| \\overrightarrow{P} \\right|$ $^{2}$\nঅতএব, ভেক্টরত্রয় সমকোণী ত্রিভুজ গঠন করে।\n(দেখানো হলো)"
+    }
+   ],
+   "source": "ঢা. বো.’১৮",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-cq-0006",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "উপরের চিত্র অনুসারে নিচের প্রশ্নগুলোর উওর দাও :",
+    "images": [
+     "data/media/hsc-hm1/ch02-image1.jpg"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-02-cq-0006-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ভেক্টর যোগের সামান্তরিক সুত্রটি লিখ।",
+     "modelAnswer": "(ক) কোনো সামান্তরিকের দুটি সন্নিহিত বাহু দুটি ভেক্টর হলে তাদের যোগফল হবে সামান্তরিকটির কর্ণ বরাবর।\n[[img:data/media/hsc-hm1/ch02-image2.jpg]]অথাৎ ABCD সামান্তরিকের দুটি\nসন্নিহিত বাহু $\\overrightarrow{BA}$এবং $\\overrightarrow{BC}$ হলে,\n$\\overrightarrow{BA}$ + $\\overrightarrow{BC}$ = $\\overrightarrow{BD}$"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0006-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমান কর যে, AC ও BD কর্ণদ্বয় পরস্পরকে সমদ্বিখন্ডিত করে।",
+     "modelAnswer": "AC ও BD কর্ণদ্বয় পরস্পর O বিন্দুতে ছেদ করে।\nভেক্টরের ত্রিভুজ সুত্রনুসারে, $\\overrightarrow{BO} + \\overrightarrow{OC}$=$\\overrightarrow{BC}$\n$\\overrightarrow{AO}$+ $\\overrightarrow{OD}$ = $\\overrightarrow{AD}$\nAD = BC এবং AD $\\parallel$ BC বলে $\\overrightarrow{AD}$ = $\\overrightarrow{BC\\ }$\nসুতরাং $\\overrightarrow{BO} + \\overrightarrow{OC}$= $\\overrightarrow{AO} + \\overrightarrow{OD}$\nবা, $\\overrightarrow{BO} - \\overrightarrow{OD}$ = $\\overrightarrow{AO} - \\overrightarrow{OC}$\n$\\overrightarrow{BO}$, $\\overrightarrow{OD}$ ভেক্টর দুইটির ধারক রেখা BD সুতরাং এদের বিয়োগফলের ধারক রেখাও BD. $\\overrightarrow{AO}$ও $\\overrightarrow{OC}$ ভেক্টর দুইটির ধারক রেখা AC।\nসুতরাং এদের বিয়োগ ফলের ধারক রেখাও AC\n$\\overrightarrow{AO} - \\overrightarrow{OC}$ এবং $\\overrightarrow{OB} - \\overrightarrow{OD}$এই দুই সমান ভেক্টরের ধারক রেখা ভিন্ন ও পরস্পরছেদী রেখা হওয়ায় এরা প্রত্যেকেই শুন্য ভেক্টর।\n$\\therefore\\overrightarrow{AO} - \\overrightarrow{OC}$ = 0 এবং $\\overrightarrow{OB} - \\overrightarrow{OD}$ = 0\nবা, $\\overrightarrow{AO}$=$\\overrightarrow{OC}$ বা, $\\overrightarrow{OB}$=$\\overrightarrow{OD}$\n$\\therefore$AO= OC $\\therefore$ OB=OD\nসুতরাং O বিন্দু উভয় কর্ণের মধ্যবিন্দু।\n$\\therefore$AC ও BD কর্ণদ্বয় পরস্পরকে সমদ্বিখন্ডিত করে।"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0006-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\mathrm{\\Delta}ABC$ এর ক্ষেত্রে প্রমান কর যে,\n$a^{2}$=$b^{2} + c^{2} -$2bc$\\cos A$",
+     "modelAnswer": "মনে করি, ABC ত্রিভুজের $\\overrightarrow{BC}$ = $\\overrightarrow{a}$ , $\\overrightarrow{CA}$ = $\\overrightarrow{b}\\ \\ ,\\ \\overrightarrow{AB}$=$\\overrightarrow{c}$ভেক্টর যোযনের ত্রিভুজ বিধি অনুসারে,\n$\\overrightarrow{AB} + \\overrightarrow{BC} + \\overrightarrow{CA}$ = 0\n[[img:data/media/hsc-hm1/ch02-image3.jpg]]বা, $\\overrightarrow{c} + \\overrightarrow{a} + \\overrightarrow{b}$ = 0\nবা, $- \\overrightarrow{a} = \\overrightarrow{b} + \\overrightarrow{c}$ = 0\nবা,$\\left( - \\overrightarrow{a} \\right)$ $^{2}$ =$\\left( \\overrightarrow{b} + \\overrightarrow{c} \\right)^{2}$\nবা, $a^{2}$=$b^{2} + 2\\overrightarrow{b}{\\overrightarrow{c} + c}^{2}$\nবা,$a^{2}$=$b^{2} + c^{2} -$2bc$\\cos(\\pi - A)$\n[$\\therefore\\overrightarrow{b}\\overrightarrow{c}$ = bc $\\cos\\theta$]\n$\\therefore a^{2}$=$b^{2} + c^{2} -$2bc$\\cos A$ (প্রমানিত)"
+    }
+   ],
+   "source": "ঢা. বো.’১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-cq-0007",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "ভেক্টর দুইটি লক্ষ কর : $\\overrightarrow{A}$ = $3\\widehat{i} + \\widehat{j}$ – 6$\\widehat{k}$; $\\overrightarrow{B}$= 4$\\widehat{i} -$3$\\widehat{j} + \\widehat{k}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-02-cq-0007-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\overrightarrow{A}$ .$\\overrightarrow{B}$নিণয় কর।",
+     "modelAnswer": "(ক) দেওয়া আছে, $\\overrightarrow{A}$ = $3\\widehat{i} + \\widehat{j}$ – 6$\\widehat{k}$\nএবং $\\overrightarrow{B}$= 4$\\widehat{i} -$3$\\widehat{j} + \\widehat{k}$\n$\\therefore\\ \\ \\ \\ \\overrightarrow{A}$ .$\\overrightarrow{B}$= $\\left( 3\\widehat{i} + \\widehat{j}\\ –\\ 6\\widehat{k} \\right)$ . $\\left( 4\\widehat{i} - \\ 3\\widehat{j} + \\widehat{k} \\right)$\n= 12$-$3$-$6 = 3"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0007-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\overrightarrow{B}$বরাবর $\\overrightarrow{A}$ এর অংশক নির্ণয় কর।",
+     "modelAnswer": "$\\overrightarrow{B}$বরাবর একক ভেক্টর $\\overrightarrow{b}$ = $\\frac{\\overrightarrow{B}}{\\left| \\overrightarrow{B} \\right|}$\n= $\\frac{\\ 4\\widehat{i} - \\ 3\\widehat{j} + \\widehat{k}}{\\sqrt{4^{2} + {( - 3)}^{2} + {(1)}^{2}}}$ = $\\frac{4\\widehat{i} - \\ 3\\widehat{j} + \\widehat{k}}{\\sqrt{26}}$\n$\\overrightarrow{B}$ভেক্টরবরাবর $\\overrightarrow{A}$ভেক্টরেরঅংশক = $\\left( \\overrightarrow{A}\\ .\\widehat{b} \\right)\\widehat{b}$\n= $\\left\\{ \\left( 3\\widehat{i} + \\widehat{j}\\ –\\ 6\\widehat{k} \\right)\\frac{4\\widehat{i} - \\ 3\\widehat{j} + \\widehat{k}}{\\sqrt{26}} \\right\\}$ . $\\frac{4\\widehat{i} - \\ 3\\widehat{j} + \\widehat{k}}{\\sqrt{26}}$\n= $\\frac{12 - 3 - 6}{\\sqrt{26}}$ . $\\frac{4\\widehat{i} - \\ 3\\widehat{j} + \\widehat{k}}{\\sqrt{26}}$\n= $\\frac{3}{26}\\left( 4\\widehat{i} - \\ 3\\widehat{j} + \\widehat{k} \\right)$"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0007-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\overrightarrow{A}$ ও $\\overrightarrow{B}$ এর সমতল লম্ব একক ভেক্টর নিণয় কর।",
+     "modelAnswer": "$\\overrightarrow{A}$× $\\overrightarrow{B}$ = $\\left( 3\\widehat{i} + \\widehat{j}\\ –\\ 6\\widehat{k} \\right)$ × $\\left( 4\\widehat{i} - \\ 3\\widehat{j} + \\widehat{k} \\right)$\n= $\\left| \\begin{matrix} \\widehat{i} & \\widehat{j} & \\widehat{k} \\\\ 3 & 1 & - 6 \\\\ 4 & - 3 & 1 \\end{matrix} \\right|$\n= $\\widehat{i}$ (1$-$18) $+ \\widehat{j}$ ($-$24$-$3) $+ \\widehat{k}$ ($-$9$-$4)\n= $- 17\\widehat{i} - \\ 27\\widehat{j} - 13\\widehat{k}$\n$\\left| \\overrightarrow{A}\\  \\times \\ \\overrightarrow{B} \\right|$= $\\sqrt{{( - 17)}^{2} + {( - 27)}^{2} + {( - 13)}^{2}}$\n= $\\sqrt{1187}$\n$\\overrightarrow{A}$ ও $\\overrightarrow{B}$ এর সমতল লম্ব একক ভেক্টর = $\\pm \\frac{\\overrightarrow{A}\\  \\times \\ \\overrightarrow{B}}{\\left| \\overrightarrow{A}\\  \\times \\ \\overrightarrow{B} \\right|}$\n= $\\pm \\frac{- 17\\widehat{i} - \\ 27\\widehat{j} - 13\\widehat{k}}{\\sqrt{1187}}$"
+    }
+   ],
+   "source": "ব. বো.’১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-cq-0008",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A(2,3,1), B(3,1,a) এবং মূলবিন্দু O(0,0,0) হলে,",
+    "images": [
+     "data/media/hsc-hm1/ch02-image4.jpg"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-02-cq-0008-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\left| \\overrightarrow{OA} \\right|$নিণয় কর।",
+     "modelAnswer": "(ক) এখানে, $\\overrightarrow{OA} = 2\\widehat{I} +$3$\\widehat{j} + \\widehat{k}$\n$\\therefore\\left| \\overrightarrow{OA} \\right| = \\ \\sqrt{{(2)}^{2} + {(3)}^{2} + {(1)}^{2}} = \\sqrt{14}$"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0008-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\overrightarrow{OA}$ও $\\overrightarrow{OB}$পরস্পর লম্ব হলে a এর মান নির্ণয় কর।",
+     "modelAnswer": "এখানে, $\\overrightarrow{OA} = 2\\widehat{I} +$3$\\widehat{j} + \\widehat{k}$\nএবং $\\overrightarrow{OB} = 3\\widehat{I} + \\widehat{j} +$a$\\widehat{k}$\n$\\overrightarrow{OA}$ও$\\overrightarrow{OB}$পরস্পর লম্ব হলে,$\\overrightarrow{OA}$. $\\overrightarrow{OB}$ = 0\nবা, $\\left( 2\\widehat{I} + 3\\widehat{j} + \\widehat{k} \\right)\\ .\\left( 3\\widehat{I} + \\widehat{j} + a\\widehat{k} \\right) = 0$\nবা, 6$+$3$+$a = 0\nবা, 9$+$a = 0\na = $-$9\n$\\therefore$ a এর মান $-$9"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0008-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\overrightarrow{OA}$ = $\\overrightarrow{P}$ এবং $\\overrightarrow{OB} = \\overrightarrow{Q}$ ধরে $\\overrightarrow{P}$ ও $\\overrightarrow{Q}$ এর লম্ি্বক সমান্তরাল একক ভেক্টর নির্ণয় কর।",
+     "modelAnswer": "ধরি, $\\overrightarrow{OA} = \\overrightarrow{P} = 2\\widehat{I} +$3$\\widehat{j} + \\widehat{k}$\nএবং $\\overrightarrow{OB} = \\overrightarrow{Q} = 3\\widehat{I} + \\widehat{j} +$a$\\widehat{k}$\n$= 3\\widehat{I} + \\widehat{j} -$9$\\widehat{k}$ [a এর মান বসিয়ে]\n$\\therefore\\overrightarrow{P} + \\overrightarrow{Q} = \\left( 2\\widehat{I} + 3\\widehat{j} + \\widehat{k} \\right) + \\left( 3\\widehat{I} + \\widehat{j} + a\\widehat{k} \\right)$\n$= (2 + 3)\\widehat{i} +$ (3$\\  +$ 1)$\\widehat{j} +$(1$-$9)$\\widehat{k}$\n$\\mathbf{=}5\\widehat{I} +$4$\\widehat{j} -$8$\\widehat{k}$\n$\\therefore\\left| \\overrightarrow{P} + \\overrightarrow{Q} \\right| = \\sqrt{(5)^{2} + (4)^{2} + ( - 8)^{2}}$\n$\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\  = \\sqrt{105}$\n$\\overrightarrow{P}$ ও $\\overrightarrow{Q}$ এর লম্ি্বক সমান্তরাল একক ভেক্টর $= \\pm \\frac{\\overrightarrow{P} + \\overrightarrow{Q}}{\\left| \\overrightarrow{P} + \\overrightarrow{Q} \\right|}$\n$= \\pm \\left( \\frac{5\\widehat{I} + \\ 4\\widehat{j} - \\ 8\\widehat{k}}{\\sqrt{105}} \\right)$"
+    }
+   ],
+   "source": "য. বো.’১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-cq-0009",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\overrightarrow{A}$ = $2\\widehat{i} + \\widehat{j} + \\widehat{k}$এবং$\\overrightarrow{B}$= $\\widehat{i} -$2$\\widehat{j} + \\widehat{k}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-02-cq-0009-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\overrightarrow{A}$×$\\overrightarrow{B}$নির্ণয় কর।",
+     "modelAnswer": "(ক) $\\overrightarrow{A}$×$\\overrightarrow{B} = \\left( 2\\widehat{i} + \\widehat{j} + \\widehat{k} \\right) \\times \\left( \\widehat{i} - 2\\widehat{j} + \\widehat{k} \\right)$\n$= \\left| \\begin{matrix} \\widehat{i} & \\widehat{j} & \\widehat{k} \\\\ 2 & 1 & 1 \\\\ 1 & - 2 & 1 \\end{matrix} \\right|$\n$= \\widehat{i}$ (1$+$2) $+ \\widehat{j}$ (1$-$2) $+ \\widehat{k}$ ($-$4$-$1)\n$= 3\\widehat{i} - \\widehat{j} -$5$\\widehat{k}$"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0009-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\overrightarrow{A}$ ও $\\overrightarrow{B}$ এর অন্তর্গত কোণ নির্ণয় কর।",
+     "modelAnswer": "$\\overrightarrow{A}$ ও $\\overrightarrow{B}$ ভেক্টরের মধ্যে অন্তর্ভুক্ত কোণ $\\theta$ হলে,\n$\\therefore\\cos{\\theta\\ }$ =$\\frac{\\overrightarrow{A}.\\ \\overrightarrow{B}}{\\left| \\overrightarrow{A} \\right|\\left| \\overrightarrow{B} \\right|}$\n$\\therefore\\ \\overrightarrow{A}.\\overrightarrow{B} = \\left( 2\\widehat{i} + \\widehat{j} + \\widehat{k} \\right)\\ .\\left( \\widehat{i} - 2\\widehat{j} + \\widehat{k} \\right)$\n= 2−2+1 = 1\n$\\left| \\overrightarrow{A} \\right| = \\sqrt{{(2)}^{2} + {(1)}^{2} + {(1)}^{2}}$\n$= \\sqrt{(4 + 1 + 1)} = \\ \\sqrt{}6$\n$\\left| \\overrightarrow{B} \\right| = \\sqrt{{(1)}^{2} + {( - 2)}^{2} + {(1)}^{2}}$\n$= \\sqrt{(1 + 4 + 1)} = \\ \\sqrt{6}$\n$\\therefore\\cos{\\theta\\ } = \\ \\frac{1}{\\sqrt{6} \\times \\sqrt{6}}$\nবা,$\\cos{\\theta\\ } = \\frac{1}{6}$\nবা, $\\theta = \\ \\cos^{- 1}\\frac{1}{6}$\n$\\therefore\\overrightarrow{A}$ ও $\\overrightarrow{B}$ এর অন্তর্গত কোণ $\\cos^{- 1}\\frac{1}{6}$"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0009-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\overrightarrow{A}$ ও $\\overrightarrow{B}$ এর উভয়ের উপর লম্ব একটি একক ভেক্টর নির্ণয় কর।",
+     "modelAnswer": "$\\overrightarrow{A}$ ও $\\overrightarrow{B}$ এর উভয়ের উপর লম্ব একটি একক ভেক্টর\n$= \\pm \\frac{\\overrightarrow{A}\\  \\times \\ \\overrightarrow{B}}{\\left| \\overrightarrow{A}\\  \\times \\ \\overrightarrow{B} \\right|}$\n(ক) হতে প্রাপ্ত, $\\overrightarrow{A}$×$\\overrightarrow{B} = 3\\widehat{i} - \\widehat{j} -$5$\\widehat{k}$\n$\\therefore\\left| \\overrightarrow{A}\\  \\times \\ \\overrightarrow{B} \\right| = \\sqrt{{(3)}^{2} + {( - 1)}^{2} + {( - 5)}^{2}}$\n$= \\sqrt{(9 + 1 + 25)} = \\ \\sqrt{35}$\n$\\therefore\\overrightarrow{A}$ ও $\\overrightarrow{B}$ এর উভয়ের উপর লম্ব একটি একক ভেক্টর\n$= \\pm \\left( \\frac{3\\widehat{i} - \\widehat{j} - \\ 5\\widehat{k}}{\\sqrt{35}} \\right)$"
+    }
+   ],
+   "source": "সি. বো.’১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-cq-0010",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রে $\\overrightarrow{A}$ = $5\\widehat{i} -$3$\\widehat{j} +$2$\\widehat{k}$এবং$\\overrightarrow{B}$= 2$\\widehat{i} + \\widehat{j} +$2$\\widehat{k}$\nপরস্পর $\\theta$ কোণে ক্রিয়াশীল।",
+    "images": [
+     "data/media/hsc-hm1/ch02-image5.jpg"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-02-cq-0010-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\theta$ এর মান নির্ণয় কর।",
+     "modelAnswer": "(ক) এখানে, $\\overrightarrow{A}$ = $5\\widehat{i} -$3$\\widehat{j} +$2$\\widehat{k}$এবং$\\overrightarrow{B}$= 2$\\widehat{i} + \\widehat{j} +$2$\\widehat{k}$\nপরস্পর $\\theta$ কোণে ক্রিয়াশীল।\nআমরা জানি, $\\overrightarrow{A}\\ .\\ \\overrightarrow{B} = AB\\cos{\\theta\\ }$\nবা,$\\cos{\\theta\\ } = \\frac{\\overrightarrow{A}\\ .\\ \\overrightarrow{B}}{AB}$\nএখন, $\\overrightarrow{A}\\ .\\ \\overrightarrow{B} = \\left( 5\\widehat{i} - 3\\widehat{j} + 2\\widehat{k} \\right)\\left( 2\\widehat{i} + \\widehat{j} + 2\\widehat{k} \\right)$\n$= 5.2 + ( - 3).1 + 2.( - 2)$\n$= 10 - 3 - 4 = 3$\nA$= \\sqrt{{(5)}^{2} + {( - 3)}^{2} + {(2)}^{2}}$\n$= \\sqrt{(25 + 9 + 4)} = \\ \\sqrt{38}$\nB $= \\sqrt{{(2)}^{2} + {(1)}^{2} + {( - 2)}^{2}}$\n$= \\sqrt{(4 + 1 + 4)} = \\ \\sqrt{9} = 3$\n$\\therefore\\cos{\\theta\\ } = \\frac{3}{3\\sqrt{38}} = \\frac{1}{\\sqrt{38}}$\n$\\therefore\\theta = \\ \\cos^{- 1}\\left( \\frac{1}{\\sqrt{38}} \\right)$\nনির্ণেয় মান $\\theta = \\ \\cos^{- 1}\\left( \\frac{1}{\\sqrt{38}} \\right)$"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0010-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\overrightarrow{A}$ বরাবর $\\overrightarrow{B}$ এর উপাংশ নির্ণয় কর।",
+     "modelAnswer": "এখানে, $\\overrightarrow{A}$ = $5\\widehat{i} -$3$\\widehat{j} +$2$\\widehat{k}$এবং$\\overrightarrow{B}$= 2$\\widehat{i} + \\widehat{j} +$2$\\widehat{k}$\n$\\therefore\\overrightarrow{A}\\ .\\ \\overrightarrow{B} = \\left( 5\\widehat{i} - 3\\widehat{j} + 2\\widehat{k} \\right)\\left( 2\\widehat{i} + \\widehat{j} + 2\\widehat{k} \\right) = 3$\n[ক হতে প্রপ্ত]\nএবং $\\left| \\overrightarrow{A} \\right| = \\sqrt{{(5)}^{2} + {( - 3)}^{2} + {(2)}^{2}} = \\sqrt{38}$\n$\\overrightarrow{A}$ বরাবর $\\overrightarrow{B}$এর উপাংশ $= \\frac{\\overrightarrow{A}\\ .\\ \\overrightarrow{B}}{\\left| \\overrightarrow{A} \\right|}\\widehat{a} = \\ \\frac{3}{\\sqrt{38}}\\widehat{a}$\n$= \\ \\frac{3}{\\sqrt{38}}\\frac{\\overrightarrow{A}}{\\left| \\overrightarrow{A} \\right|} = \\frac{3}{\\sqrt{38}}\\ .\\ \\frac{5\\widehat{i} - 3\\widehat{j} + 2\\widehat{k}}{\\sqrt{38}}$\n$= \\frac{3}{38}\\left( 5\\widehat{i} - 3\\widehat{j} + 2\\widehat{k} \\right)$\nনির্ণেয় $\\overrightarrow{A}$ বরাবর $\\overrightarrow{B}$এর উপাংশ\n$= \\frac{3}{38}\\left( 5\\widehat{i} - 3\\widehat{j} + 2\\widehat{k} \\right)$"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0010-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\overrightarrow{A}$+$\\overrightarrow{B}$ও $\\overrightarrow{A} - \\overrightarrow{B}$পরস্পর লম্ব কি-না যাচাই কর।",
+     "modelAnswer": "এখানে, $\\overrightarrow{A}$ = $5\\widehat{i} -$3$\\widehat{j} +$2$\\widehat{k}$,$\\overrightarrow{B}$= 2$\\widehat{i} + \\widehat{j} +$2$\\widehat{k}$\n$\\therefore\\overrightarrow{A}$+$\\overrightarrow{B} = (5 + 2)\\widehat{i} +$ (−3$+$ 1)$\\widehat{j} +$($2 -$2)$\\widehat{k}$\n$=$ 7$\\widehat{i} - 2\\widehat{j} +$ 0.$\\widehat{k} = \\overrightarrow{R}$(ধরি)\n$\\overrightarrow{A} - \\overrightarrow{B} = (5 - 2)\\widehat{i} +$ (−3$-$ 1)$\\widehat{j} +$($2 +$2)$\\widehat{k}$\n$=$ 3$\\widehat{i} - 4\\widehat{j} +$ 4$\\widehat{k} = \\overrightarrow{Q}$ (ধরি)\nএখানে, $\\overrightarrow{R}$ ও $\\overrightarrow{Q}$ লম্বা হলে, $\\overrightarrow{R}$.$\\overrightarrow{Q} = 0$ হবে\n$\\overrightarrow{R}$.$\\overrightarrow{Q} = \\ \\left( 7\\widehat{i} - 2\\widehat{j} + \\ 0.\\widehat{k} \\right)\\ .\\left( 3\\widehat{i} - 4\\widehat{j} + \\ 4\\widehat{k} \\right)$\n$= 7.3 + ( - 2)( - 4) + 0.4$\n$= 21 + 8 + 0 = 29 \\neq 0$\nযেহেতু $\\overrightarrow{R}$.$\\overrightarrow{Q} \\neq 0$ অথাৎ $\\left( \\overrightarrow{A}\\  + \\ \\overrightarrow{B} \\right)$.$\\left( \\overrightarrow{A} - \\overrightarrow{B} \\right) \\neq 0$\nসুতরাং $\\overrightarrow{A}\\  + \\ \\overrightarrow{B}$ ও $\\overrightarrow{A} - \\overrightarrow{B}$ পরস্পর লম্ব নয়।"
+    }
+   ],
+   "source": "দি. বো.’১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-cq-0011",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A, B, C বিন্দু তিনটির স্থানাংঙ্ক যথাক্রমে (1,2,3), (−1,−1,8) ও (−4,4,6)",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-02-cq-0011-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কোন শর্তে $\\alpha\\widehat{i} + \\beta\\widehat{j} + \\gamma\\widehat{k}$ভেক্টরটি z অক্ষের লম্ব হবে তা নির্ণয় কর।",
+     "modelAnswer": "(ক) মনে করি, z অক্ষ বরাবর একক ভেক্টর $\\widehat{k}$\n$\\therefore\\alpha\\widehat{i} + \\beta\\widehat{j} + \\gamma\\widehat{k}$ভেক্টরটি z অক্ষের লম্ব হলে,\n$\\left( \\alpha\\widehat{i} + \\beta\\widehat{j} + \\gamma\\widehat{k} \\right)\\ .\\ \\left( 0.\\widehat{\\alpha} + 0.\\widehat{\\beta} + \\widehat{K} \\right) = 0$\nবা,$\\gamma = 0$\n$\\therefore\\gamma = 0$ হলে $\\alpha\\widehat{i} + \\beta\\widehat{j} + \\gamma\\widehat{k}$ভেক্টরটি z অক্ষের সাথে লম্ব হবে।"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0011-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ভেক্টরের সাহায্যে প্রমান কর যে, $\\mathrm{\\Delta}ABC$ সমবাহু।",
+     "modelAnswer": "এখানে, A বিন্দু স্থানাংঙ্ক (1,2,3), B A বিন্দু স্থানাংঙ্ক (−1,−1,8) ও C A বিন্দু স্থানাংঙ্ক (−4,4,6) এবং O মুলবিন্দু।\n$\\therefore\\overrightarrow{OA} = \\widehat{i} + 2\\widehat{j} +$3$\\widehat{k}$\n$\\overrightarrow{OB} = - \\widehat{i} - \\widehat{j} + 8\\widehat{k}$\n[[img:data/media/hsc-hm1/ch02-image6.jpg]]$\\overrightarrow{OC} = - 4\\widehat{i} + 4\\widehat{j} + 6\\widehat{k}$\n$\\mathrm{\\Delta}OAB$হতে ত্রিভুজ সুত্রানুসারে,\n$\\therefore\\overrightarrow{OB} = \\overrightarrow{OA} + \\overrightarrow{AB}$\n$\\overrightarrow{AB} = \\overrightarrow{OB} - \\overrightarrow{OA}$\n$= - \\widehat{i} - \\widehat{j} + 8\\widehat{k} - \\widehat{i} - 2\\widehat{j} -$3$\\widehat{k}$\n$= - 2\\widehat{i} - 3\\widehat{j} +$5$\\widehat{k}$\n$\\left| \\overrightarrow{AB} \\right| = \\sqrt{{( - 2)}^{2} + {( - 3)}^{2} + {(5)}^{2}}$\n$= \\sqrt{(4 + 9 + 25)} = \\ \\sqrt{38}$\nঅনুরুপভাবে, $\\mathrm{\\Delta}OBC$ ত্রিভুজ হতে,\n$\\overrightarrow{BC} = \\overrightarrow{OC} - \\overrightarrow{OB}$\n$= - 4\\widehat{i} + 4\\widehat{j} + 6\\widehat{k} + \\widehat{i} + \\widehat{j} -$8$\\widehat{k}$\n$= - 3\\widehat{i} + 5\\widehat{j} -$2$\\widehat{k}$\n$\\therefore\\left| \\overrightarrow{BC} \\right| = \\sqrt{{( - 3)}^{2} + 5^{2} + {( - 2)}^{2}}$\n$= \\sqrt{(9 + 25 + 4)} = \\ \\sqrt{38}$\nঅনুরুপভাবে, $\\mathrm{\\Delta}AOC$ ত্রিভুজ হতে,\n$= \\widehat{i} + 2\\widehat{j} + 3\\widehat{k} + 4\\widehat{i} - 4\\widehat{j} -$6$\\widehat{k}$\n$= 5\\widehat{i} - 2\\widehat{j} -$3$\\widehat{k}$\n$\\therefore\\left| \\overrightarrow{CA} \\right| = \\sqrt{5^{2} + {( - 2)}^{2} + {( - 3)}^{2}}$\n$= \\sqrt{(25 + 4 + 9)} = \\ \\sqrt{38}$\nযেহেতু, $\\left| \\overrightarrow{AB} \\right| = \\left| \\overrightarrow{BC} \\right| = \\left| \\overrightarrow{CA} \\right|$\n$\\therefore AB = BC = CA$\nসুতরাং $\\mathrm{\\Delta}ABC$ একটি সমবাহু ত্রিভুজ। (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0011-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\overrightarrow{AB}$ও$\\overrightarrow{AC}$এর উপর লম্ব একক ভেক্টর নির্ণয় কর।",
+     "modelAnswer": "খ হতে প্রাপ্ত,\n$\\overrightarrow{AB} = - 2\\widehat{i} - 3\\widehat{j} +$5$\\widehat{k}$\nএবং$\\overrightarrow{CA} = 5\\widehat{i} - 2\\widehat{j} -$3$\\widehat{k}$\nবা, $\\overrightarrow{AC} = \\  - 5\\widehat{i} + 2\\widehat{j} +$3$\\widehat{k}$\n$\\overrightarrow{AB} \\times \\overrightarrow{AC} = \\left( - 2\\widehat{i} - 3\\widehat{j} + 5\\widehat{k} \\right)\\left( - \\ 5\\widehat{i} + 2\\widehat{j} + 3\\widehat{k} \\right)$\n$= \\left| \\begin{matrix} \\widehat{i} & \\widehat{j} & \\widehat{k} \\\\ - 2 & - 3 & 5 \\\\ - 5 & 2 & 3 \\end{matrix} \\right|$\n$= \\widehat{i}$ ($- 9 - 10$) $- \\widehat{j}$ ($- 6 + 25$) $+ \\widehat{k}$ ($-$4$-$15)\n$= - 19\\widehat{i} - 19\\widehat{j} - 19\\widehat{k}$\n$\\therefore\\left| \\overrightarrow{AB} \\times \\overrightarrow{AC} \\right|$\n$= \\sqrt{{( - 19)}^{2} + {( - 19)}^{2} + {( - 19)}^{2}}$\n$= \\sqrt{1083} = \\ 19\\sqrt{3}$\n$\\overrightarrow{AB}$ ও $\\overrightarrow{AC}$এর উপর লম্ব একক ভেক্টর $= \\pm \\frac{\\overrightarrow{AB} \\times \\overrightarrow{AC}}{\\left| \\overrightarrow{AB} \\times \\overrightarrow{AC} \\right|}$\n$= \\pm \\left( \\frac{- 19\\widehat{i} - 19\\widehat{j} - 19\\widehat{k}}{19\\sqrt{3}} \\right)$\n$= \\pm \\left\\{ \\frac{19\\left( - \\widehat{i} - \\widehat{j} - \\widehat{k} \\right)}{19\\sqrt{3}} \\right\\}$\n$= \\pm \\frac{1}{\\sqrt{3}}\\left( - \\widehat{i} - \\widehat{j} - \\widehat{k} \\right)$\nসুতরাং $\\overrightarrow{AB}$ ও $\\overrightarrow{AC}$এর উপর লম্ব একক ভেক্টর\n$\\pm \\frac{1}{\\sqrt{3}}\\left( - \\widehat{i} - \\widehat{j} - \\widehat{k} \\right)$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-cq-0012",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\overrightarrow{A}$ = $3\\widehat{i} -$2$\\widehat{j} + \\widehat{k}$, $\\overrightarrow{B}$= $\\widehat{i} -$3$\\widehat{j} + 5\\widehat{k}$এবং\n$\\overrightarrow{C} = 2\\widehat{i} + \\widehat{j} - 4\\widehat{k}$তিনটি ভেক্টর।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-02-cq-0012-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$3\\overrightarrow{A} - 4\\overrightarrow{B} + 2\\overrightarrow{C}$ এর মান নির্ণয় কর।",
+     "modelAnswer": "(ক) দেওয়া আছে, $\\overrightarrow{A}$ = $3\\widehat{i} -$2$\\widehat{j} + \\widehat{k}$,\n$\\overrightarrow{B}$= $\\widehat{i} -$3$\\widehat{j} + 5\\widehat{k}$এবং$\\overrightarrow{C} = 2\\widehat{i} + \\widehat{j} - 4\\widehat{k}$\n$\\therefore 3\\overrightarrow{A} - 4\\overrightarrow{B} + 2\\overrightarrow{C}$\n${= 3\\left( 3\\widehat{i} - \\ 2\\widehat{j} + \\widehat{k},\\  \\right) - 4\\left( \\widehat{i} - \\ 3\\widehat{j} + \\ \\ 5\\widehat{k} \\right) + \\ \\ \\ \\ \\ 2\\left( 2\\widehat{i} + \\widehat{j} - 4\\widehat{k} \\right) }{= \\left( 9\\widehat{i} - \\ 6\\widehat{j} + \\ 3\\widehat{k},\\  \\right) - \\left( 4\\widehat{i} - \\ 12\\widehat{j} + 20\\widehat{k} \\right) + \\left( 4\\widehat{i} + 2\\widehat{j} - 8\\widehat{k} \\right)}$\n$= (9 - 4 + 4)\\widehat{i} + ( - 6 + 12 + 2)\\widehat{j} + \\ \\ \\ \\ \\ \\ (3 - 20 - 8)\\widehat{k}$\n$= 9\\widehat{i} + 8\\widehat{j} - 25\\widehat{k}$\nনির্ণেয় $3\\overrightarrow{A} - 4\\overrightarrow{B} + 2\\overrightarrow{C} = 9\\widehat{i} + 8\\widehat{j} - 25\\widehat{k}$"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0012-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, ভেক্টর তিনটি একটি সমকোণী ত্রিভুজ গঠন করে।",
+     "modelAnswer": "ধরি, $\\overrightarrow{A}$ = $3\\widehat{i} -$2$\\widehat{j} + \\widehat{k}$,\n$\\overrightarrow{B}$= $\\widehat{i} -$3$\\widehat{j} + 5\\widehat{k}$এবং$\\overrightarrow{C} = 2\\widehat{i} + \\widehat{j} - 4\\widehat{k}$\n$\\therefore\\left| \\overrightarrow{A} \\right| = \\sqrt{3^{2} + {( - 2)}^{2} + 1^{2}}$\n$= \\sqrt{9 + 4 + 1} = \\ \\sqrt{14}$\n$\\therefore A^{2} = 14$\n$\\left| \\overrightarrow{B} \\right| = \\sqrt{1^{2} + {( - 3)}^{2} + 5^{2}}$\n$= \\sqrt{1 + 9 + 25} = \\ \\sqrt{35}$\n$\\therefore B^{2} = 25$\n$\\left| \\overrightarrow{C} \\right| = \\sqrt{2^{2} + 1^{2} + {( - 4)}^{2}}$\n$= \\sqrt{4 + 1 + 16} = \\ \\sqrt{21}$\n$\\therefore C^{2} = 21$\nএখন, $A^{2} + C^{2} = 14 + 21 = 35 = B^{2}$\nযেহেতু, $A^{2} + C^{2} = B^{2}$\nসেহেতু ভেক্টর তিনটি একটি সমকোণী ত্রিভুজ গঠন করে।\n(দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0012-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\overrightarrow{A}$ ও $\\overrightarrow{B}$ এর সমতলে লম্ব একক ভেক্টর নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $\\overrightarrow{A}$ = $3\\widehat{i} -$2$\\widehat{j} + \\widehat{k}$\nএবং$\\overrightarrow{B}$= $\\widehat{i} -$3$\\widehat{j} + 5\\widehat{k}$\nএখন, $\\overrightarrow{A} \\times \\overrightarrow{B} = \\left| \\begin{matrix} \\widehat{i} & \\widehat{j} & \\widehat{k} \\\\ 3 & - 2 & 1 \\\\ 1 & - 3 & 5 \\end{matrix} \\right|$\n$= \\widehat{i}$ ($- 10 + 3$) $+ \\widehat{j}$ ($1 - 15$) $+ \\widehat{k}$ ($-$9$+$2)\n$= - 7\\widehat{i} - 14\\widehat{j} - 7\\widehat{k}$\n$\\left| \\overrightarrow{A} \\times \\overrightarrow{B} \\right| = \\left| - 7\\widehat{I}–14\\widehat{j}–7\\widehat{k} \\right|$\n$= \\sqrt{{( - 7)}^{2} + {( - 14)}^{2} + {( - 7)}^{2}}$\n$= \\sqrt{49 + 169 + 49}$\n$= \\ \\sqrt{294} = 7\\sqrt{6}$\n$\\overrightarrow{A}$ ও $\\overrightarrow{B}$ এর সমতলে লম্ব একক ভেক্টর $= \\pm \\frac{\\overrightarrow{A} \\times \\overrightarrow{B}}{\\left| \\overrightarrow{A} \\times \\overrightarrow{B} \\right|}$\n$= \\pm \\frac{1}{7\\sqrt{6}}\\left( - 7\\widehat{i} - 14\\widehat{j} - 7\\widehat{k} \\right)$\n$= \\pm \\frac{1}{7\\sqrt{6}}.7\\left( - \\widehat{i} - 2\\widehat{j} - \\widehat{k} \\right)$\n$= \\pm \\frac{1}{\\sqrt{6}}\\left( - \\widehat{i} - 2\\widehat{j} - \\widehat{k} \\right)$\nনির্ণেয় লম্ব একক ভেক্টও $\\pm \\frac{1}{\\sqrt{6}}\\left( - \\widehat{i} - 2\\widehat{j} - \\widehat{k} \\right)$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-cq-0013",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\overrightarrow{A}$ = $2\\widehat{i} +$3$\\widehat{j} +$ 4$\\widehat{k}$, $\\overrightarrow{B}$= 2$\\widehat{i} + \\widehat{j} + 2\\widehat{k}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-02-cq-0013-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\overrightarrow{A} \\times \\overrightarrow{B}$নির্ণয় কর।",
+     "modelAnswer": "(ক) দেওয়া আছে, $\\overrightarrow{A}$ = $2\\widehat{i} +$3$\\widehat{j} +$ 4$\\widehat{k}$\nএবং$\\overrightarrow{B}$= 2$\\widehat{i} + \\widehat{j} + 2\\widehat{k}$\n$\\therefore\\overrightarrow{A} \\times \\overrightarrow{B} = \\left| \\begin{matrix} \\widehat{i} & \\widehat{j} & \\widehat{k} \\\\ 2 & 3 & 4 \\\\ 2 & 1 & 2 \\end{matrix} \\right|$\n$\\  = \\widehat{i}$ ($6 - 4$) $- \\widehat{j}$ ($4 - 6$) $+ \\widehat{k}$ (2$-$6)\n$= 2\\widehat{i} + 2\\widehat{j} - 4\\widehat{k}$\nনির্ণেয় $\\overrightarrow{A} \\times \\overrightarrow{B} = 2\\widehat{i} + 2\\widehat{j} - 4\\widehat{k}$"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0013-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\overrightarrow{A}$+$\\overrightarrow{B}$ও $\\overrightarrow{A} - \\overrightarrow{B}$এর মধ্যবর্তী কোণ নির্ণয় কর।",
+     "modelAnswer": "এখানে,$\\overrightarrow{A}$ = $2\\widehat{i} +$3$\\widehat{j} +$ 4$\\widehat{k}$\nএবং$\\overrightarrow{B}$= 2$\\widehat{i} + \\widehat{j} + 2\\widehat{k}$\nমনেকরি, $\\overrightarrow{P}$ও $\\overrightarrow{Q}$এর মধ্যবর্তী কোণ $\\theta$\n$\\therefore\\cos\\theta = \\frac{\\overrightarrow{P}.\\ \\overrightarrow{Q}}{\\left| \\overrightarrow{P} \\right|\\left| \\overrightarrow{Q} \\right|}$\nএখন, $\\overrightarrow{P}.\\ \\overrightarrow{Q} = \\left( 4\\widehat{i} + 4\\widehat{j} + 6\\widehat{k} \\right).\\left( 0.\\widehat{i} + 2\\widehat{j} + 2\\widehat{k} \\right)$\n$= 4.0 + 4.2 + 6.2 = 8 + 12 = 20$\n$\\left| \\overrightarrow{P} \\right|\\  = \\sqrt{4^{2} + 4^{2} + 6^{2}}$\n$= \\sqrt{16 + 16 + 36} = \\sqrt{68}\\  = 2\\sqrt{17}$\n$\\left| \\overrightarrow{Q} \\right| = \\sqrt{0^{2} + 2^{2} + 2^{2}}$\n$= \\sqrt{0 + 4 + 4} = \\sqrt{8}\\  = 2\\sqrt{2}$\n$\\therefore\\cos\\theta = \\frac{20}{\\left( 2\\sqrt{17} \\right)\\left( 2\\sqrt{2} \\right)} = \\frac{5}{\\sqrt{34}}$\n$\\therefore\\theta = \\ \\cos^{- 1}\\left( \\frac{5}{\\sqrt{34}} \\right) = 30.964{^\\circ}$\nনির্ণেয় কোণ $30.964{^\\circ}$"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0013-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\overrightarrow{A}$ ও $\\overrightarrow{B}$ভেক্টদ্বয় কোন ত্রিুভুজের সন্নিহিতি বাহু হলে\nত্রিভুজটির ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $\\overrightarrow{A}$ = $2\\widehat{i} +$3$\\widehat{j} +$ 4$\\widehat{k}$\nএবং$\\overrightarrow{B}$= 2$\\widehat{i} + \\widehat{j} + 2\\widehat{k}$\nএখন, $\\overrightarrow{A} \\times \\overrightarrow{B} = \\left| \\begin{matrix} \\widehat{i} & \\widehat{j} & \\widehat{k} \\\\ 2 & 3 & 4 \\\\ 2 & 1 & 2 \\end{matrix} \\right|$\n$= \\widehat{i}$ ($6 - 4$) $- \\widehat{j}$ ($4 - 6$) $+ \\widehat{k}$ (2$-$6)\n$= 2\\widehat{i} + 2\\widehat{j} - 4\\widehat{k}$\n$\\left| \\overrightarrow{A} \\times \\overrightarrow{B} \\right| = \\sqrt{2^{2} + 4^{2} + {( - 4)}^{2}}$\n$= \\sqrt{4 + 16 + 16} = \\sqrt{36} = \\sqrt{6}$\n$\\overrightarrow{A}$ ও $\\overrightarrow{B}$ভেক্টদ্বয় কোন ত্রিুভুজের বাহু হলে ঐ ত্রিভুজটির ক্ষেত্রফল $= \\frac{1}{2}\\left| \\overrightarrow{A} \\times \\overrightarrow{B} \\right|$ বর্গ একক\n$= \\frac{1}{2}$× 6 বর্গ একক\n$=$3 বর্গ একক\nনির্ণেয় ত্রিভুজটির ক্ষেত্রফল 3 বর্গ একক"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-cq-0014",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\overrightarrow{A}$ = $2\\widehat{i} - \\widehat{j} +$ 3$\\widehat{k}$এবং$\\overrightarrow{B}$= 3$\\widehat{i} -$2$\\widehat{j} + \\widehat{k}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-02-cq-0014-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\left| \\overrightarrow{AB} \\right|$ নির্ণয় কর।",
+     "modelAnswer": "(ক) দেওয়া আছে,$\\overrightarrow{A}$ = $2\\widehat{i} - \\widehat{j} +$ 3$\\widehat{k}$\nএবং$\\overrightarrow{B}$= 3$\\widehat{i} -$2$\\widehat{j} + \\widehat{k}$\n$\\overrightarrow{AB} = (3 - 2)\\widehat{i} +$ (−2$+$ 1)$\\widehat{j} +$($1 -$3)$\\widehat{k}$\n$= \\sqrt{1^{2} + {( - 1)}^{2} + {( - 2)}^{2}}$\n$= \\sqrt{1 + 1 + 4} = \\ \\sqrt{6}$\nনির্ণেয় $\\overrightarrow{AB} = \\ \\sqrt{6}$"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0014-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\overrightarrow{A}$ বরাবর $\\overrightarrow{B}$ এর উপাংশ নির্ণয় কর।",
+     "modelAnswer": "এখানে, $\\overrightarrow{A}$ = $2\\widehat{i} - \\widehat{j} +$ 3$\\widehat{k}$\nএবং$\\overrightarrow{B}$= 3$\\widehat{i} -$2$\\widehat{j} + \\widehat{k}$\n$\\overrightarrow{A}$ বরাবর $\\overrightarrow{B}$ এর উপাংশ$= \\frac{\\left( \\overrightarrow{A}.\\overrightarrow{B} \\right)}{\\left| \\overrightarrow{A} \\right|}\\widehat{a}$\nএখন, $\\overrightarrow{A}.\\overrightarrow{B} = \\left( 2\\widehat{i} - \\widehat{j} + \\ 3\\widehat{k} \\right)\\ .\\left( 3\\widehat{i} - \\ 2\\widehat{j} + \\widehat{k} \\right)$\n$= 2.3 + ( - 1)( - 2) + 3.1$\n$= 6 + 2 + 3 = 11$\n$\\left| \\overrightarrow{A} \\right| = \\sqrt{2^{2} + {( - 1)}^{2} + 3^{2}}$\n$= \\sqrt{4 + 1 + 9} = \\ \\sqrt{14}$\n$\\therefore\\overrightarrow{A}$ বরাবর $\\overrightarrow{B}$ এর উপাংশ $= \\frac{11}{\\sqrt{14}}\\widehat{a} = \\frac{11}{\\sqrt{14}}\\ .\\ \\frac{\\overrightarrow{A}}{\\left| \\overrightarrow{A} \\right|}$\n$= \\frac{11}{\\sqrt{14}}\\ .\\ \\frac{\\left( 2\\widehat{i} - \\widehat{j} + \\ 3\\widehat{k} \\right)}{\\sqrt{14}}$\n$= \\frac{11}{14}\\left( 2\\widehat{i} - \\widehat{j} + \\ 3\\widehat{k} \\right)$\nনির্ণেয় উপাংশ $\\frac{11}{14}\\left( 2\\widehat{i} - \\widehat{j} + \\ 3\\widehat{k} \\right)$"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0014-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\overrightarrow{A},\\overrightarrow{B}$ এবং $\\overrightarrow{A} \\times \\overrightarrow{B}$এবই সমতলে অবস্ি্থত কি-না যাচাই কর।",
+     "modelAnswer": "এখানে, $\\overrightarrow{A}$ = $2\\widehat{i} - \\widehat{j} +$ 3$\\widehat{k}$\nএবং$\\overrightarrow{B}$= 3$\\widehat{i} -$2$\\widehat{j} + \\widehat{k}$\n$\\therefore\\overrightarrow{A} \\times \\overrightarrow{B} = \\left| \\begin{matrix} \\widehat{i} & \\widehat{j} & \\widehat{k} \\\\ 2 & 3 & 4 \\\\ 2 & 1 & 2 \\end{matrix} \\right|$\n$= \\widehat{i}$ ($- 1 + 6$) $- \\widehat{j}$ ($2 - 9$) $+ \\widehat{k}$ ($-$4$+$3)\n$= 5\\widehat{i} + 7\\widehat{j} - \\widehat{k}$\nএখানে,$\\left( \\overrightarrow{A} \\times \\overrightarrow{B} \\right)\\ .\\left( \\overrightarrow{A} \\times \\overrightarrow{B} \\right)$\n$= \\left( 5\\widehat{i} + 7\\widehat{j} - \\widehat{k} \\right)\\left( 5\\widehat{i} + 7\\widehat{j} - \\widehat{k} \\right)$\n$= 5.5 + 7.7 + ( - 1)( - 1)$\n$= 25 + 49 + 1 = 75$\nযেহেতু $\\left( \\overrightarrow{A} \\times \\overrightarrow{B} \\right)\\ .\\left( \\overrightarrow{A} \\times \\overrightarrow{B} \\right) \\neq 0$\nসুতরাং $\\overrightarrow{A},\\overrightarrow{B}$ এবং $\\overrightarrow{A} \\times \\overrightarrow{B}$ এবই সমতলে অবস্ি্থত নয়।"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-cq-0015",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\overrightarrow{A}$ = $\\widehat{i} -$2$\\widehat{j} +$ 2$\\widehat{k}$এবং$\\overrightarrow{B}$= 6$\\widehat{i} -$3$\\widehat{j} +$2$\\widehat{k}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-02-cq-0015-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\left| \\overrightarrow{A} \\right|$ ও $\\overrightarrow{A}\\ .\\overrightarrow{B}$ এর মান নির্ণয় কর।",
+     "modelAnswer": "(ক) দেওয়া আছে, $\\overrightarrow{A}$ = $\\widehat{i} -$2$\\widehat{j} +$ 2$\\widehat{k}$\nএবং$\\overrightarrow{B}$= 6$\\widehat{i} -$3$\\widehat{j} +$2$\\widehat{k}$\n$\\therefore\\left| \\overrightarrow{A} \\right| = \\sqrt{1^{2} + {( - 2)}^{2} + 2^{2}}$\n$= \\sqrt{1 + 4 + 4} = \\ \\sqrt{9} = 3$\nএবং $\\overrightarrow{A}$ . $\\overrightarrow{B} = \\left( \\widehat{i} - 2\\ \\widehat{j} + 2\\widehat{k} \\right).\\left( 6\\widehat{i} - 3\\widehat{j} + 2\\widehat{k} \\right)$\n$= 1.6 + ( - 2)( - 3) + 2.2$\n$= 6 + 6 + 4 = 16$\n$\\therefore\\left| \\overrightarrow{A} \\right| = 3,\\ \\ \\overrightarrow{A}$ . $\\overrightarrow{B} = 16$"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0015-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\overrightarrow{A}$ ভেক্টরটি অক্ষত্রয়ের সাথে যে কোণ উৎপন্ন করে তা\nনির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, $\\overrightarrow{A}$ = $\\widehat{i} -$2$\\widehat{j} -$ 2$\\widehat{k}$\n$\\therefore\\left| \\overrightarrow{A} \\right| = \\sqrt{1^{2} + {( - 2)}^{2} + 2^{2}}$\n$= \\sqrt{1 + 4 + 4} = \\ \\sqrt{9} = 3$\nমনেকরি, $\\overrightarrow{A}$ ভেক্টরটি x, y ও z অক্ষের সাথে যথাক্রমে,\n$\\theta_{1},\\theta_{2\\ }$ও $\\theta_{3}$কোণ উৎপন্ন করে।\nতাহলে, $\\cos{\\theta_{1} =}\\frac{\\overrightarrow{A}\\ .\\ \\ \\widehat{i}}{\\left| \\overrightarrow{A} \\right|\\left| \\widehat{i} \\right|}$\nবা, $\\cos{\\theta_{1} =}\\frac{\\widehat{i} - 2\\ \\widehat{j} - \\ 2\\widehat{k}\\ .\\ \\ \\widehat{i}}{3\\sqrt{1^{2}}}$\nবা, $\\cos{\\theta_{1} =}\\frac{1}{3.1}$\nবা, $\\cos{\\theta_{1} =}\\frac{1}{3}$\n$\\therefore\\theta_{1} = \\ \\cos^{- 1}\\left( \\frac{1}{3} \\right)$\n$\\cos{\\theta_{2\\ } =}\\frac{\\overrightarrow{A}\\ .\\ \\ \\widehat{j}}{\\left| \\overrightarrow{A} \\right|\\left| \\widehat{j} \\right|}$\nবা, $\\cos{\\theta_{2\\ } =}\\frac{\\left( \\widehat{i} - 2\\ \\widehat{j} - \\ 2\\widehat{k} \\right).\\ \\ \\widehat{j}}{3\\sqrt{1^{2}}}$\nবা, $\\cos{\\theta_{2\\ } =}\\frac{- 2}{3\\sqrt{1^{2}}}$\nবা, $\\cos{\\theta_{2\\ } =}\\frac{- 2}{3}$\n$\\therefore\\theta_{2\\ } = \\ \\cos^{- 1}\\left( \\frac{- 2}{3} \\right)$\nএবং $\\cos{\\theta_{3} =}\\frac{\\overrightarrow{A}\\ .\\ \\ \\widehat{k}}{\\left| \\overrightarrow{A} \\right|\\left| \\widehat{k} \\right|}$\nবা,$\\cos{\\theta_{3} =}\\frac{\\left( \\widehat{i} - 2\\ \\widehat{j} - \\ 2\\widehat{k} \\right)\\ .\\ \\ \\widehat{k}}{3\\sqrt{1^{2}}} = \\frac{- 2}{3\\sqrt{1^{2}}} = \\frac{- 2}{3}$\n$\\therefore\\theta_{2\\ } = \\ \\cos^{- 1}\\left( \\frac{- 2}{3} \\right)$\nনির্ণেয় কোণ $\\cos^{- 1}\\left( \\frac{1}{3} \\right),\\ \\cos^{- 1}\\left( \\frac{- 2}{3} \\right),\\cos^{- 1}\\left( \\frac{- 2}{3} \\right)$"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0015-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\overrightarrow{A}$ বরাবর $\\overrightarrow{B}$ এর উপাংশ অভিক্ষেপের সাংখ্যিক মান\nসমান– প্রমান কর।",
+     "modelAnswer": "দেওয়া আছে, $\\overrightarrow{A}$ = $\\widehat{i} -$2$\\widehat{j} +$ 2$\\widehat{k}$\nএবং$\\overrightarrow{B}$= 6$\\widehat{i} -$3$\\widehat{j} +$2$\\widehat{k}$\nখ– হতে প্রাপ্ত, $\\left| \\overrightarrow{A} \\right| = 3$\nএখন, $\\overrightarrow{A}$ . $\\overrightarrow{B} = \\left( \\widehat{i} - 2\\ \\widehat{j} + 2\\widehat{k} \\right).\\left( 6\\widehat{i} - 3\\widehat{j} + 2\\widehat{k} \\right)$\n$= 1.6 + ( - 2)( - 3) + 2.2$\n$= 6 + 6 + 4 = 16$\n$\\overrightarrow{A}$ বরাবর $\\overrightarrow{B}$ এর উপাংশ $= \\frac{\\overrightarrow{A}\\ .\\ \\overrightarrow{B}}{\\left| \\mathbf{A} \\right|}.\\ \\widehat{A}$\n$= \\frac{16}{3^{2}}\\left( \\widehat{i} - 2\\ \\widehat{j} + \\ 2\\widehat{k} \\right)$\n$= \\frac{16}{9}(\\widehat{I} -$2$\\widehat{j} +$ 2$\\widehat{k})$\n$= \\frac{16}{9}\\widehat{i} - \\frac{32}{9}\\widehat{j} + \\frac{32}{9}\\widehat{k}$\n$\\overrightarrow{A}$ বরাবর $\\overrightarrow{B}$ এর লম্ব অভিক্ষেপ $= \\frac{\\overrightarrow{A}\\ .\\ \\overrightarrow{B}}{\\left| \\mathbf{A} \\right|} = \\frac{16}{3}$\nএখন, $\\overrightarrow{A}$ বরাবর $\\overrightarrow{B}$ এর উপাংশ এর মান\n$= \\left| \\frac{16}{9}\\widehat{i} - \\frac{32}{9}\\widehat{j} + \\frac{32}{9}\\widehat{k} \\right|$\n$= \\sqrt{\\frac{16}{9}^{2} + \\frac{- 32}{9}^{2} + \\frac{32}{9}^{2}}$\n$= \\frac{1}{9}\\sqrt{16^{2} + {( - 32)}^{2} + 32^{2}}$\n$= \\frac{1}{9}\\sqrt{256 + 1024 + 1024}$\n$= \\frac{1}{9}\\sqrt{2304}$\n$= \\frac{1}{9} \\times 48 = \\frac{16}{3}$\n$= \\overrightarrow{A}$ বরাবর $\\overrightarrow{B}$ এর উপাংশ অভিক্ষেপের সাংখ্যিক মান।\n(প্রমাণিত)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-cq-0016",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রে OABC একটি সামান্তরিক।",
+    "images": [
+     "data/media/hsc-hm1/ch02-image7.jpg"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-02-cq-0016-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\left| \\overrightarrow{AB} \\right|$ নির্ণয় কর।",
+     "modelAnswer": "(ক) এখানে,\n$\\overrightarrow{OA} = 2\\widehat{i} + \\widehat{j} - \\widehat{k}$;\n$\\overrightarrow{OB} = \\widehat{i} + \\widehat{j} - \\widehat{k}$\nAOB ত্রিভুজে,\n$\\overrightarrow{AB} = \\overrightarrow{OB} - \\ \\overrightarrow{OA}$\n[[img:data/media/hsc-hm1/ch02-image8.jpg]]$= \\left( \\widehat{i} + \\widehat{j} - \\widehat{k} \\right) - \\left( 2\\widehat{i} + \\widehat{j} - \\widehat{k} \\right)$\n$= \\widehat{i} + \\widehat{j} - \\widehat{k} - 2\\widehat{i} - \\widehat{j} + \\widehat{k}$\n$= - \\widehat{i}$\nনির্ণেয় $\\overrightarrow{AB} = - \\widehat{i}$"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0016-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\overrightarrow{OA}$ বরাবর $\\overrightarrow{OB}$ এর উপাংশ নির্ণয় কর।",
+     "modelAnswer": "এখানে,$\\overrightarrow{OA} = 2\\widehat{i} + \\widehat{j} - \\widehat{k}$এবং $\\overrightarrow{OB} = \\widehat{i} + \\widehat{j} - \\widehat{k}$\n[[img:data/media/hsc-hm1/ch02-image8.jpg]]\n$\\therefore\\overrightarrow{OA}\\ .\\ \\overrightarrow{OB} = \\left( 2\\widehat{i} + \\widehat{j} - \\widehat{k} \\right)\\ .\\ \\ \\left( \\widehat{i} + \\widehat{j} - \\widehat{k} \\right)$\n$= 2 + 1 + 1 = 4$\n$\\left| \\overrightarrow{OA} \\right| = \\sqrt{2^{2} + 1^{2} + {( - 1)}^{2}}$\n$= \\sqrt{4 + 1 + 1} = \\ \\sqrt{6}$\n$\\overrightarrow{OA}$ বরাবর $\\overrightarrow{OB}$ এর উপাংশ $= \\frac{\\overrightarrow{OA}\\ .\\ \\overrightarrow{OB}}{\\left| \\overrightarrow{OA} \\right|^{2}}\\ .\\ \\overrightarrow{OA}$\n$= \\frac{4}{\\left( \\sqrt{6} \\right)^{2}}\\ .\\left( 2\\widehat{i} + \\widehat{j} - \\widehat{k} \\right)$\n$= \\frac{4}{6}.\\left( 2\\widehat{I} + \\widehat{j}–\\widehat{k} \\right)$\n$\\ \\ \\ \\  = \\frac{2}{3}.\\left( 2\\widehat{i} + \\widehat{j} - \\widehat{k} \\right)$\nনির্ণেয়উপাংশ $\\frac{2}{3}.\\left( 2\\widehat{i} + \\widehat{j} - \\widehat{k} \\right)$"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0016-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\mathrm{\\Delta}OAC$ এর ক্ষেত্রফল নির্ণয় কর।",
+     "modelAnswer": "এখানে,$\\overrightarrow{OA} = 2\\widehat{i} + \\widehat{j} - \\widehat{k}$\n[[img:data/media/hsc-hm1/ch02-image9.jpg]]এবং $\\overrightarrow{OB} = \\widehat{i} + \\widehat{j} - \\widehat{k}$\nএখন, $\\overrightarrow{OA}$× $\\overrightarrow{AC} = \\left| \\begin{matrix} \\widehat{i} & \\widehat{j} & \\widehat{k} \\\\ 2 & 1 & - 1 \\\\ 1 & 1 & - 1 \\end{matrix} \\right|$\n$= \\widehat{i}$ ($- 1 + 1$) $+ \\widehat{j}$ ($- 1 + 2$) $+ \\widehat{k}$ (2$-$1)\n$= \\widehat{j} + \\widehat{k}$\n$\\left| \\overrightarrow{OA}\\  \\times \\ \\overrightarrow{AC} \\right| = \\sqrt{1^{2} + 1^{2}}$\n$\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\  = \\sqrt{1 + 1} = \\sqrt{2}$\n$\\mathrm{\\Delta}OAC$ এর ক্ষেত্রফল $= \\frac{1}{2}\\left| \\overrightarrow{OA}\\  \\times \\ \\overrightarrow{AC} \\right|$ বর্গ একক\n$= \\frac{1}{2}\\sqrt{2}$ বর্গ একক\n$= \\frac{1}{\\sqrt{2}}$ বর্গ একক\nনির্ণেয় ক্ষেত্রফল $\\frac{1}{\\sqrt{2}}$ বর্গ একক"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-cq-0017",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\overrightarrow{A}$ = $\\widehat{i} + \\widehat{j} + \\widehat{k}$, $\\overrightarrow{B}$= 2$\\widehat{i} +$3$\\widehat{j} + 4\\widehat{k}$এবং\n$\\overrightarrow{C} = \\lambda\\widehat{i} + 3\\widehat{j} + 5\\widehat{k}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-02-cq-0017-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\left| \\overrightarrow{A}\\  + \\ \\overrightarrow{B} \\right|$ এর মান নির্ণয় কর।",
+     "modelAnswer": "(ক) দেওয়া আছে, $\\overrightarrow{A}$ = $\\widehat{i} + \\widehat{j} + \\widehat{k}$\nএবং$\\overrightarrow{B}$= 2$\\widehat{i} +$3$\\widehat{j} + 4\\widehat{k}$\n$\\overrightarrow{A}\\  + \\ \\overrightarrow{B} = \\widehat{i} + \\widehat{j} + \\widehat{k} + 2\\widehat{i} + \\ 3\\widehat{j} + 4\\widehat{k}$\n$= 3\\widehat{i} +$4$\\widehat{j} + 5\\widehat{k}$\n$\\left| \\overrightarrow{A}\\  + \\ \\overrightarrow{B} \\right| = \\sqrt{3^{2} + 4^{2} + 5^{2}}$\n$= \\sqrt{9 + 16 + 25} = \\ \\sqrt{50}\\  = \\ 5\\sqrt{2}$\nনির্ণেয় মান :$\\ 5\\sqrt{2}$"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0017-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\overrightarrow{B}\\ .\\ \\left( \\overrightarrow{C} \\times \\overrightarrow{A} \\right) = 0$ হলে $\\lambda$ এর মান নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে,$\\overrightarrow{A}$ = $\\widehat{i} + \\widehat{j} + \\widehat{k}$, $\\overrightarrow{B}$= 2$\\widehat{i} +$3$\\widehat{j} + 4\\widehat{k}$এবং$\\overrightarrow{C} = \\lambda\\widehat{i} + 3\\widehat{j} + 5\\widehat{k}$\nএখন, $\\overrightarrow{C} \\times \\overrightarrow{A} = \\left| \\begin{matrix} \\widehat{i} & \\widehat{j} & \\widehat{k} \\\\ \\lambda & 3 & 5 \\\\ 1 & 1 & 1 \\end{matrix} \\right|$\n$= \\widehat{i}$ ($3 - 5$) $+ \\widehat{j}$ ($5 - \\lambda$) $+ \\widehat{k}$ ($\\lambda -$3)\n$= - 2\\widehat{i} + (5 - \\lambda)\\widehat{j} + (\\lambda - 3)\\widehat{k}$\n$\\overrightarrow{B}.\\left( \\overrightarrow{C} \\times \\overrightarrow{A} \\right) = \\left( 2\\widehat{i} + \\ 3\\widehat{j} + 4\\widehat{k} \\right)\\ .\\left\\{ - 2\\widehat{i} + \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ (5 - \\lambda)\\widehat{j} + \\ (\\lambda - 3)\\widehat{k} \\right\\}$\n$= - 4 + 15 - 3\\lambda + 4\\lambda - 12$\n$= \\lambda - 1$\nএখানে, $\\overrightarrow{B}\\ .\\ \\left( \\overrightarrow{C} \\times \\overrightarrow{A} \\right) = 0$\nবা, $\\lambda - 1 = 0$\n$\\therefore\\lambda = 1$\nনির্ণেয় মান $1$"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0017-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\overrightarrow{A}$ ভেক্টরটি অক্ষত্রয়ের সাথে যে কোণ উৎপন্ন করে তা\nনির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে,$\\overrightarrow{A}$ = $\\widehat{i} + \\widehat{j} + \\widehat{k}$\n$\\therefore\\left| \\overrightarrow{A} \\right| = \\sqrt{1^{2} + 1^{2} + 1^{2}}$\n$= \\sqrt{1 + 1 + 1} = \\ \\sqrt{3}$\nমনেকরি, $\\overrightarrow{A}$ ভেক্টরটি x, y ও z অক্ষেত্রয়ের সাথে যথাক্রমে,\n$\\theta_{1},\\theta_{2\\ }$ও $\\theta_{3}$কোণ উৎপন্ন করে।\nতাহলে, $\\cos{\\theta_{1} =}\\frac{\\overrightarrow{A}\\ .\\ \\ \\widehat{i}}{\\left| \\overrightarrow{A} \\right|\\left| \\widehat{i} \\right|}$\nবা, $\\cos{\\theta_{1} =}\\frac{\\widehat{i} + \\widehat{j} + \\widehat{k}\\ .\\ \\ \\widehat{i}}{\\sqrt{3}\\sqrt{1^{2}}}$\nবা, $\\cos{\\theta_{1} =}\\frac{1}{\\sqrt{3}\\sqrt{1}}$\nবা, $\\cos{\\theta_{1} =}\\frac{1}{\\sqrt{3}}$\n$\\therefore\\theta_{1} = \\ \\cos^{- 1}\\left( \\frac{1}{\\sqrt{3}} \\right)$\n$\\cos{\\theta_{2\\ } =}\\frac{\\overrightarrow{A}\\ .\\ \\ \\widehat{j}}{\\left| \\overrightarrow{A} \\right|\\left| \\widehat{j} \\right|}$\nবা, $\\cos{\\theta_{2\\ } =}\\frac{\\left( \\widehat{i} + \\widehat{j} + \\widehat{k} \\right).\\ \\ \\widehat{j}}{\\sqrt{3}\\sqrt{1^{2}}}$\nবা, $\\cos{\\theta_{2\\ } =}\\frac{1}{\\sqrt{3}\\sqrt{1}}$\nবা, $\\cos{\\theta_{2\\ } =}\\frac{1}{\\sqrt{3}}$\n$\\therefore\\theta_{2\\ } = \\ \\cos^{- 1}\\left( \\frac{1}{\\sqrt{3}} \\right)$\nএবং $\\cos{\\theta_{3} =}\\frac{\\overrightarrow{A}\\ .\\ \\ \\widehat{k}}{\\left| \\overrightarrow{A} \\right|\\left| \\widehat{k} \\right|}$\nবা,$\\cos{\\theta_{3} =}\\frac{\\left( \\widehat{i} + \\widehat{j} + \\widehat{k} \\right)\\ .\\ \\ \\widehat{k}}{\\sqrt{3}\\sqrt{1^{2}}} = \\frac{1}{\\sqrt{3}\\sqrt{1}} = \\frac{1}{\\sqrt{3}}$\n$\\therefore\\theta_{2\\ } = \\ \\cos^{- 1}\\left( \\frac{1}{\\sqrt{3}} \\right)$\nনির্ণেয় কোণ $\\cos^{- 1}\\left( \\frac{1}{\\sqrt{3}} \\right),\\ \\cos^{- 1}\\left( \\frac{1}{\\sqrt{3}} \\right),\\cos^{- 1}\\left( \\frac{1}{\\sqrt{3}} \\right)$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-cq-0018",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\overrightarrow{A}$ = $\\widehat{i} +$ 2$\\widehat{j} -$ 3$\\widehat{k}$এবং$\\overrightarrow{B}$= 3$\\widehat{i} - \\widehat{j} +$2$\\widehat{k}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-02-cq-0018-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\overrightarrow{A} \\times \\overrightarrow{B}$ নির্ণয় কর।",
+     "modelAnswer": "(ক) দেওয়া আছে, $\\overrightarrow{A} = \\widehat{i} +$ 2$\\widehat{j} -$ 3$\\widehat{k}$\nএবং$\\overrightarrow{B} =$ 3$\\widehat{i} - \\widehat{j} +$2$\\widehat{k}$\n$\\therefore\\overrightarrow{A} \\times \\overrightarrow{B} = \\left| \\begin{matrix} \\widehat{i} & \\widehat{j} & \\widehat{k} \\\\ 2 & 3 & 4 \\\\ 2 & 1 & 2 \\end{matrix} \\right|$\n$= \\widehat{i}$ ($4 - 3$) $- \\widehat{j}$ ($2 + 9$) $+ \\widehat{k}$ ($-$1$-$6)\n$= \\widehat{i} - 11\\widehat{j} - 7\\widehat{k}$\nনির্ণেয় মান : $\\overrightarrow{A} \\times \\overrightarrow{B} = \\widehat{i} - 11\\widehat{j} - 7\\widehat{k}$"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0018-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $\\overrightarrow{A}$+$\\overrightarrow{B}$ও $\\overrightarrow{A} - \\overrightarrow{B}$ভেক্টর দুইটি পরস্পর\nলম্ব।",
+     "modelAnswer": "$\\overrightarrow{A}\\  + \\ \\overrightarrow{B} = \\left( \\widehat{i} + 2\\widehat{j} - 3\\widehat{k} \\right) + \\left( 3\\widehat{i} - \\widehat{j} + 2\\widehat{k} \\right)$\n$=$4$\\widehat{i} + \\widehat{j} - \\widehat{k}$\n$\\overrightarrow{A} - \\overrightarrow{B} = \\left( \\widehat{i} + 2\\widehat{j} - 3\\widehat{k} \\right) - \\left( 3\\widehat{i} - \\widehat{j} + 2\\widehat{k} \\right)$\n$= - 2\\widehat{i} +$ 3$\\widehat{j} -$ 5$\\widehat{k}$\nএখন, $\\left( \\overrightarrow{A}\\  + \\ \\overrightarrow{B} \\right)$ ও $\\left( \\overrightarrow{A} - \\overrightarrow{B} \\right)$ভেক্টরদ্বয়ের মধ্যবর্তী কোণ $\\theta$ হলে,\n$\\left( \\overrightarrow{A} + \\overrightarrow{B} \\right)$.$\\left( \\overrightarrow{A} - \\overrightarrow{B} \\right) = \\left| \\overrightarrow{A} + \\overrightarrow{B} \\right|.\\left| \\overrightarrow{A} - \\overrightarrow{B} \\right|\\cos\\theta$\nবা, $\\cos\\theta = \\frac{\\left( \\overrightarrow{A}\\  + \\ \\overrightarrow{B} \\right).\\left( \\overrightarrow{A} - \\overrightarrow{B} \\right)}{\\left| \\overrightarrow{A}\\  + \\ \\overrightarrow{B} \\right|.\\left| \\overrightarrow{A} - \\overrightarrow{B} \\right|}$\n$= \\frac{\\left( 4\\widehat{i} + \\widehat{j} - \\widehat{k} \\right).\\left( - 2\\widehat{i} + \\ 3\\widehat{j} - \\ 5\\widehat{k} \\right)}{\\sqrt{1^{2} + 1^{2} + 1^{2}}.\\sqrt{1^{2} + 1^{2} + 1^{2}}}$\n$= \\frac{- 8 + 3 + 5}{\\sqrt{18}.\\sqrt{35}} = \\frac{0}{\\sqrt{18}.\\sqrt{35}} = 0$\nবা, $\\theta = \\ \\cos^{- 1}0 = 90{^\\circ}$\nঅতএব, $\\overrightarrow{A}$+$\\overrightarrow{B}$ও $\\overrightarrow{A} - \\overrightarrow{B}$ভেক্টর দুইটি পরস্পর\nলম্ব।"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0018-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে,$\\overrightarrow{A}$ , $\\overrightarrow{A} - \\overrightarrow{B}$এবং $4\\widehat{i} +$ 2$\\widehat{j} -$ 2$\\widehat{k}$ভেক্টর\nতিনটি একটি সমকোণী ত্রিভুজ গঠন কর।",
+     "modelAnswer": "এখানে, $\\left| \\overrightarrow{A} \\right| = \\sqrt{1^{2} + 2^{2} + ( - 3)^{2}}$\n$= \\sqrt{14}$\nবা, $A^{2} = 14$\n$\\overrightarrow{A} - \\overrightarrow{B} = - 2\\widehat{i} +$ 3$\\widehat{j} -$ 5$\\widehat{k}$[(খ) হতে প্রাপ্ত]\n$\\therefore\\left| \\overrightarrow{A} - \\overrightarrow{B} \\right| = \\sqrt{{( - 2)}^{2} + 3^{2} + ( - 5)^{2}}$\n$= \\sqrt{4 + 9 + 25} = \\sqrt{38}$\nবা, $\\left( \\left| \\overrightarrow{A} - \\overrightarrow{B} \\right| \\right)^{2} = 38$\nধরি, $\\overrightarrow{C} = 4\\widehat{i} +$ 2$\\widehat{j} -$ 2$\\widehat{k}$\n$\\therefore\\left| \\overrightarrow{C} \\right| = \\sqrt{4^{2} + 2^{2} + ( - 2)^{2}}$\n$= \\sqrt{16 + 4 + 4} = \\sqrt{24}$\nবা, $C^{2} = 24$\nএখন, $A^{2} + C^{2} = 14 + 24 = 38$\n$\\therefore\\left( \\left| \\overrightarrow{A} - \\overrightarrow{B} \\right| \\right)^{2} = A^{2} + C^{2}$\nঅতএব, $\\overrightarrow{A}$ , $\\overrightarrow{A} - \\overrightarrow{B}$এবং $4\\widehat{i} +$ 2$\\widehat{j} -$ 2$\\widehat{k}$ভেক্টর\nএর একটি সমকোণী ত্রিভুজ গঠন করে।(দেখানো হলো)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-cq-0019",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "ABC ত্রিভুজের BC, CA, AB বাহুগুলির মধ্যবিন্দু যথাক্রমে D,E,F ।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-02-cq-0019-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\widehat{i} - \\widehat{j} + \\widehat{k}$, 2$\\widehat{i} +$2$\\widehat{j} - \\widehat{k}$,$\\lambda\\widehat{i} - \\widehat{j} + \\lambda\\widehat{k}$ভেক্টর\nতিনটি সমতলীয় হলে, $\\lambda$ এর মান নির্ণয় কর।",
+     "modelAnswer": "(ক) $\\widehat{i} - \\widehat{j} + \\widehat{k}$, 2$\\widehat{i} +$2$\\widehat{j} - \\widehat{k}$,$\\lambda\\widehat{i} - \\widehat{j} + \\lambda\\widehat{k}$ভেক্টর\nতিনটি সমতলীয় হলে,\nআমরা পাই,\n$\\left| \\begin{matrix} 1 & - 1 & 1 \\\\ 2 & 2 & - 1 \\\\ \\lambda & - 1 & \\lambda \\end{matrix} \\right| = 0$\nবা,1($2\\lambda - 1$) $+$1($2\\lambda + \\lambda$) $+$ 1 ($- 2 -$2$\\lambda$)$= 0$\nবা, 2$\\lambda - 1 + 3\\lambda - 2 - 2\\lambda = 0$\nবা, 3$\\lambda - 3 = 0$\nবা, 3$\\lambda = 3$\n$\\therefore\\lambda = 1$\nনির্ণেয় মান : $\\lambda = 1$"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0019-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমান কর যে, $\\overrightarrow{AD} + \\overrightarrow{BE} + \\overrightarrow{CF} = 0$ .",
+     "modelAnswer": "এখানে, ABC ত্রিভুজের BC, CA, AB বাহুগুলির মধ্যবিন্দু যথাক্রমে D,E ও F।\n$\\overrightarrow{AB} + \\overrightarrow{AC} = 2\\overrightarrow{AD}$ ...……. (1)\n[[img:data/media/hsc-hm1/ch02-image10.jpg]]$\\overrightarrow{BC} + \\overrightarrow{BA} = 2\\overrightarrow{BE}$ ………. (2)\n$\\overrightarrow{CB} + \\overrightarrow{CA} = 2\\overrightarrow{CF}$ ….……. (3)\nসমীকরণ (1), (2) ও (3) নং যোগ করে পাই,\n$\\overrightarrow{AB} + \\overrightarrow{AC} + \\overrightarrow{BC} + \\overrightarrow{BA} + \\overrightarrow{CB} + \\overrightarrow{CA} = \\ \\ 2(\\overrightarrow{AD}$+$\\overrightarrow{BE} + \\overrightarrow{CF})$\nবা,$\\overrightarrow{AB} + \\overrightarrow{BA} + \\overrightarrow{AC} + \\overrightarrow{CA} + \\overrightarrow{BC} + \\overrightarrow{CB} =$\n$2(\\overrightarrow{AD}$+$\\overrightarrow{BE} + \\overrightarrow{CF})$\nবা,$2(\\overrightarrow{AD}$+$\\overrightarrow{BE} + \\overrightarrow{CF}) = 0$\n$\\therefore\\overrightarrow{AD}$+$\\overrightarrow{BE} + \\overrightarrow{CF} = 0$. (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0019-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ভেক্টর পদ্বতিতে দেখাও যে, AD, BE ও CF সমবিন্দু।",
+     "modelAnswer": "মনে করি, ABC- এর শীর্ষবিন্দু A,\n[[img:data/media/hsc-hm1/ch02-image11.jpg]] B, C এর অবস্থান ভেক্টর যথাক্রমে a,\nb, c এবং D, E, F বিন্দু তিনটি\nযথাক্রমে BC, CA, AB মধ্যবিন্দু।\nএখন, D-এর অবস্থান ভেক্টর হবে, $\\frac{b + c}{2}$\nE-এর অবস্থান ভেক্টর হবে, $\\frac{c + a}{2}$\nF- এর অবস্থান ভেক্টর হবে, $\\frac{a + b}{2}$\nG বিন্দু AD মধ্যমাকে 2 : 1 অনুপাতে অন্তর্বিভক্ত করলে G- এর অবস্থান ভেক্টর $= \\frac{1(a) + 2\\left( \\frac{b + c}{2} \\right)}{1 + 3} = \\frac{a + b + c}{3}$\nঅনুরূপভাবে, দেখানো যায় যে, BE এবং CF মাধ্যমাকে\n2 : 1 অনুপাতে বিভক্তকারী বিন্দুদ্বয়ের অবস্থান ভেক্টর একই।\nঅথাৎ, $\\frac{a + b + c}{3}$\nসুতরাং AD, BE ও CF মধ্যমাত্রায়সমবিন্দু। (দেখানো হলো)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-cq-0020",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "মূলবিন্দু O এর সাপেক্ষে A ও B এর অবস্থান ভেক্টর যথাক্রমে $2\\widehat{i} - 3\\widehat{j} - \\widehat{k}$ও$\\widehat{i} + 4\\widehat{j} + 3\\widehat{k}$।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-02-cq-0020-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\left| \\overrightarrow{AB} \\right|$নির্ণয় কর।",
+     "modelAnswer": "(ক) এখানে, $\\overrightarrow{OA} = 2\\widehat{i} - 3\\widehat{j} - \\widehat{k}$\n[[img:data/media/hsc-hm1/ch02-image12.jpg]]$\\overrightarrow{OB} = \\widehat{i} + 4\\widehat{j} + 3\\widehat{k}$\n$\\overrightarrow{AB} = \\overrightarrow{OB} - \\overrightarrow{OA}$\n$= (1 - 2)\\widehat{i} +$ (4$+$ 3)$\\widehat{j} +$($3 -$1)$\\widehat{k}$\n$= - \\widehat{i} + 7\\widehat{j} + 4\\widehat{k}$\n$\\therefore\\left| \\overrightarrow{AB} \\right| = \\sqrt{{( - 1)}^{2} + 7^{2} + 4^{2}}$\n$= \\sqrt{1 + 49 + 16} = \\ \\sqrt{66}$\nনির্ণেয়$\\left| \\overrightarrow{AB} \\right| = \\ \\sqrt{66}$"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0020-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "A বিন্দুগামী এবং $\\overrightarrow{AB}$ ভেক্টরের সমান্তারাল সরলরেখা\nভেক্টর সমীকরণ নির্ণয় কর।",
+     "modelAnswer": "এখানে, $\\overrightarrow{OA} = 2\\widehat{i} - 3\\widehat{j} - \\widehat{k} = \\underline{a}$(ধরি)\n$\\overrightarrow{OB} = \\widehat{i} + 4\\widehat{j} + 3\\widehat{k}$\n$\\therefore\\overrightarrow{AB} = \\overrightarrow{OB} - \\overrightarrow{OA}$\n$= \\left( \\widehat{i} + 4\\widehat{j} + 3\\widehat{k} \\right) - \\left( 2\\widehat{i} - 3\\widehat{j} - \\widehat{k} \\right)$\n$= - \\widehat{i} + 7\\widehat{j} + 4\\widehat{k} = \\underline{b}$(ধরি)\nএখন, A বিন্দুগামী এবং $\\overrightarrow{AB}$ ভেক্টরের সমান্তারাল সরলরেখা ভেক্টর সমীকরণ, $\\underline{r} = \\underline{a} + \\underline{tb}$ , এখনে, t একটি\nপ্যারামিটার\n$= 2\\widehat{i} - 3\\widehat{j} - \\widehat{k} + t\\left( - \\widehat{i} + 7\\widehat{j} + 4\\widehat{k} \\right)$"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0020-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "OAB ত্রিভুজটির বৃহতম কোণ নির্ণয় কর।",
+     "modelAnswer": "এখানে, $\\overrightarrow{OA} = 2\\widehat{i} - 3\\widehat{j} - \\widehat{k}$\n$\\overrightarrow{OB} = \\widehat{i} + 4\\widehat{j} + 3\\widehat{k}$\n$\\overrightarrow{AB} = - \\widehat{i} + 7\\widehat{j} + 4\\widehat{k}$ [খ হতে]\n[[img:data/media/hsc-hm1/ch02-image13.jpg]]$\\therefore\\overrightarrow{AO} = - 2\\widehat{i} + 3\\widehat{j} + \\widehat{k}$\n$\\overrightarrow{BO} = - \\widehat{i} - 4\\widehat{j} - 3\\widehat{k}$\n$\\overrightarrow{BA} = \\widehat{i} - 7\\widehat{j} - 4\\widehat{k}$\n$\\therefore\\cos{\\angle AOB}\\  = \\frac{\\overrightarrow{OB}\\ .\\ \\ \\overrightarrow{OA}}{\\left| \\overrightarrow{OB} \\right|\\left| \\overrightarrow{OA} \\right|}$\nবা, $\\cos{\\angle AOB} = \\frac{\\left( \\widehat{i} + 4\\widehat{j} + 3\\widehat{k} \\right).\\left( 2\\widehat{i} - 3\\widehat{j} - \\widehat{k} \\right)}{\\sqrt{1^{2} + 4^{2} + 3^{2}}.\\sqrt{2^{2} + {( - 3)}^{2} + ( - 1)^{2}}}$\nবা, $\\cos{\\angle AOB} = \\frac{- 13}{\\sqrt{26}.\\sqrt{24}}$\n$\\therefore\\angle AOB = \\cos^{- 1}\\frac{- 13}{\\sqrt{364}}$\nআবার, $\\cos{\\angle OAB}\\  = \\frac{\\overrightarrow{AO}\\ .\\ \\overrightarrow{AB}}{\\left| \\overrightarrow{AO} \\right|\\left| \\overrightarrow{AB} \\right|}$\nবা, $\\cos{\\angle OAB} = \\frac{\\left( - 2\\widehat{i} + 3\\widehat{j} + \\widehat{k} \\right).\\left( - \\widehat{i} + 7\\widehat{j} + 4\\widehat{k} \\right)}{\\sqrt{{( - 2)}^{2} + 3^{2} + 1^{2}}.\\sqrt{{( - 1)}^{2} + 7^{2} + 4^{2}}}$\n$= \\frac{2 + 21 +}{\\sqrt{4 + 9 + 1}.\\sqrt{1 + 49 + 16}} = \\frac{27}{\\sqrt{14}.\\sqrt{66}}$\n$\\therefore\\angle OAB = \\cos^{- 1}\\frac{27}{\\sqrt{924}}$\nআবার, $\\cos{\\angle OBA}\\  = \\frac{\\overrightarrow{BO}\\ .\\ \\ \\overrightarrow{BA}}{\\left| \\overrightarrow{BO} \\right|\\left| \\overrightarrow{BA} \\right|}$\nবা,$\\cos{\\angle OBA =}\\frac{\\left( - \\widehat{i} - 4\\widehat{j} - 3\\widehat{k} \\right).\\left( \\widehat{i} - 7\\widehat{j} - 4\\widehat{k} \\right)}{\\sqrt{{( - 1)}^{2} + {( - 4)}^{2} + {( - 3)}^{2}}.\\sqrt{1^{2} + ({- 7)}^{2} + {( - 4)}^{2}}}$\n$= \\frac{- 1 + 28 + 12}{\\sqrt{1 + 16 + 9}.\\sqrt{1 + 49 + 16}} = \\frac{39}{\\sqrt{26}.\\sqrt{66}}$\nনির্ণেয় বৃহতম কোণ$\\angle OBA\\cos^{- 1}\\frac{39}{\\sqrt{1716}}$\nপ্রফেসর অখিল চন্দ্র বিশ্বাস, দেলোয়ার, ফারজানা, আনোয়ার, জামাল ও অসীম কুমার স্যারের বইয়ের সৃজনশীল প্রশ্ন ও সমাধান"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-cq-0021",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "মূলবিন্দু O এর সাপেক্ষে A ও B বিন্দুর অবস্থান ভেক্টর যথাক্রমে $\\overrightarrow{a}$= 2$\\widehat{i}$ -2$\\widehat{j}$+ $\\widehat{k}$, এবং $\\overrightarrow{b}$ = 6$\\widehat{i}$ -$2\\widehat{j}$+3$\\widehat{k}$,\n$\\overrightarrow{c}$ = λ$\\overrightarrow{a}$ ও $\\overrightarrow{d}$=$\\mu$ $\\overrightarrow{b}$ যেখানে λ এবং $\\mu$ ধ্রুবক ।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-02-cq-0021-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\overrightarrow{a}$ . $\\overrightarrow{b}$ এর মান নির্ণয় কর ।",
+     "modelAnswer": "ক. $\\overrightarrow{a}$ . $\\overrightarrow{b}$ = (2$\\widehat{i}$ -2$\\widehat{j}$+ $\\widehat{k}$). (6$\\widehat{i}$ -$2\\widehat{j}$+3$\\widehat{k}$)\n= 12 + 4 + 3 = 19\nঅতএব, $\\overrightarrow{a}$ . $\\overrightarrow{b}$ এর মান 19."
+    },
+    {
+     "id": "hsc-hm1-02-cq-0021-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\overrightarrow{c}$ এর মান পরমমান 12 একক এবং $\\overrightarrow{d}$ পরমমান 14 একক হলে λ এবং $\\mu$ এর মান নির্ণয় কর ।",
+     "modelAnswer": "$\\left| \\overrightarrow{a} \\right|$ = $\\sqrt{2^{2} + {( - 2)}^{2}{+ 1}^{2}}$=$\\sqrt{4 + 4 + 1}$= 3\n$\\left| \\overrightarrow{b} \\right|$ = $\\sqrt{6^{2} + {( - 2)}^{2}{+ 3}^{2}}$=$\\sqrt{36 + 4 + 9}$= $\\sqrt{49}$ = 7\nএখানে, $\\overrightarrow{c}$ = λ$\\overrightarrow{a}$ $\\overrightarrow{d}$ = $\\mu\\overrightarrow{b}$\nবা, 12 = λ x 3 14= $\\mu$ x 7\nবা, λ = $\\frac{12}{3}$ = 4 $\\mu$ = $\\frac{14}{7}$ = 2\nঅতএব, λ ও $\\mu$ এর মান যথাক্রমে 4 ও 2."
+    },
+    {
+     "id": "hsc-hm1-02-cq-0021-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\left| \\overrightarrow{d} - \\overrightarrow{c} \\right|$ নির্ণয় কর ।",
+     "modelAnswer": "$\\overrightarrow{d}$ = $\\mu\\overrightarrow{b}$ = 2(6$\\widehat{i}$ -$2\\widehat{j}$+3$\\widehat{k}$)= 12$\\widehat{i}$ -$4\\widehat{j}$+6$\\widehat{k}$\n$\\overrightarrow{c}$ = λ$\\overrightarrow{a}$ = 4(2$\\widehat{i}$ -2$\\widehat{j}$+ $\\widehat{k}$ ) = 8$\\widehat{i}$ -8$\\widehat{j}$+4$\\widehat{k}$\n$\\overrightarrow{d} - \\overrightarrow{c}$ = (12$\\widehat{i}$ -$4\\widehat{j}$+6$\\widehat{k}$) - (8$\\widehat{i}$ -8$\\widehat{j}$+4$\\widehat{k}$) = 4$\\widehat{i}$+4$\\widehat{j}$+2$\\widehat{k}$\n$\\left| \\overrightarrow{d} - \\overrightarrow{c} \\right|$ = $\\sqrt{4^{2} + 4^{2}{+ 2}^{2}}$=$\\sqrt{16 + 16 + 4}$= $\\sqrt{36}$ = 6."
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ৪",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-cq-0022",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A,B,C এবং D বিন্দুর অবস্থান ভেক্টর যথাক্রমে $3\\widehat{i}$ +2$\\widehat{k}$, 2$\\widehat{i}$ -$2\\widehat{j}$+5$\\widehat{k}$, 2$\\widehat{j}$+7$\\widehat{k}$এবং$- 2\\widehat{i} + 10\\widehat{j} + 7\\widehat{k}$.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-02-cq-0022-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\overrightarrow{AB}$ ও $\\overrightarrow{BC}$ নির্ণয় কর ।",
+     "modelAnswer": "ক. দেওয়া আছে, A বিন্দুর অবস্থান ভেক্টর $\\underline{a}$ = $3\\widehat{i}$ +2$\\widehat{k}$\nB বিন্দুর অবস্থান ভেক্টর $\\underline{b}$ = 2$\\widehat{i}$ -$2\\widehat{j}$+5$\\widehat{k}$\nC বিন্দুর অবস্থান ভেক্টর $\\underline{c}$ = $2\\widehat{j} + 7\\widehat{k}$\n∴ $\\overrightarrow{AB}$ = $\\underline{b}$ - $\\underline{a}$\n= (2$\\widehat{i}$ -$2\\widehat{j}$+5$\\widehat{k}$ ) - ($3\\widehat{i}$ +2$\\widehat{k}$) = -$\\widehat{i}$ -$2\\widehat{j}$+3$\\widehat{k}$\n$\\overrightarrow{BC}$ = $\\underline{c}$ - $\\underline{b}$\n= ($2\\widehat{j} + 7\\widehat{k}$)-(2$\\widehat{i}$ -$2\\widehat{j}$+5$\\widehat{k}$) = -2$\\widehat{i}$ +4$\\widehat{j}$+2$\\widehat{k}$"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0022-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $\\overrightarrow{BA}$ ও $\\overrightarrow{BC}$ পরস্পর লম্ব",
+     "modelAnswer": "$\\overrightarrow{BA}$ = $\\underline{a}$ - $\\underline{b}$\n= ($3\\widehat{i}$ +2$\\widehat{k}$)- (2$\\widehat{i}$ -$2\\widehat{j}$+5$\\widehat{k}$) = $\\widehat{i}$ +$2\\widehat{j}$-3$\\widehat{k}$\n$\\overrightarrow{BC}$ = -2$\\widehat{i}$ +4$\\widehat{j}$+2$\\widehat{k}$ [ ‘ক’ থেকে ]\nএখন, $\\overrightarrow{BA}$ ও $\\overrightarrow{BC}$ এর মধ্যবর্তী কোণ $\\theta$ হলে,\n$\\overrightarrow{BA}$ . $\\overrightarrow{BC}$= $\\left| \\overrightarrow{BA} \\right|$ . $\\left| \\overrightarrow{BC} \\right|$ cos $\\theta$\ncos$\\ \\theta$ = = $\\frac{\\overrightarrow{BA}\\ .\\ \\overrightarrow{BC}}{\\left| \\overrightarrow{BA} \\right|\\ .\\ \\left| \\overrightarrow{BC} \\right|}$\n= $\\frac{\\left( \\widehat{i}\\  + 2\\widehat{j} - 3\\widehat{k} \\right).( - 2\\widehat{i}\\  + 4\\widehat{j} + 2\\widehat{k})}{\\sqrt{1^{2} + 2^{2}{+ ( - 3)}^{2}}\\sqrt{{( - 2)}^{2} + {( - 2)}^{2}{+ 3}^{2}}}$\n= $\\frac{- 2 + 8 - 6}{\\sqrt{14\\ .\\ }\\sqrt{24}}$ = $\\frac{0}{\\sqrt{14\\ .\\ }\\sqrt{24}}$ = 0\n∴$\\theta$ = $\\cos^{- 1}0$\nবা, $\\theta$ = 90${^\\circ}$\nঅতএব, $\\overrightarrow{BA}$ ও $\\overrightarrow{BC}$ পরস্পর লম্ব"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0022-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমান কর যে, $\\overrightarrow{BC}$ ও $\\overrightarrow{AD}$ পরস্পর সমান্তরাল এবং $\\overrightarrow{BC}$ ও $\\overrightarrow{AD}$ এর দৈর্ঘ্যের অনুপাত বের কর ।",
+     "modelAnswer": "D বিন্দুর স্থানাঙ্ক $\\underline{d}$ = -2$\\widehat{i}$ +10$\\widehat{j}$+7$\\widehat{k}$\n∴ $\\overrightarrow{AD}$ = $\\underline{d}$ - $\\underline{a}$\n= (-2$\\widehat{i}$ +10$\\widehat{j}$+7$\\widehat{k}$) - ($3\\widehat{i}$ +2$\\widehat{k}$) = -5$\\widehat{i}$ +10$\\widehat{j}$+7$\\widehat{k}$\n∴ $\\left| \\overrightarrow{AD} \\right|$ = $\\sqrt{{( - 5)}^{2} + 10^{2}{+ 5}^{2}}$= $\\sqrt{150}$\n$\\overrightarrow{BC}$ = -2$\\widehat{i}$ +4$\\widehat{j}$+2$\\widehat{k}$\n∴$\\left| \\overrightarrow{BC} \\right|$ = $\\sqrt{24}$ [‘খ’ থেকে ]\nএখন, $\\overrightarrow{BC}$ ও $\\overrightarrow{AD}$ এর মধ্যবর্তী কোণ $\\theta$ হলে,\n$\\overrightarrow{BC}$ . $\\overrightarrow{AD}$= $\\left| \\overrightarrow{BC} \\right|$ . $\\left| \\overrightarrow{AD} \\right|$ cos $\\theta$\nবা, cos$\\ \\theta$ = $\\frac{\\overrightarrow{BC}\\ .\\ \\overrightarrow{AD}}{\\left| \\overrightarrow{BC} \\right|\\ .\\ \\left| \\overrightarrow{AD} \\right|}$\n= $\\frac{\\left( - 2\\widehat{i}\\  + 4\\widehat{j} + 2\\widehat{k} \\right).( - 5\\widehat{i}\\  + 10\\widehat{j} + 5\\widehat{k})}{\\sqrt{150}\\ \\sqrt{24}}$\n= $\\frac{10 + 40 + 10}{\\sqrt{150}\\ \\sqrt{24}}$ = $\\frac{60}{\\sqrt{150}\\ \\sqrt{24}}$ = 1\n∴$\\theta$ = $\\cos^{- 1}1$\nবা, $\\theta$ = 0${^\\circ}$\nঅতএব, $\\overrightarrow{BC}$ ও $\\overrightarrow{AD}$ পরস্পর সমান্তরাল ।\nএখন, $\\frac{\\overrightarrow{BC}\\ \\ }{\\ \\left| \\overrightarrow{AD} \\right|}$ = $\\frac{\\sqrt{24}\\ }{\\ \\sqrt{150}}$= $\\frac{\\sqrt{6\\ x\\ 4}\\ }{\\ \\sqrt{6\\ x\\ 25}}$ = $\\frac{\\sqrt{6\\ \\ }\\ x\\ 2}{\\ \\sqrt{6}x\\ 5}$ = $\\frac{\\ 2}{\\ \\ 5}$\n∴$\\left| \\overrightarrow{BC} \\right|$ : $\\left| \\overrightarrow{AD} \\right|$ = 2:5\n∴$\\overrightarrow{BC}$ ও $\\overrightarrow{AD}$ এর দৈর্ঘে্যর অনুপাত 2:5"
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ৫",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-cq-0023",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "মূলবিন্দু O এর সাপেক্ষে A,B,C এবং D এর অবস্থান ভেক্টর যথাক্রমে $\\widehat{i}$ +3$\\widehat{j}$ -$\\widehat{k}$, $3\\widehat{i}$ -$\\widehat{j}$+3$\\widehat{k}$, 4$\\widehat{i}$ +2$\\widehat{j}$+p$\\widehat{k}$এবং$- \\widehat{i}$ +q$\\widehat{k}$; যেখানে p এবং q ধ্রুবক ।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-02-cq-0023-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\overrightarrow{AB}$নির্ণয় কর ।",
+     "modelAnswer": "ক. এখানে, A বিন্দুর অবস্থান ভেক্টর $\\underline{a}$ = $\\widehat{i}$ +3$\\widehat{j}$ -$\\widehat{k}$\nB বিন্দুর অবস্থান ভেক্টর $\\underline{b}$ = $3\\widehat{i}$ -$\\widehat{j}$+3$\\widehat{k}$\n∴$\\overrightarrow{AB}$ = $\\underline{b}$ - $\\underline{a}$\n= ($3\\widehat{i}$ -$\\widehat{j}$+3$\\widehat{k}$) – ($\\widehat{i}$ +3$\\widehat{j}$ -$\\widehat{k})$ = $2\\widehat{i}$ -4$\\widehat{j}$+4$\\widehat{k}$"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0023-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\overrightarrow{AB}$ এর একক ভেক্টর নির্ণয় কর এবং ∠AOC = 90${^\\circ}$\nহলে,p এর মান নির্ণয় কর ।",
+     "modelAnswer": "$\\left| \\overrightarrow{AB} \\right|$ = $\\sqrt{2^{2} + {( - 4)}^{2}{+ 4}^{2}}$ = $\\sqrt{36}$ = 6\n∴$\\overrightarrow{AB}$ এর একক ভেক্টর = $\\frac{\\overrightarrow{AB}}{\\left| \\overrightarrow{AB} \\right|}$\n= $\\frac{1}{6}$ ($2\\widehat{i}$ -4$\\widehat{j}$+4$\\widehat{k}$) = $\\frac{1}{3}\\widehat{i}$ -$\\frac{2}{3}\\widehat{j}$+$\\frac{2}{3}\\widehat{k}$\nএখানে, $\\overrightarrow{OA}$= $\\widehat{i}$ +3$\\widehat{j}$ -$\\widehat{k}$, $\\overrightarrow{OC}$ = 4$\\widehat{i}$ +2$\\widehat{j}$+p$\\widehat{k}$\nএখন,cos ∠AOC = $\\overrightarrow{OA}$.$\\overrightarrow{OC}$\nবা,cos 90${^\\circ}$ = ($\\widehat{i}$ +3$\\widehat{j}$ -$\\widehat{k}$).(4$\\widehat{i}$ +2$\\widehat{j}$+p$\\widehat{k}$)\nবা,0 = 4 + 6 - p\n∴p = 10"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0023-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "AD এর দৈর্ঘ্য 7 একক হলে, q এর মান কত ?",
+     "modelAnswer": "এখানে, A বিন্দুর স্থানাঙ্ক (1,31-1)\nD বিন্দুর স্থানাঙ্ক (-1,0,q)\n∴AD এর দৈর্ঘ্য = $\\sqrt{{(1 + 1)}^{2} + {(3 - 0)}^{2}{+ ( - 1 - q)}^{2}}$\n= $\\sqrt{2^{2} + 3^{2}{+ (1 + q)}^{2}}$\n= $\\sqrt{4 + 9{+ 1 + 2q + q}^{2}}$\n= $\\sqrt{14 + {2q + q}^{2}}$\nপ্রশ্নমতে, $\\sqrt{14 + {2q + q}^{2}}$ = 7\nবা,14 + 2q + $q^{2}$ = 49\nবা,$q^{2}$ +2q – 35 = 0\nবা,$q^{2}$ + 7q - 5q - 35 = 0\nবা,q(q+7) – 5(q+7) = 0\nবা, (q+7) (q-5) = 0\n∴q + 7 = 0 অথবা, q – 5 = 0\nবা,q = -7 বা, q = 5\nঅতএব, q এর মান : -7 অথবা5."
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-cq-0024",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "মূলবিন্দু O এর সাপেক্ষে A এবং B এর অবস্থান ভেক্টর যথাক্রমে $\\widehat{i}$ +7$\\widehat{j}$+2$\\widehat{k}$ এবং $- 5\\widehat{i}$ +5$\\widehat{j}$+6$\\widehat{k}$.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-02-cq-0024-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\overrightarrow{AB}$ এর মান কত?",
+     "modelAnswer": "ক. O বিন্দুর সাপেক্ষে A এর অবস্থান ভেক্টর $\\overrightarrow{OA}$ = $\\widehat{i}$ +7$\\widehat{j}$+2$\\widehat{k}$\nএবং O বিন্দুর সাপেক্ষে B এর অবস্থান ভেক্টর $\\overrightarrow{OB}$ = $- 5\\widehat{i}$ +5$\\widehat{j}$+6$\\widehat{k}$\n∴$\\overrightarrow{AB}$ = $\\overrightarrow{OB} - \\ \\overrightarrow{OA}$\n= ($- 5\\widehat{i}$ +5$\\widehat{j}$+6$\\widehat{k}$ ) – ($\\widehat{i}$ +7$\\widehat{j}$+2$\\widehat{k}$ )\n= $- 6\\widehat{i}$ -2$\\widehat{j}$+ 4$\\widehat{k}$.\nনির্ণেয় এর মান : $- 6\\widehat{i}$ -2$\\widehat{j}$+ 4$\\widehat{k}$."
+    },
+    {
+     "id": "hsc-hm1-02-cq-0024-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "∠AOB এর মান নির্ণয় কর ।",
+     "modelAnswer": "cos ∠AOB = $\\frac{\\overrightarrow{OA\\ }.\\ \\ \\ \\overrightarrow{OB}}{\\left| \\overrightarrow{OA} \\right|\\left| \\overrightarrow{OB} \\right|}$\n= $\\frac{(\\widehat{i}\\  + 7\\ \\widehat{j}\\  + 2\\widehat{k}).\\ \\ \\ ( - 5\\widehat{i}\\  + 5\\ \\widehat{j}\\  + 6\\widehat{k}\\ )\\ }{\\sqrt{1^{2} + 7^{2}{+ 2}^{2}}\\ .\\ \\ \\ \\ \\sqrt{{( - 5)}^{2} + 5^{2}{+ 6}^{2}}}$\n= $\\frac{- 5 + 35 + 12}{\\sqrt{54}\\ \\ .\\ \\sqrt{86}}$ = $\\frac{42}{\\sqrt{54}\\ \\ .\\ \\sqrt{86}}$\n∴∠AOB =$\\cos^{- 1}\\frac{42}{\\sqrt{54}\\ \\ .\\ \\sqrt{86}}$ = 52${^\\circ}$(প্রায়)\nনির্ণেয় ∠AOB এর মান 52${^\\circ}$ (প্রায়)"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0024-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "C যেকোনো একটি বিন্দু যেখানে $\\overrightarrow{AB}$ = 2$\\overrightarrow{BC}$ হলে, $\\overrightarrow{OC}$ এর একক ভেক্টর নির্ণয় কর ।",
+     "modelAnswer": "$\\overrightarrow{AB}$ = 2$\\overrightarrow{BC}$\nবা,$- 6\\widehat{i}$ -2$\\widehat{j}$+ 4$\\widehat{k}$= 2$\\overrightarrow{BC}$\nবা,$\\overrightarrow{BC}$ = $- 3\\widehat{i}$ +$\\widehat{j}$+ 2$\\widehat{k}$\nবা,$\\overrightarrow{OC}$ - $\\overrightarrow{OB}$ = $- 3\\widehat{i}$ +$\\widehat{j}$+ 2$\\widehat{k}$\nবা,$\\overrightarrow{OC}$ = $\\overrightarrow{OB} - 3\\widehat{i}$ +$\\widehat{j}$+ 2$\\widehat{k}$\n= ($- 5\\widehat{i}$ +5$\\widehat{j}$+ 6$\\widehat{k}) - 3\\widehat{i}$ +$\\widehat{j}$+ 2$\\widehat{k}$\n= $- 8\\widehat{i}$ +4$\\widehat{j}$+ 8$\\widehat{k}$\n∴$\\left| \\overrightarrow{OC} \\right|$ =$\\sqrt{{( - 8)}^{2} + 4^{2}{+ 4}^{2}}$ = $\\sqrt{144}$ = 12\n∴$\\overrightarrow{OC}$এর একক ভেক্টর $\\frac{\\overrightarrow{OC}}{\\left| \\overrightarrow{OC} \\right|}$\n= $\\frac{8\\widehat{i}\\  + 4\\ \\widehat{j}\\  + \\ 8\\widehat{k}}{12}$ = $\\frac{2}{3}\\widehat{i}$ + $\\frac{1}{3}\\widehat{j}$+$\\frac{2}{3}\\widehat{k}$\nনির্ণেয় $\\overrightarrow{OC}$ এর একক ভেক্টর : $\\frac{2}{3}\\widehat{i}$ + $\\frac{1}{3}\\widehat{j}$+$\\frac{2}{3}\\widehat{k}$"
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ৮",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-cq-0025",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "মূলবিন্দু O এর সাপেক্ষে A এবং B এর অবস্থান ভেক্টর $\\overrightarrow{OA}$= $2\\widehat{i}$ +3$\\widehat{j}$- $\\widehat{k}$ এবং $\\overrightarrow{OB}$= $4\\widehat{i}$ -3$\\widehat{j}$+2$\\widehat{k}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-02-cq-0025-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\overrightarrow{AB}$এর একক ভেক্টর নির্ণয় কর ।",
+     "modelAnswer": "ক. $\\overrightarrow{OA}$= $2\\widehat{i}$ +3$\\widehat{j}$- $\\widehat{k}$এবং $\\overrightarrow{OB}$= $4\\widehat{i}$ -3$\\widehat{j}$+2$\\widehat{k}$\n∴$\\overrightarrow{AB}$ = $\\overrightarrow{OB} - \\ \\overrightarrow{OA}$\n= ($4\\widehat{i}$ -3$\\widehat{j}$+2$\\widehat{k}$ ) - ($2\\widehat{i}$ +3$\\widehat{j}$- $\\widehat{k}$ )\n= $4\\widehat{i}$ -3$\\widehat{j}$+2$\\widehat{k}$ - $2\\widehat{i}$ -3$\\widehat{j}$+ $\\widehat{k}$ = $2\\widehat{i}$ -6$\\widehat{j}$+3$\\widehat{k}$\n∴$\\left| \\overrightarrow{AB} \\right|$ =$\\sqrt{2^{2} + ( - 6){+ 3}^{2}}$\n= $\\sqrt{4 + 36 + 9}$ = $\\sqrt{49}$ = 7\n∴$\\overrightarrow{AB}$এর একক ভেক্টর $\\frac{\\overrightarrow{AB}}{\\left| \\overrightarrow{AB} \\right|}$\n= $\\frac{2\\widehat{i} - 6\\widehat{j}\\  + \\ 3\\widehat{k}}{7}$ = $\\frac{2}{7}\\widehat{i}$ - $\\frac{6}{7}\\widehat{j}$+$\\frac{3}{7}\\widehat{k}$"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0025-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "স্কেলার গুণন ব্যবহার করে AOB এর কৌণিক মান নির্ণয় কর ।",
+     "modelAnswer": "$\\overrightarrow{OA}$ .$\\overrightarrow{AB}$ = $\\left| \\overrightarrow{OA} \\right|\\left| \\overrightarrow{OB} \\right|$cos ∠AOB\nবা,cos ∠AOB = $\\frac{\\overrightarrow{OA}\\ .\\ \\overrightarrow{AB}}{\\left| \\overrightarrow{OA} \\right|\\left| \\overrightarrow{OB} \\right|}$\n= $\\frac{(2\\widehat{i}\\  + 3\\widehat{j} - \\widehat{k}).\\ \\ \\ (4\\widehat{i} - 3\\widehat{j} + 2\\widehat{k}\\ )\\ }{\\sqrt{2^{2} + 3^{2}{+ (( - 1)}^{2}}\\ .\\ \\ \\ \\ \\sqrt{4^{2} + {( - 3)}^{2}{+ 2}^{2}}}$ = $\\frac{8 - 9 - 2}{\\sqrt{14}\\ \\ .\\ \\sqrt{29}}$\n∴∠AOB = $\\cos^{- 1}\\frac{- 3}{\\sqrt{406}}$\n∴∠AOB = 98.56${^\\circ}$(প্রায় )\n∴ কৌণিক মান 180${^\\circ}$ - 98.56${^\\circ}$= 81.44${^\\circ}$(প্রায় )"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0025-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "C একটি বিন্দু যাতে $\\overrightarrow{OC}$= $6\\widehat{j}$+ p$\\widehat{k}$, যেখানে p ধ্রুবক । দেওয়া আছে, দৈর্ঘ্য AB এবং দৈর্ঘ্য AC পরস্পর সমান । p এর সম্ভাব্য মান নির্ণয় কর ।",
+     "modelAnswer": "AB এর দৈর্ঘ্য = $\\sqrt{{(4 - 2)}^{2} + {( - 3 - 3)}^{2}{+ (2 + 1)}^{2}}$একক\n= $\\sqrt{2^{2} + {( - 6)}^{2}{+ 3}^{2}}$ একক\n= $\\sqrt{49}$= 7একক\nAC এর দৈর্ঘ্য = $\\sqrt{{(2 - 0)}^{2} + {(3 - 6)}^{2}{+ ( - 1 - p)}^{2}}$\n= $\\sqrt{2^{2} + {( - 3)}^{2}{+ (1 + p)}^{2}}$\n= $\\sqrt{4 + 9 + 1 + 2p{+ p}^{2}}$\n=$\\sqrt{14 + 2p{+ p}^{2}}$\nপ্রশ্নমতে, $\\sqrt{14 + 2p{+ p}^{2}}$ = 7\nবা, 14 + 2p${+ p}^{2}$= 49\nবা, $p^{2}$ + 2p – 35 = 0\nবা, $p^{2}$ + 7p – 5p -35 = 0\nবা, $p^{2}$ p(p+7) – 5 (p + 7) = 0\nবা, (p+7) (p-5) = 0\n∴ p+7 = 0 অথবা, p - 5 = 0\nবা, p = -7 বা, p = 5\nঅতএব, pএর মান: 5অথবা -7"
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-cq-0026",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "মূলবিন্দু O সাপেক্ষে P এবং Q এর অবস্থান ভেক্টর যথাক্রমে $\\overrightarrow{OP}$= -$2\\widehat{i}$ +3$\\widehat{j}$+$\\widehat{k}$ এবং $\\overrightarrow{OQ}$= $2\\widehat{i}$ +$\\widehat{j}$+q$\\widehat{k}$\nযেখানে q ধ্রুবক ।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-02-cq-0026-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\overrightarrow{PQ}$= কত ?",
+     "modelAnswer": "ক. $\\overrightarrow{PQ}$ = $\\overrightarrow{OQ} - \\ \\overrightarrow{OP}$\n= 2$\\widehat{i}$ +$\\widehat{j}$+q$\\widehat{k}$- ($- 2\\widehat{i}$ +3$\\widehat{j}$+$\\widehat{k}$ )\n= 2$\\widehat{i}$ +$\\widehat{j}$+q$\\widehat{k}$+$2\\widehat{i}$ -3$\\widehat{j}$+ $\\widehat{k}$ = $4\\widehat{i}$ -2$\\widehat{j}$+(q-1)$\\widehat{k}$\n∴$\\overrightarrow{PQ}$ = $4\\widehat{i}$ - 2$\\widehat{j}$+(q-1)$\\widehat{k}$"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0026-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "স্কেলার গুণন ব্যবহার করে দেখাও যে,\ncos∠POQ = $\\frac{1}{7}$, যেখানে q = 3",
+     "modelAnswer": "q = 3 হলে,\nএখন, $\\overrightarrow{OP}$ .$\\overrightarrow{OQ}$ = $\\left| \\overrightarrow{OP} \\right|\\ .\\left| \\overrightarrow{OQ} \\right|$cos ∠POQ\nবা, cos ∠POQ = $\\frac{\\overrightarrow{OP}\\ .\\overrightarrow{OQ}}{\\left| \\overrightarrow{OP} \\right|\\ .\\left| \\overrightarrow{OQ} \\right|}$\n= $\\frac{\\left( - 2\\widehat{i}\\  + 3\\widehat{j} + \\widehat{k}\\ \\  \\right)\\ .\\ (2\\widehat{i}\\  + \\widehat{j} + q\\widehat{k}\\ )\\ }{\\sqrt{{( - 2)}^{2} + 3^{2}{+ 1}^{2}}\\ .\\ \\ \\ \\ \\sqrt{2^{2} + 1^{2}{+ 3}^{2}}}$\n= $\\frac{- \\ 4\\  + 3 + 3}{\\sqrt{14}\\ \\ .\\ \\sqrt{14}}$ = $\\frac{2}{14}$ = $\\frac{1}{7}$\nএতএব, cos ∠POQ = $\\frac{1}{7}$ (দেখানো হলো )"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0026-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\overrightarrow{PQ}$ এর দৈর্ঘ্য 6 একক হলে, q এর মান নির্ণয় কর ।",
+     "modelAnswer": "PQ এর দৈর্ঘ্য = $\\sqrt{{( - 2 - 2)}^{2} + {(3 - 1)}^{2}{+ (1 - q)}^{2}}$\n= $\\sqrt{{( - 4)}^{2} + 2^{2}{+ (1 - q)}^{2}}$\n= $\\sqrt{16 + 4 + 1 - 2q{+ q}^{2}}$\n=$\\sqrt{21 - 2q{+ q}^{2}}$\nপ্রশ্নমতে, $\\sqrt{21 - 2q{+ q}^{2}}$= 6\nবা, $21 - 2q{+ q}^{2}$= 36\nবা, $q^{2}$ – 2q – 15 = 0\nবা, q(q-5) + 3(q-5) = 0\nবা, (q-5) (q + 3) = 0\n∴ q - 5 = 0 অথবা, q + 3 = 0\nবা, q = 5 বা, q = -3\nঅতএব, q এর মান: 5অথবা -3"
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ১০",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-cq-0027",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "মূলবিন্দু O এর সাপেক্ষে A এবং B এর অবস্থান ভেক্টর যথাক্রমে $\\overrightarrow{OA}$= $\\widehat{i}$ +2$\\widehat{j}$+2$\\widehat{k}$ এবং $\\overrightarrow{OB}$= $3\\widehat{i}$ +4$\\widehat{j}$. P\nবিন্দুটি এমনভাবে অবস্ি্থত যেন $\\overrightarrow{AP}$= λ$\\overrightarrow{AB}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-02-cq-0027-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\overrightarrow{AB}$ নির্ণয় কর ।",
+     "modelAnswer": "ক. এখানে, . $\\overrightarrow{AB}$ = $\\overrightarrow{OB} - \\ \\overrightarrow{OA}$\n= $3\\widehat{i}$ +4$\\widehat{j}$ - ($\\widehat{i}$ +2$\\widehat{j}$+2$\\widehat{k}$ )\n= 3$\\widehat{i}$ + 4$\\widehat{j}$-$\\widehat{i}$ -2$\\widehat{j} - 2\\widehat{k}$ = $2\\widehat{i}$ +2$\\widehat{j}$-2$\\widehat{k}$\nনির্ণেয় $\\overrightarrow{AB}$ = $2\\widehat{i}$ +2$\\widehat{j}$-2$\\widehat{k}$"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0027-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\overrightarrow{AB}$ এর একক ভেক্টর নির্ণয় কর এবং দেখাও যে,\n$\\overrightarrow{AB}$ = (1 + 2λ)$\\ \\widehat{i}$ + (2 + 2λ)$\\ \\widehat{j}$ + (2 - 2λ)$\\ \\widehat{k}$",
+     "modelAnswer": "এখানে, $\\left| \\overrightarrow{AB} \\right|$ = $\\sqrt{2^{2} + 2^{2}{+ ( - 2)}^{2}}$=$\\sqrt{12}$= 2$\\sqrt{3}$\n∴ $\\overrightarrow{AB}$ এর একক ভেক্টর $\\frac{\\overrightarrow{AB}}{\\left| \\overrightarrow{AB} \\right|}$\n= $\\frac{2\\widehat{i} + \\ 2\\widehat{j} - 2\\widehat{k}}{2\\sqrt{3}}$ = $\\frac{1}{\\sqrt{3}}\\widehat{i}$ + $\\frac{1}{\\sqrt{3}}\\widehat{j}$ - $\\frac{1}{\\sqrt{3}}\\widehat{k}$\nনির্ণেয় $\\overrightarrow{AB}$ এর একক ভেক্টর $\\frac{1}{\\sqrt{3}}\\widehat{i}$ + $\\frac{1}{\\sqrt{3}}\\widehat{j}$ - $\\frac{1}{\\sqrt{3}}\\widehat{k}$\nআবার, $\\overrightarrow{AP}$= λ$\\overrightarrow{AB}$\nবা, $\\overset{\\rightarrow}{AP} = \\lambda(2\\overset{\\hat{}}{i} + 2\\overset{\\hat{}}{j} - 2\\overset{\\hat{}}{k})$\nবা, $\\overset{\\rightarrow}{OP} - \\overset{\\rightarrow}{OA} = 2\\lambda\\overset{\\hat{}}{i} + 2\\lambda\\overset{\\hat{}}{j} - 2\\lambda\\overset{\\hat{}}{k}$\nবা, $\\overset{\\rightarrow}{OP} = \\overset{\\rightarrow}{OA} + (2\\lambda\\overset{\\hat{}}{i} + 2\\lambda\\overset{\\hat{}}{j} - 2\\lambda\\overset{\\hat{}}{k})$\nবা, $\\overset{\\rightarrow}{OP} = (\\overset{\\hat{}}{i} + 2\\overset{\\hat{}}{j} + 2\\overset{\\hat{}}{k}) + (2\\lambda\\overset{\\hat{}}{i} + 2\\lambda\\overset{\\hat{}}{j} - 2\\lambda\\overset{\\hat{}}{k}$)\n∴$\\overset{\\rightarrow}{OP}$=(1 + $2\\lambda$)$\\overset{\\hat{}}{i}$+ (2+$2\\lambda$)$\\overset{\\hat{}}{j}$+ (2-$2\\lambda$)$\\overset{\\hat{}}{k}$ (দেখানো হল)"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0027-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "λ সম্পর্কিত cos∠AOP এবং cos∠BOP পরস্পর সমান হলে, λ এর মান নির্ণয় কর যাহাতে AOB কোণ OP দ্বারা সমদ্বিখন্ডিত হয় ।",
+     "modelAnswer": "এখানে, cos ∠AOP = $\\frac{\\overrightarrow{OA}\\ .\\overrightarrow{OP}}{\\left| \\overrightarrow{OA} \\right|\\ .\\left| \\overrightarrow{OP} \\right|}$\nএবং cos ∠AOP = $\\frac{\\overrightarrow{OB}\\ .\\overrightarrow{OP}}{\\left| \\overrightarrow{OB} \\right|\\ .\\left| \\overrightarrow{OP} \\right|}$\nএখন, cos ∠AOP = cos ∠AOP\nবা, $\\frac{\\overrightarrow{OA}\\ .\\overrightarrow{OP}}{\\left| \\overrightarrow{OA} \\right|\\ .\\left| \\overrightarrow{OP} \\right|}$ = $\\frac{\\overrightarrow{OB}\\ .\\overrightarrow{OP}}{\\left| \\overrightarrow{OB} \\right|\\ .\\left| \\overrightarrow{OP} \\right|}$\nবা, =$\\ \\ \\frac{(\\overset{\\hat{}}{i} + 2\\overset{\\hat{}}{j} + 2\\overset{\\hat{}}{k}) \\cdot \\{(1 + 2\\lambda)\\overset{\\hat{}}{i} + (2 + 2\\lambda)\\overset{\\hat{}}{i} + (2 - 2\\lambda)\\overset{\\hat{}}{k}\\}}{\\sqrt{1^{2} + 2^{2} + 2^{2}}}$\nবা, = $\\frac{(3\\overset{\\hat{}}{i} + 4\\overset{\\hat{}}{j}) \\cdot \\{(1 + 2\\lambda)\\overset{\\hat{}}{i} + (2 + 2\\lambda)\\overset{\\hat{}}{j} + (2 - 2\\lambda)\\overset{\\hat{}}{k}\\}}{\\sqrt{3^{2} + 4^{2}}}$\nবা, $\\frac{1 + 2\\lambda + 4 + 4\\lambda + 4 - 4\\lambda}{3}$ = $\\frac{3 + 6\\lambda + 8 + 8\\lambda}{5}$\nবা, $\\frac{9 + 2\\lambda}{3}$ = $\\frac{11 + 14\\lambda}{5}$\nবা, 33 + 42$\\ \\lambda$ = 45 + 10$\\ \\lambda$\nবা, 32$\\ \\lambda$ = 12\nবা, $\\lambda$ = $\\frac{12}{32}$ = $\\frac{3}{8}$\nনির্ণেয় মান: $\\lambda$ = $\\frac{3}{8}$"
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ১২",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-02-cq-0028",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "a = $2\\widehat{i}$ +$\\widehat{j}$+$\\mu\\widehat{k}$, b = $3\\widehat{i}$ -2$\\widehat{j}$+4$\\widehat{k}$ ও c = $\\widehat{i}$ -3$\\widehat{j}$+$\\lambda\\widehat{k}$ তিনটি ভেক্টর।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-02-cq-0028-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "a ও b ভেক্টরদ্বয় পরস্পর লম্ব হলে $\\mu$ এর মান নির্ণয় কর।",
+     "modelAnswer": "ক. এখানে,\na = $2\\widehat{i}$ +$\\widehat{j}$+$\\mu\\widehat{k}$\nb = $3\\widehat{i}$ -2$\\widehat{j}$+4$\\widehat{k}$\na ও b ভেক্টরদ্বয় পরস্পর লম্ব হলে, a.b = 0\nবা, ($2\\widehat{i}$ +$\\widehat{j}$+$\\mu\\widehat{k}$ ). ($3\\widehat{i}$ -2$\\widehat{j}$+4$\\widehat{k}$ ) = 0\nবা, 6 – 2 + 4$\\ \\mu$ = 0\nবা, 4 + 4$\\ \\mu$ = 0\nবা, 4$\\ \\mu$ = 4\nবা, $\\mu$ = $\\frac{- 4}{4}$\n∴$\\mu$ = -1\nনির্ণেয় মান : $\\mu$ = -1"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0028-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\mu$ এর মান ব্যবহার করে a,b ও c ভেক্টরত্রয় একই সমতলে অবস্ি্থত হলে $\\lambda$ এর মান নির্ণয় কর ।",
+     "modelAnswer": "ক-হতে প্রাপ্ত, $\\mu$ = -1\nএখানে, a = $2\\widehat{i}$ +$\\widehat{j}$+$\\mu\\widehat{k}$ = $2\\widehat{i}$ +$\\widehat{j}$-$\\widehat{k}$\nb = $3\\widehat{i}$ -2$\\widehat{j}$+4$\\widehat{k}$\nc = $\\widehat{i}$ -3$\\widehat{j}$+$\\lambda\\widehat{k}$\na,b ও c ভেক্টরত্রয় একই সমতলে অবস্ি্থত হলে,\n$\\left| \\begin{matrix} 2 & 1 & - 1 \\\\ 3 & - 2 & 4 \\\\ 1 & - 3 & \\lambda \\end{matrix} \\right|$ = 0\nবা, 2(-2$\\ \\lambda$+12) + 1(4-3$\\ \\lambda$) – 1(-9+2) = 0\nবা, -4$\\ \\lambda$ + 24 + 4 - 3$\\ \\lambda$ + 7 = 0\nবা, -7$\\ \\lambda$ + 35 = 0\nবা, 7$\\ \\lambda$ = 35\nবা, $\\ \\lambda$ = $\\frac{35}{7}$\n$\\lambda$ = 5.\nনির্ণেয় মান, $\\lambda$ = 5"
+    },
+    {
+     "id": "hsc-hm1-02-cq-0028-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\mu$ ও $\\lambda$ এর মান ব্যবহার করে a ও c ভেক্টরদ্বয়ের সমতলের ওপর একক লম্ব ভেক্টর নির্ণয় কর ।",
+     "modelAnswer": "ক-হতে প্রাপ্ত, $\\mu$ = -1\nখ - হতে প্রাপ্ত, $\\lambda$ = 5\nএখানে, a = $2\\widehat{i}$ +$\\widehat{j}$+$\\mu\\widehat{k}$ = $2\\widehat{i}$ +$\\widehat{j}$-$\\widehat{k}$\nc = $\\widehat{i}$ -3$\\widehat{j}$+$\\lambda\\widehat{k}$ = $\\widehat{i}$ -3$\\widehat{j}$+$5\\widehat{k}$\nএখন, a x c = $\\left| \\begin{matrix} \\widehat{i}\\  & \\widehat{j} & \\widehat{k} \\\\ 2 & 1 & - 1 \\\\ 1 & - 3 & 5 \\end{matrix} \\right|$\n= $\\widehat{i}$ (5-3) + $\\widehat{j}$ (-1-10) + $\\widehat{k}$ (-6-1)\n= $2\\widehat{i}$ -11$\\widehat{j}$-7$\\widehat{k}$\n$|a\\ x\\ c|$ = $\\sqrt{2^{2} + {( - 11)}^{2}{+ ( - 7)}^{2}}$\n= $\\sqrt{4 + 121 + 49}$ = $\\sqrt{174}$\na ও b ভেক্টরদ্বয়ের সমতলের ওপর লম্ব একক ভেক্টর\n= $\\pm$ $\\frac{a\\ x\\ c\\ }{|a\\ x\\ c|}$ = $\\pm$ $\\frac{1}{\\sqrt{174}}$ ($2\\widehat{i}$ -11$\\widehat{j}$-7$\\widehat{k}$ )\nনির্নেয় লম্ব একক ভেক্টর $\\pm$ $\\frac{1}{\\sqrt{174}}$ ($2\\widehat{i}$ -11$\\widehat{j}$-7$\\widehat{k}$ )"
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ১৯",
+   "review": {
+    "status": "ok"
+   }
+  }
+ ]
+}

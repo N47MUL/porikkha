@@ -8210,6 +8210,552 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-phy1-10-mcq-0190",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোন লেখচিত্রটি সঠিক, যখন T স্থির?",
+   "options": {
+    "ক": "ক নং চিত্র",
+    "খ": "খ নং চিত্র",
+    "গ": "গ নং চিত্র",
+    "ঘ": "ঘ নং চিত্র"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-10-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-10-cq-0063",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিচের চিত্রে A ও B দুটি সিলিন্ডারের একটির মধ্যে নাইট্রোজেন গ্যাস ও অন্যটিতে একটি অজানা গ্যাস নেওয়া হলো।",
+    "images": [
+     "data/media/hsc-phy1/fig-51-0.png",
+     "data/media/hsc-phy1/fig-51-1.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-10-cq-0063-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "শক্তির সমবিভাজন নীতি কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-10-cq-0063-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "গ্যাস ও বাষ্পের মধ্যে পার্থক্য লেখো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-10-cq-0063-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "'A' সিলিন্ডারের গ্যাসের তাপমাত্রা নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-10-cq-0063-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উভয় সিলিন্ডারে একই গ্যাস রাখা ছিল কি-না– গাণিতিকভাবে বিশ্লেষণ করে মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-10-mcq-0191",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "স্থির চাপে আদর্শ গ্যাসের ক্ষেত্রে (নির্দিষ্ট ভরের গ্যাস) কোন লেখচিত্রটি সঠিক?",
+   "options": {
+    "ক": "ক নং চিত্র",
+    "খ": "খ নং চিত্র",
+    "গ": "গ নং চিত্র",
+    "ঘ": "ঘ নং চিত্র"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-54-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-10-mcq-0192",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "স্থির তাপমাত্রায় কোনো আদর্শ গ্যাসের ক্ষেত্রে (PV ∼ P) লেখচিত্রটি হলো–",
+   "options": {
+    "ক": "ক নং চিত্র",
+    "খ": "খ নং চিত্র",
+    "গ": "গ নং চিত্র",
+    "ঘ": "ঘ নং চিত্র"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-89-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-10-mcq-0193",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নির্দিষ্ট ভরের আদর্শ গ্যাসের জন্য গতিশক্তি (E) vs তাপমাত্রা (T) লেখচিত্র কীরূপ হবে?",
+   "options": {
+    "ক": "ক নং চিত্র",
+    "খ": "খ নং চিত্র",
+    "গ": "গ নং চিত্র",
+    "ঘ": "ঘ নং চিত্র"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-92-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-10-cq-0064",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দুটি ভিন্ন পাত্রে সংরক্ষিত যথাক্রমে 325 g ও 288 g ভরের 10 মোল করে X এবং Y গ্যাসের P-V গ্রাফ অঙ্কন করা হলো।",
+    "images": [
+     "data/media/hsc-phy1/fig-119-0.png",
+     "data/media/hsc-phy1/fig-119-1.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-10-cq-0064-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "স্বাধীনতার মাত্রা (Degrees of freedom) কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-10-cq-0064-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "চলন্ত গাড়ির চাকার ভেতরের চাপ বৃদ্ধি পায় কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-10-cq-0064-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক অনুসারে গ্যাস দুটির আয়তনের অনুপাত (V$_{1}$​:V$_{2}$​) তুলনা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-10-cq-0064-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "যদি পাত্র দুটি একই সময়ে খুলে দেওয়া হয়, তবে কোন পাত্রটি আগে খালি হবে? গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-10-cq-0065",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "আদর্শ গ্যাস দিয়ে পূর্ণ একটি গ্যাস বেলুনের প্রাথমিক ও পরিবর্তিত অবস্থা নিম্নরূপ–",
+    "images": [
+     "data/media/hsc-phy1/fig-133-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-10-cq-0065-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "প্রাস কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-10-cq-0065-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "প্রত্যায়নি বল দ্বারা কৃত কাজ ধনাত্মক বা ঋণাত্মক হতে পারে– ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-10-cq-0065-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "পরিবর্তিত অবস্থায় প্রতি অণুর গড় গতিশক্তি নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-10-cq-0065-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "পরিবর্তিত অবস্থায় যেতে বেলুন হতে 0.2 mol গ্যাস বের হয়ে গিয়েছে– সত্যতা যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-10-cq-0066",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "কোন একদিন রাজশাহীর তাপমাত্রা 32°C এবং ঐ তাপমাত্রায় সম্পৃক্ত জলীয় বাষ্পচাপ 26.mm(Hg)। ঐ দিন আপেক্ষিক আর্দ্রতা 50%। ঐ একই দিনে কক্সবাজারে হাইগ্রোমিটারে শুষ্ক থার্মোমিটার পাঠ 30°C। কক্সবাজারে সেদিন বায়ুর তাপমাত্রায় অসম্পৃক্ত বাষ্পচাপ 28.75 mm(Hg)। কক্সবাজারে আবহাওয়া তথ্য অনুযায়ী 29°C, 31°C ও 32°C তাপমাত্রায় সম্পৃক্ত জলীয় বাষ্পচাপ যথাক্রমে 28.75,30.75 ও 31.5mm(Hg)]",
+    "images": [
+     "data/media/hsc-phy1/fig-141-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-10-cq-0066-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "আদর্শ গ্যাস কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-10-cq-0066-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "গ্যাসের গতিশক্তি নির্ণয়ে গ্যাসের বর্গমূলীয় গড় বর্গবেগ ব্যবহার করা হয় কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-10-cq-0066-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "রাজশাহীতে শিশিরাঙ্কে সম্পৃক্ত বাষ্পচাপ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-10-cq-0066-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের তথ্য সাপেক্ষে রাজশাহী ও কক্সবাজারের মধ্যে কোনটির আবহাওয়া অধিক স্বস্তিদায়ক হবে গাণিতিক বিশ্লেষণসহ যাচাই কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-10-cq-0067",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "2cm$^{3}$ আয়তনের দুটি পাত্র A ও B তে যথাক্রমে O$_{2}$ ও N$_{2}$ গ্যাস আছে,",
+    "images": [
+     "data/media/hsc-phy1/fig-145-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-10-cq-0067-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "আদর্শ গ্যাস কি?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-10-cq-0067-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "STP বলতে কি বুঝায় ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-10-cq-0067-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "পাত্র A এর গতিশক্তি কি?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-10-cq-0067-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "পাত্র A ও B এর মধ্যে কোনটি বেশি উত্তপ্ত হবে গাণিতিক বিশ্লেষণের মাধ্যমে দেখাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-10-cq-0068",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রে দুটি পাত্রে X ও Y দুটি গ্যাস রক্ষিত আছে যাদের আয়তন ও মোল সংখ্যা যথাক্রমে V ও 2V এবং 2 mole ও 1 mole, উভয়ের চাপ সমান এবং Y এর আণবিক ভর X অপেক্ষা 16 গুণ ভরী।",
+    "images": [
+     "data/media/hsc-phy1/fig-151-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-10-cq-0068-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "শক্তির সমবিভাজন নীতি কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-10-cq-0068-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "একই তাপমাত্রায় ঢাকা অপেক্ষা কক্সবাজারে বেশি অস্বস্তিবোধ হয় কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-10-cq-0068-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "X গ্যাসটির গড় গতিশক্তি ও মোট গতিশক্তির তুলনা কর যখন তাপমাত্রা 27°C।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-10-cq-0068-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের গ্যাসদ্বয়ের গড় বর্গের বর্গমূল মান সমান নয়। উক্তিটির তাৎপর্য গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-10-mcq-0194",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তাপমাত্রা স্থির থাকলে আয়তন (V) ও চাপ (P) এর সম্পর্ক নিচের কোন লেখচিত্র প্রকাশ করে?\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও iii",
+    "খ": "i ও ii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-213-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-10-mcq-0195",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোন লেখচিত্রটি ‘বয়েল’ এর সূত্রের জন্য প্রযোজ্য?",
+   "options": {
+    "ক": "ক নং চিত্র",
+    "খ": "খ নং চিত্র",
+    "গ": "গ নং চিত্র",
+    "ঘ": "ঘ নং চিত্র"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-225-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-10-mcq-0196",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নির্দিষ্ট ভরের আদর্শ গ্যাসের জন্য গতিশক্তি (E) বনাম তাপমাত্রা (T) এর লেখচিত্র কীরূপ হবে?",
+   "options": {
+    "ক": "ক নং চিত্র",
+    "খ": "খ নং চিত্র",
+    "গ": "গ নং চিত্র",
+    "ঘ": "ঘ নং চিত্র"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-234-0.png"
+   ]
   }
  ]
 }

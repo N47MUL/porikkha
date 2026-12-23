@@ -6347,10 +6347,10 @@
    "marks": 1,
    "text": "হুকের সূত্র নিম্নরূপ :\n[স্থিতিস্থাপক সীমার মধ্যে]",
    "options": {
-    "ক": "পীড়ন ∝ $\\frac{1}{weK‡wZ}$",
+    "ক": "পীড়ন ∝ $\\frac{1}{\\text{বিকৃতি}}$",
     "খ": "পীড়ন ∝ বিকৃতি",
     "গ": "পীড়ন ∝ (বিকৃতি)$^{২}$",
-    "ঘ": "পীড়ন ∝ $\\frac{1}{(weK‡Z)^{2}}$"
+    "ঘ": "পীড়ন ∝ $\\frac{1}{(\\text{বিকৃতি})^{2}}$"
    },
    "answer": "খ",
    "explanation": "",
@@ -8184,6 +8184,374 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-phy1-07-cq-0054",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রে A ও B দুটি ভিন্ন উপাদানের তৈরি তারের জন্য পীড়ন বনাম বিকৃতি লেখচিত্র দেখানো হলো:",
+    "images": [
+     "data/media/hsc-phy1/fig-8-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-07-cq-0054-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "পয়সনের অনুপাত কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-07-cq-0054-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "গরমকালে দোলক ঘড়ি ধীরে চলে কেন– ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-07-cq-0054-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "B তারের একক আয়তনে সঞ্চিত বিভবশক্তি নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-07-cq-0054-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক অনুসারে বিল্ডিং তৈরির জন্য কোন তারটি বেশি উপযোগী হবে? গাণিতিকভাবে মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-07-mcq-0209",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "চিত্রে বিকৃতি বনাম পীড়ন লেখচিত্রের ΔOAB এর ক্ষেত্রফল নির্দেশ করে–",
+   "options": {
+    "ক": "পয়সনের অনুপাত",
+    "খ": "সর্বমোট কৃতকাজ",
+    "গ": "একক আয়তনে বিভব শক্তি",
+    "ঘ": "ইয়ং এর গুণাঙ্ক"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-27-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-07-cq-0055",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রের পুলিটি ঘর্ষণহীন, m$_{1}$ = 20 kg এবং m$_{2}$ = 30kg। F বল প্রয়োগ করায় ব্যবস্থাটি সমবেগে গতিশীল হয়। কিন্তু F এর দিকে 1.8ms$^{-2}$ ত্বরণ সৃষ্টি করলে ২য় তারটি ছিড়ে যায়। ১নং ও ২নং তারের দৈর্ঘ্য 1.2m এবং প্রস্থচ্ছেদের ক্ষেত্রফল 2mm$^{2}$ এবং Y$_{1}$ = 2 × 10$^{11}$ Nm$^{-2}$ এবং Y$_{2}$ = 1.1 × 10$^{11}$ Nm$^{-2}$।",
+    "images": [
+     "data/media/hsc-phy1/fig-122-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-07-cq-0055-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "প্রান্তিক বেগ কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-07-cq-0055-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "পৃষ্ঠশক্তি ও পৃষ্ঠটান একই রাশি-ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-07-cq-0055-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "২য় তারের অসহপীড়ন কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-07-cq-0055-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ব্যবস্থাটি সমবেগে গতিশীল থাকার সময় তার দুটির সঞ্চিত শক্তি একই হবে কী? গাণিতিকভাবে যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-07-mcq-0210",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "প্রান্তিক বেগ (terminal velocity) প্রাপ্ত হওয়ার আগে তরলের মধ্য দিয়ে পড়ন্ত গোলকের বেগ বনাম সময়ের সঠিক গ্রাফ কোনটি?",
+   "options": {
+    "ক": "ক নং চিত্র",
+    "খ": "খ নং চিত্র",
+    "গ": "গ নং চিত্র",
+    "ঘ": "ঘ নং চিত্র"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-160-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-07-mcq-0211",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "গ্যাসের জন্য সান্দ্রতা সহগ (η) বনাম তাপমাত্রা (T) গ্রাফের কোনটি সঠিক হবে?",
+   "options": {
+    "ক": "ক নং চিত্র",
+    "খ": "খ নং চিত্র",
+    "গ": "গ নং চিত্র",
+    "ঘ": "ঘ নং চিত্র"
+   },
+   "answer": "",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-177-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-07-mcq-0212",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তরলে পতনশীল বস্তুর জন্য কোন লেখচিত্রটি সঠিক?",
+   "options": {
+    "ক": "ক নং চিত্র",
+    "খ": "খ নং চিত্র",
+    "গ": "গ নং চিত্র",
+    "ঘ": "ঘ নং চিত্র"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-182-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-07-mcq-0213",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "লেখচিত্রের কোন অংশে পীড়ন ∝ বিকৃতি হবে?",
+   "options": {
+    "ক": "OA",
+    "খ": "AB",
+    "গ": "BC",
+    "ঘ": "CD"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-204-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-07-mcq-0214",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "চিত্রে বিকৃতি বনাম পীড়ন লেখচিত্রের ΔOAB এর ক্ষেত্রফল নির্দেশ করে−",
+   "options": {
+    "ক": "ইয়ং গুণাঙ্ক",
+    "খ": "সর্বমোট কৃত কাজ",
+    "গ": "একক আয়তনের বিভবশক্তি",
+    "ঘ": "পয়সনের অনুপাত"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-211-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-07-mcq-0215",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "চিত্রানুসারে-\ni. সংশক্তি বল > আসঞ্জন বল\nii. আসঞ্জন বল > সংশক্তি বল\niii. স্পর্শ কোণ হলো 60°\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i",
+    "খ": "i ও iii",
+    "গ": "i ও ii",
+    "ঘ": "ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-219-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-07-mcq-0216",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি তারের ইয়ং এর গুণাঙ্ক (Y) ও বিকৃতির লেখচিত্র নিচের কোনটি?",
+   "options": {
+    "ক": "ক নং চিত্র",
+    "খ": "খ নং চিত্র",
+    "গ": "গ নং চিত্র",
+    "ঘ": "ঘ নং চিত্র"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-265-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-07-mcq-0217",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বিকৃতি বনাম পীড়ন লেখচিত্রের ক্ষেত্রফল ΔOAB নির্দেশ করে−",
+   "options": {
+    "ক": "ইয়ং-এর গুণাঙ্ক",
+    "খ": "সর্বমোট কৃতকাজ",
+    "গ": "পঁয়সনের অণুপাত",
+    "ঘ": "একক আয়তনে সঞ্চিত বিভবশক্তি"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-266-0.png"
+   ]
   }
  ]
 }

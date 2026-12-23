@@ -3121,6 +3121,604 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-phy1-03-cq-0019",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রে PQ অক্ষের সাপেক্ষে দন্ডটি মিনিটে 100 বার ঘুরানো হচ্ছে। দন্ডটির ভর 500 kg।",
+    "images": [
+     "data/media/hsc-phy1/fig-128-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-03-cq-0019-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "প্রাসের ক্ষেত্রে বিচরণ কাল কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0019-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কি শর্তে একটি প্রাসের অনুভূমিক পাল্লা ও সর্বাধিক উচ্চতা সমান হয়? দেখাও।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0019-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "দন্ডটি 5 সেকেন্ডে থামানো হলে এর প্রযুক্ত টর্ক কত হবে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0019-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "PQ অক্ষটি দন্ডের কেন্দ্রের দিকে কতটুকু সরণ ঘটালে চক্রগতির ব্যাসার্ধের অনুপাত 0.75 হবে?",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-cq-0020",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "এশিয়ায় গলফ খেলায় সেরা সিদ্দিকুর রহমান বাংলাদেশের গৌরব। এশিয়ান টু্যরে জিম্বাবুয়ের গলফার স্কট ভিনসেন্ট চিত্রের ন্যায় একটি বলকে ব্যাট দিয়ে O বিন্দু থেকে আঘাত করে A অবস্থানে গর্তে ফেলার চেষ্টা করলেন। পরবর্তীতে সিদ্দিকুর রহমান বলটিকে O বিন্দু হতে তীর্যকভাবে নিক্ষেপ করে বিজয়ী হলেন।",
+    "images": [
+     "data/media/hsc-phy1/fig-130-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-03-cq-0020-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "প্রাস কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0020-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "একজন অ্যাথলেট লং জাম্প পূর্বে পেছন থেকে বেশ কিছুক্ষণ দৌড়ে আসেন কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0020-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "স্কট ভিনসেন্ট কর্তৃক নিক্ষেপের 1sec পর বলটির বেগ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0020-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "সিদ্দিকুর রহমান বলটিকে ঠিক গর্তে ফেলতে কী ব্যবস্থা নিয়েছিলেন? গাণিতিক ব্যাখ্যা দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-cq-0021",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "উদ্দীপকের চিত্রে একটি জাহাজ পূর্বে পাহাড়ের পাদদেশে একটি শত্রু জাহাজের অবস্থান টের পেয়ে কামান থেকে 250ms$^{-1}$ বেগে, 75.6° কোণে একটি গোলা নিক্ষেপ করে। পাহাড়ের সর্বোচ্চ উচ্চতা h = 1800m, চিত্রানুযায়ী d$_{1}$ = 2500m, d$_{2}$ = 300m।",
+    "images": [
+     "data/media/hsc-phy1/fig-132-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-03-cq-0021-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "জড়তার ভ্রামক সংক্রান্ত সমান্তরাল অক্ষ উপপাদ্যটি লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0021-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "তাপমাত্রার সেলসিয়াস স্কেলে চার্লসের সূত্রের লেখচিত্র কেমন হয়– ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0021-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক অনুসারে গোলাটি সর্বোচ্চ কত উচ্চতায় উঠবে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0021-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "গোলাটি শত্রু জাহাজকে আঘাত করবে কি? গাণিতিক বিশ্লেষণ করে মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-cq-0022",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রটি লক্ষ্য কর: একটি ফুটবলকে লক্ষ্যস্থলে ফেলার জন্য P বিন্দু হতে কিক করা হলো।",
+    "images": [
+     "data/media/hsc-phy1/fig-144-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-03-cq-0022-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "বলের ভ্রামক কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0022-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "পৃথিবীর কেন্দ্র থেকে একটি দোলককে ক্রমাগত বাইরের দিকে নিতে থাকলে কী ঘটবে? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0022-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "1s পরে ফুটবলটির বেগের মান ও দিক নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0022-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "বলটি লক্ষ্য স্থলে পড়বে কি-না? গাণিতিক বিশ্লেষণ করে মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-cq-0023",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একজন বাস্কেট বল খেলোয়াড় বলটিকে বাস্কেটে ফেলার জন্য 10m দূর থেকে চিত্রানুরূপ বল নিক্ষেপ করে। বায়ুর বাধা উপেক্ষণীয়।",
+    "images": [
+     "data/media/hsc-phy1/fig-148-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-03-cq-0023-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "জড় কাঠামো কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0023-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "প্রাসের গতিপথের সর্বোচ্চ বিন্দুতে বেগ কি শূণ্য? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0023-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "নিক্ষেপের 2s পর বলটির বেগ কত হবে নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-03-cq-0023-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "বলটি বাস্কেটে পড়বে কিনা গাণিতিক যুক্তিসহ উত্তর দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0085",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একজন মোটরসাইকেল স্টান্ট-রাইডার ভূমি থেকে 1.25 m উচ্চতার একটি বিন্দু থেকে অনুভূমিকভাবে যাত্রা শুরু করে 10 m দূরে অবতরণ করেন। উড্ডয়নকালে (take-off) তার গতি কত ছিল?",
+   "options": {
+    "ক": "5.0 ms$^{-1}$",
+    "খ": "10 ms$^{-1}$",
+    "গ": "15 ms$^{-1}$",
+    "ঘ": "20 ms$^{-1}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-168-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0086",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "লেখচিত্রে একটি গাড়ির বেগ বনাম সময় গ্রাফ দেখানো হয়েছে। গাড়িটি t = 15s সময়ে দিক পরিবর্তন করে বিপরীত দিকে চলতে শুরু করে।\nগাড়িটির 20 সেকেন্ড সময়ে মোট সরণ (Displacement) কত?",
+   "options": {
+    "ক": "50 m",
+    "খ": "75 m",
+    "গ": "100 m",
+    "ঘ": "125 m"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-192-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0087",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "লেখচিত্রে একটি গাড়ির বেগ বনাম সময় গ্রাফ দেখানো হয়েছে। গাড়িটি t = 15s সময়ে দিক পরিবর্তন করে বিপরীত দিকে চলতে শুরু করে।\nলেখচিত্রের t = 12s এবং t = 18s সময়ে গাড়ির গতি সম্পর্কে নিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "উভয় সময়ে গাড়িটি মন্দনে চলছে",
+    "খ": "উভয় সময়ে গাড়িটির ত্বরণে চলছে",
+    "গ": "12 সে.-এ মন্দন কিন্তু 18 সে.-এ ত্বরণ হচ্ছে",
+    "ঘ": "12 সে.-এ মন্দন কিন্তু 18 সে.-এ মন্দন হচ্ছে"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-193-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0088",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একজন খেলোয়াড় m ভরের ফুটবল নিম্নের চিত্রের ন্যায় শট করলেন।\nউদ্দীপকের ফুটবলটিকে একই বেগে নিম্নের কত কোণে নিক্ষেপ করলে অনুভূমিক পাল্লা 141. 4m হবে?",
+   "options": {
+    "ক": "30°",
+    "খ": "40°",
+    "গ": "45°",
+    "ঘ": "90°"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-203-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0089",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বস্তুর গতিপথের লেখচিত্র নিম্নরূপ−\ni. OB অংশে বস্তুটি সমত্বরণে চলে\nii. BC অংশে ত্বরণ শূন্য\niii. 10 sec এ বস্তুটির অতিক্রান্ত দূরত্ব 62.5 m\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-205-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0090",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তরলের মধ্যে পড়ন্ত কোনো বস্তুর অন্ত্যবেগ বনাম সময় লেখচিত্র নিচের কোনটি?",
+   "options": {
+    "ক": "ক নং চিত্র",
+    "খ": "খ নং চিত্র",
+    "গ": "গ নং চিত্র",
+    "ঘ": "ঘ নং চিত্র"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-222-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0091",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "চিত্রের আলোকে t = 0 থেকে t = 5 সে. এ বস্তুর অতিক্রান্ত দূরত্ব কত হবে?",
+   "options": {
+    "ক": "60 m",
+    "খ": "50 m",
+    "গ": "40 m",
+    "ঘ": "30 m"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-224-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0092",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "প্রাসের বেগের অনুভূমিক উপাংশ-সময়ের গ্রাফ নিচের কোনটি?",
+   "options": {
+    "ক": "ক নং চিত্র",
+    "খ": "খ নং চিত্র",
+    "গ": "গ নং চিত্র",
+    "ঘ": "ঘ নং চিত্র"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-239-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0093",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "PQ লেখচিত্রের জন্য কোন সমীকরণ প্রযোজ্য?",
+   "options": {
+    "ক": "s = vt",
+    "খ": "v = v$_{0}$ + at",
+    "গ": "v = v$_{0}$ − at",
+    "ঘ": "v = at"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-249-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0094",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "খাড়া উপরের দিকে নিক্ষিপ্ত বস্তুর v − t লেখচিত্র কোনটি?",
+   "options": {
+    "ক": "ক নং চিত্র",
+    "খ": "খ নং চিত্র",
+    "গ": "গ নং চিত্র",
+    "ঘ": "ঘ নং চিত্র"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-256-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-03-mcq-0095",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোন লেখচিত্র স্থির অবস্থান হতে সমত্বরণে গতিশীল বস্তুর চলার পথ নির্দেশ করে?",
+   "options": {
+    "ক": "ক নং চিত্র",
+    "খ": "খ নং চিত্র",
+    "গ": "গ নং চিত্র",
+    "ঘ": "ঘ নং চিত্র"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-287-0.png"
+   ]
   }
  ]
 }

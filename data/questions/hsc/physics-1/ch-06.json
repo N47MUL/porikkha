@@ -8607,6 +8607,658 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-phy1-06-cq-0061",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রে AB = BC = CA = 15m. D বিন্দু BC এর মধ্যবিন্দু।",
+    "images": [
+     "data/media/hsc-phy1/fig-0-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-06-cq-0061-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "মুক্তিবেগ কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-06-cq-0061-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "মেরু অঞ্চলে g এর মান বিষুবীয় অঞ্চল থেকে ভিন্ন হয় কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-06-cq-0061-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "A বিন্দুতে বিভবের মান কত? বের করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-06-cq-0061-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "A ও D বিন্দুর প্রাবল্যের মানের তুলনা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-06-mcq-0210",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "80 kg ভরের একটি বস্তুকে A থেকে B বিন্দুতে নিয়ে গেলে এর ওজন হবে–",
+   "options": {
+    "ক": "245 N",
+    "খ": "272 N",
+    "গ": "392 N",
+    "ঘ": "490 N"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-25-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-06-mcq-0211",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপকের আলোকে–\ni. A বিন্দুতে মহাকর্ষীয় প্রাবল্য সর্বোচ্চ\nii. B ও C বিন্দুতে বস্তুটির ওজন সমান\niii. B বিন্দুতে g এর মান A বিন্দুর অর্ধেক\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-26-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-06-mcq-0212",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "m$_{1}^{ }$ও m$_{2}$ ভরের বস্তুদ্বয়ের ক্রিয়াশীল বলটি−\ni. মহাকর্ষ বল\nii. অভিকর্ষ বল\niii. আকর্ষণধর্মী বল\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-43-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-06-mcq-0213",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপকের বস্তুদ্বয়ের মধ্যে ক্রিয়াশীল বলের মান কত?",
+   "options": {
+    "ক": "6.4 × 10$^{6}$ Nm$^{2}$kg$^{-2}$",
+    "খ": "6 × 10$^{24}$ Nm$^{2}$kg$^{-2}$",
+    "গ": "6.67 × 10$^{-11}$Nm$^{2}$kg$^{-2}$",
+    "ঘ": "6.023 × 10$^{23}$ Nm$^{2}$kg$^{-2}$"
+   },
+   "answer": "",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-44-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-06-mcq-0214",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "পৃথিবীর পৃষ্ঠ হতে কেন্দ্রের দিকে গতিশীল বস্তুর অভিকর্ষজ ত্বরণের লেখচিত্র কোনটি?",
+   "options": {
+    "ক": "ক নং চিত্র",
+    "খ": "খ নং চিত্র",
+    "গ": "গ নং চিত্র",
+    "ঘ": "ঘ নং চিত্র"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-45-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-06-cq-0062",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "পৃথিবীর ভর 6 × 10$^{24}$ kg এবং ব্যাসার্ধ 6400 km। একটি কৃত্রিম উপগ্রহ কোনো এক সময় B এবং পরবর্তীতে C অবস্থানে আবর্তন করে।\n[G = 6.67 × 10$^{-11}$ Nm$^{2}$kg$^{-2}$.]",
+    "images": [
+     "data/media/hsc-phy1/fig-48-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-06-cq-0062-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "কৃত্রিম উপগ্রহ কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-06-cq-0062-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "পৃথিবীর কেন্দ্রে বস্তুর ভরকেন্দ্র ও ভারকেন্দ্র দুটোই পাওয়া যাবে কি-না? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-06-cq-0062-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "'A' বিন্দুতে মহাকর্ষীয় প্রাবল্য নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-06-cq-0062-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "কোন অবস্থানে উপগ্রহটি ভূস্থির হবে? গাণিতিকভাবে বিশ্লেষণ করে মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-06-mcq-0215",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "পৃথিবীর কেন্দ্র থেকে দূরত্বের সাথে অভিকর্ষজ ত্বরণের পরিবর্তনকে লেখচিত্রের সাহায্যে প্রকাশ করলে নিচের কোনটি সঠিক লেখচিত্র হবে?",
+   "options": {
+    "ক": "ক নং চিত্র",
+    "খ": "খ নং চিত্র",
+    "গ": "গ নং চিত্র",
+    "ঘ": "ঘ নং চিত্র"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-52-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-06-mcq-0216",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "50 kg ভরের একটি বস্তুকে A থেকে B বিন্দুতে নিয়ে গেলে এর ওজন হবে−",
+   "options": {
+    "ক": "217.8 N",
+    "খ": "245 N",
+    "গ": "272.2 N",
+    "ঘ": "490 N"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-60-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-06-mcq-0217",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "i. A বিন্দুতে মহাকর্ষীয় প্রাবল্য সর্বোচ্চ\nii. B বিন্দুতে g এর মান A বিন্দুর অর্ধেক\niii. B ও C বিন্দুতে বস্তুটির ওজন সমান\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-61-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-06-mcq-0218",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "পৃথিবীর কেন্দ্র থেকে পৃথিবীর পৃষ্ঠের দিকে গতিশীল বস্তুর উপর অভিকর্ষীয় ত্বরণের লেখচিত্র কোনটি?",
+   "options": {
+    "ক": "ক নং চিত্র",
+    "খ": "খ নং চিত্র",
+    "গ": "গ নং চিত্র",
+    "ঘ": "ঘ নং চিত্র"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-94-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-06-mcq-0219",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "পৃথিবীর পৃষ্ঠ থেকে কেন্দ্রের দিকে গেলে বস্তুর অভিকর্ষজ ত্বরণ (g) এর লেখচিত্র নিচের কোনটি?",
+   "options": {
+    "ক": "ক নং চিত্র",
+    "খ": "খ নং চিত্র",
+    "গ": "গ নং চিত্র",
+    "ঘ": "ঘ নং চিত্র"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-99-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-06-cq-0063",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রে একটি গ্রহ দেখানো হয়েছে যার ব্যাসার্ধ 6400 km এবং পৃষ্ঠে অভিকর্ষজ ত্বরণ 9.81 ms$^{-2}$। 10 kg ভরের একটি বস্তুকে P বিন্দুতে রাখা হয়েছে। P বিন্দু থেকে A বিন্দুর দূরত্ব 9.5 × 10$^{3}$ মিটার। গ্রহটির নিজ অক্ষের সাপেক্ষে আবর্তনকাল (পর্যায়কাল) 24 ঘণ্টা।",
+    "images": [
+     "data/media/hsc-phy1/fig-112-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-06-cq-0063-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "মহাকর্ষীয় বিভব (Gravitational potential) কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-06-cq-0063-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সুষম বৃত্তীয় গতিতে ত্বরণ থাকে কিন্তু সুষম রৈখিক গতিতে কেন ত্বরণ থাকে না?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-06-cq-0063-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "A বিন্দুতে অভিকর্ষজ ত্বরণ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-06-cq-0063-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "যদি বস্তুটিকে P থেকে S বিন্দুতে আনা হয়, তবে এর ওজনের কী পরিবর্তন হবে? গাণিতিক বিশ্লেষণের মাধ্যমে ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-06-cq-0064",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "উদ্দীপকটি লক্ষ্য কর:\nচিত্রে m$_{1}$, m$_{2}$ ও m$_{3}$ বস্তু তিনটি স্থির অবস্থায় মহাশূন্যে রাখা আছে। O বিন্দু হতে কোন বস্তুকে 260ms$^{-1 }$বেগে নিক্ষেপ করে অসীমে পাঠানোর চেষ্টা করা হলো। (G =6.67 × 10$^{-11}$ Nm$^{-2}$kg$^{-2}$)",
+    "images": [
+     "data/media/hsc-phy1/fig-150-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-06-cq-0064-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "মুক্তিবেগ কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-06-cq-0064-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "স্থিতিস্থাপক বস্তুর ক্ষেত্রে বাহ্যিক বল ও তারের ব্যাসার্ধ এর লেখচিত্র অঙ্কন করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-06-cq-0064-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "O বিন্দুতে মহাকর্ষীয় প্রাবল্যের মান নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-06-cq-0064-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "O বিন্দুতে স্থাপিত বস্তুকে অসীমে পাঠানো সম্ভব হবে কিনা-গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-06-mcq-0220",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "পৃথিবীর কেন্দ্র থেকে দূরত্বের সাথে g-এর পরিবর্তনের সঠিক গ্রাফ কোনটি?",
+   "options": {
+    "ক": "ক নং চিত্র",
+    "খ": "খ নং চিত্র",
+    "গ": "গ নং চিত্র",
+    "ঘ": "ঘ নং চিত্র"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-172-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-06-mcq-0221",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটির জন্য লেখচিত্রটি দূরত্ব \"r\" এর সাথে মহাকর্ষ বল \"F\" এর পরিবর্তন নির্দেশ করে?",
+   "options": {
+    "ক": "নিরেট গোলক",
+    "খ": "ফাঁপা গোলক",
+    "গ": "পাত",
+    "ঘ": "বিন্দু"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-179-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-06-mcq-0222",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "পৃথিবীপৃষ্ঠ থেকে পৃথিবীর কেন্দ্র বরাবর গতিশীল কোনো বস্তুর জন্য নিচের কোন লেখচিত্র সঠিক?",
+   "options": {
+    "ক": "ক নং চিত্র",
+    "খ": "খ নং চিত্র",
+    "গ": "গ নং চিত্র",
+    "ঘ": "ঘ নং চিত্র"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-197-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-06-mcq-0223",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "অভিকর্ষজ ত্বরণ g বনাম পৃথিবীপৃষ্ঠ হতে গভীরতা h এর লেখচিত্র কোনটি?",
+   "options": {
+    "ক": "ক নং চিত্র",
+    "খ": "খ নং চিত্র",
+    "গ": "গ নং চিত্র",
+    "ঘ": "ঘ নং চিত্র"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-210-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-06-mcq-0224",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোন লেখচিত্রটি মহাকর্ষীয় বিভব (v) বনাম দূরত্বের (r) মধ্যে সম্পর্ক নির্দেশ করে?",
+   "options": {
+    "ক": "ক নং চিত্র",
+    "খ": "খ নং চিত্র",
+    "গ": "গ নং চিত্র",
+    "ঘ": "ঘ নং চিত্র"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-248-0.png"
+   ]
   }
  ]
 }

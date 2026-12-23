@@ -7248,6 +7248,832 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0043",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "10 kg ভরের একটি বস্তুকে একটি ইঞ্জিনের সাহায্যে চিত্রানুযায়ী একবার B থেকে C তে তোলা হল। আর একবার D থেকে C তে তোলা হল। উভয় ক্ষেত্রে ত্বরণ a = 3 ms$^{-2}$।",
+    "images": [
+     "data/media/hsc-phy1/fig-7-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0043-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "অসংরক্ষণশীল বলের সংজ্ঞা দাও।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0043-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কোনো ইঞ্জিনের কর্মদক্ষতা 76% বলতে কী বোঝ?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0043-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "C বিন্দুতে বস্তুটির বিভব শক্তি নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0043-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "কোন পথে যেতে ইঞ্জিনটির শক্তি বেশি ব্যয় হয়েছে? যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0196",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "A বিন্দুতে ববটির বেগ কত? g = 9.8 m/s$^{2}$",
+   "options": {
+    "ক": "2.8 m/s",
+    "খ": "3.42 m/s",
+    "গ": "3.92 m/s",
+    "ঘ": "7.84 m/s"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-34-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-05-cq-0044",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রে 30 gm ভরের একটি বব সূতার সাহায্যে ঝুলানো আছে। যেখানে OC = 1 m, AM = 30 cm এবং BN = 20 cm.",
+    "images": [
+     "data/media/hsc-phy1/fig-35-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0044-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "স্প্রিং ধ্রুবক কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0044-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ঘর্ষণ বল একটি অসংরক্ষণশীল বল কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0044-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "A বিন্দুতে ববের বিভবশক্তি নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0044-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "B বিন্দুতে ববের গতিশক্তি C বিন্দুর গতিশক্তির অর্ধেক হবে কিনা –গাণিতিক বিশ্লেষণের মাধ্যমে যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0197",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বস্তুর ভর ধ্রুবক হলে রৈখিক ভরবেগ (P) বনাম গতিশক্তি (E$_{k}$) লেখচিত্রটি কীরূপ হবে?",
+   "options": {
+    "ক": "ক নং চিত্র",
+    "খ": "খ নং চিত্র",
+    "গ": "গ নং চিত্র",
+    "ঘ": "ঘ নং চিত্র"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-42-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0198",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "চিত্রে বস্তুটির ওপর 10N বল প্রয়োগে সরণের দিকে কত কাজ হবে?",
+   "options": {
+    "ক": "86.60 J",
+    "খ": "100 J",
+    "গ": "50 J",
+    "ঘ": "25 J"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-58-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-05-cq-0045",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "উপরের চিত্রে একটি বস্তু স্থির অবস্থা থেকে হেলানো তল বরাবর নিচের দিকে পড়ছে। P, Q, এবং R বিন্দুর উচ্চতা যথাক্রমে 50 m, 20 m এবং 10 m।",
+    "images": [
+     "data/media/hsc-phy1/fig-70-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0045-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "এক জুল কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0045-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "স্প্রিং ধ্রুবক 2200 Nm$^{-1}$ বলতে কী বুঝায়? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0045-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "P বিন্দুতে বিভব শক্তি নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0045-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "Q এবং R বিন্দুতে উদ্দীপকের বস্তুটির মোট শক্তির অনুপাত 1 অপেক্ষা বেশি হবে কি না? গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0046",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "50 kg ভরের একজন শ্রমিক 20 kg ভরের একটি বস্তু নিয়ে চিত্রানুযায়ী ঢাল বেয়ে Q বিন্দুতে পৌঁছাল। প্রথমে PQ পথ ব্যবহার করল। পরে RQ পথে গেল। উভয় ক্ষেত্রে আদি বেগ একই এবং Q বিন্দুতে বেগ শূন্য।",
+    "images": [
+     "data/media/hsc-phy1/fig-76-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0046-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "এক জুল কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0046-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সংরক্ষণশীল বলের ক্রিয়ায় যান্ত্রিক শক্তি সংরক্ষিত থাকে− ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0046-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "P বিন্দু থেকে Q বিন্দুতে পৌঁছাতে কৃত কাজের পরিমাণ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0046-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "কোন পথে সে কম ক্ষমতা ব্যয়ে Q বিন্দুতে পৌঁছাতে পারবে? গাণিতিক ব্যাখ্যা দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0199",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো বস্তুর ভর ধ্রুবক হলে, এর রৈখিক ভরবেগ (P) এবং গতিশক্তি (K) এর মধ্যে সম্পর্ক প্রকাশক গ্রাফ কোনটি?",
+   "options": {
+    "ক": "ক নং চিত্র",
+    "খ": "খ নং চিত্র",
+    "গ": "গ নং চিত্র",
+    "ঘ": "ঘ নং চিত্র"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-100-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-05-cq-0047",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি বস্তু স্থির অবস্থা থেকে চিত্রানুসারে একটি আনত তল বরাবর নিচের দিকে পড়ছে। P, Q এবং R বিন্দুর উচ্চতা যথাক্রমে 50m, 20m এবং 10m। বস্তুর ভর 4 kg.",
+    "images": [
+     "data/media/hsc-phy1/fig-114-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0047-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "অসংরক্ষণশীল বল (Non-conservative force) কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0047-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "পৃথিবী এবং চাঁদের পৃষ্ঠে কি একটি স্প্রিং-এর উল্লম্ব দোলনকাল সমান হতে পারে? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0047-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "P বিন্দুতে বিভব শক্তি গণনা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0047-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের Q এবং R বিন্দুতে বস্তুটির মোট শক্তির অনুপাত 1-এর চেয়ে বড় কি না? গাণিতিকভাবে ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0048",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রে দোলনরত বস্তুর ভর 0.03 kg এবং দোলকের দৈর্ঘ্য OA=OB=OC=100 cm",
+    "images": [
+     "data/media/hsc-phy1/fig-120-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0048-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "কেন্দ্রমুখী বল (Centripetal force) কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0048-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ঘূর্ণন অক্ষের সাপেক্ষে একটি বৈদু্যতিক পাখার সকল বিন্দুতে কৌণিক বেগ সমান হয় কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0048-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "C বিন্দুতে দোলনরত বস্তুটির বেগ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0048-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের B এবং C বিন্দুতে গতিশক্তি কি ভিন্ন হবে? গাণিতিক বিশ্লেষণের মাধ্যমে উত্তরের সপক্ষে যুক্তি দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-cq-0049",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রে 25kg ভরের একজন বালক 3kg ভরের একটি গোলক হাতে নিয়ে সিঁড়ি বেয়ে ছাদে উঠতে 20s সময় নিল। ছাদ হতে গোলকটি ছেড়ে দেওয়ায় তা সিঁড়ি বেয়ে ঘর্ষণহীন ভাবে গড়িয়ে মাটিতে পড়ল।",
+    "images": [
+     "data/media/hsc-phy1/fig-156-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-05-cq-0049-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "সংরক্ষণশীল বল কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0049-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ঘর্ষণ বল অসংরক্ষণশীল বল কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0049-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "বালকটি ছাদে উঠতে অভিকর্ষ বলের বিরুদ্ধে কৃত কাজ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-05-cq-0049-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "গোলকটি ছেড়ে দেওয়ার 2 sec পরে যান্ত্রিক শক্তির নিত্যতা সূত্রটি প্রযোজ্য হয় কি না– উদ্দীপকের আলোকে গাণিতিক বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0200",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ধ্রুব ভরের ক্ষেত্রে নিচের কোন গ্রাফটি ভরবেগ (p) বনাম গতিশক্তি (E$_{k}$) নির্দেশ করে?",
+   "options": {
+    "ক": "Graph-a",
+    "খ": "Graph-b",
+    "গ": "Graph-c",
+    "ঘ": "Graph-d"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-171-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0201",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যেকোনো স্প্রিংয়ের ক্ষেত্রে T$^{2}$ বনাম m গ্রাফ কোনটি সঠিক?",
+   "options": {
+    "ক": "ক নং চিত্র",
+    "খ": "খ নং চিত্র",
+    "গ": "গ নং চিত্র",
+    "ঘ": "ঘ নং চিত্র"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-176-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0202",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "আদর্শ স্প্রিং-এর বিভব শক্তি (U) এবং সম্প্রকারণ (x)-এর মধ্যকার লেখচিত্র কোনটি?",
+   "options": {
+    "ক": "ক নং চিত্র",
+    "খ": "খ নং চিত্র",
+    "গ": "গ নং চিত্র",
+    "ঘ": "ঘ নং চিত্র"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-181-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0203",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একজন খেলোয়াড় m ভরের ফুটবল নিম্নের চিত্রের ন্যায় শট করলেন।\nH বিন্দুতে ফুটবলটির বিভবশক্তি ও গতিশক্তির অণুপাত কোনটি?",
+   "options": {
+    "ক": "$\\sqrt{3}$ : 4",
+    "খ": "$\\sqrt{3}$ : 2",
+    "গ": "3 : 1",
+    "ঘ": "1 : 4"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-202-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0204",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সরলছন্দিত গতি সম্পন্ন কণার গড় গতিশক্তি প্রকাশের ক্ষেত্রে কোন লেখচিত্রটি সঠিক?",
+   "options": {
+    "ক": "ক নং চিত্র",
+    "খ": "খ নং চিত্র",
+    "গ": "গ নং চিত্র",
+    "ঘ": "ঘ নং চিত্র"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-206-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0205",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বস্তুর ভর ধ্রুবক হলে, রৈখিক ভরবেগ (P) এবং গতিশক্তি (K) এর মধ্যে সম্পর্কে প্রকাশক গ্রাফ কোনটি?",
+   "options": {
+    "ক": "ক নং চিত্র",
+    "খ": "খ নং চিত্র",
+    "গ": "গ নং চিত্র",
+    "ঘ": "ঘ নং চিত্র"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-233-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0206",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো বস্তুর (ভরবেগ)$^{২}$ বনাম গতিশক্তির গ্রাফ নিচের কোনটি?",
+   "options": {
+    "ক": "ক নং চিত্র",
+    "খ": "খ নং চিত্র",
+    "গ": "গ নং চিত্র",
+    "ঘ": "ঘ নং চিত্র"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-241-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0207",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "ক নং চিত্র",
+    "খ": "খ নং চিত্র",
+    "গ": "গ নং চিত্র",
+    "ঘ": "ঘ নং চিত্র"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-244-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0208",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বল ও সরণের মধ্যবর্তী কোণের মান কত হলে, কাজের মান শূন্য হবে?",
+   "options": {
+    "ক": "0",
+    "খ": "90°",
+    "গ": "180°",
+    "ঘ": "360°"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-283-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0209",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "চিত্রের 20 gm ভরের একটি বব সুতা দিয়ে ঝুলানো আছে।\nযেখানে, OA = 1m, AM = 20 cm।\nA বিন্দুতে ববটির বেগ কত?",
+   "options": {
+    "ক": "0.396 ms$^{-1}$",
+    "খ": "3.92 ms$^{-1}$",
+    "গ": "1.98 ms$^{-1}$",
+    "ঘ": "6.29 ms$^{-1}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-285-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-05-mcq-0210",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "চিত্রের 20 gm ভরের একটি বব সুতা দিয়ে ঝুলানো আছে।\nযেখানে, OA = 1m, AM = 20 cm।\nউদ্দীপকের আলোকে নিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "A বিন্দুতে বিভব শক্তি সর্বোচ্চ",
+    "খ": "A বিন্দুতে ত্বরণ শূন্য",
+    "গ": "B বিন্দুতে বিভব শক্তি সর্বোচ্চ",
+    "ঘ": "C বিন্দুতে শুধুমাত্র গতিশক্তি আছে"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-286-0.png"
+   ]
   }
  ]
 }

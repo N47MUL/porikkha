@@ -8005,6 +8005,491 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-phy1-08-mcq-0190",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দোলকটির দোলনকাল 2 sec এবং g = 9.8 ms$^{-2}$।\nBA দূরত্ব অতিক্রম করতে ববটির কত সময় লাগবে?",
+   "options": {
+    "ক": "0.25 sec",
+    "খ": "0.5 sec",
+    "গ": "1 sec",
+    "ঘ": "2 sec"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-2-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-08-mcq-0191",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের লেখচিত্রটি সরল দোলকের কোন সূত্রের প্রয়োগ?",
+   "options": {
+    "ক": "১ম",
+    "খ": "২য়",
+    "গ": "৩য়",
+    "ঘ": "৪র্থ"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-3-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-08-cq-0059",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রে একটি দোলক ABCD পথে দোলছে। B সাম্যবিন্দু এবং A ও D সর্বোচ্চ বিন্দু। [g = 9.8 ms$^{-2}$]",
+    "images": [
+     "data/media/hsc-phy1/fig-9-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-08-cq-0059-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "মহাকর্ষীয় ধ্রুবক কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-08-cq-0059-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "পৃথিবীর কেন্দ্রে অভিকর্ষজ ত্বরণ শূন্য কেন– ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-08-cq-0059-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "'A' বিন্দুতে দোলকটির বিভব শক্তি নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-08-cq-0059-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "'C' বিন্দুতে দোলকটির গতিশক্তি ও বিভব শক্তির তুলনা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-08-mcq-0192",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "চিত্রে m ভরের বস্তুটি অনুভূমিক ঘর্ষণহীন তলে সরল ছন্দিত গতিতে স্পন্দিত হয়েছে। m = 10kg, স্প্রিং ধ্রুবক = 30 Nm$^{-1}$\nA বিন্দুতে ছেড়ে দেওয়ার পূর্বে মুহূর্তে বস্তুটির উপর স্প্রিং কর্তৃক প্রযুক্ত বল কত?",
+   "options": {
+    "ক": "12 N",
+    "খ": "6 N",
+    "গ": "3 N",
+    "ঘ": "2 N"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-62-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-08-mcq-0193",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "চিত্রে m ভরের বস্তুটি অনুভূমিক ঘর্ষণহীন তলে সরল ছন্দিত গতিতে স্পন্দিত হয়েছে। m = 10kg, স্প্রিং ধ্রুবক = 30 Nm$^{-1}$\nকোন অবস্থানে বস্তুটির ত্বরণ সবচেয়ে বেশি",
+   "options": {
+    "ক": "A অবস্থানে",
+    "খ": "B অবস্থানে",
+    "গ": "C অবস্থানে",
+    "ঘ": "E অবস্থানে"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-63-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-08-mcq-0194",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সরল ছন্দিত স্পন্দন সম্পন্ন কণার গতির সমীকরণ x = a cosωt হলে বেগ (v) বনাম সময় (t) লেখচিত্র হবে নিচের কোনটি?",
+   "options": {
+    "ক": "ক নং চিত্র",
+    "খ": "খ নং চিত্র",
+    "গ": "গ নং চিত্র",
+    "ঘ": "ঘ নং চিত্র"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-87-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-08-cq-0060",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "সরল ছন্দিত স্পন্দনে স্পন্দিত একটি কণার গতির সমীকরণ y=25sin(ωt+ϕ)। এখানে স্প্রিং ধ্রুবক k=2000N/m, ভর m=4kg, পর্যায়কাল 40s এবং আদি সরণ 8 cm।",
+    "images": [
+     "data/media/hsc-phy1/fig-113-0.png",
+     "data/media/hsc-phy1/fig-113-1.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-08-cq-0060-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "সান্দ্রতা গুণাঙ্ক (Coefficient of viscosity) কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-08-cq-0060-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কিছু দিন ব্যবহারের পর রবারের বেল্ট কেন ঢিলে হয়ে যায়? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-08-cq-0060-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "৮ সেকেন্ড পর দশা (Phase) এবং আদি দশা (Epoch) নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-08-cq-0060-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক অনুসারে, চিত্রদ্বয়ের (চিত্র-১ ও চিত্র-২) মধ্যে কার পর্যায়কাল বেশি হবে? গাণিতিকভাবে ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-08-cq-0061",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রে সরল দোলকটির জন্য সাম্যবস্থা থেকে নির্দিষ্ট সরণে গতিশক্তি= বিভবশক্তি।",
+    "images": [
+     "data/media/hsc-phy1/fig-143-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-08-cq-0061-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "দশা কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-08-cq-0061-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দোলক ঘড়ি গ্রীষ্মকালে ধীরে চলে-ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-08-cq-0061-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "θ এর মান নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-08-cq-0061-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের মন্তব্যটির সত্যতা যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-08-mcq-0195",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোন লেখচিত্রটি সরল দোলকের ২য় সূত্রকে প্রকাশ করে?",
+   "options": {
+    "ক": "ক নং চিত্র",
+    "খ": "খ নং চিত্র",
+    "গ": "গ নং চিত্র",
+    "ঘ": "ঘ নং চিত্র"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-195-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-08-mcq-0196",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "x = A sinwt, সমীকরণটি একটি সরল ছন্দিত স্পন্দনের সাধারণ সমীকরণ। বেগ বনাম সময় লেখচিত্রটি হলো-",
+   "options": {
+    "ক": "ক নং চিত্র",
+    "খ": "খ নং চিত্র",
+    "গ": "গ নং চিত্র",
+    "ঘ": "ঘ নং চিত্র"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-215-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-08-mcq-0197",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোন লেখচিত্রটি সরলদোলকের তৃতীয় সূত্রকে প্রকাশ করে?",
+   "options": {
+    "ক": "ক নং চিত্র",
+    "খ": "খ নং চিত্র",
+    "গ": "গ নং চিত্র",
+    "ঘ": "ঘ নং চিত্র"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-255-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-08-mcq-0198",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "Y = A cos ωt একটি কণার সরণ হলে বেগ বনাম সময় লেখচিত্র কোনটি?",
+   "options": {
+    "ক": "ক নং চিত্র",
+    "খ": "খ নং চিত্র",
+    "গ": "গ নং চিত্র",
+    "ঘ": "ঘ নং চিত্র"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-281-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-08-cq-0062",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-08",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিচের চিত্রে একটি দোলক সরল গতিতে দুলছে। যার সর্বোচ্চ বিস্তার PB। 0.2kg ভরের ববের চারটি বিভিন্ন অবস্থান হল A, B, C এবং D। যেখানে, PB = 0.6m, CQ = 0.4 m. OB = OC = OA = OD = 1m।",
+    "images": [
+     "data/media/hsc-phy1/fig-282-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-08-cq-0062-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "সরল ছন্দিত স্পন্দন কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-08-cq-0062-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "একটি স্প্রিং এর স্প্রিং ধ্রুবক 2.5 N/m বলতে কী বুঝ?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-08-cq-0062-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "A বিন্দুতে ববটির বেগ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-08-cq-0062-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের দোলকটিতে A, B, C বিন্দুতে যান্ত্রিক শক্তির নিত্যতার সূত্রের ব্যত্যয় ঘটবে কিনা গাণিতিকভাবে বিশ্লেষণ করে তোমার মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

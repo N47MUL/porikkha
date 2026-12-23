@@ -4066,6 +4066,232 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-phy1-09-cq-0032",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-09",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "শাহিন তার কলেজের একটি অনুষ্ঠানে 4m মিটার দৈর্ঘে্যর স্টেজ তৈরি করলো। স্টেজের এক প্রান্তে 1mW ক্ষমতার একটি স্পিকার A স্থাপন করলো, স্টেজের মধ্যবিন্দু P সোজাসুজি 3m দূরে O বিন্দুতে P হতে অপর প্রান্তে একই দূরত্বে ও একই ক্ষমতার অপর একটি স্পীকার B স্থাপন করলো। উপরের চিত্রে তা দেখানো হলো:",
+    "images": [
+     "data/media/hsc-phy1/fig-138-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-09-cq-0032-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "শব্দের তীব্রতা কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-09-cq-0032-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কেন্দ্রমুখী বল দ্বারা কাজ শূন্য ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-09-cq-0032-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "স্পিকার A এর জন্য O বিন্দুতে শব্দের তীব্রতা কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-09-cq-0032-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "স্পীকার A ও স্পিকার B উভয় সুইচ অন করলে O বিন্দুতে শব্দের তীব্রতা লেভেল পূর্বাপেক্ষা দ্বিগুণ হবে কী?− বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-09-mcq-0094",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তরঙ্গের বেগ নির্ণয় কর।",
+   "options": {
+    "ক": "3.75 msec$^{-1}$",
+    "খ": "0.375 msec$^{-1}$",
+    "গ": "2 msec$^{-1}$",
+    "ঘ": "0.2 msec$^{-1}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-217-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-09-mcq-0095",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তরঙ্গের P ও Q বিন্দুর দশা পার্থক্য হলো-",
+   "options": {
+    "ক": "0",
+    "খ": "$\\frac{\\pi}{2}$",
+    "গ": "π",
+    "ঘ": "2π"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-218-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-09-mcq-0096",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তরঙ্গটি তরঙ্গদৈর্ঘ্য কত?",
+   "options": {
+    "ক": "4 m",
+    "খ": "2 m",
+    "গ": "3 m",
+    "ঘ": "2.4 m"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-228-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-09-mcq-0097",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তরঙ্গের বেগ 200 ms$^{-1}$ হলে পর্যায়কাল কত?",
+   "options": {
+    "ক": "0.01 s",
+    "খ": "0.015 s",
+    "গ": "0.02 s",
+    "ঘ": "0.05 s"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-229-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-09-mcq-0098",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "Y = 0.6 sin0.12x cos 24t একটি স্থির তরঙ্গের সমীকরণ যা উপর্যুক্ত চিত্র দ্বারা প্রকাশিত X ও Y মিটার এককে।\nস্থির তরঙ্গ গঠনকারী তরঙ্গের বেগ কত ms$^{-1}$?",
+   "options": {
+    "ক": "100",
+    "খ": "200",
+    "গ": "300",
+    "ঘ": "400"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-235-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-09-mcq-0099",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "Y = 0.6 sin0.12x cos 24t একটি স্থির তরঙ্গের সমীকরণ যা উপর্যুক্ত চিত্র দ্বারা প্রকাশিত X ও Y মিটার এককে।\nতরঙ্গটির তরঙ্গদৈঘ্য λ হলে−",
+   "options": {
+    "ক": "PQ = $\\frac{\\lambda}{2}$",
+    "খ": "PQ = $\\frac{3\\lambda}{4}$",
+    "গ": "PQ = λ",
+    "ঘ": "PQ = $\\frac{5\\lambda}{4}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-236-0.png"
+   ]
   }
  ]
 }

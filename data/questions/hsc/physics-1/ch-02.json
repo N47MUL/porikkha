@@ -9116,6 +9116,1101 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-phy1-02-mcq-0223",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "চিত্র: বহমান নদী\nস্রোতের বেগ P কে নাকচ করার জন্য Q এর উপাংশের মান কত হবে?",
+   "options": {
+    "ক": "27 kmh$^{-1}$",
+    "খ": "18 kmh$^{-1}$",
+    "গ": "15.59 kmh$^{-1}$",
+    "ঘ": "9 kmh$^{-1}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-4-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-02-mcq-0224",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "চিত্র: বহমান নদী\nউদ্দীপক অনুসারে–\ni. সাতারুর নূ্যনতম দূরত্বে নদী পার হওয়ার\nসময় = 0.256h\nii. সাতারুর নূ্যনতম সময়ে নদী পার হওয়ার\nসময় = 0.22h\niii. সাতারুর নদী পার হওয়ার সময় = 0.22h\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-5-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-02-cq-0064",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নৌকা বাইচ প্রতিযোগিতায় O বিন্দু হতে করিম OA বরাবর রওনা দিয়ে B বিন্দুতে 5.3 kmh$^{-1}$ বেগে পৌঁছাল। কিন্তু রহিম OB বরাবর রওনা দিয়ে নির্দিষ্ট সময়ে নদী পার হয়ে R বিন্দুতে পৌঁছাল। প্রতিযোগিতার সময় হঠাৎ করে 10 kmh$^{-1}$ বেগে বৃষ্টি শুরু হলো। উভয়ক্ষেত্রে নৌকার বেগ 5 kmh$^{-1}$ ছিল।",
+    "images": [
+     "data/media/hsc-phy1/fig-6-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-02-cq-0064-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ডাইভারজেন্স কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0064-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "বালির উপর দিয়ে হাঁটা কষ্টসাধ্য কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0064-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "রহিম কত সময়ে নদী পার হয়েছিল নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0064-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক অনুসারে, করিমকে বৃষ্টি থেকে রক্ষা পেতে কত কোণে ছাতা ধরতে হবে? গাণিতিকভাবে ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-02-mcq-0225",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "চিত্রে, দুটি ভেক্টরের লব্ধির মান R একটি ভেক্টরের মানের সমান এবং তার সাথে লম্ব; অন্যটির মান–",
+   "options": {
+    "ক": "$\\sqrt{2R}$",
+    "খ": "R$^{2}$",
+    "গ": "$\\sqrt{2}$R",
+    "ঘ": "$\\frac{1}{\\sqrt{2}}$R"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-11-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-02-cq-0065",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "ইঞ্জিনচালিত একটি নৌকার স্রোতের অনুকূলে বেগ 15 kmh$^{-1}$ এবং স্রোতের প্রতিকূলে বেগ 5 kmh$^{-1}$. 5 km প্রস্থবিশিষ্ট একটি নদীতে একজন মাঝি A বিন্দু হতে সোজা অপর পাড়ের B বিন্দুতে পৌঁছানোর জন্য যাত্রা শুরু করে। B বিন্দু থেকে 5 km দূরের C বিন্দু থেকে একই সময় অপর এক ব্যক্তি 4 kmh$^{-1}$ বেগে B বিন্দুর দিকে অগ্রসর হতে থাকে।",
+    "images": [
+     "data/media/hsc-phy1/fig-23-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-02-cq-0065-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ব্যাসার্ধ ভেক্টর কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0065-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\hat{k}$ × $\\hat{j}$ একটি একক ভেক্টর –ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0065-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "B বিন্দুতে পৌঁছানোর জন্য মাঝি কত কোণে যাত্রা শুরু করেছিল?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0065-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "মাঝি B বিন্দুতে পৌঁছলে অপর ব্যক্তির সাথে তার সাক্ষাৎ হয়েছিল কি-না গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-02-cq-0066",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রে দুটি বিন্দু M ও N এর স্থানাঙ্ক দেয়া আছে। $\\overrightarrow{OM}$ ও $\\overrightarrow{ON}$ বিন্দুদ্বয়ের অবস্থান ভেক্টর নির্দেশ করে।",
+    "images": [
+     "data/media/hsc-phy1/fig-24-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-02-cq-0066-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "কার্ল এর সংজ্ঞা দাও।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0066-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ভেক্টর ক্ষেত্রের ডাইভারজেন্স স্কেলার রাশি –ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0066-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "$\\overrightarrow{ON}$ এর উপর $\\overrightarrow{OM}$ এর লম্ব-অভিক্ষেপ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0066-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ΔOMN সমকোণী ত্রিভুজ কিনা গাণিতিকভাবে বিশ্লেষণ করে মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-02-cq-0067",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\vec{A}$ = 2$\\hat{i}$ − 2$\\hat{j}$ + 2$\\hat{k}$ এবং $\\vec{B}$ = $\\hat{i}$ − 3$\\hat{j}$ + 6$\\hat{k}$",
+    "images": [
+     "data/media/hsc-phy1/fig-40-0.png",
+     "data/media/hsc-phy1/fig-40-1.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-02-cq-0067-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "কার্ল কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0067-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দুটি সমমানের ভেক্টরের লব্ধি তাদের অন্তর্গত কোণকে সমদ্বিখন্ডিত করে − ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0067-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "ভেক্টর $\\vec{B}$ বরাবর $\\vec{A}$ এর লম্ব অভিক্ষেপ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0067-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের আলোকে θ$_{1}$ = θ$_{2}$ হওয়া সম্ভব কি-না গাণিতিক বিশ্লেষণের মাধ্যমে তোমার মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-02-cq-0068",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "উপরের চিত্রে তমাল 'P' বিন্দু থেকে নৌকা চালিয়ে নদীর অপর পাড়ে যাচ্ছে। সে PS বরাবর 5 kmh$^{-1}$ বেগে নৌকা চালিয়ে নদীর অপর পাড়ের M বিন্দুতে পৌঁছায়। [নদীর প্রস্থ PQ = 2 km]",
+    "images": [
+     "data/media/hsc-phy1/fig-57-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-02-cq-0068-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ভেক্টর অপারেটর কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0068-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কেন্দ্রমুখী বল কোন কোন বিষয়ের উপর নির্ভর করে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0068-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "QM এর দূরত্ব নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0068-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "PS বরাবর নৌকা চালিয়ে 'M' বিন্দুতে পৌঁছার সময় এবং P থেকে স্রোতহীন অবস্থায় সরাসরি নৌকা চালিয়ে Q-তে পৌঁছার সময়ের পার্থক্য গাণিতিক বিশ্লেষণপূর্বক নির্ণয় করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-02-cq-0069",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "স্রোতের অনুকূলে নৌকার বেগ 20 kmh$^{-1}$ এবং স্রোতের প্রতিকূলে নৌকার বেগ 10 kmh$^{-1}$। নদীর বিস্তার 2 km।",
+    "images": [
+     "data/media/hsc-phy1/fig-64-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-02-cq-0069-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "কার্ল এর সংজ্ঞা দাও।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0069-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\vec{r}$ = 5$\\hat{i}$ + 3$\\hat{j}$ একটি সীমাবদ্ধ ভেক্টর− ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0069-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "A হতে সোজা অপর পাড়ের B বিন্দুতে পৌঁছতে হলে নৌকাটিকে কোন দিকে চালনা করতে হবে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0069-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "নদী পার হওয়ার জন্য নৌকাটি যদি A বিন্দু হতে সোজাসুজি রওয়ানা করতো তাহলে নদী পার হতে পূর্বের চেয়ে সময় কম না বেশি লাগতো? গাণিতিক বিশ্লেষণ করে মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-02-cq-0070",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$\\vec{C}$ ভেক্টরটি $\\vec{A}$ ও $\\vec{B}$ ভেক্টরের উপর লম্ব।\n$\\vec{A}$ = − $\\hat{i}$ − 3$\\hat{j}$ + 2$\\hat{k}$ এবং $\\vec{B}$ = 2$\\hat{i}$ − 2$\\hat{j}$ − 2$\\hat{k}$.",
+    "images": [
+     "data/media/hsc-phy1/fig-68-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-02-cq-0070-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "সীমাবদ্ধ ভেক্টর কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0070-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "বল ও সরণ ভেক্টর রাশি হলেও কাজ স্কেলার রাশি কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0070-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "ভেক্টর $\\vec{C}$ বরাবর একক ভেক্টর নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0070-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক অনুযায়ী গাণিতিকভাবে যাচাই কর যে, $\\vec{P}$ + $\\vec{Q}$ = $\\vec{R}$।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-02-mcq-0226",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নদীর দৈর্ঘ্য বরাবর চলমান ট্রলারে বাধা রশির টান T হলে−\ni. ট্রলারের হালদ্বারা নাকচ হয় T cosθ\nii. ট্রলার সামনে এগিয়ে যায় T sinθ দ্বারা\niii. θ এর মান কমলে ট্রলারের বেগ বৃদ্ধি পায়\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-74-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-02-cq-0071",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "AB বরাবর সুজনের নৌকার বেগ = 6 ms$^{-1}$\nAC বরাবর কুবেরের নৌকার বেগ = 5.5 ms$^{-1}$\nCB বরাবর স্রোতের বেগ = 1.2 ms$^{-1}$\nনদীর প্রস্থ, AB = 400 m.",
+    "images": [
+     "data/media/hsc-phy1/fig-75-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-02-cq-0071-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "অবস্থান ভেক্টর কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0071-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ট্রলি ব্যাগের হাতল লম্বা রাখা হয় কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0071-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "কুবেরের নৌকা প্রকৃতপক্ষে কত মানের বেগে অপর পাড়ে পৌঁছাল? নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0071-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "সুজন ও কুবেরের মধ্যে কে আগে অপর পাড়ে পৌঁছাবে? গাণিতিক বিশ্লেষণসহ মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-02-cq-0072",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি কণার উপর $\\vec{F}$ = (−5$\\hat{i}$ − 3$\\hat{j}$ − 6$\\hat{k}$)N বল প্রয়োগ করায় কণাটি P(−6, 7, −1) বিন্দু থেকে Q(−3, −8, 4) বিন্দুতে স্থানান্তরিত হলো।",
+    "images": [
+     "data/media/hsc-phy1/fig-90-0.png",
+     "data/media/hsc-phy1/fig-90-1.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-02-cq-0072-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "বিসদৃশ ভেক্টর কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0072-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "চারটি ভেক্টরের লব্ধি কখন শূন্য হবে− চিত্রের সাহায্যে ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0072-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের কণাটির সরণ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0072-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে উল্লিখিত বলটি কেন্দ্রমুখী বল ছিল কিনা− গাণিতিকভাবে ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-02-mcq-0227",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "OABC ক্ষেত্রের ক্ষেত্রফল–",
+   "options": {
+    "ক": "$\\frac{1}{\\sqrt{2}}$",
+    "খ": "$\\sqrt{2}$",
+    "গ": "2",
+    "ঘ": "2$\\sqrt{2}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-95-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-02-cq-0073",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "OACB একটি সামান্তরিক, কোণ AOB = 30°, $\\overrightarrow{OA}$ = $\\vec{P}$, $\\overrightarrow{OB}$ = $\\vec{Q}$। $\\vec{P}$ এবং $\\vec{Q}$ এর মান যথাক্রমে 5 এবং 3।",
+    "images": [
+     "data/media/hsc-phy1/fig-109-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-02-cq-0073-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "সমরেখ ভেক্টর কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0073-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ডাইভারজেন্স এর তাৎপর্য কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0073-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "$\\vec{P}$ − $\\vec{Q}$ এর মান নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0073-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, ত্রিভুজ AOC-এর ক্ষেত্রফল + ত্রিভুজ BOC-এর ক্ষেত্রফল = সামান্তরিক OACB-এর ক্ষেত্রফল। গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-02-cq-0074",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "400 মিটার প্রশস্ত একটি নদীতে স্রোতের বেগ 2ms$^{-1}$। একটি নৌকা পানির সাপেক্ষে 10ms$^{-1}$ বেগে নদীর সাথে লম্বভাবে চলছে।",
+    "images": [
+     "data/media/hsc-phy1/fig-110-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-02-cq-0074-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "নাল ভেক্টর কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0074-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দড়ির উপর হাঁটার সময় জাদুকর হাতে লাঠি নেন কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0074-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "নৌকাটির অপর পাড়ে পৌঁছাতে কত সময় লাগবে তা নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0074-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "যাত্রাবিন্দু (A) হতে নৌকাটি সোজাসুজি অপর পাড় বরাবর যাত্রা শুরু করলে তা কত দূরে (AC) এবং কোন দিকে (θ) অপর পাড়ে পৌঁছাবে? গাণিতিকভাবে ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-02-cq-0075",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রানুসারে একটি গাড়ী 4.62ms$^{-1}$ বেগে v এর দিকে চলছে। বাতাসের দিক u এর দিকে। গাড়ীর উপর 8ms$^{-1}$ বেগে লম্বভাবে বৃষ্টি পড়ছে। যার দিক M এর দিকে।",
+    "images": [
+     "data/media/hsc-phy1/fig-134-0.png",
+     "data/media/hsc-phy1/fig-134-1.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-02-cq-0075-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "পোলার ভেক্টর কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0075-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "বৈদু্যতিক ফ্যান ঘুরলে আমরা বাতাস পাই কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0075-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "চলার সময় গাড়ীর সামনের কাঁচ ভিজলেও পিছনের কাঁচ ভিজেনি-চিত্র এঁকে বুঝিয়ে দাও।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0075-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "গাড়ীর ছাদে বসা একজন লোক 40° কোণে ছাতা ধরলে বৃষ্টির হাত থেকে রক্ষা পাবে কিনা? গাণিতিক বিশ্লেষণের মাধ্যমে বুঝিয়ে দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-02-cq-0076",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "m = 5kg ভরের একটি বস্তুর উপর একই সময়ে তিনটি বল ক্রিয়া করছে যা ১নং চিত্রে দেখানো হলো।",
+    "images": [
+     "data/media/hsc-phy1/fig-142-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-02-cq-0076-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "অবস্থান ভেক্টর কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0076-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "নৌকার গুণ টানার ক্ষেত্রে রশি লম্বা রাখা হয় কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0076-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "১নং চিত্রে বস্তুটির উপর ক্রিয়াশীল নিট বলের মান কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0076-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "চিত্র-১ এর আলোকে চিত্র-২ এর সঠিকতা যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-02-cq-0077",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একজন মাঝি 5 km প্রশস্ত একটি নদীর পাড়ের A বিন্দু হতে 16 kmh$^{-1}$ বেগে একটি নৌকা চালিয়ে নদীর অপর পাড়ে যাওয়ার জন্য যাত্রা শুরু করল। একজন লোক নৌকা চলার শুরু হতে অপর পাড়ের B বিন্দুতে 25 মিনিট অপেক্ষা করে চলে গেল। নদীতে স্রোতের বেগ 8 kmh$^{-1}$।",
+    "images": [
+     "data/media/hsc-phy1/fig-158-0.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy1-02-cq-0077-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "আয়ত একক ভেক্টর কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0077-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ঘূর্নন অক্ষের সাপেক্ষে বৈদু্যতিক পাখার সকল বিন্দুতে কৌনিক বেগ সমান কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0077-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "নৌকাটির লব্ধি বেগ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy1-02-cq-0077-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "নৌকাটিকে কীভাবে চালনা করলে সোজা অপর পাড়ের B বিন্দুতে পৌছাতে পারবে? অপেক্ষমাণ লোকটির সাথে মাঝির সাক্ষাৎ হয়েছিল কি? গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy1-02-mcq-0228",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "স্রোতের বেগ P-কে নাকচ করার জন্য Q-এর উপাংশের মান কত হবে?",
+   "options": {
+    "ক": "27 km/h",
+    "খ": "15.59 km/h",
+    "গ": "18 km/h",
+    "ঘ": "9 km/h"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-164-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-02-mcq-0229",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক অনুসারে-\ni. সর্বনিম্ন দূরত্বে নদী পার হতে সাঁতারুর সময় লাগে 0.256 h\nii. সর্বনিম্ন সময়ে নদী পার হতে সাঁতারুর সময় লাগে 0.256 h\niii. সর্বনিম্ন সময়ে নদী পার হতে সাঁতারুর সময় লাগে 0.22 h\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-165-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-02-mcq-0230",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বায়ুর বাধা উপেক্ষা করলে, P বিন্দু থেকে নিক্ষিপ্ত একটি পাথর প্যারাবোলিক পথে চরে যার সর্বোচ্চ বিন্দু T। পাথরটি অবতরণের ঠিক আগে Q বিন্দুতে পৌঁছায়। পাথরের ত্বরণের উলম্ব উপাংশটি-",
+   "options": {
+    "ক": "T বিন্দুতে শূন্য",
+    "খ": "T বিন্দুতে সর্বোচ্চ",
+    "গ": "Q বিন্দুতে সর্বোচ্চ",
+    "ঘ": "Q এবং T বিন্দুতে একই"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-167-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-02-mcq-0231",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "চিত্রে $\\vec{P}$ = $\\vec{Q}$ হলে $\\vec{P}$ এর সাথে লব্ধির দিক নিম্নের কোনটি হবে?",
+   "options": {
+    "ক": "15°",
+    "খ": "30°",
+    "গ": "45°",
+    "ঘ": "60°"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-201-0.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-02-mcq-0232",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "চিত্রটি একটি ভেক্টর ক্ষেত্রের ডাইভারজেন্স হলে কোনটি সঠিক?",
+   "options": {
+    "ক": "$\\overrightarrow{\\Delta}$ × $\\vec{V}$ = 0",
+    "খ": "$\\overrightarrow{\\Delta}$.$\\vec{V}$ = 0",
+    "গ": "$\\overrightarrow{\\Delta}$.$\\vec{V}$ = '+'ve",
+    "ঘ": "$\\overrightarrow{\\Delta}$ × $\\vec{V}$ = '−'ve"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-231-0.png"
+   ]
   }
  ]
 }

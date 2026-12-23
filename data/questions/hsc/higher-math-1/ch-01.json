@@ -1,0 +1,1664 @@
+{
+ "chapter": "ch-01",
+ "questions": [
+  {
+   "id": "hsc-hm1-01-cq-0001",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A =$\\begin{bmatrix} a & a + 1 \\\\ - a + 1 & - a \\end{bmatrix}$, B=$\\begin{bmatrix} 2 & 1 & 3 \\\\ 1 & 0 & 2 \\\\ 3 & 4 & - 5 \\end{bmatrix}$, X= $\\begin{bmatrix} x \\\\ y \\\\ x \\end{bmatrix}$\nএবং C=$\\begin{bmatrix} 4 \\\\ 0 \\\\ 2 \\end{bmatrix}$.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0001-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "a = 5 হলে দেখাও যে, A একটি অভেদঘাতি ম্যাট্রিক্স।",
+     "modelAnswer": "দেওয়া আছে, A = $\\begin{bmatrix} a & a + 1 \\\\ - a + 1 & - a \\end{bmatrix}$a = 5 হলে,\nA = $\\begin{bmatrix} a & a + 1 \\\\ - a + 1 & - a \\end{bmatrix}$\n=$\\begin{bmatrix} 5 & 6 \\\\ - 4 & - 5 \\end{bmatrix}$\n$A^{2}$=A.A\n=$\\begin{bmatrix} 5 & 6 \\\\ - 4 & - 5 \\end{bmatrix}\\begin{bmatrix} 5 & 6 \\\\ - 4 & - 5 \\end{bmatrix}$\n=$\\begin{bmatrix} 525 - 24 & 30 - 30 \\\\ - 20 + 20 & - 24 + 25 \\end{bmatrix}$\n=$\\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix}$=I\nযেহেতু $A^{2}$=Iসুতরাং A একটি অভেদঘাতি ম্যাট্টিক্স । (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0001-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$B^{T}$বিপরীত ম্যাট্রিক্স নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, B= $\\begin{bmatrix} 2 & 1 & 3 \\\\ 1 & 0 & 2 \\\\ 3 & 4 & - 5 \\end{bmatrix}$\n∴ $B^{T}$=$\\begin{bmatrix} 2 & 1 & 3 \\\\ 1 & 0 & 2 \\\\ 3 & 4 & - 5 \\end{bmatrix}{}^{T}$\n=$\\begin{bmatrix} 2 & 1 & 3 \\\\ 1 & 0 & 4 \\\\ 3 & 2 & 5 \\end{bmatrix}$\n$B^{T=}$ $\\begin{bmatrix} 2 & 1 & 3 \\\\ 1 & 0 & 4 \\\\ 3 & 2 & 5 \\end{bmatrix}$\n=2(0-8)-1(-5-12)+3(2-0)\n=-16+17+6\n=7≠0\n$B^{T}$ এর সহগুনকসমূহ :\n$B^{T}_{11}$=$\\left| \\begin{matrix} 0 & 4 \\\\ 2 & - 5 \\end{matrix} \\right|$=0-8=-8\n$B^{T}_{12}$=-$\\left| \\begin{matrix} 1 & 4 \\\\ 3 & - 5 \\end{matrix} \\right|$=-(-5-12) =17\n$B^{T}_{13}$=-$\\left| \\begin{matrix} 1 & 0 \\\\ 3 & 2 \\end{matrix} \\right|$=2-0=2\n$B^{T}_{21}$=-$\\left| \\begin{matrix} 1 & 3 \\\\ 2 & - 5 \\end{matrix} \\right|$=-(-5-6) = 17\n$B^{T}_{22}$=$\\left| \\begin{matrix} 2 & 3 \\\\ 3 & - 5 \\end{matrix} \\right|$=-10-9) = -19\n$B^{T}_{23}$=-$\\left| \\begin{matrix} 2 & 1 \\\\ 3 & 2 \\end{matrix} \\right|$=-(4-3) = -1\n$B^{T}_{31}$=-$\\left| \\begin{matrix} 1 & 3 \\\\ 0 & 4 \\end{matrix} \\right|$=-4-0=4\n$B^{T}_{32}$=-$\\left| \\begin{matrix} 2 & 3 \\\\ 1 & 4 \\end{matrix} \\right|$=-(8-3) = -5\n$B^{T}_{33}$=-$\\left| \\begin{matrix} 2 & 1 \\\\ 1 & 0 \\end{matrix} \\right|$=-0-1=-1\nAdj $B^{T}$=$\\begin{bmatrix} B_{11}^{T} & B_{12}^{T} & B_{13}^{T} \\\\ B_{21}^{T} & B_{22}^{T} & B_{23}^{T} \\\\ B_{31}^{T} & B_{32}^{T} & B_{33}^{T} \\end{bmatrix}$\n$B^{T}$ এর বিপরীত ম্যাট্রিক্স, ($B^{T}$ $)^{-1}$=$\\frac{\\mathbf{1}}{\\mathbf{B}\\mathbf{T}}$.Adj $B^{T}$\n=$\\frac{1}{7}\\begin{bmatrix} - 8 & 11 & 4 \\\\ 17 & 0 & 2 \\\\ 3 & 4 & - 5 \\end{bmatrix}$\n=$\\begin{bmatrix} \\frac{- 8}{7} & \\frac{11}{7} & \\frac{4}{7} \\\\ \\frac{17}{7} & \\frac{- 19}{7} & \\frac{- 5}{7} \\\\ \\frac{2}{7} & \\frac{- 1}{7} & \\frac{- 1}{7} \\end{bmatrix}$\nনির্ণেয় $B^{T}$ এর বিপরীত ম্যাট্রিক্স,$\\begin{bmatrix} \\frac{- 8}{7} & \\frac{11}{7} & \\frac{4}{7} \\\\ \\frac{17}{7} & \\frac{- 19}{7} & \\frac{- 5}{7} \\\\ \\frac{2}{7} & \\frac{- 1}{7} & \\frac{- 1}{7} \\end{bmatrix}$"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0001-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "BX = C হলে, ক্রেমারের সূত্র ব্যবহার করে সমাধান কর।",
+     "modelAnswer": "দেওয়া আছে, B=$\\begin{bmatrix} 2 & 1 & 3 \\\\ 1 & 0 & 2 \\\\ 3 & 4 & - 5 \\end{bmatrix}$ , X= $\\begin{bmatrix} x \\\\ y \\\\ x \\end{bmatrix}$এবং C =$\\begin{bmatrix} 4 \\\\ 0 \\\\ 2 \\end{bmatrix}$.\nBX = C হলে, $\\begin{bmatrix} 2 & 1 & 3 \\\\ 1 & 0 & 2 \\\\ 3 & 4 & - 5 \\end{bmatrix}\\begin{bmatrix} x \\\\ y \\\\ x \\end{bmatrix}$=$\\begin{bmatrix} 4 \\\\ 0 \\\\ 2 \\end{bmatrix}$\nবা, $\\begin{bmatrix} 2x + y + 3Z \\\\ x + 0y + 2z \\\\ 3x + 4y - 5z \\end{bmatrix}$=$\\begin{bmatrix} 4 \\\\ 0 \\\\ 2 \\end{bmatrix}$\n∴ $\\begin{matrix} 2x + y + 3Z = 4 \\\\ x + 0y + 2z = 0 \\\\ 3x + 4y - 5z = 2 \\end{matrix}$\n∴ D = $\\left| \\begin{matrix} 2 & 1 & 3 \\\\ 1 & 0 & 2 \\\\ 3 & 4 & - 5 \\end{matrix} \\right|$\n= 2(0 – 8) –1(-5 – 6) + 3 (4 – 0)\n= -16 + 11 + 12 = 7\n$D_{y}$ = $\\left| \\begin{matrix} 4 & 1 & 3 \\\\ 0 & 0 & 2 \\\\ 2 & 4 & - 5 \\end{matrix} \\right|$\n= 4(0 – 8) – 1(-0 – 4) + 3 (0 – 0)\n= –32 + 4 + 0 = 28.\n$D_{y}$ = $\\left| \\begin{matrix} 2 & 4 & 3 \\\\ 1 & 0 & 2 \\\\ 3 & 2 & - 5 \\end{matrix} \\right|$\n= 2(0 – 4) – 4(–5 – 6) + 3 (2- 0)\n= –8 + 44 + 6 = 42.\n$D_{z}$ = $\\left| \\begin{matrix} 2 & 1 & 4 \\\\ 1 & 0 & 0 \\\\ 3 & 4 & 2 \\end{matrix} \\right|$\n= 2(0 – 0) – 1(2 – 0) + 4 (4 - 0)\n= 0 –2 + 16 = 14.\n∴ x =$\\frac{D_{x}}{D}$ = $\\frac{- 28}{7}$ = ৪; y = $\\frac{D_{y}}{D}$ = $\\frac{42}{7}$ = 6 এবংz =$\\frac{D_{z}}{D}$ = $\\frac{14}{7}$ = 2\nনির্ণেয় সমাধান, (x, y, z) = (-4, 6, 2)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0002",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A = $\\begin{bmatrix} 12 & 3 & 0 \\\\ 1 & 2 & 1 \\\\ 6 & 1 & 0 \\end{bmatrix}$, B = $\\begin{bmatrix} 1 & 0 & 1 \\\\ 0 & 2 & 0 \\\\ 3 & 0 & 1 \\end{bmatrix}$,C = $\\begin{bmatrix} x \\\\ y \\\\ z \\end{bmatrix}$, D = $\\begin{bmatrix} 1 \\\\ 2 \\\\ 1 \\end{bmatrix}$,",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0002-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\left| \\begin{matrix} A \\end{matrix} \\right|$এর (3, 2) তম ভূক্তির সহগুণক নির্ণয় কর।",
+     "modelAnswer": "$\\left| \\begin{matrix} A \\end{matrix} \\right|\\left| \\begin{matrix} 12 & 3 & 0 \\\\ 1 & 2 & 1 \\\\ 16 & 1 & 0 \\end{matrix} \\right|$\n∴$\\left| \\begin{matrix} A \\end{matrix} \\right|$ এর (3, 2) তম ভুক্তির সহগুণক = $- \\ \\left| \\begin{matrix} 12 & 0 \\\\ 1 & 1 \\end{matrix} \\right|$\n= $- \\ (12 - 0) = \\  - 12$\nনির্ণেয় (3,2) তম ভুক্তির সহগুণক $\\mathbf{- 12}$"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0002-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$5A_{2}$ – 3Iনির্ণয় কর, যেখানে Iঅভেদ ম্যাট্রিক্স।",
+     "modelAnswer": "$A^{2}$ = A.A\n= $\\begin{bmatrix} 12 & 3 & 0 \\\\ 1 & 2 & 1 \\\\ 6 & 1 & 0 \\end{bmatrix}\\begin{bmatrix} 12 & 3 & 0 \\\\ 1 & 2 & 1 \\\\ 6 & 1 & 0 \\end{bmatrix}$\n=$\\begin{bmatrix} 12 \\times 12 + 3\\  \\times 1 + 0\\  \\times 6 & 12 \\times 3 + 3 \\times 2 + 0 \\times 1 & 12 \\times 0 + 3 \\times 1 + 0 \\times 0 \\\\ 1 \\times 12 + 2 \\times 1 + 1 \\times 6 & 1 \\times 3 + 2 \\times 2 + 1 \\times 1 & 1 \\times 0 + 2 \\times 1 + 1 \\times 0 \\\\ 6 \\times 12 + 1 \\times 1 + 0 \\times 6 & 6 \\times 3 + 1 \\times 2 + 0 \\times 1 & 6 \\times 0 + 1 \\times 1 + 0 \\times 0 \\end{bmatrix}$\n= $\\begin{bmatrix} 147 & 42 & 3 \\\\ 20 & 8 & 2 \\\\ 73 & 20 & 1 \\end{bmatrix}$\nএখন, $5A^{2}$ $- 3I = 5\\begin{bmatrix} 147 & 42 & 3 \\\\ 20 & 8 & 2 \\\\ 73 & 20 & 1 \\end{bmatrix} - 3\\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{bmatrix}$\n= $\\begin{bmatrix} 735 & 210 & 15 \\\\ 100 & 40 & 10 \\\\ 365 & 100 & 5 \\end{bmatrix} - \\ \\begin{bmatrix} 3 & 0 & 0 \\\\ 0 & 3 & 0 \\\\ 0 & 0 & 3 \\end{bmatrix}$\n= $\\begin{bmatrix} 732 & 210 & 15 \\\\ 100 & 37 & 10 \\\\ 365 & 100 & 2 \\end{bmatrix}$"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0002-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "BC = Dহলে, ক্রেমারের নিয়মে সমীকরণ জোটটি সমাধান কর।",
+     "modelAnswer": "BC = D হলে, = $\\begin{bmatrix} 1 & 0 & 1 \\\\ 0 & 2 & 0 \\\\ 3 & 0 & 1 \\end{bmatrix}\\begin{bmatrix} x \\\\ y \\\\ z \\end{bmatrix}$ = $\\begin{bmatrix} 1 \\\\ 2 \\\\ 1 \\end{bmatrix}$\nবা, $\\begin{bmatrix} x + 0.y + z \\\\ 0.x + 2y + 0.z \\\\ 3x + 0.y + z \\end{bmatrix}$= $\\begin{bmatrix} 1 \\\\ 2 \\\\ 1 \\end{bmatrix}$\n∴ $\\begin{matrix} x + 0.y + z = 1 \\\\ 0.x + 2y + 0.z = 2 \\\\ 3x + 0.y + z = 1 \\end{matrix}$\n∴ $\\mathrm{\\Delta}\\  = \\ \\left| \\begin{matrix} 1 & 0 & 1 \\\\ 0 & 2 & 0 \\\\ 3 & 0 & 1 \\end{matrix} \\right|$= 1(2-0)+0+1(0-6)=2-6=-4\n${\\mathrm{\\Delta}\\ }_{x} = \\left| \\begin{matrix} 1 & 0 & 1 \\\\ 2 & 2 & 0 \\\\ 1 & 0 & 1 \\end{matrix} \\right|$= 1(2-0)+0+1(0-2)=2-2=0\n${\\mathrm{\\Delta}\\ }_{y} = \\left| \\begin{matrix} 1 & 1 & 1 \\\\ 0 & 2 & 0 \\\\ 3 & 1 & 1 \\end{matrix} \\right|$ =1(2-0)-1(0-0) +1(0-6)=2-6=-4\nএবং ${\\mathrm{\\Delta}\\ }_{z} = \\left| \\begin{matrix} 1 & 0 & 1 \\\\ 0 & 2 & 2 \\\\ 3 & 0 & 1 \\end{matrix} \\right|$= 1(2-0)-0+1(0-6)=2-6=-4\n∴ $x\\  = \\ \\frac{{\\mathrm{\\Delta}\\ }_{x}}{\\mathrm{\\Delta}\\ } = \\ \\frac{0}{- 4\\ } = 0;y = \\ \\frac{{\\mathrm{\\Delta}\\ }_{y}}{\\mathrm{\\Delta}\\ } = \\ \\frac{- 4}{- 4\\ }$ = 1এবং $z = \\ \\frac{{\\mathrm{\\Delta}\\ }_{z}}{\\mathrm{\\Delta}\\ } = \\ \\frac{- 4}{- 4\\ }$ = 1\nনির্ণেয় সমাধান : (x,y,z) = (0,1,1)."
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0003",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 8,
+   "stimulus": {
+    "text": "A =$\\begin{bmatrix} 3 + x & 4 & 2 \\\\ 4 & 2 + x & 3 \\\\ 2 & 3 & 4 + x \\end{bmatrix}$,",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0003-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$B + 2I = \\ \\begin{pmatrix} 4 & 3 \\\\ 2 & 5 \\end{pmatrix}$হলে B নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে,$\\ B + 2I = \\ \\begin{pmatrix} 4 & 3 \\\\ 2 & 5 \\end{pmatrix}$\nবা, $B = \\ \\begin{pmatrix} 4 & 3 \\\\ 2 & 5 \\end{pmatrix} - 2I = \\begin{pmatrix} 4 & 3 \\\\ 2 & 5 \\end{pmatrix} - 2\\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix}$ $= \\ \\begin{pmatrix} 4 & 3 \\\\ 2 & 5 \\end{pmatrix} - \\begin{pmatrix} 2 & 0 \\\\ 0 & 2 \\end{pmatrix} = \\begin{pmatrix} 2 & 3 \\\\ 2 & 3 \\end{pmatrix}$\nনির্ণেয় $B = \\begin{pmatrix} 2 & 3 \\\\ 2 & 3 \\end{pmatrix}$"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0003-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\left| \\begin{matrix} A \\end{matrix} \\right|$ = 0 হলে সমাধান সেট নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে,A =$\\begin{bmatrix} 3 + x & 4 & 2 \\\\ 4 & 2 + x & 3 \\\\ 2 & 3 & 4 + x \\end{bmatrix}$\n$\\left| \\begin{matrix} A \\end{matrix} \\right|$ = 0 হলে, $\\left| \\begin{matrix} 3 + x & 4 & 2 \\\\ 4 & 2 + x & 3 \\\\ 2 & 3 & 4 + x \\end{matrix} \\right|$ = 0\nবা,(3+x) {(2+x) (4+x)-9}-4(16+4x-6)+2(12-4-2x) = 0\nবা, (3+x) ($x^{2}$+6x+8-9)-4(4x+10)+2(8-2X) = 0\nবা, $x^{3}$+$6x^{2}$-x+$3x^{2}$+18x-3-16x-40+16-4x = 0\nবা, $x^{3}$+$9x^{2}$-3x-27= 0\nবা, $x^{2}$(x+9)-3(x+9) = 0\nবা, (x+9)($x^{2}$-3) = 0\nহয়, x+9 = 0 অথবা, $x^{2}$-3= 0\nবা, x -9 বা, $x^{2}$ = 3\nবা, x = $\\pm \\sqrt{3}$\nনির্ণেয় সমাধান সেট = {-9$\\sqrt{\\mathbf{3}}\\mathbf{,\\ }\\sqrt{\\mathbf{3}}\\mathbf{\\}}$"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0003-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "x = $- 1$হলে,$A^{-1}$নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে,A =$\\begin{bmatrix} 3 + x & 4 & 2 \\\\ 4 & 2 + x & 3 \\\\ 2 & 3 & 4 + x \\end{bmatrix}$\nx = -1 হলে, A =$\\begin{bmatrix} 2 & 4 & 2 \\\\ 4 & 1 & 3 \\\\ 2 & 3 & 3 \\end{bmatrix}$\n∴ $\\left| \\begin{matrix} A \\end{matrix} \\right|$ = 2(3-9)-4(12-6)+2(12-2)\n= -12-24+20 = -16 ≠ 0\n∴ $\\left| \\begin{matrix} A \\end{matrix} \\right|$≠ 0\n∴ $A^{-1}$ বিদ্যামান।\nএখন, $A_{11}$ = $\\left| \\begin{matrix} 1 & 3 \\\\ 3 & 3 \\end{matrix} \\right|$= $3 - 9\\  = \\  - 6$\n$A_{12}$ = $\\left| \\begin{matrix} 4 & 3 \\\\ 2 & 3 \\end{matrix} \\right|$= $- (12 - 6)\\  = \\  - 6$\n$A_{13}$ = $\\left| \\begin{matrix} 4 & 1 \\\\ 2 & 3 \\end{matrix} \\right|$= $12 - 2\\  = \\ 10$\n$A_{21}$ = $\\left| \\begin{matrix} 4 & 2 \\\\ 3 & 3 \\end{matrix} \\right|$= $(12 - 6)\\  = \\ 10$\n$A_{22}$ = $\\left| \\begin{matrix} 2 & 2 \\\\ 2 & 3 \\end{matrix} \\right|$= $6 - 4\\  = \\ 2$\n$A_{23}$ = $\\left| \\begin{matrix} 2 & 4 \\\\ 2 & 3 \\end{matrix} \\right|$= $- (6 - 8) = 2s$\n$A_{31}$ = $\\left| \\begin{matrix} 2 & 2 \\\\ 1 & 3 \\end{matrix} \\right| = \\ 12 - 2 = 10$\n$A_{32}$ = $\\left| \\begin{matrix} 2 & 2 \\\\ 4 & 3 \\end{matrix} \\right| = - (6 - 8)\\  = \\ 2$\n$A_{33}$ = $\\left| \\begin{matrix} 2 & 4 \\\\ 4 & 1 \\end{matrix} \\right| = 2 - 16 = \\  - 14$\nAdj A =$\\begin{bmatrix} A_{11} & A_{12} & A_{13} \\\\ A_{21} & A_{22} & A_{23} \\\\ A_{31} & A_{32} & A_{33} \\end{bmatrix}$\n= $\\begin{bmatrix} - 6 & - 6 & 10 \\\\ - 3 & 2 & 2 \\\\ 10 & 2 & - 14 \\end{bmatrix}$\n= $\\begin{bmatrix} - 6 & - 6 & 10 \\\\ - 6 & 2 & 2 \\\\ 10 & 2 & - 14 \\end{bmatrix}$\n$A^{-1}$ = $\\frac{1}{\\left| \\begin{matrix} A \\end{matrix} \\right|}$ Adj A\n= $\\frac{1}{- 16}\\begin{bmatrix} - 6 & - 6 & 10 \\\\ - 6 & 2 & 2 \\\\ 10 & 2 & - 14 \\end{bmatrix}$\n= $\\begin{bmatrix} \\frac{3}{8} & \\frac{3}{8} & \\frac{- 5}{8} \\\\ \\frac{3}{8} & \\frac{- 1}{8} & \\frac{- 1}{8} \\\\ \\frac{- 5}{8} & \\frac{- 1}{8} & \\frac{7}{8} \\end{bmatrix}$\nনির্ণেয় $A^{-1}$ =$\\begin{bmatrix} \\frac{3}{8} & \\frac{3}{8} & \\frac{- 5}{8} \\\\ \\frac{3}{8} & \\frac{- 1}{8} & \\frac{- 1}{8} \\\\ \\frac{- 5}{8} & \\frac{- 1}{8} & \\frac{7}{8} \\end{bmatrix}$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0004",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১: A =$\\begin{bmatrix} 1 & 2 & - 1 \\\\ 3 & 8 & 2 \\\\ 4 & 9 & - 1 \\end{bmatrix}$, X =$\\begin{bmatrix} x \\\\ y \\\\ z \\end{bmatrix}$, B=$\\begin{bmatrix} - 1 \\\\ 28 \\\\ 14 \\end{bmatrix}$,\nদৃশ্যকল্প-২: P =$\\begin{bmatrix} 3 & - 1 \\\\ 2 & - 2 \\end{bmatrix}$, Q = $\\begin{bmatrix} 2 & - 1 \\\\ 2 & - 3 \\end{bmatrix}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0004-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$P - Q$ম্যাট্রিক্সটির নাম কি?",
+     "modelAnswer": "দেওয়া আছে, P = $\\begin{bmatrix} 3 & - 1 \\\\ 2 & - 2 \\end{bmatrix}$, Q = $\\begin{bmatrix} 2 & - 1 \\\\ 2 & - 3 \\end{bmatrix}$\n$\\mathbf{\\therefore}$ $P - Q\\ \\begin{bmatrix} 3 & - 1 \\\\ 2 & - 2 \\end{bmatrix}\\  - \\ \\begin{bmatrix} 2 & - 1 \\\\ 2 & - 3 \\end{bmatrix}$\n$\\begin{bmatrix} 3 - 2 & - 1 + 1 \\\\ 2 - 2 & - 2 + 3 \\end{bmatrix} = \\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix}$ = $I_{2.}$\n$\\therefore$ $P - Q$একটি অভেদক ম্যাট্রিক্স।"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0004-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$AX = B$সমীকরণজোট ক্রেমারের নিয়মে সমাধান কর।",
+     "modelAnswer": "দেওয়া আছে, A = $\\begin{bmatrix} 1 & 2 & - 1 \\\\ 3 & 8 & 2 \\\\ 4 & 9 & - 1 \\end{bmatrix}$, X = $\\begin{bmatrix} x \\\\ y \\\\ z \\end{bmatrix}$, B = $\\begin{bmatrix} - 1 \\\\ 28 \\\\ 14 \\end{bmatrix}$\nএখানে, AX = B\nবা, $\\begin{bmatrix} 1 & 2 & - 1 \\\\ 3 & 8 & 2 \\\\ 4 & 9 & - 1 \\end{bmatrix}\\begin{bmatrix} x \\\\ y \\\\ z \\end{bmatrix}$ = $\\begin{bmatrix} - 1 \\\\ 28 \\\\ 14 \\end{bmatrix}$\nবা, $\\begin{bmatrix} x + 2y - z \\\\ 3x + 8y + 2z \\\\ 4x + 9y - z \\end{bmatrix}$= $\\begin{bmatrix} - 1 \\\\ 28 \\\\ 14 \\end{bmatrix}$\n∴ $\\begin{matrix} x + 2y - z = 1 \\\\ 3x + 8y + 2z = 28 \\\\ 4x + 9y - z = 14 \\end{matrix}$\nD = $\\left| \\begin{matrix} 1 & 2 & - 1 \\\\ 3 & 8 & 2 \\\\ 4 & 9 & - 1 \\end{matrix} \\right|$ = 1(-8-18)-2(-3-8)-1(27-32)\n$D_{x}$ = $\\left| \\begin{matrix} - 1 & 2 & - 1 \\\\ 28 & 8 & 2 \\\\ 14 & 9 & - 1 \\end{matrix} \\right|$ = 1(-8-18)-2(-28-28)-1(252-112)\n$\\ \\ \\ \\ \\  = \\ 26 + 112 - 140\\  = \\  - 2$\n$D_{y}$ = $\\left| \\begin{matrix} 1 & - 1 & - 1 \\\\ 3 & 28 & 2 \\\\ 4 & 14 & - 1 \\end{matrix} \\right|$ = 1(-28-28)+1(-3-8)-1(42-112)\n= -56-11+70 = 3\n$D_{Z}$ = $\\left| \\begin{matrix} 1 & 2 & - 1 \\\\ 3 & 8 & 28 \\\\ 4 & 9 & 14 \\end{matrix} \\right|$ = 1(112-252)-2(42-112)-1(27-31)\n= -140+140+5 = 5\n∴ x = $\\frac{D_{x}}{D}$ = $\\frac{- 2}{1}$ = -2, y = $\\frac{D_{y}}{D}$ = $\\frac{3}{1}$ = 3, z = $\\frac{D_{z}}{D}$ = $\\frac{5}{1}$ = 5\nনির্ণেয় সমাধান : (x, y, z) = (-2, 3, 5)."
+    },
+    {
+     "id": "hsc-hm1-01-cq-0004-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "বিপরীতকরণযোগ্যতা যাচাইপূর্বক $A^{-1}$নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, A = $\\begin{bmatrix} 1 & 2 & - 1 \\\\ 3 & 8 & 2 \\\\ 4 & 9 & - 1 \\end{bmatrix}$\n∴$\\left| \\begin{matrix} A \\end{matrix} \\right|$ = $\\begin{bmatrix} 1 & 2 & - 1 \\\\ 3 & 8 & 2 \\\\ 4 & 9 & - 1 \\end{bmatrix}$\n= 1(-8-18)-2(-3-8)-1(27-32)= -26+22+5 = 1 ≠ 0\n∴ $A^{-1}$ বিদ্যমান।\nA এর সহগুণকসমুহ:\n$A_{11}$ = $\\left| \\begin{matrix} 8 & 2 \\\\ 9 & - 1 \\end{matrix} \\right|$= $- 8 - 18\\  = \\  - 26$\n$A_{12}$ = $\\left| \\begin{matrix} 3 & 2 \\\\ 4 & - 1 \\end{matrix} \\right|$= $- ( - 3 - 8) = 11$\n$A_{13}$ = $\\left| \\begin{matrix} 3 & 8 \\\\ 4 & 9 \\end{matrix} \\right|$= $27 - 32 = \\  - 5$\n$A_{21}$ = $\\left| \\begin{matrix} 2 & - 1 \\\\ 9 & - 1 \\end{matrix} \\right|$= $- ( - 2 + 9) = \\  - 7$\n$A_{22}$ = $\\left| \\begin{matrix} 1 & - 1 \\\\ 4 & - 1 \\end{matrix} \\right|$= $- 1 + 4 = 3$\n$A_{23}$ = $\\left| \\begin{matrix} 1 & 2 \\\\ 4 & 9 \\end{matrix} \\right|$= $- (9 - 8) = \\  - 1$\n$A_{31}$ = $\\left| \\begin{matrix} 2 & - 1 \\\\ 8 & 2 \\end{matrix} \\right| = \\ 4 + 8 = 12$\n$A_{32}$ = $\\left| \\begin{matrix} 1 & - 1 \\\\ 3 & 2 \\end{matrix} \\right| = - (2 + 3) = - 5$\n$A_{33}$ = $\\left| \\begin{matrix} 1 & 2 \\\\ 3 & 8 \\end{matrix} \\right| = 8 - 6 = 2$\n∴ Adj A =$\\begin{bmatrix} A_{11} & A_{12} & A_{13} \\\\ A_{21} & A_{22} & A_{23} \\\\ A_{31} & A_{32} & A_{33} \\end{bmatrix}$\n= $\\begin{bmatrix} - 26 & 11 & - 5 \\\\ - 7 & 3 & - 1 \\\\ 12 & - 5 & 2 \\end{bmatrix}$= $\\begin{bmatrix} - 26 & - 7 & 12 \\\\ - 11 & 3 & - 5 \\\\ - 5 & - 1 & 2 \\end{bmatrix}$\n$A^{-1}$ = $\\frac{1}{\\left| \\begin{matrix} A \\end{matrix} \\right|}$ Adj A= $\\frac{1}{1}$= $\\begin{bmatrix} - 26 & 11 & - 5 \\\\ - 7 & 3 & - 1 \\\\ 12 & - 5 & 2 \\end{bmatrix}$= $\\begin{bmatrix} - 26 & - 7 & 12 \\\\ - 11 & 3 & - 5 \\\\ - 5 & - 1 & 2 \\end{bmatrix}$\nনির্ণেয় $A^{-1}$ =$\\begin{bmatrix} - 26 & - 7 & 12 \\\\ - 11 & 3 & - 5 \\\\ - 5 & - 1 & 2 \\end{bmatrix}$"
+    }
+   ],
+   "source": "কু. বো. ১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0005",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A = $\\begin{bmatrix} 1 & - 2 \\\\ 3 & 6 \\end{bmatrix}$, B = $\\begin{bmatrix} 3 & 7 \\\\ 2 & 1 \\end{bmatrix}$, C = $\\begin{bmatrix} 0 & 1 \\\\ 2 & 8 \\end{bmatrix}$,\nM = [x+2y+3z 2x+y+4z 3x+2y+z]\nএবং , N = [-1 2 3]",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0005-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দুইটি ম্যাট্রিক্সটি সমান হওয়ার শর্থগুলি কী কী?",
+     "modelAnswer": "দুইটি ম্যাট্রিক্স সমান হওয়ার শর্ত:\nদুইটি ম্যাট্রিক্স সমান হবে যদি এবং কেবল যদি-\ni. উভয় ম্যাট্রিক্সের মাত্রা সমান হয়।\nii. একটি ম্যাট্রিক্সের ভুক্তিগুলি অপর ম্যাট্রিক্সের প্রতিসঙ্গী ভুক্তিগুলির সমান হয়।"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0005-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$AB + B^{1} - 2C$নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, A = $\\begin{bmatrix} 1 & - 2 \\\\ 3 & 6 \\end{bmatrix}$, B = $\\begin{bmatrix} 3 & 7 \\\\ 2 & 1 \\end{bmatrix}$,C=$\\begin{bmatrix} 0 & 1 \\\\ 2 & 8 \\end{bmatrix}$\n$\\therefore$ AB =$\\begin{bmatrix} 1 & - 2 \\\\ 3 & 6 \\end{bmatrix}\\begin{bmatrix} 3 & 7 \\\\ 2 & 1 \\end{bmatrix}$\n=$\\begin{bmatrix} 3 - 4 & 2 - 2 \\\\ 9 + 12 & 21 + 6 \\end{bmatrix}$=$\\begin{bmatrix} - 1 & 5 \\\\ 21 & 27 \\end{bmatrix}$\n$B^{1}$=$\\begin{bmatrix} 3 & 7 \\\\ 2 & 1 \\end{bmatrix}$=$\\begin{bmatrix} 3 & 2 \\\\ 7 & 1 \\end{bmatrix}$এবং 2C = 2$\\begin{bmatrix} 0 & 1 \\\\ 2 & 8 \\end{bmatrix}$=$\\begin{bmatrix} 0 & 2 \\\\ 4 & 16 \\end{bmatrix}$\n$\\therefore$ AB +$B^{1}$-2C = $\\begin{bmatrix} - 1 & 5 \\\\ 21 & 27 \\end{bmatrix}$ + $\\begin{bmatrix} 3 & 2 \\\\ 7 & 1 \\end{bmatrix}$ - $\\begin{bmatrix} 0 & 2 \\\\ 4 & 16 \\end{bmatrix}$\n=$\\begin{bmatrix} - 1 + 3 - 0 & 5 + 2 - 2 \\\\ 21 + 7 - 4 & 27 + 1 - 16 \\end{bmatrix}$\n=$\\begin{bmatrix} 2 & 5 \\\\ 24 & 12 \\end{bmatrix}$"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0005-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "M = N হলে ক্রেমারের নিয়মে সমাধান কর।",
+     "modelAnswer": "দেওয়ও আছে, M = [x+2y+3z 2x+y+4z 3x+2y+z]\nএবং , N = [-1 2 3]\nM = N হলে, [x+2y+3z 2x+y+4z 3x+2y+z] = [-1 2 3]\n∴ x+2y+3z = -1\n2x+y+4z = 2\n3x+2y+z = 3\nএখানে, D = $\\left| \\begin{matrix} 1 & 2 & 3 \\\\ 2 & 1 & 4 \\\\ 3 & 2 & 1 \\end{matrix} \\right|$\n$= \\ 1(1 - 8) - 2(2 - 12) + 3(4 - 3)$\n$= \\  - 7 + 20 + 3\\  = \\ 16$\n$D_{x}$ = $\\left| \\begin{matrix} - 1 & 2 & 3 \\\\ 2 & 1 & 4 \\\\ 3 & 2 & 1 \\end{matrix} \\right|$\n$= \\  - 1(1 - 8) - 2(2 - 12) + 3(4 - 3)$\n$= \\  - 7 + 20 + 3\\  = \\ 30$\n$D_{y}$ = $\\left| \\begin{matrix} 1 & - 1 & 3 \\\\ 2 & 2 & 4 \\\\ 3 & 3 & 1 \\end{matrix} \\right|$\n$= \\ 1(2 - 12) + 1(2 - 12) + 3(6 - 6)$\n$= \\  - 10 - 10 + 0\\  = \\ 20$\n$D_{z}$ = $\\left| \\begin{matrix} 1 & 2 & - 1 \\\\ 2 & 1 & 2 \\\\ 3 & 2 & 3 \\end{matrix} \\right|$\n$= \\ 1(3 - 4) - 2(6 - 6) - 1(4 - 3)$\n$= \\  - 1 - 0 - 1\\  = \\  - 2$\n∴ x = $\\frac{D_{x}}{D}$ = $\\frac{30}{16}$ =$\\frac{15}{8}$, y = $\\frac{D_{y}}{D}$ = $\\frac{- 20}{16}$ =$\\frac{15}{8}$= $- \\frac{5}{4}$\nএবং z = $\\frac{D_{z}}{D}$ = $\\frac{- 2}{16}$ = $- \\frac{1}{8}$\nনির্ণেয় সমাধান : (x, y, z) = ($\\frac{15}{8}$, $- \\frac{5}{4}$, $- \\frac{1}{8}$)."
+    }
+   ],
+   "source": "চ. বো. ১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0006",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A = $\\begin{bmatrix} 2 & 3 & - 1 \\\\ 2 & 0 & 2 \\\\ 1 & - 2 & 0 \\end{bmatrix}$\n$f(t) = t^{2}$-3t+2\nসমীকরণ জোট : $x + y + z\\  = \\ 6$\n$x - 2y + 2z\\  = \\ 3$\n$2x + y - z\\  = \\ 1$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0006-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "বিস্তার না করে প্রমাণ কর য,$\\begin{bmatrix} xy(x + y) & yz(y + z) & zx(z + x) \\\\ xy & yz & zx \\\\ 1 & 1 & 1 \\end{bmatrix}$\n= xyz$\\begin{matrix} x + y & y + z & z + x \\\\ 1 & 1 & 1 \\\\ z & x & y \\end{matrix}$",
+     "modelAnswer": "বামপক্ষ =$\\left| \\begin{matrix} xy(x + y) & yz(y + z) & zx(z + x) \\\\ xy & yz & zx \\\\ 1 & 1 & 1 \\end{matrix} \\right|$\n= $\\frac{\\mathbf{1}}{\\mathbf{xyz}}\\left| \\begin{matrix} xyz(x + y) & xyz(y + z) & xyz(z + x) \\\\ xyz & xyz & xyz \\\\ z & x & y \\end{matrix} \\right|$\n= $\\frac{{\\mathbf{(}xyz)}^{2}}{\\mathbf{xyz}}\\left| \\begin{matrix} x + y & y + z & z + x \\\\ 1 & 1 & 1 \\\\ z & x & y \\end{matrix} \\right|$\n= $\\mathbf{xyz}\\left| \\begin{matrix} x + y & y + z & z + x \\\\ 1 & 1 & 1 \\\\ z & x & y \\end{matrix} \\right|$\n= ডানপক্ষ\n∴$\\begin{bmatrix} xy(x + y) & yz(y + z) & zx(z + x) \\\\ xy & yz & zx \\\\ 1 & 1 & 1 \\end{bmatrix} = xyz\\begin{bmatrix} x + y & y + z & z + x \\\\ 1 & 1 & 1 \\\\ z & x & y \\end{bmatrix}$(প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0006-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f(A)$নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, A = $\\begin{bmatrix} 2 & 3 & - 1 \\\\ 2 & 0 & 2 \\\\ 1 & - 2 & 0 \\end{bmatrix}$\nএবং $f(t) = t^{2}$-3t+2\n∴$\\ f(A) = A^{2} - 3A + 2I$\nএখন, $A^{2} = A.A$\n=$\\begin{bmatrix} 2 & 3 & - 1 \\\\ 2 & 0 & 2 \\\\ 1 & - 2 & 0 \\end{bmatrix}$.$\\begin{bmatrix} 2 & 3 & - 1 \\\\ 2 & 0 & 2 \\\\ 1 & - 2 & 0 \\end{bmatrix}$\n= $\\begin{bmatrix} 4 + 6 - 1 & 6 + 0 + 2 & - 2 + 6 + 0 \\\\ 4 + 0 + 2 & 6 + 0 - 4 & - 2 + 0 + 0 \\\\ 2 - 4 + 0 & 3 + 0 + 0 & - 1 - 4 + 0 \\end{bmatrix}$\n=$\\begin{bmatrix} 9 & 8 & 4 \\\\ 6 & 2 & - 2 \\\\ - 2 & 3 & - 5 \\end{bmatrix}$\n3A =3$\\begin{bmatrix} 2 & 3 & - 1 \\\\ 6 & 0 & 6 \\\\ 3 & - 6 & 0 \\end{bmatrix}$\n=$\\begin{bmatrix} 6 & 9 & - 3 \\\\ 2 & 0 & 2 \\\\ 1 & - 2 & 0 \\end{bmatrix}$\nএবং 2I = 2 $\\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{bmatrix}$\n= 2 $\\begin{bmatrix} 2 & 0 & 0 \\\\ 0 & 2 & 0 \\\\ 0 & 0 & 2 \\end{bmatrix}$\n∴$\\ f(A) = A^{2} - 3A + 2I$\n=$\\begin{bmatrix} 9 & 8 & 4 \\\\ 6 & 2 & - 2 \\\\ - 2 & 3 & - 5 \\end{bmatrix}$-$\\begin{bmatrix} 6 & 9 & - 3 \\\\ 6 & 0 & 6 \\\\ 3 & - 6 & - 0 \\end{bmatrix}$+$\\begin{bmatrix} 2 & 0 & 0 \\\\ 0 & 2 & 0 \\\\ 0 & 0 & 2 \\end{bmatrix}$\n=$\\begin{bmatrix} 9 - 6 + 2 & 8 - 9 + 0 & 4 + 3 + 0 \\\\ 6 - 6 + 0 & 2 - 0 + 2 & - 2 - 6 + 0 \\\\ - 2 - 3 + 0 & 3 + 6 + 0 & - 5 - 0 + 2 \\end{bmatrix}$\n=$\\begin{bmatrix} 5 & - 1 & 7 \\\\ 0 & 4 & - 8 \\\\ - 5 & 9 & - 3 \\end{bmatrix}$\nনির্ণেয়$\\ f(A) = \\begin{bmatrix} 5 & - 1 & 7 \\\\ 0 & 4 & - 8 \\\\ - 5 & 9 & - 3 \\end{bmatrix}$"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0006-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "সমীকরণ জোটটি বিপরীত ম্যাট্রিক্সের সাহায্যে সমাধান কর।",
+     "modelAnswer": "দেওয়া আছে, $x + y + z\\  = \\ 6\\ \\ ...................(1)$\n$x - 2y + 2z\\  = \\ 3\\ \\ ................(2)$\n$2x + y - z\\  = \\ 1\\ \\ .......\\ldots....\\ ....(3)$\n(1), (2) ও (3) নং হতে পাই, $\\begin{bmatrix} 1 & 1 & 1 \\\\ 1 & - 2 & 2 \\\\ 2 & 1 & - 1 \\end{bmatrix}\\begin{bmatrix} x \\\\ y \\\\ z \\end{bmatrix}$ = $\\begin{bmatrix} 6 \\\\ 3 \\\\ 1 \\end{bmatrix}$\nবা, BX = C; যেখানে B = $\\begin{bmatrix} 1 & 1 & 1 \\\\ 1 & - 2 & 2 \\\\ 2 & 1 & - 1 \\end{bmatrix},\\ X = \\begin{bmatrix} x \\\\ y \\\\ z \\end{bmatrix}$এবং C = $\\begin{bmatrix} 6 \\\\ 3 \\\\ 1 \\end{bmatrix}$\nবা, X = $B^{-1}$C ........................(4)\nএখন,$|B|$= $\\begin{bmatrix} 1 & 1 & 1 \\\\ 1 & - 2 & 2 \\\\ 2 & 1 & - 1 \\end{bmatrix}$= 1(2-2)-1(-1-4)+1(1+4)\n= 0+5+5 = 10 ≠ 0\nঅর্থাৎ $B^{-1}$ বিদ্যমান।\nB এর সহগুণকসমুহ নির্ণয় করি:\n$B_{11}$ = $\\left| \\begin{matrix} - 2 & 2 \\\\ 1 & - 1 \\end{matrix} \\right|$= $2 - 2 = 0$\n$B_{12}$ =-$\\left| \\begin{matrix} 1 & 2 \\\\ 2 & - 1 \\end{matrix} \\right|$= $- ( - 1 - 4) = 5$\n$B_{13}$ = $\\left| \\begin{matrix} 1 & - 2 \\\\ 2 & 1 \\end{matrix} \\right|$= $1 + 4 = 5$\n$B_{21}$ =- $\\left| \\begin{matrix} 1 & 1 \\\\ 1 & - 1 \\end{matrix} \\right|$= $- ( - 1 - 1) = 2$\n$B_{22}$ = $\\left| \\begin{matrix} 1 & 1 \\\\ 2 & - 1 \\end{matrix} \\right|$= $- 1 - 2 = - 3$\n$B_{23}$ = $\\left| \\begin{matrix} 1 & 1 \\\\ 2 & 1 \\end{matrix} \\right|$= $- (1 - 2) = 1$\n$B_{31}$ = $\\left| \\begin{matrix} 1 & 1 \\\\ - 2 & 2 \\end{matrix} \\right| = \\ 2 + 2 = 4$\n$B_{32}$ = $\\left| \\begin{matrix} 1 & 1 \\\\ 1 & - 2 \\end{matrix} \\right| = - (2 - 1) = - 1$\n$B_{33}$ = $\\left| \\begin{matrix} 1 & 1 \\\\ 1 & 2 \\end{matrix} \\right| = - 2 - 1 = - 3$\n∴ Adj B =$\\begin{bmatrix} B_{11} & B_{12} & B_{13} \\\\ B_{21} & B_{22} & B_{23} \\\\ B_{31} & B_{32} & B_{33} \\end{bmatrix}$\n= $\\begin{bmatrix} 0 & 5 & 5 \\\\ 2 & - 3 & 1 \\\\ 4 & - 1 & - 3 \\end{bmatrix}{}^{T}$= $\\begin{bmatrix} 0 & 2 & 4 \\\\ 5 & - 3 & - 1 \\\\ 5 & 1 & - 3 \\end{bmatrix}$\n∴ $B^{-1}$ = $\\frac{AdjB}{\\left| \\begin{matrix} B \\end{matrix} \\right|}$ = $\\frac{1}{10}\\begin{bmatrix} 0 & 2 & 4 \\\\ 5 & - 3 & - 1 \\\\ 5 & 1 & - 3 \\end{bmatrix}$\n(4) হতে পাই,$\\begin{bmatrix} x \\\\ y \\\\ z \\end{bmatrix}$= $\\frac{1}{10}\\begin{bmatrix} 0 & 2 & 4 \\\\ 5 & - 3 & - 1 \\\\ 5 & 1 & - 3 \\end{bmatrix}\\begin{bmatrix} 6 \\\\ 3 \\\\ 1 \\end{bmatrix}$\n= $\\frac{1}{10}\\begin{bmatrix} 0 + 6 + 4 \\\\ 30 - 9 - 1 \\\\ 30 + 3 - 3 \\end{bmatrix} = \\ \\frac{1}{10}\\begin{bmatrix} 10 \\\\ 20 \\\\ 30 \\end{bmatrix}$ = $\\begin{bmatrix} 1 \\\\ 2 \\\\ 3 \\end{bmatrix}$\n∴ $x\\  = 1,\\ y = 2.z = 3$\nনির্ণেয় সমাধান : $(x,\\ y,\\ z) = (1,\\ 2,\\ 3).$"
+    }
+   ],
+   "source": "সি. বো. ১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0007",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$x - y + z = \\ 2$\n$2x + z = \\ 5$\n$x + 2y - 3z = - 4$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0007-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ম্যাট্রিক্স ও নির্ণায়কের দুইটি পার্থক্য লিখ।",
+     "modelAnswer": "ম্যাট্রিক্স ও নির্ণায়কের দুইটি পার্থক্য :",
+     "answerTables": [
+      {
+       "head": [
+        "ম্যাট্রিক্স",
+        "নির্ণায়ক"
+       ],
+       "rows": [
+        [
+         "১.ম্যাট্রিক্সের নির্দিষ্ট কোন মান নেই। ২.ম্যাট্রিক্সের মাত্রা আয়তাকার বা বর্গাকার হতে পারে।",
+         "১.নির্ণায়কের নির্দিষ্ট মান আছে। ২.নির্ণায়কের মাত্র সর্বদাই বর্গাকার হয়।"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "hsc-hm1-01-cq-0007-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ক্রেমার-এর প্রক্রিয়ায় পদত্ত সমীকরণ জোট সমাধান কর।",
+     "modelAnswer": "প্রদত্ত সমীকরণ জোট,x-y+z= 2\n2x+0.y+z= 5\nx+2y-3z=-4\nএখানে, D = $\\left| \\begin{matrix} 1 & - 1 & 1 \\\\ 2 & 0 & 1 \\\\ 1 & 2 & - 3 \\end{matrix} \\right|$\n= 1(0 - 2) +1(-6 - 1) +1(4 - 0)\n=-2-7+4=-5\n$D_{x}$ = $\\left| \\begin{matrix} 2 & - 1 & 1 \\\\ 5 & 0 & 1 \\\\ - 4 & 2 & - 3 \\end{matrix} \\right|$\n= 2(0 - 2) +1(- 15 + 4) +1(10 - 0)\n= -4-11 + 10 =-5\n$D_{y}$ = $\\left| \\begin{matrix} 1 & 2 & 1 \\\\ 2 & 5 & 1 \\\\ 1 & - 4 & - 3 \\end{matrix} \\right|$\n= 1(- 15+4) - 2(-6-1) + 1(-8-5)\n=-11 + 14 – 13 = - 10\nএবং $D_{z}$ = $\\left| \\begin{matrix} 1 & - 1 & 2 \\\\ 2 & 0 & 5 \\\\ 1 & 2 & - 4 \\end{matrix} \\right|$\n= 1(0 – 10) +1(- 8-5) + 2(4 -0)\n=-10 – 13 + ৪ = - 15\n∴ x = $\\frac{D_{x}}{D}$ = $\\frac{- 5}{- 5}$ =$\\frac{15}{8}$,=1 y = $\\frac{D_{y}}{D}$ = $\\frac{- 10}{- 5}$ =$2,$এবং z = $\\frac{D_{z}}{D}$ = $\\frac{- 15}{- 5}$ =3\nনির্ণেয় সমাধান : (x, y, z) = ($1,\\ 2,\\ 3$)."
+    },
+    {
+     "id": "hsc-hm1-01-cq-0007-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রদত্ত সমীকরণ জোটের চলকসমূহের সহগগুলি নিয়ে গঠিত ম্যাট্রিক্স এর বিপরীত\nম্যাট্রিক্স নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত সমীকরণ জোট, x-y+z= 2\n2x+0.y+z= 5\nx+2y-3z=-4\nসমীকরণ জোটের চলকসমূহের সহগগুলি নিয়ে গঠিত ম্যাট্রিক্স,\nA = $\\begin{bmatrix} 1 & - 1 & 1 \\\\ 2 & 0 & 1 \\\\ 1 & 2 & - 3 \\end{bmatrix}$\n∴$\\left| \\begin{matrix} A \\end{matrix} \\right|$ = $\\begin{bmatrix} 1 & - 1 & 1 \\\\ 2 & 0 & 1 \\\\ 1 & 2 & - 3 \\end{bmatrix}$\n= 1(0-2) +1(-6-1)+1(4-0)\n= -2-7+4 = -5≠ 0\n∴ $A^{-1}$ নির্ণয় সম্ভব।\nA ম্যাট্রিক্সের সহগুণকগুলি নিম্নরূপ:\n$A_{11}$ = $\\left| \\begin{matrix} 0 & 1 \\\\ 2 & - 3 \\end{matrix} \\right|$= $0 - 2 = - 2$\n$A_{12}$ = $\\left| \\begin{matrix} 2 & 1 \\\\ 1 & - 3 \\end{matrix} \\right|$= $- ( - 6 - 1) = 7$\n$A_{13}$ = $\\left| \\begin{matrix} 2 & 0 \\\\ 1 & 2 \\end{matrix} \\right|$= $4 - 0 = 4$\n$A_{21}$ = $\\left| \\begin{matrix} - 1 & 1 \\\\ 2 & - 3 \\end{matrix} \\right|$= $- (3 - 2) = - 1$\n$A_{22}$ = $\\left| \\begin{matrix} 1 & 1 \\\\ 1 & - 3 \\end{matrix} \\right|$= $- 3 - 1 = - 4$\n$A_{23}$ = $- \\left| \\begin{matrix} 1 & - 1 \\\\ 1 & 9 \\end{matrix} \\right|$= $- (2 + 1) = - 3$\n$A_{31}$ = $\\left| \\begin{matrix} - 1 & 1 \\\\ 0 & 1 \\end{matrix} \\right| = \\  - 1 - 0 = - 1$\n$A_{32}$ = $\\left| \\begin{matrix} 1 & 1 \\\\ 2 & 1 \\end{matrix} \\right| = - (1 - 2) = 1$\n$A_{33}$ = $\\left| \\begin{matrix} 1 & - 1 \\\\ 2 & 0 \\end{matrix} \\right| = 0 + 2 = 0$\n∴ Adj A =$\\begin{bmatrix} A_{11} & A_{12} & A_{13} \\\\ A_{21} & A_{22} & A_{23} \\\\ A_{31} & A_{32} & A_{33} \\end{bmatrix}$\n= $\\begin{bmatrix} - 2 & 7 & 4 \\\\ - 1 & - 4 & - 3 \\\\ 12 & 1 & 2 \\end{bmatrix}$\n= $\\begin{bmatrix} - 2 & - 1 & - 1 \\\\ 7 & - 4 & 1 \\\\ 4 & - 3 & 2 \\end{bmatrix}$\n∴$A^{-1}$ = $\\frac{AdjA}{\\left| \\begin{matrix} A \\end{matrix} \\right|}$ = $\\frac{1}{- 5}$\n= $\\begin{bmatrix} - 2 & - 1 & - 1 \\\\ 7 & - 4 & 1 \\\\ 4 & - 3 & 2 \\end{bmatrix}$= $\\begin{bmatrix} \\frac{2}{5} & \\frac{1}{5} & \\frac{1}{5} \\\\ \\frac{- 7}{5} & \\frac{4}{5} & \\frac{- 1}{5} \\\\ \\frac{- 4}{5} & \\frac{3}{5} & \\frac{- 2}{5} \\end{bmatrix}$\nনির্ণেয় বিপরীত ম্যাট্রিক্স$\\begin{bmatrix} \\frac{2}{5} & \\frac{1}{5} & \\frac{1}{5} \\\\ \\frac{- 7}{5} & \\frac{4}{5} & \\frac{- 1}{5} \\\\ \\frac{- 4}{5} & \\frac{3}{5} & \\frac{- 2}{5} \\end{bmatrix}$"
+    }
+   ],
+   "source": "ব. বো. ’১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0008",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১ :A = $\\begin{bmatrix} 1 & 3 \\\\ 6 & 4 \\end{bmatrix},$\nB = $\\begin{bmatrix} 2 & 1 \\\\ 4 & 3 \\end{bmatrix},$\nদৃশ্যকল্প-২ :2x+3y-5z = 7, x-4y+z = 4, $\\frac{3}{5}$x-$\\frac{1}{5}$y-$\\frac{1}{5}$z = 1.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0008-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "বিস্তার না করে প্রমাণ কর : $\\left| \\begin{matrix} 2 & a & 6 - a \\\\ 3 & b & 9 - b \\\\ 9 & c & 27 - c \\end{matrix} \\right|$= 0",
+     "modelAnswer": "বামপক্ষ= $\\left| \\begin{matrix} 2 & a & 6 - a \\\\ 3 & b & 9 - b \\\\ 9 & c & 27 - c \\end{matrix} \\right|$\n=$\\left| \\begin{matrix} 2 & a & 6 \\\\ 3 & b & 9 \\\\ 9 & c & 27 \\end{matrix} \\right|$ [$c_{3}$=$c_{3}$+$c_{2}$]\n=3$\\left| \\begin{matrix} 2 & a & 2 \\\\ 3 & b & 3 \\\\ 9 & c & 9 \\end{matrix} \\right|$\n= 3 × 0 [⸪প্রথম ও ৩য় কলাম একই]\n= 0 = ডানপক্ষ\n∴ $\\left| \\begin{matrix} 2 & a & 6 - a \\\\ 3 & b & 9 - b \\\\ 9 & c & 27 - c \\end{matrix} \\right|$= 0. (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0008-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "C = A-B হলে $C^{2}$+5B+3I নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, A = $\\begin{bmatrix} 1 & 3 \\\\ 6 & 4 \\end{bmatrix},$ B = $\\begin{bmatrix} 2 & 1 \\\\ 4 & 3 \\end{bmatrix}$\nC = A-B\n=$\\begin{bmatrix} 1 & 3 \\\\ 6 & 4 \\end{bmatrix}$ - $\\begin{bmatrix} 2 & 1 \\\\ 4 & 3 \\end{bmatrix}$\n=$\\begin{bmatrix} 1 - 2 & 3 - 1 \\\\ 6 - 4 & 4 - 3 \\end{bmatrix}$ = $\\begin{bmatrix} - 1 & 2 \\\\ 2 & 1 \\end{bmatrix}$\nএখন, $C^{2}$ =$\\begin{bmatrix} - 1 & 2 \\\\ 2 & 1 \\end{bmatrix}\\begin{bmatrix} - 1 & 2 \\\\ 2 & 1 \\end{bmatrix}$\n= $\\begin{bmatrix} 1 + 4 & 2 + 2 \\\\ - 2 + 2 & 4 + 1 \\end{bmatrix}$ = $\\begin{bmatrix} 5 & 0 \\\\ 0 & 5 \\end{bmatrix}$\n∴ $C^{2}$+5B+3I = $\\begin{bmatrix} 5 & 0 \\\\ 0 & 5 \\end{bmatrix}$+5 $\\begin{bmatrix} 2 & 1 \\\\ 4 & 3 \\end{bmatrix} + 3\\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix}$\n= $\\begin{bmatrix} 5 & 0 \\\\ 0 & 5 \\end{bmatrix}$+$\\begin{bmatrix} 10 & 5 \\\\ 20 & 15 \\end{bmatrix} + \\begin{bmatrix} 3 & 0 \\\\ 0 & 3 \\end{bmatrix}$\n= $\\begin{bmatrix} 5 + 10 + 3 & 0 + 5 + 0 \\\\ 0 + 20 + 0 & 5 + 15 + 3 \\end{bmatrix}$=$\\begin{bmatrix} 18 & 5 \\\\ 20 & 23 \\end{bmatrix}$"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0008-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-২ এ বর্ণিত সমীকরণ জোটটি ক্রেমারের নিয়মে সমাধান কর।",
+     "modelAnswer": "দৃশ্যকল্প-২ এ প্রদত্ত সমীকরণ জোট,2x-3y+5z= 7\nx+4y+z= 4\n$\\frac{3}{5}$x-$\\frac{1}{5}$y-$\\frac{1}{5}$z = 1\nচলকসমূহের সহগগুলি নিয়ে,\nএখানে, D = $\\left| \\begin{matrix} 2 & 3 & - 5 \\\\ 1 & - 4 & 1 \\\\ \\frac{3}{5} & - \\frac{1}{5} & - \\frac{2}{5} \\end{matrix} \\right|$\n= 2$\\left( \\frac{3}{5} + \\frac{1}{5} \\right)$ -3$\\left( - \\frac{2}{5} - \\frac{3}{5} \\right)$ -5$\\left( - \\frac{1}{5} + \\frac{12}{5} \\right)$\n= $\\frac{18}{5}$+3-11 = -$\\frac{22}{5}$\n$D_{x}$ = $\\left| \\begin{matrix} 7 & 3 & - 5 \\\\ 4 & - 4 & 1 \\\\ 1 & - \\frac{1}{5} & - \\frac{2}{5} \\end{matrix} \\right|$\n= 7$\\left( \\frac{8}{5} + \\frac{1}{5} \\right)$ -3$\\left( - \\frac{8}{5} - 1 \\right)$ -5$\\left( - \\frac{4}{5} + 4 \\right)$\n= $\\frac{63}{5}$+$\\frac{39}{5}$-16 = $\\frac{22}{5}$\n$D_{y}$ = $\\left| \\begin{matrix} 2 & 7 & - 5 \\\\ 1 & 4 & 1 \\\\ \\frac{3}{5} & 1 & - \\frac{2}{5} \\end{matrix} \\right|$\n= 2$\\left( - \\frac{8}{5}1 \\right)$ -7$\\left( - \\frac{2}{5} - \\frac{3}{5} \\right)$ -5$\\left( 1\\frac{12}{5} \\right)$\n= $- \\frac{26}{5}$+$7 + 7$ = $\\frac{44}{5}$\nএবং $D_{z}$ = $\\left| \\begin{matrix} 2 & 3 & 7 \\\\ 1 & - 4 & 4 \\\\ \\frac{3}{5} & - \\frac{1}{5} & 1 \\end{matrix} \\right|$\n= 2$\\left( - 4 + \\frac{4}{5} \\right)$ -3$\\left( 1 - \\frac{12}{5} \\right)$ +7$\\left( - \\frac{1}{5} + \\frac{12}{5} \\right)$\n= $- \\frac{32}{5}$+ $\\frac{21}{5}$+$\\frac{77}{5}$ = $\\frac{66}{5}$\n∴ x = $\\frac{D_{x}}{D}$ = $\\frac{\\frac{22}{5}}{\\frac{- 22}{5}}$ =$- 1$\ny = $\\frac{D_{y}}{D}$ = $\\frac{\\frac{44}{5}}{\\frac{- 22}{5}}$ =$- 2,$\nএবং z = $\\frac{D_{z}}{D}$ = $\\frac{\\frac{66}{5}}{\\frac{- 22}{5}}$ =$- 3$\nনির্ণেয় সমাধান : (x, y, z) = ($- 1,\\  - 2,\\  - 3$)."
+    }
+   ],
+   "source": "দি. বো. ’১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0009",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১ : $f(x) = {3x}^{2}$+5x\nদৃশ্যকল্প-২ : $B = \\begin{bmatrix} I & m & n \\\\ I^{2} & m^{2} & n^{2} \\\\ I^{3} - 1 & m^{3} - 1 & n^{3} - 1 \\end{bmatrix}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0009-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "যদি $\\begin{pmatrix} x & 2 \\\\ x & 2 \\end{pmatrix}$ ম্যাট্রিক্সটি ব্যতিক্রমী হয় তবে x-এর মান নির্ণয় কর।",
+     "modelAnswer": "$\\left| \\begin{matrix} x & 2 \\\\ x & 2 \\end{matrix} \\right|$ = 2x-2x = 0\n∴ x-এর সকল বাস্তব মানের জন্য$\\begin{pmatrix} x & 2 \\\\ x & 2 \\end{pmatrix}$ম্যাট্রিক্সটি ব্যতিক্রমী হবে।"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0009-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$A = \\begin{pmatrix} 2 & 1 & 5 \\\\ - 1 & 4 & 3 \\\\ 4 & - 7 & 5 \\end{pmatrix}$ হলে$f(A)$নির্ণয় কর।",
+     "modelAnswer": "দৃশ্যকল্প-১ : অনুসারে $f(x) = {3x}^{2}$+5x\nদেওয়া আছে, $A = \\begin{pmatrix} 2 & 1 & 5 \\\\ - 1 & 4 & 3 \\\\ 4 & - 7 & 5 \\end{pmatrix}$\n∴ $\\ f(A) = {3A}^{2}$+5A\n∴ $A^{2}$= $\\begin{pmatrix} 2 & 1 & 5 \\\\ - 1 & 4 & 3 \\\\ 4 & - 7 & 5 \\end{pmatrix}\\begin{pmatrix} 2 & 1 & 5 \\\\ - 1 & 4 & 3 \\\\ 4 & - 7 & 5 \\end{pmatrix}$\n= $\\begin{pmatrix} 4 - 1 + 20 & 2 + 4 - 35 & 10 + 3 + 25 \\\\ - 2 - 4 + 12 & - 1 + 16 - 21 & - 5 + 12 + 15 \\\\ 8 + 7 + 20 & 4 - 28 - 35 & 20 - 21 + 25 \\end{pmatrix}$\n= $\\begin{pmatrix} 23 & - 29 & 38 \\\\ 6 & - 6 & 22 \\\\ 35 & - 59 & 24 \\end{pmatrix}$\n∴ $f(A) = 3\\begin{pmatrix} 23 & - 29 & 38 \\\\ 6 & - 6 & 22 \\\\ 35 & - 59 & 24 \\end{pmatrix}$+5$\\begin{pmatrix} 2 & 1 & 5 \\\\ - 1 & 4 & 3 \\\\ 4 & - 7 & 5 \\end{pmatrix}$\n= $\\begin{pmatrix} 59 & - 87 & 114 \\\\ 18 & - 18 & 66 \\\\ 105 & - 177 & 72 \\end{pmatrix}$+$\\begin{pmatrix} 10 & 5 & 25 \\\\ - 5 & 20 & 15 \\\\ 20 & - 35 & 25 \\end{pmatrix}$\n=$\\begin{pmatrix} 79 & - 82 & 139 \\\\ 13 & 2 & 81 \\\\ 125 & - 212 & 97 \\end{pmatrix}$"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0009-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-২ হতে প্রমাণ কর যে, $|B|$ = (Imn-1) (I-m) (m-n) (n-I).",
+     "modelAnswer": "দেওয়া আছে, B =$\\begin{bmatrix} I & m & n \\\\ I^{2} & m^{2} & n^{2} \\\\ I^{3} - 1 & m^{3} - 1 & n^{3} - 1 \\end{bmatrix}$\n∴ $|B|$ =$\\begin{bmatrix} I & m & n \\\\ I^{2} & m^{2} & n^{2} \\\\ I^{3} - 1 & m^{3} - 1 & n^{3} - 1 \\end{bmatrix}$\n=$\\begin{bmatrix} I & m & n \\\\ I^{2} & m^{2} & n^{2} \\\\ I^{3} & m^{3} & n^{3} \\end{bmatrix}$+$\\begin{bmatrix} I & m & n \\\\ I^{2} & m^{2} & n^{2} \\\\ 1 & 1 & 1 \\end{bmatrix}$\n=$\\ I\\ m\\ n\\begin{bmatrix} 1 & 1 & 1 \\\\ I & m & n \\\\ I^{2} & m^{2} & n^{2} \\end{bmatrix}$+$\\begin{bmatrix} I & m & n \\\\ 1 & 1 & 1 \\\\ I^{2} & m^{2} & n^{2} \\end{bmatrix}$\n=$\\ I\\ m\\ n\\begin{bmatrix} 1 & 1 & 1 \\\\ I & m & n \\\\ I^{2} & m^{2} & n^{2} \\end{bmatrix}$-$\\begin{bmatrix} 1 & 1 & 1 \\\\ I & m & n \\\\ I^{2} & m^{2} & n^{2} \\end{bmatrix}$\n= (Imn-1)$\\begin{bmatrix} 1 & 1 & 1 \\\\ I & m & n \\\\ I^{2} & m^{2} & n^{2} \\end{bmatrix}$\n= (Imn-1)$\\begin{bmatrix} 0 & 0 & 1 \\\\ I - m & m - n & n \\\\ I^{2 -}m^{2} & m^{2} - n^{2} & n^{2} \\end{bmatrix}$\n[$c_{1}^{'} = c_{1} - c_{2}$ এবং $c_{2}^{'}$=$c_{2} - c_{3}$]\n= (Imn-1)$\\begin{bmatrix} I - m & m - n \\\\ (I - m)(I + m) & (m + n)(m - n) \\end{bmatrix}$\n= (Imn-1) (I-m) (m-n)$\\begin{bmatrix} 1 & 1 \\\\ I + m & m + n \\end{bmatrix}$\n= (Imn-1) (I-m) (m-n)(m+n – I-m)\n∴ $|B|$ = (Imn-1) (I-m) (m-n) (n-I). (প্রমাণিত)"
+    }
+   ],
+   "source": "ঢা.বো., য. বো., সি. বো., দি. বো. ’১৮",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0010",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "M=$\\begin{bmatrix} 2 & 1 & 1 \\\\ - 1 & 2 & 0 \\\\ 3 & 0 & 1 \\end{bmatrix}$, X=$\\begin{bmatrix} x \\\\ y \\\\ z \\end{bmatrix}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0010-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\int_{}^{}{(x})$=$\\frac{x^{2} - 3}{x - \\sqrt{3}}$ ফাংশনের রেঞ্জ নির্ণয় কর।",
+     "modelAnswer": "$\\int_{}^{}{(x})$=$\\frac{x^{2} - 3}{x - \\sqrt{3}}$\nএখানে, x =$\\sqrt{3}$ব্যাতীত x এর সকল বাস্তব মানের জন্য $\\int_{}^{}{(x})$সংজ্ঞায়িত।\nআবার, $\\int_{}^{}{(x})$=$\\frac{x^{2} - 3}{x - \\sqrt{3}}$=$\\frac{\\left( x + \\sqrt{3} \\right)(x - \\sqrt{3})}{x - \\sqrt{3}}$\n= x+$\\sqrt{3}$\nএখানে, দেখা যাচ্ছে, x =$\\sqrt{3}$ হলে$\\int_{}^{}{(x})$=2$\\sqrt{3}$\nযেহেতু x ≠$\\sqrt{3}$\nসুতরাং $\\int_{}^{}{(x})$≠$2\\sqrt{3}$\n∴রেঞ্জ = IR – $\\{ 2\\sqrt{3}\\}$."
+    },
+    {
+     "id": "hsc-hm1-01-cq-0010-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$M^{1}$নির্ণয় কর।",
+     "modelAnswer": "$|M|$ = $\\left| \\begin{matrix} 2 & 1 & 1 \\\\ - 1 & 2 & 0 \\\\ 3 & 0 & 1 \\end{matrix} \\right|$\n$= \\ 2(2 - 0)\\  - 1( - 1 - 0) + 1( - 0 - 6)$\n$= \\ 4 + 1 - 6\\  = \\  - 1\\  \\neq \\ 0$\n∴ $M^{-1}$ নির্ণয়যোগ্য।\n$M_{11}$ =${( - 1)}^{1 + 1}\\left| \\begin{matrix} 2 & 0 \\\\ 0 & 1 \\end{matrix} \\right|$= $2 - 0 = 2$\n$M_{12}$ = ${( - 1)}^{1 + 2}\\left| \\begin{matrix} 1 & 0 \\\\ 3 & 1 \\end{matrix} \\right|$= $- ( - 1 - 0) = 1$\n$M_{13}$ = ${( - 1)}^{1 + 3}\\left| \\begin{matrix} - 1 & 2 \\\\ 3 & 0 \\end{matrix} \\right|$= $- 0 - 6 = - 6$\n$M_{21}$ ${( - 1)}^{2 + 1}\\left| \\begin{matrix} 1 & 1 \\\\ 0 & 1 \\end{matrix} \\right|$= $- (1 - 0) = - 1$\n$M_{22}$ =${( - 1)}^{2 + 2}\\left| \\begin{matrix} 2 & 1 \\\\ 3 & 1 \\end{matrix} \\right|$= $2 - 3 = - 1$\n$M_{23}$ = ${( - 1)}^{2 + 3}\\left| \\begin{matrix} 2 & 1 \\\\ 3 & 0 \\end{matrix} \\right|$= $- (0 - 3) = 3$\n$M_{31}$ = ${( - 1)}^{3 + 1}\\left| \\begin{matrix} 1 & 1 \\\\ 2 & 0 \\end{matrix} \\right|$= $0 - 2 = - 2$\n$M_{32}$ = ${( - 1)}^{3 + 2}\\left| \\begin{matrix} 2 & 1 \\\\ - 1 & 0 \\end{matrix} \\right|$= $- (0 + 1) = - 1$\n$M_{33}$ = ${( - 1)}^{3 + 3}\\left| \\begin{matrix} 2 & 1 \\\\ - 1 & 2 \\end{matrix} \\right|$= $4 + 1 = 5$\n∴ $M^{-1}$ = $\\frac{1}{\\left| \\begin{matrix} M \\end{matrix} \\right|}\\ Adj\\ M$\n=$\\frac{1}{- 1}\\begin{bmatrix} 2 & 1 & - 6 \\\\ - 1 & - 1 & 3 \\\\ - 2 & - 1 & 5 \\end{bmatrix}$\n= $- \\begin{bmatrix} 2 & - 1 & - 2 \\\\ - 1 & - 1 & - 1 \\\\ - 6 & 3 & 5 \\end{bmatrix}$= $\\begin{bmatrix} - 2 & 1 & 2 \\\\ - 1 & 1 & 1 \\\\ 6 & - 3 & - 5 \\end{bmatrix}$"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0010-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$M^{t}X$ = $\\begin{bmatrix} - 1 \\\\ 0 \\\\ 2 \\end{bmatrix}$হলে নির্ণায়ক পদ্ধতিতে সমাধান কর।",
+     "modelAnswer": "প্রশ্নমতে, $M^{t}$X = $\\begin{bmatrix} - 1 \\\\ 0 \\\\ 2 \\end{bmatrix}$\nবা, $\\begin{bmatrix} 2 & 1 & 1 \\\\ - 1 & 2 & 0 \\\\ 3 & 0 & 1 \\end{bmatrix}\\begin{matrix} t \\\\ \\\\ \\end{matrix}\\begin{bmatrix} x \\\\ y \\\\ z \\end{bmatrix}$ = $\\begin{bmatrix} - 1 \\\\ 0 \\\\ 2 \\end{bmatrix}$\nবা, $\\begin{bmatrix} 2 & 1 & 1 \\\\ - 1 & 2 & 0 \\\\ 3 & 0 & 1 \\end{bmatrix}\\begin{bmatrix} x \\\\ y \\\\ z \\end{bmatrix}$ = $\\begin{bmatrix} - 1 \\\\ 0 \\\\ 2 \\end{bmatrix}$\n∴$\\begin{bmatrix} 2x - y + 3z \\\\ x + 2y \\\\ x + z \\end{bmatrix}$= $\\begin{bmatrix} - 1 \\\\ 0 \\\\ 2 \\end{bmatrix}$\nম্যাট্রিক্সের সমতা অনুসারে, 2x-y+3z= -1\nx+2y = 0\nx+z = 2\nx, y ও z এর সহগগুচ্ছ নিয়ে গঠিত নির্ণায়ক,\nD = $\\left| \\begin{matrix} 2 & - 1 & 3 \\\\ 1 & 2 & 0 \\\\ 1 & 0 & 1 \\end{matrix} \\right|$\n= 2(2 - 0) -(-1) (1 - 0) +3(0-2)\n= 4+1-6= -1\n$D_{x}$ = $\\left| \\begin{matrix} - 1 & - 1 & 3 \\\\ 0 & 2 & 0 \\\\ 2 & 0 & 1 \\end{matrix} \\right|$\n= -1(2 - 0) - (- 1) (0 - 0) +3(0-4)\n= -2 + 0 =-14\n$D_{y}$ = $\\left| \\begin{matrix} 2 & - 1 & 3 \\\\ 1 & 0 & 0 \\\\ 1 & 2 & 1 \\end{matrix} \\right|$\n= $2(0 - 0) - 1( - 1)(1 - 0) = 3(2 - 0)$\n= 0+1+6 = 7\nএবং $D_{z}$ = $\\left| \\begin{matrix} 2 & - 1 & - 1 \\\\ 1 & 2 & 0 \\\\ 1 & 0 & 2 \\end{matrix} \\right|$\n= 2(4 – 0) - (- 1) (2-0) -1(0-2)\n= 8+2+2 = 12\n∴ x = $\\frac{D_{x}}{D}$ = $\\frac{- 14}{- 1}$ =$\\ 14$, y = $\\frac{D_{y}}{D}$ = $\\frac{7}{- 1}$ =$- 7,$\nএবং z = $\\frac{D_{z}}{D}$ = $\\frac{12}{- 1}$ = -12\nনির্ণেয় সমাধান : (x, y, z) = ($14,\\  - 7,\\  - 12$)."
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0011",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A = $\\begin{bmatrix} 1 & 4 & 2 \\\\ 4 & 0 & 3 \\\\ 2 & 3 & 2 \\end{bmatrix}$, B = $\\begin{bmatrix} x \\\\ y \\\\ z \\end{bmatrix}$, C = $\\begin{bmatrix} 2 \\\\ 5 \\\\ 4 \\end{bmatrix}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0011-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$A \\times \\ C$নির্ণয় করে উহার মাত্রা নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, A = $\\begin{bmatrix} 1 & 4 & 2 \\\\ 4 & 0 & 3 \\\\ 2 & 3 & 2 \\end{bmatrix}$এবং C = $\\begin{bmatrix} 2 \\\\ 5 \\\\ 4 \\end{bmatrix}$\n$A \\times \\ C$ = $\\begin{bmatrix} 1 & 4 & 2 \\\\ 4 & 0 & 3 \\\\ 2 & 3 & 2 \\end{bmatrix} \\times \\begin{bmatrix} 2 \\\\ 5 \\\\ 4 \\end{bmatrix}$\n=$\\begin{bmatrix} 1\\  \\times \\ 2 + 4\\  \\times \\ 5 + 2\\  \\times \\ 4\\  \\\\ 4 \\times \\ 2 + 0\\  \\times \\ 5 + 3 \\times \\ 4 \\\\ 2\\  \\times \\ 2 + 3\\  \\times \\ 5 + 2\\  \\times \\ 4 \\end{bmatrix}$\n= $\\begin{bmatrix} 2 + 20 + 8 \\\\ 8 + 0 + 12 \\\\ 4 + 15 + 8 \\end{bmatrix}$ = $\\begin{bmatrix} 30 \\\\ 20 \\\\ 27 \\end{bmatrix}\\begin{matrix} \\\\ \\\\ 3\\  \\times \\ 1 \\end{matrix}$\n$A \\times \\ C$এর মাত্র$\\ 3\\  \\times \\ 1.$"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0011-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "${\\ A}^{- 1}$ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, A = $\\begin{bmatrix} 1 & 4 & 2 \\\\ 4 & 0 & 3 \\\\ 2 & 3 & 2 \\end{bmatrix}$\n$\\left| \\begin{matrix} A \\end{matrix} \\right|$ = 1(0-9)-4(8-6) +2(12-0)\n= -9-8+24 = -17+24 = 7\nA এর সহগুণকসমূহ :\n$A_{11}$ = $\\left| \\begin{matrix} 0 & 3 \\\\ 3 & 2 \\end{matrix} \\right|$= $0 - 9 = - 9$\n$A_{12}$ =$- \\left| \\begin{matrix} 4 & 3 \\\\ 2 & 2 \\end{matrix} \\right|$= $- (8 - 6) = - 7$\n$A_{13}$ = $\\left| \\begin{matrix} 4 & 0 \\\\ 2 & 3 \\end{matrix} \\right|$= $12 - 0 = 12$\n$A_{21}$ =$- \\left| \\begin{matrix} 4 & 2 \\\\ 3 & 2 \\end{matrix} \\right|$= $- (8 - 6) = - 2$\n$A_{22}$ = $\\left| \\begin{matrix} 1 & 2 \\\\ 2 & 2 \\end{matrix} \\right|$= $2 - 4 = - 2$\n$A_{23}$ = $- \\left| \\begin{matrix} 1 & 4 \\\\ 2 & 3 \\end{matrix} \\right|$= $- (3 - 8) = 5$\n$A_{31}$ = $\\left| \\begin{matrix} 4 & 2 \\\\ 0 & 3 \\end{matrix} \\right| = \\ 12 - 0 = 12$\n$A_{32}$ = $\\left| \\begin{matrix} 1 & 2 \\\\ 4 & 3 \\end{matrix} \\right| = - (3 - 8) = 5$\n$A_{33}$ = $\\left| \\begin{matrix} 1 & 4 \\\\ 4 & 0 \\end{matrix} \\right| = 0 - 16 = - 16$\n∴ Adj A =$\\begin{bmatrix} - 9 & - 2 & 12 \\\\ - 2 & - 2 & 5 \\\\ 12 & 5 & - 16 \\end{bmatrix}{}^{T}$= $\\begin{bmatrix} - 9 & - 2 & 12 \\\\ - 2 & - 2 & 5 \\\\ 12 & 5 & - 16 \\end{bmatrix}$\n∴ $A^{-1}$ = $\\frac{AdjA}{\\left| \\begin{matrix} A \\end{matrix} \\right|}$ = $\\frac{1}{7}\\begin{bmatrix} - 9 & - 2 & 12 \\\\ - 2 & - 2 & 5 \\\\ 12 & 5 & - 16 \\end{bmatrix}$"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0011-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "A $\\times$B = C হলে, ক্রেমরের নিয়মে সমীকরণ জোটটির সমাধান কর ।",
+     "modelAnswer": "A $\\times$B = C\nবা, $\\begin{bmatrix} 1 & 4 & 2 \\\\ 4 & 0 & 3 \\\\ 2 & 3 & 2 \\end{bmatrix}$×$\\begin{bmatrix} x \\\\ y \\\\ z \\end{bmatrix}$ = $\\begin{bmatrix} 2 \\\\ 5 \\\\ 4 \\end{bmatrix}$\nবা, $\\begin{bmatrix} x + 4y + 2z \\\\ 4x + 0 + 3z \\\\ 2x + 3y + 2z \\end{bmatrix}$= $\\begin{bmatrix} 2 \\\\ 5 \\\\ 4 \\end{bmatrix}$\nবা, $\\begin{matrix} x + 4y + 2z = 2 \\\\ 4x + 0 + 3z = 5 \\\\ 2x + 3y + 2z = 4 \\end{matrix}$\nx, y ও z এর সহগগুলো নিয়ে গঠিত নির্ণায়ক,\nD = $\\left| \\begin{matrix} 1 & 4 & 2 \\\\ 4 & 0 & 3 \\\\ 2 & 3 & 2 \\end{matrix} \\right|$\n= 1(0 - 9) -4 (8-6) +2 (12 - 0)\n= -9-8+24 = 7\n$D_{x}$ = $\\left| \\begin{matrix} 2 & 4 & 2 \\\\ 5 & 0 & 3 \\\\ 4 & 3 & 2 \\end{matrix} \\right|$\n= 2(0 - 9) -4 (10 - 12) +2 (15 - 0)\n= -18 + 8+30 = 20\n$D_{y}$ = $\\left| \\begin{matrix} 1 & 2 & 2 \\\\ 4 & 5 & 3 \\\\ 2 & 4 & 2 \\end{matrix} \\right|$\n= $1(10 - 12) - 2(8 - 6) + 2(16 - 10)$\n= -2-4+12 = 6\nএবং $D_{z}$ = $\\left| \\begin{matrix} 1 & 4 & 2 \\\\ 4 & 0 & 5 \\\\ 2 & 3 & 4 \\end{matrix} \\right|$\n= 1(0 – 15) - 4(16- 1) +2 (12-0)\n= -15-24+24 = -15\nx = $\\frac{D_{x}}{D}$ =$\\frac{20}{7}$, y = $\\frac{D_{y}}{D}$ = $\\frac{6}{7}$এবং z = $\\frac{D_{z}}{D}$ = $\\frac{- 15}{7}$\nনির্ণেয় সমীকরণ জোটটির সমাধান : (x, y, z) = $\\left( \\frac{20}{7},\\ \\frac{6}{7},\\ \\frac{- 15}{7} \\right)$"
+    }
+   ],
+   "source": "কু. বো. ১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0012",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A = $\\begin{bmatrix} 1 & 2 & 3 \\\\ 2 & 4 & 7 \\\\ 3 & 5 & 10 \\end{bmatrix}$, X = $\\begin{bmatrix} x \\\\ y \\\\ z \\end{bmatrix}$, B = $\\begin{bmatrix} 14 \\\\ 31 \\\\ 43 \\end{bmatrix}$,\nএবং C = $\\begin{bmatrix} 1 & 01 & 1 \\\\ 0 & - 2 & 0 \\\\ 0 & 0 & 0 \\end{bmatrix}$.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0012-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$|B|$এ 7 এর সগগুণক নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, A = $\\begin{bmatrix} 1 & 2 & 3 \\\\ 2 & 4 & 7 \\\\ 3 & 5 & 10 \\end{bmatrix}$\n∴ $|A|$ = $\\begin{bmatrix} 1 & 2 & 3 \\\\ 2 & 4 & 7 \\\\ 3 & 5 & 10 \\end{bmatrix}$\n$|A|$এ 7 এর সহগুণক = $\\left| \\begin{matrix} 1 & 2 \\\\ 3 & 5 \\end{matrix} \\right|$= - (5-6) = -(-1) = 1\n∴ 7 এর সহগুণক 1."
+    },
+    {
+     "id": "hsc-hm1-01-cq-0012-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$A^{-1}$ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, A = $\\begin{bmatrix} 1 & 2 & 3 \\\\ 2 & 4 & 7 \\\\ 3 & 5 & 10 \\end{bmatrix}$\n∴$|A|$ = $\\left| \\begin{matrix} 1 & 2 & 3 \\\\ 2 & 4 & 7 \\\\ 3 & 5 & 10 \\end{matrix} \\right|$1(40–35) + 2(21 - 20) + 3(10–12)\n= 1.5 + 2.1 + 3(-2) =5+2-6=7–6=1\nA এর সহগুণকসমূহ :\n$A_{11}$ = $\\left| \\begin{matrix} 4 & 7 \\\\ 5 & 10 \\end{matrix} \\right|$= $40 - 35 = 5$\n$A_{12}$ = $- \\left| \\begin{matrix} 2 & 7 \\\\ 3 & 10 \\end{matrix} \\right|$= - (20–21)=-(-1)=1\n$A_{13}$ = $\\left| \\begin{matrix} 2 & 4 \\\\ 3 & 5 \\end{matrix} \\right|$= 10-12 = -2\n$A_{21}$ =$- \\left| \\begin{matrix} 2 & 3 \\\\ 5 & 10 \\end{matrix} \\right|$= $- (20 - 15) = - 5$\n$A_{22}$ = $\\left| \\begin{matrix} 1 & 3 \\\\ 3 & 10 \\end{matrix} \\right|$= 10-9=1\n$A_{23}$ = $- \\left| \\begin{matrix} 1 & 2 \\\\ 3 & 5 \\end{matrix} \\right|$= $- (5 - 6) = - ( - 1) = 1$\n$A_{31}$ = $\\left| \\begin{matrix} 2 & 3 \\\\ 4 & 7 \\end{matrix} \\right| = \\ 14 - 12 = 2$\n$A_{32}$ = $\\left| \\begin{matrix} 1 & 3 \\\\ 2 & 7 \\end{matrix} \\right| = - (7 - 6) = - 1$\n$A_{33}$ = $\\left| \\begin{matrix} 1 & 2 \\\\ 2 & 4 \\end{matrix} \\right| = 4 - 4 = - 0$\n∴ Adj A =$\\begin{bmatrix} A_{11} & A_{12} & A_{13} \\\\ A_{21} & A_{22} & A_{23} \\\\ A_{31} & A_{32} & A_{33} \\end{bmatrix}\\begin{matrix} , \\\\ \\\\ \\end{matrix}$= $\\begin{bmatrix} 5 & 1 & - 2 \\\\ - 5 & 1 & 1 \\\\ 2 & - 1 & 0 \\end{bmatrix}\\begin{matrix} , \\\\ \\\\ \\end{matrix}$\n= $\\begin{bmatrix} 5 & - 5 & 2 \\\\ 1 & 1 & - 1 \\\\ - 2 & 1 & 0 \\end{bmatrix}$\n∴ $A^{-1}$ = $\\frac{Adj\\ A}{\\left| \\begin{matrix} A \\end{matrix} \\right|}$ = $\\frac{1}{1\\ }$= $\\begin{bmatrix} 5 & - 5 & 2 \\\\ 1 & 1 & - 1 \\\\ - 2 & 1 & 0 \\end{bmatrix}\\begin{matrix} , \\\\ \\\\ \\end{matrix}$= $\\begin{bmatrix} 5 & - 5 & 2 \\\\ 1 & 1 & - 1 \\\\ - 2 & 1 & 0 \\end{bmatrix}$\n∴ নির্ণেয় মান, $A^{-1}$ = $\\begin{bmatrix} 5 & - 5 & 2 \\\\ 1 & 1 & - 1 \\\\ - 2 & 1 & 0 \\end{bmatrix}$"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0012-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "AX = B হলে নির্ণায়ক পদ্ধতিতে সমাধানযোগ্যতা যাচাই করে x-এর মান\nনির্ণয় কর।।",
+     "modelAnswer": "দেওয়া আছে,\nA = $\\begin{bmatrix} 1 & 2 & 3 \\\\ 2 & 4 & 7 \\\\ 3 & 5 & 10 \\end{bmatrix},\\ x = \\ \\begin{bmatrix} x \\\\ y \\\\ z \\end{bmatrix}$এবং B= $\\begin{bmatrix} 14 \\\\ 31 \\\\ 43 \\end{bmatrix}$\nএখানে AX = B\nবা, $\\begin{bmatrix} 1 & 2 & 3 \\\\ 2 & 4 & 7 \\\\ 3 & 5 & 10 \\end{bmatrix}\\begin{bmatrix} x \\\\ y \\\\ z \\end{bmatrix}$ = $\\begin{bmatrix} 14 \\\\ 31 \\\\ 43 \\end{bmatrix}$\nবা, $\\begin{bmatrix} x + 2y + 3z \\\\ 2x + 4y + 7z \\\\ 3x + 5y + 10z \\end{bmatrix}$= $\\begin{bmatrix} 14 \\\\ 31 \\\\ 43 \\end{bmatrix}$\nবা, $\\begin{matrix} x + 2y + 3z = 14 \\\\ 2x + 4y + 7z = 31 \\\\ 3x + 5y + 10z = 43 \\end{matrix}$\n∴ D = $\\left| \\begin{matrix} 1 & 2 & 3 \\\\ 2 & 4 & 7 \\\\ 3 & 5 & 10 \\end{matrix} \\right|$ = 1(40-35)+2(21-20)+3(10-12)\n= 1.5+2.1+3.(-2) = 5+2-6 = 7-6 = 1\nযেহেতু D ≠ 0\nসেহেতু AX = B নির্ণায়ক পদ্ধতিতে সমাধানযোগ্য।\n$D_{x}$ = $\\left| \\begin{matrix} 14 & 2 & 3 \\\\ 31 & 4 & 7 \\\\ 43 & 5 & 10 \\end{matrix} \\right|$\n= 14(40-35)+2(301-310)+3(155-172)\n= 14.5+2.(-9)+3.(-17) = 70-18-51 = 70-69 = 1\n∴ x = $\\frac{D_{x}}{D}$ = $\\frac{1}{1}$ = 1\nনির্ণেয় মান : x = 1"
+    }
+   ],
+   "source": "কু. বো. ১৯",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0013",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A =$\\begin{bmatrix} 1 & - 1 & 2 \\\\ 0 & 2 & - 3 \\\\ - 3 & - 2 & 4 \\end{bmatrix}$, B =$\\begin{bmatrix} 1 & 2 \\\\ 3 & 4 \\end{bmatrix}$\nএবংD =$\\begin{bmatrix} x^{2} & y^{2} & z^{2} \\\\ yz & zx & xy \\\\ x & y & z \\end{bmatrix}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0013-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, B+$B^{T}$একটি প্রতিসম ম্যাট্রিক্স।",
+     "modelAnswer": "দেওয়া আছে, B =$\\begin{bmatrix} 1 & 2 \\\\ 3 & 4 \\end{bmatrix}$\nএখন, B+$B^{T}$ = $\\begin{bmatrix} 1 & 2 \\\\ 3 & 4 \\end{bmatrix}$ + $\\begin{bmatrix} 1 & 2 \\\\ 3 & 4 \\end{bmatrix}{}^{T}$\n= $\\begin{bmatrix} 1 & 2 \\\\ 3 & 4 \\end{bmatrix}$ + $\\begin{bmatrix} 1 & 3 \\\\ 2 & 4 \\end{bmatrix} = \\begin{bmatrix} 2 & 5 \\\\ 5 & 8 \\end{bmatrix}$\nআবার, (B+$B^{T}$ $)^{T}$ = $\\left\\lbrack \\begin{bmatrix} 2 & 5 \\\\ 5 & 8 \\end{bmatrix} \\right\\rbrack{}^{T}$=$\\begin{bmatrix} 2 & 5 \\\\ 5 & 8 \\end{bmatrix}$ = B+$B^{T}$\n⸪ (B+$B^{T}$ $)^{T}$ = B+$B^{T}$\nসুতরাংB+$B^{T}$ প্রতিসম।"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0013-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর : D = (x-y) (y-z) (z-x) (xy+yz+zx)।",
+     "modelAnswer": "দেওয়া আছে, D =$\\begin{bmatrix} x^{2} & y^{2} & z^{2} \\\\ yz & zx & xy \\\\ x & y & z \\end{bmatrix}\\begin{matrix} c_{1}^{'} = \\ c_{1} - \\ c_{2} \\\\ c_{1}^{'} = \\ c_{1} - \\ c_{2} \\end{matrix}$\n=(x-y) (y-z) $\\left| \\begin{matrix} x + y & y + z & z^{2} \\\\ - z & - x & xy \\\\ 1 & 1 & z \\end{matrix} \\right|$\n=$(x - y)\\ (y - z)\\ \\left| \\begin{matrix} x - z & y + z & z^{2} \\\\ x - z & - x & xy \\\\ 0 & 1 & z \\end{matrix} \\right|c_{1}^{''} = c_{1} - \\ c_{2}$\n=$(x - y)(y - z)(x - z)\\left| \\begin{matrix} 1 & y + z & x^{2} \\\\ 1 & - x & xy \\\\ 0 & 1 & z \\end{matrix} \\right|$\n= $(x - y)(y - z)(x - z)\\ \\left| \\begin{matrix} 0 & y + z + z & x^{2} - xy \\\\ 1 & - x & xy \\\\ 0 & 1 & z \\end{matrix} \\right|R_{1}^{''} = R_{1} - \\ R_{2}$\n=$(x - y)(y - z)(x - z)\\ \\left| \\begin{matrix} x + y + z & x^{2} - xy \\\\ 1 & z \\end{matrix} \\right|$\n[১ম কলামের সাপেক্ষে বিস্তার]\n=$(x - y)(y - z)(z - x)\\left\\{ zx + yz + z^{2} - z^{2} + xy\\} \\right)$\n=$(x - y)(y - z)(z - x)(xy + yz + zx)$\n= ডানপক্ষ\n∴ D = (x-y) (y-z) (z-x) (xy+yz+zx). (প্রমাণিত)\n$A_{21}$ =$- \\left| \\begin{matrix} 2 & 3 \\\\ 5 & 10 \\end{matrix} \\right|$= $- (20 - 15) = - 5$\n$A_{22}$ = $\\left| \\begin{matrix} 1 & 3 \\\\ 3 & 10 \\end{matrix} \\right|$= 10-9=1\n$A_{23}$ = $- \\left| \\begin{matrix} 1 & 2 \\\\ 3 & 5 \\end{matrix} \\right|$= $- (5 - 6) = - ( - 1) = 1$\n$A_{31}$ = $\\left| \\begin{matrix} 2 & 3 \\\\ 4 & 7 \\end{matrix} \\right| = \\ 14 - 12 = 2$\n$A_{32}$ = $\\left| \\begin{matrix} 1 & 3 \\\\ 2 & 7 \\end{matrix} \\right| = - (7 - 6) = - 1$\n$A_{33}$ = $\\left| \\begin{matrix} 1 & 2 \\\\ 2 & 4 \\end{matrix} \\right| = 4 - 4 = - 0$\n∴ Adj A =$\\begin{bmatrix} A_{11} & A_{12} & A_{13} \\\\ A_{21} & A_{22} & A_{23} \\\\ A_{31} & A_{32} & A_{33} \\end{bmatrix}\\begin{matrix} , \\\\ \\\\ \\end{matrix}$= $\\begin{bmatrix} 5 & 1 & - 2 \\\\ - 5 & 1 & 1 \\\\ 2 & - 1 & 0 \\end{bmatrix}\\begin{matrix} , \\\\ \\\\ \\end{matrix}$\n= $\\begin{bmatrix} 5 & - 5 & 2 \\\\ 1 & 1 & - 1 \\\\ - 2 & 1 & 0 \\end{bmatrix}$\n∴ $A^{-1}$ = $\\frac{Adj\\ A}{\\left| \\begin{matrix} A \\end{matrix} \\right|}$ = $\\frac{1}{1\\ }$ = $\\begin{bmatrix} 5 & - 5 & 2 \\\\ 1 & 1 & - 1 \\\\ - 2 & 1 & 0 \\end{bmatrix}\\begin{matrix} , \\\\ \\\\ \\end{matrix}$= $\\begin{bmatrix} 5 & - 5 & 2 \\\\ 1 & 1 & - 1 \\\\ - 2 & 1 & 0 \\end{bmatrix}$\n∴ নির্ণেয় মান, $A^{-1}$ = $\\begin{bmatrix} 5 & - 5 & 2 \\\\ 1 & 1 & - 1 \\\\ - 2 & 1 & 0 \\end{bmatrix}$"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0013-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "A বিপরীত ম্যাট্রিক্স নির্ণয় কর।।",
+     "modelAnswer": "দেওয়া আছে,\nA =$\\begin{bmatrix} 1 & - 1 & 2 \\\\ 0 & 2 & - 3 \\\\ - 3 & - 2 & 4 \\end{bmatrix}$\n∴ $|A|$ = 1(8-6) + 1 (0-9) + 2 (0+6) = 2-9+12 = 5 ≠ 0\n∴ $A^{- 1}$বিদ্যামান\nA এর প্রতিটি উপাদানের সহগুণকসমূহ :\n$A_{11}$ = $\\left| \\begin{matrix} 2 & - 3 \\\\ - 2 & 4 \\end{matrix} \\right|$= $8 - 6 = 2$\n$A_{12}$ = $- \\left| \\begin{matrix} 0 & - 3 \\\\ - 3 & 4 \\end{matrix} \\right|$= - (0–9) = 9\n$A_{13}$ = $\\left| \\begin{matrix} 0 & 2 \\\\ - 3 & - 2 \\end{matrix} \\right| = \\ 0 - 6\\  = \\ 6$\n$A_{21}$ =$- \\left| \\begin{matrix} - 1 & 2 \\\\ - 2 & 4 \\end{matrix} \\right|$= $- ( - 4 + 4) = 0$\n$A_{22}$ = $\\left| \\begin{matrix} 1 & 2 \\\\ - 3 & 4 \\end{matrix} \\right|$= $4 + 6 = 10$\n$A_{23}$ = $- \\left| \\begin{matrix} 1 & - 1 \\\\ - 3 & 2 \\end{matrix} \\right|$= $- ( - 2 - 3) = 5$\n$A_{31}$ = $\\left| \\begin{matrix} - 1 & 2 \\\\ 2 & - 3 \\end{matrix} \\right| = \\ 3 - 4 = - 1$\n$A_{32}$ =$- \\left| \\begin{matrix} 1 & 2 \\\\ 0 & 3 \\end{matrix} \\right| = - ( - 3 - 0) = 3$\n$A_{33}$ = $\\left| \\begin{matrix} 1 & - 1 \\\\ 0 & 2 \\end{matrix} \\right| = 2 - 0 = 2$\nAdj A =$\\begin{bmatrix} A_{11} & A_{12} & A_{13} \\\\ A_{21} & A_{22} & A_{23} \\\\ A_{31} & A_{32} & A_{33} \\end{bmatrix}{}^{T}$= $\\begin{bmatrix} 2 & 9 & 6 \\\\ 0 & 10 & 5 \\\\ - 1 & 3 & 2 \\end{bmatrix}{}^{T}$\n= $\\begin{bmatrix} 2 & 0 & - 1 \\\\ 9 & 10 & 3 \\\\ 6 & 5 & 2 \\end{bmatrix}$\n∴ $A^{-1}$ = $\\frac{Adj\\ A}{\\left| \\begin{matrix} A \\end{matrix} \\right|}Adj\\ A$\n= $\\frac{1}{5\\ }$ = $\\begin{bmatrix} 2 & 0 & - 1 \\\\ 9 & 10 & 3 \\\\ 6 & 5 & 2 \\end{bmatrix}$= $\\begin{bmatrix} \\frac{2}{5\\ } & 0 & \\frac{- 1}{5\\ } \\\\ \\frac{9}{5\\ } & 2 & \\frac{3}{5\\ } \\\\ \\frac{6}{5\\ } & 1 & \\frac{2}{5\\ } \\end{bmatrix}$"
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ১",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0014",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প-১ : B = $\\begin{pmatrix} 2 & 3 & 4 \\\\ - 5 & 6 & 1 \\\\ 8 & 0 & 1 \\end{pmatrix}$; C =$\\begin{pmatrix} - 2 & - 2 & - 2 \\\\ 6 & - 4 & 2 \\\\ - 5 & 1 & 0 \\end{pmatrix}$\nদৃশ্যকল্প-১ : D = $\\left| \\begin{matrix} b^{2} + c^{2} & ab & ca \\\\ ab & c^{2} + a^{2} & bc \\\\ ca & bc & a^{2} + b^{2} \\end{matrix} \\right|$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0014-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "বিস্তার না করে প্রমাণ কর : $\\begin{bmatrix} a - p & a + p \\\\ b - q & b + q \\\\ c - r & c + r \\end{bmatrix}$= 0",
+     "modelAnswer": "বামপক্ষ = $\\begin{bmatrix} a - p & a + p \\\\ b - q & b + q \\\\ c - r & c + r \\end{bmatrix}$\n= $\\begin{bmatrix} a - p & a \\\\ b - q & b \\\\ c - r & c \\end{bmatrix}$+$\\begin{bmatrix} a - p & p \\\\ b - q & q \\\\ c - r & r \\end{bmatrix}$\n= 0 + (-1)$\\begin{bmatrix} a\\ \\ \\ \\ \\ \\ p & p \\\\ b\\ \\ \\ \\ \\ q & q \\\\ c\\ \\ \\ \\ \\ r & r \\end{bmatrix}$\n= 0 + (-1) × 0 + 0 = 0 = ডানপক্ষ\n∴ $\\left| \\begin{matrix} a - p & a + p \\\\ b - q & b + q \\\\ c - r & c + r \\end{matrix} \\right|$ = 0.(প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0014-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "A = B + C হলে $A^{-1}$ নির্ণয় কর।",
+     "modelAnswer": "A = B + C\n= $\\begin{pmatrix} 2 & 3 & 4 \\\\ - 5 & 6 & 1 \\\\ 8 & 0 & 1 \\end{pmatrix}$ + $\\begin{pmatrix} - 2 & - 2 & - 2 \\\\ 6 & - 4 & 2 \\\\ - 5 & 1 & 0 \\end{pmatrix}$ = $\\begin{pmatrix} 0 & 1 & 2 \\\\ 1 & 2 & 3 \\\\ 3 & 1 & 1 \\end{pmatrix}$\n∴ $|A| = \\ 0(2 - 3) - \\ 1\\ (1 - 9) + \\ 2\\ (1 - 6)$\n$= \\ 0 + 8 - 10\\  = \\  - 2\\  \\neq \\ 0$\nA এর সহগুণকসমূহ :\n$A_{11}$ = $\\left| \\begin{matrix} 2 & 3 \\\\ 1 & 1 \\end{matrix} \\right|$= $2 - 3 = - 1$\n$A_{12}$ = $- \\left| \\begin{matrix} 1 & 3 \\\\ 3 & 1 \\end{matrix} \\right|$= $- \\ (1–9)\\  = \\ 8$\n$A_{13}$ = $\\left| \\begin{matrix} 1 & 2 \\\\ 3 & 1 \\end{matrix} \\right| = \\ 1 - 6\\  = \\  - 5$\n$A_{21}$ =$- \\left| \\begin{matrix} 1 & 2 \\\\ 1 & 1 \\end{matrix} \\right|$= $- (1 - 2) = 1$\n$A_{22}$ = $\\left| \\begin{matrix} 0 & 2 \\\\ 3 & 1 \\end{matrix} \\right|$= $0 - 6 = - 6$\n$A_{23}$ = $- \\left| \\begin{matrix} 0 & 1 \\\\ 3 & 1 \\end{matrix} \\right|$= $- (0 - 3) = 3$\n$A_{31}$ = $\\left| \\begin{matrix} 1 & 2 \\\\ 2 & 3 \\end{matrix} \\right| = \\ 3 - 4 = - 1$\n$A_{32}$ = $- \\left| \\begin{matrix} 0 & 2 \\\\ 1 & 3 \\end{matrix} \\right| = - (0 - 2) = 2$\n$A_{33}$ = $\\left| \\begin{matrix} 0 & 1 \\\\ 1 & 2 \\end{matrix} \\right| = 0 - 1 = - 1$\nAdj A =$\\begin{pmatrix} - 1 & 8 & - 5 \\\\ 1 & - 6 & 3 \\\\ - 1 & 2 & - 1 \\end{pmatrix}{}^{T}$\n=$\\begin{pmatrix} - 1 & 1 & - 1 \\\\ 8 & - 6 & 2 \\\\ - 5 & 3 & - 1 \\end{pmatrix}$\n∴$A^{-1}$ = $\\frac{Adj\\ A}{\\left| \\begin{matrix} A \\end{matrix} \\right|}$\n= $\\frac{1}{- 2\\ }$ = $\\begin{pmatrix} - 1 & 1 & - 1 \\\\ 8 & - 6 & 2 \\\\ - 5 & 3 & - 1 \\end{pmatrix}$ = $\\begin{pmatrix} \\frac{1}{2\\ } & \\frac{- 1}{2\\ } & \\frac{1}{2\\ } \\\\ - 4 & 3 & - 1 \\\\ \\frac{5}{2\\ } & \\frac{- 3}{2\\ } & \\frac{1}{2\\ } \\end{pmatrix}$"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0014-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, D = $4a^{2}$ $b^{2}$ $c^{2}$",
+     "modelAnswer": "বামপক্ষ = D =$\\left| \\begin{matrix} b^{2} + c^{2} & ab & ca \\\\ ab & c^{2} + a^{2} & bc \\\\ ca & bc & a^{2} + b^{2} \\end{matrix} \\right|$\n= $\\frac{1}{abc\\ }\\left| \\begin{matrix} {ab}^{2} + c^{2}a & {ab}^{2} & c^{2}a \\\\ a^{2}b & {bc}^{2} + a^{2}b & {bc}^{2} \\\\ a^{2}c & b^{2}c & {ca}^{2} + b^{2}c \\end{matrix} \\right|$\n= $\\frac{1}{abc\\ }\\left| \\begin{matrix} 0 & {ab}^{2} & c^{2}a \\\\ 2bc^{2} & {bc}^{2} + {ba}^{2} & {bc}^{2} \\\\ {2b}^{2}c & b^{2}c & {ca}^{2} + cb^{2} \\end{matrix} \\right|c_{1}^{''} = c_{1} - \\ c_{2}$\n= $\\frac{- 2bc.bc}{abc\\ }\\left| \\begin{matrix} 0 & ab & ca \\\\ c & c^{2} + a^{2} & bc \\\\ b & bc & a^{2} + b^{2} \\end{matrix} \\right|$\n= $\\frac{- 2bc}{a\\ }$ [-ab($a^{2}$c+$b^{2}$c-$b^{2}$c) + ca($bc^{2}$ – $bc^{2}$ – $a^{2}$b)]\n= $\\frac{- 2bc}{a\\ }$ (-$2a^{3}$bc) = $4a^{2}$ $b^{2}$ $c^{2}$ = ডানপক্ষ\n∴ D = $4a^{2}$ $b^{2}$ $c^{2}$ (দেখানো হলো)"
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ২",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0015",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A =$\\begin{bmatrix} 1 & 2 & - 1 \\\\ 3 & - 1 & 3 \\\\ 2 & 3 & 1 \\end{bmatrix}$, B = $\\begin{bmatrix} x \\\\ y \\\\ z \\end{bmatrix}$মএবং C=$\\begin{bmatrix} 5 \\\\ 7 \\\\ 11 \\end{bmatrix}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0015-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "A C নির্ণয় কর ।",
+     "modelAnswer": "দেওয়া আছে, A =$\\begin{bmatrix} 1 & 2 & - 1 \\\\ 3 & - 1 & 3 \\\\ 2 & 3 & 1 \\end{bmatrix}$, C=$\\begin{bmatrix} 5 \\\\ 7 \\\\ 11 \\end{bmatrix}$\n∴AC =$\\begin{bmatrix} 1 & 2 & - 1 \\\\ 3 & - 1 & 3 \\\\ 2 & 3 & 1 \\end{bmatrix}\\begin{bmatrix} 5 \\\\ 7 \\\\ 11 \\end{bmatrix}$\n=$\\begin{bmatrix} 5 & 14 & - 11 \\\\ 15 & - 7 & 33 \\\\ 10 & 21 & 11 \\end{bmatrix}$"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0015-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "($A^{T}){}^{- 1}$নর্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, A =$\\begin{bmatrix} 1 & 2 & - 1 \\\\ 3 & - 1 & 3 \\\\ 2 & 3 & 1 \\end{bmatrix}$\n∴$A^{T}$ =$\\begin{bmatrix} 1 & 2 & - 1 \\\\ 3 & - 1 & 3 \\\\ 2 & 3 & 1 \\end{bmatrix}$\n$_{=}$ $\\begin{bmatrix} 1 & 3 & 2 \\\\ 2 & - 1 & 3 \\\\ - 1 & 3 & 1 \\end{bmatrix}$\n∴$\\left| A^{T} \\right|$ =$\\begin{bmatrix} 1 & 3 & 2 \\\\ 2 & - 1 & 3 \\\\ - 1 & 3 & 1 \\end{bmatrix}$\n=1(-1-9)-3(2+3)+2(6-1)\n=-10-15+10=-15\nএখন, ${A^{T}}_{11}$= $\\left| \\begin{matrix} - 1 & 3 \\\\ 3 & 1 \\end{matrix} \\right|$=-1-9=-10\n${A^{T}}_{12}$=$\\left| \\begin{matrix} 2 & 3 \\\\ - 1 & 1 \\end{matrix} \\right|$= - (2+3) = -5\n${A^{T}}_{13}$ = $\\left| \\begin{matrix} 2 & - 1 \\\\ - 1 & 3 \\end{matrix} \\right|$ = 6-1 =5\n${A^{T}}_{21}$ = $\\left| \\begin{matrix} 3 & 2 \\\\ 3 & 1 \\end{matrix} \\right|$ =-(3-6) = 3\n${A^{T}}_{22}$ = $\\left| \\begin{matrix} 1 & 2 \\\\ - 1 & 1 \\end{matrix} \\right|$ =1+2 =3\n${A^{T}}_{23}$ = $\\left| \\begin{matrix} 1 & 3 \\\\ - 1 & 3 \\end{matrix} \\right|$ = -(3+3)= -6\n${A^{T}}_{31}$ = $\\left| \\begin{matrix} 3 & 2 \\\\ - 1 & 3 \\end{matrix} \\right|$ = 9+2 =11\n${A^{T}}_{32}$ = $\\left| \\begin{matrix} 1 & 2 \\\\ 2 & 3 \\end{matrix} \\right|$ = - (3-4) = 1\n${A^{T}}_{33}$ = $\\left| \\begin{matrix} 1 & 3 \\\\ 2 & - 1 \\end{matrix} \\right|$ = -1-6 = -7\nAdj $A^{T}$ =$\\begin{bmatrix} {A^{T}}_{11} & {A^{T}}_{12} & {A^{T}}_{13} \\\\ {A^{T}}_{21} & {A^{T}}_{22} & {A^{T}}_{23} \\\\ {A^{T}}_{31} & {A^{T}}_{32} & {A^{T}}_{33} \\end{bmatrix}{}^{T}$\n=$\\begin{bmatrix} - 10 & - 5 & 5 \\\\ 3 & 3 & - 6 \\\\ 11 & 1 & - 7 \\end{bmatrix}{}^{T}$= $\\begin{bmatrix} - 10 & 3 & 11 \\\\ - 5 & 3 & 1 \\\\ 5 & - 6 & - 7 \\end{bmatrix}\\begin{matrix} \\\\ \\\\ \\end{matrix}$\n∴${(A^{T})}^{- 1}$ = $\\frac{1}{\\left| A^{T} \\right|}$ Adj $A^{T}$\n= $\\frac{1}{15}\\begin{bmatrix} 10 & 3 & 11 \\\\ 5 & 3 & 1 \\\\ 5 & - 6 & - 7 \\end{bmatrix}\\begin{matrix} \\\\ \\\\ \\end{matrix}$\n= $\\frac{1}{15}\\begin{bmatrix} 10 & - 3 & - 11 \\\\ 5 & - 3 & - 1 \\\\ - 5 & 6 & 7 \\end{bmatrix}\\begin{matrix} \\\\ \\\\ \\end{matrix}$\nনির্ণেয় : $\\left( A^{T} \\right)^{- 1}$ =$\\frac{1}{15}\\begin{bmatrix} 10 & - 3 & - 11 \\\\ 5 & - 3 & - 1 \\\\ - 5 & 6 & 7 \\end{bmatrix}\\begin{matrix} \\\\ \\\\ \\end{matrix}$"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0015-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "AB = C হতে প্রাপ্ত সমীকরণ জোট নির্ণায়কের সাহায্যে সমাধান কর।",
+     "modelAnswer": "দেওয়া আছে, A =$\\begin{bmatrix} 1 & 2 & - 1 \\\\ 3 & - 1 & 3 \\\\ 2 & 3 & 1 \\end{bmatrix}$, B = $\\begin{bmatrix} x \\\\ y \\\\ z \\end{bmatrix}$মএবং C=$\\begin{bmatrix} 5 \\\\ 7 \\\\ 11 \\end{bmatrix}$\nAB= $\\begin{bmatrix} 1 & 2 & - 1 \\\\ 3 & - 1 & 3 \\\\ 2 & 3 & 1 \\end{bmatrix}\\begin{bmatrix} x \\\\ y \\\\ z \\end{bmatrix}$\n= $\\begin{bmatrix} 1.x + 2.y + ( - 1).z \\\\ 3.x + ( - 1).y + 3.z \\\\ 2.x + 3y + 1z \\end{bmatrix}$ = $\\begin{bmatrix} x + 2y - z \\\\ 3x - y + 3z \\\\ 2x + 3y + z \\end{bmatrix}$\nএখনে, AB=C\nবা, $\\begin{bmatrix} x + 2y - z \\\\ 3x - y + 3z \\\\ 2x + 3y + z \\end{bmatrix}$ $_{=}$ $\\begin{bmatrix} 5 \\\\ 7 \\\\ 11 \\end{bmatrix}$∴$\\begin{matrix} x + 2y - z = 5 \\\\ 3x - y + 3z = 7 \\\\ 2x + 3y + z = 11 \\end{matrix}$\nD = $\\begin{bmatrix} 1 & 2 & - 1 \\\\ 3 & - 1 & 3 \\\\ 2 & 3 & 1 \\end{bmatrix}$\n= 1(- 1 - 9) -2(3 - 6) - 1(9+2)\n=-10+6-11= -15\n$D_{x}$=$\\begin{bmatrix} 5 & 2 & - 1 \\\\ 7 & - 1 & 3 \\\\ 11 & 3 & 1 \\end{bmatrix}$\n= 5(-1 -9) - 2(7 - 33) - 1(21+11)\n=-0-50+52-32= -30\n$D_{y}$=$\\begin{bmatrix} 1 & 5 & - 1 \\\\ 3 & 7 & 3 \\\\ 2 & 11 & 1 \\end{bmatrix}$\n=1(7-33) – 5(3-6) – 1(33-14)\n=-26+15-19=-30\n$D_{z}$=$\\begin{bmatrix} 1 & 2 & 5 \\\\ 3 & - 1 & 7 \\\\ 2 & 3 & 11 \\end{bmatrix}$\n= 1(-11-21)-2(33-14)+5(9+2)\n=-32-38+55= -15\n∴x = $\\frac{D_{x}}{D}$ =$\\frac{- 30}{- 15\\ }$= 2,y = $\\frac{D_{y}}{D}$ =$\\frac{- 30}{- 15\\ }$= 2 , z= $\\frac{D_{z}}{D}$ =$\\frac{- 15}{- 15}$= 1\nনির্ণেয় সমাধান, (x,y,z) = (2,2,1)."
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0016",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A =$\\begin{bmatrix} 0 & 1 & 2 \\\\ 1 & 2 & 3 \\\\ 3 & 1 & 1 \\end{bmatrix}$, B = $\\begin{bmatrix} x & y & z \\\\ x^{2} & y^{2} & z^{2} \\\\ x^{3} - 1 & y^{3 - 1} & z^{3 - 1} \\end{bmatrix}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0016-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, A একটি অব্যতিক্রমী ম্যাট্রিক্স।",
+     "modelAnswer": "দেওয়া আছে, A = $\\begin{bmatrix} 0 & 1 & 2 \\\\ 1 & 2 & 3 \\\\ 3 & 1 & 1 \\end{bmatrix}$\n$\\therefore$ A = $\\begin{bmatrix} 0 & 1 & 2 \\\\ 1 & 2 & 3 \\\\ 3 & 1 & 1 \\end{bmatrix}$= 0(2-3) -1(1-9)+2(1-6)= -2\nঅর্থ্যাৎ,\nসুতরাংA একটি অব্যতিক্রমী ম্যাট্রিক্স। (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0016-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$A^{-1}$ বের কর।",
+     "modelAnswer": "এখানে, A = $\\begin{bmatrix} 0 & 1 & 2 \\\\ 1 & 2 & 3 \\\\ 3 & 1 & 1 \\end{bmatrix}$\nA ম্যাট্রিক্সের সহগুণকসমুগ :\n$A_{11}$ = $\\left| \\begin{matrix} 2 & 3 \\\\ 1 & 1 \\end{matrix} \\right|$= $(2 - 3) = - 1$\n$A_{12}$ = $\\left| \\begin{matrix} 1 & 3 \\\\ 3 & 1 \\end{matrix} \\right|$= $- (1 - 9) = 8$\n$A_{13}$ = $\\left| \\begin{matrix} 1 & 2 \\\\ 3 & 1 \\end{matrix} \\right|$= $1 - 6 = - 5$\n$A_{21}$ = $\\left| \\begin{matrix} 1 & 2 \\\\ 1 & 1 \\end{matrix} \\right|$= $- (1 - 2) = 1$\n$A_{22}$ = $\\left| \\begin{matrix} 0 & 2 \\\\ 3 & 1 \\end{matrix} \\right|$= $0 - 6 = - 6$\n$A_{23}$ = $- \\left| \\begin{matrix} 0 & 1 \\\\ 3 & 1 \\end{matrix} \\right|$= -($0 - 3) = 3$\n$A_{31}$ = $\\left| \\begin{matrix} 1 & 2 \\\\ 2 & 3 \\end{matrix} \\right|$= $3 - 4 = - 1$\n$A_{32}$ = $- \\left| \\begin{matrix} 0 & 2 \\\\ 1 & 2 \\end{matrix} \\right|$= -($0 - 2) = 2$\n$A_{33}$ = $\\left| \\begin{matrix} 0 & 1 \\\\ 1 & 2 \\end{matrix} \\right|$= $0 - 1 = - 1$\nAdj A =$\\begin{bmatrix} A_{11} & A_{12} & A_{13} \\\\ A_{21} & A_{22} & A_{23} \\\\ A_{31} & A_{32} & A_{33} \\end{bmatrix}{}^{T}$\n= $\\begin{bmatrix} - 1 & 8 & - 5 \\\\ 1 & - 6 & 3 \\\\ - 1 & 2 & - 1 \\end{bmatrix} = \\begin{bmatrix} - 1 & 1 & - 1 \\\\ 8 & - 6 & 2 \\\\ - 5 & 3 & - 1 \\end{bmatrix}$\n’ক’ নং হতে প্রাপ্ত,$|\\ A|$= -2\n∴ $A^{-1}$ = $\\frac{1}{\\left| \\begin{matrix} A \\end{matrix} \\right|}Adj\\ A$\n= $\\frac{1}{- 2}\\begin{bmatrix} - 1 & 1 & - 1 \\\\ 8 & - 6 & 2 \\\\ - 5 & 3 & - 1 \\end{bmatrix} = \\begin{bmatrix} 1 & - 1 & 1 \\\\ - 8 & 6 & - 2 \\\\ 5 & - 3 & 1 \\end{bmatrix}$"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0016-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমান কর, B = (xyz-1) (x-y) (y-z) (z-x).",
+     "modelAnswer": "দেওয়া আছে, B = $\\begin{bmatrix} x & y & z \\\\ x^{2} & y^{2} & z^{2} \\\\ x^{3} - 1 & y^{3 - 1} & z^{3 - 1} \\end{bmatrix}$\n= $\\begin{bmatrix} x & y & z \\\\ x^{2} & y^{2} & z^{2} \\\\ x^{3} & y^{3} & z^{3} \\end{bmatrix}$ - $\\begin{bmatrix} x & y & z \\\\ x^{2} & y^{2} & z^{2} \\\\ 1 & 1 & 1 \\end{bmatrix}$\n= xyz $\\begin{bmatrix} 1 & 1 & 1 \\\\ x & y & z \\\\ x^{2} & y^{2} & z^{2} \\end{bmatrix}$ - $\\begin{bmatrix} 1 & 1 & 1 \\\\ x & y & z \\\\ x^{2} & y^{2} & z^{2} \\end{bmatrix}$\n= (xyz-1)$\\begin{bmatrix} 1 & 1 & 1 \\\\ x & y & z \\\\ x^{2} & y^{2} & z^{2} \\end{bmatrix}$\n= (xyz-1)$\\begin{bmatrix} 0 & 0 & 0 \\\\ x - y & y - z & z \\\\ x^{2} - y^{2} & y^{2} - z^{2} & z^{2} \\end{bmatrix}$\n[$C_{1}$ = $C_{1}$- $C_{2}$. এবং $C_{2}$ = $C_{2}$- $C_{1}$প্রয়োগ করে ]\n= (xyz-1) (x-y) (y-z)$\\begin{bmatrix} 0 & 0 & 0 \\\\ 1 & 1 & 1 \\\\ x + y & y + z & z^{2} \\end{bmatrix}$\n= (xyz-1) (x-y) (y-z) (y+z-x-y)\n= (xyz-1) (x-y) (y-z) (z-x)\n∴B = (xyz-1) (x-y) (y-z) (z-x). (প্রমাণিত)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0017",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A = $\\begin{bmatrix} 2 & 3 & 1 \\\\ 1 & 0 & - 1 \\\\ 2 & 1 & - 2 \\end{bmatrix}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0017-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, Amatrix টির নির্ণায়কের মান নির্ণয় কর ।",
+     "modelAnswer": "দেওয়া আছে, A = $\\begin{bmatrix} 2 & 3 & 1 \\\\ 1 & 0 & - 1 \\\\ 2 & 1 & - 2 \\end{bmatrix}$\nA ম্যাট্রিক্সের নির্ণায়ক,$|A|$ = $\\begin{bmatrix} 2 & 3 & 1 \\\\ 1 & 0 & - 1 \\\\ 2 & 1 & - 2 \\end{bmatrix}$\n=2(0+1)-3(-2+2)+1(1-0)\n=2+0+1=3\nনির্ণেয় মান 3."
+    },
+    {
+     "id": "hsc-hm1-01-cq-0017-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\int_{}^{}x$ = ${\\ x}^{2}$ - 2x-31 হলে $\\int_{}^{}x$নিণয় কর।",
+     "modelAnswer": "$\\int_{}^{}x$ =${}^{2}$-2x-31\n∴$\\int_{}^{}x$ =$A^{2}$-2A-3.I\nদেওয়া আছে, A = $\\begin{bmatrix} 2 & 3 & 1 \\\\ 1 & 0 & - 1 \\\\ 2 & 1 & - 2 \\end{bmatrix}$\n∴ $A^{2} = A.A$=$\\begin{bmatrix} 2 & 3 & 1 \\\\ 1 & 0 & - 1 \\\\ 2 & 1 & - 2 \\end{bmatrix}\\begin{bmatrix} 2 & 3 & 1 \\\\ 1 & 0 & - 1 \\\\ 2 & 1 & - 2 \\end{bmatrix}$\n∴ =$\\begin{bmatrix} 4 + 3 + 2 & 6 + 0 + 1 & 2 - 3 - 2 \\\\ 2 + 0 - 2 & 3 + 0 - 1 & 1 + 0 + 2 \\\\ 4 + 1 - 4 & 6 + 0 - 2 & 2 - 1 + 4 \\end{bmatrix}$\n=$\\begin{bmatrix} 9 & 7 & - 3 \\\\ 0 & 2 & 3 \\\\ 1 & 4 & 5 \\end{bmatrix}$\nএখান, $A^{2}$-2A-3.I\n= $\\begin{bmatrix} 9 & 7 & - 3 \\\\ 0 & 2 & 3 \\\\ 1 & 4 & 5 \\end{bmatrix} - 2\\begin{bmatrix} 2 & 3 & 1 \\\\ 1 & 0 & - 1 \\\\ 2 & 1 & - 2 \\end{bmatrix}$ -3$\\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{bmatrix}$\n=$\\begin{bmatrix} 9 & 7 & - 3 \\\\ 0 & 2 & 3 \\\\ 1 & 4 & 5 \\end{bmatrix} - \\begin{bmatrix} 4 & 6 & 2 \\\\ 2 & 0 & - 2 \\\\ 4 & 2 & - 4 \\end{bmatrix} - \\begin{bmatrix} 3 & 0 & 0 \\\\ 0 & 3 & 0 \\\\ 0 & 0 & 3 \\end{bmatrix}$\n=$\\begin{bmatrix} 9 - 4 - 3 & 7 - 6 - 0 & - 3 - 2 - 0 \\\\ 0 - 2 - 0 & 2 - 0 - 3 & 3 + 2 - 0 \\\\ 1 - 4 - 0 & 4 - 2 + 0 & 5 + 4 - 3 \\end{bmatrix}$= $\\begin{bmatrix} 2 & 1 & - 5 \\\\ - 2 & - 1 & 5 \\\\ - 3 & 2 & 6 \\end{bmatrix}$\n= নির্ণেয় $\\int_{}^{}(A)$= $\\begin{bmatrix} 2 & 1 & - 5 \\\\ - 2 & - 1 & 5 \\\\ - 3 & 2 & 6 \\end{bmatrix}$"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0017-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$A^{- 1}$নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, A = $\\begin{bmatrix} 2 & 3 & 1 \\\\ 1 & 0 & - 1 \\\\ 2 & 1 & - 2 \\end{bmatrix}$\nক হতে প্রাপ্ত ,$|\\ A|$= 3\nA ম্যাট্রিক্সের সহগুণকসমুগ ,\n$A_{11}$ = $\\left| \\begin{matrix} 0 & - 1 \\\\ 1 & - 2 \\end{matrix} \\right|$= $0 + 1$=1\n$A_{12}$ = $- \\left| \\begin{matrix} 1 & - 1 \\\\ 2 & - 2 \\end{matrix} \\right|$= $- ( - 2 + 2) = 0$\n$A_{13}$ = $\\left| \\begin{matrix} 1 & 0 \\\\ 2 & 1 \\end{matrix} \\right|$=1-0$= 1$\n$A_{21}$ = $- \\left| \\begin{matrix} 3 & 1 \\\\ 1 & - 2 \\end{matrix} \\right|$= $- ( - 6 - 1) = - 7$\n$A_{22}$ = $\\left| \\begin{matrix} 2 & 1 \\\\ 2 & - 2 \\end{matrix} \\right|$= $- 4 - 2 = - 6$\n$A_{23}$ = - $\\left| \\begin{matrix} 2 & 3 \\\\ 2 & 1 \\end{matrix} \\right|$= $- (2 - 6) = 4$\n$A_{31}$ = $\\left| \\begin{matrix} 3 & 3 \\\\ 0 & - 1 \\end{matrix} \\right|$= $- 3 - 0 = - 3$\n$A_{32}$ = -$\\left| \\begin{matrix} 2 & 1 \\\\ 1 & - 1 \\end{matrix} \\right|$= -$( - 2 - 1) = 3$\n$A_{33}$ = $\\left| \\begin{matrix} 2 & 3 \\\\ 1 & 0 \\end{matrix} \\right|$= $0 - 3 = - 3$\nAdj A =$\\begin{bmatrix} A_{11} & A_{12} & A_{13} \\\\ A_{21} & A_{22} & A_{23} \\\\ A_{31} & A_{32} & A_{33} \\end{bmatrix}{}^{T}$\n=$\\begin{bmatrix} 1 & 0 & 1 \\\\ 7 & - 6 & 4 \\\\ - 3 & 3 & - 3 \\end{bmatrix}{}^{T}$= $\\begin{bmatrix} 1 & 7 & - 3 \\\\ 0 & - 6 & 3 \\\\ 1 & 4 & - 3 \\end{bmatrix}\\begin{matrix} \\\\ \\end{matrix}$\n∴$A^{- 1} = \\frac{1}{\\left| \\begin{matrix} A \\end{matrix} \\right|}Adj\\ A$=$\\frac{1}{3}\\begin{bmatrix} 1 & 7 & - 3 \\\\ 0 & - 6 & 3 \\\\ 1 & 4 & - 3 \\end{bmatrix}\\begin{matrix} \\\\ \\end{matrix}$\nনির্ণেয় $A^{- 1} = \\frac{1}{3}\\begin{bmatrix} 1 & 7 & - 3 \\\\ 0 & - 6 & 3 \\\\ 1 & 4 & - 3 \\end{bmatrix}\\begin{matrix} \\\\ \\end{matrix}$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0018",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A=$\\begin{bmatrix} 2 & 0 & - 1 \\\\ 5 & 1 & 0 \\\\ 0 & 1 & 3 \\end{bmatrix}$,B=$\\begin{bmatrix} 3 & - 1 & 1 \\\\ - 15 & 6 & - 5 \\\\ 5 & - 2 & 2 \\end{bmatrix}$,C=$\\begin{bmatrix} a & b & ax + by \\\\ b & c & bx + cy \\\\ ax + by & bx + cy & 0 \\end{bmatrix}\\begin{matrix} \\\\ \\end{matrix}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0018-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "A ম্যাট্রিক্সটির নির্ণায়কের মান নিণয় কর, A কি অব্যতিক্রমী ম্যাট্রিক্স?",
+     "modelAnswer": "দেওয়া আছে, A =$\\begin{bmatrix} 2 & 0 & - 1 \\\\ 5 & 1 & 0 \\\\ 0 & 1 & 3 \\end{bmatrix}$,\n∴$|A|$ = $\\begin{bmatrix} 2 & 0 & - 1 \\\\ 5 & 1 & 0 \\\\ 0 & 1 & 3 \\end{bmatrix}$\n=2 (3-0) -0 (15-0) – 1(5-0) =6-0-5=1\nA ম্যাট্রিক্সটির নির্ণায়কের মান 1\nযেহেতু $|A|$≠ $0$ ,তাই A অব্যতিক্রমী ম্যাট্রিক্স ।"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0018-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে,AB=BA.",
+     "modelAnswer": "দেওয়া আছে, A = $\\begin{bmatrix} 2 & 0 & - 1 \\\\ 5 & 1 & 0 \\\\ 0 & 1 & 3 \\end{bmatrix}$, B=$\\begin{bmatrix} 3 & - 1 & 1 \\\\ - 15 & 6 & - 5 \\\\ 5 & - 2 & 2 \\end{bmatrix}$\nAB= $\\begin{bmatrix} 2 & 0 & - 1 \\\\ 5 & 1 & 0 \\\\ 0 & 1 & 3 \\end{bmatrix}\\begin{bmatrix} 3 & - 1 & 1 \\\\ - 15 & 6 & - 5 \\\\ 5 & - 2 & 2 \\end{bmatrix}$\n= $\\begin{bmatrix} 6 + 0 + 5 & - 2 + 6 - 2 & 2 + 0 + 2 \\\\ 15 - 15 + 0 & - 5 + 6 - 0 & 5 - 5 + 0 \\\\ 0 - 15 + 15 & 0 + 6 - 6 & 0 - 5 + 6 \\end{bmatrix}$\n=$\\begin{bmatrix} 11 & - 4 & 4 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & - 1 \\end{bmatrix}$\nBA=$\\begin{bmatrix} 3 & - 1 & 1 \\\\ - 15 & 6 & - 5 \\\\ 5 & - 2 & 2 \\end{bmatrix}\\begin{bmatrix} 2 & 0 & - 1 \\\\ 5 & 1 & 0 \\\\ 0 & 1 & 3 \\end{bmatrix}$\n=$\\begin{bmatrix} 6 - 5 + 0 & 0 - 1 + 1 & 3 - 0 + 3 \\\\ - 30 + 30 - 0 & 0 + 6 - 5 & - 15 + 0 - 15 \\\\ 10 - 10 + 0 & 0 - 2 + 2 & 5 - 0 + 6 \\end{bmatrix}$\n=$\\begin{bmatrix} 1 & 0 & 6 \\\\ 0 & 1 & - 30 \\\\ 0 & 0 & 11 \\end{bmatrix}$\n⸪ AB ≠ BA. (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0018-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, C= (-a$x^{2}$+2bxy+c$y^{2}$) (ac-$b^{2}$).",
+     "modelAnswer": "$C = \\begin{bmatrix} a & b & ax + by \\\\ b & c & bx + cy \\\\ ax + by & bx + cy & 0 \\end{bmatrix}\\begin{matrix} \\\\ \\end{matrix}$\n= $\\begin{bmatrix} a & b & 0 \\\\ b & c & 0 \\\\ ax + by & bx + cy & - (ax^{2 +}2bxx^{2}) \\end{bmatrix}\\begin{matrix} \\\\ \\end{matrix}$\n[⸪$c_{3}$=$c_{3}$-(x$c_{1}$+y$c_{2}$)]\n= - (a$x^{2}$+2bxy+c$y^{2}$)$\\begin{bmatrix} a & b \\\\ b & c \\end{bmatrix}$\n= - (a$x^{2}$+2bxy+c$y^{2}$) (ac-$b^{2}$). (দেখানো হলো)"
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ৬",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0019",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "P = $\\begin{bmatrix} 1 & bc & bc(b + c) \\\\ 1 & ca & ca(c + a) \\\\ 1 & ab & ab(a + b) \\end{bmatrix}$, Q = $\\begin{bmatrix} 2 & 0 \\\\ 3 & 1 \\end{bmatrix}$, R=$\\begin{bmatrix} 0 & 1 \\\\ 2 & 4 \\end{bmatrix}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0019-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$Q^{2}$ নির্ণয় কর ।",
+     "modelAnswer": "দেওয়া আছে, Q = $\\begin{bmatrix} 2 & 0 \\\\ 3 & 1 \\end{bmatrix}$\n∴$Q^{2}$=Q. Q = $\\begin{bmatrix} 2 & 0 \\\\ 3 & 1 \\end{bmatrix}$ . $\\begin{bmatrix} 2 & 0 \\\\ 3 & 1 \\end{bmatrix}$\n=$\\begin{bmatrix} 4 + 0 & 0 + 0 \\\\ 6 + 3 & 0 + 1 \\end{bmatrix}$=$\\begin{bmatrix} 4 & 0 \\\\ 9 & 1 \\end{bmatrix}$\nনির্ণেয় $Q^{2}$=$\\begin{bmatrix} 4 & 0 \\\\ 9 & 1 \\end{bmatrix}$."
+    },
+    {
+     "id": "hsc-hm1-01-cq-0019-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে,${(QR)}^{- 1}$ = $R^{- 1}Q^{- 1}$",
+     "modelAnswer": "দেওয়া আছে, Q = $\\begin{bmatrix} 2 & 0 \\\\ 3 & 1 \\end{bmatrix}$এবং R=$\\begin{bmatrix} 0 & 1 \\\\ 2 & 4 \\end{bmatrix}$\nQR = $\\begin{bmatrix} 2 & 0 \\\\ 3 & 1 \\end{bmatrix}\\begin{bmatrix} 0 & 1 \\\\ 2 & 4 \\end{bmatrix}$\n=$\\begin{bmatrix} 0 + 0 & 2 + 0 \\\\ 0 + 2 & 3 + 4 \\end{bmatrix}$=$\\begin{bmatrix} 0 & 2 \\\\ 2 & 7 \\end{bmatrix}$\n∴ $|QR|$ =$\\begin{bmatrix} 0 & 2 \\\\ 2 & 7 \\end{bmatrix}$ = 0 - 4 = - 4\nAdj (QR) = $\\begin{bmatrix} 0 & 2 \\\\ 2 & 7 \\end{bmatrix}{}^{T}$= $\\begin{bmatrix} 0 & 2 \\\\ 2 & 7 \\end{bmatrix}$\n${(QR)}_{11}$=7, ${(QR)}_{12}$=-2, ${(QR)}_{21}$=-2, ${(QR)}_{22}$=0\n∴ Adj (QR) =$\\begin{bmatrix} 7 & - 2 \\\\ - 2 & 0 \\end{bmatrix}{}^{T}\\begin{bmatrix} 7 & - 2 \\\\ - 2 & 0 \\end{bmatrix}\\begin{matrix} \\\\ \\end{matrix}$\n$(QR)^{- 1}$=$\\frac{1}{|QR|}$ Adj (QR) = $\\frac{1}{- 4}\\begin{bmatrix} 7 & - 2 \\\\ - 2 & 0 \\end{bmatrix}$\n$\\begin{matrix} \\\\ \\end{matrix}$ আবার, R=$\\begin{bmatrix} 0 & 1 \\\\ 2 & 4 \\end{bmatrix}$\n$|QR|$= $\\begin{bmatrix} 0 & 1 \\\\ 2 & 4 \\end{bmatrix}$= 0 - 2 = - 2\n$R_{11}$=4, $R_{12}$=-2, $R_{21}$=-1, $R_{22}$= 0\n∴ Adj (QR) =$\\begin{bmatrix} 7 & - 2 \\\\ - 2 & 0 \\end{bmatrix}{}^{T}\\begin{bmatrix} 7 & - 2 \\\\ - 2 & 0 \\end{bmatrix}\\begin{matrix} \\\\ \\end{matrix}$\n∴ ($QR)^{-1}$=$\\frac{1}{|QR|}Adj\\ (QR) = \\frac{- 1}{|QR|}\\begin{bmatrix} 7 & - 2 \\\\ - 2 & 0 \\end{bmatrix}$\nআবার, R=$\\begin{bmatrix} 0 & 1 \\\\ 2 & 4 \\end{bmatrix}$\n$|R|$= $\\begin{bmatrix} 0 & 1 \\\\ 2 & 4 \\end{bmatrix}$= 0 - 2 = - 2\n$R_{11}$=4, $R_{12}$=-2, $R_{21}$=-1, $R_{22}$= 0\n∴ AdjR =$\\begin{bmatrix} 4 & - 2 \\\\ - 1 & 0 \\end{bmatrix}\\begin{matrix} T \\\\ = \\\\ \\end{matrix}\\begin{bmatrix} 4 & - 1 \\\\ - 2 & 0 \\end{bmatrix}\\begin{matrix} \\\\ \\end{matrix}$\n∴ $R^{-1}$ =$\\frac{1}{|R|}Adj\\ (QR) = \\frac{1}{- 2}\\begin{bmatrix} 4 & - 1 \\\\ - 2 & 0 \\end{bmatrix}$\nআবার, $|Q|$=$\\begin{bmatrix} 2 & 0 \\\\ 3 & 1 \\end{bmatrix}$ =$\\ 2 - 0\\  = \\ 2$\n$Q_{11}$= 1, $Q_{12}$=-3, $Q_{21}$= 0, $Q_{22}$= 2\n∴ Adj Q =$\\begin{bmatrix} 1 & - 3 \\\\ 0 & 2 \\end{bmatrix}\\begin{matrix} T \\\\ = \\\\ \\end{matrix}\\begin{bmatrix} 1 & 0 \\\\ - 3 & 2 \\end{bmatrix}\\begin{matrix} \\\\ \\end{matrix}$\n∴ $Q^{-1}$ =$\\frac{1}{|Q|}Adj\\ Q = \\frac{1}{2}\\begin{bmatrix} 1 & 0 \\\\ - 3 & 2 \\end{bmatrix}$\n∴ $R^{-1}$ $Q^{-1}$=$\\frac{1}{- 2} \\times \\frac{1}{2}\\begin{bmatrix} 4 & - 1 \\\\ - 2 & 0 \\end{bmatrix}\\begin{bmatrix} 1 & 0 \\\\ - 3 & 2 \\end{bmatrix}$\n$\\frac{1}{- 4}\\begin{bmatrix} 4 + 3 & 0 - 1 \\\\ - 2 + 0 & 0 - 0 \\end{bmatrix} = \\frac{1}{- 4}\\begin{bmatrix} 7 & - 2 \\\\ - 2 & 0 \\end{bmatrix}$\n∴ ${(QR)}^{- 1}$ = $R^{- 1}Q^{- 1}$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0019-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "বিস্তার না করে প্রমান কর, P = 0",
+     "modelAnswer": "দেওয়া আছে,\nP = $\\begin{bmatrix} 1 & bc & bc(b + c) \\\\ 1 & ca & ca(c + a) \\\\ 1 & ab & ab(a + b) \\end{bmatrix}$\n=$\\frac{1}{abc}\\begin{bmatrix} 1 & abc & abc(b + c) \\\\ 1 & abc & abc(c + a) \\\\ 1 & abc & abc(a + b) \\end{bmatrix}$\n=$\\ abc\\begin{bmatrix} a & 1 & b + c \\\\ b & 1 & c + a \\\\ c & 1 & a + b \\end{bmatrix}$\n=$\\ abc\\ \\left| \\begin{matrix} a + b + c & 1 & b + c \\\\ a + b + c & 1 & c + a \\\\ a + b + c & 1 & a + b \\end{matrix} \\right|{\\lbrack c}_{1}^{'} = c_{1} - \\ c_{3}$]\n==$\\ abc\\ (a + b + c)\\left| \\begin{matrix} 1 & 1 & b + c \\\\ 1 & 1 & c + a \\\\ 1 & 1 & a + b \\end{matrix} \\right|$\n= 0 ; কারণ দুইটি কলাম একই।\n∴ P = 0. (প্রমাণিত)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0020",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A =$\\begin{bmatrix} 5 & 2 & 9 \\\\ - 2 & 5 & 3 \\end{bmatrix}$, B =$\\begin{bmatrix} 0 & 7 \\\\ 1 & 2 \\\\ 0 & 5 \\end{bmatrix}$,C=$\\begin{bmatrix} 1 & 2 \\\\ 3 & - 4 \\end{bmatrix}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0020-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\begin{bmatrix} 3x - 2y \\\\ 2x + 5y \\end{bmatrix} = \\begin{bmatrix} 6 \\\\ 4 \\end{bmatrix}$হলে (x, y)নির্ণয় কর ।",
+     "modelAnswer": "দেওয়া আছে, $\\begin{bmatrix} 3x - 2y \\\\ 2x + 5y \\end{bmatrix} = \\begin{bmatrix} 6 \\\\ 4 \\end{bmatrix}$\nম্যাট্রিক্সের সমতা অনুসারে, 3x – 2y = 6......................... (i) 3x – 5y = 4......................... (ii)\n(i) নং কে 5 দ্বারা এবং (ii)নং কে 2 দ্বারা গুণ করে এবং (i) ও\n(ii) নং যোগ করে পাই, $15x - 10y + 4x + 10y\\  = \\ 30 + 8$\nবা, 19x = 38\n∴$x\\  = \\ 2$\nx এর মান (i) নং এ বসিয়ে পাই,\n$3\\  \\times \\ 2\\ –\\ 2y\\  = \\ 6$\n∴$y\\  = \\ 0$\nনির্ণেয় (x, y) = (2, 0)"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0020-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ম্যাটিক্সের ক্রম এর সাহায্যে প্রমাণ কর যে, AB ≠ BA.",
+     "modelAnswer": "দেওয়া আছে, A =$\\begin{bmatrix} 5 & 2 & 9 \\\\ - 2 & 5 & 3 \\end{bmatrix}$, B =$\\begin{bmatrix} 0 & 7 \\\\ 1 & 2 \\\\ 0 & 5 \\end{bmatrix}$\nA ম্যাট্রিক্সের ক্রম $2\\  \\times \\ 3$\nB ম্যাট্রিক্সের ক্রম $3\\  \\times \\ 2$\n∴ AB ম্যাট্রিক্সের ক্রম = $2\\  \\times \\ 2$ এবং BA ম্যাট্রিক্সের ক্রম = $3\\  \\times \\ 3$\n∴ AB ≠ BA (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0020-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $C^{2}$ + 3C – 10I একটি শূন্য ম্যাট্রিক্স",
+     "modelAnswer": "দেওয়া আছে, C=$\\begin{bmatrix} 1 & 2 \\\\ 3 & - 4 \\end{bmatrix}$\n∴ $C^{2}$ = C.C = $\\begin{bmatrix} 1 & 2 \\\\ 3 & - 4 \\end{bmatrix}\\begin{bmatrix} 1 & 2 \\\\ 3 & - 4 \\end{bmatrix}$ = $\\begin{bmatrix} 1 + 6 & 2 - 8 \\\\ 3 - 12 & 6 + 16 \\end{bmatrix}$\n= $\\begin{bmatrix} 7 & - 6 \\\\ - 9 & 22 \\end{bmatrix}$\nপ্রদত্ত রাশি= $C^{2}$ + 3C – 10I\n= $\\begin{bmatrix} 7 & - 6 \\\\ - 9 & 22 \\end{bmatrix}$+3 $\\begin{bmatrix} 1 & 2 \\\\ 3 & 4 \\end{bmatrix}$ -$10\\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix}$\n= $\\begin{bmatrix} 7 & - 6 \\\\ - 9 & 22 \\end{bmatrix}$+$\\begin{bmatrix} 3 & 6 \\\\ 9 & - 12 \\end{bmatrix}$ -$\\begin{bmatrix} 10 & 0 \\\\ 0 & 10 \\end{bmatrix}$\n= $\\begin{bmatrix} 7 + 3 - 10 & - 6 + 6 - 0 \\\\ - 9 + 9 - 0 & 22 - 12 - 10 \\end{bmatrix}$=$\\begin{bmatrix} 0 & 0 \\\\ 0 & 0 \\end{bmatrix}$\n∴ $C^{2}$ + 3C – 10I একটি শূন্য ম্যাট্রিক্স। (দেখানো হলো)"
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ৮",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0021",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A = $\\begin{bmatrix} 1 & 2 \\\\ 4 & - 3 \\end{bmatrix},$ B = $\\begin{bmatrix} 1 & 0 & 1 \\\\ 0 & 1 & 0 \\end{bmatrix}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0021-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "AB নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, A = $\\begin{bmatrix} 1 & 2 \\\\ 4 & - 3 \\end{bmatrix},$এবং B = $\\begin{bmatrix} 1 & 0 & 1 \\\\ 0 & 1 & 0 \\end{bmatrix}$\n∴ AB = $\\begin{bmatrix} 1 & 2 \\\\ 4 & - 3 \\end{bmatrix}\\begin{bmatrix} 1 & 0 & 1 \\\\ 0 & 1 & 0 \\end{bmatrix}$\n= $\\begin{bmatrix} 1 + 0 & 0 + 2 & 1 + 0 \\\\ 4 - 0 & 0 - 3 & 4 - 0 \\end{bmatrix}$ = $\\begin{bmatrix} 1 & 2 & 1 \\\\ 4 & - 3 & 4 \\end{bmatrix}$"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0021-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $A^{2}$ + 2A –10I একটি শূন্য ম্যাট্রিক্স;\nযেখানে I = $\\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix}$",
+     "modelAnswer": "দেওয়া আছে, A = $\\begin{bmatrix} 1 & 2 \\\\ 4 & - 3 \\end{bmatrix}$এবং I = $\\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix}$\n∴ $A^{2}$ = A . A\n=$\\begin{bmatrix} 1 & 2 \\\\ 4 & - 3 \\end{bmatrix}$ $\\begin{bmatrix} 1 & 2 \\\\ 4 & - 3 \\end{bmatrix}$ = $\\begin{bmatrix} 1 + 8 & 2 - 6 \\\\ 4 - 12 & 8 + 9 \\end{bmatrix}$\n= $\\begin{bmatrix} 9 & - 4 \\\\ - 8 & 17 \\end{bmatrix}$\n∴ $A^{2}$ + 2A - 11I\n= $\\begin{bmatrix} 9 & - 4 \\\\ - 8 & 17 \\end{bmatrix}$+2$\\begin{bmatrix} 1 & 2 \\\\ 4 & - 3 \\end{bmatrix} - 11\\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix}$\n=$\\begin{bmatrix} 9 & - 4 \\\\ - 8 & 17 \\end{bmatrix}$+ $\\begin{bmatrix} 2 & 4 \\\\ 8 & - 6 \\end{bmatrix} - \\begin{bmatrix} 11 & 0 \\\\ 0 & 11 \\end{bmatrix}$\n=$\\begin{bmatrix} 9 + 2 - 11 & - 4 + 4 - 0 \\\\ - 8 + 8 - 0 & 17 - 6 - 11 \\end{bmatrix}$=$\\begin{bmatrix} 11 - 11 & - 4 + 4 \\\\ 8 + 8 & 17 - 17 \\end{bmatrix}$\n=$\\begin{bmatrix} 0 & 0 \\\\ 0 & 0 \\end{bmatrix}$; যা একটি শূন্য ম্যাট্রিক্স।\n∴ $A^{2}$ + 2A –10I একটি শূন্য ম্যাট্রিক্স। (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0021-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$A^{-1}$ নির্ণয় কর। ৪\n.",
+     "modelAnswer": "এখানে, A = $\\begin{bmatrix} 1 & 2 \\\\ 4 & - 3 \\end{bmatrix}$\nএখন, $a_{ij}$-এর সহগুণক $c_{ij}$ হলে,\n$c_{11}$ = -3, $c_{12}$ = -4, $c_{21}$ = -2, $c_{22}$ = 1\n∴ adj A = $\\begin{bmatrix} - 3 & - 4 \\\\ - 2 & 1 \\end{bmatrix}{}^{T} = \\begin{bmatrix} - 3 & - 2 \\\\ - 4 & - 1 \\end{bmatrix}$\n‘ক’ হতে পাই, $|A|\\  = \\  - 11$\n∴ $A^{-1}$ = $\\frac{1}{|A|}$ adj A = $\\frac{1}{- 11}\\begin{bmatrix} - 3 & - 2 \\\\ - 4 & - 1 \\end{bmatrix}$\nনির্ণেয় মান, $A^{-1}$= $\\frac{1}{- 11}\\begin{bmatrix} - 3 & - 2 \\\\ - 4 & - 1 \\end{bmatrix}$"
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ১",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0022",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$A^{-1}$= $\\begin{bmatrix} 1 & 1 & 1 \\\\ 1 & p & p^{2} \\\\ 1 & p^{2} & p^{4} \\end{bmatrix}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0022-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "A = $\\begin{bmatrix} 2 & - 3 \\\\ 3 & 2 \\end{bmatrix}$ হলে, $A^{2}$ + A নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, A = $\\begin{bmatrix} 2 & - 3 \\\\ 3 & 2 \\end{bmatrix}$\n∴ $A^{2}$ = A.A = $\\begin{bmatrix} 2 & - 3 \\\\ 3 & 2 \\end{bmatrix}\\begin{bmatrix} 2 & - 3 \\\\ 3 & 2 \\end{bmatrix}$\n= $\\begin{bmatrix} 4 - 9 & - 6 - 6 \\\\ 6 + 6 & - 9 + 4 \\end{bmatrix}$ = $\\begin{bmatrix} - 5 & - 12 \\\\ 12 & - 5 \\end{bmatrix}$\n∴ $A^{2}$ + A =$\\begin{bmatrix} - 5 & - 12 \\\\ 12 & - 5 \\end{bmatrix}$+$\\begin{bmatrix} 2 & - 3 \\\\ 3 & 2 \\end{bmatrix}$\n=$\\begin{bmatrix} - 5 + 2 & - 12 - 3 \\\\ 12 + 3 & - 5 + 2 \\end{bmatrix}$ = $\\begin{bmatrix} - 3 & - 15 \\\\ 15 & - 3 \\end{bmatrix}$"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0022-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, $|A^{- 1}|$= p(p-$1)^{2}$ ($p^{2}$ – 1).",
+     "modelAnswer": "$\\left| A^{- 1} \\right|$ = $\\left| \\begin{matrix} 1 & 1 & 1 \\\\ 1 & p & p^{2} \\\\ 1 & p^{2} & p^{4} \\end{matrix} \\right|$\n= $\\left| \\begin{matrix} 0 & 1 - p & 1 - p^{2} \\\\ 0 & p - p^{2} & p^{2} - p^{4} \\\\ 1 & p^{2} & p^{4} \\end{matrix} \\right|\\begin{bmatrix} r_{1}^{'} = \\ r_{1} - r_{2} \\\\ r_{2}^{'} = \\ r_{2} - r_{3} \\end{bmatrix}$\n= (1- p) (p – $p^{2}$) $\\left| \\begin{matrix} 0 & 1 & 1 + p \\\\ 0 & 1 & p - p^{2} \\\\ 1 & p^{2} & p^{4} \\end{matrix} \\right|$\n= (1- p) (p – $p^{2}$) $\\left| \\begin{matrix} 1 & 1 + p \\\\ 1 & p - p^{2} \\end{matrix} \\right|$\n= p (1-p) (1-p) {(p+$p^{2}$) – (1+p)}\n= p (1-p) (1-p) (p+$p^{2}$ – 1- p)\n= p (1-p) (1-p) ($p^{2}$ – 1)\n∴$\\left| A^{- 1} \\right|$ = p (p-$1)^{2}$ ($p^{2}$ – 1). (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0022-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "নির্ণায়কের সাহায্যে সমাধান কর: $A^{-1}$×$\\begin{bmatrix} x \\\\ y \\\\ z \\end{bmatrix}$=$\\begin{bmatrix} 5 \\\\ 7 \\\\ 11 \\end{bmatrix}$; যখন p = 2",
+     "modelAnswer": "এখানে A${}^{- 1}\\ X\\ \\ \\begin{bmatrix} x \\\\ y \\\\ z \\end{bmatrix}$ = $\\begin{bmatrix} 5 \\\\ 7 \\\\ 11 \\end{bmatrix}$\nবা, $\\left| \\begin{matrix} 1 & 1 & 1 \\\\ 1 & p & p^{2} \\\\ 1 & p^{2} & p^{4} \\end{matrix} \\right|$×$\\begin{bmatrix} x \\\\ y \\\\ z \\end{bmatrix}$ = $\\begin{bmatrix} 5 \\\\ 7 \\\\ 11 \\end{bmatrix}$\nবা, $\\left| \\begin{matrix} 1 & 1 & 1 \\\\ 1 & 2 & 4 \\\\ 1 & 4 & 16 \\end{matrix} \\right|$×$\\begin{bmatrix} x \\\\ y \\\\ z \\end{bmatrix}$ = $\\begin{bmatrix} 5 \\\\ 7 \\\\ 11 \\end{bmatrix}$ [p=2 বসিয়ে ]\nবা, $\\left| \\begin{matrix} x & y & z \\\\ x & 2y & 4z \\\\ x & 4y & 16z \\end{matrix} \\right|$= $\\begin{bmatrix} 5 \\\\ 7 \\\\ 11 \\end{bmatrix}$\n∴ x+y+z=5\nx +2y+4z=7\nx+4y+16z = 11\n∴ এই সমীকরগুলোর অজ্ঞাত চলক x,y ও z –এর সহগ দ্বারা গঠিত নির্ণায়ক,\nD = $\\left| \\begin{matrix} 1 & 1 & 1 \\\\ 1 & 2 & 4 \\\\ 1 & 4 & 16 \\end{matrix} \\right|$\n= 1 (32 - 12) + 1(4 - 16 ) + 1(4 - 2)\n= 16 – 12 + 2 = 6\nধ্রুবপদ,y ও z -এর সহগ নিয়ে গঠিত নির্ণায়ক,\n$D_{x}$ = $\\left| \\begin{matrix} 5 & 1 & 1 \\\\ 7 & 2 & 4 \\\\ 11 & 4 & 16 \\end{matrix} \\right|$\n= 5(32 - 16) + 1 (44 - 112) 1(28 - 22)\n= 80 – 58 + 6 = 18\nx এর সহগ, ধ্রুবপদ ও z -এর সহগ নিয়ে গঠিত নির্ণায়ক,\n$D_{y}$ = $\\left| \\begin{matrix} 1 & 5 & 1 \\\\ 1 & 7 & 4 \\\\ 1 & 11 & 16 \\end{matrix} \\right|$\n$= 1(112 - 44)$+5(4-16) + 1(11-7)\n$= 68 - 60 + 4 = 12$\nআবার, x ও y -এর সহগ এবং ধ্রুবপদ নিয়ে গঠিত নির্ণায়ক,\n$D_{z}$ = $\\left| \\begin{matrix} 1 & 5 & 1 \\\\ 1 & 7 & 4 \\\\ 1 & 11 & 16 \\end{matrix} \\right|$\n$= 1(22 - 28)$+1(7-11) + 5(4-2)\n$= - 6 - 4 + 10 = 0$\n∴ x=$\\frac{D_{x}}{D}$ = $\\frac{18}{6}$=3, y=$\\frac{D_{y}}{D}$ $_{=}$ $\\frac{12}{6}$ = 2,$\\ z = \\ \\frac{D_{z}}{D}$ = $\\frac{0}{6}$=0\nনির্ণেয় সমাধান : (x,y,z) = (3,2,0)."
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ৩",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0023",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A = $\\begin{bmatrix} 1 & 3 & 2 \\\\ 2 & 0 & 3 \\\\ 1 & - 1 & 1 \\end{bmatrix},$এবং f(x) = $x^{3}$ - 2$x^{2}$ + x – 2.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0023-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\left| A^{T} \\right|$নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, A = $\\begin{bmatrix} 1 & 3 & 2 \\\\ 2 & 0 & 3 \\\\ 1 & - 1 & 1 \\end{bmatrix}$\n∴ $A^{T}$= $\\begin{bmatrix} 1 & 2 & 1 \\\\ 3 & 0 & - 1 \\\\ 2 & 3 & 1 \\end{bmatrix}$\n∴ $\\left| A^{T} \\right|$= $\\begin{bmatrix} 1 & 2 & 1 \\\\ 3 & 0 & - 1 \\\\ 2 & 3 & 1 \\end{bmatrix}$ = 1(0+3) – 2(3+2) + 1(9-0)\n= 3 – 10 + 9 = 2"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0023-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "f(A) নির্ণয় কর",
+     "modelAnswer": "দেওয়া আছে, A = $\\begin{bmatrix} 1 & 3 & 2 \\\\ 2 & 0 & 3 \\\\ 1 & - 1 & 1 \\end{bmatrix}$\n$A^{2 = \\ }\\begin{bmatrix} 1 & 3 & 2 \\\\ 2 & 0 & 3 \\\\ 1 & - 1 & 1 \\end{bmatrix}\\begin{bmatrix} 1 & 3 & 2 \\\\ 2 & 0 & 3 \\\\ 1 & - 1 & 1 \\end{bmatrix}$\n=$\\begin{bmatrix} 1 + 6 + 2 & 3 + 0 - 2 & 2 + 9 + 2 \\\\ 2 + 0 + 3 & 6 + 0 - 3 & 4 + 0 + 3 \\\\ 1 - 2 + 1 & 3 - 0 - 1 & 2 - 3 + 1 \\end{bmatrix}$=$\\begin{bmatrix} 9 & 1 & 13 \\\\ 5 & 3 & 7 \\\\ 0 & 2 & 0 \\end{bmatrix}$\n= $A^{3\\ \\ }$= A ×$A^{2\\ }$= $\\begin{bmatrix} 1 & 3 & 2 \\\\ 2 & 0 & 3 \\\\ 1 & - 1 & 1 \\end{bmatrix}\\begin{bmatrix} 9 & 1 & 13 \\\\ 5 & 3 & 7 \\\\ 0 & 2 & 0 \\end{bmatrix}$\n=$\\begin{bmatrix} 9 + 15 + 0 & 1 + 9 + 4 & 13 + 21 + 0 \\\\ 18 + 0 + 0 & 2 + 0 + 6 & 26 + 0 + 0 \\\\ 9 - 5 + 0 & 1 - 3 + 2 & 13 - 7 + 2 \\end{bmatrix}$=$\\begin{bmatrix} 24 & 14 & 34 \\\\ 18 & 8 & 26 \\\\ 4 & 0 & 0 \\end{bmatrix}$\nপ্রদত্ত রাশি = = $A^{3\\ \\ }$- 2$A^{2\\ }$ + A – 2I\n=$\\begin{bmatrix} 24 & 14 & 34 \\\\ 18 & 8 & 26 \\\\ 4 & 0 & 6 \\end{bmatrix}$-2$\\begin{bmatrix} 9 & 1 & 13 \\\\ 5 & 3 & 7 \\\\ 0 & 2 & 0 \\end{bmatrix} + \\begin{bmatrix} 1 & 3 & 2 \\\\ 2 & 0 & 3 \\\\ 1 & - 1 & 1 \\end{bmatrix}$-2$\\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{bmatrix}$\n=$\\begin{bmatrix} 24 - 18 + 1 - 2 & 14 - 2 + 3 - 0 & 34 - 26 + 2 - 0 \\\\ 18 - 10 + 2 - 0 & 8 - 6 + 0 - 2 & 26 - 14 + 3 - 0 \\\\ 4 - 0 + 1 - 0 & 0 - 4 - 1 - 0 & 6 - 0 + 1 - 2 \\end{bmatrix}$\n=$\\begin{bmatrix} 5 & 15 & 10 \\\\ 10 & 0 & 15 \\\\ 5 & - 5 & 5 \\end{bmatrix}$"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0023-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$A^{-1}$ নির্ণয় কর।",
+     "modelAnswer": "$|A|$= $\\begin{bmatrix} 1 & 3 & 2 \\\\ 2 & 0 & 3 \\\\ 1 & - 1 & 1 \\end{bmatrix}$= 1(0+3)-2(2-3) +2(-2-0)\n= 3 + 3 - 4 = 2 ≠ 0\n$A_{11}$ =${( - 1)}^{1 + 1}\\begin{bmatrix} 0 & 3 \\\\ - 1 & 1 \\end{bmatrix}$ = 0+3=3\n$A_{12}$ =${( - 1)}^{1 + 2}\\begin{bmatrix} 2 & 3 \\\\ 1 & 1 \\end{bmatrix}$ = - (2-3) =-1\n$A_{13}$ =${( - 1)}^{1 + 3}\\begin{bmatrix} 2 & 0 \\\\ 1 & - 1 \\end{bmatrix}$= - 2 - 0= - 2\n$A_{21}$ =${( - 1)}^{2 + 1}\\begin{bmatrix} 3 & 2 \\\\ - 1 & 1 \\end{bmatrix}$ = - (3+2) = - 5\n$A_{22}$ =${( - 1)}^{2 + 2}\\begin{bmatrix} 1 & 2 \\\\ 1 & 1 \\end{bmatrix}$= 1+ 2 = - 1\n$A_{23}$ =${( - 1)}^{2 + 3}\\begin{bmatrix} 1 & 3 \\\\ 1 & - 1 \\end{bmatrix}$ =-(1-3) = - 4\n$A_{31}$ =${( - 1)}^{3 + 1}\\begin{bmatrix} 3 & 2 \\\\ 0 & 3 \\end{bmatrix}$ = 9 - 0 = 9\n$A_{32}$ =${( - 1)}^{3 + 2}\\begin{bmatrix} 1 & 2 \\\\ 2 & 3 \\end{bmatrix}$ =-(3-4) = 1\n$A_{33}$ =${( - 1)}^{3 + 3}\\begin{bmatrix} 1 & 3 \\\\ 2 & 0 \\end{bmatrix}$ = 0-6= - 6\n∴ $A^{-1 =}$ $\\frac{1}{|A|}$adj A= $\\frac{1}{2}\\begin{bmatrix} A^{11} & A^{12} & A^{13} \\\\ A^{21} & A^{22} & A^{23} \\\\ A^{31} & A^{32} & A^{33} \\end{bmatrix}$\n= $\\frac{1}{2}\\begin{bmatrix} A^{11} & A^{21} & A^{31} \\\\ A^{12} & A^{22} & A^{32} \\\\ A^{13} & A^{23} & A^{33} \\end{bmatrix}$= $\\frac{1}{2}\\begin{bmatrix} 3 & - 5 & 9 \\\\ 1 & - 1 & 1 \\\\ - 2 & 4 & - 6 \\end{bmatrix}$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0024",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A = $\\begin{bmatrix} 1 & 0 & 0 \\\\ 1 & 0 & y \\\\ 1 & 1 & 0 \\end{bmatrix}$,B = $\\begin{bmatrix} 3 & 0 & 2 \\\\ 1 & - 1 & 0 \\\\ 5 & 0 & 4 \\end{bmatrix}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0024-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "A বিপরীতযোগ্য কি-না তা দেখাও।",
+     "modelAnswer": "দেওয়া আছে, A = $\\begin{bmatrix} 1 & 0 & 0 \\\\ 1 & 0 & 1 \\\\ 1 & 1 & 0 \\end{bmatrix}$\nA বিপরতীযোগ্য হবে যদি $\\left| \\mathbf{A} \\right|$≠ 0হয়।\n∴ $|A| = \\ \\begin{bmatrix} 1 & 0 & 0 \\\\ 1 & 0 & 1 \\\\ 1 & 1 & 0 \\end{bmatrix}$= 1(0-1)-0+0=-1\n∴ A ম্যাট্রিক্সটি বিপরতীযোগ্য। (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0024-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$A^{3}$ = $\\begin{bmatrix} 1 & 0 & 0 \\\\ 3 & 0 & y \\\\ x & 1 & 0 \\end{bmatrix}$হলে, x ও y এর মান নির্ণয় কর।",
+     "modelAnswer": "$A^{2}$ = A.A= $\\begin{bmatrix} 1 & 0 & 0 \\\\ 1 & 0 & 1 \\\\ 1 & 1 & 0 \\end{bmatrix}\\begin{bmatrix} 1 & 0 & 0 \\\\ 1 & 0 & 1 \\\\ 1 & 1 & 0 \\end{bmatrix}$\n= $\\begin{bmatrix} 1 + 0 + 0 & 0 + 0 + 0 & 0 + 0 + 0 \\\\ 1 + 0 + 1 & 0 + 0 + 1 & 0 + 0 + 0 \\\\ 1 + 1 + 0 & 0 + 0 + 0 & 0 + 1 + 0 \\end{bmatrix}$\n= $\\begin{bmatrix} 1 & 0 & 0 \\\\ 2 & 1 & 0 \\\\ 2 & 0 & 1 \\end{bmatrix}$\n∴ $A^{3}$ = $A^{2}$.A =$\\begin{bmatrix} 1 & 0 & 0 \\\\ 2 & 1 & 0 \\\\ 2 & 0 & 1 \\end{bmatrix}\\begin{bmatrix} 1 & 0 & 0 \\\\ 1 & 0 & 1 \\\\ 1 & 1 & 0 \\end{bmatrix}$\n=$\\begin{bmatrix} 1 + 0 + 0 & 0 + 0 + 0 & 0 + 0 + 0 \\\\ 2 + 1 + 0 & 0 + 0 + 0 & 0 + 1 + 0 \\\\ 2 + 0 + 1 & 0 + 0 + 1 & 0 + 0 + 0 \\end{bmatrix}$\n= $\\begin{bmatrix} 1 & 0 & 0 \\\\ 3 & 0 & 1 \\\\ 3 & 1 & 0 \\end{bmatrix}$\nপ্রশ্নমতে, $A^{3}$= $\\begin{bmatrix} 1 & 0 & 0 \\\\ 3 & 0 & y \\\\ x & 1 & 0 \\end{bmatrix}$\n∴ = $\\begin{bmatrix} 1 & 0 & 0 \\\\ 3 & 0 & 1 \\\\ 3 & 1 & 0 \\end{bmatrix}$ = $\\begin{bmatrix} 1 & 0 & 0 \\\\ 3 & 0 & y \\\\ x & 1 & 0 \\end{bmatrix}$\nম্যাটিক্সের সমতা অনুসারে পাই,\nx = 3 এবং y = 1\nনির্ণেয় মান, x = 3, y = 1"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0024-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "A+B এর এ্যাডজয়েন্ট ম্যাটিক্স নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে,B = $\\begin{bmatrix} 3 & 0 & 2 \\\\ 1 & - 1 & 0 \\\\ 5 & 0 & 4 \\end{bmatrix}$\nধরি, C=A+B = $\\begin{bmatrix} 1 & 0 & 0 \\\\ 1 & 0 & 1 \\\\ 1 & 1 & 0 \\end{bmatrix}$+$\\begin{bmatrix} 3 & 0 & 2 \\\\ 1 & - 1 & 0 \\\\ 5 & 0 & 4 \\end{bmatrix}$=$\\begin{bmatrix} 4 & 0 & 2 \\\\ 2 & - 1 & 1 \\\\ 6 & 1 & 4 \\end{bmatrix}$\nC $_{11}$ =${( - 1)}^{1 + 1}\\begin{bmatrix} - 1 & 1 \\\\ 1 & 4 \\end{bmatrix}$ = 4-1 = - 5\nC $_{12}$ =${( - 1)}^{1 + 2}\\begin{bmatrix} 2 & 1 \\\\ 6 & 4 \\end{bmatrix}$ = (8-6) = -2\nC $_{13}$ =${( - 1)}^{1 + 3}\\begin{bmatrix} 2 & - 1 \\\\ 6 & 1 \\end{bmatrix}$ = 2+6 = 8\n$C_{21}$ =${( - 1)}^{2 + 1}\\begin{bmatrix} 0 & 2 \\\\ 1 & 4 \\end{bmatrix}$ = (0-2) = 2\n$C_{22}$ =${( - 1)}^{2 + 2}\\begin{bmatrix} 4 & 2 \\\\ 6 & 4 \\end{bmatrix}$ = 16 - 12 = 4\n$C_{23}$ =${( - 1)}^{2 + 3}\\begin{bmatrix} 4 & 0 \\\\ 6 & 1 \\end{bmatrix}$ = - (4-0) = -4\n$C_{31}$ =${( - 1)}^{3 + 1}\\begin{bmatrix} 0 & 2 \\\\ - 1 & 1 \\end{bmatrix}$ = - 0 + 2 = 2\n$C_{32}$ =${( - 1)}^{3 + 2}\\begin{bmatrix} 4 & 2 \\\\ 2 & 1 \\end{bmatrix}$ = - (4-4) = 0\n$C_{33}$ =${( - 1)}^{3 + 3}\\begin{bmatrix} 4 & 0 \\\\ 2 & 1 \\end{bmatrix}$ = - 4 - 4) = -4\n∴ adj C = adj(A + B)\n= $\\begin{bmatrix} C^{11} & C^{12} & C^{13} \\\\ C^{21} & C^{22} & C^{23} \\\\ C^{31} & C^{32} & C^{33} \\end{bmatrix}{}^{T}$\n$= \\begin{bmatrix} C^{11} & C^{21} & C^{31} \\\\ C^{12} & C^{22} & C^{32} \\\\ C^{13} & C^{23} & C^{33} \\end{bmatrix}$=$\\begin{bmatrix} - 5 & 2 & 2 \\\\ - 2 & 4 & 0 \\\\ 8 & - 4 & - 4 \\end{bmatrix}$."
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ৫",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0025",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A = $\\begin{pmatrix} 2 & 3 & 0 \\\\ 3 & 5 & 0 \\\\ 1 & 4 & 3 \\end{pmatrix}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0025-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\begin{pmatrix} 2 & 2 \\\\ - 3 & 1 \\end{pmatrix}$এর বিপরীত ম্যাটিক্স নির্ণয় কর।",
+     "modelAnswer": "ধরি, B = $\\begin{pmatrix} 5 & 2 \\\\ - 3 & 1 \\end{pmatrix}$\n∴ $|B|$ = $\\left| \\begin{matrix} 5 & 2 \\\\ - 3 & 1 \\end{matrix} \\right|$= 5 + 6 = 11\nAdj B = $\\begin{bmatrix} 1 & 3 \\\\ - 2 & 5 \\end{bmatrix}\\begin{matrix} t \\\\ \\end{matrix}$= $\\begin{bmatrix} 1 & - 2 \\\\ 3 & 5 \\end{bmatrix}$\n$B^{-1}$ = $\\frac{Adj\\ B}{|B|}$ = $\\frac{1}{11}\\begin{bmatrix} 1 & - 2 \\\\ 3 & 5 \\end{bmatrix}$\nনির্ণেয় বিপরীত ম্যাট্রিক্স$\\frac{1}{11}\\begin{bmatrix} 1 & - 2 \\\\ 3 & 5 \\end{bmatrix}$"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0025-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$A^{-1}$ নির্ণয় কর।",
+     "modelAnswer": "এখানে A = $\\begin{bmatrix} 2 & 3 & 0 \\\\ 3 & 5 & 0 \\\\ 1 & 4 & 3 \\end{bmatrix}$\n∴ Adj = $\\begin{bmatrix} \\left| \\begin{matrix} 5 & 0 \\\\ 4 & 3 \\end{matrix} \\right| & - \\left| \\begin{matrix} 3 & 0 \\\\ 1 & 3 \\end{matrix} \\right| & \\left| \\begin{matrix} 3 & 5 \\\\ 1 & 4 \\end{matrix} \\right| \\\\ - \\left| \\begin{matrix} 3 & 0 \\\\ 4 & 3 \\end{matrix} \\right| & \\left| \\begin{matrix} 2 & 0 \\\\ 1 & 3 \\end{matrix} \\right| & - \\left| \\begin{matrix} 2 & 3 \\\\ 1 & 4 \\end{matrix} \\right| \\\\ \\left| \\begin{matrix} 3 & 0 \\\\ 5 & 0 \\end{matrix} \\right| & - \\left| \\begin{matrix} 2 & 0 \\\\ 3 & 0 \\end{matrix} \\right| & \\left| \\begin{matrix} 2 & 3 \\\\ 3 & 5 \\end{matrix} \\right| \\end{bmatrix}{}^{T}$\n=$\\begin{bmatrix} 15 & - 9 & 7 \\\\ - 9 & 6 & - 5 \\\\ 0 & 0 & 1 \\end{bmatrix}{}^{T}$= $\\begin{bmatrix} 15 & - 9 & 0 \\\\ - 9 & 6 & 0 \\\\ 7 & - 5 & 1 \\end{bmatrix}$\n$|A|$ = $\\begin{bmatrix} 2 & 3 & 0 \\\\ 3 & 5 & 0 \\\\ 1 & 4 & 3 \\end{bmatrix}$\n= 2 $\\left| \\begin{matrix} 5 & 0 \\\\ 4 & 3 \\end{matrix} \\right|$ – 3 $\\left| \\begin{matrix} 3 & 0 \\\\ 1 & 3 \\end{matrix} \\right|$ + 0$\\left| \\begin{matrix} 3 & 5 \\\\ 1 & 4 \\end{matrix} \\right|$\n2 × (15 – 0) – 3 (9 – 0) + 0 = 30 – 27 = 3\n∴ $A^{-1}$ = $\\frac{1}{|A|}$ adj A= $\\frac{1}{3}\\begin{bmatrix} 15 & - 9 & 0 \\\\ - 9 & 6 & 0 \\\\ 7 & - 5 & 1 \\end{bmatrix}$"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0025-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "A$\\left( \\begin{array}{r} p \\\\ q \\\\ r \\end{array} \\right)$ = $\\left( \\begin{array}{r} 12 \\\\ 19 \\\\ 14 \\end{array} \\right)$হলে, p, q এবং r এর নির্ণয় কর।",
+     "modelAnswer": "এখানে, $A\\left\\lbrack \\begin{array}{r} p \\\\ q \\\\ r \\end{array} \\right\\rbrack$ = $\\left\\lbrack \\begin{array}{r} 12 \\\\ 19 \\\\ 14 \\end{array} \\right\\rbrack$\nবা, $\\begin{pmatrix} 2 & 3 & 0 \\\\ 3 & 5 & 0 \\\\ 1 & 4 & 3 \\end{pmatrix}\\left\\lbrack \\begin{array}{r} p \\\\ q \\\\ r \\end{array} \\right\\rbrack$ = $\\left\\lbrack \\begin{array}{r} 12 \\\\ 19 \\\\ 14 \\end{array} \\right\\rbrack$\nবা, $\\begin{pmatrix} 2p + 3q + 0 \\\\ 3p + 5q + 0 \\\\ p + 4q + 3r \\end{pmatrix}$ = $\\left\\lbrack \\begin{array}{r} 12 \\\\ 19 \\\\ 14 \\end{array} \\right\\rbrack$\n∴ $2p + 3q = 12$.......................... (1)\n$3p + 5q$ = 19............................. (2)\n$p + 4q + 3r$ = 14...................... (3)\nএখন (1) ও (2) নং সমীকরণের ক্ষেত্রে পাই,\n$\\mathrm{\\Delta}$= $\\left| \\begin{matrix} 2 & 3 \\\\ 3 & 5 \\end{matrix} \\right|$= 10 - 9 = 1\n$\\mathrm{\\Delta}_{q}$= $\\left| \\begin{matrix} 12 & 3 \\\\ 19 & 5 \\end{matrix} \\right|$= 60 - 57 = 3\n$\\mathrm{\\Delta}_{q}$= $\\left| \\begin{matrix} 2 & 12 \\\\ 3 & 19 \\end{matrix} \\right|$= 38 - 36 = 2\n∴ p = $\\frac{\\mathrm{\\Delta}_{q}}{\\mathrm{\\Delta}}$ = $\\frac{3}{1}$ = 3; q = $\\frac{\\mathrm{\\Delta}_{q}}{\\mathrm{\\Delta}}$ = $\\frac{2}{1}$ = 2\nএখন (3) নং সমীকরণে p ও q এর মান বসিয়ে পাই,\n3 + 4 × 2 + 3r = 14\nবা, 3 + 8 + 3r = 14\nবা, 3r=14–11\nবা, 3r = 3\n∴ r = 1\nনির্ণেয় মান: p = 3, q = 2, r = 1."
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ১১",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0026",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A = $\\begin{bmatrix} x & y \\\\ 2 & - 1 \\end{bmatrix}$,B = $\\begin{bmatrix} p & q \\\\ 2 & - 1 \\end{bmatrix}$, C = $\\begin{bmatrix} 5 & - 2 \\\\ 3 & 1 \\end{bmatrix}$,\nD = $\\begin{bmatrix} 1 & 2 \\\\ 7 & - 3 \\end{bmatrix}$,",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0026-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "Aও B এবং C ও D ম্যাট্রিক্স গুণ করলে কি ধরনের ম্যাট্রিক্স\nপাওয়া যাবে?",
+     "modelAnswer": "A× B = $\\begin{bmatrix} x & y \\\\ 2 & - 1 \\end{bmatrix}$×$\\begin{bmatrix} p & q \\\\ 2 & - 1 \\end{bmatrix}$\n=$\\begin{bmatrix} px + 2y & qx - y \\\\ 2p - 2 & 2q + 1 \\end{bmatrix}$\nC× D = $\\begin{bmatrix} 5 & - 2 \\\\ 3 & 1 \\end{bmatrix}$×$\\begin{bmatrix} 1 & 2 \\\\ 7 & - 3 \\end{bmatrix}$,\n= $\\begin{bmatrix} 5 - 14 & 10 + 6 \\\\ 3 - 7 & 6 - 3 \\end{bmatrix}$ = $\\begin{bmatrix} - 9 & 16 \\\\ - 4 & 6 \\end{bmatrix}$\nAও B এবং C ও D ম্যাট্রিক্স গুণ করলে (2 × 2) ম্যাট্রিক্স অর্থাৎ বর্গকার ম্যাট্রিক্স পাওয়া যাবে।"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0026-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "2A + C = D হলে, x এবং y এর মান নির্ণয় কর।",
+     "modelAnswer": "2A + C = 2 $\\left| \\begin{matrix} x & y \\\\ 2 & - 1 \\end{matrix} \\right|$ + $\\left| \\begin{matrix} 5 & - 2 \\\\ 3 & 1 \\end{matrix} \\right|$\n$= \\left| \\begin{matrix} 2x & 2y \\\\ 4 & - 2 \\end{matrix} \\right|$ + $\\left| \\begin{matrix} 5 & - 2 \\\\ 3 & 1 \\end{matrix} \\right|$ = $\\left| \\begin{matrix} 2x + 5 & 2y - 2 \\\\ 7 & 0 \\end{matrix} \\right|$\nএখানে, 2A + C = D\nবা, $\\left| \\begin{matrix} 2x + 5 & 2y - 2 \\\\ 7 & 0 \\end{matrix} \\right| =$ $\\begin{bmatrix} 1 & 2 \\\\ 7 & - 3 \\end{bmatrix}$\n∴ 2x + 5 = 1 আবার, 2y – 2 = 2\nবা, 2x = -4 বা, 2y = 4\n∴ x = -2 ∴ y = 2\nনির্ণেয় মান x = -2 এবং y = 2."
+    },
+    {
+     "id": "hsc-hm1-01-cq-0026-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "AC = D হলে, p এবং q এর মান নির্ণয় কর।",
+     "modelAnswer": "BC = $\\begin{bmatrix} p & q \\\\ 2 & - 1 \\end{bmatrix}$×$\\begin{bmatrix} 5 & - 2 \\\\ 3 & 1 \\end{bmatrix}$\n= $\\begin{bmatrix} 5p + 3q & - 2p + q \\\\ 10 - 3 & - 4 - 1 \\end{bmatrix}$ = $\\begin{bmatrix} 5p + 3q & - 2p + q \\\\ 7 & - 5 \\end{bmatrix}$\nএখানে BC = D\nবা, $\\begin{bmatrix} 5p + 3q & - 2p + q \\\\ 7 & - 5 \\end{bmatrix}$ = $\\begin{bmatrix} 1 & 2 \\\\ 7 & 3 \\end{bmatrix}$\n∴ $5p + 3q = 1$........................ (1)\n$- 2p + q$= 2........................ (2)\n(1) ও (2)নং সমীকরণের ক্ষেত্রে\n$\\mathrm{\\Delta}$= $\\left| \\begin{matrix} 5 & 3 \\\\ - 2 & 1 \\end{matrix} \\right|$= 5 + 6 = 11\n$\\mathrm{\\Delta}_{q}$= $\\left| \\begin{matrix} 1 & 3 \\\\ 2 & 1 \\end{matrix} \\right|$= 1 - 6 = -5\n$\\mathrm{\\Delta}_{q}$= $\\left| \\begin{matrix} 5 & 1 \\\\ - 2 & 2 \\end{matrix} \\right|$= 10 + 2 =12\n∴ p = $\\frac{\\mathrm{\\Delta}_{q}}{\\mathrm{\\Delta}}$ = $\\frac{- 5}{11}$ = 3 এবং q = $\\frac{\\mathrm{\\Delta}_{q}}{\\mathrm{\\Delta}}$ = $\\frac{12}{11}$ .\nনির্ণেয় মান:p =$\\mathbf{\\ }\\frac{\\mathbf{- 5}}{\\mathbf{11}}$ এবং q = $\\frac{\\mathbf{12}}{\\mathbf{11}}$"
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ১২",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0027",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A = $\\begin{bmatrix} 1 & - 1 & 1 \\\\ 1 & 1 & - 2 \\\\ 2 & - 1 & - 1 \\end{bmatrix}$,X = $\\begin{bmatrix} x \\\\ y \\\\ z \\end{bmatrix}$, B = $\\begin{bmatrix} 1 \\\\ 0 \\\\ 0 \\end{bmatrix}$,",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0027-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "AX = B কে সমীকরণ জোট আকারে প্রকাশ কর ।",
+     "modelAnswer": "এখানে, A = $\\begin{bmatrix} 1 & - 1 & 1 \\\\ 1 & 1 & - 2 \\\\ 2 & - 1 & - 1 \\end{bmatrix}$,X = $\\begin{bmatrix} x \\\\ y \\\\ z \\end{bmatrix}$, B = $\\begin{bmatrix} 1 \\\\ 0 \\\\ 0 \\end{bmatrix}$\nAX = B\nবা, $\\begin{bmatrix} 1 & - 1 & 1 \\\\ 1 & 1 & - 2 \\\\ 2 & - 1 & - 1 \\end{bmatrix}\\begin{bmatrix} x \\\\ y \\\\ z \\end{bmatrix}$ = $\\begin{bmatrix} 1 \\\\ 0 \\\\ 0 \\end{bmatrix}$\nবা, $\\begin{bmatrix} x - y + z \\\\ x + y - 2z \\\\ 2x - y - z \\end{bmatrix}$ = $\\begin{bmatrix} 1 \\\\ 0 \\\\ 0 \\end{bmatrix}$\nx-y+z=1\nবা, x+y-2z=0\n2x-y-z=0\nx-y+z=1\nনির্ণেয় সমীকরনের জোট : x+y-2z=0\n2x-y-z=0"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0027-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$A^{- 1}$নির্ণয় কর।",
+     "modelAnswer": "$|A|$ = $\\begin{bmatrix} 1 & - 1 & 1 \\\\ 1 & 1 & - 2 \\\\ 2 & - 1 & - 1 \\end{bmatrix}$ = 1(-1-2)-1(-4+1)+1(-1-2)\n= - 3 + 3 - 3 = 3 - 6 = - 3\nA এর সহগুকসমুহ :\nA $_{11}$ =$\\begin{bmatrix} 1 & - 2 \\\\ - 1 & - 1 \\end{bmatrix}$ = - 1 – 2 = - 3\n$A_{12}$ =$\\begin{bmatrix} 1 & - 2 \\\\ 2 & - 1 \\end{bmatrix}$ = - (-1+4) = - 3\n$A_{13}$ =$\\begin{bmatrix} 1 & 1 \\\\ 2 & - 1 \\end{bmatrix}$ = - 1 – 2 = - 3\n$A_{21}$ =$\\begin{bmatrix} - 1 & 1 \\\\ - 1 & - 1 \\end{bmatrix}$ = - (1+1) = -2\n$A_{22}$ =$\\begin{bmatrix} 1 & 1 \\\\ 2 & - 1 \\end{bmatrix}$ = - 1 – 2 = - 3\n$A_{23}$ =$\\  - \\begin{bmatrix} 1 & - 1 \\\\ 2 & - 1 \\end{bmatrix}$ = - (-1+2) = - 1\n$A_{23}$ =$\\  - \\begin{bmatrix} 1 & - 1 \\\\ 2 & - 1 \\end{bmatrix}$ = - (-1+2) = - 1\n$A_{31}$ =$\\begin{bmatrix} - 1 & 1 \\\\ 1 & - 2 \\end{bmatrix}$ = 2-1 = 1\n$A_{32}$ =$\\  - \\begin{bmatrix} 1 & 1 \\\\ 1 & - 2 \\end{bmatrix}$ = - (-2-1) = 3\n$A_{33}$ =$\\  - \\begin{bmatrix} 1 & - 1 \\\\ 1 & 1 \\end{bmatrix}$ = 1+1=2\nAdj A = $\\begin{bmatrix} A^{11} & A^{12} & A^{13} \\\\ A^{21} & A^{22} & A^{23} \\\\ A^{31} & A^{32} & A^{33} \\end{bmatrix}{}^{T}$=$\\begin{bmatrix} - 3 & - 3 & - 3 \\\\ - 2 & - 3 & - 1 \\\\ 1 & 3 & 2 \\end{bmatrix}{}^{T}$= $\\begin{bmatrix} - 3 & - 2 & 1 \\\\ - 3 & - 3 & 3 \\\\ - 3 & - 1 & 2 \\end{bmatrix}$\n$A^{- 1}$ $\\frac{Adj\\ A}{|A|}$ = $\\begin{bmatrix} A^{11} & A^{12} & A^{13} \\\\ A^{21} & A^{22} & A^{23} \\\\ A^{31} & A^{32} & A^{33} \\end{bmatrix}{}^{T}\\begin{bmatrix} - 3 & - 3 & - 3 \\\\ - 2 & - 3 & - 1 \\\\ 1 & 3 & 2 \\end{bmatrix}{}^{T}$= $\\begin{bmatrix} - 3 & - 2 & 1 \\\\ - 3 & - 3 & 3 \\\\ - 3 & - 1 & 2 \\end{bmatrix}$\n$A^{- 1}$ = - $\\frac{1}{3}\\begin{bmatrix} - 3 & - 2 & 1 \\\\ - 3 & - 3 & 3 \\\\ - 3 & - 1 & 2 \\end{bmatrix}$\nনির্ণেয় $A^{- 1}$= - $\\frac{1}{3}\\begin{bmatrix} - 3 & - 2 & 1 \\\\ - 3 & - 3 & 3 \\\\ - 3 & - 1 & 2 \\end{bmatrix}$"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0027-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের AX = B হলে ক্রেমারের নিয়ম ব্যকহার করে তেকাও যে এর x, y, z মান সমান।",
+     "modelAnswer": "ক-হতে প্রাপ্ত, AX = B হলে, x-y+z=1\nx+y-2z=0\n2x-y-z=0\nএখন, D = $\\begin{bmatrix} 1 & - 1 & 1 \\\\ 1 & 1 & - 2 \\\\ 2 & - 1 & - 1 \\end{bmatrix}$\n= 1(-1-2)-1(-4+1)+1(-1-2)\n= -3+3-3=3-6=-3\n$D_{x}$ = $\\begin{bmatrix} 1 & - 1 & 1 \\\\ 0 & 1 & - 2 \\\\ 0 & - 1 & - 1 \\end{bmatrix}$\n= 1(-1-2)-1(0+0)+1(0-0)=-3\n$D_{y\\ }$= $\\begin{bmatrix} 1 & 1 & 1 \\\\ 1 & 0 & - 2 \\\\ 2 & 0 & - 1 \\end{bmatrix}$ = 1(0+0)+1(-4+1)+1(0-0) = -3\n$D_{z\\ }$= $\\begin{bmatrix} 1 & - 1 & 1 \\\\ 1 & 1 & 0 \\\\ 2 & - 1 & 0 \\end{bmatrix}$ = 1(0+0) – 1(0-0)+1(-1-2)=-3\n∴ x=$\\frac{D_{x}}{D}$ $_{=}$ $\\frac{- 3}{- 3}$=1; y=$\\frac{D_{y}}{D}$=$\\frac{- 3}{- 3}$=1;z=$\\frac{D_{z}}{D}$=$\\frac{- 3}{- 3}$=1\n∴ x=y=z=1\nসুতরাং x,y ও z এর মান সমান । ( দেখানো হলো )"
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ১২",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0028",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A = $\\begin{bmatrix} 2 & 3 & 4 \\\\ 5 & 6 & 7 \\\\ 8 & 9 & 10 \\end{bmatrix}$এবংB = $\\begin{bmatrix} 2 & 5 & 8 \\\\ 3 & 6 & 9 \\\\ 4 & 7 & 10 \\end{bmatrix}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0028-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\begin{pmatrix} 1 & 1 \\\\ 3 & y \\end{pmatrix}\\begin{pmatrix} x \\\\ 1 \\end{pmatrix}$= $\\begin{pmatrix} 4 \\\\ 1 \\end{pmatrix}$হলে, x ওy এর মান কত?",
+     "modelAnswer": "এখানে, $\\begin{pmatrix} 1 & 1 \\\\ 3 & y \\end{pmatrix}\\begin{pmatrix} x \\\\ 1 \\end{pmatrix}$= $\\begin{pmatrix} 4 \\\\ 1 \\end{pmatrix}$\nবা, x+1 = 4 ...................... (1)\n3x+y=1....................... (2)\n(1) নং হতে পাই,\nx= 4 - 1\nবা, x = 3\n(২) নং এ x এর মান বসিয়ে পাই,\n9 + y = 1\nবা, y = 1-9\nবা, y = - 8\nনির্ণেয় মান, x = 3 এবং y = - 8"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0028-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, AB $\\neq$ BA.",
+     "modelAnswer": "AB =$\\begin{bmatrix} 2 & 3 & 4 \\\\ 5 & 6 & 7 \\\\ 8 & 9 & 10 \\end{bmatrix}$.$\\begin{bmatrix} 2 & 5 & 8 \\\\ 3 & 6 & 9 \\\\ 4 & 7 & 10 \\end{bmatrix}$\n= $\\begin{bmatrix} 4 + 9 + 16 & 10 + 18 + 28 & 16 + 27 + 40 \\\\ 10 + 18 + 28 & 25 + 36 + 49 & 40 + 54 + 70 \\\\ 16 + 27 + 40 & 40 + 54 + 70 & 64 + 81 + 100 \\end{bmatrix}$\n= $\\begin{bmatrix} 29 & 56 & 83 \\\\ 56 & 110 & 164 \\\\ 83 & 164 & 245 \\end{bmatrix}$\nএখন BA = $\\begin{bmatrix} 2 & 5 & 8 \\\\ 3 & 6 & 9 \\\\ 4 & 7 & 10 \\end{bmatrix}.\\ \\begin{bmatrix} 2 & 3 & 4 \\\\ 5 & 6 & 7 \\\\ 8 & 9 & 10 \\end{bmatrix}$\n= $\\begin{bmatrix} 4 + 25 + 64 & 6 + 30 + 72 & 8 + 35 + 80 \\\\ 6 + 30 + 72 & 9 + 36 + 81 & 12 + 42 + 90 \\\\ 8 + 35 + 80 & 12 + 42 + 90 & 16 + 49 + 100 \\end{bmatrix}$\n= $\\begin{bmatrix} 93 & 108 & 123 \\\\ 108 & 126 & 144 \\\\ 123 & 144 & 165 \\end{bmatrix}$\n∴ AB ≠ BA. (প্রমাণিত)"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0028-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, ($AB)^{T}$ = $B^{T}$ $A^{T}$.",
+     "modelAnswer": "খ-হতে প্রাপ্ত, $AB = \\begin{bmatrix} 29 & 56 & 83 \\\\ 56 & 110 & 164 \\\\ 83 & 164 & 245 \\end{bmatrix}$\n∴($AB)^{T}$ =$\\begin{bmatrix} 29 & 56 & 83 \\\\ 56 & 110 & 164 \\\\ 83 & 164 & 245 \\end{bmatrix}{}^{T}$=$\\begin{bmatrix} 29 & 56 & 83 \\\\ 56 & 110 & 164 \\\\ 83 & 164 & 245 \\end{bmatrix}$\nক-হতে প্রাপ্ত,$A^{T}$ = $\\begin{bmatrix} 2 & 5 & 8 \\\\ 3 & 6 & 9 \\\\ 4 & 7 & 10 \\end{bmatrix}$এবং $B^{T}$ =$\\begin{bmatrix} 2 & 5 & 8 \\\\ 3 & 6 & 9 \\\\ 4 & 7 & 10 \\end{bmatrix}$\n∴$B^{T}$ $A^{T}$=$.\\ \\begin{bmatrix} 2 & 3 & 4 \\\\ 5 & 6 & 7 \\\\ 8 & 9 & 10 \\end{bmatrix}.\\begin{bmatrix} 2 & 5 & 8 \\\\ 3 & 6 & 9 \\\\ 4 & 7 & 10 \\end{bmatrix}$\n= $\\begin{bmatrix} 4 + 9 + 16 & 10 + 18 + 28 & 16 + 27 + 40 \\\\ 10 + 18 + 28 & 25 + 36 + 49 & 40 + 54 + 70 \\\\ 16 + 27 - 40 & 40 + 54 + 70 & 64 + 81 + 100 \\end{bmatrix}$\n= $\\begin{bmatrix} 29 & 56 & 83 \\\\ 56 & 110 & 164 \\\\ 83 & 164 & 245 \\end{bmatrix}$\n∴ ($AB)^{T}$ = $B^{T}$ $A^{T}$. (দেখানো হলো)"
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ১৪",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0029",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A = $\\begin{bmatrix} 3 & - 4 & 2 \\\\ - 2 & 1 & 0 \\\\ - 1 & - 1 & 1 \\end{bmatrix}$এবংB = $\\begin{bmatrix} x & 2 & - 2 \\\\ y & 5 & - 4 \\\\ z & 7 & - 5 \\end{bmatrix}$\nএবং, AB = $I_{3}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0029-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "x, y, z সংবলিত সমীকরণ তৈরি কর।",
+     "modelAnswer": "এখানে, A = $\\begin{bmatrix} 3 & - 4 & 2 \\\\ - 2 & 1 & 0 \\\\ - 1 & - 1 & 1 \\end{bmatrix}$এবংB = $\\begin{bmatrix} x & 2 & - 2 \\\\ y & 5 & - 4 \\\\ z & 7 & - 5 \\end{bmatrix}$\nএবং, AB = $I_{3}$\nবা, $\\begin{bmatrix} 3 & - 4 & 2 \\\\ - 2 & 1 & 0 \\\\ - 1 & - 1 & 1 \\end{bmatrix}$ $\\begin{bmatrix} x & 2 & - 2 \\\\ y & 5 & - 4 \\\\ z & 7 & - 5 \\end{bmatrix} = \\ \\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{bmatrix}$\nবা, $\\begin{bmatrix} 3x - 4y + 2z & 6 - 20 + 14 & - 6 + 16 - 10 \\\\ - 2x + y + 0 & - 4 + 5 + 0 & 4 - 4 - 0 \\\\ - x - y + z & - 2 - 5 + 7 & 2 + 4 - 5 \\end{bmatrix}$\n$= \\ \\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{bmatrix}$\nবা, $\\begin{bmatrix} 3x - 4y + 2z & 0 & 0 \\\\ - 2x + y & 1 & 0 \\\\ - x - y + z & 0 & 1 \\end{bmatrix} = \\ \\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{bmatrix}$\n$3x - 4y + 2z = 1$\nবা, $- 2x + y = 0$\n$- x - y + z = 0$\nনির্ণেয় সমীকরণ : $\\left. \\ \\begin{array}{r} 3x - 4y + 2z = 1 \\\\ - 2x + y = 0 \\\\ - x - y + z = 0 \\end{array} \\right\\}$\n$3x - 4y + 2z = 1$"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0029-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "x, y, z এর মান ক্রেমারের পদ্ধতিতে নির্ণয় করে B মেট্রিক্সটি\nতৈরি কর।",
+     "modelAnswer": "ক-হতে প্রাপ্ত,$- 2x + y = 0$\n$- x - y + z = 0$\nএখন, D = $\\left| \\begin{matrix} 3 & - 4 & 2 \\\\ - 2 & 1 & 0 \\\\ - 1 & - 1 & 1 \\end{matrix} \\right|$\n= 3(1+0)-4(0 + 2) +2(2 + 1) =3 – 8 + 6 = 9 – 8 = 1\n$D_{x}$ = $\\left| \\begin{matrix} 1 & - 4 & 2 \\\\ 0 & 1 & 0 \\\\ 0 & - 1 & 1 \\end{matrix} \\right|$\n= 1(1 + 0) – 4(0 – 0) + 2 (0 – 0) = 1\n$D_{y}$ = $\\left| \\begin{matrix} 3 & 1 & 2 \\\\ - 2 & 0 & 0 \\\\ - 1 & 0 & 1 \\end{matrix} \\right|$= 3(0 - 0) + 1(0 + 2) + 2 (0 – 0) = 2\n$D_{z}$ = $\\left| \\begin{matrix} 3 & - 4 & 1 \\\\ - 2 & 1 & 0 \\\\ - 1 & - 1 & 0 \\end{matrix} \\right|$=\n= 3(0 + 0) – 4(0 – 0) + 1 (2+ 1) = 3\n∴ x=$\\frac{D_{x}}{D}$ $_{=}$ $\\frac{1}{1}$=1; y=$\\frac{D_{y}}{D}$=$\\frac{2}{1}$=2; z =$\\frac{D_{z}}{D}$=$\\frac{3}{1}$=3\nনির্ণেয় মান:x = 1এবং y = 2 ও z = 3\nx , y ও zএর মান বসিয়েB = $\\begin{bmatrix} 1 & 2 & - 2 \\\\ 2 & 5 & - 4 \\\\ 3 & 7 & - 5 \\end{bmatrix}$"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0029-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "BA নির্ণয় কর এবং তা থেকেA ও B এর মধ্যে সম্পর্ক নিরূপন\nকর।",
+     "modelAnswer": "খ-হতে প্রাপ্ত, $B\\  = \\ \\begin{bmatrix} 1 & 2 & - 2 \\\\ 2 & 5 & - 4 \\\\ 3 & 7 & - 5 \\end{bmatrix}$\nএখন, BA = $\\begin{bmatrix} 1 & 2 & - 2 \\\\ 2 & 5 & - 4 \\\\ 3 & 7 & - 5 \\end{bmatrix}\\begin{bmatrix} 3 & - 4 & 2 \\\\ - 2 & 1 & 0 \\\\ - 1 & - 1 & 1 \\end{bmatrix}$\n=$\\begin{bmatrix} 3 - 4 + 2 & - 4 + 2 + 2 & 2 + 0 - 2 \\\\ 6 - 10 + 4 & - 8 + 5 + 4 & 4 + 0 - 4 \\\\ 9 - 14 + 5 & - 12 + 7 + 5 & 6 + 0 - 5 \\end{bmatrix}$\n=$\\begin{bmatrix} 5 - 4 & 4 - 4 & 2 - 2 \\\\ 10 - 10 & 9 - 8 & 4 - 4 \\\\ 14 - 14 & 12 - 12 & 6 - 5 \\end{bmatrix} = \\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{bmatrix} = I_{3}$\nযেহেতু AB = BA = $I_{3}$\nসেহেতু Aও Bএর মধ্যে সম্পর্ক হচ্ছে A = ${\\ B}^{- 1}$বা,B =$A^{- 1}$"
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ১৫",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0030",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A =$\\begin{bmatrix} 2 & 3 \\\\ 0 & 4 \\end{bmatrix}$, B = $\\begin{bmatrix} \\frac{1}{2} & k \\\\ 0 & 2a \\end{bmatrix}$ ,C = $\\begin{bmatrix} 6 & 2 \\\\ - 3 & h \\end{bmatrix}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0030-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$A^{2}$নির্ণয় কর ।",
+     "modelAnswer": "দেওয়া আছে, A =$\\begin{bmatrix} 2 & 3 \\\\ 0 & 4 \\end{bmatrix}$,\n∴ $A^{2} = \\begin{bmatrix} 2 & 3 \\\\ 0 & 4 \\end{bmatrix}\\begin{bmatrix} 2 & 3 \\\\ 0 & 4 \\end{bmatrix}\\begin{bmatrix} 4\\  + 2 & 6\\  + 12 \\\\ 0\\  + 0 & 0\\  + \\ \\ 16 \\end{bmatrix}$\n$= \\begin{bmatrix} 4 & 18 \\\\ 0 & 16 \\end{bmatrix}$\nনির্ণেয় মান, $A^{2} = \\begin{bmatrix} 4 & 18 \\\\ 0 & 16 \\end{bmatrix}$\nনির্ণেয় মান . $A^{2} = \\begin{bmatrix} 4 & 18 \\\\ 0 & 16 \\end{bmatrix}$,"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0030-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "k-এর মানএবং$a$-এর এমন নির্ণয় কর যেনAB=I হয়।",
+     "modelAnswer": "দেওয়া আছে ,A =$\\begin{bmatrix} 2 & 3 \\\\ 0 & 4 \\end{bmatrix}$, এবং B = $\\begin{bmatrix} \\frac{1}{2} & k \\\\ 0 & 2a \\end{bmatrix}$\n∴ AB =$\\begin{bmatrix} 2 & 3 \\\\ 0 & 4 \\end{bmatrix}\\begin{bmatrix} \\frac{1}{2} & k \\\\ 0 & 2a \\end{bmatrix}$ =$\\begin{bmatrix} 1\\  + 0 & 2k\\  + 6a \\\\ 0\\  + 0 & 0\\  + \\ \\ 8a \\end{bmatrix}$ = $\\begin{bmatrix} 1 & 2k + 6a \\\\ 0 & 8k \\end{bmatrix}$\nআমরা জানি, I = $\\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix}$\n∴ AB = I হবে, যদি 2k + 6a = 0 এবং 8a = 1 হয়।\nএখন, 8a = 1\nবা, a = $\\frac{1}{8}$\nআবার, 2k + 6a = 0\nবা, 2k + 6. $\\frac{1}{8}$= 0 বা, 2k = - $\\frac{3}{4}$\n∴ k- $\\frac{3}{8}$\nনির্ণেয় মান : k- $\\frac{3}{8}$এবং a = $\\frac{1}{8}$."
+    },
+    {
+     "id": "hsc-hm1-01-cq-0030-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "h-এর এমন মান নির্ণয় কর যেনdet A = det C হয় ।",
+     "modelAnswer": "দেওয়া আছে, A =$\\begin{bmatrix} 2 & 3 \\\\ 0 & 4 \\end{bmatrix}$এবং C = $\\begin{bmatrix} 6 & 2 \\\\ - 3 & h \\end{bmatrix}$\n∴ det A =$\\left| \\begin{matrix} 2 & 3 \\\\ 0 & 4 \\end{matrix} \\right|$ = 8 – 0 = 8\nএবং det C =$\\left| \\begin{matrix} 6 & 2 \\\\ - 3 & h \\end{matrix} \\right|$ = 6h + 6\nপ্রশ্নমতে, det A = det C\nবা, 8 =6h + 6\nবা, 6h = 8 – 6\nবা, h = $\\frac{2}{6}$ = $\\frac{1}{3}$\nনির্ণেয় মান : h = $\\frac{\\mathbf{1}}{\\mathbf{3}}$|"
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ১",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0031",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A =$\\begin{bmatrix} 2 & 1 \\\\ 3 & 4 \\end{bmatrix}$, B = $\\begin{bmatrix} 1 & - 2 \\\\ - 1 & 1 \\end{bmatrix}$হলে নির্ণয় কর :",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0031-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$AB$",
+     "modelAnswer": "A =$\\begin{bmatrix} 2 & 1 \\\\ 3 & 4 \\end{bmatrix}$, B = $\\begin{bmatrix} 1 & - 2 \\\\ - 1 & 1 \\end{bmatrix}$\n∴ AB =$\\begin{bmatrix} 2 & 1 \\\\ 3 & 4 \\end{bmatrix}\\begin{bmatrix} 1 & - 2 \\\\ - 1 & 1 \\end{bmatrix}$\n=$\\begin{bmatrix} 2 - 1 & - 4 + 1 \\\\ 3 - 4 & - 6 + 4 \\end{bmatrix}$= $\\begin{bmatrix} 1 & - 3 \\\\ - 1 & - 2 \\end{bmatrix}$\nনির্ণেয় মান, AB =$\\begin{bmatrix} 1 & - 3 \\\\ - 1 & - 2 \\end{bmatrix}$"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0031-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$(AB)'$",
+     "modelAnswer": "‘ক’ নং থেকে প্রাপ্ত, AB =$\\begin{bmatrix} 1 & - 3 \\\\ - 1 & - 2 \\end{bmatrix}$\nআমরা জানি, যদি কোনো ম্যাট্রিক্স A এর আকার m × n হয় তবে $A'$এর আকার হবে n × m।\n∴( $AB)^{-1}$=$\\begin{bmatrix} 1 & - 3 \\\\ - 1 & - 2 \\end{bmatrix}$\nনির্ণেয় মান, ($AB)^{-1}$=$\\begin{bmatrix} 1 & - 3 \\\\ - 1 & - 2 \\end{bmatrix}$"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0031-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$B^{'}A'$",
+     "modelAnswer": "দেওয়া আছে, A =$\\begin{bmatrix} 2 & 1 \\\\ 3 & 4 \\end{bmatrix}$, B = $\\begin{bmatrix} 1 & - 2 \\\\ - 1 & 1 \\end{bmatrix}$\n∴ $A^{'} = \\begin{bmatrix} 2 & 3 \\\\ 1 & 4 \\end{bmatrix}$এবং $B^{'} = \\begin{bmatrix} 1 & - 2 \\\\ - 1 & 1 \\end{bmatrix}$\n∴ $B^{'}A^{'} = \\begin{bmatrix} 1 & - 1 \\\\ - 2 & 1 \\end{bmatrix}\\begin{bmatrix} 2 & 3 \\\\ 1 & 4 \\end{bmatrix}$\n$= \\begin{bmatrix} 2 - 1 & 3 - 4 \\\\ - 4 + 1 & - 6 + 4 \\end{bmatrix} = \\begin{bmatrix} 1 & - 1 \\\\ - 3 & - 2 \\end{bmatrix}$\nনির্ণেয় মান, $B^{'}A^{'} = \\begin{bmatrix} 1 & - 1 \\\\ - 3 & - 2 \\end{bmatrix}$"
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ২",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0032",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "রনি, জনি ও মনি বাজার হতে যথাক্রমে 7 টাকা, 16 টাকা ও 22 টাকা নিয়ে তিন প্রকারের দ্রব্য কিনে আনল। যাদের একক মূল্য যথাক্রমে x, y, z টাকা। রনি প্রতিটি দ্রব্যের 1টি করে, জনি দ্রব্য তিনটির যথাক্রমে 1টি, 2টি ও 3টি এবং মনি দ্রব্য তিনটির যথাক্রমে 1টি, 3টি ও 4টি করে কিনে।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0032-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "উপরের বর্ণনা অনুযায়ী একটি সরল সমীকরণ জোট গঠন কর।",
+     "modelAnswer": "রনির জন্য, x + y + z = 7\nজনির জন্য, x + 2y + 3z = 16\nমনির জন্য, x + 3y + 4z = 22\nইহাই নির্ণেয় সরল সমীকরণ জোট।"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0032-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\begin{bmatrix} 1 & 1 & 1 \\\\ 1 & 2 & 3 \\\\ 1 & 3 & 4 \\end{bmatrix}$ ম্যাট্রিক্সের বিপরীত ম্যাট্রিক্স নির্ণয় কর।",
+     "modelAnswer": "প্রদত্ত ম্যাট্রিক্স$\\begin{bmatrix} 1 & 1 & 1 \\\\ 1 & 2 & 3 \\\\ 1 & 3 & 4 \\end{bmatrix}$\ndet of Matrix =1(8-9)-1(4-3)+1(3-2)\n= -1-1+1\n= -1 ≠ 0\nম্যাট্রিক্সাটির অনুরাশিগুলো হলো :\n$A_{11} = \\left| \\begin{matrix} 2 & 3 \\\\ 3 & 4 \\end{matrix} \\right| = 8\\ –\\ 9\\  = \\  - 1;$\n$A_{12} = ( - )\\left| \\begin{matrix} 1 & 3 \\\\ 1 & 4 \\end{matrix} \\right| = - 4(4 - 3) = - 1;$\n$A_{13} = \\left| \\begin{matrix} 1 & 2 \\\\ 1 & 3 \\end{matrix} \\right| = 3 - 2 = 1;$\n$A_{21} = ( - )\\left| \\begin{matrix} 1 & 1 \\\\ 3 & 4 \\end{matrix} \\right| = ( - )(4 - 3) = - 1;$\n$A_{22} = \\left| \\begin{matrix} 1 & 1 \\\\ 1 & 4 \\end{matrix} \\right| = 4 - 1 = 3;$\n$A_{23} = ( - )\\left| \\begin{matrix} 1 & 1 \\\\ 1 & 3 \\end{matrix} \\right| = ( - )(3 - 1) = - 2;$\n$A_{31} = \\left| \\begin{matrix} 1 & 1 \\\\ 2 & 3 \\end{matrix} \\right| = 3 - 2 = 1;$ $A_{32} = ( - )\\left| \\begin{matrix} 1 & 2 \\\\ 1 & 3 \\end{matrix} \\right| = ( - )(3 - 1) = - 2;$ $A_{33} = \\left| \\begin{matrix} 1 & \\ 1 \\\\ 1 & 2 \\end{matrix} \\right| = 2 - 1 = 1;$\n∴ adj of Matrix=$\\begin{bmatrix} - 1 & - 1 & 1 \\\\ - 1 & 3 & - 2 \\\\ 1 & - 2 & 1 \\end{bmatrix}^{T}$\n$= \\begin{bmatrix} - 1 & - 1 & 1 \\\\ - 1 & 3 & - 2 \\\\ 1 & - 2 & 1 \\end{bmatrix}$\n∴ প্রদত্ত ম্যাট্রিক্সটির বিপরীত ম্যাট্রিক্স\n$= \\frac{1}{- 1}\\begin{bmatrix} - 1 & - 1 & 1 \\\\ - 1 & 3 & - 2 \\\\ 1 & - 2 & 1 \\end{bmatrix}$\n$= \\begin{bmatrix} 1 & 1 & - 1 \\\\ 1 & - 3 & - 2 \\\\ - 1 & 2 & - 1 \\end{bmatrix}$"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0032-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "x, y, z এর মান নির্ণয় কর।",
+     "modelAnswer": ", ‘ক’ হতে প্রাপ্ত সমীকরণ জোটের ম্যাট্রিক্স আকার,\n$= \\begin{bmatrix} 1 & 1 & 1 \\\\ 1 & 2 & 3 \\\\ 1 & 3 & 4 \\end{bmatrix}\\left\\lbrack \\begin{array}{r} x \\\\ y \\\\ z \\end{array} \\right\\rbrack = \\left\\lbrack \\begin{array}{r} 7 \\\\ 16 \\\\ 22 \\end{array} \\right\\rbrack$\nবা, AX=B ; যেখানে\nA=$\\left| \\begin{matrix} 1 & 1 & 1 \\\\ 1 & 2 & 3 \\\\ 1 & 3 & 4 \\end{matrix} \\right|$, X =$\\left\\lbrack \\begin{array}{r} x \\\\ y \\\\ z \\end{array} \\right\\rbrack$এবং B=$\\left\\lbrack \\begin{array}{r} 7 \\\\ 16 \\\\ 22 \\end{array} \\right\\rbrack$\n∴ $|A| = \\left| \\begin{matrix} 1 & 1 & 1 \\\\ 1 & 2 & 3 \\\\ 1 & 3 & 4 \\end{matrix} \\right|$\n= 1(8-9)-1(4-3)+1(3-2)=-1-1+1=-1\n$\\left| A_{x} \\right| = \\left| \\begin{matrix} 7 & 1 & 1 \\\\ 16 & 2 & 3 \\\\ 22 & 3 & 4 \\end{matrix} \\right|$\n=7(8-9)-1(64-66)+1(48-44)=-7+2+4= - 1\n$\\left| A_{y} \\right| = \\left| \\begin{matrix} 1 & 7 & 1 \\\\ 1 & 16 & 3 \\\\ 1 & 22 & 4 \\end{matrix} \\right|$\n=1(64-66)-7(4-3) +1(22-16) =-2-7+6=-3\n$\\left| A_{\\ z} \\right| = \\left| \\begin{matrix} 1 & 1 & 1 \\\\ 1 & 2 & 16 \\\\ 1 & 3 & 22 \\end{matrix} \\right|$\n=1(44-48)-1(22-16) +7(3-2) =-4-6+7=-3\n∴ $x = \\frac{\\left| A_{x} \\right|}{|A|} = \\frac{- 1}{- 1} = 1;$ y$= \\frac{\\left| A_{y} \\right|}{|A|}$=$\\frac{- 3}{- 1} = 3$এবং $z$=$\\frac{\\left| A_{z} \\right|}{|A|} = \\frac{- 3}{- 1} = 3$\nনির্ণেয় মান, x = 1, y = 3এবং $z = 3$"
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ১",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0033",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A =$\\begin{bmatrix} 1 & 2 \\\\ 3 & 4 \\\\ 0 & 1 \\end{bmatrix}$, B = $\\begin{bmatrix} 4 & 3 \\\\ 2 & 1 \\end{bmatrix}$ও C = $\\begin{bmatrix} 1 & 2 \\\\ 2 & 3 \\end{bmatrix}$হলে,",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0033-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "AB এবং BC নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, A =$\\begin{bmatrix} 1 & 2 \\\\ 3 & 4 \\\\ 0 & 1 \\end{bmatrix}$, B = $\\begin{bmatrix} 4 & 3 \\\\ 2 & 1 \\end{bmatrix}$এবং C = $\\begin{bmatrix} 1 & 2 \\\\ 2 & 3 \\end{bmatrix}$\n∴ AB =$\\begin{bmatrix} 1 & 2 \\\\ 3 & 4 \\\\ 0 & 1 \\end{bmatrix}\\begin{bmatrix} 4 & 3 \\\\ 2 & 1 \\end{bmatrix}$\n= $\\begin{bmatrix} 4 + 4 & 3 + 2 \\\\ 12 + 8 & 9 + 4 \\\\ 0 + 2 & 0 + 1 \\end{bmatrix} = \\begin{bmatrix} 8 & 5 \\\\ 20 & 13 \\\\ 2 & 1 \\end{bmatrix}$\nএবং BC = $\\begin{bmatrix} 4 & 3 \\\\ 2 & 1 \\end{bmatrix}\\begin{bmatrix} 1 & 2 \\\\ 2 & 3 \\end{bmatrix}$\n= $\\begin{bmatrix} 4 + 6 & 8 + 9 \\\\ 2 + 2 & 4 + 3 \\end{bmatrix}$ = $\\begin{bmatrix} 10 & 17 \\\\ 4 & 7 \\end{bmatrix}$\nনির্ণেয় মান, AB = $\\begin{bmatrix} 8 & 5 \\\\ 20 & 13 \\\\ 2 & 1 \\end{bmatrix}$এবং BC =$\\begin{bmatrix} 10 & 17 \\\\ 4 & 7 \\end{bmatrix}$"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0033-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, (AB)C = A(BC).",
+     "modelAnswer": "ক-হতে প্রাপ্ত, AB = $\\begin{bmatrix} 8 & 5 \\\\ 20 & 13 \\\\ 2 & 1 \\end{bmatrix}$এবং BC = $\\begin{bmatrix} 10 & 17 \\\\ 4 & 7 \\end{bmatrix}$\nবামপক্ষ = (AB)C = $\\begin{bmatrix} 8 & 5 \\\\ 20 & 13 \\\\ 2 & 1 \\end{bmatrix}\\begin{bmatrix} 1 & 2 \\\\ 2 & 3 \\end{bmatrix}$\n=$\\begin{bmatrix} 8 + 10 & 16 + 15 \\\\ 20 + 26 & 40 + 39 \\\\ 2 + 2 & 4 + 3 \\end{bmatrix} = \\begin{bmatrix} 18 & 31 \\\\ 46 & 79 \\\\ 4 & 7 \\end{bmatrix}$\nডানপক্ষ = A(BC) = $\\begin{bmatrix} 1 & 2 \\\\ 3 & 4 \\\\ 0 & 1 \\end{bmatrix}\\begin{bmatrix} 10 & 17 \\\\ 4 & 7 \\end{bmatrix}$\n=$\\begin{bmatrix} 10 + 8 & 17 + 14 \\\\ 30 + 16 & 51 + 28 \\\\ 0 + 4 & 0 + 7 \\end{bmatrix} = \\begin{bmatrix} 18 & 31 \\\\ 46 & 79 \\\\ 4 & 7 \\end{bmatrix}$\n∴ (AB)C = A(BC).(দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0033-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে,$(B + C)^{'} = B^{'} + C'$ এবং\n$(BC)^{'} = C^{'}B^{'}.$",
+     "modelAnswer": "এখানে, $B + C = \\begin{bmatrix} 4 & 3 \\\\ 2 & 1 \\end{bmatrix} + \\begin{bmatrix} 1 & 2 \\\\ 2 & 3 \\end{bmatrix}$\n=$\\begin{bmatrix} 4 + 1 & 3 + 2 \\\\ 2 + 2 & 1 + 3 \\end{bmatrix}$=$\\begin{bmatrix} 5 & 5 \\\\ 4 & 4 \\end{bmatrix}$\n$B^{'} =$ $\\begin{bmatrix} 4 & 3 \\\\ 2 & 1 \\end{bmatrix}^{'}$= $\\begin{bmatrix} 4 & 2 \\\\ 3 & 1 \\end{bmatrix}$\n$C^{'} = \\begin{bmatrix} 1 & 2 \\\\ 2 & 3 \\end{bmatrix}^{'}$=$\\begin{bmatrix} 1 & 2 \\\\ 2 & 3 \\end{bmatrix}$\nবামপক্ষ= $(B + C)'$\n=$\\begin{bmatrix} 5 & 5 \\\\ 4 & 4 \\end{bmatrix}^{'} = \\begin{bmatrix} 5 & 4 \\\\ 5 & 4 \\end{bmatrix}$\nডানপক্ষ= $B^{'} + C'$\n=$\\begin{bmatrix} 4 & 2 \\\\ 3 & 1 \\end{bmatrix} + \\begin{bmatrix} 1 & 2 \\\\ 2 & 3 \\end{bmatrix}$\n=$\\begin{bmatrix} 4 + 1 & 2 + 2 \\\\ 3 + 2 & 1 + 3 \\end{bmatrix} = \\begin{bmatrix} 5 & 4 \\\\ 5 & 4 \\end{bmatrix}$\n∴ $(B + C)^{'} = B^{'} + C^{'}.$ (দেখানো হলো)\nক-হতে প্রাপ্ত, BC = $\\begin{bmatrix} 10 & 17 \\\\ 4 & 7 \\end{bmatrix}$\nবামপক্ষ= $(BC)^{'} = \\ \\begin{bmatrix} 10 & 17 \\\\ 4 & 7 \\end{bmatrix}^{'}$\n= $\\begin{bmatrix} 10 & 4 \\\\ 17 & 7 \\end{bmatrix}$\nডানপক্ষ= $C^{'}B^{'} = \\begin{bmatrix} 1 & 2 \\\\ 2 & 3 \\end{bmatrix}\\begin{bmatrix} 4 & 2 \\\\ 3 & 1 \\end{bmatrix}$\n=$\\begin{bmatrix} 4 + 6 & 2 + 2 \\\\ 8 + 9 & 4 + 3 \\end{bmatrix}$\n= $\\begin{bmatrix} 10 & 4 \\\\ 17 & 7 \\end{bmatrix}$ = ডানপক্ষ\n∴ $\\left( \\mathbf{BC} \\right)^{\\mathbf{'}}\\mathbf{=}\\mathbf{C}^{\\mathbf{'}}\\mathbf{B}^{\\mathbf{'}}$. (দেখানো হলো)"
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ১৫",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0034",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "A =$\\begin{bmatrix} 1 & 2 & 3 \\\\ 4 & 5 & 6 \\end{bmatrix}$, B = $\\begin{bmatrix} 0 & 2 \\\\ 1 & 2 \\\\ 0 & - 1 \\end{bmatrix},$C = $\\begin{bmatrix} - 1 & 2 \\\\ 0 & 4 \\\\ 3 & 6 \\end{bmatrix}$হলে,",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0034-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "AB এবং BAনির্ণয় কর এবং দেখাও যে, AB ≠BA.",
+     "modelAnswer": "এখানে, AB =$\\begin{bmatrix} 1 & 2 & 3 \\\\ 4 & 5 & 6 \\end{bmatrix}\\begin{bmatrix} 0 & 2 \\\\ 1 & 2 \\\\ 0 & - 1 \\end{bmatrix}$\n= $\\begin{bmatrix} 0 + 2 + 0 & 2 + 4 - 3 \\\\ 0 + 5 + 0 & 8 + 10 - 16 \\end{bmatrix}$=$\\begin{bmatrix} 2 & 3 \\\\ 5 & 12 \\end{bmatrix}$\nএবং BA = $\\begin{bmatrix} 0 & 2 \\\\ 1 & 2 \\\\ 0 & - 1 \\end{bmatrix}\\begin{bmatrix} 1 & 2 & 3 \\\\ 4 & 5 & 6 \\end{bmatrix}$\n= $\\begin{bmatrix} 0 + 8 & 0 + 10 & 0 + 12 \\\\ 1 + 8 & 2 + 10 & 3 + 12 \\\\ 0 - 4 & 0 - 5 & 0 - 6 \\end{bmatrix}$\n= $\\begin{bmatrix} 8 & 10 & 12 \\\\ 9 & 12 & 15 \\\\ - 4 & - 5 & - 6 \\end{bmatrix}$\n∴AB ≠BA. (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0034-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ACনির্ণয় কর ।",
+     "modelAnswer": "এখানে,A$C$= $\\begin{bmatrix} 1 & 2 & 3 \\\\ 4 & 5 & 6 \\end{bmatrix}\\begin{bmatrix} - 1 & 2 \\\\ 0 & 4 \\\\ 3 & 6 \\end{bmatrix}$\n=$\\begin{bmatrix} - 1 + 0 + 9 & 2 + 8 + 18 \\\\ - 4 + 0 + 18 & 8 + 20 + 36 \\end{bmatrix}$=$\\begin{bmatrix} 8 & 28 \\\\ 14 & 64 \\end{bmatrix}$\nনির্ণেয় মান, A$C = \\begin{bmatrix} 8 & 28 \\\\ 14 & 64 \\end{bmatrix}$"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0034-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, AB+A$C =$A(B+C).",
+     "modelAnswer": "ক-হতে প্রাপ্ত, AB = $\\begin{bmatrix} 2 & 3 \\\\ 5 & 12 \\end{bmatrix}$\nখ-হতে প্রাপ্ত, A$C = \\begin{bmatrix} 8 & 28 \\\\ 14 & 64 \\end{bmatrix}$\nএখন, B+C= $\\begin{bmatrix} 0 & 2 \\\\ 1 & 2 \\\\ 0 & - 1 \\end{bmatrix}$+$\\begin{bmatrix} - 1 & 2 \\\\ 0 & 4 \\\\ 3 & 6 \\end{bmatrix}$= $\\begin{bmatrix} 0 - 1 & 2 + 2 \\\\ 1 + 0 & 2 + 4 \\\\ 0 + 3 & - 1 + 6 \\end{bmatrix}$=$\\begin{bmatrix} - 1 & 4 \\\\ 1 & 6 \\\\ 3 & 5 \\end{bmatrix}$\nবাম পক্ষ = AB+A$C$\n= $\\begin{bmatrix} 2 & 3 \\\\ 5 & 14 \\end{bmatrix}$ + $\\begin{bmatrix} 8 & 28 \\\\ 14 & 64 \\end{bmatrix}$\n= $\\begin{bmatrix} 2 + 8 & 3 + 28 \\\\ 5 + 14 & 12 + 64 \\end{bmatrix}$=$\\begin{bmatrix} 10 & 31 \\\\ 19 & 76 \\end{bmatrix}$\nডান পক্ষ = A(B+C) = $\\begin{bmatrix} 1 & 2 & 3 \\\\ 4 & 5 & 6 \\end{bmatrix}\\begin{bmatrix} - 1 & 4 \\\\ 1 & 6 \\\\ 3 & 5 \\end{bmatrix}$\n= $\\begin{bmatrix} - 1 + 2 + 9 & 4 + 12 + 15 \\\\ - 4 + 5 + 18 & 16 + 30 + 30 \\end{bmatrix}$=$\\begin{bmatrix} 10 & 31 \\\\ 19 & 76 \\end{bmatrix}$\n∴ AB+A$C =$A(B+C). (দেখানো হলো)"
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ১৫",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm1-01-cq-0035",
+   "class": "hsc",
+   "subject": "higher-math-1",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "যদি, A =$\\begin{bmatrix} 1 & 3 & 2 \\\\ 2 & 0 & 3 \\\\ 1 & - 1 & 1 \\end{bmatrix}$হয়, তবে-",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm1-01-cq-0035-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$A^{2}$নির্ণয় কর ।",
+     "modelAnswer": "দেওয়া আছে, A =$\\begin{bmatrix} 1 & 3 & 2 \\\\ 2 & 0 & 3 \\\\ 1 & - 1 & 1 \\end{bmatrix}$\n∴$A^{2}$ = A.A = $\\begin{bmatrix} 1 & 3 & 2 \\\\ 2 & 0 & 3 \\\\ 1 & - 1 & 1 \\end{bmatrix}\\begin{bmatrix} 1 & 3 & 2 \\\\ 2 & 0 & 3 \\\\ 1 & - 1 & 1 \\end{bmatrix}$\n=$\\begin{bmatrix} 1 + 6 + 2 & 3 + 0 - 2 & 2 + 9 + 2 \\\\ 2 + 0 + 3 & 6 + 0 - 3 & 4 + 0 + 3 \\\\ 1 - 2 + 1 & 3 - 0 - 1 & 2 - 3 + 1 \\end{bmatrix}$\n=$\\begin{bmatrix} 9 & 1 & 13 \\\\ 5 & 3 & 7 \\\\ 0 & 2 & 0 \\end{bmatrix}$"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0035-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$A^{3}$নির্ণয় কর ।",
+     "modelAnswer": "$A^{3} = A^{2}.A = \\ \\begin{bmatrix} 9 & 1 & 13 \\\\ 5 & 3 & 7 \\\\ 0 & 2 & 0 \\end{bmatrix}\\begin{bmatrix} 1 & 3 & 2 \\\\ 2 & 0 & 3 \\\\ 1 & - 1 & 1 \\end{bmatrix}$\n=$\\begin{bmatrix} 9 + 2 + 13 & 27 + 0 - 13 & 18 + 3 + 13 \\\\ 5 + 6 + 7 & 15 + 0 - 7 & 10 + 9 + 7 \\\\ 0 + 4 + 0 & 0 + 0 - 0 & 0 + 6 + 0 \\end{bmatrix}$\n=$\\begin{bmatrix} 24 & 14 & 34 \\\\ 18 & 8 & 26 \\\\ 4 & 0 & 6 \\end{bmatrix}$"
+    },
+    {
+     "id": "hsc-hm1-01-cq-0035-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$A^{3} - 2A^{2} + A - 2I$ নির্ণয় কর যেখানে,\nI = $\\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{bmatrix}$",
+     "modelAnswer": "প্রদত্ত রাশি = $A^{3} - 2A^{2} + A - 2I$\n=$\\begin{bmatrix} 24 & 14 & 34 \\\\ 18 & 8 & 26 \\\\ 4 & 0 & 6 \\end{bmatrix} - 2\\begin{bmatrix} 9 & 1 & 13 \\\\ 5 & 3 & 7 \\\\ 0 & 2 & 0 \\end{bmatrix}$+$\\begin{bmatrix} 1 & 3 & 2 \\\\ 2 & 0 & 3 \\\\ 1 & - 1 & 1 \\end{bmatrix} - 2\\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{bmatrix}$\n[ক ও খ এর সাহায্যে]\n=$\\begin{bmatrix} 24 & 14 & 34 \\\\ 18 & 8 & 26 \\\\ 4 & 0 & 6 \\end{bmatrix} - \\begin{bmatrix} 18 & 2 & 26 \\\\ 10 & 6 & 14 \\\\ 0 & 4 & 0 \\end{bmatrix}$+$\\begin{bmatrix} 1 & 3 & 2 \\\\ 2 & 0 & 3 \\\\ 1 & - 1 & 1 \\end{bmatrix} - \\begin{bmatrix} 2 & 0 & 0 \\\\ 0 & 2 & 0 \\\\ 0 & 0 & 2 \\end{bmatrix}$\n=$\\begin{bmatrix} 24 + 18 + 1 - 2 & 14 - 2 + 3 - 0 & 34 - 26 + 2 - 0 \\\\ 18 - 10 + 2 - 0 & 8 - 6 + 0 - 2 & 26 - 14 + 3 - 0 \\\\ 4 - 0 + 1 - 0 & 0 - 4 - 1 - 0 & 6 - 0 + 1 - 2 \\end{bmatrix}$\n= $\\begin{bmatrix} 5 & 15 & 10 \\\\ 10 & 0 & 15 \\\\ 5 & - 5 & 5 \\end{bmatrix}$"
+    }
+   ],
+   "source": "অনুশীলনীর প্রশ্ন ২৭",
+   "review": {
+    "status": "ok"
+   }
+  }
+ ]
+}

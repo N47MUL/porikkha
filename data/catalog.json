@@ -806,7 +806,23 @@
       "id": "hsc",
       "name": "এইচএসসি (একাদশ–দ্বাদশ)",
       "badge": "HSC",
-      "subjects": []
+      "subjects": [
+        {
+          "id": "higher-math-1",
+          "name": "উচ্চতর গণিত ১ম পত্র",
+          "pattern": "data/patterns/hsc-higher-math-1.json",
+          "questionTypes": {
+            "cq": "সৃজনশীল"
+          },
+          "chapters": [
+            {
+              "id": "ch-01",
+              "name": "ম্যাট্রিক্স ও নির্ণায়ক",
+              "file": "data/questions/hsc/higher-math-1/ch-01.json"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

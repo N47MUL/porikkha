@@ -6,9 +6,12 @@
       tex = tex.replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'");
       try { return window.katex ? katex.renderToString(tex, { displayMode: disp, throwOnError: false }) : P.esc(tex); } catch (e) { return P.esc(tex); }
     };
-    s = s.replace(/\$\$([\s\S]+?)\$\$/g, (m, t) => render(t, true));
-    s = s.replace(/\$([^$\n]+?)\$/g, (m, t) => render(t, false));
-    return s.replace(/\n/g, '<br>');
+    // KaTeX output (matrix brackets are SVG paths) contains newlines, so keep it aside while turning text newlines into <br>
+    const done = [];
+    const hold = (html) => '\u0000' + (done.push(html) - 1) + '\u0000';
+    s = s.replace(/\$\$([\s\S]+?)\$\$/g, (m, t) => hold(render(t, true)));
+    s = s.replace(/\$([^$\n]+?)\$/g, (m, t) => hold(render(t, false)));
+    return s.replace(/\n/g, '<br>').replace(/\u0000(\d+)\u0000/g, (m, i) => done[i]);
   };
   P.tableHTML = (t) => `<table class="q-table"><thead><tr>${(t.head || []).map((h) => `<th>${P.math(h)}</th>`).join('')}</tr></thead><tbody>${(t.rows || []).map((r) => `<tr>${r.map((c) => `<td>${P.math(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
   P.answerTablesHTML = (o) => (o.answerTables || []).map(P.tableHTML).join(''); // shown only with answers
@@ -28,7 +31,15 @@
     if (s[i] === '\\') { const m = /^\\[a-zA-Z]+/.exec(s.slice(i)); return m ? [m[0], i + m[0].length] : [s[i + 1] || '', i + 2]; }
     return [s[i] || '', i + 1];
   };
+  // matrices become [a, b; c, d] (or |a, b; c, d| inside determinant bars) for DOCX and previews
+  const MATRIX = /\\begin\{([bp]?)matrix\}([\s\S]*?)\\end\{\1matrix\}/g;
+  const flat = (s) => s.replace(MATRIX, (m, kind, body) => {
+    const rows = body.split('\\\\').map((r) => r.split('&').map((c) => c.trim()).join(', ')).filter((r) => r);
+    const t = rows.join('; ');
+    return kind === 'b' ? '[' + t + ']' : kind === 'p' ? '(' + t + ')' : t;
+  });
   P.texToText = function tex(s) {
+    s = flat(s);
     let out = '';
     for (let i = 0; i < s.length;) {
       const c = s[i];

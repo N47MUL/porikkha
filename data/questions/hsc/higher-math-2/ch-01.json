@@ -3792,31 +3792,6 @@
    }
   },
   {
-   "id": "hsc-hm2-01-mcq-0051",
-   "class": "hsc",
-   "subject": "higher-math-2",
-   "chapter": "ch-01",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "বাস্তব সংখ্যার স্বীকার্যের ক্ষেত্রে সংযোগ বিধির উদাহরণ কোনটি?",
-   "options": {
-    "ক": "$2+3=3+2$",
-    "খ": "$(2+3)+4=2+(3+4)$",
-    "গ": "$2+0=2$",
-    "ঘ": "$2(3+4)=2.3+2.4$"
-   },
-   "answer": "খ",
-   "explanation": "",
-   "source": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
    "id": "hsc-hm2-01-mcq-0052",
    "class": "hsc",
    "subject": "higher-math-2",
@@ -5833,31 +5808,6 @@
    }
   },
   {
-   "id": "hsc-hm2-01-mcq-0118",
-   "class": "hsc",
-   "subject": "higher-math-2",
-   "chapter": "ch-01",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "$\\left| 5-2x\\right| \\le4$অসতাটির সমাধান কোনটি?",
-   "options": {
-    "ক": "$-1\\le X\\le 9$",
-    "খ": "$\\frac{1}{2}\\le X\\le\\frac{9}{2}$",
-    "গ": "$X\\le\\frac{1}{2}$অথবা $X\\ge\\frac{9}{2}$",
-    "ঘ": "$\\frac{1}{2}<X<\\frac{9}{2}$"
-   },
-   "answer": "গ",
-   "explanation": "",
-   "source": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
    "id": "hsc-hm2-01-mcq-0119",
    "class": "hsc",
    "subject": "higher-math-2",
@@ -6426,6 +6376,156 @@
     "ঘ": "কোনটিই নয়"
    },
    "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0142",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সংযোজন যোগ্যতা প্রকাশ করে-\ni.$(a+b)+c=a+(b+c)$\nii. $a(bc)=(ab)c$\niii. $ab=ba$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0143",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "জনসংখ্যার পরিমাণ\n$i.$মূলদ সংখ্যা\nii. স্বাভাবিক সংখ্যা\niii. অবাস্তব সংখ্যা\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0144",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$A=\\{1,2,3,4\\}$সম্পর্কিত তিনটি বৈশিষ্ট্য দেওয়া হলো-\n$i. A$এর একটি ঊর্ধ্বসীমা $50$\nii. $A$এর একটি নিম্ন সীমা$4$\niii. $A$এর ইনফিমাম$1$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0145",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সংখ্যারেখায় চিহ্নিত করা যায়-\n$i.$ঋণাত্মক সংখ্যা\nii. মূলদ সংখ্যা\niii. অবাস্তব\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0146",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "i. মূলদ সংখ্যার কোনো বৃহত্তম সদস্য নেই\nii. $\\pi$ একটি অমূলদ সংখ্যা\niii. শূন্য ও মূলদ সংখ্যার যেকোনো দুই সদস্যের ভাগফল সেই সেটের সদস্য\nনিচের কোনটি সঠিক",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-01-mcq-0147",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "i. সকল $a,b\\in R$ গুণের আবদ্ধতা ধর্ম মেনে চলে\nii. গুণের প্রেক্ষিতে 0 (শূন্য) একটি অভেদক\niii. প্রত্যেক অসীম অনাবৃত দশমিক সংখ্যা একটি অমূলদ সংখ্যা\nনিচের কোনটি সঠিক",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "খ",
    "explanation": "",
    "source": "",
    "review": {

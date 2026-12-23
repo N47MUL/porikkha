@@ -2136,31 +2136,6 @@
    }
   },
   {
-   "id": "hsc-hm2-08-mcq-0050",
-   "class": "hsc",
-   "subject": "higher-math-2",
-   "chapter": "ch-08",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "10N ও 8N মানের দুইটি বল এক বিন্দুতে পরস্পর বিপরীত দিকে ক্রিয়া করলে তাদের লব্ধির মান কোনটি?",
-   "options": {
-    "ক": "164N",
-    "খ": "18N",
-    "গ": "$\\sqrt{164}$N",
-    "ঘ": "2N"
-   },
-   "answer": "ঘ",
-   "explanation": "লব্ধি, $R=10N-8N=2N$",
-   "source": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
    "id": "hsc-hm2-08-mcq-0051",
    "class": "hsc",
    "subject": "higher-math-2",
@@ -4561,12 +4536,12 @@
    "difficulty": "unrated",
    "difficultySource": null,
    "marks": 1,
-   "text": "দুইটি অসদৃশ সমান্তরাল বল $R$এবং $S$এর ক্রিয়ারেখার অবস্থান বিনিময় করলেও এদের লব্ধির ক্রিয় াবিন্দুতে অবস্থান পরিবর্তন হয় না । এক্ষেত্রে নিচের কোনটি সত্য?\nক.$\\frac{R}{S}=1$ খ.$\\frac{R}{S}=2$\nগ. $\\frac{R}{S}=3$ ঘ. $\\frac{R}{S}=4$\n১৮/। $12N$এবং$8N$ দুইটি সদৃর্শ সমান্তরাল বল $10$মিটার লম্বা একটি হালকা দন্ডের দুই প্রান্তে কার্যরত হলে বৃহত্তর বল থেকে লব্ধি কত দুরে ক্রিয়া করে?",
+   "text": "দুইটি অসদৃশ সমান্তরাল বল $R$ এবং $S$ এর ক্রিয়ারেখার অবস্থান বিনিময় করলেও এদের লব্ধির ক্রিয়াবিন্দুর অবস্থান পরিবর্তন হয় না। এক্ষেত্রে নিচের কোনটি সত্য?",
    "options": {
-    "ক": "$2$মি",
-    "খ": "$4$মি",
-    "গ": "$8$মি",
-    "ঘ": "$12$মি"
+    "ক": "$\\frac{R}{S}=1$",
+    "খ": "$\\frac{R}{S}=2$",
+    "গ": "$\\frac{R}{S}=3$",
+    "ঘ": "$\\frac{R}{S}=4$"
    },
    "answer": "ক",
    "explanation": "",
@@ -4611,14 +4586,14 @@
    "difficulty": "unrated",
    "difficultySource": null,
    "marks": 1,
-   "text": "দুইটি সমান বল$P$ এবং $R$ লব্ধি হলে বল ও লব্ধির বলদ্বয়ের মধ্যবর্তী কোণ কত হবে?\nক.$-\\alpha$ খ.$-\\frac{\\alpha}{2}$\nগ.$\\frac{\\alpha}{2}$ ঘ.$\\alpha$\n২১একগুচ্ছ বলের ক্রিয়ারেখা একই সমতলে অবস্থান করলে ঐ বলগুচ্ছকে কী বলা হয?",
+   "text": "একগুচ্ছ বলের ক্রিয়ারেখা একই সমতলে অবস্থান করলে ঐ বলগুচ্ছকে কী বলা হয়?",
    "options": {
     "ক": "সমমুখী বলজোট",
     "খ": "বিপরীত বলজোট",
     "গ": "সমতলীয় বলজোট",
-    "ঘ": "লম্বমুখী বলজো"
+    "ঘ": "লম্বমুখী বলজোট"
    },
-   "answer": "ক",
+   "answer": "গ",
    "explanation": "",
    "source": "",
    "review": {
@@ -4669,31 +4644,6 @@
     "ঘ": "$R\\infty x$"
    },
    "answer": "ক",
-   "explanation": "",
-   "source": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
-   "id": "hsc-hm2-08-mcq-0133",
-   "class": "hsc",
-   "subject": "higher-math-2",
-   "chapter": "ch-08",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "উদ্দীপক: একই বিন্দুতে ক্রিয়ারত দুইটি বলের একটি মান অপরটির দ্বিগুণ।\nবলদ্বয়ের মধ্যবর্তী কোণ$120^{∘}$ হলে লব্ধির মান কত?",
-   "options": {
-    "ক": "$\\sqrt{3P}$",
-    "খ": "$\\sqrt{7P}$",
-    "গ": "$3P^{2}$",
-    "ঘ": "$7P^{2}$"
-   },
-   "answer": "খ",
    "explanation": "",
    "source": "",
    "review": {
@@ -5144,6 +5094,106 @@
     "ঘ": "$2\\sqrt{3}$ একক"
    },
    "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0153",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো বিন্দুতে ক্রিয়াশীল\n$i. 1,2,3$মানের বল তিনটি সাম্যাবস্থায় থাকতে পারে\nii. $3,4,5$মানের বল তিনটি সাম্যাবস্থায় থাকতে পারে\niii. $3,4,8$মানের বল তিনটি সাম্যাবস্থায় থাকতে পারে\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0154",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "লব্ধি বল\n$i.$বৃহত্তর বলের দিকে বেশি করে হেলানো থাকে\nii. এর মান হ্রাস পায় বলদ্বয়ের অন্তর্গত কোণ বাড়লে\niii. ঋণাত্মক হয়\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0155",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$120^{∘}$কোণে আনত$\\sqrt{5}$ এককের দুই সমান বল একই বিন্দু থেকে ক্রিয়ারত\n$i.$লব্ধির মান$\\sqrt{5}$ একক\nii. লব্ধি $\\sqrt{5}$একক বলের সাথে$60^{∘}$ কোণ উৎপন্ন করে\niii. লব্ধির বলদ্বয়ের যোগফল অপেক্ষা ক্ষুদ্রতম\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-08-mcq-0156",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$12N$ এবং $8N$ দুইটি সদৃশ সমান্তরাল বল $10$ মিটার লম্বা একটি হালকা দণ্ডের দুই প্রান্তে কার্যরত হলে বৃহত্তর বল থেকে লব্ধি কত দূরে ক্রিয়া করে?",
+   "options": {
+    "ক": "$2$ মি",
+    "খ": "$4$ মি",
+    "গ": "$8$ মি",
+    "ঘ": "$12$ মি"
+   },
+   "answer": "খ",
    "explanation": "",
    "source": "",
    "review": {

@@ -1100,6 +1100,1021 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-hm2-04-mcq-0045",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x^{2}-2x-1=0$এর মূলদ্বয়-\ni) বাস্তব ii) মূলদ iii) অসমান\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-04-mcq-0046",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( k^{2}-3\\right) x^{2}+3kx+(3k+1)=0$সমীকরণের মূলদ্বয় একটি অপরটির বিপরীত হলে k এর মান\ni) –1 ii) 1 iii) 4\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-04-mcq-0047",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x^{2}-2x+k=0$সমীকরণটির মূলগুলি–\ni) সমান হবে; যখন $k=2$\nii) অবাস্তব হবে; k>2\niii) k=$-3$এর জন্য বাস্তব ও অসমান হবে।\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-04-cq-0001",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "g(x) =(1+x)$^{44}$, Q=sin$^{-1}$x+$\\frac{1}{2}\\cos^{-1}y-\\cot^{-1}z$ এবং $cx^{2}+bx+a=0$একটি সমীকরণ।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-04-cq-0001-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "g(x) এর বিস্তৃতিতে 21তম ও 22তম পদ দুইটি সমান হলে, x এর মান নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-04-cq-0001-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$x=\\frac{3}{5},\\;y=\\frac{5}{13}$এবং z=2 হলে, দেখাও যে, $\\tan Q=\\frac{28}{29}$.",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-04-cq-0001-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ax$^{2}$+bx+c=0 এর একটি মূল উদ্দীপকে উল্লেখিত সমীকরণের একটি মূলের দ্বিগুণ হলে, দেখাও যে,\n$2a-c=0$অথবা $(2a+c)^{2}=2b^{2}$",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-04-cq-0002",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "(i) x$^{4}$–5x$^{3}$+8x$^{2}$+7x+13=0 এর একটি মূল 3+2i\n(ii) x$^{2}$+(4k+1) x+2k+3=0 এর মূলদ্বয়ের পার্থক্য 1.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-04-cq-0002-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "2x$^{2}$+x+3=0 সমীকরণের মূলের প্রকৃতি নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-04-cq-0002-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(i) সমীকরণটি সমাধান কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-04-cq-0002-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(ii) সমীকরণ থেকে k এর মান নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-04-cq-0003",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$h(x)=\\;px^{2}+qx+1,\\;g(x)=qx^{2}+px+1$এবং $f(x)=ax^{2}+bx+c$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-04-cq-0003-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$f(x)\\;=\\;0$এর মূল ও সহগ এর মধ্যে সম্পর্ক নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-04-cq-0003-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$h(x)=0$এবং g(x)=0 সমীকরণদ্বয়ের একটি সাধারণ মূল থাকলে অপর মূলদ্বয় বিশিষ্ট সমীকরণটি নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-04-cq-0003-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f(x)=0$ এর একটি মূল $cx^{2}+bx+a=0$এর একটি মূলের দ্বিগুণ হলে দেখাও যে, 2a=c অথবা, 2a + c = $\\sqrt{2b}$.",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-04-cq-0004",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "(k$^{2}$–3)x$^{2}$+3kx+(3k+1)=0 ও $\\frac{1}{x}+\\frac{1}{p-x}=\\frac{1}{q}$দুইটি দ্বিঘাত সমীকরণ এবং $(a+2x)^{n}$ একটি দ্বিপদী বিস্তৃতি।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-04-cq-0004-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "k এর মান কত হলে, প্রথম সমীকরণটির মূলদ্বয় পরস্পর উল্টা হবে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-04-cq-0004-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দ্বিতীয় সমীকরণটির মূলদ্বয়ের অন্তর r হলে, p কে q ও r এর মাধ্যমে প্রকাশ কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-04-cq-0004-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "বিস্তৃতির প্রথম তিনটি পদের মান যথাক্রমে $b,\\;\\frac{10}{3}bx,\\;\\frac{40}{9}\\;bx^{2}$হলে a, b ও n এর মান নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-04-cq-0005",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প ১: 3x$^{2}$–2(c+1)x+c=0 একটি বহুপদী।\nদৃশ্যকল্প ২: ax$^{3}$+bx$^{2}$+cx+d=0 একটি সমীকরণ।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-04-cq-0005-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প ১ হতে দেখাও যে, $\\frac{1}{x-1}+\\frac{1}{x}+\\frac{1}{x-c}\\;=\\;0,\\;x\\ne0,\\;1,\\;c.$",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-04-cq-0005-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প ১ হতে সমীকরণটির মূলদ্বয়ের যোগফল এবং গুণফল অপর একটি দ্বিঘাত সমীকরণের দুটি মূল হলে সমীকরণটি নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-04-cq-0005-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "a=2, b= –15, c=37, d= –30 এবং দৃশ্যকল্প-২ এর সমীকরণটির মূলগুলো সমান্তর প্রগমনভুক্ত হলে সমীকরণটি সমাধান কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-04-cq-0006",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "উদ্দীপক: দৃশ্যকল্প-১: $f(x)=(m+1)x^{2}-x+1$\nদৃশ্যকল্প-২: g(x)=(n+1) x$^{2}$–x–1",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-04-cq-0006-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$f(x)=0$সমীকরণের মূলদ্বয় বাস্তব ও সমান হলে, m এর মান নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-04-cq-0006-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "g(x)=0 সমীকরণে একটি মূল অপরটির দ্বিগুণ হলে, n এর মান নির্ণয়কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-04-cq-0006-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f(x)=0$এবং g(x)=0 সমীকরণদ্বয়ের একটি সাধারণ মূল থাকলে দেখাও যে, {(m+1)+(n+1)}$^{2}$={(n+1)–(m+1)}।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-04-cq-0007",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিচের উদ্দীপকগুলো লক্ষ্য কর:\n(i) 27x$^{2}$+6x–(p+2)=0\n(ii) $\\frac{1}{x}+\\frac{1}{p-x}=\\frac{1}{q}$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-04-cq-0007-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "x$^{2}$–5x+6=0 সমীকরণের মূলের প্রকৃতি নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-04-cq-0007-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে (i) নং হতে একটি মূল অপরটির বর্গ হলে p এর মান নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-04-cq-0007-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে (ii) নং হতে মূলদ্বয়ের অন্তর r হলে p কে q ও r এর মাধ্যমে প্রকাশ কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-04-cq-0008",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "দৃশ্যকল্প=১: X=(1+y)a; Y = $\\left( 1+\\frac{1}{y}\\right) ^{b}$\nদৃশ্যকল্প-২: X=px$^{2}$+qx+r, Y = rx$^{2}$+qx+p.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-04-cq-0008-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "প্রমাণ কর যে, $\\sin^{-1}(\\sqrt{2\\sin\\theta})+\\sin^{-1}(\\sqrt{\\cos2\\theta})=\\frac{\\pi}{2}$.",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-04-cq-0008-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-১ অনুসারে XY এর বিস্তৃতিতে y বর্জিত পদের মান নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-04-cq-0008-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দৃশ্যকল্প-২ অনুসারে X= 0 এর একটি মূল Y=0 এর একটি মূলের দ্বিগুণ হলে, প্রমাণ কর যে, 2p= r অথবা, (2p+r)$^{2}$=2q$^{2}$",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-04-cq-0009",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "a ও b বাস্তব সংখ্যা এবং a$^{2}$+b$^{2}$=1.",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-04-cq-0009-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "গুণোত্তর প্রগতিতে অবস্থিত তিনটি সংখ্যার যোগফল 35 এবং তাদের গুণফল 1000; সংখ্যা তিনটি নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-04-cq-0009-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "27x$^{2}$+6x–p–2(a$^{2}$+b$^{2}$)=0 সমীকরণের একটি মূল অপরটির বর্গ হলে p নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-04-cq-0009-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের আলোকে দেখাও যে, x এর একটি বাস্তব মান $\\frac{1-ix}{1+ix}=a+ib$সমীকরণকে সিদ্ধ করে।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-04-cq-0010",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "px$^{2}$+2x+1=0………………..(i)\nx$^{2}$+2x+p=0…………………(ii)\n27x$^{2}$+6x–(M+2)=0………….(iii)",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-04-cq-0010-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "x$^{2}$+3x+4=0 সমীকরণের মূলের প্রকৃতি নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-04-cq-0010-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(i) ও (ii) নং সমীকরণের একটি মূল সাধারণ হলে, সাধারণ মূলটি নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-04-cq-0010-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(iii) নং সমীকরণের একটি মূল অপরটির বর্গ হলে M এর মান নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-04-cq-0011",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$x^{2}+px+q=0$এবং $x^{2}+qx+p=0$ সমীকরণদ্বয়ের একটি সাধারণ মূল রয়েছে",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-04-cq-0011-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "২য় সমীকরণের মূলদ্বয় সমান হলে দেখাও যে, 4p–q$^{2}$=0",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-04-cq-0011-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের আলোকে $2x^{2}+(p+q+2)x=(p+q-2)^{2}$সমীকরণের মূল দুইটি নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-04-cq-0011-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$2x^{2}+(p+q)x=(p+q)^{2}$সমীকরণের মূল দুইটি হবে 1 এবং $\\frac{1}{2}$গাণিতিকভাবে সত্যতা যাচাই কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-04-cq-0012",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "a ও b বাস্তব সংখ্যা এবং a$^{2}$+b$^{2}$=1",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-04-cq-0012-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$ax^{2}+bx+c=0$দ্বিঘাত সমীকরণের মূলদ্বয় বাস্তব, অসমান ও মূলদ হবে কোন শর্তে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-04-cq-0012-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "27x$^{2}$+6x–p–2(a$^{2}$+b$^{2}$)=0 সমীকরণের একটি মূল অপরটির বর্গ হলে p এর মান নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-04-cq-0012-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, x এর একটি বাস্তব মান $\\frac{1-ix}{1+ix}=a-ib$সমীকরণকে সিদ্ধ করে।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-04-cq-0013",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "ax$^{3}$+bx$^{2}$+cx+d=0 একটি সমীকরণ।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-04-cq-0013-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "মূলদসহগ বিশিষ্ট একটি দ্বিঘাত সমীকরণ গঠন কর যার একটি মূল 1–3i।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-04-cq-0013-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে $a=0,\\;b=1$হলে যদি সমীকরণটির মূলদ্বয়ের পার্থক্য 4 হয় তবে প্রমাণ কর যে, $c^{2}+d^{2}-12=(d+2)^{2}$",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-04-cq-0013-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে $a=2,b=15,\\;c\\;=37,\\;d=-30$এবং সমীকরণটির মূলগুলো সমান্তর প্রগমনভুক্ত হলে সমীকরণটি সমাধান কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-04-cq-0014",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "(i) $x^{2}+lx+m=0$\n(ii) x$^{2}$+mx+l=0\n(iii) x$^{2}$–(l+m)x+(l+m)$^{2}$=0",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-04-cq-0014-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "k এর মান কত হলে $(3k+1)\\;x^{2}-(k+11)x+9=0$সমীকরণের মূলদ্বয় জটিল হবে।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-04-cq-0014-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(i) ও (ii) এর মূলদ্বয়ের পার্থক্য একটি ধ্রুব রাশি হলে প্রমাণ কর যে, l+m+4=0.",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-04-cq-0014-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "(i) ও (ii) এর একটি সাধারণ মূল থাকলে এবং (iii) এর মূলদ্বয় p ও q হলে প্রমাণ কর যে, p$^{3}$+q$^{3}$=2.",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-04-cq-0015",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "উদ্দীপক-১: Z$_{1}$= –7+24i এবং $f(y)=4y^{3}+6y^{2}+4y$\nউদ্দীপক-২: $f(x)=x^{2}-bx+c,\\;\\;g(x)=x^{2}-cx+b$",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-04-cq-0015-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$\\left| z-5\\right| =3$বৃত্তের কেন্দ্র নির্ণয় কর, যেখানে, z = x+iy",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-04-cq-0015-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$\\sqrt{Z}_{1}$এর মান নির্ণয় কর এবং y=–1+$\\sqrt{2}i$হলে $f(y)$নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-04-cq-0015-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f(x)$=0 ও g(x) =0 সমীকরণদ্বয়ের মূলদ্বয়ের পার্থক্য একটি ধ্রুব রাশি হলে প্রমাণ কর যে, b+c+4=0",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-04-cq-0016",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$f(x)=px^{2}-qx+r$\ng(x) = px$^{2}$–rx+q",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-04-cq-0016-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "y = $\\frac{1}{15}$হলে $\\frac{1}{(1+y)^{7}}$এর বিস্তৃতিতে সংখ্যামান বৃহত্তম পদটি নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-04-cq-0016-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f(x)=0$সমীকরণের একটি মূল অপরটির বর্গের সমান হলে প্রমাণ কর যে, r(p+q)$^{3}$=p(r+q)$^{3}$",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-04-cq-0016-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$f(x)=0$এবং g(x) =0 সমীকরণের একটি সাধারণ মূল থাকলে অপর মূলদ্বয় দ্বারা গঠিত সমীকরণ নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-04-cq-0017",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "[[img:data/media/hsc-hm2/cq-04-graph.png]]\nএকটি দ্বিঘাত সমীকরণের লেখচিত্র y অক্ষকে -10 বিন্দুতে এবং x অক্ষকে 1 ও k বিন্দুতে ছেদ করে, (যেখানে k > 1)। লেখচিত্রের সর্বোচ্চ বিন্দুতে x = 3",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-04-cq-0017-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "k এর মান নির্ণয় কর।",
+     "modelAnswer": "শীর্ষ বিন্দু x = 3\nবক্ররেখাটি x অক্ষকে (1, 0) বিন্দুতে ছেদ করে।\n$\\therefore$ মূলবিন্দু হতে বক্ররেখাটির ভুজ = 1`\nশীর্ষ বিন্দুর ভুজ হতে বক্ররেখার অপর দূরত্ব = 2\n$\\therefore$ মূল বিন্দু হতে বক্ররেখাটি, (5, 0) বিন্দুতে ছেদ করে।\n$\\therefore$ বক্ররেখাটি (k, 0) = (5, 0) বিন্দুতে ছেদ করে।\n$\\therefore$ k = 5"
+    },
+    {
+     "id": "hsc-hm2-04-cq-0017-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "সমীকরণটি নির্ণয় কর।",
+     "modelAnswer": "মনে করি, বক্ররেখাটির সমীকরণ\ny = ax$^{2}$ + bx + c ............(i)\nযেহেতু (i) নং বক্ররেখাটি (0, - 10) বিন্দুগামী\n-10 = a.0 + b.0 + c $\\Rightarrow$ c = -10\n(i) এ c = -10 বসিয়ে,\ny = ax$^{2}$ + bx – 10 ..........(ii)\nযেহেতু (ii) বক্ররেখাটি (1,0), (5, 0) বিন্দুগামী\n0 = a.1 + b.1 - 10\nবা, a + b = 10 .......(i)\nএবং 0 = a.5$^{2}$ + b.5 -10\nবা, 5a + b = 2 .........(iv)\n(iii) হতে (i) বিয়োগ করে,\n$a-5a+b-b=10-2\\Rightarrow-4a=8\\Rightarrow a=-2$\n(iii) এ a = -2 বসিয়ে, - 2 + b = 10 $\\Rightarrow$ b = 12\n(i) এ a,b,c এর মান বসিয়ে,\ny = - 2x$^{2}$+ 12x - 10 ইহাই নির্ণেয় সমীকরণ।"
+    },
+    {
+     "id": "hsc-hm2-04-cq-0017-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "প্রাপ্ত সমীকরণের মূলদ্বয়ের বিপরীত মূলবিশিষ্ট সমীকরণটি নির্ণয় কর।",
+     "modelAnswer": "x- অক্ষের ছেদ বিন্দুতে y = 0\n0 = -2x$^{2}$ + 12x – 10\nবা, x$^{2}$ – 6x + 5 = 0\nমনে করি, x$^{2}$ – 6x + 5 = 0 সমীকরণ মূলদ্বয় $\\alpha,\\;\\;\\beta$ এবং এর বিপরীত মূলদ্বয় বিশিষ্ট সমীকরণ $\\frac{1}{\\alpha},\\frac{1}{\\beta}$\n$\\alpha+\\beta=6,\\;\\alpha\\beta=5$\nমূলদ্বয়ের যোগফল = $\\frac{1}{\\alpha}+\\frac{1}{\\beta}=\\frac{\\alpha+\\beta}{\\alpha\\beta}=\\frac{6}{5}$\nমূলদ্বয়ের গুণফল = $\\frac{1}{\\alpha}.\\frac{1}{\\beta}=\\frac{1}{\\alpha\\beta}=\\frac{1}{5}$\n$\\therefore$ নির্ণেয় সমীকরণ, $x^{2}-\\frac{6}{5}x+\\frac{1}{5}=0$ বা, $5x^{2}-6x+1=0$"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-04-cq-0018",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি কক্ষের দৈর্ঘ্য (2x – 1) একক, প্রস্থ (3x -2) একক। কক্ষের মেঝের ক্ষেত্রফল 1 বর্গ একক এবং কক্ষের আয়তন $p\\left( x\\right) =-6x^{3}+25x^{2}-23x+6$ ঘন একক।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-04-cq-0018-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "$-6x^{3}+25x^{2}-23x+6$ রাশিটি কেন বহুপদী?",
+     "modelAnswer": "$-6x^{3}+25x^{2}-23x+6$\nযেহেতু প্রদত্ত রাশিটিতে চলক x এর ঘাত ধনাত্মক পূর্ণ সংখ্যা। সুতরাং রাশিটি বহুপদী।"
+    },
+    {
+     "id": "hsc-hm2-04-cq-0018-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "কক্ষের দৈর্ঘ্য এবং প্রস্থ নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, কক্ষের দৈর্ঘ্য (2x – 1) একক\nএবং কক্ষের প্রস্থ (3x -2) একক\n$\\therefore$ কক্ষের মেঝের ক্ষেত্রফল = দৈর্ঘ্য $\\times$ প্রস্থ (2x – 1) (3x -2)\nপ্রশ্নমতে,\n(2x – 1) (3x -2) = 1\nবা, 6x$^{2}$-4x-3x+2=1\nবা, 6x$^{2}$-7x+1=0\nবা, 6x$^{2}$-6x-x+1=0\nবা, 6x(x-1)-1(x-1)=0\nবা, (x-1) (6x-1)=0\nবা, x-1=0 অথবা 6x-1=0\nবা, x=1 বা, $x=\\frac{1}{6}$\nx=1 হলে দৈর্ঘ্য = 2.1-1=1 একক\nx=1 হলে, প্রস্থ 3.1-2=1 একক\nআবার,\n$x\\frac{1}{6}$ হলে দৈর্ঘ্য $=2.\\frac{1}{6}-1=\\frac{-2}{3}$\nহলে প্রস্থ $3.\\frac{1}{6}-2=\\frac{-3}{2}$\n$\\therefore$ $x\\frac{1}{6}$ হলে দৈর্ঘ্য ও প্রস্থ উভয় ঋণাত্মক হয়। যাহা গ্রহণ যোগ্য নয়।\n$\\therefore$ কক্ষের দৈর্ঘ্য =1 একক\nএবং কক্ষের প্রস্থ = 1 একক"
+    },
+    {
+     "id": "hsc-hm2-04-cq-0018-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "কক্ষের আয়তন কত? উৎপাদক বিশ্লেষণ প্রক্রিয়ায় কক্ষের উচ্চতার রাশিমালা নির্ণয় কর।",
+     "modelAnswer": "দেওয়া আছে, কক্ষের আয়তন $P(x)=-6x^{3}+25x^{2}-23x+6$\nদৈর্ঘ্য ও প্রস্থ থেকে $x=1$\n$\\therefore$ আয়তন $P(1)=-6+25-23+6=2$ ঘন একক\nউৎপাদকে বিশ্লেষণ করে, $P(x)=(2x-1)(3x-2)(3-x)$\n$\\therefore$ কক্ষের উচ্চতার রাশিমালা $(3-x)$ একক"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-04-cq-0019",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিম্নে রাশিটি লক্ষ্য কর এবং প্রশ্নগুলির উত্তর দাও:\np(x) = (x - a) (x – b) + (x – b) (x – c) + (x – c) (x – a)",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-04-cq-0019-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "রাশিটি কী বহুপদী? হলে এর ঘাত কত?",
+     "modelAnswer": "দেওয়া আছে,\n$p(x)\\;\\;=(x-a)(x-b)+(x-b)(x-c)+(x-c)(x-a)$\n$=x^{2}-ax-bx+ab+x^{2}-bx-cx+bc+x^{2}-cx-ax+ac$\n$p(x)=3x^{2}-2ax-2bx-2cx+ab+bc+ac$\n$\\therefore$ রাশিটি একটি বহুপদী রাশি এবং এর ঘাত 2।"
+    },
+    {
+     "id": "hsc-hm2-04-cq-0019-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "যদি $a=1,\\;b=2$ ও $c=3$ হয়, তবে $p(x)=0$ সমীকরণের মূলের প্রকৃতি নির্ণয় কর।",
+     "modelAnswer": "$p(x)=3x^{2}-2(a+b+c)x+ab+bc+ca$\n$a=1,\\;b=2,\\;c=3$ হলে $p(x)=0$ থেকে পাই, $3x^{2}-12x+11=0$\nপৃথায়ক $D=(-12)^{2}-4\\cdot3\\cdot11=12>0$ এবং পূর্ণবর্গ নয়।\n$\\therefore$ মূলদ্বয় বাস্তব, অসমান ও অমূলদ।"
+    },
+    {
+     "id": "hsc-hm2-04-cq-0019-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$p(x)$ রাশিটি পূর্ণবর্গ হলে প্রমাণ কর যে, $a=b=c$।",
+     "modelAnswer": "$p(x)=(x-a)(x-b)+(x-b)(x-c)+(x-c)(x-a)$\nরাশিটি একটি পূর্ণবর্গ রাশি হবে যখন দ্বিঘাত সমীকরণটির মূল দুটি সমান হবে।\n‘ক’ থেকে পাই, $p(x)=3x^{2}-2(a+b+c)x+(ab+bc+ac)$\nযেহেতু $p(x)=0$\n$\\therefore3x^{2}-2(a+b+c)x+(ab+bc+ac)=0$\nএর পৃথায়ক= $4(a+b+c)^{2}-4.3(ab+bc+ac)$\n= $4[a^{2}+b^{2}+c^{2}+2ab+2bc+2ca-3ab-3bc-bca]$\n= $4(a^{2}+b^{2}+c^{2}-ab-bc-ca)$\n= $\\{(a-b)^{2}+(b-c)^{2}+(c-a)^{2}\\}$\nপ্রদত্ত দ্বিঘাত রাশিটি একটি পূর্ণবর্গ রাশি হবে যদি এর পৃথায়ক শূন্য হয়।\n$\\therefore\\{(a-b)^{2}+(b-c)^{2}+(c-a)^{2}\\}=0$\n$\\therefore(a-b)^{2}+(b-c)^{2}+(c-a)^{2}=0$\nকতগুলো বর্গ রাশির সমষ্টি শূন্য হলে প্রত্যেকটি পৃথক পৃথক ভাবে শূন্য হয়।\n$\\therefore(a-b)^{2}=0,\\;(b-c)^{2}=0$ এবং $(c-a)^{2}=0$\n$a=b$ $b=c$ $c=a$\n$\\therefore a=b=c$ (প্রমাণিত)"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-04-cq-0020",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "$x^{2}+px+q=0$ এবং $x^{2}+qx+p=0$ সমীকরণদ্বয়ের একটি সাধারণ মূল আছে।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-04-cq-0020-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, $p=q$ অথবা $p+q+1=0$",
+     "modelAnswer": "ধরি, সাধারণ মূল= $\\alpha$\n$\\therefore\\alpha^{2}+\\alpha o+=0..............(i)$\n$\\alpha^{2}+\\alpha q+p=0\\;.............(ii)$\n(-) করে, $\\alpha(p-q)+(p-q)=0$\nবা, $\\alpha(p-q)-1(p-q)=0$\nবা, $(p-q)(\\alpha-1)=0$\n$\\therefore p-q=0$ অথবা, $\\alpha-1=0$\n$\\therefore p-q=$\n$\\therefore\\alpha=1$\nএখন, (i) নং সমীকরণে $\\alpha=1$ বসিয়ে পাই,\n$1^{2}+1.p+q=0$\n$\\therefore p+q+1=0$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-04-cq-0020-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, প্রদত্ত সমীকরণের অন্য মূল দুইটি $x^{2}+x+pq=0$ এর মূলদ্বয়",
+     "modelAnswer": "$p+q+1=0⇔p+q=-1$\n$\\alpha=1$\nমনে করি, $x^{2}+px+q=0$ সমীকরণের অপর মূলটি $\\beta_{1}$\n$\\alpha.\\beta_{1}=q$\nবা, $1.\\beta=q\\quad [\\therefore\\alpha=1]$\nবা, $\\beta_{1}=p$\nআবার মনে করি, $x^{2}+qx+p=0$ সমীকরণের অপর মূলটি $\\beta_{2}$\n$\\alpha.\\beta_{2}=p$ বা, $1.\\beta_{2}=p$\nবা, $\\beta_{2}=p$\np ও q মূলদ্বয় বিশিষ্ট সমীকরণ\n$x^{2}-(p+q)x+pq=0$\nবা, $x^{2}-(-1)x+pq=0$\nবা, $x^{2}+x+pq=0$ (দেখানো হলো)"
+    },
+    {
+     "id": "hsc-hm2-04-cq-0020-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "$p=q=1$ হলে প্রদত্ত ২য় সমীকরণের সমাধান কর।",
+     "modelAnswer": "$p=q=1$\n$\\therefore x^{2}+1.x+1=0$\nবা, $x^{2}+x+1=0$\nবা, $x=\\frac{-1\\pm\\sqrt{1^{2}-4.1.1}}{2.1}$\n$\\therefore x=\\frac{-1\\pm\\sqrt{-3}}{2} $"
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

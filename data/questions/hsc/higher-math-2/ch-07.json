@@ -3030,31 +3030,6 @@
    }
   },
   {
-   "id": "hsc-hm2-07-mcq-0071",
-   "class": "hsc",
-   "subject": "higher-math-2",
-   "chapter": "ch-07",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "$\\sin^{-1}x\\le\\cos^{-1}x$ হলে—",
-   "options": {
-    "ক": "$-\\frac{1}{\\sqrt{2}}\\le x\\le1$",
-    "খ": "$\\frac{1}{\\sqrt{2}}\\le x\\le1$",
-    "গ": "$0\\le x\\le\\frac{1}{\\sqrt{2}}$",
-    "ঘ": "$-1\\le x\\le\\frac{1}{\\sqrt{2}}$"
-   },
-   "answer": "গ",
-   "explanation": "",
-   "source": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
    "id": "hsc-hm2-07-mcq-0072",
    "class": "hsc",
    "subject": "higher-math-2",
@@ -4174,31 +4149,6 @@
    },
    "answer": "ক",
    "explanation": "",
-   "source": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
-   "id": "hsc-hm2-07-mcq-0117",
-   "class": "hsc",
-   "subject": "higher-math-2",
-   "chapter": "ch-07",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "$\\tan3\\theta=\\sqrt{3}$ হলে $\\theta$=কত?",
-   "options": {
-    "ক": "$n\\pi+\\frac{\\pi}{3}$",
-    "খ": "$2n\\pi+\\frac{\\pi}{3}$",
-    "গ": "$(3n+1)\\frac{\\pi}{9}$",
-    "ঘ": "$(3n+1)\\frac{\\pi}{6}$"
-   },
-   "answer": "গ",
-   "explanation": "এখানে, $\\tan3\\theta=\\sqrt{3}$\nবা, $\\tan3\\theta=\\tan\\frac{\\pi}{3}$\nবা, $3\\theta=x\\pi+\\frac{\\pi}{3}$\nযেখানে $n\\in z$\nবা, $\\theta=\\frac{n\\pi}{3}+\\frac{x}{9}$\n$\\therefore\\theta=(3n+1)\\frac{\\pi}{9}$",
    "source": "",
    "review": {
     "status": "ok"
@@ -6127,6 +6077,131 @@
     "ঘ": "$45^{0}$"
    },
    "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-mcq-0172",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\sin^{-1}x=?$\n$i. \\sec^{-1}\\frac{1}{\\sqrt{1-x^{2}}}$\nii. $\\cos^{-1}\\sqrt{1-x^{2}}$\niii. $\\cot^{-1}\\frac{\\sqrt{1-x^{2}}}{x}$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-mcq-0173",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\tan^{-1}x+\\tan^{-1}y=?$\n$i. \\tan^{-1}\\frac{x+y}{1-xy};xy<1$\nii. $\\pi+\\tan^{-1}\\frac{x+y}{1-xy};xy>1$\niii. $\\frac{\\pi}{2};xy=1$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-mcq-0174",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$y=\\cos^{-1}x-$\n$i.$একটি বিপরীত ত্রিকোণমিতিক ফাংশন\nii.এর ডোমেন$\\left[ -1,1\\right]$\niii. এর রেঞ্জ $\\left[ 0,\\pi\\right]$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-mcq-0176",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\sin^{-1}x=\\theta$ হলে,\ni. $\\theta=\\cos^{-1}\\sqrt{1-x^{2}}$\nii. $\\theta=\\tan^{-1}\\frac{x}{\\sqrt{1-x^{2}}}$\niii. $\\theta=\\cos ec^{-1}\\frac{1}{x}$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "(i) ও (ii)",
+    "খ": "(ii) ও (iii)",
+    "গ": "(i) ও (iii)",
+    "ঘ": "(i), (ii) ও (iii)"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-07-mcq-0177",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\sin\\theta=0$ হলে,",
+   "options": {
+    "ক": "$\\theta=\\frac{1}{2}(4n+1)\\pi$",
+    "খ": "$\\theta=\\frac{1}{2}(2n+1)\\pi$",
+    "গ": "$\\theta=n\\pi+(-1)^{n}\\alpha$",
+    "ঘ": "$\\theta=n\\pi$"
+   },
+   "answer": "ঘ",
    "explanation": "",
    "source": "",
    "review": {

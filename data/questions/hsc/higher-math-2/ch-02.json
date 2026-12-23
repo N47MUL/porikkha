@@ -2754,31 +2754,6 @@
    }
   },
   {
-   "id": "hsc-hm2-02-mcq-0030",
-   "class": "hsc",
-   "subject": "higher-math-2",
-   "chapter": "ch-02",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "$z=2x+7y,\\; x+y\\le9,\\; x+2y\\le12, x,y\\ge0;$ $Z$ এর সর্বোচ্চ মান কত?",
-   "options": {
-    "ক": "0",
-    "খ": "18",
-    "গ": "33",
-    "ঘ": "42"
-   },
-   "answer": "ঘ",
-   "explanation": "",
-   "source": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
    "id": "hsc-hm2-02-mcq-0031",
    "class": "hsc",
    "subject": "higher-math-2",
@@ -5829,6 +5804,206 @@
     "ঘ": "18"
    },
    "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0133",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x+y\\le5,x+2y\\ge8,x,y\\ge0$শর্তাবলীসাপেক্ষে$z=2x-y$ এর সর্বনিম্ন মান কত?",
+   "options": {
+    "ক": "$-5$",
+    "খ": "$0$",
+    "গ": "$1$",
+    "ঘ": "$3$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0134",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সিদ্ধান্ত চলকের মান\n$i.$শূন্য হতে পারে\nii. ঋণাত্মক হতে পারে\niii. ধনাত্মক হতে পারে\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0135",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$x+y\\le1,y\\le1;x,y\\ge0$ শর্তাবলী বিশিষ্ট যোগাশ্রয়ী প্রোগ্রামের অভীষ্ট ফাংশন $5x+3y$হলে\n$i. \\left( 0,1\\right)$একটি সম্ভাব্য কৌণিক বিন্দু\nii. ফাংশনটির সর্বোচ্চ মান$5$\niii. ফাংশনটির সর্বনিম্ন মান$2$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0136",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যোগাশ্রয়ী প্রোগ্রামের সাহায্য সর্বোচ্চ বা সর্বনিম্ন মান বের করতে হলে।\n$i.$অভীষ্ট ফাংশন লাগবে\nii. কৌণিক বিন্দু লাগবে\niii. সম্ভাব্য সমাধান এলাকা লাগবে\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0137",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক: দুই ধরনের খাবার A ও B এর প্রতি কেজিতে ফ্যাটের পরিমাণ যথাক্রমে 3 ও 2 একক এবং দৈনিক ন্যূনতম প্রয়োজন 12 একক।\nফ্যাটের পরিমাণ বুঝাতে নিচের কোন অসমতাটি প্রয়োজন?",
+   "options": {
+    "ক": "$3x+2y\\ge12$",
+    "খ": "$3x+2y>12$",
+    "গ": "$3x+2y\\le12$",
+    "ঘ": "$3x+2y=12$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0138",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$ax+by\\ge c$ এর সমাধান–\ni. সমতলের $ax+by=c$ রেখার এক পার্শ্বের সমস্ত বিন্দু\nii. $ax+by=c$ রেখার উভয় পার্শ্বের বিন্দু\niii. $ax+by=c$ রেখার উপরস্থ বিন্দু\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0139",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যোগাশ্রয়ী প্রোগ্রামের ক্ষেত্রে\ni. উদ্দেশ্য অপেক্ষক সর্বোচ্চ এবং সর্বনিম্ন দুই ধরনেরই হতে পারে\nii. একাধিক কাম্য বিন্দু (optimum point) থাকতে পারে\niii. শুধুমাত্র শীর্ষবিন্দু (vertex) এ কাম্য সমাধান থাকে\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-02-mcq-0140",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দেওয়া আছে $z=x+2y;5x+2y\\le10,x+y\\le4,$\n$x+3y\\le6,x\\ge0,y\\ge0$.\ni. এটি একটি যোগাশ্রয়ী প্রোগ্রাম\nii. এর সর্বনিম্ন মান নির্ণয় করা সম্ভব\niii. এর সর্বোচ্চ মান নির্ণয় করা সম্ভব\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
    "explanation": "",
    "source": "",
    "review": {

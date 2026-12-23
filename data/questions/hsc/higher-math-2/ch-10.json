@@ -3993,56 +3993,6 @@
    }
   },
   {
-   "id": "hsc-hm2-10-mcq-0051",
-   "class": "hsc",
-   "subject": "higher-math-2",
-   "chapter": "ch-10",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "30, 35, 32, 45, 60 উপাত্ত হতে পরিসর নির্ণয় কর।",
-   "options": {
-    "ক": "3",
-    "খ": "5",
-    "গ": "15",
-    "ঘ": "30"
-   },
-   "answer": "ঘ",
-   "explanation": "",
-   "source": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
-   "id": "hsc-hm2-10-mcq-0052",
-   "class": "hsc",
-   "subject": "higher-math-2",
-   "chapter": "ch-10",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "A ও B দুইটি ঘটনা এবং $P(A\\cap B)=0$ হলে ঘটনাদ্বয়—",
-   "options": {
-    "ক": "বর্জনশীল",
-    "খ": "অবর্জনশীল",
-    "গ": "স্বাধীন",
-    "ঘ": "শর্তাধীন"
-   },
-   "answer": "ক",
-   "explanation": "",
-   "source": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
    "id": "hsc-hm2-10-mcq-0053",
    "class": "hsc",
    "subject": "higher-math-2",
@@ -4111,31 +4061,6 @@
     "ঘ": "$\\frac{1}{365}\\times\\frac{1}{365}\\times\\frac{1}{365}$"
    },
    "answer": "ঘ",
-   "explanation": "",
-   "source": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
-   "id": "hsc-hm2-10-mcq-0056",
-   "class": "hsc",
-   "subject": "higher-math-2",
-   "chapter": "ch-10",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "দুইটি নিরপেক্ষ ছক্কা একত্রে নিক্ষেপ করা হলে, ছক্কার মানদ্বয় সমান হবে তার সম্ভাবনা কত?",
-   "options": {
-    "ক": "$\\frac{1}{36}$",
-    "খ": "$\\frac{4}{36}$",
-    "গ": "$\\frac{6}{36}$",
-    "ঘ": "$\\frac{12}{36}$"
-   },
-   "answer": "গ",
    "explanation": "",
    "source": "",
    "review": {
@@ -7470,6 +7395,179 @@
    },
    "answer": "ঘ",
    "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0161",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "পরিমিতি বিন্যাস ব্যবহৃত হয়?\n$i.$অনুমান যাচাইয়ে\nii. দুই বা তোতাধিক নিবেশনের বিস্তারের তুলনায়\niii. কালীন সারি বিশেষণ\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "i i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0162",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দুটি ঘটনা$A$ ও $B$পরস্পর স্বাধীন হলে\n$i.$ $A$ও$\\bar{B}$ পরস্পর স্বাধীন\nii. $\\bar{A}$ও $B$পরস্পর স্বাধীন\niii. $\\bar{A}$ও $\\bar{B}$পরস্পর স্বাধীন\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0163",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$52$খানা তাসের একটি প্যাকেট থেকে$1$ টি তাস দৈবভাবে উঠানো হলো তাসটি\n$i.$রুইতনের রাণী হওয়ার সম্ভাবনা=$\\frac{1}{52}$\nii. লাল রাজা হওয়ার সম্ভাবনা=$\\frac{1}{26}$\niii. কালো হওয়ার সম্ভাবনা=$\\frac{1}{2}$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-mcq-0164",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "দুইটি ঘটনা A ও B এর ক্ষেত্রে–\n$i.$ $P\\left( A\\right) +P\\left( \\bar{A}\\right) =1.$\nii. $P\\left( A\\cup B\\right) =P\\left( A\\right) +P\\left( B\\right)$ যখন A ও B বর্জনশীল ঘটনা।\niii. $P\\left( A\\cup B\\right) =1$ যখন A ও B সম্পূর্ণ ঘটনা।\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-10-cq-0040",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিচের গণসংখ্যা নিবেশনটি লক্ষ কর:",
+    "images": [],
+    "tables": [
+     {
+      "head": [
+       "শ্রেণি ব্যপ্তি",
+       "200-300",
+       "300-400",
+       "400-500",
+       "500-600",
+       "600-700",
+       "700-800",
+       "800-900"
+      ],
+      "rows": [
+       [
+        "গণসংখ্যা",
+        "12",
+        "18",
+        "36",
+        "24",
+        "10",
+        "8",
+        "7"
+       ]
+      ]
+     }
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-10-cq-0040-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "প্রথম $n$স্বাভাবিক সংখ্যার গড় কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-10-cq-0040-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উপরের প্রথম $6$টি শ্রেণিব্যাপ্তি ও গণসংখ্যা দ্বারা ভেদাঙ্ক নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-10-cq-0040-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উপরের উপাত্তটি দ্বারাগড় ব্যবধান নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
    "source": "",
    "review": {
     "status": "ok"

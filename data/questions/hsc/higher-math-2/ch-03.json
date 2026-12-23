@@ -4188,31 +4188,6 @@
    }
   },
   {
-   "id": "hsc-hm2-03-mcq-0072",
-   "class": "hsc",
-   "subject": "higher-math-2",
-   "chapter": "ch-03",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "$i^{-3}$ এর মান কত?",
-   "options": {
-    "ক": "$1$",
-    "খ": "$-1$",
-    "গ": "$-i$",
-    "ঘ": "$i$"
-   },
-   "answer": "ঘ",
-   "explanation": "",
-   "source": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
    "id": "hsc-hm2-03-mcq-0073",
    "class": "hsc",
    "subject": "higher-math-2",
@@ -4356,31 +4331,6 @@
     "ঘ": "$1$"
    },
    "answer": "খ",
-   "explanation": "",
-   "source": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
-   "id": "hsc-hm2-03-mcq-0079",
-   "class": "hsc",
-   "subject": "higher-math-2",
-   "chapter": "ch-03",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "এককের কাল্পনিক ঘনমূল দুইটির গুণফল কত?",
-   "options": {
-    "ক": "$-1$",
-    "খ": "$-\\frac{1}{2}$",
-    "গ": "$\\frac{1}{2}$",
-    "ঘ": "$1$"
-   },
-   "answer": "ঘ",
    "explanation": "",
    "source": "",
    "review": {
@@ -7105,12 +7055,12 @@
    "difficulty": "unrated",
    "difficultySource": null,
    "marks": 1,
-   "text": "$\\left| 12-5i\\right| =?$\nক. 119 খ. 7\nগ. 13 ঘ. $\\sqrt{119}$\n৩০। $\\left( i\\right) ^{7}=?$",
+   "text": "$\\left| 12-5i\\right| =?$",
    "options": {
-    "ক": "1",
-    "খ": "-1",
-    "গ": "i",
-    "ঘ": "-i"
+    "ক": "119",
+    "খ": "7",
+    "গ": "13",
+    "ঘ": "$\\sqrt{119}$"
    },
    "answer": "গ",
    "explanation": "",
@@ -7513,6 +7463,228 @@
     "ঘ": "$\\frac{\\pi}{3}$"
    },
    "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0190",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$1+2i$\n$i.$একটি জটিল সংখ্যা\nii. এর $1$বাস্তব অংশ এবং $2$কাল্পনিক অংশ\niii. এর ক্রমজোড় আকার $\\left( 1,2\\right)$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0191",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "এককের ঘনমূল\n$i. 1$\nii. $\\frac{1}{2}\\left( -1+i\\sqrt{3}\\right)$\niii. $\\frac{1}{2}\\left( -1-i\\sqrt{3}\\right)$\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0192",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিম্নের তথ্যগুলো লক্ষ কর:\ni. দুইটি জটিল সংখ্যার গুণফলের মডুলাস তাদের মডুলাসদ্বয়ের গুণফলের সমান।\nii. দুইটি জটিল সংখ্যার যোগফলের মডুলাস তাদের মডুলাসদ্বয়ের যোগফলের সমান।\niii. দুইটি জটিল সংখ্যার ভাগফলের মডুলাস তাদের মডুলাসদ্বয়ের ভাগফলের সমান।\nনিচের কোনটি সঠিক ?",
+   "options": {
+    "ক": "i ও iii",
+    "খ": "i ও ii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0193",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ধরি, $Y=3-5i$ এখানে–\ni. $Y$ একটি জটিল সংখ্যা\nii. $Y$ একটি বাস্তব সংখ্যা\niii. $Y$ এর মডুলাস ও আর্গুমেন্ট নির্ণয় করা যায়\nনিচের কোনটি সঠিক",
+   "options": {
+    "ক": "i ও iii",
+    "খ": "i ও ii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0194",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$z=a+ib$ একটি জটিল সংখ্যা এবং $z^{2}=i$ হলে –\ni. $a^{2}-b^{2}=0$ এবং $2ab=1$\nii. $a=\\frac{1}{\\sqrt{2}}$ অথবা $b=\\frac{1}{\\sqrt{2}}$\niii. $z=\\frac{1+i}{\\sqrt{2}}$ এবং $\\frac{-1-i}{\\sqrt{2}}$\nনিচের কোনটি সঠিক",
+   "options": {
+    "ক": "i ও iii",
+    "খ": "i ও ii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0195",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$-1+i\\sqrt{3}$ এর আর্গুমেন্ট কত ?",
+   "options": {
+    "ক": "$\\frac{\\pi}{3}$",
+    "খ": "$\\frac{3\\pi}{4}$",
+    "গ": "$\\frac{2\\pi}{3}$",
+    "ঘ": "$\\frac{\\pi}{6}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-cq-0059",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "z = x + iy, z$_{1}$ = a + ib এবং z$_{2}$ =c +id তিনটি জটিল সংখ্যা",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-hm2-03-cq-0059-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "– i এর বর্গমূল নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-03-cq-0059-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "দেখাও যে, z$_{1}$z$_{2}$ = z হলে, $\\bar{z}_{1}.\\bar{z}_{2}=\\bar{z}$",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-hm2-03-cq-0059-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "3$\\left| z-1\\right| \\;=\\;2\\;\\left| z-2\\right|$দ্বারা নির্দেশিত সঞ্চারপথ নির্ণয় কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-hm2-03-mcq-0196",
+   "class": "hsc",
+   "subject": "higher-math-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$\\left( i\\right) ^{7}=?$",
+   "options": {
+    "ক": "1",
+    "খ": "-1",
+    "গ": "i",
+    "ঘ": "-i"
+   },
+   "answer": "ঘ",
    "explanation": "",
    "source": "",
    "review": {

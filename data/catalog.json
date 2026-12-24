@@ -1017,6 +1017,30 @@
             {"id": "ch-11", "name": "জিনতত্ত্ব ও বিবর্তন", "file": "data/questions/hsc/biology-2/ch-11.json"},
             {"id": "ch-12", "name": "প্রাণীর আচরণ", "file": "data/questions/hsc/biology-2/ch-12.json"}
           ]
+        },
+        {
+          "id": "english-2",
+          "name": "English 2nd Paper",
+          "pattern": "data/patterns/hsc-english-2.json",
+          "questionTypes": {"articles": "Gap Filling: Articles", "prepositions": "Gap Filling: Prepositions", "phrases": "Gap Filling: Clues (Phrases)", "completing": "Completing Sentences", "right-form": "Right Form of Verbs", "changing": "Changing Sentences", "narration": "Narrative Style", "pronoun": "Pronoun Reference", "modifiers": "Use of Modifiers", "connectors": "Sentence Connectors", "synonym-antonym": "Synonyms and Antonyms", "punctuation": "Punctuation", "letter": "Formal Letter / Email / Application", "report": "Report Writing", "paragraph": "Paragraph Writing", "composition": "Short Composition / Free Writing"},
+          "chapters": [
+            {"id": "ch-01", "name": "Gap Filling: Articles", "file": "data/questions/hsc/english-2/ch-01.json"},
+            {"id": "ch-02", "name": "Gap Filling: Prepositions", "file": "data/questions/hsc/english-2/ch-02.json"},
+            {"id": "ch-03", "name": "Gap Filling: Clues (Phrases)", "file": "data/questions/hsc/english-2/ch-03.json"},
+            {"id": "ch-04", "name": "Completing Sentences", "file": "data/questions/hsc/english-2/ch-04.json"},
+            {"id": "ch-05", "name": "Right Form of Verbs", "file": "data/questions/hsc/english-2/ch-05.json"},
+            {"id": "ch-06", "name": "Changing Sentences", "file": "data/questions/hsc/english-2/ch-06.json"},
+            {"id": "ch-07", "name": "Narrative Style", "file": "data/questions/hsc/english-2/ch-07.json"},
+            {"id": "ch-08", "name": "Pronoun Reference", "file": "data/questions/hsc/english-2/ch-08.json"},
+            {"id": "ch-09", "name": "Use of Modifiers", "file": "data/questions/hsc/english-2/ch-09.json"},
+            {"id": "ch-10", "name": "Sentence Connectors", "file": "data/questions/hsc/english-2/ch-10.json"},
+            {"id": "ch-11", "name": "Synonyms and Antonyms", "file": "data/questions/hsc/english-2/ch-11.json"},
+            {"id": "ch-12", "name": "Punctuation", "file": "data/questions/hsc/english-2/ch-12.json"},
+            {"id": "ch-13", "name": "Formal Letter / Email / Application", "file": "data/questions/hsc/english-2/ch-13.json"},
+            {"id": "ch-14", "name": "Report Writing", "file": "data/questions/hsc/english-2/ch-14.json"},
+            {"id": "ch-15", "name": "Paragraph Writing", "file": "data/questions/hsc/english-2/ch-15.json"},
+            {"id": "ch-16", "name": "Short Composition / Free Writing", "file": "data/questions/hsc/english-2/ch-16.json"}
+          ]
         }
       ]
     }

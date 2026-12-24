@@ -18,8 +18,27 @@
   P.tableHTML = (t) => `<table class="q-table"><thead><tr>${(t.head || []).map((h) => `<th>${P.math(h)}</th>`).join('')}</tr></thead><tbody>${(t.rows || []).map((r) => `<tr>${r.map((c) => `<td>${P.math(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
   P.answerTablesHTML = (o) => (o.answerTables || []).map(P.tableHTML).join(''); // shown only with answers
   P.imgHTML = (list) => (list || []).map((src) => `<img class="q-img" src="${P.esc(P.base + src)}" alt="${P.T('চিত্র', 'figure')}">`).join('');
+  // HSC English 2nd: line 1 is the instruction (bold); lines with " | " are the word box; the rest is plain text
+  P.isEn2 = (o) => !!o && o.class === 'hsc' && o.subject === 'english-2';
+  P.en2HTML = (o) => {
+    const lines = String(o.text || '').split('\n');
+    let out = `<div class="q-head-line">${P.math(lines.shift())}</div>`;
+    let rows = [];
+    const flush = () => {
+      if (!rows.length) return;
+      const n = Math.max(...rows.map((r) => r.length));
+      out += `<table class="q-table en-box"><tbody>${rows.map((r) => `<tr>${Array.from({ length: n }, (_, i) => `<td>${P.math(r[i] || '')}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+      rows = [];
+    };
+    lines.forEach((l) => {
+      if (l.includes(' | ')) rows.push(l.split(' | ').map((c) => c.trim()));
+      else { flush(); out += `<div class="q-body-line">${P.math(l)}</div>`; }
+    });
+    flush();
+    return out + P.imgHTML(o.images);
+  };
   // block of text + tables + images
-  P.blockHTML = (o) => (o ? `<div>${P.math(o.text)}</div>${(o.tables || []).map(P.tableHTML).join('')}${P.imgHTML(o.images)}` : '');
+  P.blockHTML = (o) => (P.isEn2(o) ? P.en2HTML(o) : o ? `<div>${P.math(o.text)}</div>${(o.tables || []).map(P.tableHTML).join('')}${P.imgHTML(o.images)}` : '');
   P.reviewBadge = (q) => (q.review && q.review.status === 'needs-review' ? `<span class="badge review" title="${P.esc(q.review.note || '')}">${P.T('যাচাই দরকার', 'Needs review')}</span>` : '');
   P.optionKeys = (q) => Object.keys(q.options || {});
 

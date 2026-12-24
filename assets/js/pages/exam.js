@@ -60,6 +60,7 @@
 
   function renderRichBlock(o) {
     if (!o) return '';
+    if (P.isEn2(o)) return P.en2HTML(o);
     const tbls = (o.tables || []).map(P.tableHTML).join('');
     let body = fmtQText(o.text);
     // For Unseen Passage (Q5/Q6/Q7): place the info-transfer table RIGHT UNDER Q5 (before Q6), not below Q7!

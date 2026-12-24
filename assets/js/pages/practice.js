@@ -98,8 +98,9 @@
     if (P.isEn2(o)) return P.en2HTML(o);
     const tbls = (o.tables || []).map(P.tableHTML).join('');
     let raw = String(o.text || '');
-    // Strip trailing inline marks like "1 × 7 = 7", "2 × 5 = 10", "1 x 5 = 5" in Practice
+    // Strip trailing inline marks like "1 × 7 = 7", "2 × 5 = 10", or standalone "৫"/"১০"/"২০" in Practice
     raw = raw.replace(/\s+\d+\s*[×x✕]\s*\d+\s*=\s*\d+\s*(?=\n|$)/g, '');
+    raw = raw.replace(/([।?!:])\s*(?:৫|১০|২০|০৫)(?=\s*(?:\n|$|অথবা))/g, '$1');
     const lines = raw.split('\n').map((l) => l.trim());
     let out = '';
     let passageBuf = [];
@@ -171,6 +172,17 @@
           }
         }
         out += `<div class="q-sub-line">${P.math(mNum[1] + ' ' + mNum[2])}</div>`;
+        i++; continue;
+      }
+      // Bengali "অথবা," divider for HSC/SSC alternative questions
+      if (/^অথবা\s*[,।:]?$/.test(t)) {
+        out += `<div class="bn-or-div"><span>অথবা</span></div>`;
+        i++; continue;
+      }
+      // Bengali (ক)/(খ)/(গ)/(ঘ) section prompt line
+      const mBn = t.match(/^(\([ক-ঘ]\))\s*(.+)$/);
+      if (mBn && (mBn[2].length > 18 || /লেখ|কর|নির্ণয়|নির্ণয়|আলোচনা|সংশোধন|অনুবাদ|সারাংশ|সারমর্ম|ভাবসম্প্রসারণ|প্রতিবেদন|দিনলিপি|সংলাপ|রচনা|ব্যাখ্যা|শুদ্ধ/.test(mBn[2]))) {
+        out += `<div class="bn-part-line"><span class="bn-part-tag">${P.esc(mBn[1])}</span> <span class="bn-part-text">${P.math(mBn[2])}</span></div>`;
         i++; continue;
       }
       out += `<div class="q-body-line">${P.math(t)}</div>`;

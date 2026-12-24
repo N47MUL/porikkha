@@ -584,3 +584,12 @@ table.t th{background:var(--accent-soft);font-weight:700}
 
 /* figures stay small on every screen */
 .q-img{max-width:min(100%,340px);max-height:180px;width:auto}
+
+/* Clean HSC/SSC Bangla 2nd (ক)/(খ) & অথবা divider styling */
+.bn-part-line { display: flex; align-items: baseline; gap: 8px; margin-top: 8px; line-height: 1.7; }
+.bn-part-line:first-child { margin-top: 0; }
+.bn-part-tag { display: inline-block; flex-shrink: 0; font-weight: 800; color: #0b5598; background: #e8f3ff; border: 1px solid #bfdcf8; border-radius: 6px; padding: 0 7px; font-size: .9rem; }
+.bn-part-text { font-weight: 600; color: #1a2433; }
+.bn-or-div { display: flex; align-items: center; gap: 10px; margin: 12px 0; color: #64748b; font-weight: 700; font-size: .85rem; }
+.bn-or-div::before, .bn-or-div::after { content: ''; flex: 1; height: 1px; background: #e2e8f0; }
+.bn-or-div span { background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 999px; padding: 1px 12px; color: #475569; }

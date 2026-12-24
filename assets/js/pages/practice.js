@@ -133,7 +133,9 @@
       // Numbered section heading
       if (isHead(t)) {
         flushPassage();
-        out += `<div class="q-head-line">${P.math(t)}</div>`;
+        const [head, rest] = P.splitHead(t);
+        if (head) out += `<div class="q-head-line">${P.math(head)}</div>`;
+        if (rest) out += `<div class="q-body-line">${P.math(rest)}</div>`;
         // For unseen-p Q5, place table immediately under Q5
         if (tbls && o.type === 'unseen-p' && /^5\.\s/.test(t)) {
           out += `<div class="q-inline-tbl">${tbls}</div>`;
@@ -145,7 +147,7 @@
         i++; continue;
       }
       // Sub-MCQ card: (i) stem (optional space) followed by (a)..(d) across 1–4 lines (even without spaces before (b)/(d))
-      if (/^\((?:i|ii|iii|iv|v|vi|vii|viii)\)/i.test(t)) {
+      if (/^\((?:i|ii|iii|iv|v|vi|vii|viii)\)/i.test(t) && !/^\(h\)/i.test(lines[i - 1] || '')) {
         const mNum = t.match(/^(\((?:i|ii|iii|iv|v|vi|vii|viii)\))\s*(.*)$/i);
         const optLines = [];
         let j = i + 1;

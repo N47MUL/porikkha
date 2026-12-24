@@ -34,15 +34,17 @@
   function fmtQText(raw) {
     let html = P.math(raw || '');
     const lines = html.split('<br>');
-    return lines.map((ln) => {
+    return lines.map((ln, li) => {
       const t = ln.trim();
+      const afterH = /^\(h\)/i.test((lines[li - 1] || '').trim()); // (i) after (h) is a letter, not roman one
       if (!t) return '<div class="q-gap"></div>';
       // Bold main question prompts & numbered English/Bengali sections
       if (/^(?:Read the (?:following|above|passage)|Choose the correct|\d{1,2}\.\s+[A-Z]|Write a (?:paragraph|dialogue|short)|Answer (?:any|the following)|Rearrange the|Transform the|Use appropriate|Fill in the|Identify the|Make (?:four|five)|Complete the|Summarize the)/i.test(t)) {
-        return `<div class="q-head-line">${t}</div>`;
+        const [head, rest] = P.splitHead(t);
+        return (head ? `<div class="q-head-line">${head}</div>` : '') + (rest ? `<div class="q-body-line">${rest}</div>` : '');
       }
       // Bold roman sub-question stems (i)...(viii)
-      if (/^\((?:i|ii|iii|iv|v|vi|vii|viii)\)\s+/i.test(t)) {
+      if (!afterH && /^\((?:i|ii|iii|iv|v|vi|vii|viii)\)\s+/i.test(t)) {
         return `<div class="q-sub-line">${t}</div>`;
       }
       // Clean inline option pairs ONLY when 2+ options share the same line, e.g. "(a) next to (b) remote"

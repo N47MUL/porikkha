@@ -18,6 +18,15 @@
   P.tableHTML = (t) => `<table class="q-table"><thead><tr>${(t.head || []).map((h) => `<th>${P.math(h)}</th>`).join('')}</tr></thead><tbody>${(t.rows || []).map((r) => `<tr>${r.map((c) => `<td>${P.math(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
   P.answerTablesHTML = (o) => (o.answerTables || []).map(P.tableHTML).join(''); // shown only with answers
   P.imgHTML = (list) => (list || []).map((src) => `<img class="q-img" src="${P.esc(P.base + src)}" alt="${P.T('চিত্র', 'figure')}">`).join('');
+  // Gap-filling paragraphs start on the instruction line: only the instruction sentences are bold, not the passage
+  P.splitHead = (t) => {
+    const blank = /-{3,}|_{3,}/;
+    if (!blank.test(t)) return [t, ''];
+    const s = t.split(/(?<=[.:?])\s+/);
+    let n = 0;
+    while (n < s.length && !blank.test(s[n]) && (n === 0 || /^(?:Fill|Some|Put|Complete|Use|You|Write|Make)\b/.test(s[n]))) n++;
+    return [s.slice(0, n).join(' '), s.slice(n).join(' ')];
+  };
   // HSC English 2nd: line 1 is the instruction (bold); lines with " | " are the word box; the rest is plain text
   P.isEn2 = (o) => !!o && o.class === 'hsc' && o.subject === 'english-2';
   P.en2HTML = (o) => {

@@ -1,0 +1,5489 @@
+{
+ "chapter": "ch-05",
+ "questions": [
+  {
+   "id": "hsc-ict-05-mcq-0001",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "প্রথম প্রজন্মের ভাষা বলা হয় কোনটিকে?",
+   "options": {
+    "ক": "যান্ত্রিক ভাষা",
+    "খ": "অ্যাসেম্বলি ভাষা",
+    "গ": "উচ্চস্তরের ভাষা",
+    "ঘ": "অতি উচ্চস্তরের ভাষা"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0002",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উচ্চস্তরের ভাষাকে যান্ত্রিক ভাষায় রূপান্তরিত করাকে কী বলে?",
+   "options": {
+    "ক": "প্রসেসিং",
+    "খ": "ডিবাগিং",
+    "গ": "অনুবাদ",
+    "ঘ": "মডিউল"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0003",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোন ভাষা কোনো ধরনের রূপান্তর ছাড়া কম্পিউটার সরাসরি নির্বাহ করতে পারে?",
+   "options": {
+    "ক": "মেশিন ভাষা",
+    "খ": "অ্যাসেম্বলি ভাষা",
+    "গ": "উচ্চস্তরের ভাষা",
+    "ঘ": "মধ্যম স্তরের ভাষা"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0004",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "মেশিনের ভাষায় রূপান্তরিত প্রোগ্রামকে কী বলা হয়?",
+   "options": {
+    "ক": "অ্যাসেম্বলার",
+    "খ": "কম্পাইলার",
+    "গ": "ইন্টারপ্রিন্টার",
+    "ঘ": "অবজেক্ট প্রোগ্রাম"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0005",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "মেশিন ভাষায় অনুদিত হয় কোনটি?",
+   "options": {
+    "ক": "অপারেন্ট",
+    "খ": "লেবেল",
+    "গ": "কমেন্ট",
+    "ঘ": "অপারেশন কোড"
+   },
+   "answer": null,
+   "source": "দি.বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0006",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনটি অনুবাদক প্রোগ্রাম?",
+   "options": {
+    "ক": "অ্যাসেম্বলি ল্যাংগুয়েজ",
+    "খ": "কম্পাইলার",
+    "গ": "পাইথন",
+    "ঘ": "ফক্সপ্রো"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0007",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোন ভাষায় লিখিত প্রোগ্রাম কম্পিউটার সরাসরি বুঝতে পারে?",
+   "options": {
+    "ক": "মেশিন ভাষা",
+    "খ": "হাই লেভেল ভাষা",
+    "গ": "4GL",
+    "ঘ": "চতুর্থ প্রজন্মের ভাষা"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0008",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনটি স্বাভাবিক ভাষা?",
+   "options": {
+    "ক": "4GL",
+    "খ": "5GL",
+    "গ": "মেশিনভাষা",
+    "ঘ": "অ্যাসিম্বলী ভাষা"
+   },
+   "answer": null,
+   "source": "য.বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0009",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোন অনুবাদক দিয়ে সম্পূর্ণ প্রোগ্রামটি একসাথে অনুবাদ করা সম্ভব?",
+   "options": {
+    "ক": "অ্যাসেম্বলার",
+    "খ": "কম্পাইলার",
+    "গ": "ইন্টারপ্রিটার",
+    "ঘ": "মেশিন ভাষা"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0010",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোন ভাষা দিয়ে কম্পিউটারের মেমোরি−অ্যাড্রেসের সঙ্গে সরাসরি সংযোগ সাধন সম্ভব?",
+   "options": {
+    "ক": "মেশিন ভাষা",
+    "খ": "হাই লেভেল ভাষা",
+    "গ": "অ্যাসেম্বলি ভাষা",
+    "ঘ": "চতুর্থ প্রজন্মের ভাষা"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0011",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনটি উচ্চস্তরের ভাষা?",
+   "options": {
+    "ক": "অ্যাডা",
+    "খ": "অ্যাসেম্বলি ল্যাংগুয়েজ",
+    "গ": "পাইথন",
+    "ঘ": "মেশিন ল্যাংগুয়েজ"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0012",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যান্ত্রিক ভাষাকে কোন স্তরের ভাষা বলা হয়?",
+   "options": {
+    "ক": "উচ্চস্তরের",
+    "খ": "মধ্যস্তরের",
+    "গ": "নিম্নস্তরের",
+    "ঘ": "অতি উচ্চস্তরের"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0013",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "অ্যাসেম্বলি ভাষা অনুবাদ করে—",
+   "options": {
+    "ক": "কম্পাইলার",
+    "খ": "ইন্টারপ্রেটার",
+    "গ": "অ্যাসেম্বলার",
+    "ঘ": "ভিডিও"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0014",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "মানুষের ভাষার সাথে কোন ভাষার মিল আছে?",
+   "options": {
+    "ক": "উচ্চস্তরের",
+    "খ": "নিম্নস্তরের",
+    "গ": "যান্ত্রিক",
+    "ঘ": "অ্যাসেম্বলি"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0015",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "মেশিন ভাষার সুবিধা কোনটি?",
+   "options": {
+    "ক": "প্রোগ্রাম সহজে লেখা যায়",
+    "খ": "সবধরনের মেশিনে ব্যবহার উপযোগী",
+    "গ": "প্রোগ্রাম সরাসরি ও দ্রুত কার্যকরি হয়",
+    "ঘ": "প্রোগ্রামের ভুল সহজে শনাক্ত করা যায়"
+   },
+   "answer": null,
+   "source": "ঢা. বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0016",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোন ভাষায় লিখিত প্রোগ্রাম কম্পিউটার সরাসরি বুঝতে পারে?",
+   "options": {
+    "ক": " মেশিন ভাষা",
+    "খ": "উচ্চস্তরের ভাষা",
+    "গ": "অ্যাসেম্বলি ভাষা",
+    "ঘ": "চতুর্থ প্রজন্মের ভাষা"
+   },
+   "answer": null,
+   "source": "ঢা. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0017",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি অনুবাদক প্রোগ্রাম?",
+   "options": {
+    "ক": "ইন্টারপ্রেটার",
+    "খ": "সি++",
+    "গ": "পাইথন",
+    "ঘ": "প্যাসকেল"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0018",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উৎস প্রোগ্রামকে একত্রে বস্তু প্রোগ্রামে রূপান্তর করে কোনটি?",
+   "options": {
+    "ক": "কম্পাইলার",
+    "খ": "ইন্টারপ্রেটার",
+    "গ": "লিংকার",
+    "ঘ": "অ্যাসেম্বলার"
+   },
+   "answer": null,
+   "source": "দি.বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0019",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "অনুবাদক সফটওয়্যার কয় ধরনের?",
+   "options": {
+    "ক": "২",
+    "খ": "৩",
+    "গ": "৪",
+    "ঘ": "৫"
+   },
+   "answer": null,
+   "source": "চ. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0020",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "প্রোগ্রামিং ভাষার সর্বনিম্নস্তর কোনটি?",
+   "options": {
+    "ক": "মেশিন",
+    "খ": "অ্যাসেম্বলি",
+    "গ": "হাই লেভেল",
+    "ঘ": "ভেরি হাই লেভেল"
+   },
+   "answer": null,
+   "source": "য. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0021",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ইন্টারপ্রেটার প্রোগ্রামকে−",
+   "options": {
+    "ক": "এক লাইন এক লাইন করে অনুবাদ করে",
+    "খ": "একসাথে পুরো প্রোগ্রাম অনুবাদ করে",
+    "গ": "একসাথে পঁাচ লাইন করে অনুবাদ করে",
+    "ঘ": "অর্ধেক অর্ধেক লাইন অনুবাদ করে"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0022",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "4GL বলতে বুঝায়−",
+   "options": {
+    "ক": "অতি উচ্চস্তরের ভাষা",
+    "খ": "উচ্চস্তরের ভাষা",
+    "গ": "মধ্যম স্তরের ভাষা",
+    "ঘ": "নিম্নস্তরের ভাষা"
+   },
+   "answer": null,
+   "source": "কু. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0023",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনটি চতুর্থ প্রজন্মের ভাষা?",
+   "options": {
+    "ক": "BASIC",
+    "খ": "PASCAL",
+    "গ": "INTELLECT",
+    "ঘ": "CSL"
+   },
+   "answer": null,
+   "source": "দি.বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0024",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কৃত্রিম বুদ্ধিমত্তায় ব্যবহৃত হয় কোনটি?",
+   "options": {
+    "ক": "PYTHON",
+    "খ": "HTML",
+    "গ": "COBOL",
+    "ঘ": "PROLOG"
+   },
+   "answer": null,
+   "source": "দি.বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0025",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি তৃতীয় প্রজন্মের ভাষা?",
+   "options": {
+    "ক": "Math-matci",
+    "খ": "Matlab",
+    "গ": "C",
+    "ঘ": "অ্যাসেম্বলি ভাষা"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0026",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি চতুর্থ প্রজন্মের ভাষা?",
+   "options": {
+    "ক": "C",
+    "খ": "FORTRAN",
+    "গ": "SQL",
+    "ঘ": "ALGOL"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0027",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "প্রোগ্রামের ত্রুটি সংশোধনের পদ্ধতিকে কি বলা হয়?",
+   "options": {
+    "ক": "Encoding",
+    "খ": "Amending",
+    "গ": "Debugging",
+    "ঘ": "Correction"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0028",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "প্রকৌশলগত সমস্যা সমাধানের ভাষা কোনটি?",
+   "options": {
+    "ক": "PYTHON",
+    "খ": "HTML",
+    "গ": "BASIC",
+    "ঘ": "FORTRAN"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0029",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "C++ কোন প্রজন্মের ভাষা?",
+   "options": {
+    "ক": "প্রথম",
+    "খ": "দ্বিতীয়",
+    "গ": "তৃতীয়",
+    "ঘ": "চতুর্থ"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0030",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "4GL বলতে কী বুঝায়?",
+   "options": {
+    "ক": "অতি উচ্চতর ভাষা",
+    "খ": "উচ্চতর ভাষা",
+    "গ": "মধ্যম স্তরের ভাষা",
+    "ঘ": "নিম্নস্তরের ভাষা"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0031",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সকল ধনাত্মক পূর্ণসংখ্যাকে কি বলা হয়?",
+   "options": {
+    "ক": "কারেক্টার",
+    "খ": "ইন্টিজার",
+    "গ": "রিয়াল",
+    "ঘ": "ডাবল"
+   },
+   "answer": null,
+   "source": "চ. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0032",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "অ্যাসেম্বলি ভাষা কোন প্রজন্মের ভাষা?",
+   "options": {
+    "ক": "১ম",
+    "খ": "২য়",
+    "গ": "৩য়",
+    "ঘ": "৪র্থ"
+   },
+   "answer": null,
+   "source": "দি. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0033",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "প্রোগ্রাম ফ্লোচার্টে প্রক্রিয়াকরণের জন্য কোন প্রতীকটি ব্যবহৃত হয়?",
+   "options": {
+    "ক": "বৃত্ত",
+    "খ": "সামান্তরিক",
+    "গ": "আয়তক্ষেত্র",
+    "ঘ": "রম্বস"
+   },
+   "answer": null,
+   "source": "ব. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0034",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "Printf ( ) এর সাহায্যে ডেটা কোথায় পাঠান হয়?",
+   "options": {
+    "ক": "ইনপুট মান ইনপুট মাধ্যমে",
+    "খ": "আউটপুট মান আউটপুট মাধ্যমে",
+    "গ": "ইনপুট মান আউটপুট মাধ্যমে",
+    "ঘ": "আউটপুট মান ইনপুট মাধ্যমে"
+   },
+   "answer": null,
+   "source": "দি. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0035",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ফ্লোচার্টে এই প্রতীকটির অর্থ হলো−",
+   "options": {
+    "ক": "প্রক্রিয়াকরণ",
+    "খ": "শুরু",
+    "গ": "সংযোগ",
+    "ঘ": "সিদ্ধান্ত"
+   },
+   "answer": null,
+   "source": "মা.বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0036",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "প্রোগ্রামে কোন ধরনের ভুলের জন্য কম্পিউটার বার্তা দেয়?",
+   "options": {
+    "ক": "সিনট্যাক্স ভুল",
+    "খ": "লজিক্যাল ভুল",
+    "গ": "ডেটা ভুল",
+    "ঘ": "যে কোনো ভুল"
+   },
+   "answer": null,
+   "source": "কু. বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0037",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সমপ্রকৃতির ডেটার সমাবেশকে কি বলা হয়?",
+   "options": {
+    "ক": "স্ট্রাকচার",
+    "খ": "ফাংশন",
+    "গ": "লিংকলিস্ট",
+    "ঘ": "অ্যারে"
+   },
+   "answer": null,
+   "source": "সি.বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0038",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "++n এর সমতুল্য মান কোনটি?",
+   "options": {
+    "ক": "n = n + 1",
+    "খ": "n = n + 2",
+    "গ": "n = n − 1",
+    "ঘ": "n = n − 2"
+   },
+   "answer": null,
+   "source": "মা.বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0039",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "প্রোগ্রামের ভুলত্রুটি খুঁজে বের করে তা সংশোধনের পদ্ধতিকে কি বলে?",
+   "options": {
+    "ক": "কোডিং",
+    "খ": "ডিকোডিং",
+    "গ": "এনকোডিং",
+    "ঘ": "ডিবাগিং"
+   },
+   "answer": null,
+   "source": "সি.বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0040",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সুডো শব্দের অর্থ কী?",
+   "options": {
+    "ক": "শৃঙ্খলা",
+    "খ": "পদ্ধতি",
+    "গ": "ত্রুটি",
+    "ঘ": "ছদ্ম"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0041",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনটি সম্পর্কযুক্ত অপারেটর?",
+   "options": {
+    "ক": " +",
+    "খ": "> =",
+    "গ": "AND",
+    "ঘ": "<<"
+   },
+   "answer": null,
+   "source": "রা. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0042",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "‘সি’ হচ্ছে ⎯",
+   "options": {
+    "ক": "অপারেটিং সিস্টেম",
+    "খ": "প্যাকেজ প্রোগ্রাম",
+    "গ": "উচ্চতর প্রোগ্রামিং ভাষা",
+    "ঘ": "নিম্নস্তর প্রোগ্রামিং ভাষা"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0043",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "C ভাষায় লেখা প্রোগ্রামকে কি কোড বলা হয়?",
+   "options": {
+    "ক": "আসকি",
+    "খ": "সোর্স",
+    "গ": "অবজেক্ট",
+    "ঘ": "ইউনি"
+   },
+   "answer": null,
+   "source": "মা.বো.২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0044",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "প্রোগ্রামের ভিত্তি কোনটি?",
+   "options": {
+    "ক": "কোডিং",
+    "খ": "ফ্লোচার্ট",
+    "গ": "ডিবাগিং",
+    "ঘ": "প্রসিডিউ"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0045",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনটি সি ভাষায় ফাংশন?",
+   "options": {
+    "ক": " int",
+    "খ": "stdio.h",
+    "গ": "prinf()",
+    "ঘ": "for"
+   },
+   "answer": null,
+   "source": "ঢা. বো.-২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0046",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সি-ভাষায় উপাত্ত গ্রহণের কমান্ড কোনটি?",
+   "options": {
+    "ক": " main()",
+    "খ": "print()",
+    "গ": "scanf()",
+    "ঘ": "getch()"
+   },
+   "answer": null,
+   "source": "ঢা. বো.-২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0047",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তিনটি পূর্ণসংখ্যা (a, b, c) কী−বোর্ডের দ্বারা ইনপুট নেয়ার জন্য ইনপুট ফাংশনের সঠিক ব্যবহার নিচের কোনটি?",
+   "options": {
+    "ক": "scanf (“%d, %d, %d”, &b, &c);",
+    "খ": "scanf (“%d, %d, %d”, &a, &b, &c);",
+    "গ": "scanf (“%d, % % %d d d”, &a, &b, &c);",
+    "ঘ": "scanf (“% d % d % d”, a, b, c);"
+   },
+   "answer": null,
+   "source": "চ. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0048",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনটি পুনরাবৃত্তিমূলক স্টেটমেন্ট? (অনুধাবন)",
+   "options": {
+    "ক": "IF − THEN",
+    "খ": "FOR − THEN",
+    "গ": "DO − LOOP",
+    "ঘ": "FOR − LOOP"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0049",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "< = কোন ধরনের অপারেটর?",
+   "options": {
+    "ক": "গাণিতিক",
+    "খ": "রিলেশনাল",
+    "গ": "লজিক্যাল",
+    "ঘ": "কম অথবা সমান"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0050",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সি ভাষায় রিলেশনাল অপারেটর কয় ধরনের?",
+   "options": {
+    "ক": "২",
+    "খ": "৩",
+    "গ": "৫",
+    "ঘ": "৬"
+   },
+   "answer": null,
+   "source": "চ.বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0051",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "‘C’ প্রোগ্রামিং ভাষাটি কোন্ সময়ে উ™ভাবিত হয়?",
+   "options": {
+    "ক": "১৯৬০ সালে",
+    "খ": "১৯৭০ সালের শেষের দিকে",
+    "গ": "১৯৬০ সালে",
+    "ঘ": "১৯৭১ সালে"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0052",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "‘C’ ভাষাটি কোন্ অপারেটিং সিস্টেম ব্যবহার করে উ™ভাবন করা হয়?",
+   "options": {
+    "ক": "Unix",
+    "খ": "Linux",
+    "গ": "Mac",
+    "ঘ": "Android"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0053",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি কী ওয়ার্ড?",
+   "options": {
+    "ক": "int",
+    "খ": "main",
+    "গ": "printf",
+    "ঘ": "include"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0054",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "‘%d’−কোন্ ধরনের উপাত্ত নিয়ে কাজ করে?",
+   "options": {
+    "ক": "দশমিক পূর্ণসংখ্যা",
+    "খ": "ক্যারেক্টার",
+    "গ": "স্ট্রিং পূর্ণসংখ্যা",
+    "ঘ": "ফ্লোটিং পয়েন্ট মান"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0055",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ফ্লোচার্ট কত প্রকার?",
+   "options": {
+    "ক": "২",
+    "খ": "৩",
+    "গ": "৪",
+    "ঘ": "৫"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0056",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "y = a² + b² একটি গাণিতিক রাশিমালা হলে C প্রোগ্রামের ভাষায় রাশিমালাটির সঠিক রূপান্তর কোনটি?",
+   "options": {
+    "ক": "y = a² + b * b",
+    "খ": "y = a² + b * 2",
+    "গ": "y = a * a + b²",
+    "ঘ": "y = a * a + b * b"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0057",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "Y = p²x + এর সমতুল্য সি এক্সপ্রেশন− \ni. Y = (pw(p.2))* x + ii. Y = (pow (2.p))* x+\niii. Y = p*p*x +\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, iiওiii"
+   },
+   "answer": null,
+   "source": "রা. বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0058",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি সঠিক চলক?",
+   "options": {
+    "ক": "-1 test",
+    "খ": "test 1",
+    "গ": "test @ 1",
+    "ঘ": "test-1"
+   },
+   "answer": null,
+   "source": "ব. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0059",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "y = a² + b² গাণিতিক রাশিমালাটিতে স্বাধীন চলক কয়টি?",
+   "options": {
+    "ক": "১টি",
+    "খ": "২টি",
+    "গ": "৩টি",
+    "ঘ": "৪টি"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0060",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "C প্রোগ্রামের ভাষায় লেখা প্রোগ্রামকে কী বলা হয়?",
+   "options": {
+    "ক": "গন্তব্য প্রোগ্রাম",
+    "খ": "উৎস প্রোগ্রাম",
+    "গ": "ইউনিকোড",
+    "ঘ": "আসকি বোড"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0061",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনটি রিলেশনাল অপারেটর −",
+   "options": {
+    "ক": "+",
+    "খ": "= =",
+    "গ": "AND",
+    "ঘ": "OR"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0062",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোন ফাংশনটি সি প্রোগ্রামের জন্য অত্যাবশ্যকীয়?",
+   "options": {
+    "ক": "printf()",
+    "খ": "main()",
+    "গ": "getch()",
+    "ঘ": "scanf()"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0063",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "getch ( ) এর জন্য প্রয়োজনীয় Header file কোনটি?",
+   "options": {
+    "ক": "stdio.h",
+    "খ": "conio.h",
+    "গ": "math.h",
+    "ঘ": "graphics.h"
+   },
+   "answer": null,
+   "source": "ব.বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0064",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "হেডার ফাইল হল- \ni. stdio.h ii. math.h\niii. printf.h\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "কু. বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0065",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সি ভাষায় নিচের কোন ফাংশন দ্বারা ডেটা ইনপুট করা হয়?",
+   "options": {
+    "ক": "printf()",
+    "খ": "abs()",
+    "গ": "float()",
+    "ঘ": "scanf()"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0066",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সি ভাষায় নিচের কোন ফাংশন দ্বারা প্রোগ্রামের ফলাফল প্রকাশ করা যায়?",
+   "options": {
+    "ক": "printf()",
+    "খ": "sqrt()",
+    "গ": "main()",
+    "ঘ": "scanf()"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0067",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "আউটপুট স্টেটমেন্ট হলো−\ni. printf ( ) ii. gets ( )\niii. puts ( )\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0068",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "C প্রোগ্রামিং ভাষায় long integer চলক মেমোরিতে কত বাইট জায়গা নেয়?",
+   "options": {
+    "ক": "২ বাইট",
+    "খ": "৪ বাইট",
+    "গ": "৮ বাইট",
+    "ঘ": "১৬ বাইট"
+   },
+   "answer": null,
+   "source": "কু. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0069",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সি ভাষায় নিচের কোন ফাংশন দ্বারা বর্গমূল নির্ণয় করা যায়?",
+   "options": {
+    "ক": "printf()",
+    "খ": "abs()",
+    "গ": "sqrt()",
+    "ঘ": "scanf()"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0070",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি অ্যারে চলক?",
+   "options": {
+    "ক": "m(5)",
+    "খ": "m[5]",
+    "গ": "m5",
+    "ঘ": "m_5"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0071",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি Two dimensonal অ্যারে চলক?",
+   "options": {
+    "ক": "m(4,5)",
+    "খ": "m(4)(5)",
+    "গ": "m[4][5]",
+    "ঘ": "m[4,5]"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0072",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সি ভাষায় কোনটি সঠিক চলক?",
+   "options": {
+    "ক": "int 5X;",
+    "খ": "int main;",
+    "গ": "int x5;",
+    "ঘ": "int x-5;"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0073",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "C ভাষায় সঠিক চলক কোনটি?",
+   "options": {
+    "ক": "st-name",
+    "খ": "$ stname",
+    "গ": "l stname",
+    "ঘ": "l st-name"
+   },
+   "answer": null,
+   "source": "ব.বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0074",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "for(i=2; i<10; i = i+2) য. বো. ২০১৭]\nprintf(“%d”,i); স্টেটমেন্টটির ফলাফল কোনটি?",
+   "options": {
+    "ক": "1,3,5,7,9",
+    "খ": "2,4,6,8,10",
+    "গ": "1,2,3,4,5,6,7,8,9",
+    "ঘ": "1,2,3,4,5,6,7,8,9,10"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0075",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "প্রোগ্রাম রান করলে b এর মান কত হবে?",
+   "options": {
+    "ক": "৩",
+    "খ": "৪",
+    "গ": "৫",
+    "ঘ": "৬"
+   },
+   "answer": null,
+   "source": "ঢা. বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0076",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ICT লেখাটি কতবার প্রদর্শিত হবে?",
+   "options": {
+    "ক": "১",
+    "খ": "২",
+    "গ": "৩",
+    "ঘ": "৫"
+   },
+   "answer": null,
+   "source": "চ.বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0077",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোন ভেরিয়েবলটি ভগ্নাংশ ডেটা ধারণ করে?",
+   "options": {
+    "ক": "রহঃ ী, ু, ং;",
+    "খ": "ভষড়ধঃ ু;",
+    "গ": "ী = ২৩৫;",
+    "ঘ": "ু=১৮৮.৭৫"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0078",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সি ভাষায় নতুন লাইন তৈরির ব্যাকস্লাস ক্যারেক্টার কোনটি",
+   "options": {
+    "ক": "\\a",
+    "খ": "\\b",
+    "গ": "\\n",
+    "ঘ": "\\r"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0079",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সি ভাষায় Switch কী?",
+   "options": {
+    "ক": "ভেরিয়েবল",
+    "খ": "ফাংশন",
+    "গ": "কী-ওয়ার্ড",
+    "ঘ": "অপারেন্ড"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0080",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সি ভাষায় প্রোগ্রাম রচনা করা হয় কোন বন্ধনীর ভিতরে?",
+   "options": {
+    "ক": "( )",
+    "খ": "{ }",
+    "গ": "< >",
+    "ঘ": "[ ]"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0081",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সি ভাষায় && কে কোন ধরনের অপারেটর বলা হয়?",
+   "options": {
+    "ক": "Arithmetic",
+    "খ": "Relation",
+    "গ": "Logical",
+    "ঘ": "Assignment"
+   },
+   "answer": null,
+   "source": "রা. বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0082",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উৎস প্রোগ্রামকে একত্রে বস্তু প্রোগ্রামে রূপান্তর করে কোনটি?",
+   "options": {
+    "ক": "কম্পাইলার",
+    "খ": "ইন্টারপ্রিটার",
+    "গ": "লিঙ্কার",
+    "ঘ": "অ্যাসেম্বলার"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0083",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "double ডেটা টাইপের জন্য ফরমেট স্পেসিফায়ার কোনটি?",
+   "options": {
+    "ক": "%d",
+    "খ": "%f",
+    "গ": "%lf",
+    "ঘ": "%s"
+   },
+   "answer": null,
+   "source": "রা. বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0084",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ইন্টিজার টাইপের ডেটার ফরমেট স্পেসিফাইয়ার কোনটি?",
+   "options": {
+    "ক": "%c",
+    "খ": "%d",
+    "গ": "%f",
+    "ঘ": "%s"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0085",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "‘সি’ ভাষায় ইন্টিজার ডেটা টাইপ কত বিটের?",
+   "options": {
+    "ক": "৮",
+    "খ": "১৬",
+    "গ": "৩২",
+    "ঘ": "৬৪"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0086",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "‘সি++’ ভাষা কোন ধরনের প্রোগ্রামিং মডেল অনুসরণ করে?",
+   "options": {
+    "ক": "স্ট্রাকচার্ড",
+    "খ": "অবজেক্ট ওরিয়েন্টেড",
+    "গ": "ভিজুয়াল",
+    "ঘ": "ইভেন্ট ড্রাইভেন"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0087",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সি প্রোগ্রামিং-এ কোন স্টেটমেন্টটি নির্বাহযোগ্য নয়?",
+   "options": {
+    "ক": "#include<stdio.h>",
+    "খ": "main()",
+    "গ": "/*its a program*/",
+    "ঘ": "printf();"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0088",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "C প্রোগ্রামের কাঠামো সিকুয়েন্স কোনটি?",
+   "options": {
+    "ক": "main ( ) → # include",
+    "খ": "# include → main ( )",
+    "গ": "main()→#include<>",
+    "ঘ": "# include < > → main ( )"
+   },
+   "answer": null,
+   "source": "ঢা. বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0089",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সি ভাষায় পূর্ণ সংখ্যার ডেটা টাইপ কোনটি?",
+   "options": {
+    "ক": "ক্যারেক্টার",
+    "খ": "ইন্টিজার",
+    "গ": "স্ট্রিং",
+    "ঘ": "ফ্লোটিং"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0090",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "& & কোন ধরনের লজিক্যাল অপারেটর-",
+   "options": {
+    "ক": "লজিক্যাল AND অপারেশন সম্পন্ন করে",
+    "খ": "লজিক্যাল OR অপারেশন সম্পন্ন করে",
+    "গ": "লজিক্যাল NOT অপারেশন সম্পন্ন করে",
+    "ঘ": "লজিক্যাল NAND অপারেশন সম্পন্ন করে"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0091",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "for (i = 1; i < 8; i+ = 2)\nprintf(“%d”; i)\nকোনটি উপরের স্টেটমেন্টের ফলাফল?",
+   "options": {
+    "ক": "১ ২ ৩ ৪ ৫ ৬ ৭",
+    "খ": "১ ৩ ৫ ৭",
+    "গ": "২ ৪ ৬ ৮",
+    "ঘ": "১ ২ ৩ ৪ ৫ ৬ ৭ ৮"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0092",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "প্রোগ্রাম রচনার জন্য প্রয়োজন- \ni. সমস্যা শনাক্তকরণ ii. প্রোগ্রাম বাগ করা\niii. প্রোগ্রাম ডিবাগিং করা\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "চ.বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0093",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "C প্রোগ্রামিং ভাষার জন্য কোন অনুবাদক প্রোগ্রাম ব্যবহৃত হয়?\ni. কম্পাইলার ii. ইন্টারপ্রেটার\niii. অ্যাসেম্বলার\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "কু. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0094",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "লাইব্রেরি ফাংশন হচ্ছে− \ni. পূর্ব থেকে তৈরিকৃত বিভিন্ন বিষয়বস্তু\nii. এক ধরনের বিশেষ স্টেটমেন্ট\niii. শুধুমাত্র গাণিতিক কার্যে ব্যবহারযোগ্য নির্দেশ\nনিচের কোনটি সঠিক ?",
+   "options": {
+    "ক": "i",
+    "খ": "i ও ii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "ঢা. বো.-২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0095",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "প্রোগ্রাম তৈরির ধাপে কোডিং হলো⎯ \ni. সমস্যার বিশ্লেষণের সাথে সম্পর্কিত\nii. প্রোগ্রামিং ভাষার সাহায্যে করা\niii. প্রোগ্রাম তৈরির পর ভুল খেঁাজা\nনিচের কোনটি সঠিক ?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও ii",
+    "ঘ": "i, ii ও ii"
+   },
+   "answer": null,
+   "source": "ঢা. বো.-২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0096",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সি ভাষার হেডার ফাইল হচ্ছে⎯ \ni. প্রোগ্রামের আবশ্যকীয় অংশ\nii. ডেটাটাইপ ধারণকারী ফাইল\niii. ফাংশনের বর্ণনা ধারণকারী ফাইল\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i",
+    "খ": "i ও iii",
+    "গ": "ii ও ii",
+    "ঘ": "i, ii ও ii"
+   },
+   "answer": null,
+   "source": "ঢা. বো.-২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0097",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সি-প্রোগ্রামের ক্ষেত্রে− \ni. প্রোগ্রাম কম্পাইলার করার জন্য Alt এবং F9 কী-দ্বয় একত্রে চাপতে হবে\nii. প্রোগ্রাম সেভ করার জন্য Alt এবং S কী-দ্বয় একত্রে চাপতে হবে\niii. প্রোগ্রাম রান করার জন্য Ctrl এবং F9 কী-দ্বয় একত্রে চাপতে হবে\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "ঢা. বো.-২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0098",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "মেশিন ভাষা− \ni. অন্যান্য ভাষা হতে দ্রুত নির্বাহ হয়\nii. যন্ত্রের ওপর নির্ভরশীল থাকে\niii. তাড়াতাড়ি প্রোগ্রাম লেখা যায়\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "চ. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0099",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "মেশিন ভাষার প্রোগ্রাম− \ni. সরাসরি ও দ্রুত কার্যকর হয়\nii. কম্পিউটার সংগঠন বর্ণনা করে\niii. লেখা সহজ ও সাধারণের ব্যবহার উপযোগী\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "চ. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0100",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "মেমোরি অ্যাড্রেস নিয়ে সরাসরি কাজ হয়− \ni. মেশিন ভাষায় ii. অ্যাসেম্বলি ভাষায়\niii. C তে\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i , ii ও iii"
+   },
+   "answer": null,
+   "source": "য. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0101",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "এই প্রতীকটির অর্থ হলো — \ni. ইনপুট\nii. আউটপুট iii. প্রক্রিয়াকরণ\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "মা.বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0102",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "‘কম্পাইলার ও ইন্টারপ্রেটার’ এর মধ্যে পার্থক্য রয়েছে −\ni. প্রোগ্রামিং অনুবাদের ক্ষেত্রে\nii. কাজের গতির ক্ষেত্রে iii. ভুল প্রদর্শনের ক্ষেত্রে\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "দি. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0103",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কন্ডিশনাল কন্ট্রোল স্টেটমেন্ট হলো−\ni. if ii. switch\niii. for\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0104",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "হেডার ফাইল হলো−\ni. stdio.h ii. math.h\niii. input.h\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0105",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "C প্রোগ্রামের ভাষায় লুপ নিয়ন্ত্রণের উপায়গুলো হচ্ছে ⎯\ni. for ii. do while\niii. array\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0106",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যে কোনো প্রোগ্রাম রচনার জন্য গুরুত্বপূর্ণ কাজ হচ্ছে ⎯\ni. সমস্যা নির্ধারণ ও বিশ্লেষণ\nii. অ্যালগরিদম ও ফ্লোচার্ট তৈরি\niii. প্রোগ্রাম কোডিং ডিবাগিং\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i",
+    "খ": "i ও ii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0107",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উচ্চস্তরের ভাষাকে মেশিনের ভাষায় পরিবর্তনের জন্য ব্যবহৃত অনুবাদক প্রোগ্রামগুলো হলো −\ni. অ্যাসেম্বলার ii. কম্পাইলার\niii. ইন্টারপ্রেটার\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0108",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো প্রোগ্রাম লেখার কাজ শেষ করার পর যে ত্রুটি থাকতে পারে⎯\ni. নির্বাহজনিত ত্রুটি ii. যুক্তিসংক্রান্ত ত্রুটি\niii. চিহ্নসংক্রান্ত ত্রুটি\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0109",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "4GL সম্পর্কিত তথ্য⎯\ni. একে RAD টুল বলা হয়\nii. এর সাহায্যে কম্পিউটারের সাথে সংযোগ স্থাপন করা যায়\niii. অপারেটিং সিস্টেম তৈরির জন্য ব্যবহৃত হয়\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i",
+    "খ": "i ও ii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0110",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "‘সি’ ভাষায় গাণিতিক অপারেটরের সাহায্যে⎯\ni. যোগ করা যায়\nii. ছোট বড় তুলনা করা যায়\niii ভাগশেষ নির্ণয় করা যায়\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0111",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "float type চলকের জন্য মেমোরিতে কত বাইট জায়গার প্রয়োজন হয়?",
+   "options": {
+    "ক": "১",
+    "খ": "২",
+    "গ": "৪",
+    "ঘ": "৮"
+   },
+   "answer": null,
+   "source": "রা. বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0112",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "অবজেক্ট ওরিয়েন্টেড ভাষা হলো−\ni. C ii. C++\niii. Java\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0113",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি দ্বি-মাত্রিক অ্যারের উদাহরণ?",
+   "options": {
+    "ক": "mark [5, 6]",
+    "খ": "mark (5, 6)",
+    "গ": "mark [5] [6]",
+    "ঘ": "mark (5) (6)"
+   },
+   "answer": null,
+   "source": "রা. বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0114",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "প্রোগ্রাম রান করলে আউটপুট মান 3 হবে যখন− \ni. b = a + +; ii. b = a − −;\niii. b + = a;\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i,iiওiii"
+   },
+   "answer": null,
+   "source": "ঢা.বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0115",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "\"Hello World!\" লেখাটি ৫বার প্রদর্শনের ক্ষেত্রে C স্টেটমেন্ট\ni. for(n = 1; n < 6; n + +) print f(\"Hello World\");\nii. n = 3; do {print f(\"Hello World!\") n + + ;} while (n < = 8);\niii. n = 5; while (n<10) {print f (\"Hello World!\"); n + +;}\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "রা. বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0116",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপকে ব্যবহৃত ডেটা টাইপ কোনটি?",
+   "options": {
+    "ক": "Primary",
+    "খ": "User defined",
+    "গ": "Derived",
+    "ঘ": "Empty"
+   },
+   "answer": null,
+   "source": "ব. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0117",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপকে আবশ্যক হেডার ফাইল কোনটি? \ni. stdio.h ii. conio.h\niii. math.h\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "ব. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0118",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "X = 100;\nXl = 5;\nX = X% 10;\nX এর মান কত?",
+   "options": {
+    "ক": "0",
+    "খ": "2",
+    "গ": "10",
+    "ঘ": "20"
+   },
+   "answer": null,
+   "source": "ব. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0119",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "X = 100;\nXl = 5;\nX = X% 10;\nউদ্দীপকে ব্যবহৃত অপারেটর হচ্ছে− \ni. Arithmetic ii. Assignment\niii. Logical\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "ব. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0120",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "জেরি সি-ভাষায় একটি প্রোগ্রাম রচনা করে যাতে দুইটি সংখ্যার যোগফল নির্ণয় করা যায়। প্রোগ্রামটি রান করার পর ২টি সংখ্যা প্রদান করলে ফলাফলে শুধু ২য় সংখ্যাটি প্রদর্শিত হয়।\nউদ্দীপকে প্রদর্শিত ভুলের কারণ কোনটি?",
+   "options": {
+    "ক": "কোডিং",
+    "খ": "ডিবাগিং",
+    "গ": "অ্যালগরিদম",
+    "ঘ": "ফ্লোচার্ট"
+   },
+   "answer": null,
+   "source": "মা.বো. ১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0121",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "জেরি সি-ভাষায় একটি প্রোগ্রাম রচনা করে যাতে দুইটি সংখ্যার যোগফল নির্ণয় করা যায়। প্রোগ্রামটি রান করার পর ২টি সংখ্যা প্রদান করলে ফলাফলে শুধু ২য় সংখ্যাটি প্রদর্শিত হয়।\nউদ্দীপকে উ™ভূত সমস্যার কারণ কোনটি?",
+   "options": {
+    "ক": " সঠিক হেডার ফাইল উল্লেখ না করা",
+    "খ": "ইনপুটে ভগ্নাংশ সংখ্যা প্রদান করা",
+    "গ": "আউটপুট ফাংশনে ভুল চলক ঘোষণা করা",
+    "ঘ": "প্রয়োজনীয় চলক ঘোষণা না করা"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0122",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "জেরি সি-ভাষায় একটি প্রোগ্রাম রচনা করে যাতে দুইটি সংখ্যার যোগফল নির্ণয় করা যায়। প্রোগ্রামটি রান করার পর ২টি সংখ্যা প্রদান করলে ফলাফলে শুধু ২য় সংখ্যাটি প্রদর্শিত হয়।\nউদ্দীপকের ন্যায় প্রোগ্রাম তৈরির ক্ষেত্রে প্রয়োজন−\ni. বিশেষ ডেটাবেজ প্রোগ্রামিং ভাষা জানা থাকা\nii. চলক ও ডেটা টাইপ সম্পর্কে ধারণা থাকা\niii. ইনপুট আউটপুট সম্পর্কে সঠিক ধারণা থাকা\nনিচের কোনটি সঠিক ?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও ii",
+    "ঘ": "i, ii ও ii"
+   },
+   "answer": null,
+   "source": "ঢা. বো.-২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0123",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "# include < stdio.h>\nmain ( )\n{\nint a = 3, b;\nb = + + a;\nprintf (“%d”, b);\n}\nপ্রোগ্রাম রান করলে printf ( ) ফাংশনে b এর মান কত হবে?",
+   "options": {
+    "ক": "৩",
+    "খ": "৪",
+    "গ": "৫",
+    "ঘ": "৬"
+   },
+   "answer": null,
+   "source": "চ. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0124",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "# include < stdio.h>\nmain ( )\n{\nint a = 3, b;\nb = + + a;\nprintf (“%d”, b);\n}\nঅতিরিক্ত লাইন না লিখে প্রোগ্রাম রান করলে Printf ( ) ফাংশনে b এর মান ৮ হবে কী পরিবর্তন করলে?",
+   "options": {
+    "ক": "b = a ++",
+    "খ": "b = a − −",
+    "গ": "b = a − 5",
+    "ঘ": "b = a + 5"
+   },
+   "answer": null,
+   "source": "চ. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0125",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "লিমার তৈরিকৃত ওয়েব পেজে একটি নতুন ছবি সংযুক্ত করল। ফলে তার পেইজটি আরও দৃষ্টিনন্দন হলো।\n‘%f’ কাজ করে– \ni. ইন্টিজার ii. ফ্লোট\niii. রিয়েল\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "য. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0126",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "লিমার তৈরিকৃত ওয়েব পেজে একটি নতুন ছবি সংযুক্ত করল। ফলে তার পেইজটি আরও দৃষ্টিনন্দন হলো।\nকোনটি কম মেমোরি ও রিসোর্স নিয়ে সহজে প্রোগ্রাম লেখা যায়?",
+   "options": {
+    "ক": "এ্যাকসেস",
+    "খ": "ওরাকল",
+    "গ": "সি",
+    "ঘ": "পাইথন"
+   },
+   "answer": null,
+   "source": "য. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0127",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "হাসান সাহেব একাউন্টিং সফটওয়্যার তৈরির সময় প্রতিটি মডিউল ছোট ছোট করে বিভক্ত করে সমাধানের ধাপ নির্ধারণ করেন। কিন্তু সফটওয়্যারটি তৈরির পর সেটি পরীক্ষা করে দেখা যায় প্রদত্ত ডেটার জন্য ফলাফল ভুল প্রদর্শিত হচ্ছে।\nউদ্দীপকে হাসান সাহেব কোন টুলসগুলোকে নির্দেশ করেছেন?\ni. প্রোগ্রাম কোডিং\nii. অ্যালগরিদম iii. ফ্লোচার্ট\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "মা. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0128",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "# include <stdio.h>\n# include <conio.h>\nvoid main ()\n{\nint. n, i. s;\nscanf (“%d”, & n);\ns = o\nfor(i=1; i<= n, i++);\ns = s + i,\nprintf (“%d”, s);\ngetch ( ) ;\n}\nপ্রোগ্রামটি রান করলে এবং কী বোর্ডে 10 টাইপ করলে কত ফলাফল পাওয়া যাবে?",
+   "options": {
+    "ক": "25",
+    "খ": "30",
+    "গ": "45",
+    "ঘ": "55"
+   },
+   "answer": null,
+   "source": "দি. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0129",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "# include <stdio.h>\n# include <conio.h>\nvoid main ()\n{\nint. n, i. s;\nscanf (“%d”, & n);\ns = o\nfor(i=1; i<= n, i++);\ns = s + i,\nprintf (“%d”, s);\ngetch ( ) ;\n}\n10 সংখ্যাটি ঠিক রেখে ফলাফল 381 পেতে লুপ স্টেটমেন্টে কী ধরনের পরিবর্তন করতে হবে?",
+   "options": {
+    "ক": "s = s*i",
+    "খ": "s = s + i*i",
+    "গ": "s = s + i*i*i",
+    "ঘ": "s = s + i * i * i * i"
+   },
+   "answer": null,
+   "source": "দি. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0130",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "#include <stdio.h >\nmain ( )\n{\nint a, s = 0;\nfor(a = 1; a < = 5; a + +)\ns = s + a;\nprint f (\"%d\", s);\n}\nপ্রোগ্রামটির আউটপুট কত?",
+   "options": {
+    "ক": "1",
+    "খ": "5",
+    "গ": "10",
+    "ঘ": "15"
+   },
+   "answer": null,
+   "source": "ব.বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0131",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "#include <stdio.h >\nmain ( )\n{\nint a, s = 0;\nfor(a = 1; a < = 5; a + +)\ns = s + a;\nprint f (\"%d\", s);\n}\n\"a\" এর মানের কোন কোন পরিবর্তনে আউটপুট 6 হবে?",
+   "options": {
+    "ক": "a = 1, a = a + 2",
+    "খ": "a = 2, a = a + 1",
+    "গ": "a = 2, a = a + 2",
+    "ঘ": "a = 0, a = a + 1"
+   },
+   "answer": null,
+   "source": "ব.বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0132",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "#include < stdio. h>\nmain ( )\n{\nint a = 3, b;\nb = 2* a;\nprintf(\"% d\", b);\n}\n. for(i = 2; i < = 10; i = i + 2) এর print f(\"%d\", i) ধারা কোনটি?",
+   "options": {
+    "ক": "1,2,3,4,5,6,7,8,9,10",
+    "খ": "2, 4, 6, 8, 10",
+    "গ": "1, 3, 5, 7, 9",
+    "ঘ": "2, 3, 4 5, 6, 7, 8, 9, 10"
+   },
+   "answer": null,
+   "source": "য.বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0133",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "#include < stdio. h>\nmain ( )\n{\nint a = 3, b;\nb = 2* a;\nprintf(\"% d\", b);\n}\nনিচের কোনটি সংরক্ষিত শব্দ নয়?",
+   "options": {
+    "ক": "break",
+    "খ": "if",
+    "গ": "else",
+    "ঘ": "function"
+   },
+   "answer": null,
+   "source": "চ.বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0134",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "# include <stdio.h>\n# include<conio.h>\nmain ()\n{\nint a, b, c;\nprint f (“Enter Value;”);\nscan f (“%d%d”, &a,&b);\nc=a + b;\nprint f (“\\nc≅%d”,c);\ngetch ();\n}\nউদ্দীপকে প্রাপ্ত আউটপুটে− \ni. c এর মান প্রদর্শন করবে\nii. যোগফল প্রদর্শন করবে\niii. a ও b এর মান প্রদর্শন করবে\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "রা. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0135",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "# include <stdio.h>\n# include<conio.h>\nmain ()\n{\nint a, b, c;\nprint f (“Enter Value;”);\nscan f (“%d%d”, &a,&b);\nc=a + b;\nprint f (“\\nc≅%d”,c);\ngetch ();\n}\nউদ্দীপকে প্রোগ্রামের আউটপুটে ভগ্নাংশ মান পেতে হলে−\ni. ডেটা টাইপ পরিবর্তন করতে হবে\nii. ফরমেট স্পেসিফায়ার পরিবর্তন করতে হবে\niii. ভগ্নাংশ মান ইনপুট দিতে হবে\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "রা. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0136",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "C ভাষায় কোন ধরনের অনুবাদক প্রোগ্রাম ব্যবহার করা হয়?\ni. Compiler ii. Interpreter\niii. Assembler\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i",
+    "খ": "ii",
+    "গ": "iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0137",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "#include<stdio.h>\nmain ()\n{\nfloat x;\nprint (“Enter the number”)\nscanf(“%d” ,&x);\n}\nপ্রোগ্রামে ডিক্লেয়ার করা float x এর x কী?",
+   "options": {
+    "ক": "ভেরিয়েবল",
+    "খ": "ধ্রুবক",
+    "গ": "স্টেটমেন্ট",
+    "ঘ": "লাইব্রেরি ওয়ার্ড"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0138",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "#include<stdio.h>\nmain ()\n{\nfloat x;\nprint (“Enter the number”)\nscanf(“%d” ,&x);\n}\nপ্রোগ্রামে ভুল লেখা %d এর পরিবর্তে যেটি ব্যবহার করা যেতে পারে⎯\ni. % f ii. % .2f\niii. % s\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0139",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সি প্রোগ্রামিং ল্যাংগুয়েজে বিভিন্ন ধরনের অপারেটর ব্যবহার করা হয়। যেমন− +, −, (), *, / প্রভৃতি ক্যারেক্টারগুলো হলো অপারেটর। তাছাড়া ANSI এর মান অনুযায়ী সি ল্যাংগুয়েজে ৩২টি কীওয়ার্ড আছে।\nনিচের কোনটি লজিক্যাল অপারেটর?",
+   "options": {
+    "ক": "< =",
+    "খ": "<< =",
+    "গ": "&&",
+    "ঘ": "<<"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0140",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সি প্রোগ্রামিং ল্যাংগুয়েজে বিভিন্ন ধরনের অপারেটর ব্যবহার করা হয়। যেমন− +, −, (), *, / প্রভৃতি ক্যারেক্টারগুলো হলো অপারেটর। তাছাড়া ANSI এর মান অনুযায়ী সি ল্যাংগুয়েজে ৩২টি কীওয়ার্ড আছে।\nসি প্রোগ্রামিং ল্যাংগুয়েজে কীওয়ার্ড হলো−\ni. auto ii. double\niii. union\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0141",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ইব্রাহিম একটি সফটওয়্যার কোম্পানিতে ইন্টারভিউ দিতে এসেছে। কোন সংখ্যা জোড় না বিজোড় তা বের করার জন্য একটি প্রোগ্রাম লিখতে বলায় সে সি−ল্যাংগুয়েজে একটি প্রোগ্রাম রচনা করল।\nসি ল্যাংগুয়েজে কী ওয়ার্ডের সংখ্যা কতটি?",
+   "options": {
+    "ক": "১৫",
+    "খ": "২২",
+    "গ": "৩৫",
+    "ঘ": "৪৭"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0142",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ইব্রাহিম একটি সফটওয়্যার কোম্পানিতে ইন্টারভিউ দিতে এসেছে। কোন সংখ্যা জোড় না বিজোড় তা বের করার জন্য একটি প্রোগ্রাম লিখতে বলায় সে সি−ল্যাংগুয়েজে একটি প্রোগ্রাম রচনা করল।\nউদ্দীপকে উল্লিখিত সি প্রোগ্রামিং ভাষায়−\ni. শুরু হয় একটি ফাংশন main ( ) এর মাধ্যমে\nii. ডেটা ইনপুট নেয়ার জন্য Read() ফাংশন ব্যবহৃত হয়\niii. প্রতিটি Statement-এর শেষে সেমিকোলন (;) দিতে হয়\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i ,ii ও iii"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0143",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সাব্বির একটি প্রোগ্রাম রচনা করল এবং প্রোগ্রামটি নির্বাহ করার পর সব ভুল একসাথে দেখালো।\nঅনুবাদক প্রোগ্রামটি হলো−",
+   "options": {
+    "ক": "ইন্টারপ্রেটার",
+    "খ": "কম্পাইলার",
+    "গ": "অ্যাসেম্বলার",
+    "ঘ": "লিংকার"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0144",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সাব্বির একটি প্রোগ্রাম রচনা করল এবং প্রোগ্রামটি নির্বাহ করার পর সব ভুল একসাথে দেখালো।\nউদ্দীপকে উল্লিখিত অনুবাদক প্রোগ্রামটির বৈশিষ্ট্য হলো−\ni. উৎস প্রোগ্রামকে বস্তু প্রোগ্রামে অনুবাদ করে\nii. সম্পূর্ণ প্রোগ্রামটিকে একসাথে পড়ে এবং একসাথে অনুবাদ করে\niii. প্রোগ্রামে কোন ভুল থাকলে তা জানিয়ে দেয়\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i ,ii ও iii"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0145",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ইকবাল একটি প্রোগ্রাম রচনা করার জন্য প্রথমে প্রোগ্রামটির অ্যালগরিদম তৈরি করে এর আলোকে কোড লিখল।\nঅ্যালগরিদম হলো−",
+   "options": {
+    "ক": "চিত্রের সাহায্যে সমস্যা সমাধান করার পদ্ধতি",
+    "খ": "ডিবাগিং",
+    "গ": "সুডোকোড",
+    "ঘ": "ধাপে ধাপে সমস্যা সমাধান করার পদ্ধতি"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0146",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ইকবাল একটি প্রোগ্রাম রচনা করার জন্য প্রথমে প্রোগ্রামটির অ্যালগরিদম তৈরি করে এর আলোকে কোড লিখল।\nউদ্দীপকে উল্লিখিত অ্যালগরিদমের বৈশিষ্ট্য হলো−\ni. সহজে প্রোগ্রামের উদ্দেশ্য বুঝতে সহায়তা করে\nii. প্রোগ্রামের ভুল নির্ণয়ে সহায়তা করে\niii. প্রোগ্রাম পরিবর্তন ও পরিবর্ধনে সহায়তা করে\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i ,ii ও iii"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0147",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "#রহপষঁফব <ঝঃফরড়.য>\n# রহপষঁফব<পড়হরড়.য>\nসধরহ(){\nরহঃ ী, ু, ং;\nঢ়ৎরহঃভ(\"ঊহঃবৎ ঠধষঁব :চ্);\nংপধহভ(ু%ফ%ফচ্, ্ী, ্ু);\nং = ী+ু;\nঢ়ৎরহঃভ(\"\\হং =%ফ\", ং);\nমবঃপয();\n}\nউদ্দীপকে লিখিত প্রথম হেডার ফাইলটির সঠিক রূপ কোনটি−",
+   "options": {
+    "ক": "<Stdio.h>",
+    "খ": "<STDIO.H>",
+    "গ": "<STDio.H>",
+    "ঘ": "<stdio.h>"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0148",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "#রহপষঁফব <ঝঃফরড়.য>\n# রহপষঁফব<পড়হরড়.য>\nসধরহ(){\nরহঃ ী, ু, ং;\nঢ়ৎরহঃভ(\"ঊহঃবৎ ঠধষঁব :চ্);\nংপধহভ(ু%ফ%ফচ্, ্ী, ্ু);\nং = ী+ু;\nঢ়ৎরহঃভ(\"\\হং =%ফ\", ং);\nমবঃপয();\n}\nউদ্দীপকে উল্লিখিত printf() এবং scanf() ফাংশনদ্বয়ের কাজ হলো−\ni. আউটপুট দেখানো ii. ইনপুট নেয়া\niii. পর্দায় প্রদর্শন করা এবং প্রিন্ট করা\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i ,ii ও iii"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0149",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "for(c =2; c<=10; c=c+2)\n{printf(\"ICT\");\nif (c= = 6)\nbreak;}\nICT লেখাটি কতবার প্রদর্শিত হবে?",
+   "options": {
+    "ক": "১",
+    "খ": "২",
+    "গ": "৩",
+    "ঘ": "৫"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0150",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "for(c =2; c<=10; c=c+2)\n{printf(\"ICT\");\nif (c= = 6)\nbreak;}\nif শর্তটি বাদ দিলে ICT লেখাটি কতবার প্রদর্শিত হবে?",
+   "options": {
+    "ক": "১",
+    "খ": "২",
+    "গ": "৩",
+    "ঘ": "৫"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0151",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "#include <stdio.h>\nmain ( )\n{\nint m\nprint f(\"Enter your marks\");\nScan f(\"%d\", & m);\nprint f(\"%d.\", & m);\n}\nউদ্দীপকে m এর জন্য কত বাইট জায়গা প্রয়োজন?",
+   "options": {
+    "ক": "১",
+    "খ": "২",
+    "গ": "৪",
+    "ঘ": "৮"
+   },
+   "answer": null,
+   "source": "য.বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-mcq-0152",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "#include <stdio.h>\nmain ( )\n{\nint m\nprint f(\"Enter your marks\");\nScan f(\"%d\", & m);\nprint f(\"%d.\", & m);\n}\nউদ্দীপকের কোন স্টেটমেন্টটি ভুল?",
+   "options": {
+    "ক": "int m",
+    "খ": "print f(\"Enter your marks\");",
+    "গ": "Scan f(\"%d\", &m);",
+    "ঘ": "print f(\"%d.\",&m);"
+   },
+   "answer": null,
+   "source": "য.বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-cq-0001",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিচের চিত্র দুটি লক্ষ্য কর এবং প্রশ্নগুলোর উত্তর দাও।\nতন্মনা কম্পিউটারে C প্রোগ্রাম ব্যবহার করে চিত্র-২ এ অংকিত বিষয়টির ক্ষেত্রফল নির্ণয় করল। ঐশী চিত্র-১ এর ক্ষেত্রফল ধাপে ধাপে ও চিত্রের সাহায্যে নির্ণয়ের ব্যবস্থা করল।",
+    "images": [
+     "data/media/hsc-ict/all-rId276.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-05-cq-0001-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "প্রোগ্রাম কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0001-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "অনুবাদক প্রোগ্রাম হিসেবে কম্পাইলার বেশি উপযোগী−ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0001-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে ঐশী চিত্র-১ এর ক্ষেত্রফল নির্ণয়ের ফ্লোচর্ট অংকন কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0001-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "অন্মনার  চিত্রটির ক্ষেত্রফল নির্ণয়ের প্রোগ্রাম লিখ। ব্যাসার্ধ ও এর ক্ষেত্রে ফলাফলের সত্যতা যাচই কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "কু. বো-২০১৬",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-cq-0002",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিচের উদ্দীপকটি পর্যবেক্ষণ কর এবং প্রশ্নগুলোর উত্তর দাও।\nধাপ−১ : প্রোগ্রাম শুরু।\nধাপ−২ : সংখ্যা দুটি পড়।\nধাপ−৩ : দুইটি সংখ্যা যোগ করে প্রথম সংখ্যার সাথে গুণ কর।\nধাপ−৪ : ফলাফল ছাপাও।\nধাপ−৫ : প্রোগ্রাম শেষ।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-05-cq-0002-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "কম্পাইলার কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0002-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "আউটপুট ফাংশন বলতে কী বুঝায়?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0002-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের সমস্যাটির প্রবাহচিত্র ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0002-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে উল্লিখিত প্রক্রিয়াটি প্রোগ্রাম তৈরির ধাপের সাথে কীভাবে সম্পর্কিত বিশ্লেষণ কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "ব. বো. ২০১৬",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-cq-0003",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "35°C তাপমাত্রাকে = − সূত্র ব্যবহার করে সেলসিয়াস স্কেল থেকে কেলভিন স্কেলে নির্ণয় করার জন্য C ভাষায় একটি প্রোগ্রাম লেখা হল। কিন্তু প্রোগ্রামটি Run করার পর Error দেখাচ্ছে।\n#include < stdio.h >\nmain ( )\n{float c, k;\nprintf (\"Enter temperature in Celcius\" : \");\nSeanf(\"%k,\" & c)\nK = C = + 273\nPrintf(\"The temarature in Kelvin is:%3k,\"K);\n}",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-05-cq-0003-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "পঞ্চম প্রজন্ম (Fifth Generation) ভাষা কোনটি?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0003-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "“অ্যারে ও চলক এক নয়”− ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0003-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের প্রোগ্রামটির জন্য এলগরিদমটি লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0003-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের প্রোগ্রামটি সঠিকভাবে Run করতে হলে যে প্রোগ্রামটির প্রয়োজন হবে তা লিখ।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "মা.বো. ২০১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-cq-0004",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "জাকির সাহেবের তিন ছেলে ডিজিটাল মেলায় যাওয়ার জন্য বায়না ধরল এবং টাকা চাইল। জাকির সাহেব ১ম ছেলেকে X টাকা, ২য় ছেলেকে Y টাকা এবং ৩য় ছেলেকে Z টাকা দিলেন।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-05-cq-0004-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "C ভাষায় কী ওয়ার্ড কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0004-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "“লো- লেভেল ল্যাংগুয়েজের দূর্বলতাই হাই- লেভেল ল্যাংগুয়েজের উৎপত্তির কারণ” ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0004-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "জাকির সাহেবের ছেলেদের প্রাপ্ত টাকার গড় C ভাষায় নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0004-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের সমস্যা সহজে বুঝার প্রক্রিয়ার স্বপক্ষে তোমার মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "দি.বো. ২০১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-cq-0005",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "বাংলাদেশ ও নিউজিল্যান্ড ক্রিকেট খেলায় টসে জিতে বাংলাদেশ প্রথম ব্যাট করে। বাংলাদেশের ব্যাটিং-এর পর দেখা গেল সাবেরের রান সংখ্যা a, মনিরের রান সংখ্যা b এবং মিজানের রান c। সকলেই আশা করে বাংলাদেশ জিতবে।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-05-cq-0005-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "কম্পাইলার কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0005-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "integer এর পরিবর্তে কখন long integer ব্যবহার করতে হয়−বুঝিয়ে লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0005-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের আলোকে সাবের, মনির ও মিজান এই তিন জনের গড় রান বের করার ফ্লোচার্টটি লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0005-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের ৩ জন খেলোয়াড়ের মধ্যে সব থেকে বেশি রান কে করেছিল, তার সি-প্রোগ্রামটি লিখ।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "চ.বো. ২০১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-cq-0006",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিচের উদ্দীপকটি পর্যবেক্ষণ কর এবং প্রশ্নগুলোর উত্তর দাও।\n# include < stdio.h>\nmain ( )\n{\nint k, n, sum = 0,\nprintf (“Input the last term of the series;\\n”);\nscanf(“%d”, & n);\nk = 3;\ntanvir : sum = sum + k;\nk = k + 3;\nif (k < = n) goto tanvir;\nprintf(“The required sum is; % d”, sum);\n}",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-05-cq-0006-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "অনুবাদক প্রোগ্রাম কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0006-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "scanf(“%d”, & n) স্টেমেন্টটি ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0006-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে উল্লেখিত প্রোগামটির প্রবাহচিত্র অঙ্কন কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0006-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "“প্রোগ্রামটিতে if স্টেটমেন্ট এর পরিবর্তে do-while স্টেটমেন্ট ব্যবহার করা যায়”– বাস্তবায়নপূর্বক উক্তিটির সত্যতা যাচাই কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "রা. বো. ২০১৬",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-cq-0007",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "ইসতিয়াক আহমেদ C ভাষা ব্যবহার করে তিনটি সংখ্যা যোগ করার একটি প্রোগ্রাম তৈরি করার চিন্তা করে। সে কয়েকবার চেষ্টা করে সফল না হয়ে বড় ভাই সফটওয়্যার ইঞ্জিনিয়ারের শরণাপন্ন হলে তিনি উক্ত প্রোগ্রাম করার প্রয়োজনীয় কোডগুলো ব্যবহার করে বিস্তারিত বুঝিয়ে বললেন। ফলে সে খুব সহজেই প্রোগ্রাম তৈরি করতে সক্ষম হলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-05-cq-0007-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "4GL কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0007-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "০ ও ১ দিয়ে লেখা ভাষা ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0007-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে বর্ণিত ভাষায় সমস্যা সমাধানের প্রোগ্রাম লেখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0007-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের যোগফল সহজে উপস্থাপন পদ্ধতির স্বপক্ষে যুক্তি দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "য. বো. ২০১৬",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-cq-0008",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "১২-৮-২০১৬ তারিখে আইসিটি শিক্ষক ক্লাসে বর্তমানে আমরা কম্পিউটারের সাহায্যে সাধারণ সমস্যা সমাধানের জন্য যে প্রজন্মের প্রোগ্রামিং ভাষা ব্যবহার করি তা কম্পিউটারকে বোঝানোর প্রোগ্রাম সম্পর্কে আলোচনা করছিলেন এবং বলেছিলেন আগামী ক্লাসে কতগুলো সিরিজের সংখ্যার যোগফল সি প্রোগ্রামিং ভাষার সাহায্যে বের করার প্রোগ্রাম শিখাবেন। তাই তিনি পরবর্তী ক্লাসে এসে ব্লাকবোর্ডে 221 + 223 + 225 + ......+ N সিরিজ লিখে আলোচনা শুরু করলেন",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-05-cq-0008-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "অ্যারে কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0008-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "চলক তৈরির ক্ষেত্রে কিছু বিধিবদ্ধ নিয়ম কানুন রয়েছে− ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0008-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের উল্লিখিত সিরিজের যোগফল নির্ণয়ের প্রোগ্রাম সি ভাষার সাহায্যে তৈরি কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0008-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে উল্লিখিত তারিখে আইসিটি শিক্ষকের আলোচ্য প্রোগ্রামের মধ্যে কোনটিকে তুমি বেশি উপযোগী মনে কর− বিশ্লেষণপূর্বক তোমার মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "ঢা.বো. ২০১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-cq-0009",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "ধারাটি দেখ এব নিচের প্রশ্নগুলোর উত্তর দাও:\n10, 20, 30 ....................10",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-05-cq-0009-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "প্রোগ্রাম কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0009-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "Print f(\"%d, %x\", &a, &b.); স্টেটমেন্টটি ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0009-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের ধারাটি তৈরির প্রোগ্রামের প্রবাহ চিত্র অঁাক এবং বর্ণনা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0009-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "if-goto ব্যবহার করে উদ্দীপকের মত আউটপুট পাওয়ার জন্য সি ভাষায় প্রোগ্রাম লেখ।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "রা. বো. ২০১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-cq-0010",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "মায়ের বয়স পুত্রের বয়সের তিনগুণ। পিতার বয়স মায়ের বয়স অপেক্ষা 5 বছর বেশি। পুত্রের বয়স x বছল।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-05-cq-0010-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ডেটা এনক্রিপশন কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0010-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ডাইনামিক ওয়েবপেজে ডেটাবেজ ব্যবহৃত হয় কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0010-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "মায়ের ও পিতার বয়স নির্ণয় করার অ্যালগরিদম লেখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0010-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "তাদের তিনজনের বয়স একত্রে কত তা নির্ণয়ের জন্য সি ভাষায় প্রোগ্রাম লেখ।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "রা. বো. ২০১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-cq-0011",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "2²+ 4²+6² +..............+80²",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-05-cq-0011-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "অনুবাদক প্রোগ্রাম কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0011-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "‘চলকের নামকরণের সময় কিছু নিয়ম মেনে চলতে হয়’। – ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0011-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে ব্যবহৃত সিরিজটির ফ্লোচার্ট আঁক।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0011-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে ব্যবহৃত সিরিজটির For ও do while লুপের মাধ্যমে সি ভাষায় প্রোগ্রাম দুটির মধ্যে তুলনা কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "কু.বো. ২০১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-cq-0012",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "রহিম ও করিম প্রোগ্রামার। দুজনের প্রোগ্রাম তৈরির পদ্ধতি দুধরনের। রহিমের প্রোগ্রাম ভুল সংশোধন করে সম্পূর্ণ প্রোগ্রাম পড়ার পর আর করিমের প্রোগ্রাম ভুল সংশোধন করে প্রতিটি লাইন পৃথকভাবে। অপরদিকে কাব্য প্রোগ্রাম লেখার জন্য ইংরেজী শব্দ ব্যবহার করে।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-05-cq-0012-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "প্রোগ্রামের ভাষা কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0012-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "‘শব্দ ছাড়াই শুধুমাত্র সংখ্যার মাধ্যমে ভাষা প্রকাশ সম্ভব’– ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0012-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে কাব্যের প্রোগ্রাম লেখার ভাষা কোন ধরনের? ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0012-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে রহিম ও করিমের প্রোগ্রাম নির্বাহের ক্ষেত্রে কোনটি দ্রুতগতিসম্পন্ন? বিশ্লেষণ পূর্বক মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "কু.বো. ২০১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-cq-0013",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "3²+7²+11²+.................+n².",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-05-cq-0013-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "চলক কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0013-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "অ্যাসেম্বলি ভাষা মেশিন ভাষার চেয়ে উন্নতর কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0013-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের ধারাটি যোগফল নির্ণয়ের অ্যালগরিদম লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0013-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের ধারাটির 30 টি পদের যোগফল নির্ণয়ের জন C ভাষায় for loop ব্যবহার করে প্রোগ্রাম রচনা কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "য.বো. ২০১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-cq-0014",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "ধাপ- ১: প্রোগ্রাম শুরু\nধাপ-২ : তিনটি সংখ্যা a,b,c এর মান গ্রহন কর।\nধাপ- ৩: a কি b ও c এর চেয়ে a বড় ?",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-05-cq-0014-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "হ্যঁা ফলাফল ছাপাও : বড়\nএবং ৬নং ধাপে যাও",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0014-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "না\nধাপ-৪ :b  কি c এর চেয়ে বড়?\nক.  \tহ্যঁা ফলাফল ছাপাও : b বড়\nএবং ৬নং ধাপে যাও\nখ. \tনা\nধাপ- ৫: ফলাফল ছাপাও : c বড়\nধাপ– ৬:  প্রোগ্রাম শেষ কর।\n\nক.\tকম্পইলার কী ?\t১\nখ. \tc প্রোগ্রামে main ( ) ফাংশেনের গুরুত্ব লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0014-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে সমস্যাটির প্রবাহ চিত্র অংকন কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0014-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "তিনটি সংখ্যার গড় নির্ণয়ের জন্য উদ্দীপকের কোনো পরিবর্তন আবশ্যক কী? বিশ্লেষণ কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "য.বো. ২০১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-cq-0015",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নাফিছা ম্যাডাম ICT ক্লাসে প্রোগ্রামের ভাষা নিয়ে আলোচনা করছিলেন। তিনি বললেন অনেক আগে 0 ও 1 ব্যবহার করে প্রোগ্রাম লেখা হতো। বর্তমানে C প্রোগ্রামিং ভাষাটি খুবই জনপ্রিয়। তিনি C ভাষার উপর বিশদ ক্লাস নিয়ে ছাত্র-ছাত্রীদের 6 এবং 12 সংখ্যা দুটির ল.সা.গু নির্ণয়ের জন্য C ভাষায় একটি প্রোগ্রাম লিখতে বললেন।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-05-cq-0015-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "4GL কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0015-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "C প্রোগ্রামিং ভাষায় ফাংশনের হেডার ফাইল বলতে কী বুঝায়?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0015-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে উল্লিখিত প্রথম ভাষাটি সম্পর্কে বিস্তারিত লেখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0015-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে বর্ণিত প্রোগ্রামটির C ভাষায় কোড লিখ।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "ব.বো. ২০১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-cq-0016",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিচের উদ্দীপকটি লক্ষ কর এবং প্রশ্নগুলোর উত্তর দাও:\n#include < stdio.h>\nmain ( )\n{\nint SUM, N;\nprint f(\"Enter the last number\");\nscan f(\"%d\", ∞ N);\nSUM = 0'\nfor (i = 1; i ≤ N; i = i + 3)\n{\nSUM = SUM + i;\n}\nprint f (\"Result: % d\", SUM);\n}",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-05-cq-0016-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "সুডোকোড কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0016-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "অনুবাদক প্রোগ্রাম হিসেবে কম্পাইলার বেশি উপযোগী−ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0016-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উপরের উদ্দীপকটির ফ্লোচার্ট অংকন কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0016-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উপরের উদ্দীপকটি do ....................while লুপের সাহায্যে করতে হলে কোডের কি পরিবর্তন করতে হবে-বিশ্লেষণ কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "ব.বো. ২০১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-cq-0017",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "#include <stdio.h>\n#include <conio.h>\nmain ( )\n{\nint i, s = 0;\nfor (i = 1; i < = 100 ; i + +)\ns = s + i;\nprintf (\"Total is % d\", s);\ngeth ( ) ;\n}",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-05-cq-0017-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "কম্পাইলার কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0017-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সি একটি কেস সেনসেটিভ ভাষা− বুঝিয়ে লেখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0017-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে প্রদত্ত প্রোগ্রামটির একটি প্রবাহচিত্র অংকন কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0017-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের কোডে ব্যবহৃত লুপের পরিবর্তে do লুপ ব্যবহার করে একই ফলাফল পাওয়া সম্ভব কিনা বিশ্লেষণপূর্বক মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "সি.বো. ২০১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-cq-0018",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "#include < stdio.h>\nmain ( )\n{\nint a, b, c, s;\nscan f (\"%d, %d, %d\", &a, &b, &c);\ns = a + b + c;\nprintf(\"%d\",s);\n}",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-05-cq-0018-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "HTML ট্যাগ কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0018-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "পরিবর্তনশীল তথ্যের ওয়েবসাইট ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0018-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের প্রোগ্রামটির প্রবাহচিত্র অংকন কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0018-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের “ প্রোগ্রামটি লুপ কন্ট্রোল স্টেটমেন্ট দিয়ে সমাধান সম্ভব”− কোডিংসহ ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "দি.বো. ২০১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-cq-0019",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিচের উদ্দীপকটি পর্যবেক্ষণ কর এবং প্রশ্নগুলোর উত্তর দাও।\n# include < stdio.h>\nvoid main ( )\n{\nint s = 0, i = 1, n;\nprint f(“Enter the value of total number :”);\nscan f(“% d”, & n);\nwhile (i < = n)\n{\ns = s + i;\nj + + ;\n}\nprint f (“The sum of the total number is % d\\n” , s);\ngetch ( ) ;\n}",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-05-cq-0019-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "চলক কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0019-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "০ ও ১ দিয়ে লেখা ভাষা ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0019-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের আলোকে জোড়সংখ্যার যোগফল নির্ণয়ের কোড লেখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0019-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের প্রোগ্রামের গতিধারা সহজে বুঝানোর উপায় ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "চ. বো. ২০১৬",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-cq-0020",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিচের প্রোগ্রামটি লক্ষ্য করে প্রশ্নগুলোর উত্তর দাও।\n# inlcude < stdio.h>\nmain ( ) {\nScanf (“%d%d%d”, &a, &b, &c);\nif (a > b)\n{\nif(a > c)\nprintf(“%d is largest”, a);\nelse\nprintf(“%d is largest”,c);\n}\nelse\n{ if (b > c)\nprintf(“%d is largest”,b);\nesle\nprintf(“%d is largest”, c)’\n}\n}",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-05-cq-0020-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "Syntax Error কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0020-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "প্রত্যেকবার প্রোগ্রাম নির্বাহের সময় কম্পাইল করা প্রয়োজন− ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0020-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের প্রোগ্রাম কোডটি প্রবাহচিত্র অংকন কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0020-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "একবার মাত্র printf( ) ফাংশন ব্যবহার করে প্রোগ্রামটি বাস্তবায়ন সম্ভব−বিশ্লেষণপূর্বক মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "সি. বো. ২০১৬",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-cq-0021",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিচের প্রোগ্রামটি লক্ষ করে প্রশ্নগুলোর উত্তর দাও।\n# include < stdio.h>\n# void main ( )\n{\nint i, s, n;\nprintf (“Enter Last Term”)\nscanf (“%d:, & n);\ns = 0;\nfor (i = 1; i < n; i = i + 3)\ns = s + i;\nprintf (“Summation = % d:, s);\n}",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-05-cq-0021-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "প্রোগ্রাম কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0021-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "‘সি’ ভাষাকে মিড লেভেল ভাষা বলা হয় কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0021-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "প্রোগ্রামটির ফ্লোচার্ট অঁাক।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0021-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের প্রোগ্রামটি do লুপের মাধ্যমেও করা সম্ভব− কোডিংসহ ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "দি. বো. ২০১৬",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-cq-0022",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিচের উদ্দীপকটি পর্যবেক্ষণ কর এবং প্রশ্নগুলোর উত্তর দাও।",
+    "images": [
+     "data/media/hsc-ict/all-rId277.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-05-cq-0022-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "কম্পাইলার কি?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0022-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কম্পাইলার ও ইন্টারপ্রেটার এক নয় − ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0022-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের প্রদর্শিত 3 নং চিহ্নের কাজ বর্ণনা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0022-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে আরেকটি ইনপুট C যোগ করে অ্যালগরিদমটি ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "মা. বো. ২০১৬",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-cq-0023",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "মুসা একাদশ শ্রেণির ছাত্র। আইসিটি শিক্ষক জনাব মোঃ ইকবাল বইয়ের পঞ্চম অধ্যায়ে প্রোগ্রামিং ল্যাংগুয়েজ সম্পর্কে লেকচার দিয়েছেন। কিন্তু মুসা বিষয়টি ভালোভাবে বুঝতে পারছে না, তাই সে বিষয়টি পুনরায় বুঝিয়ে দেয়ার অনুরোধ করায় স্যার ক্লাসের সবার উদ্দেশ্যে বিষয়টি বিস্তারিত বুঝিয়ে দিলেন।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-05-cq-0023-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ফ্লোচার্ট কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0023-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "মেশিন ল্যাংগুয়েজ ও হাইলেভেল ল্যাংগুয়েজ এক নয় কেন? ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0023-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "মুসার প্রোগ্রাম উন্নয়ন উদ্দীপকের আলোকে বর্ণনা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0023-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের শিক্ষকের বুঝিয়ে দেয়ার ক্ষেত্রে সাহায্য করবে অনুবাদক− বিশ্লেষণ কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-cq-0024",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "C একটি জনপ্রিয় হাইলেভেল ল্যাংগুয়েজ। সি ভাষায় সহজেই অত্যন্ত জটিল সমস্যা সমাধান করা যায়। রায়হান একটি সাধারণ প্রোগ্রাম লেখার জন্য সি ভাষা ব্যবহার করেছে।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-05-cq-0024-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "হাইলেভেল ল্যাংগুয়েজ কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0024-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সি-কে একটি মধ্যমস্তরের ভাষা বলা হয় কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0024-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে উল্লিখিত ভাষাটির গঠন বর্ণনা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0024-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "রায়হানের ব্যবহৃত প্রোগ্রামিং ভাষাটি সুবিধাজনক − বিশ্লেষণপূর্বক তোমার মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-cq-0025",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "জনাব লকিত উল্লাহ আশাশুনি হাই স্কুল এন্ড কলেজের কম্পিউটার শিক্ষক। তিনি যখন প্রোগ্রাম তৈরি করেন তখন তা ধাপে ধাপে করেন। কিন্তু তারপরও একটি সমস্যায় পড়তে হয়েছে তাকে। প্রত্যেক ছাত্র-ছাত্রীর ওজন ও উচ্চতার তালিকা করার জন্য প্রোগ্রাম তৈরি করতে গিয়ে দেখেন একই নাম বারবার এসেছে। অবশ্য সম্প্রতি তিনি এমন একটি প্রোগ্রাম ব্যবহার করছেন, যার ফলে কম্পিউটারে বারবার অনুবাদ করতে হয় না।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-05-cq-0025-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "অনুবাদক প্রোগ্রাম কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0025-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ইংরেজি ভাষার সদৃশ কম্পিউটার ল্যাংগুয়েজের সুবিধা লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0025-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "লকিত উল্লাহ সাহেব সব ছাত্র-ছাত্রীর ওজন বের করার ব্যবহৃত প্রোগ্রাম ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0025-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "লকিত উল্লাহ সাহেবের সম্প্রতি ব্যবহার করা প্রোগ্রামটি অত্যন্ত জনপ্রিয়−বিশ্লেষণ কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-cq-0026",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "সাতনরী ওয়েল কোম্পানির শ্রমিকদের সপ্তাহিক মজুরি হিসাব করার জন্য কোম্পানির ব্যবস্থাপনা পরিচালক হিসাব কর্মকর্তাকে নির্দেশ দিলেন। তিনি বলে দিলেন, যারা সপ্তাহে ৪০ ঘÈা পর্যন্ত কাজ করবে তারা মজুরি ৪৫০ টাকা হারে পাবে, আর যারা ৪০ ঘÈার অতিরিক্ত কাজ করবে তারা অতিরিক্ত কাজের জন্য ঘÈা প্রতি ৬৫০ টাকা হারে মজুরি পাবে। হিসাব কর্মকর্তা মজুরি হিসাব করার জন্য একটি প্রোগ্রাম তৈরির অ্যালগরিদম লিখতে বললেন।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-05-cq-0026-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "সুডোকোড কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0026-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সি ভাষায় প্রোগ্রাম লেখার শুরুতেই হেডার ফাইল উল্লেখ করতে হয় কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0026-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে আলোকে প্রোগ্রাম লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0026-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের হিসাব কর্মকর্তার নির্দেশিত কাজে অ্যালগরিদম এবং ফ্লোচার্টের গুরুত্ব অনেক− বিশ্লেষণ কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-cq-0027",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "আবিরের গায়ে প্রচণ্ড জ্বর। ডাক্তার থার্মোমিটার দিয়ে মেপে দেখলেন 105°F কিন্তু রুমের তাপমাত্রা তখন 30°C। আইসিটি ক্লাসে স্যার ফারেনহাইটকে সেলসিয়াসে কনভার্ট করার যে প্রোগ্রামের কথা বর্ণনা দিয়েছিলেন আবিরের তা মনে পড়ল।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-05-cq-0027-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "অ্যাসেম্বলার কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0027-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সি ভাষায় চলকের নামকরণে কিছু নিয়ম মেনে চলতে হয় কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0027-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে উল্লিখিত  ফারেনহাইটকে সেলসিয়াসে কনভার্ট করার অ্যালগরিদম লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0027-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের আবিরকে ফারেনহাইটকে সেলসিয়াসে কনভার্ট করার প্রোগ্রাম লিখতে পঁাচটি ধাপ সম্পন্ন করতে হবে− বিশ্লেষণ কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-cq-0028",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "উদ্দীপকটি পড় এবং নিচের প্রশ্নগুলোর উত্তর দাও।\n#include<stdio.h>\n#include<conio.h>\nvoid main(){\nint i , N;\nlong Sum=0;\nprintf(\"\\nEnter last number of the series: \");\nscanf(\"%d\", &N);\nprintf(\"1 + 2 + 3+ ... + N = \", N);\nfor (i=1;i<=N; i= i+1 ) // Condition\n{\nSum = Sum +i;\n} // End of for\nprintf(\"%ld\", Sum);\ngetch();\n}",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-05-cq-0028-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "অপারেটর কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0028-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সি ভাষায় প্রোগ্রাম লিখতে একটি নির্দিষ্ট গঠন মেনে চলতে হয় কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0028-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে উল্লিখিত প্রোগ্রামটির অ্যালগরিদম লেখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0028-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "জোড় নাম্বারের যোগফল নির্ণয় করার জন্য উদ্দীপকে যে পরিবর্তন করতে হবে তা বিশ্লেষণ কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-cq-0029",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "সাকিব আইসিটি বিষয়টি পড়ছিল। সে ৫ম অধ্যায়ের প্রোগ্রামিং ল্যাংগুয়েজে তিনটি সংখ্যার মধ্যে বড় সংখ্যাটি নির্ণয়ের প্রোগ্রামটি দেখছিল। কিন্তু সে প্রোগ্রামটি বুঝতে পারছিল না। তার বড় বোন কমপিউটার প্রকৌশলী মারুফা রহমান তাকে বিষয়টি সহজ করে বুঝিয়ে দিল।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-05-cq-0029-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ডিবাগ কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0029-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কম্পাইলারের তুলনায় ইন্টারপ্রেটার কোন ক্ষেত্রে ভালো ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0029-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে উল্লিখিত সমস্যাটির প্রোগ্রাম লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0029-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে উল্লিখিত সমস্যাটি সহজে বুঝার উপায়ের স্বপক্ষে তোমার মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-05-cq-0030",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-05",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "আইসিটি স্যার সি প্রোগ্রামিং এর ক্লাস নেবার সময় শিক্ষার্থীদের দুটো সংখ্যার মধ্যে বিয়োগ ফল নির্ণয়ের জন্য কিভাবে সি ভাষায় প্রোগ্রাম লিখতে হয় তা বোর্ডে লিখে দেখালেন। কিন্তু অনেক শিক্ষার্থীই বিষয়টা খুব ভালোভাবে বুঝতে পারল না। ব্যাপার বুঝে আইসিটি স্যার তখন তার আলোচনা করা প্রোগ্রামটির জন্য কোড লেখার আগে, এটা কিভাবে তৈরি করতে হবে তার ধাপগুলো সুন্দর করে বাংলায় লিখে শিক্ষার্থীদের বুঝিয়ে দিলেন। এবারে কিন্তু ক্লাসের প্রায় সব শিক্ষার্থীই স্যারের লেখা সি প্রোগ্রাম বুঝতে পারল। স্যার এবার তার ছাত্রদের বললেন তোমরা এই প্রোগ্রামটাকে কি এমনভাবে পরিবর্তন করতে পারবে যেন প্রোগ্রামটি সংখ্যা দুটোর বিয়োগ ফল প্রদর্শনের সংগে সংগে বড় সংখ্যাটির মান অপর সংখ্যার চেয়ে কত বেশী তেমন একটি মেসেজও প্রদর্শন করবে।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-05-cq-0030-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ছদ্ম প্রোগ্রাম কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0030-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "‘অ্যাসেম্বলি ভাষার অপর নাম নোমেনিক কোড’ - ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0030-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে স্যার সি প্রোগ্রামটি ছাত্রদের সহজে বোঝানোর জন্য  যে ধাপটি করে দেখালেন সেটি সহ এর জন্য প্রয়োজনীয় সি প্রোগ্রামটি লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-05-cq-0030-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে স্যারের উল্লেখিত পরিবর্তিত প্রোগ্রামটির জন্য আগের প্রোগ্রামটিতে কি সংযোজন করতে হবে সেটি বিশ্লেষণ করে প্রোগ্রামের  সেই অতিরিক্ত কোডটুকু উপস্থাপন কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  }
+ ]
+}

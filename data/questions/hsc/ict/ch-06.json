@@ -1,0 +1,4782 @@
+{
+ "chapter": "ch-06",
+ "questions": [
+  {
+   "id": "hsc-ict-06-mcq-0001",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ব্যক্তির নাম কোন ধরনের ডেটা?",
+   "options": {
+    "ক": "Text",
+    "খ": "Record",
+    "গ": "Number",
+    "ঘ": "Value"
+   },
+   "answer": null,
+   "source": "রা. বো/দি. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0002",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোন সম্পর্কটি সঠিক?",
+   "options": {
+    "ক": "কুয়েরি−বাছাই",
+    "খ": "সর্টিং−খেঁাজা",
+    "গ": "ইনডেক্সিং−সাজানো",
+    "ঘ": "সার্চিং−শনাক্ত"
+   },
+   "answer": null,
+   "source": "দি. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0003",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "শর্তসাপেক্ষে ডেটা অনুসন্ধান করাকে কি বলে?",
+   "options": {
+    "ক": "মডিউল",
+    "খ": "কুয়েরি",
+    "গ": "সর্টিং",
+    "ঘ": "ইনডেক্সিং"
+   },
+   "answer": null,
+   "source": "ব. বো. ’১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0004",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ফন্টের নাম পরিবর্তন করতে কোন অ্যাট্রিবিউট ব্যবহৃত হয়?",
+   "options": {
+    "ক": "Size",
+    "খ": "Name",
+    "গ": "Face",
+    "ঘ": "Color"
+   },
+   "answer": null,
+   "source": "সি.বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0005",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনটি ডেটাবেজের সবচেয়ে বড় ডেটা টাইপ?",
+   "options": {
+    "ক": "টেক্সট",
+    "খ": "নাম্বার",
+    "গ": "কারেন্সি",
+    "ঘ": "মেমো"
+   },
+   "answer": null,
+   "source": "ঢা. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0006",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ডেটাবেজের ভিত্তি কোনটি?",
+   "options": {
+    "ক": "ফিì",
+    "খ": "রেকর্ড",
+    "গ": "টেবিল",
+    "ঘ": "কুয়েরি"
+   },
+   "answer": null,
+   "source": "চ. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0007",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "টেক্সট ডেটা টাইপে বর্ণের সংখ্যা সর্বোচ্চ কত হতে পারে?",
+   "options": {
+    "ক": "১২৮",
+    "খ": "২৫৫",
+    "গ": "২৫৬",
+    "ঘ": "৫১২"
+   },
+   "answer": null,
+   "source": "চ.বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0008",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "এক বা একাধিক রেকর্ড নিয়ে কি গঠিত হয়?",
+   "options": {
+    "ক": "ফিì",
+    "খ": "টেবিল",
+    "গ": "ডেটাবেজ",
+    "ঘ": "কী ফিì"
+   },
+   "answer": null,
+   "source": "চ. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0009",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একই ধরনের ডেটা থাকে কোনটিতে?",
+   "options": {
+    "ক": "ফিেì",
+    "খ": "ডেটা টেবিলে",
+    "গ": "রেকর্ডে",
+    "ঘ": "সম্পর্কযুক্ত ফিেì"
+   },
+   "answer": null,
+   "source": "ঢা. বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0010",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোন ধরনের ডেটাটাইপের মাধ্যমে ডেটাবেজ হতে ওয়েব পেজের লিংক করা যায়?",
+   "options": {
+    "ক": "OLE Object",
+    "খ": "Memo",
+    "গ": "Hyperlink",
+    "ঘ": "Look up wizard"
+   },
+   "answer": null,
+   "source": "কু. বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0011",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "Name এর ভিত্তিতে A−Z সর্টেড টেবিলের রেকর্ডগুলোকে Name এর ভিত্তিতে Z−A ইনডেক্সিং করার পর মূল টেবিলে কতগুলো নতুন রেকর্ড এন্ট্রি করলে মূল টেবিলে কিরূপ পরিবর্তন হবে?",
+   "options": {
+    "ক": "সম্পূর্ণ টেবিল Name এর ভিত্তিতে A−Z সর্টেড হবে",
+    "খ": "সম্পূর্ণ টেবিল Name এর ভিত্তিতে Z−A সর্টেড হবে",
+    "গ": "নতুন এন্ট্রিকৃত রেকর্ডগুলো আনসর্টেড থাকবে",
+    "ঘ": "শুধু নতুন রেকর্ডগুলো Z−A সর্টেড হবে"
+   },
+   "answer": null,
+   "source": "চ. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0012",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "৩য় টেবিল থাকে কোন রিলেশনে?",
+   "options": {
+    "ক": "One to One",
+    "খ": "One to Many",
+    "গ": "Many to One",
+    "ঘ": "Many to Many"
+   },
+   "answer": null,
+   "source": "য. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0013",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ডেটা এনক্রিপ্টশন ও ডিক্রিপ্টশনের নিয়ম কোনটি?",
+   "options": {
+    "ক": "সাইবারনেট্রিক্স",
+    "খ": "ক্রিপ্টোগ্রাফি",
+    "গ": "ইনফরমেট্রিক্স",
+    "ঘ": "সাইটোগ্রাফি"
+   },
+   "answer": null,
+   "source": "য.বো. ’১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0014",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোন ফিìটি প্রাইমারি কী হতে পারে?",
+   "options": {
+    "ক": "Name",
+    "খ": "Address",
+    "গ": "Fee",
+    "ঘ": "Mobile No."
+   },
+   "answer": null,
+   "source": "য. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0015",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ডেটাবেজের কুয়েরিকৃত ডেটাকে সামারি আকারে উপস্থাপন করা হয় কোন কুয়েরির মাধ্যমে?",
+   "options": {
+    "ক": "Select",
+    "খ": "Crosstab",
+    "গ": "Parameter",
+    "ঘ": "Action"
+   },
+   "answer": null,
+   "source": "য. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0016",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ডেটাবেজ থেকে কোনো তথ্য খেঁাজার জন্য কোনটি ব্যবহার করা হয়?",
+   "options": {
+    "ক": "DBMS",
+    "খ": "CAESAR",
+    "গ": "SQL",
+    "ঘ": "RDBMS"
+   },
+   "answer": null,
+   "source": "মা. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0017",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ডেটাবেজে কোনগুলো একই অর্থে ব্যবহার করা হয়?",
+   "options": {
+    "ক": "এনটিটি ও টেবিল",
+    "খ": "এনটিটি সেট ও টেবিল",
+    "গ": "টেবিল ও কলাম",
+    "ঘ": "এট্রিবিউট ও ফিì"
+   },
+   "answer": null,
+   "source": "মা. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0018",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "‘Name’ কোন ধরনের ডেটা?",
+   "options": {
+    "ক": "Logical",
+    "খ": "Number",
+    "গ": "Text",
+    "ঘ": "Curency"
+   },
+   "answer": null,
+   "source": "রা. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0019",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "‘SQL’ এর পূর্ণরূপ কোনটি?",
+   "options": {
+    "ক": "Search and Query Language",
+    "খ": "Simulation for Query Laqnguage",
+    "গ": "Standard Query Language",
+    "ঘ": "Structured Query Language"
+   },
+   "answer": null,
+   "source": "রা. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0020",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "SQL এর পূর্ণরূপ−",
+   "options": {
+    "ক": "Sequential Query Language",
+    "খ": "Structured Query Language",
+    "গ": "Serial Query Language",
+    "ঘ": "Select Query Language"
+   },
+   "answer": null,
+   "source": "ব.বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0021",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ডেটাবেজের রেকর্ড বাদ দেয়ার অপশন কোনটি?",
+   "options": {
+    "ক": "Delete data",
+    "খ": "Delete field",
+    "গ": "Delete record",
+    "ঘ": "Delete row"
+   },
+   "answer": null,
+   "source": "দি.বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0022",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ডেটাবেজ মানে হল−",
+   "options": {
+    "ক": "উপাত্ত ঘঁাটি",
+    "খ": "উপাত্ত বিন্যাস",
+    "গ": "উপাত্ত সর্টিং",
+    "ঘ": "উপাত্ত সার্চিং"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0023",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ডেটা টেবিলে ঘঁসবৎরপ ফিì কী ধরনের?",
+   "options": {
+    "ক": "সংখ্যা",
+    "খ": "টেক্সট",
+    "গ": "বর্ণ",
+    "ঘ": "যুক্তিমূলক"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0024",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ডেটা টেবিলের মধ্যে ব্যাক্তির ‘নাম’ কোন ধরনের ডেটা?",
+   "options": {
+    "ক": "Date/Time",
+    "খ": "Number",
+    "গ": "Text",
+    "ঘ": "Currency"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0025",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বিপুল পরিমাণ তথ্য থেকে সহজে তথ্য খুঁজতে কোনটি ব্যবহার করা হয়?",
+   "options": {
+    "ক": "ডেটাবেজ সফটওয়্যার",
+    "খ": "স্প্রেডশিট সফটওয়্যার",
+    "গ": "প্রেজেন্টেশন সফটওয়্যার",
+    "ঘ": "ওয়ার্ড প্রসেসিং সফটওয়্যার"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0026",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ডেটা সমৃদ্ধ এক বা একাধিক ফাইলের সমষ্টিকে কী বলা হয়?",
+   "options": {
+    "ক": "ফিì",
+    "খ": "রেকর্ড",
+    "গ": "ডেটাবেজ",
+    "ঘ": "ফাইল"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0027",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি ডেটাবেজ প্রোগ্রাম?",
+   "options": {
+    "ক": "ওরাকল",
+    "খ": "পাইথন",
+    "গ": "এ্যাডা",
+    "ঘ": "নোটপ্যাড"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0028",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি ডেটা এনক্রিপশনের অংশ নয়?",
+   "options": {
+    "ক": "প্লেইন টেক্সট",
+    "খ": "সাইফার টেক্সট",
+    "গ": "এলগরিদম",
+    "ঘ": "প্যারিটি বিট"
+   },
+   "answer": null,
+   "source": "সি.বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0029",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ডেটাবেজ এর প্রাণ হলো−",
+   "options": {
+    "ক": "টেবিল",
+    "খ": "রের্কড",
+    "গ": "ফাইল",
+    "ঘ": "ফিì"
+   },
+   "answer": null,
+   "source": "মা.বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0030",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি DBMS এর উদাহরণ?",
+   "options": {
+    "ক": "MS DOS",
+    "খ": "MS EXCEL",
+    "গ": "C++",
+    "ঘ": "MS ACCESS"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0031",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ইসমাইল সাহেব তার প্রতিষ্ঠানের হিসাব খাতায় লিখে রাখেন। এতে তার অনেক সমস্যা হয়। সঠিক সময়ে উপযুক্ত তথ্য না পাওয়ায় ব্যবসায় ক্ষতি হয়।\nউদ্দীপকে উল্লেখিত কাজ সহজে করতে কোন সফটওয়্যার দরকার?",
+   "options": {
+    "ক": "ওয়ার্ড প্রসেসিং",
+    "খ": "ওয়েবপেজ",
+    "গ": "প্রোগ্রামিং",
+    "ঘ": "ডেটাবেজ"
+   },
+   "answer": null,
+   "source": "ঢা. বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0032",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "প্রাইমারি ফিেìর ডেটাগুলো কেমন হওয়া অত্যাবশ্যক?",
+   "options": {
+    "ক": "লজিক্যাল",
+    "খ": "অটোনাম্বার",
+    "গ": "ইউনিক বা স্বতন্ত্র",
+    "ঘ": "ক্রমানুযায়ী সাজানো"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0033",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "রিলেশনাল ডেটা মডেলের প্রবর্তক কে?",
+   "options": {
+    "ক": "George Boole",
+    "খ": "Marshall Mcluhan",
+    "গ": "R. F. Feynman",
+    "ঘ": "E.F Codd"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0034",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "Foreign Key এর সাথে Primary Key এর রিলেশন কিরূপ?",
+   "options": {
+    "ক": "one to one",
+    "খ": "one to many",
+    "গ": "many to one",
+    "ঘ": "many to many"
+   },
+   "answer": null,
+   "source": "দি.বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0035",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি শিক্ষা প্রতিষ্ঠানে ছাত্র-ছাত্রীদের ডেটাবেজে অ্যাট্রিবিউট হলো রোল, নাম, বিভাগ, ঠিকানা। এক্ষেত্রে প্রাইমারি কী কোনটি?",
+   "options": {
+    "ক": "ঠিকানা",
+    "খ": "রোল",
+    "গ": "নাম",
+    "ঘ": "বিভাগ"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0036",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোন ফিìটি প্রাইমারি কী হতে পারে?",
+   "options": {
+    "ক": "নাম",
+    "খ": "মোবাইল",
+    "গ": "পরীক্ষার ফি",
+    "ঘ": "ঠিকানা"
+   },
+   "answer": null,
+   "source": "ঢা. বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0037",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিম্ে্নর কোনটি ডেটাবেজ ম্যানেজমেন্ট সফটওয়্যার?",
+   "options": {
+    "ক": "MS-Power point",
+    "খ": "MS-Word",
+    "গ": "MS-Excell",
+    "ঘ": "MS-Access"
+   },
+   "answer": null,
+   "source": "রা. বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0038",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি ফরেন কী, যখন একটি টেবিলের অ্যাট্রিবিউট Roll, Academic, Year এবং অপর একটি টেবিলের অ্যাট্রিবিউট Roll, Marks, Grade?",
+   "options": {
+    "ক": "Marks",
+    "খ": "Academic Year",
+    "গ": "Roll",
+    "ঘ": "Grade"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0039",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি টেবিলে প্রাইমারি কী কয়টি থাকতে পারে?",
+   "options": {
+    "ক": "একটি",
+    "খ": "দুটি",
+    "গ": "তিনটি",
+    "ঘ": "পঁাচটি"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0040",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ডেটাবেজ থেকে নির্দিষ্ট শর্তের ভিত্তিতে তথ্য খেঁাজ করার জন্য কী ব্যবহার করতে হয়?",
+   "options": {
+    "ক": "কুয়েরি",
+    "খ": "সার্চিং",
+    "গ": "রিলেশন",
+    "ঘ": "ইন্ডেক্স"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0041",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নাম (Name) ফিì প্রাইমারি কী নয় কেন?",
+   "options": {
+    "ক": "একাধিক ব্যক্তির একই নাম হতে পারে",
+    "খ": "একই ব্যক্তির নাম মাত্র একটি",
+    "গ": "নাম অ্যাট্রিবিউট বহির্ভুত",
+    "ঘ": "ভিন্ন ভিন্ন ব্যক্তির নাম সবসময় ভিন্ন ভিন্ন"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0042",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "রিলেশনাল ডেটাবেজে সর্বনিম্ন ফাইলের সংখ্যা কয়টি?",
+   "options": {
+    "ক": "দুটি",
+    "খ": "তিনটি",
+    "গ": "চারটি",
+    "ঘ": "ছয়টি"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0043",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ভিন্ন ভিন্ন ডেটা টেবিলগুলোকে একত্র করে ডেটা সঞ্চালন করার জন্য কী প্রয়োজন?",
+   "options": {
+    "ক": "ভিন্ন ভিন্ন টেবিলে ডেটা এন্ট্রি করা",
+    "খ": "টেবিলগুলোর মধ্যে রিলেশন তৈরি করা",
+    "গ": "টেবিলের নিরাপত্তা বিধান করা",
+    "ঘ": "টেবিলগুলোর মধ্যে কুয়েরি করা"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0044",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনটি সর্বাধিক ব্যবহৃত অবাণিজ্যিক RDBMS সফটওয়্যার?",
+   "options": {
+    "ক": "উই-২",
+    "খ": "গণঝছখ",
+    "গ": "গঝ অপপবংং",
+    "ঘ": "ঝছখ ঝবৎাবৎ"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0045",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "রিলেশনাল ডেটাবেজ ডেটাকে নিম্নলিখিত কোন উপায়ে সংরক্ষণ করা হয়?",
+   "options": {
+    "ক": "XML",
+    "খ": "FILE",
+    "গ": "TABLE",
+    "ঘ": "HTML"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0046",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ডেটার গোপনীয়তা রক্ষায় গৃহীত ব্যবস্থা কোনটি?",
+   "options": {
+    "ক": " এনক্রিপশন",
+    "খ": "প্লেইন টেক্সট",
+    "গ": "সর্টিং",
+    "ঘ": "ইন্ডেক্সিং"
+   },
+   "answer": null,
+   "source": "ঢা. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0047",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "Microsoft Access ডেটাবেজ উইন্ডোর ট্যাব হলো- \ni. Table ii. Macros\niii. Design\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "সি.বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0048",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোন টেবিলের Roll ফিìকে প্রাইমারি key বলা হয় কেন?",
+   "options": {
+    "ক": "Roll ফিìটি সংখ্যা দিয়ে লেখা",
+    "খ": "একাধিক ছাত্রের একই Roll হতে পারে না",
+    "গ": "Roll ফিì পরিবর্তনশীল",
+    "ঘ": "প্রতি Roll কে value বলে"
+   },
+   "answer": null,
+   "source": "য.বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0049",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "রিলেশন ডেটা মডেলের প্রবর্তক কে?",
+   "options": {
+    "ক": "Georlge Boole",
+    "খ": "Marshall McLuhan",
+    "গ": "Korel Capek",
+    "ঘ": "E.F. Codd"
+   },
+   "answer": null,
+   "source": "য.বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0050",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কুয়েরি ভাষার উদাহরণ হচ্ছে− \ni. QBE ii. SQL\niii. QUEL\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "চ.বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0051",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "পরস্পর সম্পর্কযুক্ত কয়েকটি ফাইল নিয়ে গঠিত ডেটাবেজকে বলা হয়-",
+   "options": {
+    "ক": "সম্পর্কযুক্ত ডেটাবেজ",
+    "খ": "নিরীক্ষিত ডেটাবেজ",
+    "গ": "গুচ্ছ ডেটাবেজ",
+    "ঘ": "অনিয়ন্ত্রিত ডেটাবেজ"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0052",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোন কারণে সর্ট-এর তেমন ব্যবহার নেই?",
+   "options": {
+    "ক": "এটি ইনডেক্সিং আউটপুটের চেয়ে কম মেমোরি দখল করে",
+    "খ": "এটি ইনডেক্সিং আউটপুটের চেয়ে বেশি মেমোরি দখল করে",
+    "গ": "সব ফিì সর্ট করা যায় না",
+    "ঘ": "ডেটা সর্ট করার প্রয়োজন হয়ে যায় না"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0053",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনটি RDBMS নয়?",
+   "options": {
+    "ক": "DB−2",
+    "খ": "C++",
+    "গ": "SQL",
+    "ঘ": "MySQL"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0054",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি রেকর্ডের সাথে অনেকগুলো রেকর্ড সম্পর্কযুক্ত হয় কোনটিতে?",
+   "options": {
+    "ক": "One to one",
+    "খ": "One to many",
+    "গ": "Many to one",
+    "ঘ": "Many to many"
+   },
+   "answer": null,
+   "source": "সি.বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0055",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ডেটা ফাইল তৈরির সঠিক অনুক্রম কোনটি?",
+   "options": {
+    "ক": "বর্ণ→ ফিì → রেকর্ড→ ডেটাবেজ",
+    "খ": "ফিì→ রেকর্ড→ টেবিল→ ডেটাবেজ",
+    "গ": "রেকর্ড → ফিì → তথ্য → ডেটাবেজ",
+    "ঘ": "রেকর্ড → ফিì → বর্ণ → ডেটাবেজ"
+   },
+   "answer": null,
+   "source": "দি.বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0056",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কুয়েরি হলো−",
+   "options": {
+    "ক": "ডেটাবেজ আপডেট রাখা",
+    "খ": "ডেটাবেজ ফাইল সংরক্ষণ করা",
+    "গ": "ডেটাবেজ থেকে কিছু খুঁজে বের করা",
+    "ঘ": "ডেটাবেজ ফাইল সাজানো"
+   },
+   "answer": null,
+   "source": "",
+   "tables": [
+    {
+     "head": [
+      "Roll",
+      "Name",
+      "Marks"
+     ],
+     "rows": [
+      [
+       "701",
+       "A",
+       "80"
+      ],
+      [
+       "702",
+       "B",
+       "85"
+      ]
+     ]
+    }
+   ],
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0057",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপকের টেবিল হতে যাদের GPA=5.00 তাদের নাম দেখতে SQL কমান্ড \"SELECT NAME FROM এর পরের অংশ কোনটি?",
+   "options": {
+    "ক": "WHERE \"GPA\" = \"5.00\";",
+    "খ": "WHERE \"GPA\" , \"5.00\"",
+    "গ": "WHERE GPA = \" 5.00\";",
+    "ঘ": "WHERE \"GPA\" = \"5.00\""
+   },
+   "answer": null,
+   "source": "",
+   "tables": [
+    {
+     "head": [
+      "Roll",
+      "Name",
+      "Marks"
+     ],
+     "rows": [
+      [
+       "701",
+       "A",
+       "80"
+      ],
+      [
+       "702",
+       "B",
+       "85"
+      ]
+     ]
+    },
+    {
+     "head": [
+      "Student"
+     ],
+     "rows": [
+      [
+       "Roll",
+       "Name",
+       "GPA"
+      ],
+      [
+       "01",
+       "A",
+       "5.00"
+      ],
+      [
+       "02",
+       "C",
+       "4.50"
+      ],
+      [
+       "03",
+       "M",
+       "5.00"
+      ]
+     ]
+    }
+   ],
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0058",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "\"UPDATE\" কোন কুয়েরির অন্তর্ভুক্ত?",
+   "options": {
+    "ক": "Select",
+    "খ": "Parameter",
+    "গ": "Crosstab",
+    "ঘ": "Action"
+   },
+   "answer": null,
+   "source": "রা. বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0059",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "শর্তসাপেক্ষে ডেটাবেজ থেকে কোন ডেটা খুঁজে বের করাকে কী বলা হয়?",
+   "options": {
+    "ক": "সর্টিং",
+    "খ": "কুয়েরি",
+    "গ": "সার্চিং",
+    "ঘ": "ইন্ডেক্সিং"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0060",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কুয়েরি ব্যবহার করে করা যায়− \ni. Data Input ii. Data Update\niii. Data Delete\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "ব.বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0061",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ডেটা এনক্রিপ্ট ও ডিক্রিপ্ট করার বিষয় হলো−",
+   "options": {
+    "ক": "ফটোগ্রাফি",
+    "খ": "ক্রিপ্টোগ্রাফি",
+    "গ": "ইনফরমেটিক্স",
+    "ঘ": "টেরাগ্রাফি"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0062",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ডিবিএমএস ব্যবহার করলে সুবিধা পাওয়া যায়− \ni. রিপোর্ট তৈরিতে ii. বায়োডেটা তৈরিতে\niii. রেকর্ড অনুসন্ধানে\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "ঢা. বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0063",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ডেটাবেজ সাজানোর প্রক্রিয়া হলো− \ni. সর্টিং ii. ইনডেক্সিং\niii. কুয়েরিং\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "কু. বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0064",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "RDBMS-এর বৈশিষ্ট্য হচ্ছে− \ni. নানা ধরনের চার্ট ব্যবহার করা যায়\nii. অবজেক্টের জন্য OLE টাইপ ব্যবহার করা যায়\niii. অ্যাপ্লিকেশন প্রোগ্রাম তৈরি করা যায়\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "ব. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0065",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ডেটা এনক্রিপশন সংশ্লিষ্ট বিষয় হলো− \ni. প্লেইনটেক্সট ii. সাইফার টেক্সট\niii. কী\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "ব. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0066",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "প্রাইমারী কী হিসাবে বব্যহৃত হতে পারে− \ni. Roll ii. Name\niii. GPA\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i",
+    "খ": "ii",
+    "গ": "i ও ii",
+    "ঘ": "ii ও iii"
+   },
+   "answer": null,
+   "source": "কু. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0067",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "DBMS এর কাজ হচ্ছে− \ni. ডেটাবেজ নতুন কেরর্ড অন্তর্ভুক্ত করা\nii. অপ্রয়োজনীয় ফাইল মুঝে ফেলা\niii. কাঙ্ক্ষিত রেকর্ড খেঁাজা\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i",
+    "খ": "i ও ii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "কু. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0068",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সর্টিং হচ্ছে− \ni. ডেটাকে মানের ঊর্ধ্বক্রমে সাজানো\nii. ডেটাকে মানের নিম্নক্রমে সাজানো\niii. ডেটাকে দৈর্ঘে্যর ভিত্তিতে সাজানো\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "কু. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0069",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ইন্ডেক্স করা যায়− \ni. একটি ফিেìর উপর ii. দুইটি ফিেìর উপর\niii. একাধিক ফিেìর উপর\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i,iiও iii"
+   },
+   "answer": null,
+   "source": "সি.বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0070",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ডেটাবেজ সফ্টওয়্যারের সাহায্যে তৈরি করা যায়− \ni. বিশেষ অ্যাপ্লিকেশন প্রোগ্রাম\nii. ডেটা প্রদানের ইন্টারফেস\niii. প্রয়োজন অনুযায়ী প্রতিবেদন\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "ঢা.বো.২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0071",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ডেটাবেজ ম্যানেজমেন্ট সিস্টেম (DBMS) এর প্রধান কাজ হচ্ছে− \ni. ডেটাবেস তৈরি করা ii. ডেটা এন্ট্রি ও সংরক্ষণ করা\niii. রিপোর্ট তৈরি ও প্রিন্ট করা\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "চ. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0072",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যদি ডেটাবেজে প্রচুর তথা সংরক্ষিত থাকে তবে− \ni. ডেটা দ্রুত খঁুজে পেতে ইনডেক্সিং প্রয়োজন\nii. এমনিতেই ডেটা দ্রুত খঁুজে পাওয়া যায়\niii. ডেটা খুঁজে বের করার সময় সাপেক্ষ\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii, ও iii"
+   },
+   "answer": null,
+   "source": "রা. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0073",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ডেটাবেজ প্রোগ্রাম ব্যবহার করে−\ni. শিল্প প্রতিষ্ঠানের বার্ষিক হিসাব ও উৎপাদনের তথ্য সহজে সংরক্ষণ করা যায়\nii. কাঙ্ক্ষিত তথ্য দ্রুত উপস্থাপন করা যায়\niii. প্রয়োজনীয় রেকর্ডসমূহ সহজে খঁুজে পাওয়া যায়\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0074",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো ডেটাবেজের আওতায় থাকতে পারে −\ni. এক বা একাধিক ডেটাটেবিল, কুয়েরি\nii. ফর্ম, রিপোর্ট\niii. ম্যাক্রো এবং মডিউল\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0075",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ডেটাবেজে Field Property-এর বিভিন্ন অংশ হলো ⎯\ni. Field Size ii. Format\niii. Caption\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0076",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "Auto Number টাইপের ডেটা দ্বারা⎯\ni. ডেটাবেজকে অন্যান্য প্রোগ্রামে নেয়া যায়\nii. অন্যান্য প্রোগ্রামকে ডেটাবেজে আনা যায়\niii. স্বয়ংক্রিয়ভাবে ধারাবাহিক ডেটা এন্ট্রি হয়ে যায়\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i",
+    "খ": "ii",
+    "গ": "iii",
+    "ঘ": "i ও iii"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0077",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপকের যে ফিìগুলো প্রাইমারি কী হতে পারে-\ni. নাম \nii. রোল নং iii. রেজিঃ নং\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "দি. বো. ২০১৬",
+   "tables": [
+    {
+     "head": [
+      "রোল",
+      "নাম",
+      "রেজি: নং",
+      "ফলাফল"
+     ],
+     "rows": [
+      [
+       "১০০০০১",
+       "জাহিদ",
+       "৬৩২৫৫০",
+       "A+"
+      ],
+      [
+       "১০০০০২",
+       "নেহাল",
+       "৬৩২৫৫১",
+       "A"
+      ],
+      [
+       "১০০০০৩",
+       "লাবনী",
+       "৬৩২৫৫২",
+       "B"
+      ],
+      [
+       "১০০০০৪",
+       "সাত্তার",
+       "৬৩২৫৫৩",
+       "A"
+      ]
+     ]
+    }
+   ],
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0078",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "যে রোল নম্বরগুলো A পেয়েছে তাদের দ্রুত খুঁজে বের করা যায় কোন পদ্ধতিতে?",
+   "options": {
+    "ক": "সর্টিং",
+    "খ": "সার্চিং",
+    "গ": "ইনডেক্সিং",
+    "ঘ": "কুয়েরি"
+   },
+   "answer": null,
+   "source": "দি. বো. ২০১৬",
+   "tables": [
+    {
+     "head": [
+      "রোল",
+      "নাম",
+      "রেজি: নং",
+      "ফলাফল"
+     ],
+     "rows": [
+      [
+       "১০০০০১",
+       "জাহিদ",
+       "৬৩২৫৫০",
+       "A+"
+      ],
+      [
+       "১০০০০২",
+       "নেহাল",
+       "৬৩২৫৫১",
+       "A"
+      ],
+      [
+       "১০০০০৩",
+       "লাবনী",
+       "৬৩২৫৫২",
+       "B"
+      ],
+      [
+       "১০০০০৪",
+       "সাত্তার",
+       "৬৩২৫৫৩",
+       "A"
+      ]
+     ]
+    }
+   ],
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0079",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "টেবিল-১\nটেবিল-২\nটেবিল দুটির মধ্যে কি ধরনের রিলেশন বিদ্যমান?",
+   "options": {
+    "ক": "One to One",
+    "খ": "One to Many",
+    "গ": "Many to One",
+    "ঘ": "Many to Many"
+   },
+   "answer": null,
+   "source": "ব. বো. ২০১৬",
+   "tables": [
+    {
+     "head": [
+      "রোল",
+      "নাম",
+      "জন্ম তারিখ"
+     ],
+     "rows": [
+      [
+       "1",
+       "A",
+       "11 g, 99"
+      ],
+      [
+       "2",
+       "B",
+       "13 Ryb, 99"
+      ],
+      [
+       "3",
+       "C",
+       "23 Ryb, 99"
+      ]
+     ]
+    },
+    {
+     "head": [
+      "রোল",
+      "নাম",
+      "জিপিএ"
+     ],
+     "rows": [
+      [
+       "1",
+       "A",
+       "৫.০০"
+      ],
+      [
+       "2",
+       "B",
+       "4.75"
+      ],
+      [
+       "3",
+       "C",
+       "4.89"
+      ]
+     ]
+    }
+   ],
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0080",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "টেবিল-১\nটেবিল-২\n১ম টেবিলটির শেষ ফিেìর ডেটা টাইপ কোনটি? \ni. Text ii. Number\niii. Date/Time\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "ব. বো. ২০১৬",
+   "tables": [
+    {
+     "head": [
+      "রোল",
+      "নাম",
+      "জন্ম তারিখ"
+     ],
+     "rows": [
+      [
+       "1",
+       "A",
+       "11 g, 99"
+      ],
+      [
+       "2",
+       "B",
+       "13 Ryb, 99"
+      ],
+      [
+       "3",
+       "C",
+       "23 Ryb, 99"
+      ]
+     ]
+    },
+    {
+     "head": [
+      "রোল",
+      "নাম",
+      "জিপিএ"
+     ],
+     "rows": [
+      [
+       "1",
+       "A",
+       "৫.০০"
+      ],
+      [
+       "2",
+       "B",
+       "4.75"
+      ],
+      [
+       "3",
+       "C",
+       "4.89"
+      ]
+     ]
+    }
+   ],
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0081",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "৮১ টেবিল দুটির মধ্যে রিলেশন কোন ধরনের? [ব.বো. ২০১৭]\nক. One to one খ. One to many\nগ. Many to one ঘ. Many to many\nTable-A এর Dist ফিেìর উপর A → Z সর্টিং করলে Roll ফিেìর মানের ক্রম হবে−",
+   "options": {
+    "ক": "2, 3, 4, 1",
+    "খ": "4, 2, 1, 3",
+    "গ": "3, 1, 2, 4",
+    "ঘ": "4, 3, 2, 1"
+   },
+   "answer": null,
+   "source": "ব.বো. ২০১৭",
+   "tables": [
+    {
+     "head": [
+      "Roll",
+      "Name",
+      "Dist",
+      "| Roll",
+      "Sec",
+      "GPA"
+     ],
+     "rows": [
+      [
+       "1",
+       "Zafar",
+       "Dhaka",
+       "| 1",
+       "A",
+       "5.00"
+      ],
+      [
+       "2",
+       "Ali",
+       "Comilla",
+       "| 2",
+       "A",
+       "3.50"
+      ],
+      [
+       "3",
+       "Kamal",
+       "Rangpur",
+       "| 3",
+       "B",
+       "4.00"
+      ],
+      [
+       "4",
+       "Bijoy",
+       "Chittagong",
+       "| 4",
+       "C",
+       "5.00"
+      ],
+      [
+       "টেবিল- A",
+       "| টেবিল- B"
+      ]
+     ]
+    }
+   ],
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0082",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপকে যাদের বেতন 30,000 টাকা এর উপরে তাদের দ্রুত খুঁজে বের করা যায় কোন পদ্ধতিতে?",
+   "options": {
+    "ক": "সার্চিং",
+    "খ": "সর্টিং",
+    "গ": "ইনডেক্সিং",
+    "ঘ": "কুয়েরি"
+   },
+   "answer": null,
+   "source": "কু. বো. ২০১৭",
+   "tables": [
+    {
+     "head": [
+      "E-ID",
+      "NAME",
+      "ADDRESS",
+      "MOBILE NO",
+      "SALARY (Tk.)"
+     ],
+     "rows": [
+      [
+       "1001",
+       "BIR",
+       "SYLHET",
+       "01712673",
+       "20.000"
+      ],
+      [
+       "1002",
+       "RAJ",
+       "DHAKA",
+       "0152390",
+       "30,000"
+      ],
+      [
+       "1003",
+       "RICHI",
+       "SYLHET",
+       "0182341",
+       "35,000"
+      ],
+      [
+       "1004",
+       "ARJUN",
+       "SUNAMGONJ",
+       "0192311",
+       "40,000"
+      ]
+     ]
+    }
+   ],
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0083",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপক টেবিলের ফিì রিলেশনে ভূমিকা রাখতে পারে−\ni. E_ID ii. NAME\niii. MOBILE No\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "কু. বো. ২০১৭",
+   "tables": [
+    {
+     "head": [
+      "E-ID",
+      "NAME",
+      "ADDRESS",
+      "MOBILE NO",
+      "SALARY (Tk.)"
+     ],
+     "rows": [
+      [
+       "1001",
+       "BIR",
+       "SYLHET",
+       "01712673",
+       "20.000"
+      ],
+      [
+       "1002",
+       "RAJ",
+       "DHAKA",
+       "0152390",
+       "30,000"
+      ],
+      [
+       "1003",
+       "RICHI",
+       "SYLHET",
+       "0182341",
+       "35,000"
+      ],
+      [
+       "1004",
+       "ARJUN",
+       "SUNAMGONJ",
+       "0192311",
+       "40,000"
+      ]
+     ]
+    }
+   ],
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0084",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "৪০ জন ছাত্র এবং ৬০ জন ছাত্রীর তথ্য রয়েছে। প্রত্যেক রেকর্ডে একটি ডেটাবেজে রোল, নাম জন্ম তারিখ এবং GPA নাকক চারটি ফিì আছে।\nউদ্দীপকে কতটি রেকর্ড-এর উল্লেখ রয়েছে?",
+   "options": {
+    "ক": "৪",
+    "খ": "৪০",
+    "গ": "৬০",
+    "ঘ": "১০০"
+   },
+   "answer": null,
+   "source": "কু. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0085",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "৪০ জন ছাত্র এবং ৬০ জন ছাত্রীর তথ্য রয়েছে। প্রত্যেক রেকর্ডে একটি ডেটাবেজে রোল, নাম জন্ম তারিখ এবং GPA নাকক চারটি ফিì আছে।\nকুয়েরি বলতে কী বুঝ?",
+   "options": {
+    "ক": " ডেটাবেজে ডেটা সবসময় আপডেট রাখা",
+    "খ": "ডেটাবেজে ফাইলসমূহ যথাযথ সংরক্ষণ করা",
+    "গ": "প্রয়োজনমাফিক ডেটা সরবরাহ করা",
+    "ঘ": "ডেটাবেজের টেবিলসমূহ সাজিয়ে রাখা।"
+   },
+   "answer": null,
+   "source": "ঢা. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0086",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোন একটি কলেজের তিন হাজার ছাত্রের জন্য তৈরিকৃত ডেটাবেজে পরীক্ষা সম্পর্কিত তথ্যের জন্য exam এবং ব্যক্তিগত তথ্যের জন্য personal নামক ডেটা ফাইল তৈরি করা হয়েছে।\nউভয় ফাইলের মধ্যে সম্পর্ক স্থাপনের জন্য কোন ফিìটি অত্যাবশ্যক?",
+   "options": {
+    "ক": "Name",
+    "খ": "Roll",
+    "গ": "Salary",
+    "ঘ": "Age"
+   },
+   "answer": null,
+   "source": "চ.বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0087",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোন একটি কলেজের তিন হাজার ছাত্রের জন্য তৈরিকৃত ডেটাবেজে পরীক্ষা সম্পর্কিত তথ্যের জন্য exam এবং ব্যক্তিগত তথ্যের জন্য personal নামক ডেটা ফাইল তৈরি করা হয়েছে।\nRoll ফিেìর ডেটা টাইপ হতে পারে− \ni. byte ii. text\niii. integer\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "চ.বো. ২০১৭",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0088",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "টেবিল-১\nটেবিল-২\nউদ্দীপকের ১নং টেবিলের ১নং ফিেìর বৈশিষ্ট্য হতে\nপারে — \ni. ডুপ্লিকেট মান বিরুদ্ধ ii. ডেটা টাইপ অটো নাম্বার\niii. ইন্ডেক্সিং সুবিধা সম্বলিত\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "ঢা. বো. ২০১৬",
+   "tables": [
+    {
+     "head": [
+      "Roll",
+      "Name",
+      "Date of Birth"
+     ],
+     "rows": [
+      [
+       "| |"
+      ]
+     ]
+    },
+    {
+     "head": [
+      "Script No",
+      "Roll",
+      "Subject"
+     ],
+     "rows": [
+      [
+       "| |"
+      ]
+     ]
+    }
+   ],
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0089",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "টেবিল-১\nটেবিল-২\nউদ্দীপকের টেবিলদ্বয়ের রিলেশনশীপের ক্ষেত্রে কোনটি প্রযোজ্য?",
+   "options": {
+    "ক": "টেবিলদ্বয়ের ১ নং ফিì সমজাতীয় হতে হবে",
+    "খ": "Roll ফিìদ্বয় সমবৈশিষ্ট্যের হতে হবে",
+    "গ": "Roll ফিেìর ডেটাসমূহ ভিন্ন ভিন্ন হতে হবে",
+    "ঘ": "টেবিল-২ তে নতুন ফিì যুক্ত করতে হবে"
+   },
+   "answer": null,
+   "source": "ঢা. বো. ২০১৬",
+   "tables": [
+    {
+     "head": [
+      "Roll",
+      "Name",
+      "Date of Birth"
+     ],
+     "rows": [
+      [
+       "| |"
+      ]
+     ]
+    },
+    {
+     "head": [
+      "Script No",
+      "Roll",
+      "Subject"
+     ],
+     "rows": [
+      [
+       "| |"
+      ]
+     ]
+    }
+   ],
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0090",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "রনি তার দোকানের দৈনিক হিসাব লিখেন। এতে তার অনেক সময় ও ব্যবসায় ক্ষতি হয়। সমস্যা সমাধানের জন্য বিশেষজ্ঞের পরামর্শে DBMS ব্যবহারের সিদ্ধান্ত নেন।\nউদ্দীপকে উল্লিখিত কাজ কোনটির সাহায্যে সহজে করা যায়?",
+   "options": {
+    "ক": "MS Excel",
+    "খ": "MS Access",
+    "গ": "MS Word",
+    "ঘ": "HTML."
+   },
+   "answer": null,
+   "source": "য. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0091",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "রনি তার দোকানের দৈনিক হিসাব লিখেন। এতে তার অনেক সময় ও ব্যবসায় ক্ষতি হয়। সমস্যা সমাধানের জন্য বিশেষজ্ঞের পরামর্শে DBMS ব্যবহারের সিদ্ধান্ত নেন।\nবেতন ২০,০০০ টাকার অধিক বুঝাতে কোনটি ব্যবহার করতে হবে?",
+   "options": {
+    "ক": "= < ২০,০০০",
+    "খ": "> ২০,০০০",
+    "গ": ">= ২০,০০০",
+    "ঘ": "< ২০,০০০"
+   },
+   "answer": null,
+   "source": "য. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0092",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "ডেটাবেজ−এ কোনো রেকর্ড সংযোজন ও সংশোধন করলে কি হয়?",
+   "options": {
+    "ক": "ইনডেক্স বক্সফাইল আপডেট হয়",
+    "খ": "সর্ট করা ফাইল আপডেট হয়",
+    "গ": "নতুন করে ইনডেক্স করতে হয়",
+    "ঘ": "রেকর্ডগুলোর অ্যাড্রেস সাজানো হয়"
+   },
+   "answer": null,
+   "source": "মা. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0093",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "প্রত্যেকটি এট্রিবিউটে যে মান থাকে তাকে কী বলে?",
+   "options": {
+    "ক": "ভ্যালু",
+    "খ": "রেকর্ড",
+    "গ": "ফিì",
+    "ঘ": "ডেটা"
+   },
+   "answer": null,
+   "source": "মা. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0094",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি সরকারি প্রতিষ্ঠান স্বয়ংক্রিয়ভাবে তথ্য সংরক্ষণে আগ্রহী। তাই প্রতিষ্ঠানটি একটি সফটওয়্যার ফার্মের সাথে চুক্তি কয়ে এবং সে অনুযায়ী ফার্মটি প্রতিষ্ঠানের জন্য প্রয়োজনীয় প্রযুক্তিতে সুবিধা প্রদান করে। এতে প্রতিষ্ঠানের যাবতীয় তথ্য বিশ্লেষণ পূর্বের চেয়ে দ্রুত গতিতে সম্পন্ন হচ্ছে।\nউদ্দীপকের প্রতিষ্ঠানটির জন্য কোন সফটওয়্যার ব্যবহার করা হয়েছে?",
+   "options": {
+    "ক": "Oracle",
+    "খ": "Nexus",
+    "গ": "firefox",
+    "ঘ": "Paseat"
+   },
+   "answer": null,
+   "source": "রা. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0095",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি সরকারি প্রতিষ্ঠান স্বয়ংক্রিয়ভাবে তথ্য সংরক্ষণে আগ্রহী। তাই প্রতিষ্ঠানটি একটি সফটওয়্যার ফার্মের সাথে চুক্তি কয়ে এবং সে অনুযায়ী ফার্মটি প্রতিষ্ঠানের জন্য প্রয়োজনীয় প্রযুক্তিতে সুবিধা প্রদান করে। এতে প্রতিষ্ঠানের যাবতীয় তথ্য বিশ্লেষণ পূর্বের চেয়ে দ্রুত গতিতে সম্পন্ন হচ্ছে।\nউদ্দীপকের প্রতিষ্ঠানটির বর্তমান সিদ্ধান্তের ফলে কি ঘটতে পারে?",
+   "options": {
+    "ক": "জনবল বাড়াতে হবে",
+    "খ": "তথ্য ব্যবস্থাপনার খরচ বৃদ্ধি পাবে",
+    "গ": "চাহিদা মাফিক রিপোর্ট পাবে",
+    "ঘ": "নিরাপত্তা বিঘ্নিত হবে"
+   },
+   "answer": null,
+   "source": "রা. বো. ২০১৬",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0096",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি ডেটাবেজে দুইশত ছাত্রের তথ্য সংরক্ষিত আছে। প্রতিটি ছাত্রের নাম, রোল নাম্বার, জন্ম তারিখ ও জিপিএ সংবলিত ৪টি করে ফিì আছে।\nউল্লিখিত ডেটাবেজে রেকর্ডের সংখ্যা কয়টি?",
+   "options": {
+    "ক": "৪টি",
+    "খ": "২৫টি",
+    "গ": "২০০টি",
+    "ঘ": "৪০০টি"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0097",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি ডেটাবেজে দুইশত ছাত্রের তথ্য সংরক্ষিত আছে। প্রতিটি ছাত্রের নাম, রোল নাম্বার, জন্ম তারিখ ও জিপিএ সংবলিত ৪টি করে ফিì আছে।\nরোল নম্বর ফিìটি হতে পারে ⎯\ni. Text type ii. Numeric type\niii. Logical\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i",
+    "খ": "ii",
+    "গ": "iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0098",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "জহির সাহেব তার প্রতিষ্ঠানের প্রতিদিনের হিসাব-নিকাশ খাতা-কলমের মাধ্যমে সম্পন্ন করে। এতে করে প্রয়োজনীয় সিদ্ধান্ত নিতে অনেক সমস্যা হয়। তাই তিনি ডেটাবেজ ব্যবহার করার সিদ্ধান্ত নেন।\nউদ্দীপকে উল্লিখিত কাজ কম্পিউটারের মাধ্যমে স্বয়ংক্রিয়ভাবে করতে হলে জহির সাহেবকে কোন সফ্টওয়্যারটি ব্যবহার করতে হবে?",
+   "options": {
+    "ক": "MS-Power point",
+    "খ": "MS-Excel",
+    "গ": "MS-Access",
+    "ঘ": "MS-Word"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0099",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "জহির সাহেব তার প্রতিষ্ঠানের প্রতিদিনের হিসাব-নিকাশ খাতা-কলমের মাধ্যমে সম্পন্ন করে। এতে করে প্রয়োজনীয় সিদ্ধান্ত নিতে অনেক সমস্যা হয়। তাই তিনি ডেটাবেজ ব্যবহার করার সিদ্ধান্ত নেন।\nজহির সাহেব ডেটাবেস সফ্টওয়্যারটি ব্যবহার করলে যেসব সুবিধা পাবে−\ni. রিপোর্ট তৈরি ii. রেকর্ড অনুসন্ধান\niii. বায়ো-ডেটা তৈরি\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "source": "",
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0100",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপকে \"A\" কে কী বলে?",
+   "options": {
+    "ক": "রেকর্ড",
+    "খ": "ফিì",
+    "গ": "ডেটা",
+    "ঘ": "টেবিল"
+   },
+   "answer": null,
+   "source": "দি.বো. ২০১৭",
+   "tables": [
+    {
+     "head": [
+      "Roll",
+      "Name",
+      "Marks"
+     ],
+     "rows": [
+      [
+       "701",
+       "A",
+       "80"
+      ],
+      [
+       "702",
+       "B",
+       "85"
+      ]
+     ]
+    }
+   ],
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-mcq-0101",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "টেবিলের শেষ ফিেìর ডেটা টাইপ কোন ধরনের?",
+   "options": {
+    "ক": "Text",
+    "খ": "Number",
+    "গ": "Date/time",
+    "ঘ": "Memo"
+   },
+   "answer": null,
+   "source": "দি.বো. ২০১৭",
+   "tables": [
+    {
+     "head": [
+      "Roll",
+      "Name",
+      "Marks"
+     ],
+     "rows": [
+      [
+       "701",
+       "A",
+       "80"
+      ],
+      [
+       "702",
+       "B",
+       "85"
+      ]
+     ]
+    }
+   ],
+   "explanation": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-cq-0001",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিচের উদ্দীপকটি পড় এবং প্রশ্নগুলোর উত্তর দাও। \nটেবিল নং−১\nটেবিল নং−২",
+    "images": [],
+    "tables": [
+     {
+      "head": [
+       "Roll No.",
+       "Name",
+       "Address"
+      ],
+      "rows": [
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "|"
+       ]
+      ]
+     },
+     {
+      "head": [
+       "Roll No.",
+       "Group",
+       "Result"
+      ],
+      "rows": [
+       [
+        "",
+        "",
+        ""
+       ],
+       [
+        "",
+        "|"
+       ]
+      ]
+     }
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-06-cq-0001-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ডেটাবেজ কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0001-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "“মেমো” ডেটা টাইপ কেন ব্যবহার করা হয়?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0001-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "টেবিল নং-২ এর ৩নং ফিেìর ডেটা টাইপ ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0001-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের টেবিল দু’টির মধ্যে রিলেশন তৈরির সম্ভাব্যতা যাচাই কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "ঢা. বো. ২০১৬",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-cq-0002",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি শিক্ষা প্রতিষ্ঠানের ডেটাবেজ তৈরির জন্য শিক্ষার্থীদের আইডি, নাম, পিতার নাম, ঠিকানা, জন্ম তারিখ, সেকশন ইত্যাদি ফিì সংযুক্ত আছে।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-06-cq-0002-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ডেটাবেজ কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0002-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দুটি টেবিলের মধ্যে রিলেশন তৈরির প্রধান শর্ত লেখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0002-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে উল্লিখিত ফিì নিয়ে শিক্ষার্থীদের একটি ডেটাবেজ তৈরির প্রক্রিয়া ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0002-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের যে কোনো দুইটি রেকর্ড সংযোজন করার জন্য SQL কমান্ড লিখে ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "কু. বো. ২০১৬",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-cq-0003",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিচের উদ্দীপকটি পড় এবং প্রশ্নগুলোর উত্তর দাও। \nটেবিল−ক\nটেবিল−খ",
+    "images": [],
+    "tables": [
+     {
+      "head": [
+       "ROLL",
+       "MAME",
+       "DOB"
+      ],
+      "rows": [
+       [
+        "101",
+        "RAKIB",
+        "01/12/90"
+       ],
+       [
+        "102",
+        "SAFFAT",
+        "23/06/95"
+       ],
+       [
+        "103",
+        "ZARIYAH",
+        "03/08/99"
+       ]
+      ]
+     },
+     {
+      "head": [
+       "ROLL",
+       "FEES",
+       "REMARKS"
+      ],
+      "rows": [
+       [
+        "101",
+        "1250.00",
+        "PAID"
+       ],
+       [
+        "102",
+        "1000.00",
+        "PAID"
+       ],
+       [
+        "103",
+        "700.00",
+        "DUE"
+       ]
+      ]
+     }
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-06-cq-0003-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ডেটাবেজ কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0003-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ইনডেক্সিং এর তুলনায় সর্টিং এ বেশি মেমোরি প্রয়োজন হয় কেন? ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0003-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের “টেবিল-ক” এ উল্লিখিত ১নং ফিেìর ডেটা টাইপ বর্ণনা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0003-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে উল্লিখিত টেবিল দুটির মধ্যে রিলেশন তৈরি করা সম্ভব কিনা বিশ্লেষণ কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "ব. বো. ২০১৬",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-cq-0004",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিচের উদ্দীপকটি পড় এবং প্রশ্নগুলোর উত্তর দাও।",
+    "images": [],
+    "tables": [
+     {
+      "head": [
+       "Roll No",
+       "Name",
+       "ICT Marks",
+       "",
+       "Roll No",
+       "Father's Name",
+       "Address",
+       "Do B"
+      ],
+      "rows": [
+       [
+        "1",
+        "Shaheed",
+        "70",
+        "",
+        "1",
+        "M islam",
+        "Dhaka",
+        "12/11/99"
+       ],
+       [
+        "2",
+        "Kabir",
+        "65",
+        "",
+        "2",
+        "Abul",
+        "Rajshahi",
+        "12/12/99"
+       ],
+       [
+        "3",
+        "Tarck",
+        "71",
+        "",
+        "3",
+        "Ahmad",
+        "Khulna",
+        "13/12/99"
+       ],
+       [
+        "টেবিল-১",
+        "",
+        "টেবিল-২"
+       ]
+      ]
+     }
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-06-cq-0004-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ডেটাবেজ কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0004-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ডেটাবেজ ইনডেক্স ফাইল স্বয়ংক্রিয়ভাবে আপডেট হয়–বুঝিয়ে লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0004-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "টেবিল-২ এর ১ম, ২য় এবং ৪র্থ ফিেìর ডেটা টাইপ বর্ণনা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0004-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "টেবিল দুইটির মধ্যে রিলেশান তৈরী সম্ভব কিনা – ব্যাখ্যা।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "য.বো. ২০১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-cq-0005",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "জামান সাহেব বিদেশ গমনের উদ্দেশ্যে ই-টিকেটিং ব্যবস্থার সহায়তা নিলেন। তিনি দেখতে পেলেন ওয়েবসাইটে সিডিউল অনুযায়ী আসনবিন্যাস, খালিসহ সংশ্লিষ্ট বিমানের যাবতীয় তথ্য দেয়া রয়েছে। অনলাইন পেমেন্টের সুবিধা নিয়ে তিনি টিকেট সংগ্রহ করলেন।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-06-cq-0005-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "রেকর্ড কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0005-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "“সর্টিং ও ইনডেক্সিং এক নয়”− ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0005-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "জামান সাহেব কোন ধরনের ডেটাবেজ ম্যানেজমেন্টের সুবিধ গ্রহণ করলেন তা বর্ণনা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0005-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "“এ ব্যবস্থা সকল সেবাদানকারী প্রতিষ্ঠানে চালু করা গেলে ডিজিটাল বাংলাদেশ গড়ার স্বপ্ন বাস্তবে রূপ নেবে।”− বক্তব্যটি মূল্যায়ন কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "মা.বো. ২০১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-cq-0006",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "সংশ্লিষ্ট কর্তৃপক্ষ নির্বাচনের জন্য ‘ক’ এলাকার ভোটার লিস্ট হালনাগাদ করার পরিকল্পনা করছে। এজন্য প্রয়োজনীয় তথ্যগুলি সরবরাহ করার জন্য তথ্য সংগ্রহকারীকে একজন ভোটারের নাম, পিতার নাম, বয়স, ধর্ম, জন্ম তারিখ, জন্মস্থান সংগ্রহ করার জন্য বললেন। উক্ত তথ্যগুলি দিয়ে একটি ডেটাবেস ফাইল তৈরি করা হলো। অন্যদিকে নাম, বয়স ও জন্ম তারিখ ব্যবহার করে জনসংখ্যা পরিসংখ্যান করার জন্য অপর একটি ফাইল তৈরি করা হলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-06-cq-0006-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "SQL কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0006-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "“প্রাইমারী কী ফরেন কী এক নয়”− বুঝিয়ে লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0006-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে বর্ণিত নির্বাচনের জন্য ডেটাবেস ফাইলের ফিেìর টাইপের বর্ণনা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0006-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে বর্ণিত দুটি ফাইলের মধ্যে কীভাবে রিলেশন তৈরি করা যায়?− তোমার মতামত বিশ্লেষণ কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "য. বো. ২০১৬",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-cq-0007",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিচের উদ্দীপকটি পড় এবং প্রশ্নগুলোর উত্তর দাও।",
+    "images": [
+     "data/media/hsc-ict/all-rId283.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-06-cq-0007-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "রেকর্ড কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0007-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ডেটা সুরক্ষার পদ্ধতি ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0007-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের আলোকে ডেটা টাইপ ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0007-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের টেবিলদ্বয়ের মধ্যকার সম্পর্কের কারণ ও সুবিধার স্বপক্ষে তোমার মতামত ব্যক্ত কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "চ. বো. ২০১৬",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-cq-0008",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিচের উদ্দীপকটি পড় এবং প্রশ্নগুলোর উত্তর দাও।",
+    "images": [
+     "data/media/hsc-ict/all-rId284.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-06-cq-0008-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "কুয়েরী কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0008-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "দুইটি ডাটা টেবিলের প্রাইমারী কী  (Key) ফিì কখন একই হওয়া প্রয়োজন−ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0008-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "Product Table এ কোন ফিìটিকে Primary Field বিবেচনা করবে? বর্ণনা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0008-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "বাস্তবতার প্রেক্ষিতে উদ্দীপকের টেবিল দুইটিতে যে ধরনের সম্পর্কে করা যায়, ডেটাবেজ ম্যানেজমেন্ট সিস্টেমে তার প্রভাব মূল্যায়ন কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "সি. বো. ২০১৬",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-cq-0009",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "ইউনিয়ন তথ্য সেবাকেন্দ্র ওয়ার্ডভিত্তিক কম্পিউটার ডেটাবেজ সিস্টেম চালু রয়েছে। যাতে প্রতিদিনের জন্ম, মৃতু্য, বিবাহ নিবন্ধন এর তথ্য সংরক্ষণ করা হয়। হাসিবের জন্ম নিবন্ধনের জন্য তার মা তথ্যসেবা কেন্দ্রে গেলে সেখানে তাকে হাসিবের নাম, জন্ম তারিখ, পিতার নাম, মাতার নাম, ধর্ম, জাতীয়তা ও অন্যান্য যাবতীয় তথ্য প্রদান করতে হলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-06-cq-0009-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "RDBMS কি?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0009-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "“চলক ও ধ্রুবক এক নয়” ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0009-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে উল্লিখিত ফিì (Field) এর আলোকে কয়েকজনের একটি নমুনা ডাটাবেজ তৈরি কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0009-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "‘উপরোক্ত পদ্ধতি বাস্তবায়ন হলে ইউনিয়ন পর্যায়ে নাগরিক সুবিধা বৃদ্ধি পাবে’− মূল্যায়ন কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "মা. বো. ২০১৬",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-cq-0010",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "কসমোপলিটন কলেজের শিক্ষার্থীদের একটি ডেটাবেজ তৈরি করা হল। উক্ত ডেটাবেসে শিক্ষার্থীদের নাম, ক্রমিক নাম্বার, সেকশন, প্রাপ্ত নাম্বারের ফিেìর সমন্বয়ে তৈরি। ফিìগুলোতে শিক্ষার্থীদের তথ্যগুলো অগোছালোভাবে সংরক্ষণ করা আছে। ডেটাবেজটি থেকে কীভাবে দ্রুত ডেটা খুঁজে বের করা যায় সেজন্য একজন কম্পিউটার বিশেষজ্ঞ কিছু পরামর্শ দিয়েছে।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-06-cq-0010-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "রেকর্ড কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0010-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "One to One রিলেশন তৈরি করার শর্তসমূহ ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0010-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের আলোকে সংরক্ষিত অগোছালো তথ্য সাজানোর ব্যবস্থা ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0010-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের আলোকে প্রাপ্ত সুবিধাগুলো মূল্যায়ন কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-cq-0011",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "সিসটেক পাবলিক কলেজের অধ্যক্ষ পুরো কলেজের একটি ডেটাবেজ তৈরি করার সিদ্ধান্ত নেন। আইসিটির শিক্ষক মুনিরুল হাসানের সাথে এ ব্যাপারে তিনি পরামর্শ করেন।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-06-cq-0011-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "রিলেশনাল ডেটাবেজ ম্যানেজমেন্ট সিস্টেম কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0011-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "’রিপোর্ট ডেটাবেজের দর্পণ’ ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0011-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে উল্লিখিত কলেজের জন্য একটি ডেটাবেজ তৈরি কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0011-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের আলোকে সিদ্ধান্ত বাস্তবায়নে আইসিটি শিক্ষকের পরামর্শের পক্ষে তোমার মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-cq-0012",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "ডেটাবেজ তৈরির জন্য উইজার্ড ব্যবহার করা যেতে পারে। নতুন ব্যবহারকারীরা উইজার্ড ব্যবহার করে সহজেই ডেটাবেজ তৈরি করতে পারেন। কম্পিউটার ক্লাসে সাত্তার সবসময় একটি পদ্ধতি অবলম্বন করে ডেটা অনুসন্ধানের কাজ করে থাকে। কিন্তু সে পন্থায় ডেটা খুঁজে না পেয়ে শিক্ষকের কাছে জানতে চাইল কীভাবে তথ্যটি বের করা সম্ভব। তখন শিক্ষক তাকে ডেটাবেজকে ইনডেক্সিং করার পর তথ্যটি খেঁাজার পরামর্শ দিলেন।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-06-cq-0012-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "কুয়েরি কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0012-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ইন্ডেক্সিং ফাইল স্বয়ংক্রিয়ভাবে আপডেট হয় কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0012-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের নতুন ব্যবহারকারীর ডেটাবেজ তৈরির পদ্ধতি বর্ণনা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0012-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের আলোকে শিক্ষকের বর্ণিত পন্থা সাত্তারকে কীভাবে সাহায্য করবে তার স্বপক্ষে মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-cq-0013",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "সরকারি সিদ্ধান্ত মোতাবেক নরসিংদী পৌরসভার জন্ম নিবন্ধনের জন্য প্রতিটি ওয়ার্ডে ঈড়সঢ়ঁঃবৎ ইধংবফ অফিস স্থাপন করা হয়। জন্ম নিবন্ধনের জন্য যে আবশ্যকীয় তথ্যগুলো নিতে হবে তা হলো জন্ম তারিখ, লিংগ, পিতার নাম, মাতার নাম, ধর্ম ও জন্মস্থান।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-06-cq-0013-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ফরমেটেড রিপোর্ট কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0013-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ডেটাবেজ রিলেশনে প্রাইমারি কী এর প্রয়োজনীয়তা লেখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0013-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের আলোকে ডেটাবেজ তৈরি কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0013-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে বর্ণিত পদ্ধতি থেকে নরসিংদী পৌরসভা কর্তৃক প্রাপ্ত সুবিধাগুলো আলোচনা কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-cq-0014",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "গোয়েন্দা কর্মকর্তা ওসমান সাহেব একটি রাষ্ট্রীয় গোপন তথ্য তার উর্ধ্বতন কর্মকর্তার কাছে পাঠাতে চান। তিনি মাইক্রোসফ্ট ওয়ার্ডে তথ্যটি তৈরির পর নিরাপত্তার জন্য ফাইলটিকে এমএস ওয়ার্ডের নির্ধারিত পদ্ধতি অনুসরণ করে এনক্রিপ্ট করে তারপর তা সংশ্লিষ্ট কর্তৃপক্ষের নিকট পাঠিয়ে দিলেন।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-06-cq-0014-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ইনডেক্সিং কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0014-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "SQL ডেটাবেজে গুরুত্বপূর্ণ ভূমিকা পালন করে − ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0014-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "ওসমান সাহেব কীভাবে ফাইলটির গোপনীয়তা রক্ষা করলেন তা উদ্দীপকের আলোকে বর্ণনা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0014-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "ফাইলটি নিরাপদে পাঠানোর জন্য ওসমান সাহেবের গৃহীত সিদ্ধান্তের যৌক্তিকতা আলোচনা কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-cq-0015",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "শতদল কলেজের কার্যক্রম সুষ্ঠুভাবে পরিচালনার জন্য কর্তৃপক্ষ সকল স্তরে কম্পিউটার ব্যবহার উদ্যোগ নিয়েছে। শিক্ষার্থীদের জন্য একটি ডেটাবেজ তৈরি করে তাতে নাম, পিতার নাম, ঠিকানা, জন্মতারিখ, রোল নম্বর, সেকশন ইত্যাদি ফিì সংযুক্ত করার সিদ্ধান্ত নেয়া হয়েছে।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-06-cq-0015-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ডেটাবেজ কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0015-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ডেটাবেজ টেবিল ডিজাইনে ফিì টাইপ নির্বাচনের গুরুত্বপূর্ণ কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0015-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে উল্লিখিত ফিì নিয়ে ডেটাবেজ তৈরি করার প্রক্রিয়া বর্ণনা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0015-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উক্ত ডেটাবেজ থেকে কলেজ যে সব সুবিধা পেতে পারে তা বিশ্লেষণপূর্বক তোমার মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-cq-0016",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "মি. ইলিয়াস একটি কোম্পানির জেনারেল ম্যানেজার। তিনি কয়েকজন কর্মকর্তার সাথে আলোচনা করে তাদের বেতন পুনঃনির্ধারণ করার জন্য নির্বাহী পরিচালকের কাছে একটি প্রস্তাব উপস্থাপন করলেন। নির্বাহী পরিচালক বিষয়টি বিবেচনার আশ্বাস দেন এবং এমপ্লয়িদের ব্যক্তিগত ও দৈনন্দিন কাজের রিপোর্ট সংক্রান্ত তথ্যগুলো চাইলেন। ইলিয়াস সাহেব অতঃপর কর্মীদের ব্যক্তিগত তথ্য ও ওয়ার্কিং রিপোর্টের ফাইল দুটো ডেটাবেজ প্রোগ্রামের সাহায্যে একটি সম্পর্কযুক্ত ফাইলে পরিণত করে নির্বাহী পরিচালকের নিকট প্রদান করলেন।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-06-cq-0016-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ডেটাবেজ ফাইল কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0016-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "রিলেশনের জন্য টেবিলের মধ্যে অবশ্যই প্রাইমারি কী থাকতে হয় কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0016-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "এমপ্লয়িদের ব্যক্তিগত তথ্য ও ওয়ার্কিং রিপোর্টের ফাইল দুটোর সম্পর্কের ফিìটি ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0016-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "“সম্পর্কযুক্ত ফাইলটির কারণে নির্বাহী পরিচালক সহজেই যোগ্যতা অনুসারে এমপ্লয়িদের বেতন বৃদ্ধির বিষয়টি মূল্যায়ন করতে পারবেন”− বিশ্লেষণ করে বুঝিয়ে দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-cq-0017",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "কলেজিয়েট গালর্স স্কুল ও উইমেন্স কলেজের প্রিন্সিপাল স্যার ছাত্রীদের ডেটাবেজ তৈরির উদ্যোগ গ্রহণ করলেন। ছাত্রীর নাম, রোল নম্বর, পিতার মোবাইল নম্বর, ভর্তির তারিখ ফিìগুলোর সাহায্যে ডেটাবেজ তৈরি সিদ্ধান্ত নিলেন।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-06-cq-0017-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ইন্ডেক্সিং কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0017-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ডেটাবেজে সর্বোময় কর্তার (ডেটাবেজ অ্যাডমিনিস্ট্রেটর) ভূমিকা ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0017-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে উল্লিখিত ফিìগুলো নিয়ে Student নামের একটি ডেটাবেজ টেবিল তৈরির পদ্ধতি বর্ণনা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0017-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের ফিìগুলো নিয়ে ডেটাবেজ তৈরি করা হলে কলেজ কর্তৃপক্ষ কী কী সুবিধা-অসুবিধা পেতে পারে বলে তুমি মনে কর? বিশ্লেষণ করে তোমার মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "ঢা.বো. ২০১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-cq-0018",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "উদ্দীপকটি পড় এবং প্রশ্নগুলোর উত্তর দাও:\nউক্ত টেবিলদ্বয় থেকে যাদের বেতন 40,000 বা তার চেয়ে বেশি তাদের নাম ও পদবী দেখতে বলা হলো। “খ” নামক ব্যক্তি শর্ত সাপেক্ষে কমান্ড দিয়েই উক্ত কাজটি করে দিল কিন্তু এই প্রক্রিয়ায় একটু বেশি সময় নিচ্ছিল। ‘গ’ নামক ব্যক্তি বললো, একটি গুরুত্বপূর্ণ ফাইল তৈরি করলে উক্ত কাজটি অনেকটা দ্রুত হবে তবে ডেটা এন্ট্রিতে একটু বেশি সময় নেবে।",
+    "images": [],
+    "tables": [
+     {
+      "head": [
+       "ID",
+       "Name",
+       "Address",
+       "",
+       "SL",
+       "Designation",
+       "Salary"
+      ],
+      "rows": [
+       [
+        "1001",
+        "Anika Azad",
+        "Kushita",
+        "",
+        "1",
+        "Manager",
+        "40,000"
+       ],
+       [
+        "1002",
+        "Shafin Hasan",
+        "Dhaka",
+        "",
+        "2",
+        "Officer",
+        "25,000"
+       ],
+       [
+        "1003",
+        "Adnan Jaami",
+        "Rangpur",
+        "",
+        "3",
+        "Accountant",
+        "50,000"
+       ],
+       [
+        "Table-1",
+        "",
+        "Table-2"
+       ]
+      ]
+     }
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-06-cq-0018-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "RDBMS কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0018-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "SQL কে ডেটাবেজের হাতিয়ার বলা হয় কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0018-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উক্ত টেবিলদ্বয়ে প্রয়োজনীয় কলাম যুক্ত করে ডেটাবেজ রিলেশন তৈরি কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0018-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "“গ” ব্যক্তি যা বললো তার সাথে তুমি কি একমত? বিশ্লেষণ কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "রা. বো. ২০১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-cq-0019",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "উদ্দীপকটি পড় এবং প্রশ্নগুলোর উত্তর দাও:",
+    "images": [],
+    "tables": [
+     {
+      "head": [
+       "Student Information",
+       "",
+       "Result Sheet"
+      ],
+      "rows": [
+       [
+        "Roll",
+        "Name",
+        "",
+        "",
+        "Roll",
+        "Name",
+        "GPA"
+       ],
+       [
+        "01",
+        "Rana",
+        "Dhaka",
+        "",
+        "01",
+        "Rana",
+        "5.00"
+       ],
+       [
+        "02",
+        "Kamal",
+        "Bogar",
+        "",
+        "02",
+        "kamal",
+        "4.75"
+       ],
+       [
+        "03",
+        "Rana",
+        "Bogar",
+        "",
+        "03",
+        "Rana",
+        "5.00"
+       ]
+      ]
+     }
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-06-cq-0019-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ডেটা এনক্রিপশন কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0019-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "অ্যালগরিদম ও ফ্লোচার্টের মধ্যে পার্থক্য লিখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0019-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে Students Information table এর তথ্য খোঁজার জন্য তুমি কোন ধরনের কী ফিì ব্যবহার করবে এবং কেন? ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0019-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে ব্যবহৃত টেবিলদ্বয়ের মধ্যে কোন ধরনের রিলেশনশীপ সম্ভব ? যুক্তিসহ মতামত বিশ্লেষণ কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "কু.বো. ২০১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-cq-0020",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "নিচের উদ্দীপকটি লক্ষ কর এবং প্রশ্নগুলোর উত্তর দাও:",
+    "images": [],
+    "tables": [
+     {
+      "head": [
+       "Roll",
+       "Name",
+       "City",
+       "",
+       "Roll",
+       "Total Marks",
+       "Grade"
+      ],
+      "rows": [
+       [
+        "101",
+        "Rifat",
+        "Khulna",
+        "",
+        "101",
+        "800",
+        "A⁺"
+       ],
+       [
+        "102",
+        "Fahmid",
+        "Dhaka",
+        "",
+        "102",
+        "660",
+        "A −"
+       ],
+       [
+        "103",
+        "Fahima",
+        "Habigonj",
+        "",
+        "103",
+        "775",
+        "A"
+       ],
+       [
+        "104",
+        "Istiaq",
+        "Barisal",
+        "",
+        "104",
+        "800",
+        "A⁺"
+       ],
+       [
+        "টেবিল-১",
+        "",
+        "টেবিল-২"
+       ]
+      ]
+     }
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-06-cq-0020-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "SQL কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0020-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ডেটাবেজ ইনডেক্স ফাইল স্বয়ংক্রিয়ভাবে আপডেট হয়− ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0020-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের আলোকে ডেটা টাইপ ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0020-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে উল্লেখিত টেবিল দুটির মধ্যে সম্পর্কে তৈরির সম্ভাব্যতা ও সুবিধা যাচাই কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "ব.বো. ২০১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-cq-0021",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "উদ্দীপকটি পড় এবং প্রশ্নগুলোর উত্তর দাও:",
+    "images": [],
+    "tables": [
+     {
+      "head": [
+       "Roll",
+       "Name",
+       "F.Name",
+       "DoB",
+       "",
+       "Roll",
+       "Name",
+       "Group",
+       "GPA"
+      ],
+      "rows": [
+       [
+        "501",
+        "Rabi",
+        "Nibir",
+        "25-09-01",
+        "",
+        "501",
+        "Rabi",
+        "Bs",
+        "5.00"
+       ],
+       [
+        "502",
+        "Sanu",
+        "Kabir",
+        "06-11-02",
+        "",
+        "502",
+        "Sanu",
+        "Sc",
+        "4.95"
+       ],
+       [
+        "503",
+        "Mila",
+        "Rabbain",
+        "09-09-01",
+        "",
+        "503",
+        "Mila",
+        "Sc",
+        "4.65"
+       ],
+       [
+        "504",
+        "Rabi",
+        "Zahid",
+        "12-12-99",
+        "",
+        "504",
+        "Rabi",
+        "Bs",
+        "5.00"
+       ],
+       [
+        "Table-1",
+        "",
+        "Table-2"
+       ]
+      ]
+     }
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-06-cq-0021-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "রেকর্ড কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0021-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কেন ডাটা এনক্রিপশন করতে হয়−বর্ণনা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0021-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে Table-2 তে Roll ফিìটি না থাকলে কী সমস্যা হতো− বিশ্লেষণ কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0021-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের Table-1 ও Table-2 এর মধ্যে রিলেশন তৈরির শর্তগুলো বিশ্লেষণ কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "চ.বো. ২০১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-cq-0022",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "উদ্দীপকটি পড় এবং প্রশ্নগুলোর উত্তর দাও:",
+    "images": [],
+    "tables": [
+     {
+      "head": [
+       "Roll",
+       "Name",
+       "DOB",
+       "",
+       "Roll",
+       "Fees",
+       "Remarks"
+      ],
+      "rows": [
+       [
+        "1001",
+        "Sawpnil",
+        "21-03-1998",
+        "",
+        "1001",
+        "1570.00",
+        "Paid"
+       ],
+       [
+        "1002",
+        "Tuhin",
+        "10-02-1999",
+        "",
+        "1002",
+        "1300.00",
+        "Paid"
+       ],
+       [
+        "1003",
+        "Tonmoy",
+        "19-03-2000",
+        "",
+        "1003",
+        "780.00",
+        "Due"
+       ],
+       [
+        "টেবিল-A",
+        "",
+        "টেবিল-B"
+       ]
+      ]
+     }
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-06-cq-0022-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "SQL কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0022-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ইনডেক্স করা ফাইলে ডেটা এন্ট্রি করা হলে স্বয়ংক্রিয়ভাবে আপডেট হয়− বুঝিয়ে লেখ।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0022-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে উল্লিখিত টেবিল-A এর ফিìগুলোর ডেটা টাইপ বর্ণনা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0022-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে উল্লিখিত টেবিলদ্বয়ের মধ্যে কোন ধরনের রিলেশন তৈরি সম্ভব? যক্তিসহকারে বিশ্লেষণ কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "সি.বো. ২০১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-cq-0023",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "উদ্দীপকটি পড় এবং প্রশ্নগুলোর উত্তর দাও:",
+    "images": [],
+    "tables": [
+     {
+      "head": [
+       "Roll",
+       "Name",
+       "Date of Birth",
+       "Remarks"
+      ],
+      "rows": [
+       [
+        "101",
+        "Rima",
+        "21-10-2000",
+        ""
+       ],
+       [
+        "102",
+        "Sima",
+        "11-12-1999",
+        ""
+       ],
+       [
+        "103",
+        "Apu",
+        "13-07-1998",
+        ""
+       ],
+       [
+        "104",
+        "Jahid",
+        "22-12-1999 |"
+       ]
+      ]
+     }
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-06-cq-0023-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "রাউটার কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0023-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ক্যারেক্টর বাই ক্যারেক্টর ডেটা ট্রান্সমিট পদ্ধতি ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0023-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের টেবিল তৈরির পদক্ষেপ ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0023-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের আলোকে ডেটা সংরক্ষণ করলে কী কী সুবিধা বা অসুবিধা হতে পারে? উত্তরের স্বপক্ষে তোমার মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "দি.বো. ২০১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-06-cq-0024",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "ডেটাবেস তৈরিতে শিক্ষার্থীদের নাম, রোল, সেকশন, জিপিএ ইত্যাদি আইটেম ব্যবহার করা হয়। অনেকগুলো প্রোগ্রামের সাহায্যে নেয়া হয়। ডেটা আধুনিকীকরণ, রক্ষণাবেক্ষণ ও ব্যবস্থাপনা সুন্দর হয়।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-ict-06-cq-0024-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ডেটা এনক্রিপশন কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0024-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "বড় আর্থিক প্রতিষ্ঠানের ডেটাবেস ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0024-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের আলোকে ইউনিক ডেটা আইটেম ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-ict-06-cq-0024-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের প্রোগ্রামগুলোর প্রাথমিক কাজ সম্পর্কে তোমার মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "দি.বো. ২০১৭",
+   "review": {
+    "status": "ok"
+   }
+  }
+ ]
+}

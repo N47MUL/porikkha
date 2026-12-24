@@ -1,0 +1,28 @@
+{
+  "patternId": "hsc-ict-v1",
+  "class": "hsc",
+  "subject": "ict",
+  "title": "এইচএসসি — তথ্য ও যোগাযোগ প্রযুক্তি",
+  "fullMarks": 75,
+  "durationMinutes": 180,
+  "source": "এইচএসসি আইসিটি প্রশ্নের বিভাজন",
+  "sections": [
+    {
+      "key": "creative",
+      "heading": "সৃজনশীল প্রশ্ন",
+      "questionType": "cq",
+      "count": 8,
+      "attempt": 5,
+      "marksEach": 10,
+      "instructions": "৮টির মধ্যে যেকোনো ৫টির উত্তর দাও।"
+    },
+    {
+      "key": "mcq",
+      "heading": "বহুনির্বাচনি প্রশ্ন",
+      "questionType": "mcq",
+      "count": 25,
+      "marksEach": 1,
+      "instructions": "সঠিক উত্তরটি বেছে নাও।"
+    }
+  ]
+}

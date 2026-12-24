@@ -807,6 +807,7 @@
       "name": "এইচএসসি (একাদশ–দ্বাদশ)",
       "badge": "HSC",
       "subjects": [
+        {"id": "ict", "name": "তথ্য ও যোগাযোগ প্রযুক্তি", "pattern": "data/patterns/hsc-ict.json", "questionTypes": {"mcq": "বহুনির্বাচনি", "cq": "সৃজনশীল"}, "chapters": [{"id": "ch-01", "name": "তথ্য ও যোগাযোগ প্রযুক্তি: বিশ্ব ও বাংলাদেশ প্রেক্ষিত", "file": "data/questions/hsc/ict/ch-01.json"}, {"id": "ch-02", "name": "কমিউনিকেশন সিস্টেমস ও নেটওয়ার্কিং", "file": "data/questions/hsc/ict/ch-02.json"}, {"id": "ch-03", "name": "সংখ্যা পদ্ধতি ও ডিজিটাল ডিভাইস", "file": "data/questions/hsc/ict/ch-03.json"}, {"id": "ch-04", "name": "ওয়েব ডিজাইন পরিচিতি এবং HTML", "file": "data/questions/hsc/ict/ch-04.json"}, {"id": "ch-05", "name": "প্রোগ্রামিং ভাষা", "file": "data/questions/hsc/ict/ch-05.json"}, {"id": "ch-06", "name": "ডেটাবেজ ম্যানেজমেন্ট সিস্টেম", "file": "data/questions/hsc/ict/ch-06.json"}]},
         {
           "id": "higher-math-1",
           "name": "উচ্চতর গণিত ১ম পত্র",

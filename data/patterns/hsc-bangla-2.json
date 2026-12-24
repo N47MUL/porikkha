@@ -1,0 +1,23 @@
+{
+  "patternId": "hsc-bangla-2-v1",
+  "class": "hsc",
+  "subject": "bangla-2",
+  "title": "এইচএসসি — বাংলা ২য় পত্র (১০০ নম্বর)",
+  "fullMarks": 100,
+  "durationMinutes": 180,
+  "source": "এনসিটিবি প্রচলিত HSC বাংলা ২য় পত্র নম্বর বিভাজন (ব্যাকরণ ৩০ + নির্মিতি ৭০)",
+  "sections": [
+    { "key": "uccharon", "heading": "১. বাংলা উচ্চারণের নিয়ম", "questionType": "uccharon", "count": 1, "attempt": 1, "marksEach": 5, "instructions": "নিয়ম উদাহরণসহ লেখ অথবা প্রয়োগমূলক প্রশ্নের উত্তর দাও।" },
+    { "key": "banan", "heading": "২. বাংলা বানানের নিয়ম", "questionType": "banan", "count": 1, "attempt": 1, "marksEach": 5, "instructions": "নিয়ম উদাহরণসহ লেখ অথবা বানান শুদ্ধ করো।" },
+    { "key": "shobdo-shreni", "heading": "৩. বাংলা ভাষার ব্যাকরণিক শব্দশ্রেণি", "questionType": "shobdo-shreni", "count": 1, "attempt": 1, "marksEach": 5, "instructions": "প্রশ্নের নির্দেশনা অনুযায়ী উত্তর দাও।" },
+    { "key": "shobdo-gothon", "heading": "৪. বাংলা শব্দগঠন (উপসর্গ, প্রত্যয় ও সমাস)", "questionType": "shobdo-gothon", "count": 1, "attempt": 1, "marksEach": 5, "instructions": "প্রশ্নের নির্দেশনা অনুযায়ী উত্তর দাও।" },
+    { "key": "bakya-tattwo", "heading": "৫. বাক্যতত্ত্ব", "questionType": "bakya-tattwo", "count": 1, "attempt": 1, "marksEach": 5, "instructions": "প্রশ্নের নির্দেশনা অনুযায়ী বাক্য রূপান্তর বা প্রশ্নের উত্তর দাও।" },
+    { "key": "apoproyog", "heading": "৬. বাংলা ভাষার অপপ্রয়োগ ও শুদ্ধ প্রয়োগ", "questionType": "apoproyog", "count": 1, "attempt": 1, "marksEach": 5, "instructions": "বাক্য বা অনুচ্ছেদ শুদ্ধ করে লেখ।" },
+    { "key": "paribhashik", "heading": "৭. পারিভাষিক শব্দ / অনুবাদ", "questionType": "paribhashik", "count": 2, "attempt": 1, "marksEach": 10, "instructions": "২টি থেকে যেকোনো ১টির উত্তর দাও।" },
+    { "key": "dinlipi", "heading": "৮. দিনলিপি / প্রতিবেদন রচনা", "questionType": "dinlipi", "count": 2, "attempt": 1, "marksEach": 10, "instructions": "২টি থেকে যেকোনো ১টির উত্তর দাও।" },
+    { "key": "email", "heading": "৯. বৈদ্যুতিন চিঠি (ই-মেইল) / আবেদনপত্র", "questionType": "email", "count": 2, "attempt": 1, "marksEach": 10, "instructions": "২টি থেকে যেকোনো ১টির উত্তর দাও।" },
+    { "key": "sarangsho", "heading": "১০. সারাংশ / ভাবসম্প্রসারণ", "questionType": "sarangsho", "count": 2, "attempt": 1, "marksEach": 10, "instructions": "২টি থেকে যেকোনো ১টির উত্তর দাও।" },
+    { "key": "songlap", "heading": "১১. সংলাপ / খুদে গল্প", "questionType": "songlap", "count": 2, "attempt": 1, "marksEach": 10, "instructions": "২টি থেকে যেকোনো ১টির উত্তর দাও।" },
+    { "key": "rochona", "heading": "১২. প্রবন্ধ রচনা", "questionType": "rochona", "count": 5, "attempt": 1, "marksEach": 20, "instructions": "৫টি থেকে যেকোনো ১টির উত্তর দাও।" }
+  ]
+}

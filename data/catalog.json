@@ -807,7 +807,47 @@
       "name": "এইচএসসি (একাদশ–দ্বাদশ)",
       "badge": "HSC",
       "subjects": [
-        {"id": "ict", "name": "তথ্য ও যোগাযোগ প্রযুক্তি", "pattern": "data/patterns/hsc-ict.json", "questionTypes": {"mcq": "বহুনির্বাচনি", "cq": "সৃজনশীল"}, "chapters": [{"id": "ch-01", "name": "তথ্য ও যোগাযোগ প্রযুক্তি: বিশ্ব ও বাংলাদেশ প্রেক্ষিত", "file": "data/questions/hsc/ict/ch-01.json"}, {"id": "ch-02", "name": "কমিউনিকেশন সিস্টেমস ও নেটওয়ার্কিং", "file": "data/questions/hsc/ict/ch-02.json"}, {"id": "ch-03", "name": "সংখ্যা পদ্ধতি ও ডিজিটাল ডিভাইস", "file": "data/questions/hsc/ict/ch-03.json"}, {"id": "ch-04", "name": "ওয়েব ডিজাইন পরিচিতি এবং HTML", "file": "data/questions/hsc/ict/ch-04.json"}, {"id": "ch-05", "name": "প্রোগ্রামিং ভাষা", "file": "data/questions/hsc/ict/ch-05.json"}, {"id": "ch-06", "name": "ডেটাবেজ ম্যানেজমেন্ট সিস্টেম", "file": "data/questions/hsc/ict/ch-06.json"}]},
+        {
+          "id": "ict",
+          "name": "তথ্য ও যোগাযোগ প্রযুক্তি",
+          "pattern": "data/patterns/hsc-ict.json",
+          "questionTypes": {
+            "mcq": "বহুনির্বাচনি",
+            "cq": "সৃজনশীল"
+          },
+          "chapters": [
+            {
+              "id": "ch-01",
+              "name": "তথ্য ও যোগাযোগ প্রযুক্তি: বিশ্ব ও বাংলাদেশ প্রেক্ষিত",
+              "file": "data/questions/hsc/ict/ch-01.json"
+            },
+            {
+              "id": "ch-02",
+              "name": "কমিউনিকেশন সিস্টেমস ও নেটওয়ার্কিং",
+              "file": "data/questions/hsc/ict/ch-02.json"
+            },
+            {
+              "id": "ch-03",
+              "name": "সংখ্যা পদ্ধতি ও ডিজিটাল ডিভাইস",
+              "file": "data/questions/hsc/ict/ch-03.json"
+            },
+            {
+              "id": "ch-04",
+              "name": "ওয়েব ডিজাইন পরিচিতি এবং HTML",
+              "file": "data/questions/hsc/ict/ch-04.json"
+            },
+            {
+              "id": "ch-05",
+              "name": "প্রোগ্রামিং ভাষা",
+              "file": "data/questions/hsc/ict/ch-05.json"
+            },
+            {
+              "id": "ch-06",
+              "name": "ডেটাবেজ ম্যানেজমেন্ট সিস্টেম",
+              "file": "data/questions/hsc/ict/ch-06.json"
+            }
+          ]
+        },
         {
           "id": "higher-math-1",
           "name": "উচ্চতর গণিত ১ম পত্র",
@@ -822,15 +862,51 @@
               "name": "ম্যাট্রিক্স ও নির্ণায়ক",
               "file": "data/questions/hsc/higher-math-1/ch-01.json"
             },
-          {"id": "ch-02", "name": "ভেক্টর", "file": "data/questions/hsc/higher-math-1/ch-02.json"},
-          {"id": "ch-03", "name": "সরলরেখা", "file": "data/questions/hsc/higher-math-1/ch-03.json"},
-          {"id": "ch-04", "name": "বৃত্ত", "file": "data/questions/hsc/higher-math-1/ch-04.json"},
-          {"id": "ch-05", "name": "বিন্যাস ও সমাবেশ", "file": "data/questions/hsc/higher-math-1/ch-05.json"},
-          {"id": "ch-06", "name": "ত্রিকোণমিতিক অনুপাত", "file": "data/questions/hsc/higher-math-1/ch-06.json"},
-          {"id": "ch-07", "name": "সংযুক্ত কোণের ত্রিকোণমিতিক অনুপাত", "file": "data/questions/hsc/higher-math-1/ch-07.json"},
-          {"id": "ch-08", "name": "ফাংশন ও ফাংশনের লেখচিত্র", "file": "data/questions/hsc/higher-math-1/ch-08.json"},
-          {"id": "ch-09", "name": "অন্তরীকরণ", "file": "data/questions/hsc/higher-math-1/ch-09.json"},
-          {"id": "ch-10", "name": "যোগজীকরণ", "file": "data/questions/hsc/higher-math-1/ch-10.json"}
+            {
+              "id": "ch-02",
+              "name": "ভেক্টর",
+              "file": "data/questions/hsc/higher-math-1/ch-02.json"
+            },
+            {
+              "id": "ch-03",
+              "name": "সরলরেখা",
+              "file": "data/questions/hsc/higher-math-1/ch-03.json"
+            },
+            {
+              "id": "ch-04",
+              "name": "বৃত্ত",
+              "file": "data/questions/hsc/higher-math-1/ch-04.json"
+            },
+            {
+              "id": "ch-05",
+              "name": "বিন্যাস ও সমাবেশ",
+              "file": "data/questions/hsc/higher-math-1/ch-05.json"
+            },
+            {
+              "id": "ch-06",
+              "name": "ত্রিকোণমিতিক অনুপাত",
+              "file": "data/questions/hsc/higher-math-1/ch-06.json"
+            },
+            {
+              "id": "ch-07",
+              "name": "সংযুক্ত কোণের ত্রিকোণমিতিক অনুপাত",
+              "file": "data/questions/hsc/higher-math-1/ch-07.json"
+            },
+            {
+              "id": "ch-08",
+              "name": "ফাংশন ও ফাংশনের লেখচিত্র",
+              "file": "data/questions/hsc/higher-math-1/ch-08.json"
+            },
+            {
+              "id": "ch-09",
+              "name": "অন্তরীকরণ",
+              "file": "data/questions/hsc/higher-math-1/ch-09.json"
+            },
+            {
+              "id": "ch-10",
+              "name": "যোগজীকরণ",
+              "file": "data/questions/hsc/higher-math-1/ch-10.json"
+            }
           ]
         },
         {
@@ -841,16 +917,56 @@
             "cq": "সৃজনশীল"
           },
           "chapters": [
-            {"id": "ch-01", "name": "বাস্তব সংখ্যা ও অসমতা", "file": "data/questions/hsc/higher-math-2/ch-01.json"},
-            {"id": "ch-02", "name": "যোগাশ্রয়ী প্রোগ্রাম", "file": "data/questions/hsc/higher-math-2/ch-02.json"},
-            {"id": "ch-03", "name": "জটিল সংখ্যা", "file": "data/questions/hsc/higher-math-2/ch-03.json"},
-            {"id": "ch-04", "name": "বহুপদী ও বহুপদী সমীকরণ", "file": "data/questions/hsc/higher-math-2/ch-04.json"},
-            {"id": "ch-05", "name": "দ্বিপদী বিস্তৃতি", "file": "data/questions/hsc/higher-math-2/ch-05.json"},
-            {"id": "ch-06", "name": "কনিক", "file": "data/questions/hsc/higher-math-2/ch-06.json"},
-            {"id": "ch-07", "name": "বিপরীত ত্রিকোণমিতিক ফাংশন ও ত্রিকোণমিতিক সমীকরণ", "file": "data/questions/hsc/higher-math-2/ch-07.json"},
-            {"id": "ch-08", "name": "স্থিতিবিদ্যা", "file": "data/questions/hsc/higher-math-2/ch-08.json"},
-            {"id": "ch-09", "name": "সমতলে বস্তুকণার গতি", "file": "data/questions/hsc/higher-math-2/ch-09.json"},
-            {"id": "ch-10", "name": "বিস্তার পরিমাপ ও সম্ভাবনা", "file": "data/questions/hsc/higher-math-2/ch-10.json"}
+            {
+              "id": "ch-01",
+              "name": "বাস্তব সংখ্যা ও অসমতা",
+              "file": "data/questions/hsc/higher-math-2/ch-01.json"
+            },
+            {
+              "id": "ch-02",
+              "name": "যোগাশ্রয়ী প্রোগ্রাম",
+              "file": "data/questions/hsc/higher-math-2/ch-02.json"
+            },
+            {
+              "id": "ch-03",
+              "name": "জটিল সংখ্যা",
+              "file": "data/questions/hsc/higher-math-2/ch-03.json"
+            },
+            {
+              "id": "ch-04",
+              "name": "বহুপদী ও বহুপদী সমীকরণ",
+              "file": "data/questions/hsc/higher-math-2/ch-04.json"
+            },
+            {
+              "id": "ch-05",
+              "name": "দ্বিপদী বিস্তৃতি",
+              "file": "data/questions/hsc/higher-math-2/ch-05.json"
+            },
+            {
+              "id": "ch-06",
+              "name": "কনিক",
+              "file": "data/questions/hsc/higher-math-2/ch-06.json"
+            },
+            {
+              "id": "ch-07",
+              "name": "বিপরীত ত্রিকোণমিতিক ফাংশন ও ত্রিকোণমিতিক সমীকরণ",
+              "file": "data/questions/hsc/higher-math-2/ch-07.json"
+            },
+            {
+              "id": "ch-08",
+              "name": "স্থিতিবিদ্যা",
+              "file": "data/questions/hsc/higher-math-2/ch-08.json"
+            },
+            {
+              "id": "ch-09",
+              "name": "সমতলে বস্তুকণার গতি",
+              "file": "data/questions/hsc/higher-math-2/ch-09.json"
+            },
+            {
+              "id": "ch-10",
+              "name": "বিস্তার পরিমাপ ও সম্ভাবনা",
+              "file": "data/questions/hsc/higher-math-2/ch-10.json"
+            }
           ]
         },
         {
@@ -893,13 +1009,38 @@
         {
           "id": "chemistry-2",
           "name": "রসায়ন ২য় পত্র",
-          "questionTypes": {"mcq": "বহুনির্বাচনি", "cq": "সৃজনশীল", "gyan": "জ্ঞানমূলক", "onudhabon": "অনুধাবনমূলক"},
+          "questionTypes": {
+            "mcq": "বহুনির্বাচনি",
+            "cq": "সৃজনশীল",
+            "gyan": "জ্ঞানমূলক",
+            "onudhabon": "অনুধাবনমূলক"
+          },
           "chapters": [
-            {"id": "ch-01", "name": "পরিবেশ রসায়ন", "file": "data/questions/hsc/chemistry-2/ch-01.json"},
-            {"id": "ch-02", "name": "জৈব রসায়ন", "file": "data/questions/hsc/chemistry-2/ch-02.json"},
-            {"id": "ch-03", "name": "পরিমাণগত রসায়ন", "file": "data/questions/hsc/chemistry-2/ch-03.json"},
-            {"id": "ch-04", "name": "তড়িৎ রসায়ন", "file": "data/questions/hsc/chemistry-2/ch-04.json"},
-            {"id": "ch-05", "name": "অর্থনৈতিক রসায়ন", "file": "data/questions/hsc/chemistry-2/ch-05.json"}
+            {
+              "id": "ch-01",
+              "name": "পরিবেশ রসায়ন",
+              "file": "data/questions/hsc/chemistry-2/ch-01.json"
+            },
+            {
+              "id": "ch-02",
+              "name": "জৈব রসায়ন",
+              "file": "data/questions/hsc/chemistry-2/ch-02.json"
+            },
+            {
+              "id": "ch-03",
+              "name": "পরিমাণগত রসায়ন",
+              "file": "data/questions/hsc/chemistry-2/ch-03.json"
+            },
+            {
+              "id": "ch-04",
+              "name": "তড়িৎ রসায়ন",
+              "file": "data/questions/hsc/chemistry-2/ch-04.json"
+            },
+            {
+              "id": "ch-05",
+              "name": "অর্থনৈতিক রসায়ন",
+              "file": "data/questions/hsc/chemistry-2/ch-05.json"
+            }
           ]
         },
         {
@@ -965,83 +1106,486 @@
         {
           "id": "physics-2",
           "name": "পদার্থবিজ্ঞান ২য় পত্র",
-          "questionTypes": {"mcq": "বহুনির্বাচনি", "cq": "সৃজনশীল"},
+          "questionTypes": {
+            "mcq": "বহুনির্বাচনি",
+            "cq": "সৃজনশীল"
+          },
           "chapters": [
-            {"id": "ch-01", "name": "তাপগতিবিদ্যা", "file": "data/questions/hsc/physics-2/ch-01.json"},
-            {"id": "ch-02", "name": "স্থির তড়িৎ", "file": "data/questions/hsc/physics-2/ch-02.json"},
-            {"id": "ch-03", "name": "চল তড়িৎ", "file": "data/questions/hsc/physics-2/ch-03.json"},
-            {"id": "ch-04", "name": "তড়িৎ প্রবাহের চৌম্বক ক্রিয়া ও চুম্বকত্ব", "file": "data/questions/hsc/physics-2/ch-04.json"},
-            {"id": "ch-05", "name": "তাড়িতচৌম্বকীয় আবেশ ও পরিবর্তী প্রবাহ", "file": "data/questions/hsc/physics-2/ch-05.json"},
-            {"id": "ch-06", "name": "জ্যামিতিক আলোকবিজ্ঞান", "file": "data/questions/hsc/physics-2/ch-06.json"},
-            {"id": "ch-07", "name": "ভৌত আলোকবিজ্ঞান", "file": "data/questions/hsc/physics-2/ch-07.json"},
-            {"id": "ch-08", "name": "আধুনিক পদার্থবিজ্ঞানের সূচনা", "file": "data/questions/hsc/physics-2/ch-08.json"},
-            {"id": "ch-09", "name": "পরমাণুর মডেল এবং নিউক্লিয়ার পদার্থবিজ্ঞান", "file": "data/questions/hsc/physics-2/ch-09.json"},
-            {"id": "ch-10", "name": "সেমিকন্ডাক্টর ও ইলেকট্রনিক্স", "file": "data/questions/hsc/physics-2/ch-10.json"},
-            {"id": "ch-11", "name": "জ্যোতির্বিজ্ঞান", "file": "data/questions/hsc/physics-2/ch-11.json"}
+            {
+              "id": "ch-01",
+              "name": "তাপগতিবিদ্যা",
+              "file": "data/questions/hsc/physics-2/ch-01.json"
+            },
+            {
+              "id": "ch-02",
+              "name": "স্থির তড়িৎ",
+              "file": "data/questions/hsc/physics-2/ch-02.json"
+            },
+            {
+              "id": "ch-03",
+              "name": "চল তড়িৎ",
+              "file": "data/questions/hsc/physics-2/ch-03.json"
+            },
+            {
+              "id": "ch-04",
+              "name": "তড়িৎ প্রবাহের চৌম্বক ক্রিয়া ও চুম্বকত্ব",
+              "file": "data/questions/hsc/physics-2/ch-04.json"
+            },
+            {
+              "id": "ch-05",
+              "name": "তাড়িতচৌম্বকীয় আবেশ ও পরিবর্তী প্রবাহ",
+              "file": "data/questions/hsc/physics-2/ch-05.json"
+            },
+            {
+              "id": "ch-06",
+              "name": "জ্যামিতিক আলোকবিজ্ঞান",
+              "file": "data/questions/hsc/physics-2/ch-06.json"
+            },
+            {
+              "id": "ch-07",
+              "name": "ভৌত আলোকবিজ্ঞান",
+              "file": "data/questions/hsc/physics-2/ch-07.json"
+            },
+            {
+              "id": "ch-08",
+              "name": "আধুনিক পদার্থবিজ্ঞানের সূচনা",
+              "file": "data/questions/hsc/physics-2/ch-08.json"
+            },
+            {
+              "id": "ch-09",
+              "name": "পরমাণুর মডেল এবং নিউক্লিয়ার পদার্থবিজ্ঞান",
+              "file": "data/questions/hsc/physics-2/ch-09.json"
+            },
+            {
+              "id": "ch-10",
+              "name": "সেমিকন্ডাক্টর ও ইলেকট্রনিক্স",
+              "file": "data/questions/hsc/physics-2/ch-10.json"
+            },
+            {
+              "id": "ch-11",
+              "name": "জ্যোতির্বিজ্ঞান",
+              "file": "data/questions/hsc/physics-2/ch-11.json"
+            }
           ]
         },
         {
           "id": "biology-1",
           "name": "জীববিজ্ঞান ১ম পত্র",
-          "questionTypes": {"mcq": "বহুনির্বাচনি", "cq": "সৃজনশীল"},
+          "questionTypes": {
+            "mcq": "বহুনির্বাচনি",
+            "cq": "সৃজনশীল"
+          },
           "chapters": [
-            {"id": "ch-01", "name": "কোষ ও এর গঠন", "file": "data/questions/hsc/biology-1/ch-01.json"},
-            {"id": "ch-02", "name": "কোষ বিভাজন", "file": "data/questions/hsc/biology-1/ch-02.json"},
-            {"id": "ch-03", "name": "কোষ রসায়ন", "file": "data/questions/hsc/biology-1/ch-03.json"},
-            {"id": "ch-04", "name": "অণুজীব", "file": "data/questions/hsc/biology-1/ch-04.json"},
-            {"id": "ch-05", "name": "শৈবাল ও ছত্রাক", "file": "data/questions/hsc/biology-1/ch-05.json"},
-            {"id": "ch-06", "name": "ব্রায়োফাইটা ও টেরিডোফাইটা", "file": "data/questions/hsc/biology-1/ch-06.json"},
-            {"id": "ch-07", "name": "নগ্নবীজী ও আবৃতবীজী উদ্ভিদ", "file": "data/questions/hsc/biology-1/ch-07.json"},
-            {"id": "ch-08", "name": "টিস্যু ও টিস্যুতন্ত্র", "file": "data/questions/hsc/biology-1/ch-08.json"},
-            {"id": "ch-09", "name": "উদ্ভিদ শারীরতত্ত্ব", "file": "data/questions/hsc/biology-1/ch-09.json"},
-            {"id": "ch-10", "name": "উদ্ভিদ প্রজনন", "file": "data/questions/hsc/biology-1/ch-10.json"},
-            {"id": "ch-11", "name": "জীবপ্রযুক্তি", "file": "data/questions/hsc/biology-1/ch-11.json"},
-            {"id": "ch-12", "name": "জীবের পরিবেশ, বিস্তার ও সংরক্ষণ", "file": "data/questions/hsc/biology-1/ch-12.json"}
+            {
+              "id": "ch-01",
+              "name": "কোষ ও এর গঠন",
+              "file": "data/questions/hsc/biology-1/ch-01.json"
+            },
+            {
+              "id": "ch-02",
+              "name": "কোষ বিভাজন",
+              "file": "data/questions/hsc/biology-1/ch-02.json"
+            },
+            {
+              "id": "ch-03",
+              "name": "কোষ রসায়ন",
+              "file": "data/questions/hsc/biology-1/ch-03.json"
+            },
+            {
+              "id": "ch-04",
+              "name": "অণুজীব",
+              "file": "data/questions/hsc/biology-1/ch-04.json"
+            },
+            {
+              "id": "ch-05",
+              "name": "শৈবাল ও ছত্রাক",
+              "file": "data/questions/hsc/biology-1/ch-05.json"
+            },
+            {
+              "id": "ch-06",
+              "name": "ব্রায়োফাইটা ও টেরিডোফাইটা",
+              "file": "data/questions/hsc/biology-1/ch-06.json"
+            },
+            {
+              "id": "ch-07",
+              "name": "নগ্নবীজী ও আবৃতবীজী উদ্ভিদ",
+              "file": "data/questions/hsc/biology-1/ch-07.json"
+            },
+            {
+              "id": "ch-08",
+              "name": "টিস্যু ও টিস্যুতন্ত্র",
+              "file": "data/questions/hsc/biology-1/ch-08.json"
+            },
+            {
+              "id": "ch-09",
+              "name": "উদ্ভিদ শারীরতত্ত্ব",
+              "file": "data/questions/hsc/biology-1/ch-09.json"
+            },
+            {
+              "id": "ch-10",
+              "name": "উদ্ভিদ প্রজনন",
+              "file": "data/questions/hsc/biology-1/ch-10.json"
+            },
+            {
+              "id": "ch-11",
+              "name": "জীবপ্রযুক্তি",
+              "file": "data/questions/hsc/biology-1/ch-11.json"
+            },
+            {
+              "id": "ch-12",
+              "name": "জীবের পরিবেশ, বিস্তার ও সংরক্ষণ",
+              "file": "data/questions/hsc/biology-1/ch-12.json"
+            }
           ]
         },
         {
           "id": "biology-2",
           "name": "জীববিজ্ঞান ২য় পত্র",
-          "questionTypes": {"mcq": "বহুনির্বাচনি", "cq": "সৃজনশীল"},
+          "questionTypes": {
+            "mcq": "বহুনির্বাচনি",
+            "cq": "সৃজনশীল"
+          },
           "chapters": [
-            {"id": "ch-01", "name": "প্রাণীর বিভিন্নতা ও শ্রেণিবিন্যাস", "file": "data/questions/hsc/biology-2/ch-01.json"},
-            {"id": "ch-02", "name": "প্রাণীর পরিচিতি", "file": "data/questions/hsc/biology-2/ch-02.json"},
-            {"id": "ch-03", "name": "মানব শারীরতত্ত্ব: পরিপাক ও শোষণ", "file": "data/questions/hsc/biology-2/ch-03.json"},
-            {"id": "ch-04", "name": "মানব শারীরতত্ত্ব: রক্ত ও সঞ্চালন", "file": "data/questions/hsc/biology-2/ch-04.json"},
-            {"id": "ch-05", "name": "মানব শারীরতত্ত্ব: শ্বসন ও শ্বাসক্রিয়া", "file": "data/questions/hsc/biology-2/ch-05.json"},
-            {"id": "ch-06", "name": "মানব শারীরতত্ত্ব: বর্জ্য ও নিষ্কাশন", "file": "data/questions/hsc/biology-2/ch-06.json"},
-            {"id": "ch-07", "name": "মানব শারীরতত্ত্ব: চলন ও অঙ্গচালনা", "file": "data/questions/hsc/biology-2/ch-07.json"},
-            {"id": "ch-08", "name": "মানব শারীরতত্ত্ব: সমন্বয় ও নিয়ন্ত্রণ", "file": "data/questions/hsc/biology-2/ch-08.json"},
-            {"id": "ch-09", "name": "মানব জীবনের ধারাবাহিকতা", "file": "data/questions/hsc/biology-2/ch-09.json"},
-            {"id": "ch-10", "name": "মানবদেহের প্রতিরক্ষা", "file": "data/questions/hsc/biology-2/ch-10.json"},
-            {"id": "ch-11", "name": "জিনতত্ত্ব ও বিবর্তন", "file": "data/questions/hsc/biology-2/ch-11.json"},
-            {"id": "ch-12", "name": "প্রাণীর আচরণ", "file": "data/questions/hsc/biology-2/ch-12.json"}
+            {
+              "id": "ch-01",
+              "name": "প্রাণীর বিভিন্নতা ও শ্রেণিবিন্যাস",
+              "file": "data/questions/hsc/biology-2/ch-01.json"
+            },
+            {
+              "id": "ch-02",
+              "name": "প্রাণীর পরিচিতি",
+              "file": "data/questions/hsc/biology-2/ch-02.json"
+            },
+            {
+              "id": "ch-03",
+              "name": "মানব শারীরতত্ত্ব: পরিপাক ও শোষণ",
+              "file": "data/questions/hsc/biology-2/ch-03.json"
+            },
+            {
+              "id": "ch-04",
+              "name": "মানব শারীরতত্ত্ব: রক্ত ও সঞ্চালন",
+              "file": "data/questions/hsc/biology-2/ch-04.json"
+            },
+            {
+              "id": "ch-05",
+              "name": "মানব শারীরতত্ত্ব: শ্বসন ও শ্বাসক্রিয়া",
+              "file": "data/questions/hsc/biology-2/ch-05.json"
+            },
+            {
+              "id": "ch-06",
+              "name": "মানব শারীরতত্ত্ব: বর্জ্য ও নিষ্কাশন",
+              "file": "data/questions/hsc/biology-2/ch-06.json"
+            },
+            {
+              "id": "ch-07",
+              "name": "মানব শারীরতত্ত্ব: চলন ও অঙ্গচালনা",
+              "file": "data/questions/hsc/biology-2/ch-07.json"
+            },
+            {
+              "id": "ch-08",
+              "name": "মানব শারীরতত্ত্ব: সমন্বয় ও নিয়ন্ত্রণ",
+              "file": "data/questions/hsc/biology-2/ch-08.json"
+            },
+            {
+              "id": "ch-09",
+              "name": "মানব জীবনের ধারাবাহিকতা",
+              "file": "data/questions/hsc/biology-2/ch-09.json"
+            },
+            {
+              "id": "ch-10",
+              "name": "মানবদেহের প্রতিরক্ষা",
+              "file": "data/questions/hsc/biology-2/ch-10.json"
+            },
+            {
+              "id": "ch-11",
+              "name": "জিনতত্ত্ব ও বিবর্তন",
+              "file": "data/questions/hsc/biology-2/ch-11.json"
+            },
+            {
+              "id": "ch-12",
+              "name": "প্রাণীর আচরণ",
+              "file": "data/questions/hsc/biology-2/ch-12.json"
+            }
           ]
         },
-        {"id": "english-1", "name": "English 1st Paper", "pattern": "data/patterns/hsc-english-1.json", "chapterLabel": ["প্রশ্নের ধরন", "Question type"], "questionTypes": {"mcq": "MCQ", "comprehension": "Comprehension Questions", "flowchart": "Information Transfer / Flow Chart", "summary": "Summarizing", "cloze-clues": "Cloze Test with Clues", "cloze": "Cloze Test without Clues", "rearrange": "Rearranging", "paragraph": "Paragraph Writing", "story": "Completing a Story", "letter": "Letter / Email", "graph": "Maps / Graphs / Charts", "theme": "Appreciating Short Stories / Poems"}, "chapters": [{"id": "ch-01", "name": "MCQ", "file": "data/questions/hsc/english-1/ch-01.json"}, {"id": "ch-02", "name": "Comprehension Questions", "file": "data/questions/hsc/english-1/ch-02.json"}, {"id": "ch-03", "name": "Information Transfer / Flow Chart", "file": "data/questions/hsc/english-1/ch-03.json"}, {"id": "ch-04", "name": "Summarizing", "file": "data/questions/hsc/english-1/ch-04.json"}, {"id": "ch-05", "name": "Cloze Test with Clues", "file": "data/questions/hsc/english-1/ch-05.json"}, {"id": "ch-06", "name": "Cloze Test without Clues", "file": "data/questions/hsc/english-1/ch-06.json"}, {"id": "ch-07", "name": "Rearranging", "file": "data/questions/hsc/english-1/ch-07.json"}, {"id": "ch-08", "name": "Paragraph Writing", "file": "data/questions/hsc/english-1/ch-08.json"}, {"id": "ch-09", "name": "Completing a Story", "file": "data/questions/hsc/english-1/ch-09.json"}, {"id": "ch-10", "name": "Letter / Email", "file": "data/questions/hsc/english-1/ch-10.json"}, {"id": "ch-11", "name": "Maps / Graphs / Charts", "file": "data/questions/hsc/english-1/ch-11.json"}, {"id": "ch-12", "name": "Appreciating Short Stories / Poems", "file": "data/questions/hsc/english-1/ch-12.json"}]},
+        {
+          "id": "english-1",
+          "name": "English 1st Paper",
+          "pattern": "data/patterns/hsc-english-1.json",
+          "chapterLabel": [
+            "প্রশ্নের ধরন",
+            "Question type"
+          ],
+          "questionTypes": {
+            "mcq": "MCQ",
+            "comprehension": "Comprehension Questions",
+            "flowchart": "Information Transfer / Flow Chart",
+            "summary": "Summarizing",
+            "cloze-clues": "Cloze Test with Clues",
+            "cloze": "Cloze Test without Clues",
+            "rearrange": "Rearranging",
+            "paragraph": "Paragraph Writing",
+            "story": "Completing a Story",
+            "letter": "Letter / Email",
+            "graph": "Maps / Graphs / Charts",
+            "theme": "Appreciating Short Stories / Poems"
+          },
+          "chapters": [
+            {
+              "id": "ch-01",
+              "name": "MCQ",
+              "file": "data/questions/hsc/english-1/ch-01.json"
+            },
+            {
+              "id": "ch-02",
+              "name": "Comprehension Questions",
+              "file": "data/questions/hsc/english-1/ch-02.json"
+            },
+            {
+              "id": "ch-03",
+              "name": "Information Transfer / Flow Chart",
+              "file": "data/questions/hsc/english-1/ch-03.json"
+            },
+            {
+              "id": "ch-04",
+              "name": "Summarizing",
+              "file": "data/questions/hsc/english-1/ch-04.json"
+            },
+            {
+              "id": "ch-05",
+              "name": "Cloze Test with Clues",
+              "file": "data/questions/hsc/english-1/ch-05.json"
+            },
+            {
+              "id": "ch-06",
+              "name": "Cloze Test without Clues",
+              "file": "data/questions/hsc/english-1/ch-06.json"
+            },
+            {
+              "id": "ch-07",
+              "name": "Rearranging",
+              "file": "data/questions/hsc/english-1/ch-07.json"
+            },
+            {
+              "id": "ch-08",
+              "name": "Paragraph Writing",
+              "file": "data/questions/hsc/english-1/ch-08.json"
+            },
+            {
+              "id": "ch-09",
+              "name": "Completing a Story",
+              "file": "data/questions/hsc/english-1/ch-09.json"
+            },
+            {
+              "id": "ch-10",
+              "name": "Letter / Email",
+              "file": "data/questions/hsc/english-1/ch-10.json"
+            },
+            {
+              "id": "ch-11",
+              "name": "Maps / Graphs / Charts",
+              "file": "data/questions/hsc/english-1/ch-11.json"
+            },
+            {
+              "id": "ch-12",
+              "name": "Appreciating Short Stories / Poems",
+              "file": "data/questions/hsc/english-1/ch-12.json"
+            }
+          ]
+        },
         {
           "id": "english-2",
           "name": "English 2nd Paper",
           "pattern": "data/patterns/hsc-english-2.json",
-          "chapterLabel": ["প্রশ্নের ধরন", "Question type"],
-          "questionTypes": {"articles": "Gap Filling: Articles", "prepositions": "Gap Filling: Prepositions", "phrases": "Gap Filling: Clues (Phrases)", "completing": "Completing Sentences", "right-form": "Right Form of Verbs", "changing": "Changing Sentences", "narration": "Narrative Style", "pronoun": "Pronoun Reference", "modifiers": "Use of Modifiers", "connectors": "Sentence Connectors", "synonym-antonym": "Synonyms and Antonyms", "punctuation": "Punctuation", "letter": "Formal Letter / Email / Application", "report": "Report Writing", "paragraph": "Paragraph Writing", "composition": "Short Composition / Free Writing"},
+          "chapterLabel": [
+            "প্রশ্নের ধরন",
+            "Question type"
+          ],
+          "questionTypes": {
+            "articles": "Gap Filling: Articles",
+            "prepositions": "Gap Filling: Prepositions",
+            "phrases": "Gap Filling: Clues (Phrases)",
+            "completing": "Completing Sentences",
+            "right-form": "Right Form of Verbs",
+            "changing": "Changing Sentences",
+            "narration": "Narrative Style",
+            "pronoun": "Pronoun Reference",
+            "modifiers": "Use of Modifiers",
+            "connectors": "Sentence Connectors",
+            "synonym-antonym": "Synonyms and Antonyms",
+            "punctuation": "Punctuation",
+            "letter": "Formal Letter / Email / Application",
+            "report": "Report Writing",
+            "paragraph": "Paragraph Writing",
+            "composition": "Short Composition / Free Writing"
+          },
           "chapters": [
-            {"id": "ch-01", "name": "Gap Filling: Articles", "file": "data/questions/hsc/english-2/ch-01.json"},
-            {"id": "ch-02", "name": "Gap Filling: Prepositions", "file": "data/questions/hsc/english-2/ch-02.json"},
-            {"id": "ch-03", "name": "Gap Filling: Clues (Phrases)", "file": "data/questions/hsc/english-2/ch-03.json"},
-            {"id": "ch-04", "name": "Completing Sentences", "file": "data/questions/hsc/english-2/ch-04.json"},
-            {"id": "ch-05", "name": "Right Form of Verbs", "file": "data/questions/hsc/english-2/ch-05.json"},
-            {"id": "ch-06", "name": "Changing Sentences", "file": "data/questions/hsc/english-2/ch-06.json"},
-            {"id": "ch-07", "name": "Narrative Style", "file": "data/questions/hsc/english-2/ch-07.json"},
-            {"id": "ch-08", "name": "Pronoun Reference", "file": "data/questions/hsc/english-2/ch-08.json"},
-            {"id": "ch-09", "name": "Use of Modifiers", "file": "data/questions/hsc/english-2/ch-09.json"},
-            {"id": "ch-10", "name": "Sentence Connectors", "file": "data/questions/hsc/english-2/ch-10.json"},
-            {"id": "ch-11", "name": "Synonyms and Antonyms", "file": "data/questions/hsc/english-2/ch-11.json"},
-            {"id": "ch-12", "name": "Punctuation", "file": "data/questions/hsc/english-2/ch-12.json"},
-            {"id": "ch-13", "name": "Formal Letter / Email / Application", "file": "data/questions/hsc/english-2/ch-13.json"},
-            {"id": "ch-14", "name": "Report Writing", "file": "data/questions/hsc/english-2/ch-14.json"},
-            {"id": "ch-15", "name": "Paragraph Writing", "file": "data/questions/hsc/english-2/ch-15.json"},
-            {"id": "ch-16", "name": "Short Composition / Free Writing", "file": "data/questions/hsc/english-2/ch-16.json"}
+            {
+              "id": "ch-01",
+              "name": "Gap Filling: Articles",
+              "file": "data/questions/hsc/english-2/ch-01.json"
+            },
+            {
+              "id": "ch-02",
+              "name": "Gap Filling: Prepositions",
+              "file": "data/questions/hsc/english-2/ch-02.json"
+            },
+            {
+              "id": "ch-03",
+              "name": "Gap Filling: Clues (Phrases)",
+              "file": "data/questions/hsc/english-2/ch-03.json"
+            },
+            {
+              "id": "ch-04",
+              "name": "Completing Sentences",
+              "file": "data/questions/hsc/english-2/ch-04.json"
+            },
+            {
+              "id": "ch-05",
+              "name": "Right Form of Verbs",
+              "file": "data/questions/hsc/english-2/ch-05.json"
+            },
+            {
+              "id": "ch-06",
+              "name": "Changing Sentences",
+              "file": "data/questions/hsc/english-2/ch-06.json"
+            },
+            {
+              "id": "ch-07",
+              "name": "Narrative Style",
+              "file": "data/questions/hsc/english-2/ch-07.json"
+            },
+            {
+              "id": "ch-08",
+              "name": "Pronoun Reference",
+              "file": "data/questions/hsc/english-2/ch-08.json"
+            },
+            {
+              "id": "ch-09",
+              "name": "Use of Modifiers",
+              "file": "data/questions/hsc/english-2/ch-09.json"
+            },
+            {
+              "id": "ch-10",
+              "name": "Sentence Connectors",
+              "file": "data/questions/hsc/english-2/ch-10.json"
+            },
+            {
+              "id": "ch-11",
+              "name": "Synonyms and Antonyms",
+              "file": "data/questions/hsc/english-2/ch-11.json"
+            },
+            {
+              "id": "ch-12",
+              "name": "Punctuation",
+              "file": "data/questions/hsc/english-2/ch-12.json"
+            },
+            {
+              "id": "ch-13",
+              "name": "Formal Letter / Email / Application",
+              "file": "data/questions/hsc/english-2/ch-13.json"
+            },
+            {
+              "id": "ch-14",
+              "name": "Report Writing",
+              "file": "data/questions/hsc/english-2/ch-14.json"
+            },
+            {
+              "id": "ch-15",
+              "name": "Paragraph Writing",
+              "file": "data/questions/hsc/english-2/ch-15.json"
+            },
+            {
+              "id": "ch-16",
+              "name": "Short Composition / Free Writing",
+              "file": "data/questions/hsc/english-2/ch-16.json"
+            }
+          ]
+        },
+        {
+          "id": "bangla-2",
+          "name": "বাংলা ২য় পত্র",
+          "pattern": "data/patterns/hsc-bangla-2.json",
+          "questionTypes": {
+            "uccharon": "বাংলা উচ্চারণের নিয়ম",
+            "banan": "বাংলা বানানের নিয়ম",
+            "shobdo-shreni": "ব্যাকরণিক শব্দশ্রেণি",
+            "shobdo-gothon": "শব্দগঠন (উপসর্গ, প্রত্যয় ও সমাস)",
+            "bakya-tattwo": "বাক্যতত্ত্ব",
+            "apoproyog": "অপপ্রয়োগ ও শুদ্ধ প্রয়োগ",
+            "paribhashik": "পারিভাষিক শব্দ",
+            "anubad": "অনুবাদ",
+            "dinlipi": "দিনলিপি",
+            "pratibedan": "প্রতিবেদন রচনা",
+            "email": "ই-মেইল",
+            "abedon": "আবেদনপত্র",
+            "sarangsho": "সারাংশ / সারমর্ম",
+            "bhab": "ভাবসম্প্রসারণ",
+            "songlap": "সংলাপ",
+            "khudegolpo": "খুদে গল্প",
+            "rochona": "প্রবন্ধ রচনা"
+          },
+          "chapters": [
+            {
+              "id": "ch-01",
+              "name": "বাংলা উচ্চারণের নিয়ম",
+              "file": "data/questions/hsc/bangla-2/ch-01.json"
+            },
+            {
+              "id": "ch-02",
+              "name": "বাংলা বানানের নিয়ম",
+              "file": "data/questions/hsc/bangla-2/ch-02.json"
+            },
+            {
+              "id": "ch-03",
+              "name": "বাংলা ভাষার ব্যাকরণিক শব্দশ্রেণি",
+              "file": "data/questions/hsc/bangla-2/ch-03.json"
+            },
+            {
+              "id": "ch-04",
+              "name": "বাংলা শব্দগঠন (উপসর্গ, প্রত্যয় ও সমাস)",
+              "file": "data/questions/hsc/bangla-2/ch-04.json"
+            },
+            {
+              "id": "ch-05",
+              "name": "বাক্যতত্ত্ব",
+              "file": "data/questions/hsc/bangla-2/ch-05.json"
+            },
+            {
+              "id": "ch-06",
+              "name": "বাংলা ভাষার অপপ্রয়োগ ও শুদ্ধ প্রয়োগ",
+              "file": "data/questions/hsc/bangla-2/ch-06.json"
+            },
+            {
+              "id": "ch-07",
+              "name": "পারিভাষিক শব্দ / অনুবাদ",
+              "file": "data/questions/hsc/bangla-2/ch-07.json"
+            },
+            {
+              "id": "ch-08",
+              "name": "দিনলিপি / প্রতিবেদন রচনা",
+              "file": "data/questions/hsc/bangla-2/ch-08.json"
+            },
+            {
+              "id": "ch-09",
+              "name": "বৈদ্যুতিন চিঠি (ই-মেইল) / আবেদনপত্র",
+              "file": "data/questions/hsc/bangla-2/ch-09.json"
+            },
+            {
+              "id": "ch-10",
+              "name": "সারাংশ / ভাবসম্প্রসারণ",
+              "file": "data/questions/hsc/bangla-2/ch-10.json"
+            },
+            {
+              "id": "ch-11",
+              "name": "সংলাপ / খুদে গল্প",
+              "file": "data/questions/hsc/bangla-2/ch-11.json"
+            },
+            {
+              "id": "ch-12",
+              "name": "প্রবন্ধ রচনা",
+              "file": "data/questions/hsc/bangla-2/ch-12.json"
+            }
           ]
         }
       ]

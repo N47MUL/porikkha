@@ -1,0 +1,119 @@
+{
+  "patternId": "hsc-english-1-v1",
+  "class": "hsc",
+  "subject": "english-1",
+  "title": "HSC — English 1st Paper",
+  "fullMarks": 100,
+  "durationMinutes": 180,
+  "source": "ব্যবহারকারীর প্রদত্ত ২০২৭ সালের মানবণ্টন",
+  "sections": [
+    {
+      "key": "mcq",
+      "heading": "1(A). MCQ",
+      "questionType": "mcq",
+      "count": 1,
+      "attempt": 1,
+      "marksEach": 5,
+      "instructions": ""
+    },
+    {
+      "key": "comprehension",
+      "heading": "1(B). Comprehension Questions",
+      "questionType": "comprehension",
+      "count": 1,
+      "attempt": 1,
+      "marksEach": 10,
+      "instructions": ""
+    },
+    {
+      "key": "flowchart",
+      "heading": "2. Information Transfer / Flow Chart",
+      "questionType": "flowchart",
+      "count": 1,
+      "attempt": 1,
+      "marksEach": 10,
+      "instructions": ""
+    },
+    {
+      "key": "summary",
+      "heading": "3. Summarizing",
+      "questionType": "summary",
+      "count": 1,
+      "attempt": 1,
+      "marksEach": 10,
+      "instructions": ""
+    },
+    {
+      "key": "cloze-clues",
+      "heading": "4. Cloze Test with Clues",
+      "questionType": "cloze-clues",
+      "count": 1,
+      "attempt": 1,
+      "marksEach": 5,
+      "instructions": ""
+    },
+    {
+      "key": "cloze",
+      "heading": "5. Cloze Test without Clues",
+      "questionType": "cloze",
+      "count": 1,
+      "attempt": 1,
+      "marksEach": 10,
+      "instructions": ""
+    },
+    {
+      "key": "rearrange",
+      "heading": "6. Rearranging",
+      "questionType": "rearrange",
+      "count": 1,
+      "attempt": 1,
+      "marksEach": 10,
+      "instructions": ""
+    },
+    {
+      "key": "paragraph",
+      "heading": "7. Paragraph Writing",
+      "questionType": "paragraph",
+      "count": 1,
+      "attempt": 1,
+      "marksEach": 10,
+      "instructions": ""
+    },
+    {
+      "key": "story",
+      "heading": "8. Completing a Story",
+      "questionType": "story",
+      "count": 1,
+      "attempt": 1,
+      "marksEach": 7,
+      "instructions": ""
+    },
+    {
+      "key": "letter",
+      "heading": "9. Letter / Email",
+      "questionType": "letter",
+      "count": 1,
+      "attempt": 1,
+      "marksEach": 5,
+      "instructions": ""
+    },
+    {
+      "key": "graph",
+      "heading": "10. Maps / Graphs / Charts",
+      "questionType": "graph",
+      "count": 1,
+      "attempt": 1,
+      "marksEach": 10,
+      "instructions": ""
+    },
+    {
+      "key": "theme",
+      "heading": "11. Appreciating Short Stories / Poems",
+      "questionType": "theme",
+      "count": 1,
+      "attempt": 1,
+      "marksEach": 8,
+      "instructions": ""
+    }
+  ]
+}

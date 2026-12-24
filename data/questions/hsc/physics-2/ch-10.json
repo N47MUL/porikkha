@@ -2212,10 +2212,10 @@
    "difficulty": "unrated",
    "difficultySource": null,
    "marks": 1,
-   "text": "বুলিয়ান বীজগণিত অনুযায়ী $\\left(\\vec{A + B}\\right)$ এর মান কত?",
+   "text": "বুলিয়ান বীজগণিত অনুযায়ী $\\overline{A + B}$ এর মান কত?",
    "options": {
-    "ক": "− . −",
-    "খ": "− + −",
+    "ক": "$\\overline{A}$ . $\\overline{B}$",
+    "খ": "$\\overline{A}$ + $\\overline{B}$",
     "গ": "A + B",
     "ঘ": "A.B"
    },
@@ -2223,7 +2223,8 @@
    "explanation": "",
    "source": "",
    "review": {
-    "status": "ok"
+    "status": "ok",
+    "note": "উৎস ফাইলে চিহ্ন হারানো; বিষয়জ্ঞান থেকে পুনরুদ্ধার"
    }
   },
   {
@@ -5169,16 +5170,17 @@
    "marks": 1,
    "text": "চিত্রের লজিক বর্তনীর আউটপুট কোনটি?",
    "options": {
-    "ক": "$\\vec{A}$B",
-    "খ": "A$\\vec{B}$",
-    "গ": "A + $\\vec{B}$",
-    "ঘ": "$\\vec{A}$ + B"
+    "ক": "$\\overline{A}$B",
+    "খ": "A$\\overline{B}$",
+    "গ": "A + $\\overline{B}$",
+    "ঘ": "$\\overline{A}$ + B"
    },
    "answer": "ঘ",
    "explanation": "",
    "source": "",
    "review": {
-    "status": "ok"
+    "status": "ok",
+    "note": "উৎস ফাইলে চিহ্ন হারানো; বিষয়জ্ঞান থেকে পুনরুদ্ধার"
    },
    "images": [
     "data/media/hsc-phy2/board-2325-image232.png"
@@ -5731,16 +5733,17 @@
    "marks": 1,
    "text": "উদ্দীপকের লজিক বর্তনীটির আউটপুট (X) কোনটি?",
    "options": {
-    "ক": "A −",
-    "খ": "− B",
-    "গ": "অ + −",
-    "ঘ": "− + ই"
+    "ক": "A$\\overline{B}$",
+    "খ": "$\\overline{A}$B",
+    "গ": "A + $\\overline{B}$",
+    "ঘ": "$\\overline{A}$ + B"
    },
    "answer": "ক",
    "explanation": "",
    "source": "",
    "review": {
-    "status": "ok"
+    "status": "ok",
+    "note": "উৎস ফাইলে চিহ্ন হারানো; বিষয়জ্ঞান থেকে পুনরুদ্ধার"
    },
    "images": [
     "data/media/hsc-phy2/top-mcq-image112.png"
@@ -5788,15 +5791,16 @@
    "text": "চিত্রে Y =?",
    "options": {
     "ক": "Y = A + B",
-    "খ": "Y = $\\vec{AB}$",
-    "গ": "Y = $\\vec{\\vec{A + B}}$",
+    "খ": "Y = $\\overline{AB}$",
+    "গ": "Y = $\\overline{\\overline{A + B}}$",
     "ঘ": "Y = AB"
    },
    "answer": "ঘ",
    "explanation": "",
    "source": "",
    "review": {
-    "status": "ok"
+    "status": "ok",
+    "note": "উৎস ফাইলে চিহ্ন হারানো; বিষয়জ্ঞান থেকে পুনরুদ্ধার"
    },
    "images": [
     "data/media/hsc-phy2/top-mcq-image145.png"

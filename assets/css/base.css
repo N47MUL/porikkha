@@ -372,7 +372,8 @@ main{padding:26px 0 56px;flex:1}
 .prac-card .qno-pill{font-weight:700;font-size:.88rem;color:#fff;background:var(--accent);border:2px solid var(--stroke);border-radius:999px;padding:2px 11px;box-shadow:2px 2px 0 var(--stroke)}
 /* Organized English/passage sub-sections & mini MCQ cards */
 .q-head-line{font-weight:700;color:#0f172a;margin:14px 0 8px;padding:7px 12px;background:#f0f9ff;border-left:4px solid var(--accent);border-radius:0 10px 10px 0;font-size:1.03rem}
-.q-sub-line{font-weight:700;color:#1e293b;margin:8px 0 3px}
+.q-sub-line{font-weight:400;color:#1e293b;margin:5px 0;padding-left:6px;line-height:1.65}
+.q-sub-no{font-weight:700;color:#0b5598;margin-right:4px}
 .q-body-line{margin:3px 0;color:#1e293b}
 .q-passage{background:#fffbeb;border-left:5px solid #0284c7;border-top:1.5px solid #fde68a;border-right:1.5px solid #fde68a;border-bottom:1.5px solid #fde68a;padding:13px 16px;border-radius:0 12px 12px 0;margin:8px 0 14px}
 .en-mcq-card{background:#f8fafc;border:1.5px solid #cbd5e1;border-radius:13px;padding:11px 14px;margin:9px 0}

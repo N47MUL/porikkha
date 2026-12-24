@@ -174,7 +174,7 @@
             i = j; continue;
           }
         }
-        out += `<div class="q-sub-line">${P.math(mNum[1] + ' ' + mNum[2])}</div>`;
+        out += `<div class="q-sub-line"><span class="q-sub-no">${P.esc(mNum[1])}</span> ${P.math(mNum[2])}</div>`;
         i++; continue;
       }
       // Bengali "অথবা," divider for HSC/SSC alternative questions

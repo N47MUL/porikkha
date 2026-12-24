@@ -5227,81 +5227,6 @@
    }
   },
   {
-   "id": "hsc-ict-03-mcq-0210",
-   "class": "hsc",
-   "subject": "ict",
-   "chapter": "ch-03",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "ডি-মরগ্যানের উপপাদ্য অনুযায়ী পাই−",
-   "options": {
-    "ক": "⎯ = − . −",
-    "খ": "⎯⎯ = −.−",
-    "গ": "− . B,⎯⎯) = − + −",
-    "ঘ": "−,⎯⎯) = −+B"
-   },
-   "answer": null,
-   "source": "য. বো. ২০১৬",
-   "explanation": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
-   "id": "hsc-ict-03-mcq-0211",
-   "class": "hsc",
-   "subject": "ict",
-   "chapter": "ch-03",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "ডি−মরগ্যান-এর উপপাদ্য কোনটি?",
-   "options": {
-    "ক": "A⊕B = −B + A−",
-    "খ": "⎯ = − + −",
-    "গ": "⊕⎯⎯ = −− + AB",
-    "ঘ": "A + AB = A"
-   },
-   "answer": null,
-   "source": "কু. বো. ২০১৬",
-   "explanation": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
-   "id": "hsc-ict-03-mcq-0212",
-   "class": "hsc",
-   "subject": "ict",
-   "chapter": "ch-03",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "কোনটি ডি−মরগ্যান-এর উপপাদ্য?",
-   "options": {
-    "ক": "⎯ = − . −",
-    "খ": "− . B,⎯⎯) = − + −",
-    "গ": "⎯⎯ = −.−",
-    "ঘ": "−,⎯⎯) = −+B"
-   },
-   "answer": null,
-   "source": "",
-   "explanation": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
    "id": "hsc-ict-03-mcq-0213",
    "class": "hsc",
    "subject": "ict",
@@ -5321,31 +5246,6 @@
    },
    "answer": "ঘ",
    "source": "রা. বো. ২০১৭",
-   "explanation": "উত্তর যাচাই করা হয়নি",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
-   "id": "hsc-ict-03-mcq-0214",
-   "class": "hsc",
-   "subject": "ict",
-   "chapter": "ch-03",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "কোনটি মৌলিক উপপাদ্য?",
-   "options": {
-    "ক": "A + 1 = A",
-    "খ": "A + 0 = A",
-    "গ": "A + − = 0",
-    "ঘ": "A + A = 1"
-   },
-   "answer": "খ",
-   "source": "ব.বো. ২০১৭",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -6448,34 +6348,6 @@
    }
   },
   {
-   "id": "hsc-ict-03-mcq-0256",
-   "class": "hsc",
-   "subject": "ict",
-   "chapter": "ch-03",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "উপরের চিত্রে আউটপুট হচ্ছে?",
-   "options": {
-    "ক": "⎯⎯⎯",
-    "খ": "− + −",
-    "গ": "⎯⎯",
-    "ঘ": "− −"
-   },
-   "answer": null,
-   "source": "রা. বো. ২০১৬",
-   "images": [
-    "data/media/hsc-ict/all-rId150.png"
-   ],
-   "explanation": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
    "id": "hsc-ict-03-mcq-0257",
    "class": "hsc",
    "subject": "ict",
@@ -6551,31 +6423,6 @@
    }
   },
   {
-   "id": "hsc-ict-03-mcq-0260",
-   "class": "hsc",
-   "subject": "ict",
-   "chapter": "ch-03",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "X-OR গেইটের আউটপুটের সমীকরণ কোনটি?",
-   "options": {
-    "ক": "Y = −−+ A",
-    "খ": "Y = A − + A",
-    "গ": "Y = A − + −B",
-    "ঘ": "Y = −− + A B"
-   },
-   "answer": null,
-   "source": "",
-   "explanation": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
    "id": "hsc-ict-03-mcq-0261",
    "class": "hsc",
    "subject": "ict",
@@ -6621,59 +6468,6 @@
    "answer": "ঘ",
    "source": "চ. বো. ২০১৬",
    "explanation": "উত্তর যাচাই করা হয়নি",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
-   "id": "hsc-ict-03-mcq-0263",
-   "class": "hsc",
-   "subject": "ict",
-   "chapter": "ch-03",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "উপরিউক্ত বর্তনীয় আউটপুট হবে−\ni. A + B ii. ⎯B + A⎯\niii. A ⊕ B\nকোনটি সঠিক?",
-   "options": {
-    "ক": "i ও ii",
-    "খ": "i ও iii",
-    "গ": "ii ও iii",
-    "ঘ": "i, ii ও iii"
-   },
-   "answer": null,
-   "source": "",
-   "images": [
-    "data/media/hsc-ict/all-rId164.png"
-   ],
-   "explanation": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
-   "id": "hsc-ict-03-mcq-0264",
-   "class": "hsc",
-   "subject": "ict",
-   "chapter": "ch-03",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "⎯⎯⎯⎯⎯−− এই সমিকরণটি সরল করতে হলে কোন সূত্র ব্যবহার করতে হবে?\ni. X ⊕ Y ii. −.y + x. −\niii. ⎯⎯⊕\nনিচের কোনটি সঠিক?",
-   "options": {
-    "ক": "i ও ii",
-    "খ": "i ও iii",
-    "গ": "ii ও iii",
-    "ঘ": "i, ii ও iii"
-   },
-   "answer": null,
-   "source": "",
-   "explanation": "",
    "review": {
     "status": "ok"
    }
@@ -6735,31 +6529,6 @@
    }
   },
   {
-   "id": "hsc-ict-03-mcq-0267",
-   "class": "hsc",
-   "subject": "ict",
-   "chapter": "ch-03",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "X-NOR গেইটের আউটপুটের সমীকরণ কোনটি?",
-   "options": {
-    "ক": "Y = −−+ A",
-    "খ": "Y = A − + A",
-    "গ": "Y = A − + −B",
-    "ঘ": "Y = −− + A B"
-   },
-   "answer": null,
-   "source": "",
-   "explanation": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
    "id": "hsc-ict-03-mcq-0268",
    "class": "hsc",
    "subject": "ict",
@@ -6779,34 +6548,6 @@
    },
    "answer": null,
    "source": "",
-   "explanation": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
-   "id": "hsc-ict-03-mcq-0269",
-   "class": "hsc",
-   "subject": "ict",
-   "chapter": "ch-03",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "উপরিউক্ত বর্তনীয় আউটপুট হবে−\ni. A + B ii. ⊕⎯⎯⎯\niii. −− + A B\nকোনটি সঠিক?",
-   "options": {
-    "ক": "i ও ii",
-    "খ": "i ও iii",
-    "গ": "ii ও iii",
-    "ঘ": "i, ii ও iii"
-   },
-   "answer": null,
-   "source": "",
-   "images": [
-    "data/media/hsc-ict/all-rId168.png"
-   ],
    "explanation": "",
    "review": {
     "status": "ok"
@@ -6911,31 +6652,6 @@
    "answer": "ক",
    "source": "",
    "explanation": "উত্তর যাচাই করা হয়নি",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
-   "id": "hsc-ict-03-mcq-0274",
-   "class": "hsc",
-   "subject": "ict",
-   "chapter": "ch-03",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "−BC + A−C + AB− + ABC লজিক ফাংশনটি কোন গেইটের মাধ্যমে এককভাবে বাস্তবায়ন করা যাবে?",
-   "options": {
-    "ক": "AND",
-    "খ": "OR",
-    "গ": "XOR",
-    "ঘ": "NOR"
-   },
-   "answer": null,
-   "source": "",
-   "explanation": "",
    "review": {
     "status": "ok"
    }
@@ -7466,31 +7182,6 @@
    }
   },
   {
-   "id": "hsc-ict-03-mcq-0296",
-   "class": "hsc",
-   "subject": "ict",
-   "chapter": "ch-03",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "A, B, C তিনটি ইনপুট হলে ফুল অ্যাডারের Sum এর আউটপুট হবে−\ni. −−C + −B− + A−− + ABC\nii. −BC + A−C + AB− + ABC\niii. A ⊕ B ⊕ C\nনিচের কোনটি সঠিক?",
-   "options": {
-    "ক": "i ও ii",
-    "খ": "i ও iii",
-    "গ": "ii ও iii",
-    "ঘ": "i, ii ও iii"
-   },
-   "answer": null,
-   "source": "",
-   "explanation": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
    "id": "hsc-ict-03-mcq-0297",
    "class": "hsc",
    "subject": "ict",
@@ -7541,31 +7232,6 @@
    }
   },
   {
-   "id": "hsc-ict-03-mcq-0299",
-   "class": "hsc",
-   "subject": "ict",
-   "chapter": "ch-03",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "F = ⎯⎯.⎯⎯ এর সরলীকৃত মান কোনটি?",
-   "options": {
-    "ক": "AB. BC",
-    "খ": "ABC",
-    "গ": "AB + AC",
-    "ঘ": "⎯⎯"
-   },
-   "answer": "গ",
-   "source": "ঢা. বো. ২০১৭",
-   "explanation": "উত্তর যাচাই করা হয়নি",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
    "id": "hsc-ict-03-mcq-0300",
    "class": "hsc",
    "subject": "ict",
@@ -7610,31 +7276,6 @@
    },
    "answer": null,
    "source": "মা. বো. ’১৬",
-   "explanation": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
-   "id": "hsc-ict-03-mcq-0302",
-   "class": "hsc",
-   "subject": "ict",
-   "chapter": "ch-03",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "F = A + ⎯B + ⎯⎯ হলে F এর সরলীকৃত মান কত?",
-   "options": {
-    "ক": "0",
-    "খ": "1",
-    "গ": "A",
-    "ঘ": "B"
-   },
-   "answer": null,
-   "source": "দি. বো. ২০১৬",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -7697,34 +7338,6 @@
    }
   },
   {
-   "id": "hsc-ict-03-mcq-0305",
-   "class": "hsc",
-   "subject": "ict",
-   "chapter": "ch-03",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "উদ্দীপকে F এর মান কত?",
-   "options": {
-    "ক": "0",
-    "খ": "1",
-    "গ": "−− + AB",
-    "ঘ": "− B + A−"
-   },
-   "answer": null,
-   "source": "",
-   "images": [
-    "data/media/hsc-ict/all-rId180.png"
-   ],
-   "explanation": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
    "id": "hsc-ict-03-mcq-0306",
    "class": "hsc",
    "subject": "ict",
@@ -7735,12 +7348,12 @@
    "difficulty": "unrated",
    "difficultySource": null,
    "marks": 1,
-   "text": "আউটপুট F এর মান কোনটি?",
+   "text": "চিত্রে ‘X’ চিহ্নিত গেইট পরিবর্তন করে কোন গেইট বসালে আউটপুট ABC হবে?",
    "options": {
-    "ক": "⎯⎯⎯⎯",
-    "খ": "A ⊕ B ⊕ C",
-    "গ": "A + B + C",
-    "ঘ": "⎯⎯"
+    "ক": "NAND",
+    "খ": "NOR",
+    "গ": "XOR",
+    "ঘ": "XNOR"
    },
    "answer": null,
    "source": "ব. বো. ২০১৬",
@@ -7781,56 +7394,6 @@
    }
   },
   {
-   "id": "hsc-ict-03-mcq-0308",
-   "class": "hsc",
-   "subject": "ict",
-   "chapter": "ch-03",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "S = ⎯⎯⎯⎯− + −C\nউদ্দীপকের সরলীকৃত রূপ কোনটি?",
-   "options": {
-    "ক": "A",
-    "খ": "B",
-    "গ": "C",
-    "ঘ": "−C"
-   },
-   "answer": null,
-   "source": "",
-   "explanation": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
-   "id": "hsc-ict-03-mcq-0309",
-   "class": "hsc",
-   "subject": "ict",
-   "chapter": "ch-03",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "S = ⎯⎯⎯⎯− + −C\nS ফাংশনটি বাস্তবায়ন করতে গেইট লাগবে−\ni. অর ii. অ্যান্ড\niii. এক্স-অর\nনিচের কোনটি সঠিক?",
-   "options": {
-    "ক": "i ও ii",
-    "খ": "i ও iii",
-    "গ": "ii ও iii",
-    "ঘ": "i, ii ও iii"
-   },
-   "answer": null,
-   "source": "",
-   "explanation": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
    "id": "hsc-ict-03-mcq-0310",
    "class": "hsc",
    "subject": "ict",
@@ -7841,12 +7404,12 @@
    "difficulty": "unrated",
    "difficultySource": null,
    "marks": 1,
-   "text": "F এর মান কত?",
+   "text": "চিত্রে NOT gate ব্যতীত অপর গেটগুলো হলো−\ni. AND + NOU gate ii. OR + NOT gate\niii. সর্বজনীন গেট\nনিচের কোনটি সঠিক?",
    "options": {
-    "ক": "⎯ + ⎯",
-    "খ": "⎯⎯⎯⎯⎯−",
-    "গ": "⎯⎯⎯⎯⎯⎯−−−−",
-    "ঘ": "⎯⎯−"
+    "ক": "i",
+    "খ": "ii",
+    "গ": "i ও ii",
+    "ঘ": "i, ii ও iii"
    },
    "answer": null,
    "source": "",
@@ -7897,12 +7460,12 @@
    "difficulty": "unrated",
    "difficultySource": null,
    "marks": 1,
-   "text": "নিচের কোন সীকরণটি সঠিক?",
+   "text": "উপরের চিত্রটি কিসের?",
    "options": {
-    "ক": "(⎯+ B)C",
-    "খ": "(⎯+B)C",
-    "গ": "(A + ⎯)⎯",
-    "ঘ": "(⎯⎯)C"
+    "ক": "OR gate",
+    "খ": "NAND gate",
+    "গ": "Nor gate",
+    "ঘ": "XOR gate\n[নোট : সঠিক উত্তরটি AND Gate হবে।]"
    },
    "answer": null,
    "source": "",
@@ -7937,31 +7500,6 @@
    "images": [
     "data/media/hsc-ict/all-rId184.png"
    ],
-   "explanation": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
-   "id": "hsc-ict-03-mcq-0314",
-   "class": "hsc",
-   "subject": "ict",
-   "chapter": "ch-03",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "Y এর মান কোনটি?",
-   "options": {
-    "ক": "− + B",
-    "খ": "A−",
-    "গ": "A + B",
-    "ঘ": "−B"
-   },
-   "answer": null,
-   "source": "কু. বো. ২০১৬",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -8059,12 +7597,12 @@
    "difficulty": "unrated",
    "difficultySource": null,
    "marks": 1,
-   "text": "এখানে Y = ?",
+   "text": "উদ্দীপকের বর্তনীর আউটপুট Y = 1 হলে A ও B এর মান কত হবে?",
    "options": {
-    "ক": "⎯⎯",
-    "খ": "A + B",
-    "গ": "AB",
-    "ঘ": "⎯⎯"
+    "ক": "A = 0 ও B = 0",
+    "খ": "A = 0 ও B = 1",
+    "গ": "A = 1 ও B = 0",
+    "ঘ": "A = 1 ও B = 1"
    },
    "answer": null,
    "source": "মা. বো. ২০১৬",
@@ -8154,34 +7692,6 @@
    "source": "দি. বো. ২০১৬",
    "images": [
     "data/media/hsc-ict/all-rId197.png"
-   ],
-   "explanation": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
-   "id": "hsc-ict-03-mcq-0322",
-   "class": "hsc",
-   "subject": "ict",
-   "chapter": "ch-03",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "চিত্রে Z এর সমীকরণ কোনটি?",
-   "options": {
-    "ক": "−Y + X−",
-    "খ": "X− + XY",
-    "গ": "−Y + XY",
-    "ঘ": "−− + XY"
-   },
-   "answer": null,
-   "source": "রা. বো. ২০১৬",
-   "images": [
-    "data/media/hsc-ict/all-rId198.png"
    ],
    "explanation": "",
    "review": {
@@ -8365,12 +7875,12 @@
    "difficulty": "unrated",
    "difficultySource": null,
    "marks": 1,
-   "text": "উদ্দীপকে লজিক সার্কিটের সরলীকৃত সমীকরণ কোনটি?",
+   "text": "উদ্দীপকের আউটপুট Y = 1 হলে, A, B ও C এর মান কত হবে?",
    "options": {
-    "ক": "⎯⎯⎯⎯⎯−−",
-    "খ": "⎯⎯⎯⎯⎯−−",
-    "গ": "⎯⎯⎯⎯⎯−−",
-    "ঘ": "⎯⎯⎯⎯⎯⎯⎯−"
+    "ক": "A = 0, B = 0 ও C = 0",
+    "খ": "A = 0, B = 0 ও C = 1",
+    "গ": "A = 0, B = 1 ও C = 1",
+    "ঘ": "A = 1, B = 1 ও C = 1"
    },
    "answer": null,
    "source": "মা.বো. ২০১৭",
@@ -10041,62 +9551,6 @@
    }
   },
   {
-   "id": "hsc-ict-03-cq-0030",
-   "class": "hsc",
-   "subject": "ict",
-   "chapter": "ch-03",
-   "type": "cq",
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 10,
-   "stimulus": {
-    "text": "নিচের উদ্দীপকটি লক্ষ কর এবং প্রশ্নগুলোর উত্তর দাও।\nF = − + −",
-    "images": []
-   },
-   "parts": [
-    {
-     "id": "hsc-ict-03-cq-0030-ka",
-     "label": "ক",
-     "level": "knowledge",
-     "marks": 1,
-     "difficulty": "unrated",
-     "text": "লজিক গেইট কী?",
-     "modelAnswer": ""
-    },
-    {
-     "id": "hsc-ict-03-cq-0030-kha",
-     "label": "খ",
-     "level": "comprehension",
-     "marks": 2,
-     "difficulty": "unrated",
-     "text": "XOR সকল মৌলিক গেইটের সমন্ি্বত গেইট−ব্যাখ্যা কর।",
-     "modelAnswer": ""
-    },
-    {
-     "id": "hsc-ict-03-cq-0030-ga",
-     "label": "গ",
-     "level": "application",
-     "marks": 3,
-     "difficulty": "unrated",
-     "text": "উদ্দীপকের ফাংশনটির লজিক চিত্র অঁাক এবং ব্যাখ্যা কর।",
-     "modelAnswer": ""
-    },
-    {
-     "id": "hsc-ict-03-cq-0030-gha",
-     "label": "ঘ",
-     "level": "higher",
-     "marks": 4,
-     "difficulty": "unrated",
-     "text": "উদ্দীপকের ফাংশনটি কি শুধু NAND গেইটের সাহায্যে বাস্তবায়ন করা সম্ভব? বিশ্লেষণ কর।",
-     "modelAnswer": ""
-    }
-   ],
-   "source": "ঢা. বো., ব. বো. ২০১৬",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
    "id": "hsc-ict-03-cq-0031",
    "class": "hsc",
    "subject": "ict",
@@ -10445,62 +9899,6 @@
    }
   },
   {
-   "id": "hsc-ict-03-cq-0037",
-   "class": "hsc",
-   "subject": "ict",
-   "chapter": "ch-03",
-   "type": "cq",
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 10,
-   "stimulus": {
-    "text": "নিচের উদ্দীপকটি পড় এবং প্রশ্নগুলোর উত্তর দাও : \nX = ⎯ + BC, Y = ⎯C + ABC + AB + B−.",
-    "images": []
-   },
-   "parts": [
-    {
-     "id": "hsc-ict-03-cq-0037-ka",
-     "label": "ক",
-     "level": "knowledge",
-     "marks": 1,
-     "difficulty": "unrated",
-     "text": "সর্বজনীন গেইট বলতে কী বুঝ?",
-     "modelAnswer": ""
-    },
-    {
-     "id": "hsc-ict-03-cq-0037-kha",
-     "label": "খ",
-     "level": "comprehension",
-     "marks": 2,
-     "difficulty": "unrated",
-     "text": "সত্যক সারণির মাধ্যমে সমীকরণ তৈরি করা যায়− ব্যাখ্যা কর।",
-     "modelAnswer": ""
-    },
-    {
-     "id": "hsc-ict-03-cq-0037-ga",
-     "label": "গ",
-     "level": "application",
-     "marks": 3,
-     "difficulty": "unrated",
-     "text": "X−কে শুধু NOR গেইটের মাধ্যমে বাস্তবায়ন করে দেখাও।",
-     "modelAnswer": ""
-    },
-    {
-     "id": "hsc-ict-03-cq-0037-gha",
-     "label": "ঘ",
-     "level": "higher",
-     "marks": 4,
-     "difficulty": "unrated",
-     "text": "“Y−কে বুলিয়ান অ্যালজেবরার সাহায্যে সরলীকরণ করার ফলে বর্তনী বাস্তবায়ন সহজ হয়েছে”− বিশ্লেষণপূর্বক উক্তিটির সত্যতা যাচাই কর।",
-     "modelAnswer": ""
-    }
-   ],
-   "source": "রা. বো. ’১৬",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
    "id": "hsc-ict-03-cq-0038",
    "class": "hsc",
    "subject": "ict",
@@ -10675,62 +10073,6 @@
    }
   },
   {
-   "id": "hsc-ict-03-cq-0041",
-   "class": "hsc",
-   "subject": "ict",
-   "chapter": "ch-03",
-   "type": "cq",
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 10,
-   "stimulus": {
-    "text": "নিচের উদ্দীপকটি পড় এবং প্রশ্নগুলোর উত্তর দাও :\nঅনেক বর্তনীতে একাধিক ইনপুট ও একটিমাত্র আউটপুট থাকে। ইনপুট মানের বিভিন্ন সমন্বয়ের ওপর আউটপুটের মান নির্ভর করে। OR গেইটে আউটপুট হয় ইনপুটের যৌক্তিক যোগফলের সমান। AND গেইটে আউটপুট হয় ইনপুটের যৌক্তিক গুণফলের সমান। NOT গেইটে আউটপুট হয় ইনপুটের বিপরীত মান। NOR গেইট দিয়ে এসব গেইট বাস্তবায়ন করা যায়।",
-    "images": []
-   },
-   "parts": [
-    {
-     "id": "hsc-ict-03-cq-0041-ka",
-     "label": "ক",
-     "level": "knowledge",
-     "marks": 1,
-     "difficulty": "unrated",
-     "text": "হাফ−অ্যাডার কী?",
-     "modelAnswer": ""
-    },
-    {
-     "id": "hsc-ict-03-cq-0041-kha",
-     "label": "খ",
-     "level": "comprehension",
-     "marks": 2,
-     "difficulty": "unrated",
-     "text": "সরল কর : −−C + −B− + A−− + ABC",
-     "modelAnswer": ""
-    },
-    {
-     "id": "hsc-ict-03-cq-0041-ga",
-     "label": "গ",
-     "level": "application",
-     "marks": 3,
-     "difficulty": "unrated",
-     "text": "উদ্দীপকের সবশেষে উল্লিখিত গেইট দিয়ে উদ্দীপকের বাকী তিনটি গেইট বাস্তবায়ন কর।",
-     "modelAnswer": ""
-    },
-    {
-     "id": "hsc-ict-03-cq-0041-gha",
-     "label": "ঘ",
-     "level": "higher",
-     "marks": 4,
-     "difficulty": "unrated",
-     "text": "উদ্দীপকের প্রথম গেইট দিয়ে এনকোডার ও দ্বিতীয় গেইট দিয়ে ডিকোডারের লজিক চিত্র অঙ্কন কর।",
-     "modelAnswer": ""
-    }
-   ],
-   "source": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
    "id": "hsc-ict-03-cq-0042",
    "class": "hsc",
    "subject": "ict",
@@ -10886,7 +10228,7 @@
      "level": "application",
      "marks": 3,
      "difficulty": "unrated",
-     "text": "16 ইনপুট বৈশিষ্ট্য F−1 এর সত্যক সারণি ও সার্কিট অঁাক।",
+     "text": "16 ইনপুট বৈশিষ্ট্য F−1 এর সত্যক সারণি ও সার্কিট আঁক।",
      "modelAnswer": ""
     },
     {
@@ -10895,7 +10237,7 @@
      "level": "higher",
      "marks": 4,
      "difficulty": "unrated",
-     "text": "F−2 এ দুই ইনপুট বিশিষ্ট  সত্যক সারণি, সমীকরণ এবং সার্কিট অঁাক।",
+     "text": "F−2 এ দুই ইনপুট বিশিষ্ট  সত্যক সারণি, সমীকরণ এবং সার্কিট আঁক।",
      "modelAnswer": ""
     }
    ],
@@ -11077,62 +10419,6 @@
    }
   },
   {
-   "id": "hsc-ict-03-cq-0048",
-   "class": "hsc",
-   "subject": "ict",
-   "chapter": "ch-03",
-   "type": "cq",
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 10,
-   "stimulus": {
-    "text": "নিচের উদ্দীপকটি পড় এবং প্রশ্নগুলোর উত্তর দাও।\nআবিদ স্যার ICT ক্লাসে লজিক ফাংশন নিয়ে আলোচনার সময় বোর্ডে লিখলেন লজিক ফাংশন Y = A−+ BC + ⎯।",
-    "images": []
-   },
-   "parts": [
-    {
-     "id": "hsc-ict-03-cq-0048-ka",
-     "label": "ক",
-     "level": "knowledge",
-     "marks": 1,
-     "difficulty": "unrated",
-     "text": "নর গেইট বলতে কী বুঝ?",
-     "modelAnswer": ""
-    },
-    {
-     "id": "hsc-ict-03-cq-0048-kha",
-     "label": "খ",
-     "level": "comprehension",
-     "marks": 2,
-     "difficulty": "unrated",
-     "text": "n সংখ্যক চলকের জন্য ডি−মরগানের উপপাদ্য বর্ণনা কর।",
-     "modelAnswer": ""
-    },
-    {
-     "id": "hsc-ict-03-cq-0048-ga",
-     "label": "গ",
-     "level": "application",
-     "marks": 3,
-     "difficulty": "unrated",
-     "text": "লজিক ফাংশনটির সত্যক সারণি লিখ।",
-     "modelAnswer": ""
-    },
-    {
-     "id": "hsc-ict-03-cq-0048-gha",
-     "label": "ঘ",
-     "level": "higher",
-     "marks": 4,
-     "difficulty": "unrated",
-     "text": "লজিক ফাংশনটির লজিক্যাল সার্কিট আঁক।",
-     "modelAnswer": ""
-    }
-   ],
-   "source": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
    "id": "hsc-ict-03-cq-0049",
    "class": "hsc",
    "subject": "ict",
@@ -11182,62 +10468,6 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "“শুধু NAND গেইট দ্বারা প্রাপ্ত সমীকরণ বাস্তবায়ন সম্ভব”− বিশ্লেষণপূর্বক উক্তিটির সত্যতা যাচাই কর।",
-     "modelAnswer": ""
-    }
-   ],
-   "source": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
-   "id": "hsc-ict-03-cq-0050",
-   "class": "hsc",
-   "subject": "ict",
-   "chapter": "ch-03",
-   "type": "cq",
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 10,
-   "stimulus": {
-    "text": "নিচের সমীকরণটি দেখ এবং প্রশ্নগুলোর উত্তর দাও।\nX = (A + ABC + AB−) (−C + BC)",
-    "images": []
-   },
-   "parts": [
-    {
-     "id": "hsc-ict-03-cq-0050-ka",
-     "label": "ক",
-     "level": "knowledge",
-     "marks": 1,
-     "difficulty": "unrated",
-     "text": "NAND gate কী?",
-     "modelAnswer": ""
-    },
-    {
-     "id": "hsc-ict-03-cq-0050-kha",
-     "label": "খ",
-     "level": "comprehension",
-     "marks": 2,
-     "difficulty": "unrated",
-     "text": "NAND এবং NOR গেটকে সর্বজনীন গেট বলা হয় কেন?",
-     "modelAnswer": ""
-    },
-    {
-     "id": "hsc-ict-03-cq-0050-ga",
-     "label": "গ",
-     "level": "application",
-     "marks": 3,
-     "difficulty": "unrated",
-     "text": "উদ্দীপকের সমীকরণ X এর যুক্তি বর্তনী অঙ্কন কর।",
-     "modelAnswer": ""
-    },
-    {
-     "id": "hsc-ict-03-cq-0050-gha",
-     "label": "ঘ",
-     "level": "higher",
-     "marks": 4,
-     "difficulty": "unrated",
-     "text": "উদ্দীপকের সমীকরণটি সরল কর এবং সরলীকৃত যুক্তি বর্তনী অঙ্কন কর।",
      "modelAnswer": ""
     }
    ],
@@ -11728,7 +10958,7 @@
     "ঘ": "UNICODE"
    },
    "answer": "ঘ",
-   "source": "ঢাকা বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "ঢাকা বোর্ড ২০২৪",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -11753,7 +10983,7 @@
     "ঘ": "(62.20)₈"
    },
    "answer": null,
-   "source": "ঢাকা বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "ঢাকা বোর্ড ২০২৪",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -11778,7 +11008,7 @@
     "ঘ": "ওরাকল"
    },
    "answer": "ক",
-   "source": "ঢাকা বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "ঢাকা বোর্ড ২০২৪",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -11803,7 +11033,7 @@
     "ঘ": "FO"
    },
    "answer": null,
-   "source": "ঢাকা বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "ঢাকা বোর্ড ২০২৪",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -11828,7 +11058,7 @@
     "ঘ": "a₂b₂"
    },
    "answer": "খ",
-   "source": "ঢাকা বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "ঢাকা বোর্ড ২০২৪",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -11853,7 +11083,7 @@
     "ঘ": "Unicode"
    },
    "answer": "খ",
-   "source": "রাজশাহী বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "রাজশাহী বোর্ড ২০২৪",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -11878,7 +11108,7 @@
     "ঘ": "i, ii ও iii"
    },
    "answer": "খ",
-   "source": "রাজশাহী বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "রাজশাহী বোর্ড ২০২৪",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -11903,7 +11133,7 @@
     "ঘ": "i, ii ও iii"
    },
    "answer": "খ",
-   "source": "রাজশাহী বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "রাজশাহী বোর্ড ২০২৪",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -11928,7 +11158,7 @@
     "ঘ": "(101.10111)₂"
    },
    "answer": null,
-   "source": "রাজশাহী বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "রাজশাহী বোর্ড ২০২৪",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -11953,7 +11183,7 @@
     "ঘ": "Uni"
    },
    "answer": "ঘ",
-   "source": "যশোর বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "যশোর বোর্ড ২০২৪",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -11978,7 +11208,7 @@
     "ঘ": "এডার"
    },
    "answer": "ঘ",
-   "source": "যশোর বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "যশোর বোর্ড ২০২৪",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -12003,7 +11233,7 @@
     "ঘ": "i, ii ও iii"
    },
    "answer": "ঘ",
-   "source": "যশোর বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "যশোর বোর্ড ২০২৪",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -12028,7 +11258,7 @@
     "ঘ": "অ্যানিকাস্ট"
    },
    "answer": "গ",
-   "source": "কুমিল্লা বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "কুমিল্লা বোর্ড ২০২৪",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -12053,7 +11283,7 @@
     "ঘ": "NOR"
    },
    "answer": "খ",
-   "source": "কুমিল্লা বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "কুমিল্লা বোর্ড ২০২৪",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -12078,7 +11308,7 @@
     "ঘ": "256"
    },
    "answer": "ঘ",
-   "source": "কুমিল্লা বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "কুমিল্লা বোর্ড ২০২৪",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -12103,7 +11333,7 @@
     "ঘ": "i, ii ও iii"
    },
    "answer": null,
-   "source": "কুমিল্লা বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "কুমিল্লা বোর্ড ২০২৪",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -12128,7 +11358,7 @@
     "ঘ": "X-NOR"
    },
    "answer": "ক",
-   "source": "কুমিল্লা বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "কুমিল্লা বোর্ড ২০২৪",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -12153,7 +11383,7 @@
     "ঘ": "9"
    },
    "answer": null,
-   "source": "কুমিল্লা বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "কুমিল্লা বোর্ড ২০২৪",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -12178,7 +11408,7 @@
     "ঘ": "AB"
    },
    "answer": null,
-   "source": "কুমিল্লা বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "কুমিল্লা বোর্ড ২০২৪",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -12203,7 +11433,7 @@
     "ঘ": "রেজিস্টার"
    },
    "answer": "ঘ",
-   "source": "চট্টগ্রাম বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "চট্টগ্রাম বোর্ড ২০২৪",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -12228,7 +11458,7 @@
     "ঘ": "৩২"
    },
    "answer": "খ",
-   "source": "চট্টগ্রাম বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "চট্টগ্রাম বোর্ড ২০২৪",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -12253,32 +11483,7 @@
     "ঘ": "i, ii ও iii"
    },
    "answer": null,
-   "source": "চট্টগ্রাম বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
-   "explanation": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
-   "id": "hsc-ict-03-mcq-0353",
-   "class": "hsc",
-   "subject": "ict",
-   "chapter": "ch-03",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "AB + BC-এর দ্বৈত পরিপূরক কোনটি?",
-   "options": {
-    "ক": "— — ⊕ — —",
-    "খ": "A̅B̅ + B̅C̅",
-    "গ": "——— ———",
-    "ঘ": "———— — —"
-   },
-   "answer": null,
-   "source": "চট্টগ্রাম বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "চট্টগ্রাম বোর্ড ২০২৪",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -12303,7 +11508,7 @@
     "ঘ": "10.10"
    },
    "answer": null,
-   "source": "সিলেট বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "সিলেট বোর্ড ২০২৪",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -12328,7 +11533,7 @@
     "ঘ": "11010101"
    },
    "answer": null,
-   "source": "সিলেট বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "সিলেট বোর্ড ২০২৪",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -12353,7 +11558,7 @@
     "ঘ": "E-mail address"
    },
    "answer": "খ",
-   "source": "সিলেট বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "সিলেট বোর্ড ২০২৪",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -12378,7 +11583,7 @@
     "ঘ": "i, ii ও iii"
    },
    "answer": "খ",
-   "source": "সিলেট বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "সিলেট বোর্ড ২০২৪",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -12403,7 +11608,7 @@
     "ঘ": "43"
    },
    "answer": null,
-   "source": "সিলেট বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "সিলেট বোর্ড ২০২৪",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -12428,7 +11633,7 @@
     "ঘ": "% s"
    },
    "answer": "ক",
-   "source": "সিলেট বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "সিলেট বোর্ড ২০২৪",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -12453,7 +11658,7 @@
     "ঘ": "মানুষের জ্ঞান"
    },
    "answer": "খ",
-   "source": "সিলেট বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "সিলেট বোর্ড ২০২৪",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -12478,7 +11683,7 @@
     "ঘ": "i, ii ও iii"
    },
    "answer": null,
-   "source": "বরিশাল বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "বরিশাল বোর্ড ২০২৪",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -12503,7 +11708,7 @@
     "ঘ": "i, ii ও iii"
    },
    "answer": "ঘ",
-   "source": "বরিশাল বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "বরিশাল বোর্ড ২০২৪",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -12528,7 +11733,7 @@
     "ঘ": "Unicode"
    },
    "answer": "ঘ",
-   "source": "বরিশাল বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "বরিশাল বোর্ড ২০২৪",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -12553,7 +11758,7 @@
     "ঘ": "22"
    },
    "answer": null,
-   "source": "বরিশাল বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "বরিশাল বোর্ড ২০২৪",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -12578,7 +11783,7 @@
     "ঘ": "অ্যাসাইনমেন্ট"
    },
    "answer": "ক",
-   "source": "বরিশাল বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "বরিশাল বোর্ড ২০২৪",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -12603,7 +11808,7 @@
     "ঘ": "EBCDIC"
    },
    "answer": "গ",
-   "source": "দিনাজপুর বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "দিনাজপুর বোর্ড ২০২৪",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -12628,7 +11833,7 @@
     "ঘ": "i, ii ও iii"
    },
    "answer": "গ",
-   "source": "দিনাজপুর বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "দিনাজপুর বোর্ড ২০২৪",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -12653,7 +11858,7 @@
     "ঘ": "11010.01001"
    },
    "answer": null,
-   "source": "দিনাজপুর বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "দিনাজপুর বোর্ড ২০২৪",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -12678,7 +11883,7 @@
     "ঘ": "i, ii ও iii"
    },
    "answer": null,
-   "source": "ময়মনসিংহ বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "ময়মনসিংহ বোর্ড ২০২৪",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -12703,7 +11908,7 @@
     "ঘ": "তরল কার্বন-ডাই-অক্সাইড"
    },
    "answer": "গ",
-   "source": "ময়মনসিংহ বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "ময়মনসিংহ বোর্ড ২০২৪",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -12728,7 +11933,7 @@
     "ঘ": "> ="
    },
    "answer": "খ",
-   "source": "ময়মনসিংহ বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "ময়মনসিংহ বোর্ড ২০২৪",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -12753,7 +11958,7 @@
     "ঘ": "মিশরীয়"
    },
    "answer": "গ",
-   "source": "ময়মনসিংহ বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "ময়মনসিংহ বোর্ড ২০২৪",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -12778,7 +11983,7 @@
     "ঘ": "Genetically Modified Organism"
    },
    "answer": "ঘ",
-   "source": "ময়মনসিংহ বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "ময়মনসিংহ বোর্ড ২০২৪",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -12803,7 +12008,7 @@
     "ঘ": "ভাগ"
    },
    "answer": "খ",
-   "source": "ময়মনসিংহ বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "ময়মনসিংহ বোর্ড ২০২৪",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -12828,7 +12033,7 @@
     "ঘ": "(90)₁₆"
    },
    "answer": null,
-   "source": "ঢাকা বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "ঢাকা বোর্ড ২০২৩",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -12853,7 +12058,7 @@
     "ঘ": "(24)₁₆"
    },
    "answer": null,
-   "source": "ঢাকা বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "ঢাকা বোর্ড ২০২৩",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -12878,7 +12083,7 @@
     "ঘ": "(2D)₁₆"
    },
    "answer": null,
-   "source": "ঢাকা বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "ঢাকা বোর্ড ২০২৩",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -12903,7 +12108,7 @@
     "ঘ": "NAND"
    },
    "answer": null,
-   "source": "ঢাকা বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "ঢাকা বোর্ড ২০২৩",
    "tables": [
     {
      "head": [
@@ -12963,7 +12168,7 @@
     "ঘ": "সুইজারল্যান্ড"
    },
    "answer": "ঘ",
-   "source": "ঢাকা বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "ঢাকা বোর্ড ২০২৩",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -12988,7 +12193,7 @@
     "ঘ": "20"
    },
    "answer": null,
-   "source": "ঢাকা বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "ঢাকা বোর্ড ২০২৩",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -13013,7 +12218,7 @@
     "ঘ": "কোডেড ডেটাকে আনকোডেড ডেটায় রূপান্তর"
    },
    "answer": "ক",
-   "source": "রাজশাহী বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "রাজশাহী বোর্ড ২০২৩",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -13038,7 +12243,7 @@
     "ঘ": "১১০০০১১০"
    },
    "answer": null,
-   "source": "রাজশাহী বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "রাজশাহী বোর্ড ২০২৩",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -13063,7 +12268,7 @@
     "ঘ": "Yahoo"
    },
    "answer": "ক",
-   "source": "রাজশাহী বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "রাজশাহী বোর্ড ২০২৩",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -13088,7 +12293,7 @@
     "ঘ": "৬৪"
    },
    "answer": null,
-   "source": "যশোর বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "যশোর বোর্ড ২০২৩",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -13113,7 +12318,7 @@
     "ঘ": "(11010)₂"
    },
    "answer": null,
-   "source": "যশোর বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "যশোর বোর্ড ২০২৩",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -13138,7 +12343,7 @@
     "ঘ": "ইলেকট্রিক সার্কিট"
    },
    "answer": null,
-   "source": "যশোর বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "যশোর বোর্ড ২০২৩",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -13163,7 +12368,7 @@
     "ঘ": "i, ii ও iii"
    },
    "answer": "গ",
-   "source": "যশোর বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "যশোর বোর্ড ২০২৩",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -13188,7 +12393,7 @@
     "ঘ": "সাইন বিট"
    },
    "answer": "ঘ",
-   "source": "যশোর বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "যশোর বোর্ড ২০২৩",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -13213,7 +12418,7 @@
     "ঘ": "X-OR"
    },
    "answer": "খ",
-   "source": "যশোর বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "যশোর বোর্ড ২০২৩",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -13238,7 +12443,7 @@
     "ঘ": "৫"
    },
    "answer": "গ",
-   "source": "কুমিল্লা বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "কুমিল্লা বোর্ড ২০২৩",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -13255,7 +12460,7 @@
    "difficulty": "unrated",
    "difficultySource": null,
    "marks": 1,
-   "text": "—————— − − এই সমীকরণটি সরল করতে হলে যে সূত্র ব্যবহার করতে হবে−\ni. A ⊕ B\nii. − B + A −\niii. —— ⊕\nনিচের কোনটি সঠিক?",
+   "text": "(̅a̅ ̅+̅ ̅b̿)̅ ̅+̅ ̅(̅a̿ ̅+̅ ̅b̅)̅ এই সমীকরণটি সরল করতে হলে যে সূত্র ব্যবহার করতে হবে−\ni. A ⊕ B\nii. A̅ B + A B̅\niii. A̅ ̅⊕̅ ̅B̅\nনিচের কোনটি সঠিক?",
    "options": {
     "ক": "i ও ii",
     "খ": "i ও iii",
@@ -13263,7 +12468,7 @@
     "ঘ": "i, ii ও iii"
    },
    "answer": "খ",
-   "source": "কুমিল্লা বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "কুমিল্লা বোর্ড ২০২৩",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -13288,7 +12493,7 @@
     "ঘ": "৯১"
    },
    "answer": null,
-   "source": "কুমিল্লা বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "কুমিল্লা বোর্ড ২০২৩",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -13313,7 +12518,7 @@
     "ঘ": "(২৪)₁₆"
    },
    "answer": null,
-   "source": "কুমিল্লা বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "কুমিল্লা বোর্ড ২০২৩",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -13338,7 +12543,7 @@
     "ঘ": "i, ii ও iii"
    },
    "answer": null,
-   "source": "কুমিল্লা বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "কুমিল্লা বোর্ড ২০২৩",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -13363,7 +12568,7 @@
     "ঘ": "গুণ করে"
    },
    "answer": null,
-   "source": "কুমিল্লা বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "কুমিল্লা বোর্ড ২০২৩",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -13388,7 +12593,7 @@
     "ঘ": "২২"
    },
    "answer": null,
-   "source": "চট্টগ্রাম বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "চট্টগ্রাম বোর্ড ২০২৩",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -13413,7 +12618,7 @@
     "ঘ": "২০২"
    },
    "answer": null,
-   "source": "চট্টগ্রাম বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "চট্টগ্রাম বোর্ড ২০২৩",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -13438,7 +12643,7 @@
     "ঘ": "i, ii ও iii"
    },
    "answer": null,
-   "source": "সিলেট বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "সিলেট বোর্ড ২০২৩",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -13463,7 +12668,7 @@
     "ঘ": "11110100"
    },
    "answer": null,
-   "source": "সিলেট বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "সিলেট বোর্ড ২০২৩",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -13488,7 +12693,7 @@
     "ঘ": "ব্যবলিয়ান"
    },
    "answer": "ক",
-   "source": "বরিশাল বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "বরিশাল বোর্ড ২০২৩",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -13513,7 +12718,7 @@
     "ঘ": "১৬"
    },
    "answer": "ঘ",
-   "source": "বরিশাল বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "বরিশাল বোর্ড ২০২৩",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -13538,7 +12743,7 @@
     "ঘ": "i, ii ও iii"
    },
    "answer": null,
-   "source": "বরিশাল বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "বরিশাল বোর্ড ২০২৩",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -13563,7 +12768,7 @@
     "ঘ": "(10001.0110)₂"
    },
    "answer": null,
-   "source": "দিনাজপুর বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "দিনাজপুর বোর্ড ২০২৩",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -13588,7 +12793,7 @@
     "ঘ": "৬৪"
    },
    "answer": "গ",
-   "source": "দিনাজপুর বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "দিনাজপুর বোর্ড ২০২৩",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -13613,7 +12818,7 @@
     "ঘ": "i, ii ও iii"
    },
    "answer": null,
-   "source": "ময়মনসিংহ বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "ময়মনসিংহ বোর্ড ২০২৩",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -13638,7 +12843,7 @@
     "ঘ": "1011.11011"
    },
    "answer": null,
-   "source": "ময়মনসিংহ বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "ময়মনসিংহ বোর্ড ২০২৩",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -13663,7 +12868,7 @@
     "ঘ": "1E"
    },
    "answer": null,
-   "source": "ময়মনসিংহ বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "ময়মনসিংহ বোর্ড ২০২৩",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -13688,7 +12893,7 @@
     "ঘ": "Text"
    },
    "answer": "ঘ",
-   "source": "ময়মনসিংহ বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "ময়মনসিংহ বোর্ড ২০২৩",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -13713,7 +12918,7 @@
     "ঘ": "Text"
    },
    "answer": "ক",
-   "source": "ময়মনসিংহ বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "ময়মনসিংহ বোর্ড ২০২৩",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -13738,7 +12943,7 @@
     "ঘ": "E.3"
    },
    "answer": null,
-   "source": "ঢাকা বোর্ড ২০১৯ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "ঢাকা বোর্ড ২০১৯",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -13763,7 +12968,7 @@
     "ঘ": "i, ii ও iii"
    },
    "answer": "খ",
-   "source": "ঢাকা বোর্ড ২০১৯ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "ঢাকা বোর্ড ২০১৯",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -13788,7 +12993,7 @@
     "ঘ": "৬৪"
    },
    "answer": "গ",
-   "source": "ঢাকা বোর্ড ২০১৯ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "ঢাকা বোর্ড ২০১৯",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -13813,7 +13018,7 @@
     "ঘ": "20"
    },
    "answer": null,
-   "source": "ঢাকা বোর্ড ২০১৯ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "ঢাকা বোর্ড ২০১৯",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -13838,7 +13043,7 @@
     "ঘ": "UNICODE"
    },
    "answer": "ঘ",
-   "source": "রাজশাহী বোর্ড ২০১৯ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "রাজশাহী বোর্ড ২০১৯",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -13863,7 +13068,7 @@
     "ঘ": "i, ii ও iii"
    },
    "answer": "ক",
-   "source": "যশোর বোর্ড ২০১৯ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "যশোর বোর্ড ২০১৯",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -13888,7 +13093,7 @@
     "ঘ": "i, ii ও iii"
    },
    "answer": "ক",
-   "source": "যশোর বোর্ড ২০১৯ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "যশোর বোর্ড ২০১৯",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -13913,7 +13118,7 @@
     "ঘ": "কাউন্টার"
    },
    "answer": "খ",
-   "source": "যশোর বোর্ড ২০১৯ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "যশোর বোর্ড ২০১৯",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -13938,7 +13143,7 @@
     "ঘ": "p"
    },
    "answer": "গ",
-   "source": "যশোর বোর্ড ২০১৯ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "যশোর বোর্ড ২০১৯",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -13963,7 +13168,7 @@
     "ঘ": "p"
    },
    "answer": "খ",
-   "source": "যশোর বোর্ড ২০১৯ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "যশোর বোর্ড ২০১৯",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -13988,7 +13193,7 @@
     "ঘ": "=="
    },
    "answer": "গ",
-   "source": "কুমিল্লা বোর্ড ২০১৯ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "কুমিল্লা বোর্ড ২০১৯",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -14013,7 +13218,7 @@
     "ঘ": "(CBA)₁₆"
    },
    "answer": null,
-   "source": "কুমিল্লা বোর্ড ২০১৯ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "কুমিল্লা বোর্ড ২০১৯",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -14038,7 +13243,7 @@
     "ঘ": "36000 km"
    },
    "answer": "ঘ",
-   "source": "কুমিল্লা বোর্ড ২০১৯ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "কুমিল্লা বোর্ড ২০১৯",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -14063,7 +13268,7 @@
     "ঘ": "F"
    },
    "answer": "ঘ",
-   "source": "কুমিল্লা বোর্ড ২০১৯ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "কুমিল্লা বোর্ড ২০১৯",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -14088,7 +13293,7 @@
     "ঘ": "ফুলএডার"
    },
    "answer": "খ",
-   "source": "কুমিল্লা বোর্ড ২০১৯ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "কুমিল্লা বোর্ড ২০১৯",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -14105,7 +13310,7 @@
    "difficulty": "unrated",
    "difficultySource": null,
    "marks": 1,
-   "text": "F = − S + R − সমীকরণটির কোন গেইট নির্দেশ করে?",
+   "text": "F = R̅S + RS̅ সমীকরণটির কোন গেইট নির্দেশ করে?",
    "options": {
     "ক": "NOR",
     "খ": "NAND",
@@ -14113,7 +13318,7 @@
     "ঘ": "X-NOR"
    },
    "answer": null,
-   "source": "কুমিল্লা বোর্ড ২০১৯ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "কুমিল্লা বোর্ড ২০১৯",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -14138,7 +13343,7 @@
     "ঘ": "101.10"
    },
    "answer": null,
-   "source": "চট্টগ্রাম বোর্ড ২০১৯ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "চট্টগ্রাম বোর্ড ২০১৯",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -14163,7 +13368,7 @@
     "ঘ": "i, ii ও iii"
    },
    "answer": null,
-   "source": "চট্টগ্রাম বোর্ড ২০১৯ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "চট্টগ্রাম বোর্ড ২০১৯",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -14188,7 +13393,7 @@
     "ঘ": "Update"
    },
    "answer": "খ",
-   "source": "চট্টগ্রাম বোর্ড ২০১৯ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "চট্টগ্রাম বোর্ড ২০১৯",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -14213,7 +13418,7 @@
     "ঘ": "13"
    },
    "answer": null,
-   "source": "চট্টগ্রাম বোর্ড ২০১৯ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "চট্টগ্রাম বোর্ড ২০১৯",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -14235,10 +13440,10 @@
     "ক": "a + 1 = a",
     "খ": "a + a = a",
     "গ": "a + 0 = 0",
-    "ঘ": "a + − = 0"
+    "ঘ": "a + a̅ = 0"
    },
    "answer": "খ",
-   "source": "সিলেট বোর্ড ২০১৯ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "সিলেট বোর্ড ২০১৯",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -14263,7 +13468,7 @@
     "ঘ": "D8.37"
    },
    "answer": null,
-   "source": "সিলেট বোর্ড ২০১৯ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "সিলেট বোর্ড ২০১৯",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -14288,7 +13493,7 @@
     "ঘ": "11101"
    },
    "answer": null,
-   "source": "বরিশাল বোর্ড ২০১৯ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "বরিশাল বোর্ড ২০১৯",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -14313,7 +13518,7 @@
     "ঘ": "4"
    },
    "answer": null,
-   "source": "বরিশাল বোর্ড ২০১৯ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "বরিশাল বোর্ড ২০১৯",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -14338,7 +13543,7 @@
     "ঘ": "(77)₈"
    },
    "answer": null,
-   "source": "বরিশাল বোর্ড ২০১৯ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "বরিশাল বোর্ড ২০১৯",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -14355,7 +13560,7 @@
    "difficulty": "unrated",
    "difficultySource": null,
    "marks": 1,
-   "text": "Y = − . B + C বুলিয়ান সমীকরণ বাস্তবায়ন করতে মোট কয়টি মৌলিক গেইট প্রয়োজন?",
+   "text": "Y = A̅. B + C বুলিয়ান সমীকরণ বাস্তবায়ন করতে মোট কয়টি মৌলিক গেইট প্রয়োজন?",
    "options": {
     "ক": "2",
     "খ": "3",
@@ -14363,7 +13568,7 @@
     "ঘ": "5"
    },
    "answer": null,
-   "source": "বরিশাল বোর্ড ২০১৯ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "বরিশাল বোর্ড ২০১৯",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -14388,7 +13593,7 @@
     "ঘ": "হেক্সাডেসিমেল"
    },
    "answer": null,
-   "source": "দিনাজপুর বোর্ড ২০১৯ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "দিনাজপুর বোর্ড ২০১৯",
    "explanation": "",
    "review": {
     "status": "ok"
@@ -14413,7 +13618,7 @@
     "ঘ": "৭"
    },
    "answer": "খ",
-   "source": "দিনাজপুর বোর্ড ২০১৯ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "দিনাজপুর বোর্ড ২০১৯",
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
@@ -15301,31 +14506,6 @@
    }
   },
   {
-   "id": "hsc-ict-03-mcq-0472",
-   "class": "hsc",
-   "subject": "ict",
-   "chapter": "ch-03",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "নিম্নে বর্ণিত বর্তনীতে Q এর মান কত?\nঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮  —",
-   "options": {
-    "ক": "———— — − −",
-    "খ": "———— — − − −",
-    "গ": "———— — − −",
-    "ঘ": "———— — − −"
-   },
-   "answer": null,
-   "source": "রাজশাহী, কুমিল্লা, চট্টগ্রাম, বরিশাল বোর্ড ২০১৮",
-   "explanation": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
    "id": "hsc-ict-03-mcq-0473",
    "class": "hsc",
    "subject": "ict",
@@ -15896,31 +15076,6 @@
    "answer": "খ",
    "source": "রাজশাহী, কুমিল্লা, চট্টগ্রাম, বরিশাল বোর্ড ২০১৮",
    "explanation": "উত্তর যাচাই করা হয়নি",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
-   "id": "hsc-ict-03-mcq-0496",
-   "class": "hsc",
-   "subject": "ict",
-   "chapter": "ch-03",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "XNOR লজিক গেইটের লজিক ফাংশন কোনটি?",
-   "options": {
-    "ক": "———— − + −",
-    "খ": "—— + + AB",
-    "গ": "− − + AB",
-    "ঘ": "সবগুলি"
-   },
-   "answer": null,
-   "source": "রাজশাহী, কুমিল্লা, চট্টগ্রাম, বরিশাল বোর্ড ২০১৮",
-   "explanation": "",
    "review": {
     "status": "ok"
    }
@@ -18420,9 +17575,9 @@
    "text": "ডি-মরগ্যানের উপপাদ্য অনুযায়ী পাই−",
    "options": {
     "ক": "A̅B̅ = A̅ . B̅",
-    "খ": "A̅+B̅ = A̅ + B",
-    "গ": "A̅B̅ = A̅ + B̅",
-    "ঘ": "A̅+B̅ = A̅ . B"
+    "খ": "A̅ ̅+̅ ̅B̅ = A̅ + B",
+    "গ": "A̿B̅ = A̅ + B̅",
+    "ঘ": "A̅ ̅+̅ ̅B̿ = A̅ . B"
    },
    "answer": "গ",
    "source": "রাজশাহী, কুমিল্লা, চট্টগ্রাম, বরিশাল বোর্ড ২০১৮",
@@ -18657,7 +17812,7 @@
      "modelAnswer": ""
     }
    ],
-   "source": "ঢাকা বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "ঢাকা বোর্ড ২০২৪",
    "review": {
     "status": "ok"
    }
@@ -18672,7 +17827,7 @@
    "difficultySource": null,
    "marks": 10,
    "stimulus": {
-    "text": "Y = (A + B) (A + − )( − + C)",
+    "text": "Y = (A + B) (A + B̅)(A̅ + C)",
     "images": []
    },
    "parts": [
@@ -18713,7 +17868,7 @@
      "modelAnswer": ""
     }
    ],
-   "source": "ঢাকা বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "ঢাকা বোর্ড ২০২৪",
    "review": {
     "status": "ok"
    }
@@ -18769,7 +17924,7 @@
      "modelAnswer": ""
     }
    ],
-   "source": "রাজশাহী বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "রাজশাহী বোর্ড ২০২৪",
    "review": {
     "status": "ok"
    }
@@ -18825,7 +17980,7 @@
      "modelAnswer": ""
     }
    ],
-   "source": "যশোর বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "যশোর বোর্ড ২০২৪",
    "review": {
     "status": "ok"
    }
@@ -18881,7 +18036,7 @@
      "modelAnswer": ""
     }
    ],
-   "source": "কুমিল্লা বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "কুমিল্লা বোর্ড ২০২৪",
    "review": {
     "status": "ok"
    }
@@ -18937,7 +18092,7 @@
      "modelAnswer": ""
     }
    ],
-   "source": "চট্টগ্রাম বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "চট্টগ্রাম বোর্ড ২০২৪",
    "review": {
     "status": "ok"
    }
@@ -18993,7 +18148,7 @@
      "modelAnswer": ""
     }
    ],
-   "source": "সিলেট বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "সিলেট বোর্ড ২০২৪",
    "review": {
     "status": "ok"
    }
@@ -19075,7 +18230,7 @@
      "modelAnswer": ""
     }
    ],
-   "source": "বরিশাল বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "বরিশাল বোর্ড ২০২৪",
    "review": {
     "status": "ok"
    }
@@ -19131,7 +18286,7 @@
      "modelAnswer": ""
     }
    ],
-   "source": "দিনাজপুর বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "দিনাজপুর বোর্ড ২০২৪",
    "review": {
     "status": "ok"
    }
@@ -19187,7 +18342,7 @@
      "modelAnswer": ""
     }
    ],
-   "source": "ময়মনসিংহ বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "ময়মনসিংহ বোর্ড ২০২৪",
    "review": {
     "status": "ok"
    }
@@ -19355,7 +18510,7 @@
      "modelAnswer": ""
     }
    ],
-   "source": "রাজশাহী বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "রাজশাহী বোর্ড ২০২৩",
    "review": {
     "status": "ok"
    }
@@ -19411,7 +18566,7 @@
      "modelAnswer": ""
     }
    ],
-   "source": "যশোর বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "যশোর বোর্ড ২০২৩",
    "review": {
     "status": "ok"
    }
@@ -19467,7 +18622,7 @@
      "modelAnswer": ""
     }
    ],
-   "source": "কুমিল্লা বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "কুমিল্লা বোর্ড ২০২৩",
    "review": {
     "status": "ok"
    }
@@ -19523,7 +18678,7 @@
      "modelAnswer": ""
     }
    ],
-   "source": "কুমিল্লা বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "কুমিল্লা বোর্ড ২০২৩",
    "review": {
     "status": "ok"
    }
@@ -19579,7 +18734,7 @@
      "modelAnswer": ""
     }
    ],
-   "source": "চট্টগ্রাম বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "চট্টগ্রাম বোর্ড ২০২৩",
    "review": {
     "status": "ok"
    }
@@ -19666,7 +18821,7 @@
      "modelAnswer": ""
     }
    ],
-   "source": "সিলেট বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "সিলেট বোর্ড ২০২৩",
    "review": {
     "status": "ok"
    }
@@ -19730,7 +18885,7 @@
      "level": "comprehension",
      "marks": 2,
      "difficulty": "unrated",
-     "text": "প্রায় সকল ভাষাকে সমন্ি্বত করার কোড ব্যাখ্যা কর।",
+     "text": "প্রায় সকল ভাষাকে সমন্বিত করার কোড ব্যাখ্যা কর।",
      "modelAnswer": ""
     },
     {
@@ -19752,7 +18907,7 @@
      "modelAnswer": ""
     }
    ],
-   "source": "সিলেট বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "সিলেট বোর্ড ২০২৩",
    "review": {
     "status": "ok"
    }
@@ -19808,7 +18963,7 @@
      "modelAnswer": ""
     }
    ],
-   "source": "বরিশাল বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "বরিশাল বোর্ড ২০২৩",
    "review": {
     "status": "ok"
    }
@@ -19864,7 +19019,7 @@
      "modelAnswer": ""
     }
    ],
-   "source": "দিনাজপুর বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "দিনাজপুর বোর্ড ২০২৩",
    "review": {
     "status": "ok"
    }
@@ -19920,7 +19075,7 @@
      "modelAnswer": ""
     }
    ],
-   "source": "ময়মনসিংহ বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "ময়মনসিংহ বোর্ড ২০২৩",
    "review": {
     "status": "ok"
    }
@@ -20505,7 +19660,7 @@
      "modelAnswer": ""
     }
    ],
-   "source": "দিনাজপুর বোর্ড ২০১৯ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "দিনাজপুর বোর্ড ২০১৯",
    "review": {
     "status": "ok"
    }
@@ -20688,7 +19843,7 @@
    "difficultySource": null,
    "marks": 10,
    "stimulus": {
-    "text": "A = xz + yz\n= z(x + y)\n= z(x + − ) (x + y)\n= xz + − yz\n= xz(z + − ) + − yz\n= xyz + x − z + − yz",
+    "text": "A = xz + yz\n= z(x + y)\n= z(x + x̅) (x + y)\n= xz + x̅yz\n= xz(z + y̅) + x̅yz\n= xyz + xy̅z + x̅yz",
     "images": []
    },
    "parts": [
@@ -20744,7 +19899,7 @@
    "difficultySource": null,
    "marks": 10,
    "stimulus": {
-    "text": "রাকিব তার বড় ভাই আশরাফকে Y = − B − + − − C + − − − + − B − সমীকরণটিকে সরল করে দিতে বলায় সে তা করে দিল। এবার আশরাফ রাকিবকে X-OR এবং X-NOR Gate সম্বদ্ধে আলোচনা করতে বলল।",
+    "text": "রাকিব তার বড় ভাই আশরাফকে Y = A̅BC̅ + A̅B̅C + A̅B̅C̅ + A̅BC̅ সমীকরণটিকে সরল করে দিতে বলায় সে তা করে দিল। এবার আশরাফ রাকিবকে X-OR এবং X-NOR Gate সম্বদ্ধে আলোচনা করতে বলল।",
     "images": []
    },
    "parts": [
@@ -21586,7 +20741,7 @@
      "level": "comprehension",
      "marks": 2,
      "difficulty": "unrated",
-     "text": "—— কোন গেইটকে প্রকাশ করে? ব্যাখ্যা কর।",
+     "text": "A̅ ̅+̅ ̅B̅ কোন গেইটকে প্রকাশ করে? ব্যাখ্যা কর।",
      "modelAnswer": ""
     },
     {
@@ -22819,7 +21974,7 @@
    ],
    "difficulty": "unrated",
    "difficultySource": null,
-   "source": "রাজশাহী বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "রাজশাহী বোর্ড ২০২৪",
    "review": {
     "status": "ok"
    }
@@ -22847,7 +22002,7 @@
    ],
    "difficulty": "unrated",
    "difficultySource": null,
-   "source": "রাজশাহী বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "রাজশাহী বোর্ড ২০২৪",
    "review": {
     "status": "ok"
    }
@@ -22864,9 +22019,9 @@
    "text": "ছবির প্রশ্নটির উত্তর দাও।",
    "options": {
     "ক": "AB",
-    "খ": "— B",
-    "গ": "A —",
-    "ঘ": "— —"
+    "খ": "A̅B",
+    "গ": "AB̅",
+    "ঘ": "A̅ B̅"
    },
    "answer": null,
    "explanation": "",
@@ -22875,7 +22030,7 @@
    ],
    "difficulty": "unrated",
    "difficultySource": null,
-   "source": "যশোর বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "যশোর বোর্ড ২০২৪",
    "review": {
     "status": "ok"
    }
@@ -22903,7 +22058,7 @@
    ],
    "difficulty": "unrated",
    "difficultySource": null,
-   "source": "যশোর বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "যশোর বোর্ড ২০২৪",
    "review": {
     "status": "ok"
    }
@@ -22961,7 +22116,7 @@
    ],
    "difficulty": "unrated",
    "difficultySource": null,
-   "source": "কুমিল্লা বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "কুমিল্লা বোর্ড ২০২৪",
    "review": {
     "status": "ok"
    }
@@ -23004,7 +22159,7 @@
      "level": "application",
      "marks": 3,
      "difficulty": "unrated",
-     "text": "চিত্র-১ ও চিত্র-২ এর সমন্ি্বত সার্কিট বাইনারি যোগের সার্কিটকে প্রতিনিধিত্ব করে− ব্যাখ্যা কর।",
+     "text": "চিত্র-১ ও চিত্র-২ এর সমন্বিত সার্কিট বাইনারি যোগের সার্কিটকে প্রতিনিধিত্ব করে− ব্যাখ্যা কর।",
      "modelAnswer": ""
     },
     {
@@ -23019,7 +22174,7 @@
    ],
    "difficulty": "unrated",
    "difficultySource": null,
-   "source": "চট্টগ্রাম বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "চট্টগ্রাম বোর্ড ২০২৪",
    "review": {
     "status": "ok"
    }
@@ -23035,7 +22190,7 @@
    "marks": 1,
    "text": "ছবির প্রশ্নটির উত্তর দাও।",
    "options": {
-    "ক": "−",
+    "ক": "A̅",
     "খ": "0",
     "গ": "I",
     "ঘ": "A"
@@ -23047,7 +22202,7 @@
    ],
    "difficulty": "unrated",
    "difficultySource": null,
-   "source": "চট্টগ্রাম বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "চট্টগ্রাম বোর্ড ২০২৪",
    "review": {
     "status": "ok"
    }
@@ -23063,9 +22218,9 @@
    "marks": 1,
    "text": "ছবির প্রশ্নটির উত্তর দাও।",
    "options": {
-    "ক": "—— ⊕",
+    "ক": "A̅ ̅⊕̅ ̅B̅",
     "খ": "A ⊕ B",
-    "গ": "− − + A −",
+    "গ": "A̅ B̅ + AB̅",
     "ঘ": "A̅B̅ + AB"
    },
    "answer": null,
@@ -23075,7 +22230,7 @@
    ],
    "difficulty": "unrated",
    "difficultySource": null,
-   "source": "চট্টগ্রাম বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "চট্টগ্রাম বোর্ড ২০২৪",
    "review": {
     "status": "ok"
    }
@@ -23103,7 +22258,7 @@
    ],
    "difficulty": "unrated",
    "difficultySource": null,
-   "source": "চট্টগ্রাম বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "চট্টগ্রাম বোর্ড ২০২৪",
    "review": {
     "status": "ok"
    }
@@ -23161,7 +22316,7 @@
    ],
    "difficulty": "unrated",
    "difficultySource": null,
-   "source": "সিলেট বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "সিলেট বোর্ড ২০২৪",
    "review": {
     "status": "ok"
    }
@@ -23219,7 +22374,7 @@
    ],
    "difficulty": "unrated",
    "difficultySource": null,
-   "source": "বরিশাল বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "বরিশাল বোর্ড ২০২৪",
    "review": {
     "status": "ok"
    }
@@ -23247,7 +22402,7 @@
    ],
    "difficulty": "unrated",
    "difficultySource": null,
-   "source": "বরিশাল বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "বরিশাল বোর্ড ২০২৪",
    "review": {
     "status": "ok"
    }
@@ -23305,7 +22460,7 @@
    ],
    "difficulty": "unrated",
    "difficultySource": null,
-   "source": "দিনাজপুর বোর্ড ২০২৪ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "দিনাজপুর বোর্ড ২০২৪",
    "review": {
     "status": "ok"
    }
@@ -23363,7 +22518,7 @@
    ],
    "difficulty": "unrated",
    "difficultySource": null,
-   "source": "রাজশাহী বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "রাজশাহী বোর্ড ২০২৩",
    "review": {
     "status": "ok"
    }
@@ -23419,7 +22574,7 @@
    ],
    "difficulty": "unrated",
    "difficultySource": null,
-   "source": "রাজশাহী বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "রাজশাহী বোর্ড ২০২৩",
    "review": {
     "status": "ok"
    }
@@ -23447,7 +22602,7 @@
    ],
    "difficulty": "unrated",
    "difficultySource": null,
-   "source": "রাজশাহী বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "রাজশাহী বোর্ড ২০২৩",
    "review": {
     "status": "ok"
    }
@@ -23505,7 +22660,7 @@
    ],
    "difficulty": "unrated",
    "difficultySource": null,
-   "source": "যশোর বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "যশোর বোর্ড ২০২৩",
    "review": {
     "status": "ok"
    }
@@ -23533,7 +22688,7 @@
    ],
    "difficulty": "unrated",
    "difficultySource": null,
-   "source": "যশোর বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "যশোর বোর্ড ২০২৩",
    "review": {
     "status": "ok"
    }
@@ -23561,7 +22716,7 @@
    ],
    "difficulty": "unrated",
    "difficultySource": null,
-   "source": "যশোর বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "যশোর বোর্ড ২০২৩",
    "review": {
     "status": "ok"
    }
@@ -23619,7 +22774,7 @@
    ],
    "difficulty": "unrated",
    "difficultySource": null,
-   "source": "কুমিল্লা বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "কুমিল্লা বোর্ড ২০২৩",
    "review": {
     "status": "ok"
    }
@@ -23677,7 +22832,7 @@
    ],
    "difficulty": "unrated",
    "difficultySource": null,
-   "source": "চট্টগ্রাম বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "চট্টগ্রাম বোর্ড ২০২৩",
    "review": {
     "status": "ok"
    }
@@ -23693,10 +22848,10 @@
    "marks": 1,
    "text": "ছবির প্রশ্নটির উত্তর দাও।",
    "options": {
-    "ক": "− + B",
-    "খ": "A −",
-    "গ": "A + −",
-    "ঘ": "− B"
+    "ক": "A̅ + B",
+    "খ": "A B̅",
+    "গ": "A + B̅",
+    "ঘ": "A̅ B"
    },
    "answer": null,
    "explanation": "",
@@ -23705,7 +22860,7 @@
    ],
    "difficulty": "unrated",
    "difficultySource": null,
-   "source": "চট্টগ্রাম বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "চট্টগ্রাম বোর্ড ২০২৩",
    "review": {
     "status": "ok"
    }
@@ -23733,7 +22888,7 @@
    ],
    "difficulty": "unrated",
    "difficultySource": null,
-   "source": "চট্টগ্রাম বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "চট্টগ্রাম বোর্ড ২০২৩",
    "review": {
     "status": "ok"
    }
@@ -23761,7 +22916,7 @@
    ],
    "difficulty": "unrated",
    "difficultySource": null,
-   "source": "সিলেট বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "সিলেট বোর্ড ২০২৩",
    "review": {
     "status": "ok"
    }
@@ -23789,7 +22944,7 @@
    ],
    "difficulty": "unrated",
    "difficultySource": null,
-   "source": "সিলেট বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "সিলেট বোর্ড ২০২৩",
    "review": {
     "status": "ok"
    }
@@ -23847,7 +23002,7 @@
    ],
    "difficulty": "unrated",
    "difficultySource": null,
-   "source": "বরিশাল বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "বরিশাল বোর্ড ২০২৩",
    "review": {
     "status": "ok"
    }
@@ -23875,7 +23030,7 @@
    ],
    "difficulty": "unrated",
    "difficultySource": null,
-   "source": "বরিশাল বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "বরিশাল বোর্ড ২০২৩",
    "review": {
     "status": "ok"
    }
@@ -23903,7 +23058,7 @@
    ],
    "difficulty": "unrated",
    "difficultySource": null,
-   "source": "বরিশাল বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "বরিশাল বোর্ড ২০২৩",
    "review": {
     "status": "ok"
    }
@@ -23961,7 +23116,7 @@
    ],
    "difficulty": "unrated",
    "difficultySource": null,
-   "source": "দিনাজপুর বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "দিনাজপুর বোর্ড ২০২৩",
    "review": {
     "status": "ok"
    }
@@ -24019,7 +23174,7 @@
    ],
    "difficulty": "unrated",
    "difficultySource": null,
-   "source": "ময়মনসিংহ বোর্ড ২০২৩ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "ময়মনসিংহ বোর্ড ২০২৩",
    "review": {
     "status": "ok"
    }
@@ -24105,7 +23260,7 @@
    ],
    "difficulty": "unrated",
    "difficultySource": null,
-   "source": "রাজশাহী বোর্ড ২০১৯ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "রাজশাহী বোর্ড ২০১৯",
    "review": {
     "status": "ok"
    }
@@ -24133,7 +23288,7 @@
    ],
    "difficulty": "unrated",
    "difficultySource": null,
-   "source": "রাজশাহী বোর্ড ২০১৯ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "রাজশাহী বোর্ড ২০১৯",
    "review": {
     "status": "ok"
    }
@@ -24185,7 +23340,7 @@
      "level": "higher",
      "marks": 4,
      "difficulty": "unrated",
-     "text": "চিত্র-১ ও চিত্র-২ এর সমন্ি্বত বর্তনী দ্বারা চিত্র-৩ বাস্তবায়ন সম্ভব− বিশ্লেষণপূর্বক মতামত দাও।",
+     "text": "চিত্র-১ ও চিত্র-২ এর সমন্বিত বর্তনী দ্বারা চিত্র-৩ বাস্তবায়ন সম্ভব− বিশ্লেষণপূর্বক মতামত দাও।",
      "modelAnswer": ""
     }
    ],
@@ -24219,7 +23374,7 @@
    ],
    "difficulty": "unrated",
    "difficultySource": null,
-   "source": "যশোর বোর্ড ২০১৯ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "যশোর বোর্ড ২০১৯",
    "review": {
     "status": "ok"
    }
@@ -24247,7 +23402,7 @@
    ],
    "difficulty": "unrated",
    "difficultySource": null,
-   "source": "যশোর বোর্ড ২০১৯ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "যশোর বোর্ড ২০১৯",
    "review": {
     "status": "ok"
    }
@@ -24438,9 +23593,9 @@
    "text": "ছবির প্রশ্নটির উত্তর দাও।",
    "options": {
     "ক": "A + B",
-    "খ": "− + B",
-    "গ": "A + −",
-    "ঘ": "− + −"
+    "খ": "A̅ + B",
+    "গ": "A + B̅",
+    "ঘ": "A̅ + B̅"
    },
    "answer": null,
    "explanation": "",
@@ -24449,7 +23604,7 @@
    ],
    "difficulty": "unrated",
    "difficultySource": null,
-   "source": "সিলেট বোর্ড ২০১৯ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "সিলেট বোর্ড ২০১৯",
    "review": {
     "status": "ok"
    }
@@ -24477,7 +23632,7 @@
    ],
    "difficulty": "unrated",
    "difficultySource": null,
-   "source": "সিলেট বোর্ড ২০১৯ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "সিলেট বোর্ড ২০১৯",
    "review": {
     "status": "ok"
    }
@@ -24679,7 +23834,7 @@
    ],
    "difficulty": "unrated",
    "difficultySource": null,
-   "source": "দিনাজপুর বোর্ড ২০১৯ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "দিনাজপুর বোর্ড ২০১৯",
    "review": {
     "status": "ok"
    }
@@ -24707,7 +23862,7 @@
    ],
    "difficulty": "unrated",
    "difficultySource": null,
-   "source": "দিনাজপুর বোর্ড ২০১৯ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "দিনাজপুর বোর্ড ২০১৯",
    "review": {
     "status": "ok"
    }
@@ -24765,35 +23920,7 @@
    ],
    "difficulty": "unrated",
    "difficultySource": null,
-   "source": "দিনাজপুর বোর্ড ২০১৯ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
-   "id": "hsc-ict-03-mcq-0629",
-   "class": "hsc",
-   "subject": "ict",
-   "chapter": "ch-03",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "marks": 1,
-   "text": "ছবির প্রশ্নটির উত্তর দাও।",
-   "options": {
-    "ক": "AB",
-    "খ": "A + B",
-    "গ": "——— − −",
-    "ঘ": "− + −"
-   },
-   "answer": null,
-   "explanation": "",
-   "images": [
-    "data/media/hsc-ict/fig-bf09675dbc36.png"
-   ],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "source": "দিনাজপুর বোর্ড ২০১৯ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "দিনাজপুর বোর্ড ২০১৯",
    "review": {
     "status": "ok"
    }
@@ -24821,7 +23948,7 @@
    ],
    "difficulty": "unrated",
    "difficultySource": null,
-   "source": "দিনাজপুর বোর্ড ২০১৯ ঊগইঊউ ডড়ৎফ.চরপঃঁৎব.৮",
+   "source": "দিনাজপুর বোর্ড ২০১৯",
    "review": {
     "status": "ok"
    }
@@ -25057,7 +24184,7 @@
      "level": "comprehension",
      "marks": 2,
      "difficulty": "unrated",
-     "text": "দেখাও (X + Y) (X + Y̅) ( — ) = XZ.",
+     "text": "দেখাও (X + Y) (X + Y̅) (X̅Z̿) = XZ.",
      "modelAnswer": ""
     },
     {
@@ -25249,7 +24376,7 @@
      "level": "higher",
      "marks": 4,
      "difficulty": "unrated",
-     "text": "চিত্র-১ ও চিত্র-২ দ্বারা তৈরি সমন্ি্বত বর্তনী যাকে প্রতিনিধিত্ব করে তা শুধুমাত্র নর গেইট দিয়ে বাস্তবায়ন সম্ভব কিনা বিশ্লেষণপূর্বক মতামত দাও।",
+     "text": "চিত্র-১ ও চিত্র-২ দ্বারা তৈরি সমন্বিত বর্তনী যাকে প্রতিনিধিত্ব করে তা শুধুমাত্র নর গেইট দিয়ে বাস্তবায়ন সম্ভব কিনা বিশ্লেষণপূর্বক মতামত দাও।",
      "modelAnswer": ""
     }
    ],
@@ -25347,7 +24474,7 @@
      "level": "comprehension",
      "marks": 2,
      "difficulty": "unrated",
-     "text": "S = ABC + A − C + −",
+     "text": "S = ABC + AB̅C + A̅",
      "modelAnswer": ""
     },
     {
@@ -25365,7 +24492,7 @@
      "level": "higher",
      "marks": 4,
      "difficulty": "unrated",
-     "text": "উদ্দীপক অনুসারে 'F'-এর সমীকরণ সরলীকরণ কর এবং শুধুমাত্র NAND গেইট ব্যবহার করে সরলীকরণের সার্কিট অঁাক।",
+     "text": "উদ্দীপক অনুসারে 'F'-এর সমীকরণ সরলীকরণ কর এবং শুধুমাত্র NAND গেইট ব্যবহার করে সরলীকরণের সার্কিট আঁক।",
      "modelAnswer": ""
     }
    ],
@@ -25655,7 +24782,7 @@
      "level": "higher",
      "marks": 4,
      "difficulty": "unrated",
-     "text": "চিত্র-১ ও চিত্র-২ দ্বারা প্রতিনিধিত্বকারী গেইট এর সমন্ি্বত বর্তনী দ্বারা চিত্র-৩ বাস্তবায়ন করা যাবে কী? উপযুক্ত চিত্রসহ মতামতটি প্রমাণ কর।",
+     "text": "চিত্র-১ ও চিত্র-২ দ্বারা প্রতিনিধিত্বকারী গেইট এর সমন্বিত বর্তনী দ্বারা চিত্র-৩ বাস্তবায়ন করা যাবে কী? উপযুক্ত চিত্রসহ মতামতটি প্রমাণ কর।",
      "modelAnswer": ""
     }
    ],
@@ -25887,7 +25014,7 @@
      "level": "higher",
      "marks": 4,
      "difficulty": "unrated",
-     "text": "দৃশ্যকল্প-২ এর ইনপুট সংখ্যা ১টি বৃদ্ধি করলে যে সমন্ি্বত বর্তনী পাওয়া যায় তাকে দৃশ্যকল্প-২ এর সমন্ি্বত বর্তনী দিয়ে বাস্তবায়ন কর।",
+     "text": "দৃশ্যকল্প-২ এর ইনপুট সংখ্যা ১টি বৃদ্ধি করলে যে সমন্বিত বর্তনী পাওয়া যায় তাকে দৃশ্যকল্প-২ এর সমন্বিত বর্তনী দিয়ে বাস্তবায়ন কর।",
      "modelAnswer": ""
     }
    ],
@@ -26201,7 +25328,7 @@
    "options": {
     "ক": "F = A + B",
     "খ": "F = AB",
-    "গ": "F = A̅+B̅",
+    "গ": "F = A̅ ̅+̅ ̅B̅",
     "ঘ": "F = A̅B̅"
    },
    "answer": null,
@@ -26589,7 +25716,7 @@
    "subtype": "general",
    "tags": [],
    "marks": 1,
-   "text": "Y এর মান হতে পারে−\ni. P ⊕ Q\nii. − Q + P −\niii. ——— ⊕\nনিচের কোনটি সঠিক?",
+   "text": "Y এর মান হতে পারে−\ni. P ⊕ Q\nii. P̅Q + PQ̅\niii. P̅ ̅⊕̅ ̅Q̅\nনিচের কোনটি সঠিক?",
    "options": {
     "ক": "i ও ii",
     "খ": "ii ও iii",
@@ -26758,7 +25885,7 @@
    "options": {
     "ক": "AB",
     "খ": "A+B",
-    "গ": "A̅+B̅",
+    "গ": "A̅ ̅+̅ ̅B̅",
     "ঘ": "A ⊕ B"
    },
    "answer": null,
@@ -27243,9 +26370,9 @@
    "text": "ছবির প্রশ্নটির উত্তর দাও।",
    "options": {
     "ক": "A ⊕ B",
-    "খ": "—— ⊕",
-    "গ": "− ⊕ B",
-    "ঘ": "A ⊕ −"
+    "খ": "A̅ ̅⊕̅ ̅B̅",
+    "গ": "A̅ ⊕ B",
+    "ঘ": "A ⊕ B̅"
    },
    "answer": null,
    "explanation": "",
@@ -27850,6 +26977,56 @@
    "difficulty": "unrated",
    "difficultySource": null,
    "source": "সি.বো. ২০১৭",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-03-mcq-0671",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "marks": 1,
+   "text": "x এর মান ১ হবে যখন−\ni. P = 1, Q = 1, R = 0\nii. P = 0, Q = 1, R = 1\niii. P = 1, Q = 1, R = 1\nনিচের কোনটি সঠিক?",
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": null,
+   "explanation": "",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "source": "রাজশাহী, কুমিল্লা, চট্টগ্রাম, বরিশাল বোর্ড ২০১৮",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-ict-03-mcq-0672",
+   "class": "hsc",
+   "subject": "ict",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "marks": 1,
+   "text": "x এর সমীকরণ কোনটি?",
+   "options": {
+    "ক": "P̅QR + PQ̅R + PQR̅ + PQR",
+    "খ": "P̅Q̅R + PQ̅R̅ + P̅QR̅ + PQR",
+    "গ": "P ⊕ R ⊕ R",
+    "ঘ": "P̅ ̅⊕̅ ̅R̅ ̅⊕̅ ̅R̅"
+   },
+   "answer": null,
+   "explanation": "",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "source": "রাজশাহী, কুমিল্লা, চট্টগ্রাম, বরিশাল বোর্ড ২০১৮",
    "review": {
     "status": "ok"
    }

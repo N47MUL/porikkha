@@ -1,5 +1,5 @@
 {
-  "patternId": "hsc-english-1-v1",
+  "patternId": "hsc-english-1-v2",
   "class": "hsc",
   "subject": "english-1",
   "title": "HSC — English 1st Paper",
@@ -8,21 +8,12 @@
   "source": "ব্যবহারকারীর প্রদত্ত ২০২৭ সালের মানবণ্টন",
   "sections": [
     {
-      "key": "mcq",
-      "heading": "1(A). MCQ",
-      "questionType": "mcq",
+      "key": "seen",
+      "heading": "1. Seen Passage (1A + 1B)",
+      "questionType": "seen",
       "count": 1,
       "attempt": 1,
-      "marksEach": 5,
-      "instructions": ""
-    },
-    {
-      "key": "comprehension",
-      "heading": "1(B). Comprehension Questions",
-      "questionType": "comprehension",
-      "count": 1,
-      "attempt": 1,
-      "marksEach": 10,
+      "marksEach": 15,
       "instructions": ""
     },
     {

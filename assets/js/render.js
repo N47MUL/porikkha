@@ -37,8 +37,42 @@
     flush();
     return out + P.imgHTML(o.images);
   };
+  // HSC English 1st: instruction lines ("1(A). …", "4. …") become headers, the seen passage gets a box,
+  // MCQ stems with their indented options become cards, " | " lines are the word box
+  P.isEn1 = (o) => !!o && o.class === 'hsc' && o.subject === 'english-1';
+  P.en1HTML = (o) => {
+    const lines = String(o.text || '').split('\n');
+    let out = '', passage = [], inPassage = false, card = null;
+    const line = (l) => `<div class="q-body-line">${P.math(l)}</div>`;
+    const flushCard = () => {
+      if (!card) return;
+      out += `<div class="en-mcq-card"><div class="en-mcq-stem"><span class="en-mcq-no">${P.esc(card.no)}</span> ${P.math(card.stem)}</div><div class="en-mcq-grid">${card.opts.map((x) => `<span class="en-mcq-opt">${P.math(x)}</span>`).join('')}</div></div>`;
+      card = null;
+    };
+    const flushPassage = () => {
+      if (passage.length) out += `<div class="stim q-passage">${passage.join('\n').trim().split(/\n\n+/).map((p) => `<p>${P.math(p)}</p>`).join('')}</div>`;
+      passage = []; inPassage = false;
+    };
+    lines.forEach((l, i) => {
+      if (card && /^ {4}/.test(l)) { card.opts.push(l.trim()); return; }
+      flushCard();
+      if (/^(1\([AB]\)\.|Read the following passage and answer questions 1\(A\)|(?:[2-9]|1[01])\. )/.test(l) && (i === 0 || /^1\([AB]\)\./.test(l))) {
+        flushPassage();
+        out += `<div class="q-head-line">${P.math(l)}</div>`;
+        inPassage = /^Read the following passage/.test(l);
+        return;
+      }
+      if (inPassage) { passage.push(l); return; }
+      const stem = l.match(/^\(([a-z])\) (.*)$/);
+      if (stem && /^ {4}/.test(lines[i + 1] || '')) { card = { no: stem[1], stem: stem[2], opts: [] }; return; }
+      if (l.includes('  |  ')) out += `<div class="en-words">${l.split('|').map((w) => `<span>${P.math(w.trim())}</span>`).join('')}</div>`;
+      else out += l.trim() ? line(l) : '<div class="q-gap"></div>';
+    });
+    flushCard(); flushPassage();
+    return `<div class="en1">${out}</div>` + P.imgHTML(o.images);
+  };
   // block of text + tables + images
-  P.blockHTML = (o) => (P.isEn2(o) ? P.en2HTML(o) : o ? `<div>${P.math(o.text)}</div>${(o.tables || []).map(P.tableHTML).join('')}${P.imgHTML(o.images)}` : '');
+  P.blockHTML = (o) => (P.isEn1(o) ? P.en1HTML(o) : P.isEn2(o) ? P.en2HTML(o) : o ? `<div>${P.math(o.text)}</div>${(o.tables || []).map(P.tableHTML).join('')}${P.imgHTML(o.images)}` : '');
   P.reviewBadge = (q) => (q.review && q.review.status === 'needs-review' ? `<span class="badge review" title="${P.esc(q.review.note || '')}">${P.T('যাচাই দরকার', 'Needs review')}</span>` : '');
   P.optionKeys = (q) => Object.keys(q.options || {});
 

@@ -95,6 +95,7 @@
   // strips inline "1 × 7 = 7" marks in Practice, and turns stacked (i) + (a)(b)/(c)(d) MCQs into clean 2×2 mini-cards!
   function formatRichBlock(o) {
     if (!o) return '';
+    if (P.isEn1(o)) return P.en1HTML(o);
     if (P.isEn2(o)) return P.en2HTML(o);
     const tbls = (o.tables || []).map(P.tableHTML).join('');
     let raw = String(o.text || '');

@@ -1317,8 +1317,7 @@
             "Question type"
           ],
           "questionTypes": {
-            "mcq": "MCQ",
-            "comprehension": "Comprehension Questions",
+            "seen": "Seen Passage (1A + 1B)",
             "flowchart": "Information Transfer / Flow Chart",
             "summary": "Summarizing",
             "cloze-clues": "Cloze Test with Clues",
@@ -1333,63 +1332,58 @@
           "chapters": [
             {
               "id": "ch-01",
-              "name": "MCQ",
+              "name": "1. Seen Passage (1A + 1B)",
               "file": "data/questions/hsc/english-1/ch-01.json"
             },
             {
               "id": "ch-02",
-              "name": "Comprehension Questions",
+              "name": "2. Information Transfer / Flow Chart",
               "file": "data/questions/hsc/english-1/ch-02.json"
             },
             {
               "id": "ch-03",
-              "name": "Information Transfer / Flow Chart",
+              "name": "3. Summarizing",
               "file": "data/questions/hsc/english-1/ch-03.json"
             },
             {
               "id": "ch-04",
-              "name": "Summarizing",
+              "name": "4. Cloze Test with Clues",
               "file": "data/questions/hsc/english-1/ch-04.json"
             },
             {
               "id": "ch-05",
-              "name": "Cloze Test with Clues",
+              "name": "5. Cloze Test without Clues",
               "file": "data/questions/hsc/english-1/ch-05.json"
             },
             {
               "id": "ch-06",
-              "name": "Cloze Test without Clues",
+              "name": "6. Rearranging",
               "file": "data/questions/hsc/english-1/ch-06.json"
             },
             {
               "id": "ch-07",
-              "name": "Rearranging",
+              "name": "7. Paragraph Writing",
               "file": "data/questions/hsc/english-1/ch-07.json"
             },
             {
               "id": "ch-08",
-              "name": "Paragraph Writing",
+              "name": "8. Completing a Story",
               "file": "data/questions/hsc/english-1/ch-08.json"
             },
             {
               "id": "ch-09",
-              "name": "Completing a Story",
+              "name": "9. Letter / Email",
               "file": "data/questions/hsc/english-1/ch-09.json"
             },
             {
               "id": "ch-10",
-              "name": "Letter / Email",
+              "name": "10. Maps / Graphs / Charts",
               "file": "data/questions/hsc/english-1/ch-10.json"
             },
             {
               "id": "ch-11",
-              "name": "Maps / Graphs / Charts",
+              "name": "11. Appreciating Short Stories / Poems",
               "file": "data/questions/hsc/english-1/ch-11.json"
-            },
-            {
-              "id": "ch-12",
-              "name": "Appreciating Short Stories / Poems",
-              "file": "data/questions/hsc/english-1/ch-12.json"
             }
           ]
         },

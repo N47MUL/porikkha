@@ -60,6 +60,7 @@
 
   function renderRichBlock(o) {
     if (!o) return '';
+    if (P.isEn1(o)) return P.en1HTML(o);
     if (P.isEn2(o)) return P.en2HTML(o);
     const tbls = (o.tables || []).map(P.tableHTML).join('');
     let body = fmtQText(o.text);

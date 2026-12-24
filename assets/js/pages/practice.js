@@ -41,7 +41,7 @@
             <select id="pSubj">${subjs.map((s) => `<option value="${P.esc(s.id)}" ${s.id === selSubj ? 'selected' : ''}>${P.esc(s.name)}</option>`).join('')}</select>
           </div>
           <div>
-            <label class="f" style="margin-top:0">${P.T('অধ্যায়', 'Chapter')}</label>
+            <label class="f" id="pChLabel" style="margin-top:0">${P.T('অধ্যায়', 'Chapter')}</label>
             <select id="pCh"><option value="">${P.T('লোড হচ্ছে…', 'Loading…')}</option></select>
           </div>
           <div>
@@ -79,6 +79,7 @@
       listEl.innerHTML = `<div class="card"><div class="notice bad">${P.esc(e.message)}</div></div>`;
       return;
     }
+    if (subjData.subject.chapterLabel) P.$('#pChLabel').textContent = P.T(...subjData.subject.chapterLabel);
     const chSel = P.$('#pCh');
     const chs = subjData.subject.chapters || [];
     if (!selCh || !chs.some((c) => c.id === selCh)) selCh = chs[0] ? chs[0].id : '';

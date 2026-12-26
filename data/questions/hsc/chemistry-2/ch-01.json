@@ -5565,8 +5565,37 @@
    "marks": 10,
    "stimulus": {
     "text": "",
-    "images": [
-     "data/media/hsc-chem2/cq-chapter1-025.png"
+    "images": [],
+    "tables": [
+     {
+      "head": [
+       "",
+       "A গ্যাস",
+       "B গ্যাস"
+      ],
+      "rows": [
+       [
+        "ভর",
+        "0.75 g",
+        "0.5 g"
+       ],
+       [
+        "চাপ",
+        "780 mm(Hg)",
+        "770 mm(Hg)"
+       ],
+       [
+        "আয়তন",
+        "300 mL",
+        "400 mL"
+       ],
+       [
+        "তাপমাত্রা",
+        "27°C",
+        "27°C"
+       ]
+      ]
+     }
     ]
    },
    "parts": [
@@ -6008,64 +6037,6 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "উদ্দীপকের শেষ উক্তিটির যথার্থতা বিশ্লেষণ কর।",
-     "modelAnswer": ""
-    }
-   ],
-   "source": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
-   "id": "hsc-chem2-01-cq-0033",
-   "class": "hsc",
-   "subject": "chemistry-2",
-   "chapter": "ch-01",
-   "type": "cq",
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 10,
-   "stimulus": {
-    "text": "",
-    "images": [
-     "data/media/hsc-chem2/cq-chapter1-033.png"
-    ]
-   },
-   "parts": [
-    {
-     "id": "hsc-chem2-01-cq-0033-ka",
-     "label": "ক",
-     "level": "knowledge",
-     "marks": 1,
-     "difficulty": "unrated",
-     "text": "ইলেকট্রোফাইল কী?",
-     "modelAnswer": "বিক্রিয়াকালে যে সব বিকারকের ঋণাত্মক চার্জযুক্ত কার্বানায়ন বা এর ইলেকট্রনের প্রতি প্রবল আকর্ষণ থাকে এবং বিক্রিয়াকালে ইলেকট্রন গ্রহণ করে তাদেরকে ইলেকট্রোফাইল বলে।"
-    },
-    {
-     "id": "hsc-chem2-01-cq-0033-kha",
-     "label": "খ",
-     "level": "comprehension",
-     "marks": 2,
-     "difficulty": "unrated",
-     "text": "BOD এবং COD এর মধ্যে পার্থক্য লিখ।",
-     "modelAnswer": "অণুজীব দ্বারা পানিতে বর্তমান জৈব পদার্থের বিয়োজন প্রক্রিয়ায় যে পরিমাণ অক্সিজেন গৃহীত হয় তাকে BOD বলে।\nদূষিত পানিতে উপস্থিত জৈব ও অজৈব যৌগের জারণ প্রক্রিয়ায় গৃহীত অক্সিজেনের পরিমাণকে COD বলে।\nBOD দ্বারা বর্জ্য পানিতে শুধুমাত্র জৈব দূষক এবং COD দ্বারা জৈব ও অজৈব উভয় শ্রেণীর দূষকের মাত্রা নির্ণয় করা যায়।"
-    },
-    {
-     "id": "hsc-chem2-01-cq-0033-ga",
-     "label": "গ",
-     "level": "application",
-     "marks": 3,
-     "difficulty": "unrated",
-     "text": "B-পাত্রের গ্যাসের বর্গমূল গড় বর্গ বেগ নির্ণয় কর।",
-     "modelAnswer": "উদ্দীপকের B-পাত্রের গ্যাসটি হল হাইড্রোজেন ($\\mathrm{H_{2}}$)\n∴ হাইড্রোজেন গ্যাসের আণবিক ভর, M = 2g\n= 2 × $\\mathrm{10^{-3}}$ kg\nতাপমাত্রা, T = (273 + 25) = 298K\nগ্যাস ধ্রুবক, R = 8.314 J $\\mathrm{mol^{-1}}$ $\\mathrm{K^{-1}}$\n∴ হাইড্রোজেনের বর্গমূল গড় বর্গ বেগ, C = ?\nআমরা জানি,\nC = $\\sqrt{\\frac{3RT}{M}}$\n= $\\sqrt{\\frac{3 \\times\\ 8.314 \\times\\ 298}{2 \\times\\ 10^{-3}}}$\n= 1927.79 $\\mathrm{ms^{-1}}$"
-    },
-    {
-     "id": "hsc-chem2-01-cq-0033-gha",
-     "label": "ঘ",
-     "level": "higher",
-     "marks": 4,
-     "difficulty": "unrated",
-     "text": "মিশ্রিত অবস্থায় মিশ্রণের মোট চাপে কোন গ্যাসটির অবদান বেশি- গাণিতিকভাবে বিশ্লেষণ কর।",
      "modelAnswer": ""
     }
    ],

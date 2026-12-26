@@ -7315,6 +7315,146 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-phy2-07-mcq-0187",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "[[img:data/media/hsc/stems/hsc-phy2-07-mcq-0187.png]]\nচিত্র অনুযায়ী, $S_{1}$ ও $S_{2}$ থেকে নির্গত তরঙ্গের মধ্যে দশা পার্থক্য কত হলে P বিন্দুতে ধ্বংসাত্মক ব্যতিচার হবে?",
+   "images": [],
+   "options": {
+    "ক": "$\\frac{\\pi}{3}$",
+    "খ": "2π",
+    "গ": "4π",
+    "ঘ": "6π"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-cq-0048",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "প্রতি মিটারে 6 × $10^{5}$ সংখ্যক রেখা সম্পন্ন কোনো অপবর্তন গ্রেটিং এর মধ্য দিয়ে 450 nm তরঙ্গদৈর্ঘে্যর আলো কোন ফিল্টারের সাহায্যে লম্বভাবে আপতিত হলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-07-cq-0048-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "নিঃশেষিত স্তর কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0048-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "নী ভোল্টেজ এর মান 0.7 ভোল্ট বলতে কী বুঝ?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0048-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "450 nm তরঙ্গদৈর্ঘে্যর আলোর প্রথম ক্রমের অপবর্তন কোণ কত?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0048-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের আলোকে চতুর্থ ক্রমের অপবর্তন সম্ভব কীনা– গাণিতিকভাবে ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-07-cq-0049",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-07",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc/stems/hsc-phy2-07-cq-0049.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-07-cq-0049-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "আলোর অপবর্তন কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0049-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "বিপদ সংকেত বুঝাতে লাল আলো ব্যবহার করা হয় কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0049-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের আলোকে ব্যতিচার সজ্জায় উৎপন্ন কেন্দ্রীয় উজ্জ্বল ডোরা থেকে তৃতীয় উজ্জ্বল ডোরার মধ্যবর্তী দূরত্ব নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-07-cq-0049-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "P বিন্দুতে গঠনমূলক না ধ্বংসাত্মক ডোরা উৎপন্ন হবে? গাণিতিকভাবে মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

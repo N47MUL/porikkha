@@ -402,56 +402,6 @@
    }
   },
   {
-   "id": "hsc-bio2-11-mcq-0017",
-   "class": "hsc",
-   "subject": "biology-2",
-   "chapter": "ch-11",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "উদ্দীপক অনুসারে কোন ধরনের জিনের ক্রিয়া সংঘটিত হয়েছে?",
-   "options": {
-    "ক": "লিথাল",
-    "খ": "ইন্টারমিডিয়েট",
-    "গ": "পরিপূরক",
-    "ঘ": "সেমিলিথাল"
-   },
-   "answer": "গ",
-   "explanation": "",
-   "source": "চট্টগ্রাম বোর্ড-২০১৬",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
-   "id": "hsc-bio2-11-mcq-0018",
-   "class": "hsc",
-   "subject": "biology-2",
-   "chapter": "ch-11",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "উদ্দীপক অনুসারে $F_{2}$ জনুতে বেগুনি ও সাদা রঙের বহিঃপ্রকাশের অনুপাত হলো–",
-   "options": {
-    "ক": "১৩ ঃ ৭",
-    "খ": "৯ ঃ ৭",
-    "গ": "৩ ঃ ১",
-    "ঘ": "২ ঃ ১"
-   },
-   "answer": "খ",
-   "explanation": "",
-   "source": "চট্টগ্রাম বোর্ড-২০১৬",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
    "id": "hsc-bio2-11-mcq-0019",
    "class": "hsc",
    "subject": "biology-2",
@@ -1720,31 +1670,6 @@
     "ঘ": "ভাইজম্যান"
    },
    "answer": "ঘ",
-   "explanation": "",
-   "source": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
-   "id": "hsc-bio2-11-mcq-0070",
-   "class": "hsc",
-   "subject": "biology-2",
-   "chapter": "ch-11",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "উদ্দীপকে বর্ণিত জিনটির নাম কী?",
-   "options": {
-    "ক": "পরিপূরক জিন",
-    "খ": "লিথাল জিন",
-    "গ": "সোমলিথাল",
-    "ঘ": "ভাইটাল জিন"
-   },
-   "answer": "গ",
    "explanation": "",
    "source": "",
    "review": {
@@ -4196,64 +4121,6 @@
     }
    ],
    "source": "যশোর বোর্ড-২০১৫",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
-   "id": "hsc-bio2-11-cq-0024",
-   "class": "hsc",
-   "subject": "biology-2",
-   "chapter": "ch-11",
-   "type": "cq",
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 10,
-   "stimulus": {
-    "text": "",
-    "images": [
-     "data/media/hsc/bio2/modal-image7.png"
-    ]
-   },
-   "parts": [
-    {
-     "id": "hsc-bio2-11-cq-0024-ka",
-     "label": "ক",
-     "level": "knowledge",
-     "marks": 1,
-     "difficulty": "unrated",
-     "text": "উপযোজন কী?",
-     "modelAnswer": ""
-    },
-    {
-     "id": "hsc-bio2-11-cq-0024-kha",
-     "label": "খ",
-     "level": "comprehension",
-     "marks": 2,
-     "difficulty": "unrated",
-     "text": "অসম্পূর্ণ প্রকটতা বলতে কী বোঝ?",
-     "modelAnswer": ""
-    },
-    {
-     "id": "hsc-bio2-11-cq-0024-ga",
-     "label": "গ",
-     "level": "application",
-     "marks": 3,
-     "difficulty": "unrated",
-     "text": "উদ্দীপকের $F_{1}$ জণুতে একটি প্রভাবশালী জিনের কার্যাবলি মেন্ডেলের সূত্র মতে লিখ।",
-     "modelAnswer": ""
-    },
-    {
-     "id": "hsc-bio2-11-cq-0024-gha",
-     "label": "ঘ",
-     "level": "higher",
-     "marks": 4,
-     "difficulty": "unrated",
-     "text": "উদ্দীপকের '$F_{2}$' জনুর ফিনোটাইপ চেকার বোর্ডের মাধ্যমে দেখাও।",
-     "modelAnswer": ""
-    }
-   ],
-   "source": "আইডিয়াল স্কুল এন্ড কলেজ, ঢাকা",
    "review": {
     "status": "ok"
    }

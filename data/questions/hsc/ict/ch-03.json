@@ -2727,56 +2727,6 @@
    }
   },
   {
-   "id": "hsc-ict-03-mcq-0110",
-   "class": "hsc",
-   "subject": "ict",
-   "chapter": "ch-03",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "উদ্দীপকে উল্লিখিত সংখ্যাটির দশমিক সংখ্যা হলো−",
-   "options": {
-    "ক": "৫৬",
-    "খ": "৬৩",
-    "গ": "৬৪",
-    "ঘ": "৭৭"
-   },
-   "answer": "",
-   "source": "য.বো. ২০১৭",
-   "explanation": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
-   "id": "hsc-ict-03-mcq-0111",
-   "class": "hsc",
-   "subject": "ict",
-   "chapter": "ch-03",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "উদ্দীপকের সংখ্যাটির পরবর্তী সংখ্যা কোনটি?",
-   "options": {
-    "ক": "(৭৮)₈",
-    "খ": "(১০০১)₈",
-    "গ": "(২০০)₈",
-    "ঘ": "(৭৭৭)₈\nবি.দ্র: সঠিক উত্তরটি হবে (১০০)₈"
-   },
-   "answer": null,
-   "source": "য.বো. ২০১৭",
-   "explanation": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
    "id": "hsc-ict-03-mcq-0112",
    "class": "hsc",
    "subject": "ict",
@@ -7755,35 +7705,6 @@
    }
   },
   {
-   "id": "hsc-ict-03-mcq-0325",
-   "class": "hsc",
-   "subject": "ict",
-   "chapter": "ch-03",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "উদ্দীপক বর্তনীর আউটপুটের সরলীকৃত মানের বর্তনী হতে পারে−\nনিচের কোনটি সঠিক?",
-   "options": {
-    "ক": "i ও ii",
-    "খ": "i ও iii",
-    "গ": "ii ও iii",
-    "ঘ": "i, ii ও iii"
-   },
-   "answer": null,
-   "source": "কু. বো. ২০১৭",
-   "images": [
-    "data/media/hsc-ict/all-rId200.png",
-    "data/media/hsc-ict/all-rId201.png"
-   ],
-   "explanation": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
    "id": "hsc-ict-03-mcq-0326",
    "class": "hsc",
    "subject": "ict",
@@ -10189,64 +10110,6 @@
    }
   },
   {
-   "id": "hsc-ict-03-cq-0044",
-   "class": "hsc",
-   "subject": "ict",
-   "chapter": "ch-03",
-   "type": "cq",
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 10,
-   "stimulus": {
-    "text": "নিচের চিত্র দুটি দেখ এবং প্রশ্নগুলোর উত্তর দাও।\nচিত্র−১ চিত্র−২",
-    "images": [
-     "data/media/hsc-ict/all-rId220.png"
-    ]
-   },
-   "parts": [
-    {
-     "id": "hsc-ict-03-cq-0044-ka",
-     "label": "ক",
-     "level": "knowledge",
-     "marks": 1,
-     "difficulty": "unrated",
-     "text": "লোডিং বলতে কী বুঝ?",
-     "modelAnswer": ""
-    },
-    {
-     "id": "hsc-ict-03-cq-0044-kha",
-     "label": "খ",
-     "level": "comprehension",
-     "marks": 2,
-     "difficulty": "unrated",
-     "text": "১ম ও ২য় চিত্রের বৈশিষ্ট্য লিখ।",
-     "modelAnswer": ""
-    },
-    {
-     "id": "hsc-ict-03-cq-0044-ga",
-     "label": "গ",
-     "level": "application",
-     "marks": 3,
-     "difficulty": "unrated",
-     "text": "16 ইনপুট বৈশিষ্ট্য F−1 এর সত্যক সারণি ও সার্কিট আঁক।",
-     "modelAnswer": ""
-    },
-    {
-     "id": "hsc-ict-03-cq-0044-gha",
-     "label": "ঘ",
-     "level": "higher",
-     "marks": 4,
-     "difficulty": "unrated",
-     "text": "F−2 এ দুই ইনপুট বিশিষ্ট  সত্যক সারণি, সমীকরণ এবং সার্কিট আঁক।",
-     "modelAnswer": ""
-    }
-   ],
-   "source": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
    "id": "hsc-ict-03-cq-0045",
    "class": "hsc",
    "subject": "ict",
@@ -12100,7 +11963,7 @@
    "difficulty": "unrated",
    "difficultySource": null,
    "marks": 1,
-   "text": "উপরের সত্যক সারণি কোন গেটকে নির্দেশ করে?",
+   "text": "উদ্দীপকটি পড় ৭ ও ৮ নং প্রশ্নের উত্তর দাও :\nক্লাসে শিক্ষক আতিককে তার বয়স জিজ্ঞেস করেন। আতিক বলল, তার বয়স (10100)₂।\nউপরের সত্যক সারণি কোন গেটকে নির্দেশ করে?",
    "options": {
     "ক": "NOR",
     "খ": "EX−OR",
@@ -12147,7 +12010,8 @@
    "explanation": "",
    "review": {
     "status": "ok"
-   }
+   },
+   "images": []
   },
   {
    "id": "hsc-ict-03-mcq-0379",
@@ -12491,31 +12355,6 @@
     "খ": "৭১",
     "গ": "৮১",
     "ঘ": "৯১"
-   },
-   "answer": null,
-   "source": "কুমিল্লা বোর্ড ২০২৩",
-   "explanation": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
-   "id": "hsc-ict-03-mcq-0393",
-   "class": "hsc",
-   "subject": "ict",
-   "chapter": "ch-03",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "উদ্দীপকে করিমের রোলের সাথে (৫)₁₀ যোগ করলে সংখ্যাটি কত হবে?",
-   "options": {
-    "ক": "(২৮)₈",
-    "খ": "(৬৬)₁₀",
-    "গ": "(১০০০০১১)₂",
-    "ঘ": "(২৪)₁₆"
    },
    "answer": null,
    "source": "কুমিল্লা বোর্ড ২০২৩",
@@ -14672,31 +14511,6 @@
     "খ": "ii ও iii",
     "গ": "i ও iii",
     "ঘ": "i, ii ও iii"
-   },
-   "answer": null,
-   "source": "রাজশাহী, কুমিল্লা, চট্টগ্রাম, বরিশাল বোর্ড ২০১৮",
-   "explanation": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
-   "id": "hsc-ict-03-mcq-0480",
-   "class": "hsc",
-   "subject": "ict",
-   "chapter": "ch-03",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "উদ্দীপকের বর্তনীটির আউটপুট X = 1 পেতে হলে A ও B এর কত ইনপুট দিতে হবে?",
-   "options": {
-    "ক": "A = 0 ও B = 0",
-    "খ": "A = 0 ও B = 1",
-    "গ": "A = 1 ও B = 0",
-    "ঘ": "A = 1 ও B = 1"
    },
    "answer": null,
    "source": "রাজশাহী, কুমিল্লা, চট্টগ্রাম, বরিশাল বোর্ড ২০১৮",
@@ -17678,31 +17492,6 @@
     "খ": "103",
     "গ": "104",
     "ঘ": "105"
-   },
-   "answer": null,
-   "source": "রাজশাহী, কুমিল্লা, চট্টগ্রাম, বরিশাল বোর্ড ২০১৮",
-   "explanation": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
-   "id": "hsc-ict-03-mcq-0600",
-   "class": "hsc",
-   "subject": "ict",
-   "chapter": "ch-03",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "উদ্দীপকের বর্তনীটির আউটপুট Y = 1 পেতে হলে A ও B এর কত ইনপুট দিতে হবে?",
-   "options": {
-    "ক": "A = 0 ও B = 0",
-    "খ": "A = 0 ও B = 1",
-    "গ": "A = 1 ও B = 0",
-    "ঘ": "A = 1 ও B = 1"
    },
    "answer": null,
    "source": "রাজশাহী, কুমিল্লা, চট্টগ্রাম, বরিশাল বোর্ড ২০১৮",
@@ -22552,34 +22341,6 @@
    }
   },
   {
-   "id": "hsc-ict-03-mcq-0611",
-   "class": "hsc",
-   "subject": "ict",
-   "chapter": "ch-03",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "marks": 1,
-   "text": "ছবির প্রশ্নটির উত্তর দাও।",
-   "options": {
-    "ক": "i ও ii",
-    "খ": "i ও iii",
-    "গ": "ii ও iii",
-    "ঘ": "i, ii ও iii"
-   },
-   "answer": null,
-   "explanation": "",
-   "images": [
-    "data/media/hsc-ict/fig-3649046eba9f.png"
-   ],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "source": "রাজশাহী বোর্ড ২০২৩",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
    "id": "hsc-ict-03-mcq-0612",
    "class": "hsc",
    "subject": "ict",
@@ -26387,34 +26148,6 @@
    }
   },
   {
-   "id": "hsc-ict-03-mcq-0660",
-   "class": "hsc",
-   "subject": "ict",
-   "chapter": "ch-03",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "marks": 1,
-   "text": "ছবির প্রশ্নটির উত্তর দাও।",
-   "options": {
-    "ক": "ছবির (ক)",
-    "খ": "ছবির (খ)",
-    "গ": "ছবির (গ)",
-    "ঘ": "ছবির (ঘ)"
-   },
-   "answer": null,
-   "explanation": "",
-   "images": [
-    "data/media/hsc-ict/fig-cfa892de1e51.png"
-   ],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "source": "কু. বো. ২০১৭",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
    "id": "hsc-ict-03-mcq-0661",
    "class": "hsc",
    "subject": "ict",
@@ -26435,34 +26168,6 @@
    "difficulty": "unrated",
    "difficultySource": null,
    "source": "য. বো. ২০১৬",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
-   "id": "hsc-ict-03-mcq-0662",
-   "class": "hsc",
-   "subject": "ict",
-   "chapter": "ch-03",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "marks": 1,
-   "text": "ছবির প্রশ্নটির উত্তর দাও।",
-   "options": {
-    "ক": "i ও ii",
-    "খ": "ii ও iii",
-    "গ": "ii ও iii",
-    "ঘ": "i, ii ও iii"
-   },
-   "answer": null,
-   "explanation": "",
-   "images": [
-    "data/media/hsc-ict/fig-167a32f0fb34.png"
-   ],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "source": "",
    "review": {
     "status": "ok"
    }

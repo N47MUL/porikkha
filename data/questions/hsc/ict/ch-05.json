@@ -2877,31 +2877,6 @@
    }
   },
   {
-   "id": "hsc-ict-05-mcq-0116",
-   "class": "hsc",
-   "subject": "ict",
-   "chapter": "ch-05",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "উদ্দীপকে ব্যবহৃত ডেটা টাইপ কোনটি?",
-   "options": {
-    "ক": "Primary",
-    "খ": "User defined",
-    "গ": "Derived",
-    "ঘ": "Empty"
-   },
-   "answer": null,
-   "source": "ব. বো. ২০১৬",
-   "explanation": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
    "id": "hsc-ict-05-mcq-0117",
    "class": "hsc",
    "subject": "ict",
@@ -9911,7 +9886,7 @@
    "difficulty": "unrated",
    "difficultySource": null,
    "marks": 1,
-   "text": "উদ্দীপকে k=k+1; স্টেটমেন্টটির পরিবর্তে k=k+2; স্টেটমেন্টটি ব্যবহার করা হলে Bangladesh লেখাটি কতবার প্রিন্ট হবে?",
+   "text": "উদ্দীপকটি পড় এবং ৯ ও ১০নং প্রশ্নের উত্তর দাও :\nk=26%3;\nwhile(k<5)\n{\nprintf (\" Bangladesh \");\nk=k+1;\n}\nউদ্দীপকে k=k+1; স্টেটমেন্টটির পরিবর্তে k=k+2; স্টেটমেন্টটি ব্যবহার করা হলে Bangladesh লেখাটি কতবার প্রিন্ট হবে?",
    "options": {
     "ক": "২",
     "খ": "৩",
@@ -9923,7 +9898,8 @@
    "explanation": "",
    "review": {
     "status": "ok"
-   }
+   },
+   "images": []
   },
   {
    "id": "hsc-ict-05-mcq-0328",

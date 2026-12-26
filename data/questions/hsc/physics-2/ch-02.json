@@ -10131,7 +10131,7 @@
      "level": "higher",
      "marks": 4,
      "difficulty": "unrated",
-     "text": "তৃতীয় একটি একক ধনাত্মক আধানযুক্ত বিন্দু বস্তুকে A বিন্দুতে স্থাপন করলে বস্তুটি কোন দিকে গতিশীল হবে? গাণিতিক বিশেদ্দষণসহ নির্ণয় করো।",
+     "text": "তৃতীয় একটি একক ধনাত্মক আধানযুক্ত বিন্দু বস্তুকে A বিন্দুতে স্থাপন করলে বস্তুটি কোন দিকে গতিশীল হবে? গাণিতিক বিশ্লেষণসহ নির্ণয় করো।",
      "modelAnswer": ""
     }
    ],
@@ -10190,6 +10190,398 @@
      "marks": 4,
      "difficulty": "unrated",
      "text": "উদ্দীপকের P ও Q বিন্দুর মধ্যে কোন বিন্দুতে কোনো আহিত বস্তুকে রাখা হলে আহিত বস্তুটি অধিক তড়িৎ বল অনুভব করবে? গাণিতিক যুক্তিসহ তোমার মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-mcq-0258",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "$q_{1}$ = +2C\n$q_{2}$ = −6C\nসমব্যাসার্ধের দুটি গোলক A তে +2C চার্জ এবং B-তে −6C চার্জ আছে।\nউদ্দীপক অনুসারে−\ni. A গোলকের পৃষ্ঠের বিভব B এর পৃষ্ঠের চাইতে বেশি হবে\nii. A ও B গোলকের পৃষ্ঠে তড়িৎ প্রাবল্যের মান সমান\niii. A এর পৃষ্ঠের আধান ঘনত্ব B এর পৃষ্ঠের চেয়ে কম হবে\nনিচের কোনটি সঠিক?",
+   "images": [],
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-mcq-0259",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "[[img:data/media/hsc/stems/hsc-phy2-02-mcq-0259.png]]\nসমব্যাসার্ধের দুটি গোলক A তে +2C চার্জ এবং B-তে −6C চার্জ আছে।\nA ও B গোলকদ্বয়কে পরস্পর স্পর্শ করে আবার পূর্বের অবস্থায় রাখলে B গোলকে কতগুলো ইলেকট্রন অবশিষ্ট থাকবে?",
+   "images": [],
+   "options": {
+    "ক": "3.75 × $10^{19}$",
+    "খ": "3.20 × $10^{19}$",
+    "গ": "2.50 × $10^{19}$",
+    "ঘ": "1.25 × $10^{19}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-mcq-0260",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "[[img:data/media/hsc/stems/hsc-phy2-02-mcq-0260.png]]\nপ্রদত্ত বর্তনীর তুল্য ধারকত্ব কত?",
+   "images": [],
+   "options": {
+    "ক": "4 μF",
+    "খ": "2 μF",
+    "গ": "1 μF",
+    "ঘ": "0.5 μF"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-mcq-0261",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "r ব্যাসার্ধের গোলকীয় তলের কেন্দ্রে 8.854 × $10^{-8}$ C চার্জ রাখা আছে। উক্ত তল থেকে নিঃসৃত তড়িৎ ফ্লাক্সের মান কত?",
+   "images": [],
+   "options": {
+    "ক": "10 $Nm^{2}C^{-1}$",
+    "খ": "$10^{2}$ $Nm^{2}C^{-1}$",
+    "গ": "$10^{3}$ $Nm^{2}C^{-1}$",
+    "ঘ": "$10^{4}$ $Nm^{2}C^{-1}$"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0066",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "উপরের চিত্রে ABCD আয়তাকার ক্ষেত্রের AB = DC = 1m এবং AD = BC = 0.8m। আয়তক্ষেত্রটির B ও D বিন্দুতে যথাক্রমে − 5 × $10^{-3}c$ এবং −2.25 × $10^{-3}c$ চার্জ স্থাপন করা হলো।",
+    "images": [
+     "data/media/hsc/stems/hsc-phy2-02-cq-0066.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0066-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "গাউসের সূত্রটি বিবৃত করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0066-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কোনো বস্তুর আধান 5 × $10^{-19}c$ হতে পারে কি? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0066-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "A বিন্দুতে প্রাবল্যের মান নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0066-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "A ও C বিন্দুকে ধাতব পরিবাহী তার দ্বারা যুক্ত করলে তড়িৎ প্রবাহিত হবে কি-না– গাণিতিক বিশ্লেষণসহ যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0067",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রে A বিন্দুতে 1.5 × $10^{-6}C$ এবং B বিন্দুতে 2.5 × $10^{-6}C$ চার্জ স্থাপন করা আছে। A ও B বিন্দুর মধ্যবর্তী দূরত্ব 10 cm। মালেক A বিন্দু থেকে 4.37 cm দূরে P বিন্দুতে একক ধনাত্মক আধান স্থাপন করে কোনো সাড়া পায় না।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0067-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "চার্জ কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0067-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "পরখ চার্জ ধনাত্মক হয় কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0067-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "চার্জদ্বয়ের মধ্যে ক্রিয়াশীল বল নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0067-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "মালেক সাড়া পায় না কেন? গাণিতিক বিশ্লেষণের মাধ্যমে সিদ্ধান্ত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0068",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "উপরের চিত্রে, ABCD আয়তাকার ক্ষেত্রের, AB = DC = 1m এবং AD = BC = 0.8 m। আয়তক্ষেত্রটির B ও D বিন্দুতে যথাকক্রমে + 5 × $10^{-3}C$ এবং − 2.25 × $10^{-3}C$ চার্জ স্থাপন করা হলো।",
+    "images": [
+     "data/media/hsc/stems/hsc-phy2-02-cq-0068.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0068-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "গাউসের সূত্রটি বিবৃত করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0068-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কোনো বস্তুর আধান 5 × $10^{-19}C$ হতে পারে কি? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0068-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "'A' বিন্দুতে প্রাবল্যের মান নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0068-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "'A' ও 'C' বিন্দুকে ধাতব পরিবাহী তার দ্বারা যুক্ত করলে তড়িৎ প্রবাহিত হবে কিনা— গাণিতিক বিশ্লেষণসহ যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0069",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc/stems/hsc-phy2-02-cq-0069.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0069-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "সমবিভব তল কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0069-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "১ ফ্যারাডে ধারকত্বের কোনো পরিবাহী তৈরি করা কি সম্ভব? ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0069-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের ধারকগুলোর সমবায়ে প্রতিটি ধারকে সঞ্চিত শক্তি নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0069-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "সর্বোচ্চ শক্তি সঞ্চয় করার জন্য উপরের সমবায়টি কি উপযুক্ত? গাণিতিকভাবে ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0070",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রে একটি সমবাহু ত্রিভুজ দেখানো হয়েছে যার প্রতিটি বাহুর দৈর্ঘ্য 12 cm। ত্রিভুজের তিনটি শীর্ষবিন্দুতে চিত্রানুসারে তিনটি আধান স্থাপন করা হলো। P বিন্দুটি BD এর মধ্যবিন্দু।",
+    "images": [
+     "data/media/hsc/stems/hsc-phy2-02-cq-0070.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0070-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "গাউসের সূত্রটি (Gauss law) বিবৃত করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0070-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ডায়োডে তড়িৎ কেন একদিকে প্রবাহিত হয়? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0070-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "P বিন্দুতে বিভব (potential) নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0070-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "P বিন্দুতে কত মানের আধান স্থাপন করলে A বিন্দুতে থাকা আধানটি স্থির থাকবে? গাণিতিকভাবে ব্যাখ্যা করো।",
      "modelAnswer": ""
     }
    ],

@@ -7953,6 +7953,146 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-phy2-09-mcq-0211",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি তেজস্ক্রিয় মৌলের 50% ক্ষয় হতে যদি সময় লাগে 100y, তবে মৌলটির−\ni. ক্ষয় ধ্রুবক 6.93 × $10^{-3}y^{-1}$\nii. 70% ক্ষয় হতে সময় লাগে 173.73y\niii. 100% ক্ষয় হতে সময় লাগে 200y\nনিচের কোনটি সঠিক?",
+   "images": [],
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-09-cq-0049",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-09",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি তেজস্ক্রিয় মৌলের অর্ধায়ু 3.82 দিন। একজন গবেষক পরীক্ষাগারে পর্যবেক্ষণে মতামত দিল যে, 18.75 দিন পর মৌলটির 96.67% ক্ষয় হবে।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-09-cq-0049-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "গড় আয়ু কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-09-cq-0049-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ফটোতড়িৎ কিক্রয়া সম্পন্নের জন্য নূ্যনতম কম্পাংকের আলো প্রয়োজন— ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-09-cq-0049-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "মৌলটির ক্ষয় ধ্রুবক নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-09-cq-0049-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপক অনুসারে পর্যবেক্ষণটি সঠিক ছিল কিনা? গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-09-cq-0050",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-09",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "বর্তনীর অন্তর্গামী রোধ 40Ω এবং প্রবাহ বিবর্ধক 80।",
+    "images": [
+     "data/media/hsc/stems/hsc-phy2-09-cq-0050.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-09-cq-0050-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "হেক্সাডেসিমেল সংখ্যা পদ্ধতি কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-09-cq-0050-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ফিউশন অপেক্ষা ফিশন ঘটানো অধিক সহজ− ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-09-cq-0050-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে বর্তনীর প্রবাহ বিবর্ধন গুণক নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-09-cq-0050-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের বর্তনী থেকে 100% ভোল্টেজ গেইন পাওয়া সম্ভব কিনা গাণিতিক বিশ্লেষণের মাধ্যমে যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

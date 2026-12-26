@@ -9399,6 +9399,32 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-phy2-08-mcq-0214",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-08",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "[[img:data/media/hsc/stems/hsc-phy2-08-mcq-0214.png]]\nচিত্র অনুযায়ী আলোর বেগের সঠিক ক্রম কোনটি?\nবেগ = $v_{3}$\nবেগ = $v_{1}$",
+   "images": [],
+   "options": {
+    "ক": "$v_{3}$ > $v_{1}$ > $v_{2}$",
+    "খ": "$v_{3}$ > $v_{2}$ > $v_{1}$",
+    "গ": "$v_{1}$ > $v_{3}$ > $v_{2}$",
+    "ঘ": "$v_{1}$ > $v_{2}$ > $v_{3}$"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

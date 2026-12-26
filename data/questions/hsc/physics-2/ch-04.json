@@ -4522,6 +4522,116 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-phy2-04-mcq-0101",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি চুম্বক দ্বারা সামান্য বিকর্ষিত হয়?",
+   "images": [],
+   "options": {
+    "ক": "নিকেল",
+    "খ": "বিসমাথ",
+    "গ": "পিতল",
+    "ঘ": "কোবাল্ট"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-04-mcq-0102",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-04",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "নিচের কোনটি ডায়াম্যাগনেটিক?",
+   "images": [],
+   "options": {
+    "ক": "স্বর্ণ",
+    "খ": "কোবাল্ট",
+    "গ": "প্লাটিনাম",
+    "ঘ": "তরল অক্সিজেন"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-04-cq-0036",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-04",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চৌম্বক ক্ষেত্র\nPQRS একটি আয়তাকার কুন্ডলী যার পাক সংখ্যা 50। চৌম্বক ক্ষেত্র 1.5×$10^{-2}T$, দৈর্ঘ্য 10 cm, প্রস্থ 5 cm এবং তড়িৎপ্রবাহ 2 A।",
+    "images": [
+     "data/media/hsc/stems/hsc-phy2-04-cq-0036.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-04-cq-0036-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "লরেঞ্জ বল (Lorentz force) কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-04-cq-0036-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "কেন তড়িৎ বলরেখাগুলো ঋণাত্মক আধানের দিকে মুখ করে থাকে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-04-cq-0036-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "কুন্ডলীটির চৌম্বক জড়তা (magnetic inertia) নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-04-cq-0036-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "যদি কুন্ডলীটিকে একটি বৃত্তে রূপান্তর করা হয়, তবে এর টর্কের (torque) কী পরিবর্তন হবে? গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

@@ -1423,79 +1423,6 @@
    }
   },
   {
-   "id": "hsc-ict-06-mcq-0057",
-   "class": "hsc",
-   "subject": "ict",
-   "chapter": "ch-06",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "উদ্দীপকের টেবিল হতে যাদের GPA=5.00 তাদের নাম দেখতে SQL কমান্ড \"SELECT NAME FROM এর পরের অংশ কোনটি?",
-   "options": {
-    "ক": "WHERE \"GPA\" = \"5.00\";",
-    "খ": "WHERE \"GPA\" , \"5.00\"",
-    "গ": "WHERE GPA = \" 5.00\";",
-    "ঘ": "WHERE \"GPA\" = \"5.00\""
-   },
-   "answer": null,
-   "source": "",
-   "tables": [
-    {
-     "head": [
-      "Roll",
-      "Name",
-      "Marks"
-     ],
-     "rows": [
-      [
-       "701",
-       "A",
-       "80"
-      ],
-      [
-       "702",
-       "B",
-       "85"
-      ]
-     ]
-    },
-    {
-     "head": [
-      "Student"
-     ],
-     "rows": [
-      [
-       "Roll",
-       "Name",
-       "GPA"
-      ],
-      [
-       "01",
-       "A",
-       "5.00"
-      ],
-      [
-       "02",
-       "C",
-       "4.50"
-      ],
-      [
-       "03",
-       "M",
-       "5.00"
-      ]
-     ]
-    }
-   ],
-   "explanation": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
    "id": "hsc-ict-06-mcq-0058",
    "class": "hsc",
    "subject": "ict",
@@ -2318,72 +2245,6 @@
    }
   },
   {
-   "id": "hsc-ict-06-mcq-0082",
-   "class": "hsc",
-   "subject": "ict",
-   "chapter": "ch-06",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "উদ্দীপকে যাদের বেতন 30,000 টাকা এর উপরে তাদের দ্রুত খুঁজে বের করা যায় কোন পদ্ধতিতে?",
-   "options": {
-    "ক": "সার্চিং",
-    "খ": "সর্টিং",
-    "গ": "ইনডেক্সিং",
-    "ঘ": "কুয়েরি"
-   },
-   "answer": "ঘ",
-   "source": "কু. বো. ২০১৭",
-   "tables": [
-    {
-     "head": [
-      "E-ID",
-      "NAME",
-      "ADDRESS",
-      "MOBILE NO",
-      "SALARY (Tk.)"
-     ],
-     "rows": [
-      [
-       "1001",
-       "BIR",
-       "SYLHET",
-       "01712673",
-       "20.000"
-      ],
-      [
-       "1002",
-       "RAJ",
-       "DHAKA",
-       "0152390",
-       "30,000"
-      ],
-      [
-       "1003",
-       "RICHI",
-       "SYLHET",
-       "0182341",
-       "35,000"
-      ],
-      [
-       "1004",
-       "ARJUN",
-       "SUNAMGONJ",
-       "0192311",
-       "40,000"
-      ]
-     ]
-    }
-   ],
-   "explanation": "উত্তর যাচাই করা হয়নি",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
    "id": "hsc-ict-06-mcq-0083",
    "class": "hsc",
    "subject": "ict",
@@ -2897,52 +2758,6 @@
    "answer": "ক",
    "source": "",
    "explanation": "উত্তর যাচাই করা হয়নি",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
-   "id": "hsc-ict-06-mcq-0100",
-   "class": "hsc",
-   "subject": "ict",
-   "chapter": "ch-06",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "উদ্দীপকে \"A\" কে কী বলে?",
-   "options": {
-    "ক": "রেকর্ড",
-    "খ": "ফিল্ড",
-    "গ": "ডেটা",
-    "ঘ": "টেবিল"
-   },
-   "answer": null,
-   "source": "দি.বো. ২০১৭",
-   "tables": [
-    {
-     "head": [
-      "Roll",
-      "Name",
-      "Marks"
-     ],
-     "rows": [
-      [
-       "701",
-       "A",
-       "80"
-      ],
-      [
-       "702",
-       "B",
-       "85"
-      ]
-     ]
-    }
-   ],
-   "explanation": "",
    "review": {
     "status": "ok"
    }
@@ -3522,64 +3337,6 @@
     }
    ],
    "source": "চ. বো. ২০১৬",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
-   "id": "hsc-ict-06-cq-0008",
-   "class": "hsc",
-   "subject": "ict",
-   "chapter": "ch-06",
-   "type": "cq",
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 10,
-   "stimulus": {
-    "text": "নিচের উদ্দীপকটি পড় এবং প্রশ্নগুলোর উত্তর দাও।",
-    "images": [
-     "data/media/hsc-ict/all-rId284.png"
-    ]
-   },
-   "parts": [
-    {
-     "id": "hsc-ict-06-cq-0008-ka",
-     "label": "ক",
-     "level": "knowledge",
-     "marks": 1,
-     "difficulty": "unrated",
-     "text": "কুয়েরী কী?",
-     "modelAnswer": ""
-    },
-    {
-     "id": "hsc-ict-06-cq-0008-kha",
-     "label": "খ",
-     "level": "comprehension",
-     "marks": 2,
-     "difficulty": "unrated",
-     "text": "দুইটি ডাটা টেবিলের প্রাইমারী কী  (Key) ফিল্ড কখন একই হওয়া প্রয়োজন−ব্যাখ্যা কর।",
-     "modelAnswer": ""
-    },
-    {
-     "id": "hsc-ict-06-cq-0008-ga",
-     "label": "গ",
-     "level": "application",
-     "marks": 3,
-     "difficulty": "unrated",
-     "text": "Product Table এ কোন ফিল্ডটিকে Primary Field বিবেচনা করবে? বর্ণনা কর।",
-     "modelAnswer": ""
-    },
-    {
-     "id": "hsc-ict-06-cq-0008-gha",
-     "label": "ঘ",
-     "level": "higher",
-     "marks": 4,
-     "difficulty": "unrated",
-     "text": "বাস্তবতার প্রেক্ষিতে উদ্দীপকের টেবিল দুইটিতে যে ধরনের সম্পর্কে করা যায়, ডেটাবেজ ম্যানেজমেন্ট সিস্টেমে তার প্রভাব মূল্যায়ন কর।",
-     "modelAnswer": ""
-    }
-   ],
-   "source": "সি. বো. ২০১৬",
    "review": {
     "status": "ok"
    }

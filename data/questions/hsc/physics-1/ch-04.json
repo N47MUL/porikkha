@@ -11724,65 +11724,6 @@
    }
   },
   {
-   "id": "hsc-phy1-04-cq-0079",
-   "class": "hsc",
-   "subject": "physics-1",
-   "chapter": "ch-04",
-   "type": "cq",
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 10,
-   "stimulus": {
-    "text": "",
-    "images": [
-     "data/media/hsc/stems/phy1-04-cq-0079-s.png"
-    ],
-    "tables": []
-   },
-   "parts": [
-    {
-     "id": "hsc-phy1-04-cq-0079-ka",
-     "label": "ক",
-     "level": "knowledge",
-     "marks": 1,
-     "difficulty": "unrated",
-     "text": "Radious Of Gyration কাকে বলে?",
-     "modelAnswer": ""
-    },
-    {
-     "id": "hsc-phy1-04-cq-0079-kha",
-     "label": "খ",
-     "level": "comprehension",
-     "marks": 2,
-     "difficulty": "unrated",
-     "text": "দ্রুত দরজা খুলতে বল কোথায় প্রয়োগ করতে হয় এবং কেন?",
-     "modelAnswer": ""
-    },
-    {
-     "id": "hsc-phy1-04-cq-0079-ga",
-     "label": "গ",
-     "level": "application",
-     "marks": 3,
-     "difficulty": "unrated",
-     "text": "B বস্তু পরিধি দিয়ে একজন সাইকেল চালককে 15ms$^{-1}$ বেগে নিরাপদে সাইকেল চালাতে হলে উলম্বের সাথে কত কোণে হেলতে হবে নির্ণয় কর।",
-     "modelAnswer": ""
-    },
-    {
-     "id": "hsc-phy1-04-cq-0079-gha",
-     "label": "ঘ",
-     "level": "higher",
-     "marks": 4,
-     "difficulty": "unrated",
-     "text": "উদ্দীপকের দুটি বস্তুকে কেন্দ্র দিয়ে গমনকারী অক্ষের সাপেক্ষে ঘুরালে কোন ক্ষেত্রে টর্ক বেশী হবে- গাণিতিকভাবে দেখাও।",
-     "modelAnswer": ""
-    }
-   ],
-   "source": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
    "id": "hsc-phy1-04-mcq-0290",
    "class": "hsc",
    "subject": "physics-1",

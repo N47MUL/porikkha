@@ -677,31 +677,6 @@
    }
   },
   {
-   "id": "hsc-bio1-07-mcq-0028",
-   "class": "hsc",
-   "subject": "biology-1",
-   "chapter": "ch-07",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "চিত্রটি যে উদ্ভিদের অংশ তার ক্ষেত্রে নিচের কোনটি সঠিক?",
-   "options": {
-    "ক": "এন্ডোস্পার্ম বা সস্য ট্রিপয়েড (3n)",
-    "খ": "ফল হয়",
-    "গ": "উদ্ভিদ সহবাসী",
-    "ঘ": "কোরালয়েড মূল দেখা যায়"
-   },
-   "answer": "ঘ",
-   "explanation": "",
-   "source": "যশোর বোর্ড-২০১৫",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
    "id": "hsc-bio1-07-mcq-0029",
    "class": "hsc",
    "subject": "biology-1",
@@ -768,31 +743,6 @@
     "খ": "Lycopodium",
     "গ": "Marsilea",
     "ঘ": "Cycas"
-   },
-   "answer": "খ",
-   "explanation": "",
-   "source": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
-   "id": "hsc-bio1-07-mcq-0032",
-   "class": "hsc",
-   "subject": "biology-1",
-   "chapter": "ch-07",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "চিত্রের অমরাবিন্যাসকে কি বলে?",
-   "options": {
-    "ক": "মুক্তকেন্দ্রিক",
-    "খ": "অক্ষীয়",
-    "গ": "বহুপ্রান্তীয়",
-    "ঘ": "প্রান্তীয়"
    },
    "answer": "খ",
    "explanation": "",
@@ -870,31 +820,6 @@
     "ঘ": "লডিকিউল"
    },
    "answer": "ঘ",
-   "explanation": "",
-   "source": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
-   "id": "hsc-bio1-07-mcq-0036",
-   "class": "hsc",
-   "subject": "biology-1",
-   "chapter": "ch-07",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "উল্লেখিত চিত্রে কোনটি অনুপস্থিত",
-   "options": {
-    "ক": "উগ্যামাস যৌন জনন",
-    "খ": "কোরালয়েড মূল",
-    "গ": "বহুকোষী জননাঙ্গ",
-    "ঘ": "এককোষী রাইজয়েড"
-   },
-   "answer": "খ",
    "explanation": "",
    "source": "",
    "review": {
@@ -1445,31 +1370,6 @@
     "ঘ": "শীর্ষক"
    },
    "answer": "ক",
-   "explanation": "",
-   "source": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
-   "id": "hsc-bio1-07-mcq-0059",
-   "class": "hsc",
-   "subject": "biology-1",
-   "chapter": "ch-07",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "উদ্দীপকের পুষ্পপত্র বিন্যাসটি চিনা গোলাপের কোন অংশটি ধারণ করে?",
-   "options": {
-    "ক": "বৃতি",
-    "খ": "উপবৃতি",
-    "গ": "দলমণ্ডল",
-    "ঘ": "পরাগধানী"
-   },
-   "answer": "গ",
    "explanation": "",
    "source": "",
    "review": {
@@ -2888,62 +2788,6 @@
     }
    ],
    "source": "ক্যান্টনমেন্ট কলেজ, কুমিল্লা",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
-   "id": "hsc-bio1-07-cq-0018",
-   "class": "hsc",
-   "subject": "biology-1",
-   "chapter": "ch-07",
-   "type": "cq",
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 10,
-   "stimulus": {
-    "text": "মপ % + পু২ পুং ৩+৩ %গ১",
-    "images": []
-   },
-   "parts": [
-    {
-     "id": "hsc-bio1-07-cq-0018-ka",
-     "label": "ক",
-     "level": "knowledge",
-     "marks": 1,
-     "difficulty": "unrated",
-     "text": "পুষ্পপুট কী?",
-     "modelAnswer": ""
-    },
-    {
-     "id": "hsc-bio1-07-cq-0018-kha",
-     "label": "খ",
-     "level": "comprehension",
-     "marks": 2,
-     "difficulty": "unrated",
-     "text": "ক্যারিওপসিস ফল বলতে কী বুঝ?",
-     "modelAnswer": ""
-    },
-    {
-     "id": "hsc-bio1-07-cq-0018-ga",
-     "label": "গ",
-     "level": "application",
-     "marks": 3,
-     "difficulty": "unrated",
-     "text": "উদ্দীপক সংশ্লিষ্ট উদ্ভিদের পুষ্প প্রতীক অংকন করো।",
-     "modelAnswer": ""
-    },
-    {
-     "id": "hsc-bio1-07-cq-0018-gha",
-     "label": "ঘ",
-     "level": "higher",
-     "marks": 4,
-     "difficulty": "unrated",
-     "text": "অতিরিক্ত তাপমাত্রায় উক্ত উদ্ভিদের খাদ্য উৎপাদন বাধাগ্রস্থ হয়− বিশ্লেষণ করো।",
-     "modelAnswer": ""
-    }
-   ],
-   "source": "চট্টগ্রাম কলেজ",
    "review": {
     "status": "ok"
    }

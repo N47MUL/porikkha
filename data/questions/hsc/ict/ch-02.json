@@ -7081,7 +7081,7 @@
    "difficulty": "unrated",
    "difficultySource": null,
    "marks": 1,
-   "text": "উদ্দীপকে উল্লিখিত অফিসের নেটওয়ার্কের জন্য সাশ্রয়ী মাধ্যম কোনটি?",
+   "text": "নিচের উদ্দীপকটি পড়ে ১৬ ও ১৭ নং প্রশ্নের উত্তর দাও :\nজনাব শারার একজন ব্যবসায়ী। তার অফিসে ৭টি ডেক্সটপ কম্পিউটার রয়েছে। তিনি কম্পিউটারগুলো নেটওয়ার্কের সাথে যুক্ত করতে চান।\nউদ্দীপকে উল্লিখিত অফিসের নেটওয়ার্কের জন্য সাশ্রয়ী মাধ্যম কোনটি?",
    "options": {
     "ক": "অপ্টিক্যাল ফাইবার",
     "খ": "কো-এক্সিয়াল ক্যাবল",
@@ -7093,7 +7093,8 @@
    "explanation": "উত্তর যাচাই করা হয়নি",
    "review": {
     "status": "ok"
-   }
+   },
+   "images": []
   },
   {
    "id": "hsc-ict-02-mcq-0216",
@@ -17965,64 +17966,6 @@
    "difficulty": "unrated",
    "difficultySource": null,
    "source": "রাজশাহী, কুমিল্লা, চট্টগ্রাম, বরিশাল বোর্ড ২০১৮",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
-   "id": "hsc-ict-02-cq-0126",
-   "class": "hsc",
-   "subject": "ict",
-   "chapter": "ch-02",
-   "type": "cq",
-   "marks": 10,
-   "stimulus": {
-    "text": "ছবির উদ্দীপকটি দেখে প্রশ্নগুলোর উত্তর দাও।",
-    "images": [
-     "data/media/hsc-ict/fig-c9e8f245a95a.png"
-    ]
-   },
-   "parts": [
-    {
-     "id": "hsc-ict-02-cq-0126-ka",
-     "label": "ক",
-     "level": "knowledge",
-     "marks": 1,
-     "difficulty": "unrated",
-     "text": "ডেটা ট্রান্সমিশন মোড কী?",
-     "modelAnswer": ""
-    },
-    {
-     "id": "hsc-ict-02-cq-0126-kha",
-     "label": "খ",
-     "level": "comprehension",
-     "marks": 2,
-     "difficulty": "unrated",
-     "text": "“স্বল্প দূরত্বে বিনা খরচে ডেটা স্থানান্তর সম্ভব”−ব্যাখ্যা কর।",
-     "modelAnswer": ""
-    },
-    {
-     "id": "hsc-ict-02-cq-0126-ga",
-     "label": "গ",
-     "level": "application",
-     "marks": 3,
-     "difficulty": "unrated",
-     "text": "চিত্র-১ এর নেটওয়ার্ক টপোলজি ব্যাখ্যা কর।",
-     "modelAnswer": ""
-    },
-    {
-     "id": "hsc-ict-02-cq-0126-gha",
-     "label": "ঘ",
-     "level": "higher",
-     "marks": 4,
-     "difficulty": "unrated",
-     "text": "স্বল্পব্যয়ে ল্যাবরেটরিতে ব্যবহারের জন্য উদ্দীপকের কোন টপোলজিটি অধিকতর উপযোগী? তুলনামূলক বিশ্লেষণপূর্বক মতামত দাও।",
-     "modelAnswer": ""
-    }
-   ],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "source": "সি.বো. ২০১৭",
    "review": {
     "status": "ok"
    }

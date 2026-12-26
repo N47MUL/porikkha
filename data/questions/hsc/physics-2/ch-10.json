@@ -6195,6 +6195,64 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-phy2-10-cq-0045",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "উদ্দীপকে একটি সাধারণ নিঃসারক n − p − n বর্তনী দেখানো হলো",
+    "images": [
+     "data/media/hsc/stems/hsc-phy2-10-cq-0045.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-10-cq-0045-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "গতীয় রোধ কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0045-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সাধারণ নিঃসারক বিবর্ধক বর্তনীতে ইনপুট ও আউটপুট সংকেতের মধ্যে 180° দশা পার্থক্য হয় কেন? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0045-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের বর্তনীতে α = 0.99 হলে ক্ষমতা লাভ কত হবে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0045-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের বর্তনী থেকে বহিঃগামী সিগন্যালের ক্ষমতা ও অন্তঃগামী সিগন্যালের ক্ষমতা কিরূপ পরিবর্তন হবে? গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

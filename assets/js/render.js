@@ -9,8 +9,8 @@
     // KaTeX output (matrix brackets are SVG paths) contains newlines, so keep it aside while turning text newlines into <br>
     const done = [];
     const hold = (html) => '\u0000' + (done.push(html) - 1) + '\u0000';
-    s = s.replace(/\$\$([\s\S]+?)\$\$/g, (m, t) => hold(render(t, true)));
-    s = s.replace(/\$([^$\n]+?)\$/g, (m, t) => hold(render(t, false)));
+    // one left-to-right pass, so that "$a$$b$" reads as two inline formulas, not as a display block
+    s = s.replace(/\$\$([\s\S]+?)\$\$|\$([^$\n]+?)\$/g, (m, d, t) => hold(d != null ? render(d, true) : render(t, false)));
     // [[img:path]] puts a figure at that exact place inside a question or answer
     s = s.replace(/\[\[img:(data\/media\/[\w./-]+)\]\]/g, (m, src) => `<img class="q-img" src="${(P.base || '') + src}" alt="${P.T('চিত্র', 'figure')}">`);
     return s.replace(/\n/g, '<br>').replace(/\u0000(\d+)\u0000/g, (m, i) => done[i]);

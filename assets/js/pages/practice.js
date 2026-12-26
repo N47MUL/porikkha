@@ -194,7 +194,12 @@
           i++; continue;
         }
       }
-      out += `<div class="q-body-line">${P.math(t)}</div>`;
+      // Make the primary prompt line (line 0) of single-prompt Bengali questions bold for visual consistency
+      if (i === 0 && /[\u0980-\u09FF]/.test(t) && t.length <= 260) {
+        out += `<div class="q-body-line bn-part-text">${P.math(t)}</div>`;
+      } else {
+        out += `<div class="q-body-line">${P.math(t)}</div>`;
+      }
       i++;
     }
     flushPassage();

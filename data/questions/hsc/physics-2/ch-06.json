@@ -4216,6 +4216,230 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-phy2-06-mcq-0099",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোনো মাধ্যমের জন্য আপতন কোণ 52° এবং প্রতিসরণ কোণ 31° হলে, উক্ত মাধ্যমে সমবর্তন কোণ কত হবে?",
+   "images": [],
+   "options": {
+    "ক": "33.16°",
+    "খ": "41.62°",
+    "গ": "56.83°",
+    "ঘ": "62.28°"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-06-mcq-0100",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-06",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি সরু প্রিজমের প্রিজম কোণ 6° এবং রশ্মির বিচু্যতি কোণ 3°। উক্ত প্রিজমের উপাদানের প্রতিসরাংক কত?",
+   "images": [],
+   "options": {
+    "ক": "1",
+    "খ": "$\\frac{4}{3}$",
+    "গ": "$\\frac{3}{2}$",
+    "ঘ": "2"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-06-cq-0032",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রে ABC একটি সমবাহু প্রিজম। প্রিজমের উপাদানের প্রতিসরাঙ্ক 1.40।",
+    "images": [
+     "data/media/hsc/stems/hsc-phy2-06-cq-0032.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-06-cq-0032-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "আধানের কোয়ান্টায়ন কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-06-cq-0032-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সকল অপরিবাহী ডাই-ইলেকট্রিক নয়– ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-06-cq-0032-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "প্রিজমটির নূ্যনতম বিচু্যতি কোণ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-06-cq-0032-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের আলোকে রশ্মিটি AC পৃষ্ঠ দিয়ে নির্গত হবে কিনা? গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-06-cq-0033",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc/stems/hsc-phy2-06-cq-0033.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-06-cq-0033-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "অণুবীক্ষণ যন্ত্র কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-06-cq-0033-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "যদি একটি দূরবীক্ষণ যন্ত্রের অভিলক্ষ্য লেনে্সর অর্ধেক একটি অস্বচ্ছ কাগজ দ্বারা আবৃত করা হয় তবে কী ঘটবে? ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-06-cq-0033-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "প্রিজমটির প্রতিসরাঙ্ক নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-06-cq-0033-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "নূ্যনতম বিচু্যতি পেতে হলে আপতন কোণের কী পরিবর্তন করতে হবে? গাণিতিকভাবে বিশ্লেষণ কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-06-cq-0034",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-06",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি দ্বি-চির পরীক্ষায় 6000 Å তরঙ্গদৈর্ঘে্যর মধ্যে ব্যবহার করা হলো। চিত্র দুটির মধ্যবর্তী দূরত্ব 0.2 mm এবং চির থেকে পর্দার দূরত্ব 110। পরবর্তীতে পুরো ব্যবস্থাটি 1.33 প্রতিসরণাঙ্কের তরলে ডুবিয়ে পরীক্ষাটি পুনরায় সম্পন্ন করা হলো।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-06-cq-0034-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তড়িৎ চৌম্বকীয় তরঙ্গ কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-06-cq-0034-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "হাইগেনের নীতির সাহায্যে আলোর প্রতিফলনের সূত্রটি ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-06-cq-0034-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "লঘু মাধ্যমে দশম উজ্জ্বল ডোবার দূরত্ব কেন্দ্রীয় চরম বিন্দু থেকে কত দূরে হবে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-06-cq-0034-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "তরলে ডুবানোর ফলে ডোবার ব্যবধানের কী পরিবর্তন ঘটবে? গাণিতিকভাবে তুলনা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

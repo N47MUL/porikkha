@@ -5919,6 +5919,282 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-phy2-10-mcq-0142",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "অর্ধপরিবাহীর ক্ষেত্রে–\ni. শক্তি ফঁাক (6 ~ 15) eV\nii. তাপমাত্রা বৃদ্ধি করলে রোধকতা হ্রাস পায়\niii. পরমশূন্য তাপমাত্রায় অপরিবাহীর ন্যায় আচরণ করে\nনিচের কোনটি সঠিক?",
+   "images": [],
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-mcq-0143",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি ট্রানজিস্টর কমন এমিটার সংযোগে এমপ্লিফায়ার বর্তনীতে ব্যবহৃত হচ্ছে। যখন 20 mV সংকেত প্রয়োগ করা হয়, তখন বেস প্রবাহের পরিবর্তন 40 μA এবং কালেক্টর প্রবাহের পরিবর্তন 3 mA পরিলক্ষিত হয়।\nপ্রবাহ লাভ কত?",
+   "images": [],
+   "options": {
+    "ক": "75",
+    "খ": "65",
+    "গ": "55",
+    "ঘ": "45"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-mcq-0144",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "[[img:data/media/hsc/stems/hsc-phy2-10-mcq-0144.png]]\nচিত্রের (iii) নং সিগনালটি পাওয়ার জন্য কোন ডায়োড ON থাকার প্রয়োজন?",
+   "images": [],
+   "options": {
+    "ক": "1 ও 3",
+    "খ": "2 ও 3",
+    "গ": "2",
+    "ঘ": "3"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-mcq-0145",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "[[img:data/media/hsc/stems/hsc-phy2-10-mcq-0145.png]]\nউপরের চিত্রটি কোন গেইট নির্র্দেশ করে?",
+   "images": [],
+   "options": {
+    "ক": "OR",
+    "খ": "NOR",
+    "গ": "NOT",
+    "ঘ": "AND"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-cq-0042",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc/stems/hsc-phy2-10-cq-0042.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-10-cq-0042-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "প্রবাহ বিবর্ধক গুণক কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0042-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ট্রানজিস্টরের বেস অংশ পাতলা করা হয় কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0042-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের সত্যক সারণীর সাহায্যে Y এর মান দেখাও।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0042-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকে ২নং গেইটকে XOR গেইট দ্বারা প্রতিস্থাপন করা হলে Y এর মানের কোনো পরিবতর্ধন পরিলক্ষিত হবে কি না তা যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-cq-0043",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc/stems/hsc-phy2-10-cq-0043.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-10-cq-0043-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "ডোপিং কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0043-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "তাপমাত্রা বাড়লে অর্ধপরিবাহীর রোধ কমলেও পরিবাহীর রোধ বৃদ্ধি পায়–ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0043-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের বর্তনীটির সমীকরণ নির্ণয় করে উহার সরলীকৃত মানের বর্তনী তৈরি করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0043-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের বর্তনীর সরলীকৃত গেইট দ্বারা মৌলিক গেইটগুলো বাস্তবায়ন করা যাবে কি? উপযুক্ত বিশ্লেষণের মাধ্যমে বর্ণনা করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-10-cq-0044",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-10",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি p-n-p ট্রানজিস্টর কমন এমিটর সংযোগ বিন্যাসে যুক্ত। এর সংগ্রাহক প্রবাহ, বেস প্রবাহের 25 গুণ। বর্তনীতে ইনপুট তারের রোধ 10 Ω এবং লোড রোধ 50 Ω।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-10-cq-0044-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "নিষিদ্ধ ব্যান্ড কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0044-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "তাপমাতা বৃদ্ধিতে অর্ধপরিবাহীর পরিবাহিতা কেমন হয়? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0044-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "ট্রানজিস্টরের ইমিটার প্রবাহ নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-10-cq-0044-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "বর্তনীর চিত্র অঙ্কন করে গাণিতিক বিশ্লেষণের মাধ্যমে দেখাও যে, এটি বিভব ও ক্ষমতা উভয়কে বর্ধিত করে।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

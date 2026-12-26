@@ -9496,6 +9496,168 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0244",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "[[img:data/media/hsc/stems/hsc-phy2-01-mcq-0244.png]]\nজানা আছে যে, A, B, C রেখাগুলো যথাক্রমে সমচাপ, সমোষ্ণ এবং রুদ্ধতাপীয় প্রক্রিয়া নির্দেশ করে। তাহলে নিচের কোনটি সঠিক?",
+   "images": [],
+   "options": {
+    "ক": "A-রুদ্ধতাপীয়, B-সমোষ্ণ, C-সমচাপ",
+    "খ": "A-সমোষ্ণ, B-রুদ্ধতাপীয়, C-সমচাপ",
+    "গ": "A-সমচাপ, B-সমোষ্ণ, C-রুদ্ধতাপীয়",
+    "ঘ": "এদের কোনোটিই নয়"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0245",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "রুদ্ধতাপীয় প্রত্যাবতী প্রক্রিয়ায় এনট্রপি−",
+   "images": [],
+   "options": {
+    "ক": "বৃদ্ধি পায়",
+    "খ": "কমে যায়",
+    "গ": "কোনো পরিবর্তন হয় না",
+    "ঘ": "প্রথমে বৃদ্ধি পায়, পরে হ্রাস পায়"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0246",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি ত্রুটিপূর্ণ থার্মোমিটারের নিম্নস্থির বিন্দু ও উর্ধ্ব স্থির বিন্দু যথাক্রমে 5°C ও 112°C। কোনো বস্তুর উক্ত থার্মোমিটারে পরিমাপকৃত তাপমাত্রা 25°C হলে বস্তুটির প্রকৃত তাপমাত্রা কত?",
+   "images": [],
+   "options": {
+    "ক": "25°C",
+    "খ": "18.7°C",
+    "গ": "25.4°C",
+    "ঘ": "28.5°C"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-mcq-0247",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি ত্রুটিপূর্ণ থার্মোমিটার বরফে 2°C এবং বাষ্পে 95°C পাঠ দেয়। যখন উক্ত থার্মোমিটার 45°C পাঠ দেয় তখন প্রকৃত তাপমাত্রা কত?",
+   "images": [],
+   "options": {
+    "ক": "43.88°C",
+    "খ": "44.79°C",
+    "গ": "46.23°C",
+    "ঘ": "47°C"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-01-cq-0061",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-01",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc/stems/hsc-phy2-01-cq-0061.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-01-cq-0061-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তড়িৎ প্রবাহ ঘনত্ব (Current density) কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0061-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "একটি কোষের তড়িৎচালক শক্তি (EMF) কেন বর্তনীতে পূর্ণ প্রভাব ফেলে না? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0061-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "বর্তনীর A বিন্দুর বিভব নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-01-cq-0061-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "যদি বর্তনীটিকে 20°C তাপমাত্রার 2 kg পানিতে 1 hour ডুবিয়ে রাখা হয়, তবে পানি কি বাষ্পীভূত হবে? গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

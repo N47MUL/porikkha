@@ -8574,6 +8574,574 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0205",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "[[img:data/media/hsc/stems/hsc-phy2-03-mcq-0205.png]]\nA এবং B বিন্দুর মধ্যবর্তী তুল্য রোধ নির্ণয় কর।",
+   "images": [],
+   "options": {
+    "ক": "2 Ω",
+    "খ": "4 Ω",
+    "গ": "6 Ω",
+    "ঘ": "8 Ω"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0206",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "অ্যামিটারের শান্ট এর−\ni. মধ্যে দিয়ে অধিক তড়িৎ প্রবাহ চলে\nii. রোধ হ্রাস করলে প্রবাহমাত্রা পরিমাপের সীমা বৃদ্ধি পায়\niii. রোধ বৃদ্ধি করলে বেশি তড়িৎ প্রবাহ মাপা যায় না\nনিচের কোনটি সঠিক?",
+   "images": [],
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0207",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি বুলেট কোন দেয়ালে বাধা প্রাপ্ত হলে বুলেটের−",
+   "images": [],
+   "options": {
+    "ক": "তাপমাত্রা বৃদ্ধি পায়, বেগ বৃদ্ধি পায়",
+    "খ": "তাপমাত্রা বৃদ্ধি পায়, বেগ হ্রাস পায়",
+    "গ": "তাপমাত্রা হ্রাস পায়, বেগ বৃদ্ধি পায়",
+    "ঘ": "তাপমাত্রা হ্রাস পায়, বেগ হ্রাস পায়"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0208",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "[[img:data/media/hsc/stems/hsc-phy2-03-mcq-0208.png]]\nনিচের চিত্রে A ও B এর মধ্যবর্তী তুল্য রোধ কত?",
+   "images": [],
+   "options": {
+    "ক": "$\\frac{R}{2}$Ω",
+    "খ": "RΩ",
+    "গ": "3RΩ",
+    "ঘ": "$\\frac{3R}{7}$Ω"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0209",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "[[img:data/media/hsc/stems/hsc-phy2-03-mcq-0209.png]]\nনিচের চিত্রে OY কোন রশ্মি নির্দেশ করে?",
+   "images": [],
+   "options": {
+    "ক": "প্রতিফলিত",
+    "খ": "প্রতিসরিত",
+    "গ": "সাধারণ",
+    "ঘ": "অসাধারণ"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0210",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "একটি ট্রানজিস্টর বর্তনীতে এমিটার কারেন্ট 2mA এবং বেইজ কারেন্ট 20μA পাওয়া গেল। প্রবাহে বিবর্ধক গুণক (α) এর মান কত?",
+   "images": [],
+   "options": {
+    "ক": "0.10",
+    "খ": "0.49",
+    "গ": "0.99",
+    "ঘ": "99"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0211",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "সমষ্বিত বর্তনীর ক্ষেত্রে—\ni. কম বিদু্যতের প্রয়োজন হয়\nii. ওজন ও দাম কম\niii. কোনো যন্ত্রাংশ নষ্ট হলে সমস্ত চিপটি অকেজো হয় না\nনিচের কোনটি সঠিক?",
+   "images": [],
+   "options": {
+    "ক": "i ও ii",
+    "খ": "ii ও iii",
+    "গ": "i ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0212",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "কোষের অভ্যন্তরীণ রোধ বৃদ্ধি পেলে বর্তনীর তড়িৎ প্রবাহমাত্রা−",
+   "images": [],
+   "options": {
+    "ক": "সমানুপাতে বাড়ে",
+    "খ": "সমানুপাতে কমে",
+    "গ": "ব্যস্তানুপাতে কমে",
+    "ঘ": "ব্যস্তানুপাতে বাড়ে"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0213",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "100Ω রোধের একটি গ্যালভানোমিটারের সাথে 10Ω রোধের একটি সান্ট যুক্ত করে একটি তড়িৎ বর্তনীর সাথে সংযুক্ত করা হল। গ্যালভালোমিটারের মধ্যদিয়ে 0.52A প্রবাহ পাওয়া গেল। বর্তনীর মূল প্রবাহ কত?",
+   "images": [],
+   "options": {
+    "ক": "5.72A",
+    "খ": "8.82A",
+    "গ": "10A",
+    "ঘ": "100A"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0214",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "[[img:data/media/hsc/stems/hsc-phy2-03-mcq-0214.png]]\nচিত্রের বর্তনীতে মোট প্রবাহমাত্রা হবে−",
+   "images": [],
+   "options": {
+    "ক": "15A",
+    "খ": "5A",
+    "গ": "3A",
+    "ঘ": "1A"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0215",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "[[img:data/media/hsc/stems/hsc-phy2-03-mcq-0215.png]]\nচিত্রে M ও N বিন্দুর মধ্যে তুল্যরোধ কত?",
+   "images": [],
+   "options": {
+    "ক": "4Ω",
+    "খ": "8.75Ω",
+    "গ": "10Ω",
+    "ঘ": "13.33Ω"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0216",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "[[img:data/media/hsc/stems/hsc-phy2-03-mcq-0216.png]]\nবর্তনীতে তড়িৎ প্রবাহের মান কত হবে?",
+   "images": [],
+   "options": {
+    "ক": "1.5 A",
+    "খ": "2.15 A",
+    "গ": "3.15 A",
+    "ঘ": "6.15 A"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-03-mcq-0217",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "বর্তনীতে সান্ট রোধ ব্যবহৃত হয়−\ni. শ্রেণি সমবায়ে\nii. সমান্তরাল সমবায়ে\niii. গ্যালভানোমিটারের সুরক্ষায়\nনিচের কোনটি সঠিক?",
+   "images": [],
+   "options": {
+    "ক": "i ও ii",
+    "খ": "i ও iii",
+    "গ": "ii ও iii",
+    "ঘ": "i, ii ও iii"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-03-cq-0059",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "100Ω রোধের গ্যালভানোমিটার, 5Ω শান্ট নিয়ে একটি তড়িৎ বর্তনী তৈরি করা হলো। গ্যালভানোমিটারের প্রবাহ 0.46 A।",
+    "images": [
+     "data/media/hsc/stems/hsc-phy2-03-cq-0059.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-03-cq-0059-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "কোষের সমবায় কী?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-03-cq-0059-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "খোলা বর্তনীতে কোষের দুই প্রান্তের বিভব পার্থক্য এর তড়িচ্চালক শক্তির সমান— ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-03-cq-0059-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "শান্টের প্রবাহ বের করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-03-cq-0059-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "“বর্তনীর শান্টের সাথে 5Ω মানের আরও একটি রোধ শ্রেণিতে যুক্ত করলে মূল প্রবাহের 20% গ্যালভানোমিটার দিয়ে প্রবাহিত হবে”— উক্তিটির সত্যতা গাণিতিকভাবে যাচাই করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-03-cq-0060",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc/stems/hsc-phy2-03-cq-0060.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-03-cq-0060-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "1 ampere তড়িৎপ্রবাহের সংজ্ঞা দাও।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-03-cq-0060-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "শান্ট (shunt) কীভাবে গ্যালভানোমিটারকে রক্ষা করে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-03-cq-0060-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "2Ω রোধের মধ্য দিয়ে প্রবাহিত তড়িৎপ্রবাহের মান নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-03-cq-0060-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের উভয় লুপের মধ্য দিয়ে একই তড়িৎপ্রবাহ পাঠাতে হলে 2Ω রোধের সাথে শ্রেণি নাকি সমান্তরালে কত মানের রোধ যুক্ত করতে হবে? গাণিতিকভাবে বিশ্লেষণ করো।\n12Ω\n12Ω\n12Ω\n10 V\n10 V\n10 V\nr = 0.5Ω\nr = 0.5Ω\nr = 0.5Ω\n12 V\nr = 0.5Ω\n12 V\nr = 0.5Ω\n12 V\nr = 0.5Ω\nP\nQ\nFigure-1\nFigure-2",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-03-cq-0061",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "একটি 4Ω মানের রোধ একটি 120 Ω রোধের গ্যালভানোমিটারের সাথে সমান্তরালে যুক্ত। বর্তনীতের মূল প্রবাহ 2A।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-03-cq-0061-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "বিপ্রতীপ ভেক্টর এর সংজ্ঞা দাও।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-03-cq-0061-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "ট্রলি ব্যাগের হাতল লম্বা তৈরি করা হয় কেন?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-03-cq-0061-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "রোধটির মধ্য দিয়ে প্রবাহিত প্রবাহের মান নির্ণয় কর।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-03-cq-0061-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "এই গ্যালভানোমিটার দ্বারা কি 20A প্রবাহ মাপা সম্ভব? যদি হ্যঁা হয়, তবে কীভাবে? গাণিতিকভাবে ব্যাখ্যা কর।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-03-cq-0062",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-03",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "",
+    "images": [
+     "data/media/hsc/stems/hsc-phy2-03-cq-0062.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-03-cq-0062-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তাপীয় প্রভাবের ক্ষেত্রে জুলের ২য় সূত্রটি বিবৃত করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-03-cq-0062-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "নিরাপত্তা ফিউজে (safety fuse) বিশুদ্ধ ধাতব তার ব্যবহার করলে কী ঘটবে? ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-03-cq-0062-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "কার্শফের সূত্র প্রয়োগ করে Figure-1 এর বর্তনীতে তড়িৎপ্রবাহের মান নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-03-cq-0062-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "Figure-2 এ P এবং Q বিন্দুর মধ্যবর্তী রোধ তিনটিকে কীভাবে যুক্ত করলে সর্বোচ্চ তড়িৎপ্রবাহ পাওয়া সম্ভব? বর্তনী চিত্র অঙ্কন করে গাণিতিকভাবে বিশ্লেষণ করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

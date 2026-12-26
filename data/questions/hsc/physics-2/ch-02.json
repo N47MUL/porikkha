@@ -9979,6 +9979,224 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-phy2-02-mcq-0254",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "[[img:data/media/hsc/stems/hsc-phy2-02-mcq-0254.png]]\nনিচের P বিন্দুর বিভবের নাম কী?",
+   "images": [],
+   "options": {
+    "ক": "অপারেটিং বিভব",
+    "খ": "নী বিভব",
+    "গ": "বিনাশী বিভব",
+    "ঘ": "সূচন বিভব"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-mcq-0255",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "[[img:data/media/hsc/stems/hsc-phy2-02-mcq-0255.png]]\nচিত্রে বর্গক্ষেত্রের ৪র্থ কৌণিক বিন্দুতে কত চার্জ স্থাপন করলে কেন্দ্রে বিভব শূন্য হবে?",
+   "images": [],
+   "options": {
+    "ক": "− 7C",
+    "খ": "− 3C",
+    "গ": "5C",
+    "ঘ": "7C"
+   },
+   "answer": "ক",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-mcq-0256",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "q পরিমাণ আধান একটি চৌম্বকক্ষেত্র B এর সাথে সমান্তরালে V বেগে গতিশীল। উক্ত স্থানে একটি তড়িৎক্ষেত্র E উপস্থিত থাকলে আধানের ওপর মোট ক্রিয়াশীল বল কত হবে?",
+   "images": [],
+   "options": {
+    "ক": "qVB",
+    "খ": "0",
+    "গ": "qE",
+    "ঘ": "qE + qVB"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-mcq-0257",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "3μF, 5 μF দুটি ধারক শ্রেণি সমবায় উক্ত ধারক দুটির তুল্য ধারকত্ব কত?",
+   "images": [],
+   "options": {
+    "ক": "2.875 μF",
+    "খ": "1.875 μF",
+    "গ": "11 μF",
+    "ঘ": "8 μF"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0064",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "চিত্রের B ও C বিন্দুতে যথাকক্রমে +9 nC ও −16 nC আধানযুক্ত দুটি বিন্দু বস্তু দৃঢ়ভাবে রাখা আছে। AD = 12 cm; B, AD এর মধ্যবিন্দু এবং C বিন্দু AD কে 2 : 1 অনুপাতে অন্তর্বিভক্ত করে।",
+    "images": []
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0064-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "পরাকবদু্যতিক ধ্রুবক কাকে বলে?",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0064-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "চার্জিত গোলকের পৃষ্ঠে তড়িৎ প্রাবল্য সর্বোচ্চ— ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0064-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "D বিন্দুতে তড়িৎ বিভব নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0064-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "তৃতীয় একটি একক ধনাত্মক আধানযুক্ত বিন্দু বস্তুকে A বিন্দুতে স্থাপন করলে বস্তুটি কোন দিকে গতিশীল হবে? গাণিতিক বিশেদ্দষণসহ নির্ণয় করো।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "id": "hsc-phy2-02-cq-0065",
+   "class": "hsc",
+   "subject": "physics-2",
+   "chapter": "ch-02",
+   "type": "cq",
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 10,
+   "stimulus": {
+    "text": "উপরের চিত্রে বায়ু মাধ্যমে স্থাপিত আহিত একটি সুষম সরু দন্ড ও একটি ফাকা গোলক দেখানো হয়েছে যাদের আধান যথাক্রমে 10 nC ও − 8nC। দন্ডের দৈর্ঘ্য 40cm এবং গোলকের ব্যাসার্ধ 10 cm।",
+    "images": [
+     "data/media/hsc/stems/hsc-phy2-02-cq-0065.png"
+    ]
+   },
+   "parts": [
+    {
+     "id": "hsc-phy2-02-cq-0065-ka",
+     "label": "ক",
+     "level": "knowledge",
+     "marks": 1,
+     "difficulty": "unrated",
+     "text": "তড়িৎ বল সম্পর্কিত কুলম্বের সূত্র বিবৃত করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0065-kha",
+     "label": "খ",
+     "level": "comprehension",
+     "marks": 2,
+     "difficulty": "unrated",
+     "text": "সমান্তরাল পাত ধারকের ধারকত্বের নির্ভরশীলতা ব্যাখ্যা করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0065-ga",
+     "label": "গ",
+     "level": "application",
+     "marks": 3,
+     "difficulty": "unrated",
+     "text": "গোলকটির পৃষ্ঠের তড়িৎ বিভব নির্ণয় করো।",
+     "modelAnswer": ""
+    },
+    {
+     "id": "hsc-phy2-02-cq-0065-gha",
+     "label": "ঘ",
+     "level": "higher",
+     "marks": 4,
+     "difficulty": "unrated",
+     "text": "উদ্দীপকের P ও Q বিন্দুর মধ্যে কোন বিন্দুতে কোনো আহিত বস্তুকে রাখা হলে আহিত বস্তুটি অধিক তড়িৎ বল অনুভব করবে? গাণিতিক যুক্তিসহ তোমার মতামত দাও।",
+     "modelAnswer": ""
+    }
+   ],
+   "source": "",
+   "review": {
+    "status": "ok"
+   }
   }
  ]
 }

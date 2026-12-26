@@ -1501,6 +1501,12 @@
           "name": "বাংলা ১ম পত্র",
           "nameEn": "Bangla 1st Paper",
           "pattern": "data/patterns/hsc-bangla-1.json",
+          "questionTypes": {
+            "mcq": "বহুনির্বাচনি",
+            "gyan": "জ্ঞানমূলক",
+            "onudhabon": "অনুধাবনমূলক",
+            "cq": "সৃজনশীল"
+          },
           "chapters": [
             {
               "id": "ch-01",

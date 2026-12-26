@@ -1497,6 +1497,86 @@
           ]
         },
         {
+          "id": "bangla-1",
+          "name": "বাংলা ১ম পত্র",
+          "nameEn": "Bangla 1st Paper",
+          "pattern": "data/patterns/hsc-bangla-1.json",
+          "chapters": [
+            {
+              "id": "ch-01",
+              "name": "অপরিচিতা",
+              "group": "গদ্য",
+              "file": "data/questions/hsc/bangla-1/ch-01.json"
+            },
+            {
+              "id": "ch-02",
+              "name": "অর্ধাঙ্গী",
+              "group": "গদ্য",
+              "file": "data/questions/hsc/bangla-1/ch-02.json"
+            },
+            {
+              "id": "ch-03",
+              "name": "বাঙ্গালার নব্য লেখকদিগের প্রতি নিবেদন",
+              "group": "গদ্য",
+              "file": "data/questions/hsc/bangla-1/ch-03.json"
+            },
+            {
+              "id": "ch-04",
+              "name": "বিলাসী",
+              "group": "গদ্য",
+              "file": "data/questions/hsc/bangla-1/ch-04.json"
+            },
+            {
+              "id": "ch-05",
+              "name": "গন্তব্য কাবুল",
+              "group": "গদ্য",
+              "file": "data/questions/hsc/bangla-1/ch-05.json"
+            },
+            {
+              "id": "ch-06",
+              "name": "জীবন ও বৃক্ষ",
+              "group": "গদ্য",
+              "file": "data/questions/hsc/bangla-1/ch-06.json"
+            },
+            {
+              "id": "ch-07",
+              "name": "যৌবনের গান",
+              "group": "গদ্য",
+              "file": "data/questions/hsc/bangla-1/ch-07.json"
+            },
+            {
+              "id": "ch-08",
+              "name": "কপিলদাস মুর্মুর শেষ কাজ",
+              "group": "গদ্য",
+              "file": "data/questions/hsc/bangla-1/ch-08.json"
+            },
+            {
+              "id": "ch-09",
+              "name": "মাসি-পিসি",
+              "group": "গদ্য",
+              "file": "data/questions/hsc/bangla-1/ch-09.json"
+            },
+            {
+              "id": "ch-10",
+              "name": "নেকলেস",
+              "group": "গদ্য",
+              "file": "data/questions/hsc/bangla-1/ch-10.json"
+            },
+            {
+              "id": "ch-11",
+              "name": "রেইনকোট",
+              "group": "গদ্য",
+              "file": "data/questions/hsc/bangla-1/ch-11.json"
+            },
+            {
+              "id": "ch-12",
+              "name": "সাহিত্যে খেলা",
+              "group": "গদ্য",
+              "file": "data/questions/hsc/bangla-1/ch-12.json"
+            }
+          ]
+        },
+        {
           "id": "bangla-2",
           "name": "বাংলা ২য় পত্র",
           "pattern": "data/patterns/hsc-bangla-2.json",

@@ -1,0 +1,60 @@
+{
+  "patternId": "hsc-bangla-1-v1",
+  "class": "hsc",
+  "subject": "bangla-1",
+  "title": "এইচএসসি — বাংলা ১ম পত্র (১০০ নম্বর)",
+  "fullMarks": 100,
+  "durationMinutes": 180,
+  "source": "এনসিটিবি প্রচলিত HSC বাংলা ১ম পত্র নম্বর বিভাজন (বহুনির্বাচনি ৩০ + সৃজনশীল ৭০)",
+  "sections": [
+    {
+      "key": "mcq",
+      "heading": "বহুনির্বাচনি প্রশ্ন",
+      "questionType": "mcq",
+      "count": 30,
+      "attempt": 30,
+      "marksEach": 1,
+      "instructions": "সকল প্রশ্নের উত্তর দাও। প্রতিটি প্রশ্নের মান ১।"
+    },
+    {
+      "key": "cq-goddo",
+      "heading": "ক বিভাগ — গদ্য (সৃজনশীল প্রশ্ন)",
+      "questionType": "cq",
+      "filterGroup": "গদ্য",
+      "count": 4,
+      "attempt": 2,
+      "marksEach": 10,
+      "instructions": "যেকোনো ২টি প্রশ্নের উত্তর দাও। প্রতিটি প্রশ্নের মান ১০।"
+    },
+    {
+      "key": "cq-poddo",
+      "heading": "খ বিভাগ — পদ্য (সৃজনশীল প্রশ্ন)",
+      "questionType": "cq",
+      "filterGroup": "পদ্য",
+      "count": 3,
+      "attempt": 2,
+      "marksEach": 10,
+      "instructions": "যেকোনো ২টি প্রশ্নের উত্তর দাও। প্রতিটি প্রশ্নের মান ১০।"
+    },
+    {
+      "key": "cq-uponnash",
+      "heading": "গ বিভাগ — উপন্যাস (সৃজনশীল প্রশ্ন)",
+      "questionType": "cq",
+      "filterGroup": "উপন্যাস",
+      "count": 2,
+      "attempt": 1,
+      "marksEach": 10,
+      "instructions": "যেকোনো ১টি প্রশ্নের উত্তর দাও।"
+    },
+    {
+      "key": "cq-natok",
+      "heading": "ঘ বিভাগ — নাটক (সৃজনশীল প্রশ্ন)",
+      "questionType": "cq",
+      "filterGroup": "নাটক",
+      "count": 2,
+      "attempt": 1,
+      "marksEach": 10,
+      "instructions": "যেকোনো ১টি প্রশ্নের উত্তর দাও। (মোট ১১টি সৃজনশীল প্রশ্ন থেকে ন্যূনতম গদ্য ২, পদ্য ২, উপন্যাস ১ ও নাটক ১টিসহ মোট ৭টির উত্তর দিতে হবে।)"
+    }
+  ]
+}

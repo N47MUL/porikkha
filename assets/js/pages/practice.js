@@ -182,9 +182,8 @@
         out += `<div class="bn-or-div"><span>অথবা</span></div>`;
         i++; continue;
       }
-      // Bengali (ক)/(খ)/(গ)/(ঘ)/(ঙ) lines:
-      // For essay topic lists (rochona) or sub-list items, use clean uniform list styling (no unnecessary bold!).
-      const mBn = t.match(/^(\([ক-ঙ]\))\s*(.+)$/);
+      // Bengali (ক)/(খ)/(গ)/(ঘ)/(ঙ)/(চ)/(ছ)/(জ) lines:
+      const mBn = t.match(/^(\([ক-জ]\))\s*(.+)$/);
       if (mBn) {
         if (o.type === 'rochona' || !/^(?:\([কখ]\))$/.test(mBn[1])) {
           out += `<div class="q-sub-line"><span class="q-sub-no">${P.esc(mBn[1])}</span> ${P.math(mBn[2])}</div>`;

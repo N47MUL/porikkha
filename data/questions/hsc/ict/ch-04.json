@@ -5586,7 +5586,7 @@
     "ক": "International Service Provider",
     "খ": "Internet Service Provider",
     "গ": "Internet sup er Power",
-    "ঘ": "Internet Service Provider"
+    "ঘ": "Internet Server Provider"
    },
    "answer": "খ",
    "source": "",
@@ -7285,7 +7285,7 @@
    "options": {
     "ক": "Instant Message Access Project",
     "খ": "Instant Message Access Protocol",
-    "গ": "Instant Message Access Protocol",
+    "গ": "Internet Message Access Project",
     "ঘ": "Instant Message Active Prortocol"
    },
    "answer": "খ",
@@ -9713,7 +9713,7 @@
     "গ": "১৯২.১৬৮",
     "ঘ": ".১২৫"
    },
-   "answer": "ক",
+   "answer": "ঘ",
    "source": "",
    "explanation": "",
    "review": {
@@ -10731,7 +10731,7 @@
    "options": {
     "ক": "Standard Genear! markup Language",
     "খ": "Standardized Genearl markup Language",
-    "গ": "Standardized Genearl markup Language",
+    "গ": "Standard Generalized Markup Language",
     "ঘ": "Standardized Genearl macking Language"
    },
    "answer": "গ",
@@ -13236,7 +13236,7 @@
    "text": "a<Sup>2</ Sup> সিনট্যাক্স এর ফলাফল নিচের কোনটি?",
    "options": {
     "ক": "a₂",
-    "খ": "a2",
+    "খ": "a²",
     "গ": "2a",
     "ঘ": "a₂"
    },
@@ -15269,31 +15269,6 @@
     "ঘ": "<aherf = pagename.html> any content </a>"
    },
    "answer": "খ",
-   "source": "",
-   "explanation": "",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
-   "id": "hsc-ict-04-mcq-0553",
-   "class": "hsc",
-   "subject": "ict",
-   "chapter": "ch-04",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "Google ওয়েবসাইটে যাওয়ার জন্য সঠিক লিংক কোনটি?",
-   "options": {
-    "ক": "<a herf=\"html://www.Google.edu'>Google</a>",
-    "খ": "<a herf=\"html://www.Google.edu'>Google</a>",
-    "গ": "<a herf=\"html://www.Google.edu'>Google</a>",
-    "ঘ": "<a herf=\"html://www.Google.edu'>Google</a> ৭৬১। HTML এ লিংক তৈরির জন্য কতটি জিনিসের প্রয়োজন?"
-   },
-   "answer": "গ",
    "source": "",
    "explanation": "",
    "review": {
@@ -20121,31 +20096,6 @@
    "answer": "খ",
    "source": "রাজশাহী, কুমিল্লা, চট্টগ্রাম, বরিশাল বোর্ড ২০১৮",
    "explanation": "উত্তর যাচাই করা হয়নি",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
-   "id": "hsc-ict-04-mcq-0747",
-   "class": "hsc",
-   "subject": "ict",
-   "chapter": "ch-04",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "marks": 1,
-   "text": "উদ্দীপকের আলোকে ৫ ও ৬ নং প্রশ্নের উত্তর দাও :\n<html>\n<head> <title> Test </title>\n</head>\n<body>\n<b>Bangladesh </b>\n<big> Bangladesh </big>\n<i> Bangladesh </i>\n</body>\n</html>\nপ্রোগ্রামটি ব্রাউজারে যেভাবে প্রদর্শিত হবে—",
-   "options": {
-    "ক": "Bangladesh Bangladesh Bangladesh",
-    "খ": "Bangladesh Bangladesh Bangladesh",
-    "গ": "Bangladesh\nBangladesh\nBangladesh",
-    "ঘ": "Bangladesh Bangladesh Bangladesh"
-   },
-   "answer": null,
-   "source": "রাজশাহী, কুমিল্লা, চট্টগ্রাম, বরিশাল বোর্ড ২০১৮",
-   "explanation": "",
    "review": {
     "status": "ok"
    }
@@ -27773,31 +27723,6 @@
    "difficulty": "unrated",
    "difficultySource": null,
    "source": "ব.বো. ২০১৭",
-   "review": {
-    "status": "ok"
-   }
-  },
-  {
-   "id": "hsc-ict-04-mcq-0877",
-   "class": "hsc",
-   "subject": "ict",
-   "chapter": "ch-04",
-   "type": "mcq",
-   "subtype": "general",
-   "tags": [],
-   "marks": 1,
-   "text": "Y এর মান কোনটি?",
-   "options": {
-    "ক": "A̅B̅",
-    "খ": "A̅B̅",
-    "গ": "A̅ ̅+̅ ̅B̅",
-    "ঘ": "AB"
-   },
-   "answer": null,
-   "explanation": "",
-   "difficulty": "unrated",
-   "difficultySource": null,
-   "source": "ঢাকা বোর্ড ২০১৯",
    "review": {
     "status": "ok"
    }

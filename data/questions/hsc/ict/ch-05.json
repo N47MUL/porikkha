@@ -15562,7 +15562,7 @@
    "difficultySource": null,
    "marks": 10,
    "stimulus": {
-    "text": "৪\n#include <stdio.h> int main () { int a, i printf(\"Enter The Value of a=\"); scanf(\"%d\",a); for (i=1;i<=a;i+1) { for(j=1;j<=i;j+2) { printf(\"\\n ICT\") } } return }",
+    "text": "#include <stdio.h>\nint main ()\n{\nint a, i\nprintf(\"Enter The Value of a=\");\nscanf(\"%d\",a);\nfor (i=1;i<=a;i+1)\n{\n    for(j=1;j<=i;j+2)\n    {\n    printf(\"\\n ICT\")\n    }\n}\nreturn\n}",
     "images": []
    },
    "parts": [
@@ -17149,8 +17149,11 @@
    "difficultySource": null,
    "marks": 10,
    "stimulus": {
-    "text": "2 + 4 + 8 + 16 + ······················· + N",
-    "images": []
+    "text": "",
+    "images": [
+     "data/media/hsc/stems/ict-05-cq-0114-s.png"
+    ],
+    "tables": []
    },
    "parts": [
     {

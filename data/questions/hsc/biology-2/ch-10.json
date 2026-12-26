@@ -1322,7 +1322,7 @@
      "marks": 1,
      "difficulty": "unrated",
      "text": "পরিচক্র কী?",
-     "modelAnswer": "অন্তঃত্বক ও ভাস্কুলার বান্ডলের মধ্যবর্তী অঞ্চলে অবস্থিত বিশেষ টিসু্যর এক বা একাধিক স্তরই হলো পরিচক্র। A"
+     "modelAnswer": "অন্তঃত্বক ও ভাস্কুলার বান্ডলের মধ্যবর্তী অঞ্চলে অবস্থিত বিশেষ টিস্যুর এক বা একাধিক স্তরই হলো পরিচক্র। A"
     },
     {
      "id": "hsc-bio2-10-cq-0001-kha",
@@ -2494,8 +2494,11 @@
    "difficultySource": null,
    "marks": 10,
    "stimulus": {
-    "text": "ফ্যাগোসাইটোসিসঅ্যান্টিবডি\nX\nWBC\nZ\nY",
-    "images": []
+    "text": "",
+    "images": [
+     "data/media/hsc/stems/bio2-10-cq-0022-s.png"
+    ],
+    "tables": []
    },
    "parts": [
     {

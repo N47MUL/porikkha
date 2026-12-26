@@ -4392,6 +4392,90 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-phy1-09-mcq-0104",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তরঙ্গটির কম্পাঙ্ক কত?",
+   "options": {
+    "ক": "0.5 Hz",
+    "খ": "1 Hz",
+    "গ": "1.5 Hz",
+    "ঘ": "2 Hz"
+   },
+   "answer": "ঘ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-209-r.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-09-mcq-0105",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "তরঙ্গটির বেগ কত?",
+   "options": {
+    "ক": "0 ms$^{-1}$",
+    "খ": "2 ms$^{-1}$",
+    "গ": "4 ms$^{-1}$",
+    "ঘ": "8 ms$^{-1}$"
+   },
+   "answer": "খ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-242-r.png"
+   ]
+  },
+  {
+   "id": "hsc-phy1-09-mcq-0106",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-09",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "a ও b বিন্দুর দশা পার্থক্য কত?",
+   "options": {
+    "ক": "0",
+    "খ": "π",
+    "গ": "2π",
+    "ঘ": "$\\frac{\\pi}{2}$"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-242-r.png"
+   ]
   }
  ]
 }

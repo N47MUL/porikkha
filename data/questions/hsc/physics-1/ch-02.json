@@ -10668,6 +10668,34 @@
    "review": {
     "status": "ok"
    }
+  },
+  {
+   "id": "hsc-phy1-02-mcq-0242",
+   "class": "hsc",
+   "subject": "physics-1",
+   "chapter": "ch-02",
+   "type": "mcq",
+   "subtype": "general",
+   "tags": [],
+   "difficulty": "unrated",
+   "difficultySource": null,
+   "marks": 1,
+   "text": "উদ্দীপকটি একটি ভেক্টর ক্ষেত্রের হলে এর ডাইভারজেন্স কোনটি?",
+   "options": {
+    "ক": "∇.$\\vec{v}$ = +Ve",
+    "খ": "∇.$\\vec{v}$ = −Ve",
+    "গ": "∇.$\\vec{v}$ = 0",
+    "ঘ": "∇ × $\\vec{v}$ = 0"
+   },
+   "answer": "গ",
+   "explanation": "",
+   "source": "",
+   "review": {
+    "status": "ok"
+   },
+   "images": [
+    "data/media/hsc-phy1/fig-254-r.png"
+   ]
   }
  ]
 }

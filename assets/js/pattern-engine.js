@@ -5,7 +5,7 @@
   P.paperFromPattern = function (pattern) {
     return {
       title: pattern.title || '', duration: pattern.durationMinutes || '', fullMarks: pattern.fullMarks || '',
-      sections: pattern.sections.map((s) => ({ key: s.key, heading: s.heading || '', instructions: s.instructions || '', questionType: s.questionType || '', count: s.count || null, attempt: s.attempt || null, marksEach: s.marksEach || null, entries: [] })),
+      sections: pattern.sections.map((s) => ({ key: s.key, heading: s.heading || '', instructions: s.instructions || '', questionType: s.questionType || '', count: s.count || null, attempt: s.attempt || null, marksEach: s.marksEach || null, filterGroup: s.filterGroup || '', entries: [] })),
     };
   };
   P.sectionMarks = function (sec, data) {

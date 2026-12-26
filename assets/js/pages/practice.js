@@ -182,11 +182,18 @@
         out += `<div class="bn-or-div"><span>অথবা</span></div>`;
         i++; continue;
       }
-      // Bengali (ক)/(খ)/(গ)/(ঘ) section prompt line
-      const mBn = t.match(/^(\([ক-ঘ]\))\s*(.+)$/);
-      if (mBn && (mBn[2].length > 18 || /লেখ|কর|নির্ণয়|নির্ণয়|আলোচনা|সংশোধন|অনুবাদ|সারাংশ|সারমর্ম|ভাবসম্প্রসারণ|প্রতিবেদন|দিনলিপি|সংলাপ|রচনা|ব্যাখ্যা|শুদ্ধ/.test(mBn[2]))) {
-        out += `<div class="bn-part-line"><span class="bn-part-tag">${P.esc(mBn[1])}</span> <span class="bn-part-text">${P.math(mBn[2])}</span></div>`;
-        i++; continue;
+      // Bengali (ক)/(খ)/(গ)/(ঘ)/(ঙ) lines:
+      // For essay topic lists (rochona) or sub-list items, use clean uniform list styling (no unnecessary bold!).
+      const mBn = t.match(/^(\([ক-ঙ]\))\s*(.+)$/);
+      if (mBn) {
+        if (o.type === 'rochona' || !/^(?:\([কখ]\))$/.test(mBn[1])) {
+          out += `<div class="q-sub-line"><span class="q-sub-no">${P.esc(mBn[1])}</span> ${P.math(mBn[2])}</div>`;
+          i++; continue;
+        }
+        if (mBn[2].length > 14 || /লেখ|কর|নির্ণয়|নির্ণয়|আলোচনা|সংশোধন|অনুবাদ|সারাংশ|সারমর্ম|ভাবসম্প্রসারণ|প্রতিবেদন|দিনলিপি|সংলাপ|রচনা|ব্যাখ্যা|শুদ্ধ/.test(mBn[2])) {
+          out += `<div class="bn-part-line"><span class="bn-part-tag">${P.esc(mBn[1])}</span> <span class="bn-part-text">${P.math(mBn[2])}</span></div>`;
+          i++; continue;
+        }
       }
       out += `<div class="q-body-line">${P.math(t)}</div>`;
       i++;
